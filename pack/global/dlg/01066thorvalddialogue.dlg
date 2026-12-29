@@ -125,7 +125,7 @@
 {228}{E:}{}{5}{}{0}{}
 {229}{Proszę, opowiedz mojemu klanowi o moim położeniu.}{Proszę, opowiedz mojemu klanowi o moim położeniu.}{}{}{}{}
 {235}{Masz. [Wręcza ci okulary.]}{Masz. [Wręcza ci okulary.]}{}{}{}{in-2806}
-{236}{Czy mógłbym zadać ci parę innych pytań?}{}{5}{}{526}{}
+{236}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
 {237}{E:}{}{5}{}{0}{}
 {245}{Broniłem honoru mojego klanu. Te nadęte, tępe gnomy i ich prawa wywiozły mnie na tę wyspę. }{Broniłem honoru mojego klanu. Te nadęte, tępe gnomy i ich prawa wywiozły mnie na tę wyspę. }{}{}{}{}
 {246}{Zapewne miały swoje powody. Co zrobiłeś?}{}{5}{lf3 0}{256}{re -2}
@@ -236,7 +236,7 @@
 {450}{Zastanowię się nad tym, a potem wrócę do ciebie...}{}{5}{}{0}{}
 {451}{Daruj sobie!}{}{5}{}{0}{re -5}
 {452}{Nie masz pieniędzy, przyjacielu. Bez pieniędzy nie ma informacji.}{Tak, tak... Nie masz pieniędzy, przyjaciółko. Bez pieniędzy nie ma informacji.}{}{}{}{lf2 1}
-{453}{Czy mógłbym zadać ci parę innych pytań?}{}{5}{}{526}{}
+{453}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
 {454}{Czy jest coś, co mógłbyś wziąć w zamian?}{}{5}{ps9}{458}{}
 {456}{Dobrze... Wrócę, gdy zdobędę pieniądze...}{}{5}{}{0}{}
 {457}{E:}{}{5}{}{0}{}
@@ -356,8 +356,8 @@
 {701}{...i zapewniam cię, że jestem krasnoludem. Właśnie takie uwagi utwierdzają mnie w przekonaniu, że dobrze robię, mówiąc: "Nie, nie dołączę do ciebie". Więc nie pytaj mnie więcej.}{...i zapewniam cię, że jestem krasnoludem. Właśnie takie uwagi utwierdzają mnie w przekonaniu, że dobrze robię, mówiąc: "Nie, nie dołączę do ciebie". Więc nie pytaj mnie więcej, kobieto!}{}{}{}{re -15}
 {702}{Czy w takim razie dostanę te okulary?}{}{10}{lf5 0}{732}{}
 {703}{W takim razie umrzesz w straszliwej agonii.}{}{5}{}{0}{co,fl 522}
-{704}{Przykro mi, że tak to widzisz. Czy mógłbym zadać ci parę innych pytań?}{}{5}{re 41}{526}{}
-{705}{Przykro mi, że tak to widzisz. Czy mógłbym zadać ci parę innych pytań?}{}{5}{re -40}{317}{}
+{704}{Przykro mi, że tak to widzisz. Czy mogę zadać ci parę innych pytań?}{}{5}{re 41}{526}{}
+{705}{Przykro mi, że tak to widzisz. Czy mogę zadać ci parę innych pytań?}{}{5}{re -40}{317}{}
 {711}{E:}{}{5}{}{0}{}
 {712}{Co? To śmieszne. Kto ci to naopowiadał?}{Co? To śmieszne. Kto ci to naopowiadał?}{}{}{}{}
 {713}{Pewien krasnolud spotkany przeze mnie w mieście.}{}{5}{}{714}{}

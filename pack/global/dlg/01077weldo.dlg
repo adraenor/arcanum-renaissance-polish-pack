@@ -20,7 +20,7 @@
 {31}{Co możesz mi opowiedzieć o swoich przygodach?}{}{5}{lf 0 0}{40}{lf0 1}
 {32}{Opowiedz mi więcej o swych przygodach.}{}{5}{lf 0 1}{40}{}
 {33}{A to miasto na pustyni...}{}{5}{lf10 1, ar-11}{50}{}
-{34}{Postanowiłem poszukać części, której potrzebujesz.}{}{5}{qu 1047 1}{100}{}
+{34}{Dobrze, poszukam części, której potrzebujesz.}{}{5}{qu 1047 1}{100}{}
 {35}{Mam tę część, której chciałeś.}{}{5}{qu 1047 2, in 5605}{250}{}
 {36}{Moja musieć znaleźć stare miasto na pustyni!}{}{-4}{qu 1047 0, qa1027 1, ni 5616}{410}{lf10 1}
 {37}{Moja musieć znaleźć stare miasto na pustyni!}{}{-4}{qu 1047 0, qu1027 0, qa1051 1, ni5616}{410}{lf10 1}
@@ -191,7 +191,7 @@
 {461}{Co możesz mi opowiedzieć o swoich przygodach?}{}{5}{lf 0 0}{40}{}
 {462}{Opowiedz mi więcej o swych przygodach.}{}{5}{lf 0 1}{40}{}
 {463}{A to miasto na pustyni...}{}{5}{lf10 1, ar-11}{50}{}
-{464}{Postanowiłem poszukać części, której potrzebujesz.}{}{5}{qu 1047 1}{100}{}
+{464}{Dobrze, poszukam części, której potrzebujesz.}{}{5}{qu 1047 1}{100}{}
 {465}{Mam tę część, której chciałeś.}{}{5}{qu 1047 2, in 5605}{250}{}
 {468}{E:}{}{1}{}{0}{}
 {470}{Podczas wyprawy niedaleko stąd znalazłem bardzo ciekawe urządzenie. [Pokazuje ci dość mały, osobliwy przedmiot, żebyś mógł mu się przyjrzeć.] Znalazłem je w jakichś starych ruinach na pustkowiach. Problem w tym, że brakuje mu części. W obecnym stanie nie działa.}{Podczas wyprawy niedaleko stąd znalazłem bardzo ciekawe urządzenie. [Pokazuje ci dość mały, osobliwy przedmiot, żebyś mogła mu się przyjrzeć.] Znalazłem je w jakichś starych ruinach na pustkowiach. Problem w tym, że brakuje mu części. W obecnym stanie nie działa.}{}{}{}{}

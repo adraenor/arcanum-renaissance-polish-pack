@@ -1,7 +1,7 @@
 {1}{G:}{G:}{}{}{}{ }
 {2}{W:}{}{5}{re41}{52}{lf1 1 }
 {3}{H:}{}{1}{re41}{46}{ }
-{4}{Proszę wybaczyć, że zawracam głowę. Nie chciałem pana urazić.}{}{5}{re-40, ch-9}{12}{ }
+{4}{Proszę wybaczyć, że zawracam głowę. Nie chcę pana urazić.}{}{5}{re-40, ch-9}{12}{ }
 {5}{Wydaje mi się, że pańskie podejście jest nieuzasadnione.}{}{5}{re-40, ch10}{27}{re50 }
 {6}{Nie podoba mi się pańskie podejście.}{}{5}{re-40, ch-9}{32}{re-10 }
 {7}{Czy może mnie pan wyszkolić na eksperta w obsłudze broni palnej?}{}{5}{tr13 -1, re41}{46}{et13 310 }
@@ -10,7 +10,7 @@
 {10}{T:10,13}{}{1}{re41}{46}{ }
 {11}{E:}{}{1}{}{0}{ }
 {12}{Z zasady nie rozmawiam z ludźmi twojego pokroju, chłopcze.}{Z zasady nie rozmawiam z ludźmi pani pokroju.}{}{}{}{ }
-{13}{Byłbym niezmiernie wdzięczny, gdybyś zrobił dla mnie wyjątek.}{}{5}{}{18}{re41 }
+{13}{Moja wdzięczność nie będzie miała granic, jeśli zrobisz dla mnie wyjątek.}{}{5}{}{18}{re41 }
 {14}{Jak ci wyrwę język, to nie będziesz rozmawiał w ogóle z nikim.}{}{5}{}{0}{fl 137 ,co}
 {15}{Bardzo prooooooosić?}{}{-4}{}{18}{re41 }
 {16}{Ja nie lubić twoja gupia gęba. Ja cię zabić!}{}{-4}{}{0}{fl 137 ,co}
@@ -79,17 +79,17 @@
 {93}{Staram się, że tak powiem, trzymać złotego środka.}{}{5}{}{107}{ }
 {94}{Nie wiedzieć.}{}{-4}{}{107}{ }
 {97}{Tak się składa, że jakiś czas temu wszedłem w posiadanie magicznego miecza. Jakiś głupiec próbował mi nim grozić, więc musiałem wybić mu to z głowy, jeśli wiesz, co mam na myśli. Gdybyś mnie ubezpieczał, kiedy zaczną się kłopoty, dałbym ci go po wszystkim.}{Tak się składa, że jakiś czas temu wszedłem w posiadanie magicznego miecza. Jakiś głupiec próbował mi nim grozić, więc musiałem wybić mu to z głowy, jeśli wiesz, co mam na myśli. Gdybyś mnie ubezpieczała, kiedy zaczną się kłopoty, dałbym ci go po wszystkim.}{}{}{}{lf3 1 }
-{98}{Intryguje mnie twoja oferta. Co musiałbym zrobić?}{}{5}{}{-32}{ }
+{98}{Intryguje mnie twoja oferta. Co trzeba by zrobić?}{}{5}{}{-32}{ }
 {99}{Nie mam pewności co do tej całej sprawy. Muszę ją dokładniej przemyśleć.}{}{5}{}{122}{ }
 {100}{Dobra. Co ja robić?}{}{-4}{}{-32}{ }
 {101}{Ja nie wiedzieć, co robić. Wrócić później.}{}{-4}{}{122}{ }
 {102}{Skoro tak, mam tu doskonale wykonany pistolet, który mógłbym ci potem dać, gdybyś mnie ubezpieczał, kiedy zaczną się kłopoty.}{Skoro tak, mam tu doskonale wykonany pistolet, który mógłbym ci potem dać, gdybyś mnie ubezpieczała, kiedy zaczną się kłopoty.}{}{}{}{lf4 1 }
-{103}{Intryguje mnie twoja oferta. Co musiałbym zrobić?}{}{5}{}{-32}{ }
+{103}{Intryguje mnie twoja oferta. Co trzeba by zrobić?}{}{5}{}{-32}{ }
 {104}{Nie mam pewności co do tej całej sprawy. Muszę ją dokładniej przemyśleć.}{}{5}{}{122}{ }
 {105}{Dobra. Co ja robić?}{}{-4}{}{-32}{ }
 {106}{Ja nie wiedzieć, co robić. Wrócić później.}{}{-4}{}{122}{ }
 {107}{Jako miejscowy chirurg wszedłem w posiadanie prawdziwego arsenału egzotycznej broni. Wędrowni poszukiwacze przygód umierają mi na stole, i tak dalej... Wiesz, biorę w charakterze zapłaty, co akurat mają. Chyba mam tu gdzieś... [rozgląda się] ...ach, tak! Oto on. Doskonale wykonany topór bojowy. Dam ci go po wszystkim, jeśli mnie ubezpieczysz, kiedy zaczną się kłopoty.}{Jako miejscowy chirurg wszedłem w posiadanie prawdziwego arsenału egzotycznej broni. Wędrowni poszukiwacze przygód umierają mi na stole, i tak dalej... Wiesz, biorę w charakterze zapłaty, co akurat mają. Chyba mam tu gdzieś... [rozgląda się] ...ach, tak! Oto on. Doskonale wykonany topór bojowy. Dam ci go po wszystkim, jeśli mnie ubezpieczysz, kiedy zaczną się kłopoty.}{}{}{}{lf5 1 }
-{108}{Intryguje mnie twoja oferta. Co musiałbym zrobić?}{}{5}{}{-32}{ }
+{108}{Intryguje mnie twoja oferta. Co trzeba by zrobić?}{}{5}{}{-32}{ }
 {109}{Nie mam pewności co do tej całej sprawy. Muszę ją dokładniej przemyśleć.}{}{5}{}{122}{ }
 {110}{Dobra. Co ja robić?}{}{-4}{}{-32}{ }
 {111}{Ja nie wiedzieć, co robić. Wrócić później.}{}{-4}{}{122}{ }
@@ -124,7 +124,7 @@
 {147}{To zależy. Ile wynosi zapłata?}{}{5}{}{90}{ }
 {148}{Ile ty mi dać?}{}{-4}{}{90}{ }
 {152}{O, jesteś. Jesteś gotów przyłączyć się do mnie? Jeszcze nie widziałem, żeby chłopaki wpadli do miasta, ale to nie znaczy, że już tu nie są.}{O, jesteś. Jesteś gotowa przyłączyć się do mnie? Jeszcze nie widziałem, żeby chłopaki wpadli do miasta, ale to nie znaczy, że już tu nie są.}{}{}{}{ }
-{153}{Jestem gotowy.}{}{5}{}{-16}{gf2127 1 }
+{153}{Możemy zaczynać.}{}{5}{}{-16}{gf2127 1 }
 {154}{Ja rzucać.}{}{-4}{}{-16}{gf2127 1 }
 {155}{Raczej nie.}{}{5}{}{157}{ }
 {156}{N:}{}{-4}{}{157}{ }
@@ -138,7 +138,7 @@
 {165}{Przepraszam za brak ogłady. Pójdę już.}{}{5}{}{0}{lf7 1 }
 {166}{Ja przepraszać. Ja teraz iść.}{}{-4}{}{0}{lf7 1 }
 {172}{Znów przyszedłeś wystawiać moją cierpliwość na próbę, głupcze?}{Znów przyszłaś wystawiać moją cierpliwość na próbę, głupia?}{}{}{}{ }
-{173}{Zmieniłem zdanie. Jestem tu, żeby ci pomóc.}{}{5}{}{-16}{ }
+{173}{Zmieniam zdanie. Jestem tu, żeby ci pomóc.}{}{5}{}{-16}{ }
 {174}{Ja przepraszać. Ja tu pomóc.}{}{-4}{}{-16}{ }
 {175}{Jestem tu, aby sprawdzić twoją wytrzymałość na solidne lanie.}{}{5}{}{0}{fl 137 ,co}
 {176}{Ja tu cię skopać po głowa.}{}{-4}{}{0}{fl 137 ,co}
@@ -166,9 +166,9 @@
 {205}{G:}{G:}{}{}{}{ }
 {206}{W:}{}{1}{re41, lf1 0}{52}{lf1 1 }
 {207}{H:}{}{1}{re41}{254}{ }
-{208}{Proszę wybaczyć me wtargnięcie. Nie chciałem pana urazić.}{}{5}{re-40, ch-9, lf6 0}{218}{re +5 }
+{208}{Proszę wybaczyć me wtargnięcie. Nie chcę pana urazić.}{}{5}{re-40, ch-9, lf6 0}{218}{re +5 }
 {209}{Wydaje mi się, że pańskie podejście jest nieuzasadnione.}{}{5}{re-40, ch10, lf6 0}{233}{re50 }
-{210}{Postanowiłem pomóc ci powstrzymać napad na bank.}{}{5}{gf2106 0, lf6 1}{0}{fl 390}
+{210}{Pomogę ci powstrzymać napad na bank.}{}{5}{gf2106 0, lf6 1}{0}{fl 390}
 {211}{Czy może mnie pan wyszkolić na eksperta w obsłudze broni palnej?}{}{5}{tr13 -1}{46}{et13 310 }
 {212}{Ja przepraszać. Ja mogę zadać pytanie?}{}{-4}{re-40}{218}{re +5 }
 {213}{Ty wredny. Ja cię nie lubić.}{}{-4}{re-40}{240}{ }
@@ -177,7 +177,7 @@
 {216}{Ja potrzebować pracy.}{}{-4}{lf1 1, gf2106 0}{67}{ }
 {217}{E:}{}{1}{}{0}{ }
 {218}{Z zasady nie rozmawiam z ludźmi twojego pokroju, chłopcze.}{Z zasady nie rozmawiam z ludźmi pani pokroju.}{}{}{}{ }
-{219}{Byłbym niezmiernie wdzięczny, gdybyś zrobił dla mnie wyjątek.}{}{5}{}{224}{re +5 }
+{219}{Moja wdzięczność nie będzie miała granic, jeśli zrobisz dla mnie wyjątek.}{}{5}{}{224}{re +5 }
 {220}{Jak ci wyrwę język, to nie będziesz rozmawiał w ogóle z nikim.}{}{5}{}{0}{fl 137 ,co}
 {221}{Proooooooszę?}{}{-4}{}{224}{re +5 }
 {222}{Ja nie lubić twoja gupia gęba. Ja cię zabić!}{}{-4}{}{0}{fl 137 ,co}

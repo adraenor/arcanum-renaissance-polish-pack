@@ -1,16 +1,23 @@
 # Polish language pack for Arcanum Renaissance
 
-The pack translates the interface and the Arcanum campaign into Polish, including the tutorial and Woodland House. Voices, movies and lettering painted into the original pictures stay in English.
+The pack translates the interface and the Arcanum campaign into Polish, including the tutorial and Woodland House. Voices and lettering painted into the original pictures stay in English. Movies and ending slides have Polish subtitles.
 
 ## Install
 
-1. Use the English edition with UAP 2.0.2 and Hotfixes 1.2.0 installed through Renaissance 2.7.3 or later.
-2. Open **Game language → Manage languages… → Refresh** and choose **Polski · Download & select**. The entry appears once the Renaissance catalogue lists this pack.
+1. Use the English edition with UAP 2.0.2 and Hotfixes 1.2.0 installed through Renaissance 2.7.4 or later. On 2.7.3 the launcher offers pack 1.0.0.
+2. Open **Game language → Manage languages… → Refresh** and choose **Polski · Download & select**.
 3. For offline installation, download the ZIP from [Releases](../../releases), place it in `modern-ui/language-packs/`, open **Manage languages…** and choose **Import**.
 
 ## Po polsku
 
-Pakiet tłumaczy interfejs i kampanię Arcanum. Wymaga angielskiej wersji gry z UAP 2.0.2 i Hotfixes 1.2.0 oraz Arcanum Renaissance 2.7.3 lub nowszego. Głosy, filmy i napisy na oryginalnych grafikach pozostają po angielsku. Błędy zgłaszaj w [Issues](../../issues), najlepiej ze zrzutem ekranu.
+Pakiet tłumaczy interfejs i kampanię Arcanum. Wymaga angielskiej wersji gry z UAP 2.0.2 i Hotfixes 1.2.0 oraz Arcanum Renaissance 2.7.4 lub nowszego (dla 2.7.3 jest wersja 1.0.0). Głosy i napisy na oryginalnych grafikach pozostają po angielsku, a filmy i plansze końcowe mają polskie napisy. Błędy zgłaszaj w [Issues](../../issues), najlepiej ze zrzutem ekranu.
+
+## Version 1.0.1
+
+- Polish subtitles for the cinematics and ending slides: 51 files, 262 cues, with the timings of the English set in Renaissance. Translated with AI assistance.
+- 83 replies of the hero that used masculine forms for everyone now fit both a male and a female hero.
+- Shorter combat buttons and real-time mode label by Adraenor ([#1](../../pull/1)), and the correct name of the Spells section in the tutorial.
+- Covers all 1,265 interface keys exported from the engine source on 2026-12-29.
 
 ## Version 1.0.0
 
