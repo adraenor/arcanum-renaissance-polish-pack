@@ -4,7 +4,7 @@
 {4}{Miło pana znów spotkać, panie Rockharrow.}{}{5}{lf 15 1, lf 13 1, re41, tr 8 -2, tr 8 2}{304}{} 
 {5}{Miło cię znów spotkać.}{}{5}{lf 13 1, re41, tr 8 -1}{304}{} 
 {6}{Miło cię znów spotkać.}{}{5}{lf 13 1, re41, tr 8 3}{304}{} 
-{7}{Słucham? Chyba cię nie dosłyszałem...}{}{5}{re-40, ch9}{18}{re50}
+{7}{Słucham? Chyba nie wszystko do mnie dotarło...}{}{5}{re-40, ch9}{18}{re50}
 {8}{Proszę pana o wybaczenie. Moim zamiarem nie było pana urazić.}{}{5}{re-40, ch-8}{22}{}
 {9}{Jeszcze jedna uwaga podobna do tej może się okazać ostatnią.}{}{5}{re-40, sk2 10}{14}{re41}
 {10}{Ja mówić cześć!}{}{-4}{lf 13 0}{457}{lf 13 1} 
@@ -48,9 +48,9 @@
 {65}{Wyrzuciłeś SZEŚĆ i DWA.}{Wyrzuciłaś SZEŚĆ i DWA.}{}{}{}{ } 
 {66}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf8 0}{-6}{ } 
 {67}{OSIEM!  To nie powinno być trudne.}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 } 
-{68}{Słodkie zwycięstwo, wygrałem!}{}{1}{lf1 1,lf8 1}{-53}{ } 
+{68}{Słodkie zwycięstwo, wygrana jest moja!}{}{1}{lf1 1,lf8 1}{-53}{ } 
 {72}{Wyrzuciłeś SZEŚĆ i JEDEN.}{Wyrzuciłaś SZEŚĆ i JEDEN.}{}{}{}{ } 
-{73}{Wygląda na to, że wygrałem tę rundę.}{}{1}{lf 7 0, lf1 0}{-53}{ } 
+{73}{Wygląda na to, że ta runda jest moja.}{}{1}{lf 7 0, lf1 0}{-53}{ } 
 {74}{Do diabła! Porażka!}{}{1}{lf 7 0, lf1 1}{-56}{ } 
 {75}{Mam najwyraźniej szczęście, drogi panie.}{}{1}{lf 7 1}{-53}{ } 
 {79}{Wyrzuciłeś PIĘĆ i PIĘĆ.}{Wyrzuciłaś PIĘĆ i PIĘĆ.}{}{}{}{ } 
@@ -60,7 +60,7 @@
 {86}{Wyrzuciłeś PIĘĆ i CZTERY.}{Wyrzuciłaś PIĘĆ i CZTERY.}{}{}{}{ } 
 {87}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf9 0}{-6}{ } 
 {88}{Niechaj to piekło pochłonie! DZIEWIĘĆ to trudny wynik do powtórzenia.}{}{1}{lf1 0}{-6}{lf1 1, lf9 1 } 
-{89}{Słodkie zwycięstwo, wygrałem!}{}{1}{lf1 1,lf9 1}{-53}{ } 
+{89}{Słodkie zwycięstwo, wygrana jest moja!}{}{1}{lf1 1,lf9 1}{-53}{ } 
 {93}{Wyrzuciłeś PIĘĆ i TRZY.}{Wyrzuciłaś PIĘĆ i TRZY.}{}{}{}{ } 
 {94}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf8 0}{-6}{ } 
 {95}{OSIEM!  Kolejny łatwy cel!}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 } 

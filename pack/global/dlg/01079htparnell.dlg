@@ -36,7 +36,7 @@
 {66}{Chcę kupić skórę Giganta ze Stillwater.}{}{5}{qa1043 1, ni 5613, lf3 0, gf1092 0, gf1093 0}{235}{ }
 {67}{Może zainteresowałaby pana Autentyczna Skóra Giganta ze Stillwater?}{}{5}{in 5613, lf5 0, lf25 0}{396}{ }
 {69}{Chcę negocjować zakup Gara, tak zwanego Orka.}{}{5}{gf1090 1, lf4 0, gf1094 1, lf8 0, lf7 0}{342}{ }
-{70}{Wróciłem, żeby sfinalizować naszą transakcję.}{}{5}{lf7 1}{80}{ }
+{70}{Wracam, żeby sfinalizować naszą transakcję.}{}{5}{lf7 1}{80}{ }
 {71}{Chcę pomówić o Garze, który jest CZŁOWIEKIEM.}{}{5}{gf1090 1, gf1095 0, ps8, lf8 0}{185}{ }
 {72}{Chcę pomówić o Garze, który jest CZŁOWIEKIEM.}{}{5}{gf1090 1, gf1095 0, ps-7, lf8 0}{172}{re -5 }
 {73}{Ja pytać o istoty?}{}{-4}{gf2013 1}{511}{ }
@@ -77,7 +77,7 @@
 {135}{[Śmieje się głośno i klepie cię po plecach.] Ależ to dobre! Rzadko spotyka się kogoś o prawdziwym poczuciu humoru. Odrobina przesady nigdy nie zaszkodzi przy sprzedaży towarów miejscowym naiwniakom, prawda?}{[Śmieje się głośno i klepie cię po plecach.] Ależ to dobre! Rzadko spotyka się kogoś o prawdziwym poczuciu humoru. Odrobina przesady nigdy nie zaszkodzi przy sprzedaży towarów miejscowym naiwniakom, prawda?}{}{}{}{ }
 {136}{To prawda. Czy mogę spytać o inne eksponaty?}{}{5}{}{109}{ }
 {137}{Chcę od pana kupić tę skórę. Ile wynosi cena?}{}{5}{qa1043 1, lf3 0, gf1093 0, gf1092 0}{235}{ }
-{138}{To trochę mniej, niż się spodziewałem. Jakby czegoś brakowało.}{}{5}{ch12}{465}{ }
+{138}{To trochę mniej, niż można się było spodziewać. Jakby czegoś brakowało.}{}{5}{ch12}{465}{ }
 {139}{E:}{}{5}{}{0}{ }
 {140}{Niestety, jakiś podły intruz ją ukradł! To był jeden z moich najsłynniejszych eksponatów. Trzeba było ją zobaczyć - robiła niesamowite wrażenie!}{Niestety, jakiś podły intruz ją ukradł! To był jeden z moich najsłynniejszych eksponatów. Trzeba było ją zobaczyć - robiła niesamowite wrażenie!}{}{}{}{lf23 1 }
 {141}{Ukradł? Chcesz powiedzieć, że ktoś ją ukradł?}{}{5}{}{146}{ }
@@ -89,7 +89,7 @@
 {147}{Czy mogę spytać o inne eksponaty?}{}{5}{}{109}{ }
 {148}{Radzę, byś uważał, jak się do mnie zwracasz, grubasie.}{}{5}{}{287}{re -10 }
 {149}{Inne ładne eksponty?}{}{-4}{}{109}{ }
-{150}{Ja nie być głupi. Ty być głupi, ty gruby łbie!}{}{-4}{}{287}{re -10 }
+{150}{Ja nie być głupek! Ty być głupi, ty gruby łbie!}{}{-4}{}{287}{re -10 }
 {151}{K:}{}{1}{}{60}{ }
 {152}{E:}{}{1}{}{0}{ }
 {153}{Co pan insynuuje?}{Co pani insynuuje?}{}{}{}{ }
@@ -147,7 +147,7 @@
 {212}{Najwyraźniej pan kłamie. Gar nigdy by czegoś takiego o mnie nie powiedział. Jest nieskazitelnie uczciwy.}{Najwyraźniej pani kłamie. Gar nigdy by czegoś takiego o mnie nie powiedział. Jest nieskazitelnie uczciwy.}{}{}{}{lf8 1 }
 {213}{Gratuluję panu przejrzenia mnie.}{}{5}{lf9 1}{219}{ }
 {214}{Jak pan sądzi, komu uwierzą ludzie? Mnie czy kłamliwemu orkowi bitemu przez właściciela?}{}{5}{lf9 0}{196}{lf9 1 }
-{215}{Ma pan rację. Proszę zapomnieć, że w ogóle o tym wspomniałem. Miłego dnia.}{}{5}{}{0}{ }
+{215}{Ma pan rację. Proszę zapomnieć, że w ogóle była o tym mowa. Miłego dnia.}{}{5}{}{0}{ }
 {219}{Eee... tak, wiedziałem, że po prostu żartuje sobie pan ze starego H.T. [Ociera czoło.] Po prostu... uznałem, że zabawnie będzie pozwolić panu ciągnąć tę zabawę.}{Eee... tak, wiedziałem, że po prostu żartuje sobie pani ze starego H.T. [Ociera czoło.] Po prostu... uznałem, że zabawnie będzie pozwolić pani ciągnąć tę zabawę.}{}{}{}{ }
 {220}{K:}{}{5}{}{60}{ }
 {221}{Czy mogę spytać o inne eksponaty?}{}{5}{}{109}{ }
@@ -175,7 +175,7 @@
 {269}{Po czym więc można ocenić mężczyznę, oprócz zawartości jego portfela?}{1}{5}{ch 12}{274}{re +10 }
 {270}{Po czym więc można ocenić kobietę, oprócz zawartości jej portfela?}{0}{5}{ch 13}{274}{re +10 }
 {271}{Proszę pozwolić mi choć przez chwilę ogrzać się w cieniu pana geniuszu, drogi panie.}{}{5}{ch -11}{278}{re +5 }
-{272}{Nie przyniosłem pieniędzy, żeby je wydawać, tylko żeby wepchnąć je panu do gardła.}{}{5}{}{0}{fl  550 , co}
+{272}{Te pieniądze nie są do wydawania, tylko do wepchnięcia panu do gardła.}{}{5}{}{0}{fl  550 , co}
 {273}{Pójdę więc. Żegnam. }{}{5}{}{0}{ }
 {274}{Doskonale, proszę pana! Pański cięty dowcip mnie zranił! Najwyraźniej źle pana oceniłem. Czego sobie pan życzy?}{Doskonale, proszę pani! Pani cięty dowcip mnie zranił! Najwyraźniej źle panią oceniłem. Czego sobie pani życzy?}{}{}{}{ }
 {275}{W:}{}{5}{lf1 0}{40}{lf1 1 }
@@ -285,19 +285,19 @@
 {426}{Raczej nie mogę przyjąć pańskiej propozycji. Żegnam.}{}{5}{}{0}{lf5 1, lf7 1 }
 {427}{Mi się nie podobać twoja oferta. Cześć.}{}{-4}{}{0}{lf5 1, lf7 1 }
 {431}{Jest pan bardzo przebiegłym negocjatorem. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pan przekonał. Oto pieniądze.}{Jest pani bardzo przebiegłą negocjatorką. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pani przekonała. Oto pieniądze.}{}{}{}{$$2500, in 5613, lf25 1}
-{432}{Dziękuję. Jeśli pan pozwoli, chciałbym zadać jeszcze kilka pytań.}{}{5}{}{60}{ }
+{432}{Dziękuję. Jeśli pan pozwoli, mam jeszcze kilka pytań.}{}{5}{}{60}{ }
 {433}{Dzięki. Więcej pytań?}{}{-4}{}{60}{ }
 {434}{E:}{}{1}{}{0}{ }
 {436}{Jest pan bardzo przebiegłym negocjatorem. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pan przekonał. Oto pieniądze.}{Jest pani bardzo przebiegłą negocjatorką. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pani przekonała. Oto pieniądze.}{}{}{}{$$2750, in 5613, lf25 1}
-{437}{Dziękuję. Jeśli pan pozwoli, chciałbym zadać jeszcze kilka pytań.}{}{5}{}{60}{ }
+{437}{Dziękuję. Jeśli pan pozwoli, mam jeszcze kilka pytań.}{}{5}{}{60}{ }
 {438}{Dzięki. Więcej pytań?}{}{-4}{}{60}{ }
 {439}{E:}{}{1}{}{0}{ }
 {441}{Jest pan bardzo przebiegłym negocjatorem. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pan przekonał. Oto pieniądze.}{Jest pani bardzo przebiegłą negocjatorką. Zwykle nie zgodziłbym się na tak jawną kradzież, ale mnie pani przekonała. Oto pieniądze.}{}{}{}{$$3000, in 5613, lf25 1}
-{442}{Dziękuję. Jeśli pan pozwoli, chciałbym zadać jeszcze kilka pytań.}{}{5}{}{60}{ }
+{442}{Dziękuję. Jeśli pan pozwoli, mam jeszcze kilka pytań.}{}{5}{}{60}{ }
 {443}{Dzięki. Więcej pytań?}{}{-4}{}{60}{ }
 {444}{E:}{}{1}{}{0}{ }
 {446}{A więc umowa stoi, proszę pana!}{A więc umowa stoi, proszę pani!}{}{}{}{$$2000, in 5613, lf25 1}
-{447}{Dziękuję. Jeśli pan pozwoli, chciałbym zadać jeszcze kilka pytań.}{}{5}{}{60}{ }
+{447}{Dziękuję. Jeśli pan pozwoli, mam jeszcze kilka pytań.}{}{5}{}{60}{ }
 {448}{Dzięki. Więcej pytań?}{}{-4}{}{60}{ }
 {449}{E:}{}{1}{}{0}{ }
 {451}{Nic takiego. To, co pan robi we własnym domu to pańska sprawa.}{Nic takiego. To, co pani robi we własnym domu to pani sprawa.}{}{}{}{ }

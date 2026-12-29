@@ -1,12 +1,12 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{Kim jesteś?}{}{5}{re 41, lf1 0}{30}{}
 {3}{Nie bardzo mi się podoba twój ton, pijanico...}{}{5}{re -40}{25}{re +10}
-{4}{Proszę pana! Nie zrobiłem nic, aby pana obrazić! Czy nie moglibyśmy porozmawiać?}{}{5}{re -40}{17}{re +10}
+{4}{Proszę pana! Nie było moim zamiarem pana obrazić! Czy nie możemy porozmawiać?}{}{5}{re -40}{17}{re +10}
 {5}{Czy mogę z tobą chwilę porozmawiać, Jacobie?}{}{5}{lf1 1, lf3 0, lf4 0}{17}{}
 {6}{Witaj, Jacobie Bens. Pomówmy znów o twojej ofercie...}{}{5}{lf1 1, lf3 1}{85}{}
-{7}{Jeszcze nie włamałem się do sejfu w banku, Jacobie...}{}{5}{qu1059 2, gf2106 0}{}{fl 112}
+{7}{Jeszcze nie udało mi się włamać do sejfu w banku, Jacobie...}{}{5}{qu1059 2, gf2106 0}{}{fl 112}
 {8}{Jacobie, zadanie wykonane, ale trochę brakuje mi gotówki...}{}{5}{$$-249, gf2106 1, qu1059 2}{93}{}
-{9}{Wróciłem z twoimi pieniędzmi, Jacobie... Masz, weź je...}{}{5}{$$250, gf2106 1, qu1059 2}{108}{$$-250}
+{9}{Wracam z twoimi pieniędzmi, Jacobie... Masz, weź je...}{}{5}{$$250, gf2106 1, qu1059 2}{108}{$$-250}
 {10}{Eee... kto ty?}{}{-4}{lf1 0}{30}{}
 {11}{Eee... cześć, Jakob! Ja chcieć pogadać...}{}{-4}{lf1 1, lf3 0, lf4 0}{17}{}
 {12}{Cześć, Jakob! Ja chcieć pomówić o napad na bank...}{}{-4}{lf1 1, lf3 1}{85}{}
@@ -61,7 +61,7 @@
 {65}{Nie mówmy już o tym. Żegnam pana...}{}{5}{}{0}{}
 {66}{Eee... ja teraz iść. Cześć...}{}{-4}{}{0}{}
 {67}{Oto, co zrobimy... łup dzielimy po połowie. Mówi się, że Gang Bowena napadnie na bank lada chwila, więc lepiej (beknięcie) zrób to jak najszybciej. A jeśli dowiem się, że próbujesz (czknięcie) zmyć się z miasta, napuszczę na ciebie starego doktorka...}{Oto, co zrobimy... łup dzielimy po połowie. Mówi się, że Gang Bowena napadnie na bank lada chwila, więc lepiej (beknięcie) zrób to jak najszybciej. A jeśli dowiem się, że próbujesz (czknięcie) zmyć się z miasta, napuszczę na ciebie starego doktorka...}{}{}{}{}
-{68}{Już się rozprawiłem z chłopakami Bowena...}{}{5}{qu1060 4}{130}{}
+{68}{Chłopaki Bowena to już załatwiona sprawa...}{}{5}{qu1060 4}{130}{}
 {69}{Ja już zabić Bowenów w banku!}{}{-4}{qu1060 4}{130}{}
 {71}{Kim jest "doktorek"?}{}{5}{}{78}{}
 {72}{Gang Bowena?}{}{1}{}{113}{}
@@ -87,7 +87,7 @@
 {92}{Cześć, Jake!}{}{-4}{}{0}{}
 {93}{Co? [Syczy pod nosem.] Radzę ci czym prędzej znaleźć te pieniądze, przyjacielu. W przeciwnym razie wiesz, komu złożę przyjacielską wizytę. Rozumiesz, o co mi chodzi?}{Co? [Syczy pod nosem.] Radzę ci czym prędzej znaleźć te pieniądze, przyjaciółko. W przeciwnym razie wiesz, komu złożę przyjacielską wizytę. Rozumiesz, o co mi chodzi?}{}{}{}{}
 {94}{Oczywiście. W takim razie idę.}{}{5}{}{0}{}
-{95}{Chyba zmieniłem zdanie. Nie można ci ufać, Bens...}{}{5}{}{98}{re -5}
+{95}{Chyba zmieniam zdanie. Nie można ci ufać, Bens...}{}{5}{}{98}{re -5}
 {96}{D-dobra... cześć...}{}{-4}{}{0}{}
 {97}{Ja mieć dość twoja śmierdząca oddech. Może ja zamknąć twoja gupia morda...}{}{-4}{}{98}{re -5}
 {98}{Taak? [Bens wstaje niepewnie, w oddechu czuć smród piwa.] Planujesz coś z tym zrobić, nieznajomy? [Mówi głośno; kilku klientów patrzy na ciebie. To oczywiste, że to nie ty jesteś tu u siebie.] }{Taak? [Bens wstaje niepewnie, w oddechu czuć smród piwa.] Planujesz coś z tym zrobić, nieznajoma? [Mówi głośno; kilku klientów patrzy na ciebie. To oczywiste, że to nie ty jesteś tu u siebie.] }{}{}{}{}

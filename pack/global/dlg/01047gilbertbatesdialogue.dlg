@@ -31,7 +31,7 @@
 {91}{Jak to się stało, że go zdradziłeś? }{}{5}{}{1260}{ }
 {92}{Wiem wszystko o tej historii. Muszę przyznać, że udało mi się przeczytać twój dziennik.}{}{5}{qu1014 2}{100}{re -5 }
 {100}{Rozumiem. Przypuszczam, że masz jakiś powód, dla którego nie powinienem natychmiast wezwać strażników, żeby spuścili ci porządne lanie?}{Rozumiem. Przypuszczam, że masz jakiś powód, dla którego nie powinienem natychmiast wezwać strażników, żeby spuścili ci porządne lanie?}{}{11}{}{ }
-{101}{Proszę, pozwól mi go zwrócić. Zrozumiałem, że źle postąpiłem.}{}{5}{qb1039 1}{230}{re +5 }
+{101}{Proszę, pozwól mi go zwrócić. Widzę teraz swój błąd.}{}{5}{qb1039 1}{230}{re +5 }
 {102}{Appleby wynajął mnie do kradzieży pierścienia, ale jednak rezygnuję.}{}{5}{qa1039 2}{110}{gf1012 1 }
 {103}{Jeżeli chcesz, żeby oglądali, jak wycieram tobą podłogę, to proszę bardzo.}{}{5}{}{0}{fl  1050 ,co}
 {110}{Jego zdradziecka natura jest mi dobrze znana. Zaczyna mnie to męczyć. Chyba nadszedł już czas, żebym wysłał na rozmowę do pana Appleby'ego paru ludzi. A jeśli chodzi o ciebie, to mam pracę dla takiej obrotnej osoby.}{Jego zdradziecka natura jest mi dobrze znana. Zaczyna mnie to męczyć. Chyba nadszedł już czas, żebym wysłał na rozmowę do pana Appleby'ego paru ludzi. A jeśli chodzi o ciebie, to mam pracę dla takiej obrotnej osoby.}{}{12}{}{np1060 1 }
@@ -401,8 +401,8 @@
 {1040}{Tak, bajeczne bogactwo musi być dla ciebie ogromnym ciężarem.}{}{5}{ch 14}{1042}{ }
 {1042}{Całe to bogactwo jest mi kamieniem u szyi. Każdego dnia przypomina mi o haniebnym błędzie z młodości.}{Całe to bogactwo jest mi kamieniem u szyi. Każdego dnia przypomina mi o haniebnym błędzie z młodości. }{}{109}{}{ }
 {1043}{K:}{}{5}{}{1290}{ }
-{1044}{Postanowiłem zbadać dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
-{1045}{Postanowiłem zbadać dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
+{1044}{Zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
+{1045}{Zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
 {1049}{Muszę już iść.}{}{5}{}{0}{ }
 {1050}{Chukka! Atakuj!}{Chukka! Atakuj!}{}{110}{}{ }
 {1051}{Nie będę rozmawiał z nikim w takim negliżu. Proszę, ubierz się.}{Nie będę rozmawiał z nikim w takim negliżu. Proszę, ubierz się.}{}{111}{}{ }
@@ -535,15 +535,15 @@
 {1322}{K:}{}{5}{}{1290}{ }
 {1329}{Muszę już iść.}{}{5}{}{0}{ }
 {1330}{Zło? Jakie zło? I skąd on uciekł?}{Zło? Jakie zło? I skąd on uciekł?}{}{146}{}{ }
-{1331}{Nie powiedział. Miałem nadzieję, że wiesz, co to miało znaczyć.}{}{5}{}{1340}{ }
+{1331}{Nie powiedział. Liczę na to, że ty wiesz, co to miało znaczyć.}{}{5}{}{1340}{ }
 {1340}{Coś strasznego musiało się wydarzyć po tym jak ja... ja... [Głos więźnie mu w gardle. Jest zbyt wzburzony, by mówić dalej.] Czy on...czy powiedział coś więcej?}{Coś strasznego musiało się wydarzyć po tym jak ja... ja... [Głos więźnie mu w gardle. Jest zbyt wzburzony, by mówić dalej.] Czy on...czy powiedział coś więcej?}{}{147}{}{ }
 {1341}{Mówił o tobie jako o chłopcu. Dlaczego?}{}{5}{}{90}{ }
 {1350}{Moja matka zmarła, wydając mnie na świat. Myślę, że wtedy też umarł mój ojciec, choć przeżył jeszcze jakieś osiem lat. Kiedy nie mógł już znieść życia, odebrał je sobie.}{Moja matka zmarła, wydając mnie na świat. Myślę, że wtedy też umarł mój ojciec, choć przeżył jeszcze jakieś osiem lat. Kiedy nie mógł już znieść życia, odebrał je sobie.}{}{148}{}{ }
 {1351}{Ale żeby cię w ten sposób porzucić...}{}{5}{}{1360}{ }
 {1360}{Zapewnił mi przyzwoite środki do życia. Każdego dnia coraz bardziej tracił kontakt z rzeczywistością i chyba uważał, że będę bezpieczniejszy pod opieką innych. [Ze smutkiem kręci głową.] Ostatnią rzeczą, którą zrobił w życiu, było podarowanie mi tego pierścienia.}{Zapewnił mi przyzwoite środki do życia. Każdego dnia coraz bardziej tracił kontakt z rzeczywistością i chyba uważał, że będę bezpieczniejszy pod opieką innych. [Ze smutkiem kręci głową.] Ostatnią rzeczą, którą zrobił w życiu, było podarowanie mi tego pierścienia.}{}{149}{}{ }
 {1361}{A ty podarowałeś go Stennarowi?}{}{5}{}{1370}{ }
-{1362}{To bardzo smutne. Postanowiłem zbadać dla pana sprawę Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
-{1363}{To bardzo smutne. Postanowiłem zbadać dla pana sprawę Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
+{1362}{To bardzo smutne. Zbadam dla pana sprawę Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
+{1363}{To bardzo smutne. Zbadam dla pana sprawę Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
 {1370}{Tyle znaczyła dla mnie jego przyjaźń. Byłem zdruzgotany, kiedy zniknął wraz z resztą klanu. Chyba czułem się wtedy bardziej porzucony i samotny niż wtedy, gdy ojciec odebrał sobie życie.}{Tyle znaczyła dla mnie jego przyjaźń. Byłem zdruzgotany, kiedy zniknął wraz z resztą klanu. Chyba czułem się wtedy bardziej porzucony i samotny niż wtedy, gdy ojciec odebrał sobie życie.}{}{150}{}{ }
 {1371}{K:}{}{5}{}{1290}{ }
 {1379}{Muszę już iść. Żegnaj.}{}{5}{}{0}{ }

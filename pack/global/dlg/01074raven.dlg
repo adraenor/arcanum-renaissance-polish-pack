@@ -337,8 +337,8 @@
 {542}{Czy znalazłeś wioskę Mrocznych Elfów? Opowiedz mi, co się wydarzyło...}{Czy znalazłaś wioskę Mrocznych Elfów? Opowiedz mi, co się wydarzyło...}{}{100}{}{}
 {543}{Udało mi się dotrzeć do Tarantu i... [Opowiedz, jak udało ci się odnaleźć T'sen-Ang.]}{}{5}{}{545}{}
 {545}{Niezła przygoda... Lecz wygląda na to, że znalazłeś to, czego szukałeś. A ten M'in Gorad? Odnalazłeś go? Czy powiedział ci, co się stało z Klanem Czarnej Góry?}{Niezła przygoda... Lecz wygląda na to, że znalazłaś to, czego szukałaś. A ten M'in Gorad? Odnalazłaś go? Czy powiedział ci, co się stało z Klanem Czarnej Góry?}{}{101}{}{lc4 1}
-{546}{Tak, ONA była w wiosce. Rozmawiałem z nią...}{}{5}{lf12 1, gf2001 1}{568}{}
-{547}{Tak, ONA była w wiosce. Rozmawiałem z nią...}{}{5}{lf12  0, gf2001 1}{552}{}
+{546}{Tak, ONA była w wiosce. Udało mi się z nią porozmawiać...}{}{5}{lf12 1, gf2001 1}{568}{}
+{547}{Tak, ONA była w wiosce. Udało mi się z nią porozmawiać...}{}{5}{lf12  0, gf2001 1}{552}{}
 {548}{Tak, ONA była w wiosce...}{}{5}{gf2001 0, lf12 0}{552}{}
 {549}{Tak, ONA była w wiosce...}{}{5}{gf2001 0, lf12 1}{568}{}
 {550}{Porozmawiajmy o tym później...}{}{5}{}{700}{}
@@ -357,7 +357,7 @@
 {568}{ONA? [Mruży oczy i odrzuca ramiona do tyłu.] I co ONA miała do powiedzenia? Byłeś tam całkiem długo... Widocznie mieliście sobie dużo do powiedzenia...}{ONA? [Mruży oczy i odrzuca ramiona do tyłu.] I co ONA miała do powiedzenia? Byłaś tam całkiem długo... Widocznie miałyście sobie dużo do powiedzenia...}{}{105}{}{}
 {569}{Nie wydaje mi się. Powiedziała zadziwiająco mało, zanim zginęła z moich rąk.}{}{5}{gf1097 1}{579}{re +10}
 {570}{Tak... rozmawialiśmy o dedykacji w książce pana Terwilligera...}{}{5}{ru 2001, lf15 0}{585}{lf15 1}
-{571}{Tylko tyle czasu, ile było trzeba... Miałem powody, by szybko wrócić...}{}{5}{}{575}{re +10}
+{571}{Tylko tyle czasu, ile było trzeba... Ważne powody kazały mi szybko wrócić...}{}{5}{}{575}{re +10}
 {572}{Czy wysłuchasz mnie, dziewczyno? Los świata jest na szali!}{}{5}{}{593}{lf12 0, re -10, gf2364 0}
 {575}{To, @PCNAME@, jest największym komplementem, jaki mi kiedykolwiek powiedziano. Dziękuję... [Ponownie chwyta cię za dłoń.] Opowiedz mi o tej M'in Gorad... Co powiedziała?}{To, @PCNAME@, jest największym komplementem, jaki mi kiedykolwiek powiedziano. Dziękuję... [Ponownie chwyta cię za dłoń.] Opowiedz mi o tej M'in Gorad... Co powiedziała?}{}{106}{}{}
 {576}{Przed czy po tym, jak zginęła z moich rąk?}{}{5}{gf1097 1}{579}{re +5}
@@ -374,7 +374,7 @@
 {590}{Wystarczy. To przeszłość... Wracając do zadania...}{}{5}{}{597}{lf12 0, gf2364 0}
 {591}{Nudzi mnie ta konwersacja... Porozmawiamy o tym później.}{}{5}{}{705}{lf12 0, gf2364 0}
 {593}{Oczywiście... Tak mi przykro, że zmarnowałam twój czas. [Nieco ozięble.] Więc? Co z tą kobietą, M'in Gorad? Co ci powiedziała?}{Oczywiście... Tak mi przykro, że zmarnowałam twój czas. [Nieco ozięble.] Więc? Co z tą kobietą, M'in Gorad? Co ci powiedziała?}{}{110}{}{}
-{594}{Zabiłem ją...}{}{5}{}{562}{re +5}
+{594}{Zginęła z mojej ręki...}{}{5}{}{562}{re +5}
 {595}{Opowiedziała mi o Klanie Czarnej Góry... [Opowiedz Raven, co wiesz.]}{}{5}{}{}{}
 {597}{Oczywiście... Tak mi przykro, że marnuję twój czas. [Chłodno.] Więc? Co z Renfordem? Co z nim? Czy nadal mieszka w Tarancie?}{Oczywiście... Tak mi przykro, że marnuję twój czas. [Chłodno.] Więc? Co z Renfordem? Co z nim? Czy nadal mieszka w Tarancie?}{}{111}{}{}
 {598}{Nie, Raven. Nie żyje już od dłuższego czasu.}{}{5}{}{617}{}
@@ -397,7 +397,7 @@
 {622}{Nie do końca. Zmarł w podeszłym wieku.}{}{5}{ra -1, lf12 1}{628}{}
 {623}{Nie do końca. Zmarł w podeszłym wieku.}{}{5}{lf12 0}{625}{}
 {625}{Tak, oczywiście. Przecież był człowiekiem. Zawsze zapominam, jacy oni są krótkowieczni... Biedny Renford... [Odwraca wzrok, wycierając oczy.] A co znalazłeś w T'sen-Ang?}{Tak, oczywiście. Przecież był człowiekiem. Zawsze zapominam, jacy oni są krótkowieczni... Biedny Renford... [Odwraca wzrok, wycierając oczy.] A co znalazłaś w T'sen-Ang?}{}{118}{}{}
-{626}{Jak mówiłem, znalazłem M'in Gorad...}{}{5}{}{653}{}
+{626}{Mówię przecież, udało mi się znaleźć M'in Gorad...}{}{5}{}{653}{}
 {628}{W podeszłym wieku? Ach tak, zapomniałam. Ludzie mają tak mało czasu... Tak się różnią od pozostałych z nas. [Puszcza twoją rękę.] Będę za nim tęsknić. A co znalazłeś w T'sen-Ang?}{W podeszłym wieku? Ach tak, zapomniałam. Ludzie mają tak mało czasu... Tak się różnią od pozostałych z nas. [Puszcza twoją rękę.] Będę za nim tęsknić. A co znalazłaś w T'sen-Ang?}{}{119}{}{}
 {629}{Chyba już mówiliśmy o tym, że była tam M'in Gorad...}{}{5}{}{638}{}
 {632}{W podeszłym wieku? Ach tak, zapomniałam. [Patrzy na ciebie ze smutkiem, puszczając twą dłoń.] Wy, ludzie, macie tak mało czasu...}{W podeszłym wieku? Ach tak, zapomniałam. [Patrzy na ciebie ze smutkiem, puszczając twą dłoń.] Wy, ludzie, macie tak mało czasu...}{}{120}{}{gf2366 1}
@@ -405,8 +405,8 @@
 {635}{Nie... Porozmawiajmy o tym później... [Wyciera oczy.] A co znalazłeś w T'sen-Ang?}{Nie... Porozmawiajmy o tym później. [Ociera łzy.] A co znalazłaś w T'sen-Ang?}{}{121}{}{}
 {636}{Chyba już mówiliśmy o tym, że była tam M'in Gorad...}{}{5}{}{638}{}
 {638}{I co powiedziała?}{I co powiedziała?}{}{122}{}{lc4 2}
-{639}{Masz na myśli przed czy po tym, jak ją zabiłem?}{}{5}{gf1097 1, lf12 0}{562}{}
-{640}{Masz na myśli przed czy po tym, jak ją zabiłem?}{}{5}{gf1097 1, lf12 1}{579}{}
+{639}{Masz na myśli przed czy po tym, jak zginęła z mojej ręki?}{}{5}{gf1097 1, lf12 0}{562}{}
+{640}{Masz na myśli przed czy po tym, jak zginęła z mojej ręki?}{}{5}{gf1097 1, lf12 1}{579}{}
 {641}{Opowiedziała mi o Klanie Czarnej Góry... [Opowiedz Raven, co wiesz.]}{}{5}{gf2000 1, gf2001 1}{653}{}
 {642}{Mam tę notatkę...}{}{5}{ gf1099 1}{645}{}
 {643}{Lepiej będzie, jak porozmawiamy o tym później.}{}{5}{}{700}{}
@@ -455,13 +455,13 @@
 {705}{Tak, być może lepiej będzie, jeżeli porozmawiamy później. Nudzi mnie twoje towarzystwo. [Chłodno.] Wróć, gdy poprawi się twój nastrój.}{Tak, być może lepiej będzie, jeżeli porozmawiamy później. Nudzi mnie twoje towarzystwo. [Chłodno.] Wróć, gdy poprawi się twój nastrój.}{}{133}{}{lf17 0}
 {706}{Do widzenia, Raven.}{}{5}{}{}{lf18 1}
 {710}{Tak, wydaje mi się, że powinniśmy o tym porozmawiać... Na czym skończyliśmy?}{Tak, wydaje mi się, że powinnyśmy o tym porozmawiać... Na czym skończyłyśmy?}{}{134}{}{}
-{711}{Rozmawiałem z M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{lf12 1, gf2001 1, lc4 1}{568}{}
-{712}{Rozmawiałem z M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{lf12  0, gf2001 1, lc4 1}{552}{}
+{711}{Udało mi się porozmawiać z M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{lf12 1, gf2001 1, lc4 1}{568}{}
+{712}{Udało mi się porozmawiać z M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{lf12  0, gf2001 1, lc4 1}{552}{}
 {713}{M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{gf2001 0, lf12 0, lc4 1}{552}{}
 {714}{M'in Gorad... ONA była bardzo interesującą osobą...}{}{5}{gf2001 0, lf12 1, lc4 1}{568}{}
 {715}{Jedyne, co powiedziała M'in Gorad, to "Nie możesz już tego zatrzymać. Arronax..."}{}{5}{gf2000 0, gf2001 1, lc4 2}{658}{}
 {716}{Opowiedziała mi o Klanie Czarnej Góry... [Opowiedz Raven, co wiesz.]}{}{5}{gf2000 1, gf2001 1, lc4 2}{653}{}
-{717}{Nie udało mi się z nią porozmawiać, ale zdobyłem tę notatkę...}{}{5}{gf2001 0, gf1099 1, lc4 2}{645}{}
+{717}{Nie udało mi się z nią porozmawiać, ale mam tę notatkę...}{}{5}{gf2001 0, gf1099 1, lc4 2}{645}{}
 {718}{Teraz, skoro wiemy o Arronaksie, co powinniśmy zrobić?}{}{5}{lc4 3}{667}{}
 {719}{Przepraszam, ale lepiej będzie, jak porozmawiamy o tym później.}{}{5}{}{0}{}
 {721}{Tak, dobrze. Może będziemy w stanie uprzejmie porozmawiać. Na czym skończyliśmy?}{Tak, dobrze. Może będziemy w stanie uprzejmie porozmawiać. Na czym skończyliśmy?}{}{135}{}{}
