@@ -1,0 +1,198 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj panie. Czy mogę się spytać o twe imię?}{}{5}{re 41, lf1 0}{20}{}
+{3}{Witaj, panie Black. Mam coś, czego szukasz. }{}{5}{re 41, lf1 1, rp1001}{38}{}
+{4}{Err... no dobrze... Czy mogę się spytać o twe imię?}{}{5}{re -40, lf1 0}{20}{}
+{5}{Hmm... Mam coś, czego szukasz, panie Black. }{}{5}{re -40, lf1 1, rp1001}{38}{}
+{6}{Witam pana, panie Black. Mam kilka pytań...}{}{5}{rp-1001, lf1 1}{}{fl 240}
+{7}{Czy możesz mnie wyszkolić do poziomu eksperckiego w kradzieży kieszonkowej?}{}{5}{rp1001, tr5 -1}{30}{et5 241}
+{8}{Czy możesz mnie wyszkolić do poziomu eksperckiego w skradaniu się?}{}{5}{rp1001, tr6 -1}{30}{et6 253}
+{9}{Hmm... Panie Black, mam coś, czego szukasz. }{}{5}{GF2387 1}{}{co, fl 265}
+{10}{Czy możesz mnie wyszkolić do poziomu eksperckiego w ataku z zaskoczenia?}{}{5}{rp1001, tr4 -1}{30}{et4 266}
+{11}{Uch... Cześć. Ty jak się nazywać?}{}{-4}{lf1 0}{20}{}
+{12}{Uch... Pan Black... Ja mieć coś, co ty może chcieć.}{}{-4}{re 41, lf1 1, rp1001}{38}{}
+{13}{Hej! Ten niewychowany pan Black... Ja mieć coś, co ty może chcieć.}{}{-4}{re -40, lf1 1, rp1001}{38}{}
+{14}{Uch... Cześć panie Black. Ja o coś zapytać?}{}{-4}{rp-1001, lf1 1}{}{fl 240}
+{15}{Ja chcieć się szkolić na ekspert kradzież kieszonkowa...}{}{-4}{rp1001, tr5 -1}{30}{et5 241}
+{16}{Ja chcieć się szkolić na ekspert skradanie się...}{}{-4}{rp1001, tr6 -1}{30}{et6 253}
+{17}{Uch... Pan Black... Ja mieć coś, co ty może chcieć.}{}{-4}{GF2387 1}{}{co, fl 265}
+{18}{Ja chcieć się szkolić na ekspert atak z zaskoczenia...}{}{-4}{rp1001, tr4 -1}{30}{et4 266}
+{19}{E:}{}{1}{}{0}{}
+{20}{Jestem pan Black. Czego chcesz?}{Jestem pan Black. Czego chcesz?}{}{}{}{lf1 1}
+{21}{Mam coś, czym możesz być zainteresowany.}{}{5}{rp1001}{38}{}
+{22}{Co możesz mi powiedzieć o tym miejscu?}{}{5}{rp-1001}{}{fl 240}
+{23}{Czy możesz mnie wyszkolić do poziomu eksperckiego w kradzieży kieszonkowej?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{24}{Czy możesz mnie wyszkolić do poziomu eksperckiego w skradaniu się?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{25}{Ja mieć coś, co ty może chcieć.}{}{-4}{rp1001}{38}{}
+{26}{Powiedzieć coś o to miejsce?}{}{-4}{rp-1001}{}{fl 240}
+{27}{Ja chcieć się szkolić na ekspert kradzież kieszonkowa...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{28}{Ja chcieć się szkolić na ekspert skradanie się...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{}
+{31}{Mam coś, czym możesz być zainteresowany.}{}{5}{rp1001}{38}{}
+{32}{Czy możesz mnie wyszkolić do poziomu eksperckiego w kradzieży kieszonkowej?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{33}{Czy możesz mnie wyszkolić do poziomu eksperckiego w skradaniu się?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{34}{Ja mieć coś, co ty może chcieć.}{}{-4}{rp1001}{38}{}
+{35}{Ja chcieć się szkolić na ekspert kradzież kieszonkowa...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{241}{}
+{36}{Ja chcieć się szkolić na ekspert skradanie się...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{253}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Co masz takiego?}{Co masz takiego?}{}{}{}{}
+{39}{Mam urządzenie Herona.}{}{5}{ru1144, rq-1144, in5670}{90}{}
+{40}{Udało mi się zdobyć Napój Ciemnych Mocy.}{}{5}{ru1142, rq-1142, in3604}{96}{}
+{41}{Mam Esencję Błędnego Ognika.}{}{5}{ru1133, rq-1133, in5643}{102}{}
+{42}{Mam plany Wielolufowego Pistoletu Schrecka.}{}{5}{ru1135, rq-1135, in5245}{108}{}
+{43}{Mam jad letawiwerny.}{}{5}{ru1134, rq-1134, in3606}{114}{}
+{44}{Mam Wodę z Napha.}{}{5}{ru1132, rq-1132, in3607}{120}{}
+{45}{Mam krasnoludzkie rubiny bez skazy.}{}{5}{ru1136, rq-1136, in5672}{126}{}
+{46}{Mam Medalion Szczęścia.}{}{5}{ru1137, rq-1137, in2828}{132}{}
+{47}{Mam pozytywkę Madam Lil.}{}{5}{ru1139, rq-1139, in5630}{138}{}
+{48}{Mam biżuterię Cassie.}{}{5}{ru1143, rq-1143, in5673}{144}{}
+{49}{Mam zatopiony skarb.}{}{5}{ru1130, rq-1130, in5674}{150}{}
+{50}{Mam miecz Derian Ka.}{}{5}{ru1138, rq-1138, in2025}{156}{}
+{51}{Mam Pierścień Męskości.}{}{5}{ru1141, rq-1141, in2829}{162}{}
+{52}{Mam zaczarowane zwierciadło.}{}{5}{ru1131, rq-1131, in5675}{168}{}
+{53}{Mam Klejnot Hebe.}{}{5}{ru1140, rq-1140, in2830}{174}{}
+{64}{Ja mieć Urządzenie Hjerona.}{}{-4}{ru1144, rq-1144, in5670}{90}{}
+{65}{Ja mieć Napój Ciemnej Mocy.}{}{-4}{ru1142, rq-1142, in3604}{96}{}
+{66}{Ja mieć Sensencję Błędnego Ognika.}{}{-4}{ru1133, rq-1133, in5643}{102}{}
+{67}{Ja mieć plany Pistoletu Shreka.}{}{-4}{ru1135, rq-1135, in5245}{108}{}
+{68}{Ja mieć jady letawiwerna.}{}{-4}{ru1134, rq-1134, in3606}{114}{}
+{69}{Ja mieć Wodę z Nafy.}{}{-4}{ru1132, rq-1132, in3607}{120}{}
+{70}{Ja mieć śliczne kamienie od krasnolud.}{}{-4}{ru1136, rq-1136, in5672}{126}{}
+{71}{Ja mieć szczęśliwy talizman.}{}{-4}{ru1137, rq-1137, in2828}{132}{}
+{72}{Ja mieć grające pudełko Madam Lil.}{}{-4}{ru1139, rq-1139, in5630}{138}{}
+{73}{Ja mieć biżuterię Kassie.}{}{-4}{ru1143, rq-1143, in5673}{144}{}
+{74}{Ja mieć zatopiony skarb.}{}{-4}{ru1130, rq-1130, in5674}{150}{}
+{75}{Ja mieć miecz Derian Ka.}{}{-4}{ru1138, rq-1138, in2025}{156}{}
+{76}{Ja mieć Pierścień Mięskości.}{}{-4}{ru1141, rq-1141, in2829}{162}{}
+{77}{Ja mieć lustro.}{}{-4}{ru1131, rq-1131, in5675}{168}{}
+{78}{Ja mieć kamień Hebe.}{}{-4}{ru1140, rq-1140, in2830}{174}{}
+{89}{F:}{}{1}{}{0}{}
+{90}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$500, rq1144, in5670, xp5}
+{91}{Cała przyjemność po mojej stronie. Do widzenia, panie Black.}{}{5}{}{0}{}
+{92}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{93}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{94}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$500, rq1142, in3604, xp5}
+{97}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{98}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{99}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{100}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$200, rq1133, in5643, xp2}
+{103}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{104}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{105}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{106}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 400 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 400 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$400, rq1135, in5245, xp4}
+{109}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{110}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{111}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{112}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$200, rq1134, in3606, xp2}
+{115}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{116}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{117}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{118}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$150, rq1132, in3607, xp2}
+{121}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{122}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{123}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{124}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{125}{E:}{}{1}{}{0}{}
+{126}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$500, rq1136, in5672, xp3}
+{127}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{128}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{129}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{130}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{131}{E:}{}{1}{}{0}{}
+{132}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$150, rq1137, in2828, xp2}
+{133}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{134}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{135}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{136}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 150 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$150, rq1139, in5630, xp5}
+{139}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{140}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{141}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{142}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 400 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 400 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$400, rq1143, in5673, xp4}
+{145}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{146}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{147}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{148}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 350 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 350 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$350, rq1130, in5674, xp1}
+{151}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{152}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{153}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{154}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{155}{E:}{}{1}{}{0}{}
+{156}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$500, rq1138, in2025, xp4}
+{157}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{158}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{159}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{160}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 200 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$200, rq1141, in2829, xp5}
+{163}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{164}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{165}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{166}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{167}{E:}{}{1}{}{0}{}
+{168}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 100 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 100 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$100, rq1131, in5675, xp2}
+{169}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{170}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{171}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{172}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{173}{E:}{}{1}{}{0}{}
+{174}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłeś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{Tak... Czekaliśmy na ten przedmiot. Dziękuję, że go dla nas znalazłaś. Gildia wypłaca znaleźne w wysokości 500 monet. Proszę bardzo, @pcname@, to twoje. Dobra robota.}{}{}{}{$$500, rq1140, in2830, xp4}
+{175}{Cała przyjemność po mojej stronie. Do widzenia panu, panie Black.}{}{5}{}{0}{}
+{176}{Dziękuję. Mam coś jeszcze...}{}{5}{}{38}{}
+{177}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{178}{Dzięki. Ja mieć więcej...}{}{-4}{}{38}{}
+{179}{E:}{}{1}{}{0}{}
+{240}{[Zirytowany] Posłuchaj, kolego... Nie mam czasu na to, żebyś mi przeszkadzał. Jeśli potrzebujesz pomocy, porozmawiaj ze sklepikarzem. Do widzenia.}{[Zirytowany] Posłuchaj, panienko... Nie mam czasu na to, żebyś mi przeszkadzała. Jeśli potrzebujesz pomocy, porozmawiaj ze sklepikarzem. Do widzenia.}{}{}{}{}
+{241}{Tak. W rzeczy samej, mogę cię wytrenować na eksperta w kradzieżach kieszonkowych. Zapłata to 500 monet. Jesteś zainteresowany?}{Tak. W rzeczy samej, mogę cię wytrenować na ekspertkę w kradzieżach kieszonkowych. Zapłata to 500 monet. Jesteś zainteresowana?}{}{}{}{}
+{242}{Tak. Oto monety. [Wręcz mu monety]}{}{5}{$$500}{247}{}
+{243}{Muszę wpierw zebrać jeszcze trochę monet. Wkrótce tu wrócę.}{}{5}{$$-499}{0}{}
+{244}{Uch... dobra. Oto moneta. [Wręcz mu monety]}{}{-4}{$$500}{247}{}
+{245}{Ja nie mam moneta. Ja wrócę.}{}{-4}{$$-499}{0}{}
+{246}{F:}{}{1}{}{0}{}
+{247}{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności i pokazuje ci kilka nowych sztuczek.] Od teraz jesteś ekspertem w kradzieży kieszonkowej. Jeśli chciałbyś stać się mistrzem w tym zawodzie, musisz odnaleźć Sammiego White'a. Mieszka w Tarancie i przeważnie można go odszukać koło Parku Kensington. Niech twoje nowo nabyte umiejętności przyniosą ci wiele monet.}{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności i pokazuje ci kilka nowych sztuczek.] Od teraz jesteś ekspertką w kradzieży kieszonkowej. Jeśli chciałabyś stać się mistrynią w tym zawodzie, musisz odnaleźć Sammiego White'a. Mieszka w Tarancie i przeważnie można go odszukać koło Parku Kensington. Niech twoje nowo nabyte umiejętności przyniosą ci wiele monet.}{}{}{}{$$-500, tr5 2, ru2160}
+{248}{Dziękuję. Do widzenia.}{}{5}{}{0}{}
+{249}{Dziękuję. Mam coś, czym możesz być zainteresowany.}{}{5}{}{38}{}
+{250}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{251}{Dzięki. Ja mieć coś, co ty może chcieć.}{}{-4}{}{38}{}
+{252}{E:}{}{1}{}{0}{}
+{253}{Tak. Mogę zapewnić ci szkolenie na eksperta w skradaniu się. Zapłata to 500 monet. Jesteś zainteresowany?}{Tak. Mogę zapewnić ci szkolenie na ekspertkę w skradaniu się. Zapłata to 500 monet. Jesteś zainteresowana?}{}{}{}{}
+{254}{Tak. Oto monety. [wręcz mu monety]}{}{5}{$$500}{259}{}
+{255}{Muszę wpierw zebrać jeszcze trochę monet. Wkrótce tu wrócę.}{}{5}{$$-499}{0}{}
+{256}{Uch... dobra. Oto moneta. [wręcz mu monety]}{}{-4}{$$500}{259}{}
+{257}{Ja nie mam moneta. Ja wrócę.}{}{-4}{$$-499}{0}{}
+{258}{F:}{}{1}{}{0}{}
+{259}{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności i pokazuje ci kilka nowych sztuczek]. Od teraz jesteś ekspertem w skradaniu się. Proszę, weź tę notatkę. Jeśli kiedykolwiek zechcesz stać się mistrzem skradania, musisz ją przeczytać i postąpić zgodnie ze wskazówkami w niej zawartymi - tak odnajdziesz trenera. Powodzenia. Jestem pewien, iż twoje nowe umiejętności zadziwią Gildię. }{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności i pokazuje ci kilka nowych sztuczek]. Od teraz jesteś ekspertem w skradaniu się. Proszę, weź tę notatkę. Jeśli kiedykolwiek zechcesz stać się mistrzynią skradania, musisz ją przeczytać i postąpić zgodnie ze wskazówkami w niej zawartymi - tak odnajdziesz trenera. Powodzenia. Jestem pewien, iż twoje nowe umiejętności zadziwią Gildię. }{}{}{}{$$-500, tr6 2, ru2161, in-5233, qu1110 1}
+{260}{Dziękuję. Do widzenia.}{}{5}{}{0}{}
+{261}{Dziękuję. Mam coś, czym możesz być zainteresowany.}{}{5}{}{38}{}
+{262}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{263}{Dzięki. Ja mieć coś, co ty może chcieć.}{}{-4}{}{38}{}
+{264}{E:}{}{1}{}{0}{}
+{265}{Morderco! Umrzesz za to, co zrobiłeś panu Razzii!}{Morderczyni! Umrzesz za to, co zrobiłaś panu Razzii!}{}{}{}{}
+{266}{Tak. Mogę zapewnić ci szkolenie na eksperta w ataku z zaskoczenia. Zapłata to 500 monet. Jesteś zainteresowany?}{Tak. Mogę zapewnić ci szkolenie na ekspertkę w ataku z zaskoczenia. Zapłata to 500 monet. Jesteś zainteresowana?}{}{}{}{}
+{267}{Tak. Oto monety. [Wręcz mu monety]}{}{5}{$$500}{272}{}
+{268}{Muszę wpierw zebrać jeszcze trochę monet. Wkrótce tu wrócę.}{}{5}{$$-499}{0}{}
+{269}{Uch... dobra. Oto moneta. [Wręcz mu monety]}{}{-4}{$$500}{272}{}
+{270}{Ja nie mam moneta. Ja wrócę.}{}{-4}{$$-499}{0}{}
+{271}{F:}{}{1}{}{0}{}
+{272}{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia i omawia twoje dotychczasowe umiejętności, a następnie pokazuje ci kilka nowych technik.] Od teraz jesteś ekspertem w ataku z zaskoczenia. Jeśli kiedykolwiek chciałbyś zostać mistrzem, musisz odszukać doktora Edmunda Craiga. Ukrywa się gdzieś po tym, co się ostatnio wydarzyło w Tarancie. Nie wiem, gdzie...}{Dziękuję ci, @pcname@. [Przez kilka chwil ocenia i omawia twoje dotychczasowe umiejętności, a następnie pokazuje ci kilka nowych technik.] Od teraz jesteś ekspertką w ataku z zaskoczenia. Jeśli kiedykolwiek chciałabyś zostać mistrzynią, musisz odszukać doktora Edmunda Craiga. Ukrywa się gdzieś po tym, co się ostatnio wydarzyło w Tarancie. Nie wiem, gdzie...}{}{}{}{$$-500, tr4 2, ru2166}
+{273}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{274}{Dziękuję. Mam coś, czym może pan być zainteresowany.}{}{5}{}{38}{}
+{275}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{276}{Dzięki. Ja mieć coś, co ty może chcieć.}{}{-4}{}{38}{}
+{277}{E:}{}{1}{}{0}{}
+

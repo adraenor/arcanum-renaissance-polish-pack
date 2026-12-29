@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzyni. Czy mogę dowiedzieć się, w jakiej szkole osiągnęłaś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzynią, wielka czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzynią, czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, jeśli czujesz się urażona, czarodziejko. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uch... Czy mogę się dowiedzieć, jak się pani nazywa?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Dość nieuprzejma jak na "mistrzynię". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzyni Naph'Tho? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Czy mogłabyś, Naph'Tho, poświęcić mi chwilkę uwagi?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzyni".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Wybacz, Naph'Tho, że przeszkadzam. Czy mogę zadać ci pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Czy mogłabyś, Naph'Tho, poświęcić mi chwilkę uwagi?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobra?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobra?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzyni Naph'Tho, moje umiejętności w Szkole Ognia się poprawiły.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{19}{Mistrzyni Naph'Tho, moja magiczna aura stała się silniejsza.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Ognia.}{}{5}{gf2411 0, ma30, lf1 1, sc4 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, Naph'Tho.}{}{5}{LF7 1, gf2416 0}{115}{}
+{22}{Test ukończony! Mistrzostwo w Szkole Ognia zdobyte!}{}{5}{gf2416 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jam jest Naph'Tha, Mistrzyni Ognia.}{Jam jest Naph'Tha, Mistrzyni Ognia.}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt móc cię poznać, pani.}{}{5}{sc4 1, sc4 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt móc cię poznać, pani.}{}{5}{sc4 5, lf5 0}{78}{}
+{31}{Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{sc4 0, lf3 0}{65}{}
+{32}{Czy możesz szerzej objaśnić mi arkana ognia i jego właściwości magiczne?}{}{5}{sc4 0, lf2 0}{57}{}
+{33}{Co być ogień?}{}{-4}{sc4 0, lf2 0}{57}{}
+{34}{Ty co myśleć o technika?}{}{-4}{sc4 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc4 0}{0}{}
+{36}{Jaka myśl płonie najjaśniej w twoim umyśle, @pcname@?}{Jaka myśl płonie najjaśniej w twoim umyśle, @pcname@?}{}{}{}{}
+{37}{Mistrzyni, pragnę cię poinformować, że poprawiły się moje umiejętności w Szkole Ognia.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{38}{Mistrzyni Naph'Tho, wracam z silniejszą aurą magiczną.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Pragnę uzyskać mistrzostwo w Szkole Ognia.}{}{5}{gf2411 0, ma30, sc4 5}{101}{}
+{40}{Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{lf3 0}{65}{}
+{41}{Czy możesz mi szerzej objaśnić arkana ognia i jego właściwości magiczne?}{}{5}{lf2 0}{57}{}
+{42}{Co być ogień?}{}{-4}{lf2 0}{57}{}
+{43}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy moje słowa roznieciły kolejne pytania, panie?}{Czy moje słowa roznieciły kolejne pytania, pani?}{}{}{}{}
+{47}{Mistrzyni, pragnę cię poinformować, że poprawiły się moje umiejętności w Szkole Ognia.}{}{5}{lf4 1, sc4 5, lf5 0}{78}{}
+{48}{Mistrzyni Naph'Tho, wracam z silniejszą aurą magiczną.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Czy mogę osiągnąć mistrzostwo w Szkole Ognia, Mistrzyni Naph'Tho?}{}{5}{gf2411 0, ma30, sc4 5}{101}{}
+{50}{Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{lf3 0}{65}{}
+{51}{Czy możesz mi szerzej objaśnić arkana ognia i jego właściwości magiczne?}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co być ogień?}{}{-4}{lf2 0}{57}{}
+{54}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Ach... Ogień. Wszystkie stworzenia, tak małe jak i duże, biją pokłony przed mocą, którą jest Ogień. Ujarzmić ten żywioł tak, aby był na każde twoje skinienie... Zobaczyć pierwszą iskrę wyskakującą z twojej dłoni, obserwować, jak rośnie, czuć, jaka jest gorąca... moc... Ogień jest szybki, potężny... zabójczy. [Uśmiecha się złowieszczo.] Kocham go.}{Ach... Ogień. Wszystkie stworzenia, tak małe jak i duże, biją pokłony przed mocą, którą jest Ogień. Ujarzmić ten żywioł tak, aby był na każde twoje skinienie... Zobaczyć pierwszą iskrę wyskakującą z twojej dłoni, obserwować, jak rośnie, czuć, jaka jest gorąca... moc... Ogień jest szybki, potężny... zabójczy. [Uśmiecha się złowieszczo.] Kocham go.}{}{}{}{lf2 1}
+{58}{Ależ to na mnie zrobiło wrażenie! Ogień jest zaprawdę potężną magią, pani.}{}{5}{}{46}{re+2}
+{59}{Bardzo ciekawe objaśnienie, pani.}{}{5}{}{46}{}
+{60}{Eee... tak...}{}{5}{ma-29}{46}{re-2}
+{61}{Eee... Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{lf3 0}{65}{}
+{62}{Yyy... Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{[Marszczy czoło.] Ta plaga! Powinna zostać wypalona z powierzchni ziemi! Nie mogę uwierzyć, że pozwalamy rosnąć bez żadnej kontroli tej bestii, która pomniejsza nasze moce! To jakiś absurd!}{[Marszczy czoło.] Ta plaga! Powinna zostać wypalona z powierzchni ziemi! Nie mogę uwierzyć, że pozwalamy rosnąć bez żadnej kontroli tej bestii, która pomniejsza nasze moce! To jakiś absurd!}{}{}{}{lf3 1}
+{66}{Tak. Cieszę się, że "ktoś" tutaj dostrzega prawdę!}{}{5}{}{46}{re+3}
+{67}{Wątpię, czy tłumom spodoba się pomysł bycia "wypalonymi", dobra pani.}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłaś.}{}{5}{}{46}{}
+{69}{Czy możesz mi szerzej objaśnić arkana ognia i jego właściwości magiczne?}{}{5}{lf2 0}{57}{}
+{70}{Co być ogień?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Widzę, że jest pan adeptem magii ognia. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycona, że mogę pana poznać.}{Ach... Widzę, że jest pani adeptką magii ognia. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycona, że mogę panią poznać.}{}{}{}{lf4 1}
+{74}{Dziękuję. Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję ci, pani. Czy mogłabyś jeszcze trochę objaśnić mi sztukę Ognia?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, mistrzyni.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że nabrałeś już dużej wprawy. Władasz teraz wszystkimi pięcioma czarami ognia! Gratuluję ci z całego serca. Zapewne jesteś upojony mocą, którą władasz. Czy wymagało wiele wysiłku, aby opanować wszystkie pięć zaklęć?}{Widzę, że nabrałaś już dużej wprawy. Władasz teraz wszystkimi pięcioma czarami ognia! Gratuluję ci z całego serca. Zapewne jesteś upojona mocą, którą władasz. Czy wymagało wiele wysiłku, aby opanować wszystkie pięć zaklęć?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Trochę to trwało, ale było warte wysiłku.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Wymagało ogromnego wysiłku, pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Trochę to trwało, ale było warte wysiłku.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Wymagało ogromnego wysiłku, pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 1}{46}{}
+{86}{Trochę to trwało, ale było warte wysiłku.}{}{5}{gf2411 1}{46}{}
+{87}{Wymagało ogromnego wysiłku, pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Odniosłeś sukces na wszystkich poziomach magii ognia, a jednak ogólnie twoja magiczna aura jest słaba. Hmm... śmierdzisz techniką! To wstrętne wypaczenie! Musisz się natychmiast od niej odseparować! Popraw swą aurę, a wtedy może będę ci mogła zaproponować coś, co zwiększy twoją moc...}{Odniosłaś sukces na wszystkich poziomach magii ognia, a jednak ogólnie twoja magiczna aura jest słaba. Hmm... śmierdzisz techniką! To wstrętne wypaczenie! Musisz się natychmiast od niej odseparować! Popraw swą aurę, a wtedy może będę ci mogła zaproponować coś, co zwiększy twoją moc...}{}{}{}{lf8 1}
+{90}{Co sądzisz o rozprzestrzenianiu się techniki?}{}{5}{lf3 0}{65}{}
+{91}{Wolę kroczyć ścieżką równowagi między magią a techniką, pani.}{}{5}{}{46}{re-2}
+{92}{Być może to od magii muszę się odseparować...}{}{5}{}{}{re-3, fl 123}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, pani.}{}{5}{}{46}{re+3}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłbyś zainteresowany tym, by zostać Mistrzem Ognia?}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłabyś zainteresowana tym, by zostać Mistrzynią Ognia?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby stać się mistrzem, najpierw trzeba przejść trudny i niebezpieczny test. Ci, którzy odniosą sukces, są nagradzani wspaniałym darem... wysiłek niezbędny do rzucenia każdego czaru ze Szkoły Ognia jest mniejszy o połowę! Czy jesteś zainteresowany przystąpieniem do tego sprawdzianu?}{Aby stać się mistrzynią, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy odniosą sukces, są nagradzani wspaniałym darem... wysiłek niezbędny do rzucenia każdego czaru ze Szkoły Ognia jest mniejszy o połowę! Czy jesteś zainteresowana przystąpieniem do tego sprawdzianu?}{}{}{}{}
+{102}{Tak, proszę pani.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Ognia ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Ognia ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, tego chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Proszę. [Zdejmuje z szyi medalion.] Weź ten medalion. Kiedy będziesz gotów, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{Doskonały wybór. Proszę. [Zdejmuje z szyi medalion.] Weź ten medalion. Kiedy będziesz gotowa, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{}{}{}{in-2836, lf7 1, gf2411 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotów, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{}{}{}{}
+{116}{Dokończę przygotowania i przystąpię do próby. Do widzenia.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Naprawdę rzadko miewam przyjemność gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Dzięki temu do rzucenia czaru będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech wolno mi będzie jeszcze raz ci pogratulować.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Naprawdę rzadko miewam przyjemność gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Dzięki temu do rzucenia czaru będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech wolno mi będzie jeszcze raz ci pogratulować.}{}{}{}{lf9 1}
+{120}{Dziękuję ci, mistrzyni.}{}{5}{}{0}{}
+{121}{Dziękuję ci, Naph'Tho. Czy mogę się jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Nie obchodzą mnie pospolite śmieci! Chyba skończyłam z tobą rozmawiać. Żegnam!}{Doprawdy! Myślę, że już skończyłam z tobą rozmawiać. Żegnam!}{}{}{}{}
+

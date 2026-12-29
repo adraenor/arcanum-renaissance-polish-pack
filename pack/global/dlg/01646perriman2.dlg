@@ -1,0 +1,371 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Witaj, panie...  Czy mogę zapytać, jak się pan nazywa?}{}{5}{me 0, re 41}{39}{}
+{3}{Witaj, Perrimanie.  Pozwolisz, że zajmę ci chwilę czasu?}{}{5}{me 1, re 41}{45}{}
+{5}{Panie!  Widzimy się wszak po raz pierwszy!  Gdzie się podziały twoje maniery?}{}{5}{me 0, re -40}{13}{}
+{6}{Panie Smythe!  Czy czuje się pan w jakiś sposób urażony? Dlaczego?}{}{5}{me 1, re -40}{13}{}
+{8}{Cześć!  Ja zapytać kto ty?}{}{-4}{me 0}{39}{}
+{9}{Cześć, Perry!  Ja móc ci zadać kilka pytań?}{}{-4}{me 1}{45}{}
+{10}{E:}{}{1}{}{0}{}
+{13}{Przykro mi, proszę pana, ale po prostu źle się przy panu czuję.  Lepiej chyba będzie, jeśli nasze drogi się rozejdą...}{Przykro mi, proszę pani, ale po prostu źle się przy pani czuję.  Lepiej chyba będzie, jeśli nasze drogi się rozejdą...}{}{2}{}{}
+{14}{Słucham?  Może zechciałby pan raz jeszcze rozważyć swoje słowa...}{}{5}{ch 15}{32}{}
+{15}{Panie!  Żywię przekonanie, że moglibyśmy to jakoś załagodzić...}{}{5}{me 0}{27}{re +15}
+{16}{Perrimanie!  Wcześniej się przecież nieźle między nami układało...}{}{5}{me 1}{27}{re +15}
+{17}{Narażasz własne życie, magu...}{}{5}{}{20}{re -5}
+{18}{E:}{}{5}{}{0}{}
+{20}{Chwileczkę... Czyżbym się przesłyszał, panie?  Żaden mężczyzna chyba nie byłby na tyle nierozważny, by grozić tuliańskiemu magowi, nieprawdaż?}{Chwileczkę... Czyżbym się przesłyszał, pani?  Żadna kobieta chyba nie byłaby na tyle nierozważna, by grozić tuliańskiemu magowi, nieprawdaż?}{}{3}{}{}
+{21}{To chyba było nieco nierozważne.  Wybacz mi, proszę...}{}{5}{}{27}{re +15}
+{22}{Tuliański czy nietuliański - i tak ci wykopią grób tu, w Tarancie. }{}{5}{}{}{co, fl 25}
+{23}{E:}{}{5}{}{0}{}
+{25}{Obawiam się, że lekcja, jakiej ci udzielę, nie będzie dla ciebie zbytnio przyjemna, proszę pana...}{Obawiam się, że lekcja, jakiej ci udzielę, nie będzie dla ciebie zbytnio przyjemna, proszę pani...}{}{4}{}{}
+{27}{[Twarz młodego maga czerwienieje ze wstydu.]  Wszystko wskazuje na to, że po raz kolejny mój temperament nieco mnie poniósł. Proszę, porozmawiajmy, jak przystało na cywilizowanych mężczyzn...}{[Twarz młodego maga czerwienieje ze wstydu.]  Wszystko wskazuje na to, że po raz kolejny mój temperament nieco mnie poniósł. Proszę pani, porozmawiajmy, jak przystało na ludzi cywilizowanych...}{}{5}{}{}
+{28}{W zupełności się z panem zgadzam.  Czy mogę zapytać, jak się pan nazywa?}{}{5}{me 0}{39}{re +5}
+{29}{Tak, zróbmy to.  Znalazłbyś dla mnie chwilę czasu, Perrimanie...?}{}{5}{me 1}{45}{}
+{30}{E:}{}{5}{}{0}{}
+{32}{[Młody mag obrzuca cię po raz kolejny oceniającym spojrzeniem, którego wynik tym razem jest dla ciebie znacznie bardziej korzystny.]   Tak, chyba ma pan rację.  Trochę mnie poniosło i chyba źle pana oceniłem.  Proszę mi wybaczyć, zdarza mi się niestety mówić to, co mi ślina na język przyniesie...}{[Młody mag obrzuca cię po raz kolejny oceniającym spojrzeniem, którego wynik tym razem jest dla ciebie znacznie bardziej korzystny.]   Tak, chyba ma pani rację.  Trochę mnie poniosło i chyba źle panią oceniłem.  Proszę mi wybaczyć, zdarza mi się niestety mówić to, co mi ślina na język przyniesie...}{}{6}{}{}
+{33}{Nie żywię żadnej urazy.  Mogę zapytać, jak ci na imię?}{}{5}{me 0}{39}{}
+{34}{Nie żywię żadnej urazy.  Mogę ci zadać kilka pytań?}{}{5}{me 1}{45}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Ach, tak.  Witaj, znajomku!  Miło cię spotkać ponownie!  I to do tego tu, w Kaladonie!  Los często płata nam dziwne figle, nieprawdaż?}{Ach, tak.  Witaj, pani!  Miło cię spotkać ponownie!  I to do tego tu, w Kaladonie!  Los często płata nam dziwne figle, nieprawdaż?}{}{7}{}{}
+{37}{Znalazłbyś dla mnie chwilę czasu, Perrimanie?}{}{5}{}{45}{}
+{38}{E:}{}{5}{}{0}{}
+{39}{Ależ oczywiście!  Nazywam się Perriman Smythe... Świeżo upieczony absolwent Kolegium Iluzji i przedstawiciel Tulii, Miasta Magów.  Miło mi pana poznać.}{Ależ oczywiście!  Nazywam się Perriman Smythe... Świeżo upieczony absolwent Kolegium Iluzji i przedstawiciel Tulii, Miasta Magów.  Miło mi panią poznać.}{}{8}{}{}
+{40}{Mnie również miło, proszę pana. Ma pan może chwilę?}{}{5}{}{45}{}
+{41}{Cześć!  Ja być @PCNAME@!}{}{-4}{}{42}{}
+{42}{Eee, no tak... Witaj.  Nie grzeszysz bystrością, prawda?   Ale spokojnie, nie jestem osobą, która by dyskredytowała innych jedynie z racji tego, iż bogowie poskąpili mu szarych komórek!  Miło cię poznać, mój niezbyt bystry przyjacielu!  W czym mogę ci pomóc?}{Eee, no tak... Witaj.  Nie jest pani najbystrzejszą osobą, prawda?   Ale spokojnie, nie jestem osobą, która by dyskredytowała innych jedynie z racji tego, iż bogowie poskąpili jej szarych komórek!  Miło cię poznać, moja niezbyt bystra przyjaciółko!  W czym mogę ci pomóc?}{}{9}{}{}
+{43}{Ja ci zadać kilka pytań, Perry?}{}{-4}{}{45}{}
+{44}{E:}{}{-4}{}{0}{}
+{45}{Ależ oczywiście...}{Ależ oczywiście...}{}{10}{}{}
+{46}{Co cię sprowadza do Tarantu, Perrimanie?}{}{5}{lf1 0}{60}{lf1 1}
+{47}{Opowiedz mi o Tulii... Co to za miejsce? }{}{5}{lf1 1}{67}{lf2 1}
+{48}{Czemu opuściłeś Tulię?}{}{5}{lf1 1}{89}{lf3 1}
+{49}{Może moglibyśmy wspólnie podróżować?}{}{5}{lf4 0, lf2 1, lf3 1}{112}{}
+{50}{Może moglibyśmy wspólnie podróżować?}{}{5}{lf4 1, lf2 1, lf3 1}{153}{}
+{51}{Mógłbyś nauczyć mnie leczenia na poziomie eksperckim, Perrimanie?}{}{5}{tr 10 -1}{58}{et 10 160}
+{52}{Czemu ty być w Tarant, Perry?}{}{-4}{lf1 0}{60}{lf1 1}
+{53}{Eeee... Ty mi powiedzieć o Talia!}{}{-4}{lf1 1}{67}{lf2 1}
+{54}{Czemu ty pójść sobie z Talia, Perry?}{}{-4}{lf1 1}{89}{lf3 1}
+{55}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{lf4 0, lf2 1, lf3 1}{112}{}
+{56}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{lf4 1, lf2 1, lf3 1}{153}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{59}{K:}{}{1}{}{45}{}
+{60}{Och, prawdę mówiąc nic ważnego, wierz mi.  Tak sobie podróżuję, to tu, to tam.  Powiem szczerze, że jeszcze kilka tygodni temu nie widziałem właściwie niczego poza murami Tulii.  [Młody mag uśmiecha się, nieco zmieszany.]  Uznasz pewnie, że wiodłem z lekka pustelnicze życie.}{Och, prawdę mówiąc nic ważnego, wierz mi.  Tak sobie podróżuję, to tu, to tam.  Powiem szczerze, że jeszcze kilka tygodni temu nie widziałem właściwie niczego poza murami Tulii.  [Młody mag uśmiecha się, nieco zmieszany.]  Uznasz pewnie, że wiodłem z lekka pustelnicze życie.}{}{11}{}{}
+{61}{To ciekawe.  Opowiedz mi o Tulii... Co to za miejsce? }{}{5}{}{67}{lf2 1}
+{62}{Czemu opuściłeś Tulię?}{}{5}{}{89}{lf3 1}
+{63}{Eee... Ty mi powiedzieć o Talia!}{}{-4}{}{67}{lf2 1}
+{64}{Czemu ty pójść z Talia, Perry?}{}{-4}{}{89}{lf3 1}
+{65}{E:}{}{1}{}{0}{}
+{67}{O Tulii?  Och, to doprawdy zapierające dech w piersiach miejsce!  Położone praktycznie w samym sercu Mglistej Oazy, która skrywała je przez wieki przed wzrokiem reszty świata.   Czarna, pozbawiona okien wieża Simeona Tora, otoczona przez kamienne budowle mistrzów magii, gdzie praktykują oni swe najstarsze i najpotężniejsze sztuki...}{O Tulii?  Och, to doprawdy zapierające dech w piersiach miejsce!  Położone praktycznie w samym sercu Mglistej Oazy, która skrywała je przez wieki przed wzrokiem reszty świata.   Czarna, pozbawiona okien wieża Simeona Tora, otoczona przez kamienne budowle mistrzów magii, gdzie praktykują oni swe najstarsze i najpotężniejsze sztuki...}{}{12}{}{}
+{68}{Coś jeszcze...?}{}{5}{}{71}{}
+{69}{Jeszcze coś?}{}{-4}{}{71}{}
+{71}{W centralnej części Głównego Dziedzińca wznosi się Fontanna Pelojiana... Przy niej to, jak powiadają, pojawia się duch sławnego Mistrza Przyzywania, by śledzić poczynania młodych adeptów.  Zaś wczesnym wieczorem, gdy słońce kryje się już powoli za Pustkowiami Vendigroth, można się dać ponieść cudownie harmonicznym dźwiękom eterycznych śpiewaków, gdy przędą melodie z brzmień pochodzących z tego i innych światów...}{W centralnej części Głównego Dziedzińca wznosi się Fontanna Pelojiana... Przy niej to, jak powiadają, pojawia się duch sławnego Mistrza Przyzywania, by śledzić poczynania młodych adeptów.  Zaś wczesnym wieczorem, gdy słońce kryje się już powoli za Pustkowiami Vendigroth, można się dać ponieść cudownie harmonicznym dźwiękom eterycznych śpiewaków, gdy przędą melodie z brzmień pochodzących z tego i innych światów...}{}{13}{}{}
+{72}{Gdzie dokładnie znajduje się Tulia, Perrimanie?}{}{5}{}{82}{}
+{73}{Dziękuję, Perrimanie.  Dlaczego stamtąd odszedłeś?}{}{5}{}{89}{lf3 1}
+{74}{Wspomniałeś coś o wieży Simeona Tora?  Kto to?}{}{5}{}{105}{}
+{75}{Mam jeszcze kilka pytań ogólnej natury...}{}{5}{}{45}{}
+{76}{Gdzie być Talia, Perry?}{}{-4}{}{82}{}
+{77}{Dzięki, Perry!  Czemu ty pójść z Talia?}{}{-4}{}{89}{lf3 1}
+{78}{Uch... Kto być Simoan Tor?}{}{-4}{}{105}{}
+{79}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Tulia?  Wybacz, przyjacielu, złożyłem jednak przysięgę, że nigdy nie zdradzę tej tajemnicy.}{Tulia?  Wybacz, moja droga, złożyłem jednak przysięgę, że nigdy nie zdradzę tej tajemnicy.}{}{14}{}{}
+{83}{Rozumiem.  Dlaczego stamtąd odszedłeś?}{}{5}{}{89}{lf3 1}
+{84}{Mam jeszcze kilka ogólnych pytań...}{}{5}{}{45}{}
+{85}{Rozumieć.  Czemu ty pójść sobie z Talia?}{}{-4}{}{89}{lf3 1}
+{86}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{87}{E:}{}{1}{}{0}{}
+{89}{Och... Zostałem wysłany do Tarantu, z... jakby to powiedzieć... "misją". Tak, tak bym to nazwał.  Mistrz Simeon uznał, że jestem osobą, która się najlepiej do tego nadaje, dlatego też wyruszyłem do Tarantu.  Ostatnie zaś dwa tygodnie spędziłem z panem Willoughsbym, wracając do zdrowia po owej misji.  Muszę przyznać, że to była prawdziwa przygoda.}{Och... Zostałem wysłany do Tarantu, z... jakby to powiedzieć... "misją". Tak, tak bym to nazwał.  Mistrz Simeon uznał, że jestem osobą, która się najlepiej do tego nadaje, dlatego też wyruszyłem do Tarantu.  Ostatnie zaś dwa tygodnie spędziłem z panem Willoughsbym, wracając do zdrowia po owej misji.  Muszę przyznać, że to była prawdziwa przygoda.}{}{15}{}{}
+{90}{Co się stało?}{}{5}{}{98}{}
+{91}{Zapewne.  Kim jest ten "Mistrz Simeon"?}{}{5}{}{105}{}
+{92}{Mam jeszcze kilka ogólnych pytań...}{}{5}{}{45}{}
+{93}{Co się stać?}{}{-4}{}{98}{}
+{94}{Uch... Kto być Miszcz Simoan?}{}{-4}{}{105}{}
+{95}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{96}{E:}{}{1}{}{0}{}
+{98}{Cóż, oto gazeta, która dokładnie opisuje, co z tej sprawy wynikło.  [Wręcza ci ją.]  W sumie to nie za bardzo chciałem rozwlekać szczegóły zdarzenia.  Ale cóż!  Przybył do mnie pewien dżentelmen, który bardzo chciał napisać krótką książkę o owych wydarzeniach.  Zwał się sir Chadwick Moore, czy jakoś tak.  Trochę to było dla mnie kłopotliwe, jednak on bardzo nalegał...}{Cóż, oto gazeta, która dokładnie opisuje, co z tej sprawy wynikło.  [Wręcza ci ją.]  W sumie to nie za bardzo chciałem rozwlekać szczegóły zdarzenia.  Ale cóż!  Przybył do mnie pewien dżentelmen, który bardzo chciał napisać krótką książkę o owych wydarzeniach.  Zwał się sir Chadwick Moore, czy jakoś tak.  Trochę to było dla mnie kłopotliwe, jednak on bardzo nalegał...}{}{16}{}{in -5227}
+{99}{Poszukam tego.  Wspomniałeś coś o "Mistrzu Simeonie".  Kto to?}{}{5}{}{105}{}
+{100}{Mam jeszcze kilka ogólnych pytań...}{}{5}{}{45}{}
+{101}{Uch... Kto być Miszcz Simoan?}{}{-4}{}{105}{}
+{102}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{103}{E:}{}{1}{}{0}{}
+{105}{Mistrz Simeon Tor?  To najznamienitszy mag w całym Arcanum!  Jako że jest przewodniczącym Tuliańskiego Zgromadzenia, spoczywa na nim ogromna odpowiedzialność. Musi mieć pilne baczenie na wszystko, co dzieje się wewnątrz murów Tulii, i na sporo z tego, co ma miejsce poza nimi.  To człowiek surowy, ale i sprawiedliwy. No i niezwykle potężny.  Jest mistrzem w Kolegium Przyzywania, obeznanym jednak i w innych dziedzinach...}{Mistrz Simeon Tor?  To najznamienitszy mag w całym Arcanum!  Jako że jest przewodniczącym Tuliańskiego Zgromadzenia, spoczywa na nim ogromna odpowiedzialność. Musi mieć pilne baczenie na wszystko, co dzieje się wewnątrz murów Tulii, i na sporo z tego, co ma miejsce poza nimi.  To człowiek surowy, ale i sprawiedliwy. No i niezwykle potężny.  Jest mistrzem w Kolegium Przyzywania, obeznanym jednak i w innych dziedzinach...}{}{17}{}{}
+{106}{To ciekawe.  Opowiedz mi o Tulii... Co to za miejsce? }{}{5}{}{67}{lf2 1}
+{107}{Mam jeszcze kilka ogólnych pytań...}{}{5}{}{45}{}
+{108}{Uch... Jaka być Talia, Perry?}{}{-4}{}{67}{lf2 1}
+{109}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{110}{E:}{}{1}{}{0}{}
+{112}{Hmm.  Godna uwagi propozycja.  Wyglądasz mi na osobę, która przebyła już spory kawał świata, mój przyjacielu... Powiedz mi jednak - co TY robisz w świecie?  Co cię sprowadza aż do Tarantu?}{Hmm.  Godna uwagi propozycja.  Wyglądasz mi na osobę, która przebyła już spory kawał świata, przyjaciółko... Powiedz mi jednak - co TY robisz w świecie?  Co cię sprowadza aż do Tarantu?}{}{18}{}{}
+{113}{To bardzo długa historia, Perrimanie... [Opowiedz mu o wszystkim.]}{}{5}{}{119}{}
+{114}{Po prostu podróżuję. Tak jak i ty, stary druhu...}{}{5}{}{143}{}
+{115}{To być DŁUGA historia, Perry... [Opowiedz mu o wszystkim.]}{}{-4}{}{119}{}
+{116}{Uch... Ja tak sobie chodzić i takie tam.}{}{-4}{}{143}{}
+{117}{E:}{}{1}{}{0}{}
+{119}{Rozumiem.  [Milczy przez chwilę, zastanawiając się nad tym, co właśnie od ciebie usłyszał.]  Mówisz więc, że źródłem tych wszystkich wydarzeń, jakie miały miejsce, był nieszczęśliwy wypadek, którego doświadczyłeś na pokładzie sterowca IFS Zefir...?}{Rozumiem.  [Milczy przez chwilę, zastanawiając się nad tym, co właśnie od ciebie usłyszał.]  Mówisz więc, że źródłem tych wszystkich wydarzeń, jakie miały miejsce, był nieszczęśliwy wypadek, którego doświadczyłaś na pokładzie sterowca IFS Zefir...?}{}{19}{}{}
+{120}{Tak.}{}{5}{}{126}{}
+{121}{Nie... To była tylko taka metafora...}{}{5}{}{143}{lf4 1}
+{122}{Taa!}{}{-4}{}{126}{}
+{123}{Nie... Ja żartować...!}{}{-4}{}{143}{lf4 1}
+{124}{E:}{}{1}{}{0}{}
+{126}{Cóż. Muszę przyznać, że nigdy jeszcze nie słyszałem tak interesującej opowieści!  A sądziłem, że sam przeżyłem nie lada koszmar...}{Cóż. Muszę przyznać, że nigdy jeszcze nie słyszałem tak interesującej opowieści!  A sądziłem, że sam przeżyłem nie lada koszmar...}{}{20}{}{}
+{127}{Przyłączysz się więc do mnie?}{}{5}{pa -6577}{133}{jo 0 139}
+{128}{Nie zechciałbyś się do mnie przyłączyć, Perrimanie?}{}{5}{pa 6577}{318}{}
+{129}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{pa -6577}{133}{jo 0 139}
+{130}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{pa 6577}{318}{}
+{131}{K:}{}{1}{}{45}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{Coś jeszcze?}{Coś jeszcze?}{}{21}{}{}
+{134}{Mam jeszcze kilka ogólnych pytań...}{}{5}{}{45}{}
+{135}{Ja mieć inne pytania!}{}{-4}{}{45}{}
+{136}{E:}{}{1}{}{0}{}
+{139}{Tak, oczywiście!  Będzie dla mnie zaszczytem z tobą wyruszyć, by się przekonać, dokąd zaprowadzą nas ścieżki losu.  Poza tym uważam, iż Mistrz Simeon życzyłby sobie, by pośród tych, którym powierzono misję ocalenia świata, znajdował się przedstawiciel Tulii... [Obdarza cię szerokim uśmiechem.]}{Tak, oczywiście!  Będzie dla mnie zaszczytem z tobą wyruszyć, by się przekonać, dokąd zaprowadzą nas ścieżki losu.  Poza tym uważam, iż Mistrz Simeon życzyłby sobie, by pośród tych, którym powierzono misję ocalenia świata, znajdował się przedstawiciel Tulii... [Obdarza cię szerokim uśmiechem.]}{}{22}{}{}
+{140}{Chodźmy więc...}{}{5}{}{0}{}
+{141}{My iść!}{}{-4}{}{0}{}
+{143}{Aach, rozumiem.  [Spogląda na ciebie jakoś tak niepewnie.]  Cóż, tak czy inaczej...}{Aach, rozumiem.  [Spogląda na ciebie jakoś tak niepewnie.]  Cóż, tak czy inaczej...}{}{23}{}{}
+{144}{Przyłączysz się do mnie?}{}{5}{pa 6577}{150}{}
+{146}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{pa -6577}{150}{}
+{148}{K:}{}{1}{}{45}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Nie, nie sądzę.  Co prawda zbytnim ekspertem w tych sprawach nie jestem, sądzę jednak, że ci, którzy wspólnie podróżują, winni przede wszystkim wzajemnie sobie ufać.  Każdy z nas powinien chyba wyruszyć własną ścieżką...}{Nie, nie sądzę.  Co prawda zbytnim ekspertem w tych sprawach nie jestem, sądzę jednak, że ci, którzy wspólnie podróżują, winni przede wszystkim wzajemnie sobie ufać.  Każde z nas powinno chyba wyruszyć własną ścieżką...}{}{24}{}{}
+{151}{E:}{}{1}{}{0}{}
+{153}{No cóż... Czy ja wiem...   Masz absolutną pewność, że zachowałeś się wobec mnie w pełni szczerze, gdy mi o sobie opowiadałeś?  Co cię sprowadza do Tarantu?}{No cóż... Czy ja wiem...   Masz absolutną pewność, że zachowałaś się wobec mnie w pełni szczerze, gdy mi o sobie opowiadałaś?  Co cię sprowadza do Tarantu?}{}{25}{}{}
+{154}{To bardzo długa historia, Perrimanie... [Opowiedz mu o wszystkim.]}{}{5}{}{126}{}
+{155}{Jak już wiesz, po prostu podróżuję - tak jak i ty, stary druhu...}{}{5}{}{143}{}
+{156}{Dobra... To być DŁUGA opowieść, Perryman!  [Opowiedz mu o wszystkim.]}{}{-4}{}{126}{}
+{157}{Uch... Ja już mówić ja tylko podróżować!}{}{-4}{}{143}{}
+{158}{E:}{}{1}{}{0}{}
+{160}{O, tak!  To będzie dla mnie zaszczyt.  Nie chciałbym być w żaden sposób niegrzeczny, jednak - zgodnie z tym, co nakazuje nasza tradycja - powinienem pobrać za taką usługę opłatę w wysokości 500 sztuk złota... Masz tyle?}{O, tak!  To będzie dla mnie zaszczyt.  Nie chciałbym być w żaden sposób niegrzeczny, jednak - zgodnie z tym, co nakazuje nasza tradycja - powinienem pobrać za taką usługę opłatę w wysokości 500 sztuk złota... Masz tyle?}{}{26}{}{}
+{161}{Tak.  Oto zapłata za szkolenie.}{}{5}{$$500}{166}{}
+{162}{Tak, ale może wrócimy do tego kiedy indziej.  Mam jeszcze kilka ogólnych pytań...}{}{5}{$$500}{45}{}
+{163}{Nie... Wrócimy do tego nieco później.  Mam jeszcze kilka innych pytań...}{}{5}{$$-499}{45}{}
+{164}{E:}{}{5}{}{0}{}
+{166}{No to świetnie!  Pozwól, że ci co nieco zaprezentuję... [Czyni to.] No i udało się!  Jesteś teraz Ekspertem Leczenia!  Dobrze się spisałeś!  Gdybyś chciał kiedyś zostać Mistrzem w tej dziedzinie, powinieneś rozejrzeć się za Fawn, która mieszka w Qintarze.}{No to świetnie!  Pozwól, że ci co nieco zaprezentuję... [Czyni to.] No i udało się!  Jesteś teraz Ekspertką Leczenia!  Dobrze się spisałaś!  Gdybyś chciała kiedyś zostać Mistrzynią w tej dziedzinie, powinnaś rozejrzeć się za Fawn, która mieszka w Qintarze.}{}{27}{}{$$-500, tr 10 2, ru2170}
+{167}{Dziękuję.  Chcę jeszcze o coś zapytać...}{}{5}{}{45}{}
+{168}{E:}{}{5}{}{0}{}
+{170}{Ech... Wybacz, ale ja znam tego dżentelmena. Pan Tarellond-Ashe studiował w Tulii, gdy jeszcze w niej przebywałem.  Porzucił studia, zanim je ukończył... Sądzę, że to ukazuje dość dobitnie charakter kogoś takiego, jak on.  Nie ufam mu ani trochę. A tobie radzę to samo.}{Ech... Wybacz, ale ja znam tego dżentelmena. Pan Tarellond-Ashe studiował w Tulii, gdy jeszcze w niej przebywałem.  Porzucił studia, zanim je ukończył... Sądzę, że to ukazuje dość dobitnie charakter kogoś takiego, jak on.  Nie ufam mu ani trochę. A tobie radzę to samo.}{}{28}{}{}
+{171}{Rozważę to.  Geoffrey, zechciałbyś teraz wyjaśnić, co tu robisz?}{}{5}{}{-22}{}
+{172}{Uch... Dobra.  Jeffy!  Co ty tu robić?}{}{-4}{}{-22}{}
+{174}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{29}{}{}
+{175}{B:}{}{1}{wa 0}{}{}
+{176}{K:}{}{1}{wa 0}{195}{}
+{177}{Chcę, żebyś coś dla mnie zrobił, Perrimanie...}{}{5}{wa 0}{289}{}
+{178}{Ja chcieć ty coś zrobić, Perry!}{}{-4}{wa 0}{289}{}
+{179}{Mógłbyś nauczyć mnie leczenia na poziomie eksperckim, Perrimanie?}{}{5}{tr 10 -1, wa 0}{332}{et 10  610}
+{180}{Nie musisz już czekać, Perrimanie...}{}{5}{wa 1, pa -6577}{332}{uw 0 303}
+{181}{Ty już nie czekać, Perry!}{}{-4}{wa 1, pa -6577}{332}{uw 0 303}
+{182}{Nie musisz już czekać, Perrimanie...}{}{5}{wa 1, pa 6577}{318}{}
+{183}{Ty już nie czekać, Perry!}{}{-4}{wa 1, pa 6577}{318}{}
+{184}{E:}{}{1}{}{0}{}
+{195}{A jakie to pytania?}{A jakie to pytania?}{}{30}{}{}
+{196}{Chcę się dowiedzieć czegoś więcej o tobie, Perrimanie...}{}{5}{}{}{ce}
+{197}{Co mógłbyś mi powiedzieć o firmie "P. Schuyler i Synowie"?}{}{5}{ss 1, ss -1}{534}{}
+{198}{Wiesz może coś o Gilbercie Batesie?}{}{5}{ss 2, ss -2}{538}{}
+{199}{Wiesz może coś o Gilbercie Batesie?}{}{5}{ss 3, ss -3}{538}{}
+{200}{Wiesz, gdzie można znaleźć Wyspę Rozpaczy?}{}{5}{ss 5, ss -5}{542}{}
+{201}{Co mógłbyś mi powiedzieć o Wyspie Rozpaczy, Perrimanie?}{}{5}{ss 6, ss -6}{546}{}
+{202}{Masz może jakieś informacje o Klanie Koła?}{}{5}{ss 7, ss -7}{550}{}
+{204}{Co mógłbyś mi powiedzieć o Qintarze, Perrimanie?}{}{5}{ss 9, ss -9}{558}{}
+{205}{Wiesz może coś o Kaladonie, Perrimanie?}{}{5}{ss 12, ss -12}{562}{}
+{206}{Co mógłbyś mi powiedzieć o Mrocznych Elfach, Perrimanie?}{}{5}{ss 14, ss -14}{566}{}
+{207}{Co wiesz o tym Arronaksie?}{}{5}{ss 15, ss -15}{570}{}
+{208}{Może coś o Nasrudinie?  Wiesz coś o nim, co mogłoby się nam przydać?}{}{5}{ss 16, ss -16}{574}{}
+{209}{Wiesz coś o Wyspie Thanatos, Perrimanie?}{}{5}{ss 17, ss -17}{578}{}
+{210}{Co mógłbyś mi powiedzieć o ruinach Vendigroth, Perrimanie?}{}{5}{ss 18, ss -18}{582}{}
+{211}{Co wiesz o Pierścieniu Brodgara, Perrimanie?}{}{5}{ss 19, ss -19}{590}{}
+{213}{Perrimanie, wiesz może COKOLWIEK o tej Otchłani?}{}{5}{ss 20, ss -21}{594}{}
+{214}{Perrimanie, co wiesz o Kerghanie?}{}{5}{ss 22, ss -22}{598}{}
+{215}{Perrimanie!  Co powinniśmy teraz zrobić?}{}{5}{ss 24, ss -24}{602}{}
+{216}{Co wiesz o tym miejscu?}{}{5}{ia 1}{352}{}
+{217}{Co wiesz o tym miejscu?}{}{5}{ia 21}{356}{}
+{218}{Co wiesz o tym miejscu?}{}{5}{ia 3}{360}{}
+{219}{Co wiesz o tym miejscu?}{}{5}{ia 5}{364}{}
+{220}{Co wiesz o tym miejscu?}{}{5}{ia 8}{368}{}
+{221}{Co wiesz o tym miejscu?}{}{5}{ia 10}{372}{}
+{222}{Co wiesz o tym miejscu?}{}{5}{ia 11}{376}{}
+{223}{Co wiesz o tym miejscu?}{}{5}{ia 16}{380}{}
+{224}{Chcieć wiedzieć więcej o tobie, Perry!}{}{-4}{}{}{ce}
+{225}{Eee... Co ty wiedzieć o Pe Szuler, Perry...?}{}{-4}{ss 1, ss -1}{534}{}
+{226}{Eee... Co ty wiedzieć o Gilbert Bejts?}{}{-4}{ss 2, ss -2}{538}{}
+{227}{Eee... Co ty wiedzieć o Gilbert Bejts?}{}{-4}{ss 3, ss -3}{538}{}
+{228}{Perry!  Gdzie być Wyspa Ro-spaczy?}{}{-4}{ss 5, ss -5}{542}{}
+{229}{Co ty wiedzieć o Wyspa Ro-spaczy?}{}{-4}{ss 6, ss -6}{546}{}
+{230}{Ty coś wiedzieć o Klan Koło?}{}{-4}{ss 7, ss -7}{550}{}
+{231}{Jak my się dostać do Kin Tala?}{}{-4}{ss 8, ss -8}{554}{}
+{232}{Co ty wiedzieć o Kin Tara, Perry?}{}{-4}{ss 9, ss -9}{558}{}
+{233}{Ty coś wiedzieć o Ka-la-don?}{}{-4}{ss 10, ss -10}{562}{}
+{234}{Ty mi powiedzieć o mroczne elfy, Perry!}{}{-4}{ss 13, ss -13}{566}{}
+{235}{Co ty wiedzieć o Annoreks, Perry?}{}{-4}{ss 15, ss -15}{570}{}
+{236}{Perry!  Co ty wiedzieć o Nasrodin?}{}{-4}{ss 16, ss -16}{574}{}
+{237}{Yyy... Ja chcieć wiedzieć o Ta-na-tus!}{}{-4}{ss 17, ss -17}{578}{}
+{238}{Uch... Co ty wiedzieć o Runy Wendigrot?}{}{-4}{ss 18, ss -18}{582}{}
+{239}{Ty coś wiedzieć o Pierścionek Brudgara, Perry?}{}{-4}{ss 19, ss -19}{590}{}
+{240}{Perry, co ty wiedzieć o Oty-chłań?}{}{-4}{ss 20, ss -21}{594}{}
+{241}{Ty coś wiedzieć o Kergan?}{}{-4}{ss 22, ss -22}{598}{}
+{242}{Perry!  Co my teraz robić?}{}{-4}{ss 24, ss -24}{602}{}
+{243}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 1}{352}{}
+{244}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 21}{356}{}
+{245}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 3}{360}{}
+{247}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 5}{364}{}
+{248}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 8}{368}{}
+{250}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 10}{372}{}
+{251}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 11}{376}{}
+{252}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 16}{380}{}
+{253}{Wygląda na to, że jesteś na mnie zły, Perrimanie.  Mogę temu jakoś zaradzić?}{}{5}{re -20}{268}{}
+{254}{Uch... Ty się złościć?}{}{-4}{re -20}{268}{}
+{255}{E:}{}{1}{}{0}{}
+{268}{Wiesz, muszę przyznać, że jestem średnio zadowolony z tego, jak przebiega nasza wyprawa.  Ale... Eee... Gdybyś tak zdobył skądś nieco herbaty Earl Grey... Cóż... Mój nastrój mógłby się znacznie poprawić...}{Wiesz, muszę przyznać, że jestem średnio zadowolony z tego, jak przebiega nasza wyprawa.  Ale... Eee... Gdybyś tak zdobyła skądś nieco herbaty Earl Grey... Cóż... Mój nastrój mógłby się znacznie poprawić...}{}{69}{}{}
+{269}{No wiesz, Perrimanie...? Czy to na pewno konieczne? }{}{5}{ch 20}{276}{re +20}
+{270}{Masz dobry gust, przyjacielu.  Bo tak się akurat składa, że mam tu trochę przy sobie!}{}{5}{in 3616, ch -19}{-30}{re +20}
+{271}{Zdobędę dla ciebie co nieco, Perrimanie...}{}{5}{ni 3616, ch -19}{285}{}
+{272}{Ech, jakbyśmy nie mieli co robić, tylko marzyć o jakichś głupstwach!  Może byśmy w końcu ruszyli?}{}{5}{}{}{re -5, fl 287}
+{273}{Ja mieć tu trochę, Perry!}{}{-4}{in 3616, ch -19}{-30}{re +20}
+{274}{Uch... Ja znaleźć trochę dla ciebie, Perry!}{}{-4}{ni 3616, ch -19}{285}{}
+{275}{Ty nie dostać wcale.  My już iść...}{}{-4}{}{}{re -5, fl 287}
+{276}{[Początkowo Perriman marszczy groźnie brwi, po czym obdarza cię rozbrajającym uśmiechem, nie będąc w stanie oprzeć się przemożnemu wpływowi twej niezwykłej charyzmy.]  Tak... Trochę głupio się zachowałem, czyż nie?  Zapomnijmy o wszystkim, co padło z mych ust...}{[Początkowo Perriman marszczy groźnie brwi, po czym obdarza cię rozbrajającym uśmiechem, nie będąc w stanie oprzeć się przemożnemu wpływowi twej niezwykłej charyzmy.]  Tak... Trochę głupio się zachowałem, czyż nie?  Zapomnijmy o wszystkim, co padło z mych ust...}{}{70}{}{}
+{277}{E:}{}{1}{}{0}{}
+{278}{[Bierze ją od ciebie z wielką przyjemnością, parzy filiżankę herbaty i ją wypija.]  Aaaaach!  Niby taka drobnostka, a ile daje radości, nie?  Tak prawdę mówiąc, to aż tak zły na ciebie nie byłem.  Ruszamy dalej?}{[Bierze ją od ciebie z wielką przyjemnością, parzy filiżankę herbaty i ją wypija.]  Aaaaach!  Niby taka drobnostka, a ile daje radości, nie?  Tak prawdę mówiąc, to aż tak zły na ciebie nie byłem.  Ruszamy dalej?}{}{71}{}{}
+{279}{Przyłączysz się więc do mnie ponownie, Perrimanie?}{}{5}{pa 6577, pa -6591}{332}{jo 0 335}
+{280}{Przyłączysz się więc do mnie ponownie, Perrimanie?}{}{5}{pa -6577, pa -6591}{318}{}
+{281}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{pa 6577, pa -6591}{332}{jo 0 335}
+{282}{Ty chcieć iść gdzie ja, Perry?}{}{-4}{pa -6577, pa -6591}{318}{}
+{283}{E:}{}{1}{}{0}{}
+{285}{Dobrze już, dobrze.  Każdy z nas ma swoje potrzeby, przecież wiesz o tym...}{Dobrze już, dobrze.  Każdy z nas ma swoje potrzeby, przecież wiesz o tym...}{}{72}{}{}
+{286}{E:}{}{1}{}{0}{}
+{287}{[Posępnie.]  Och.  Tak więc stawiasz sprawę, co?  Przykro mi, ale zaczynam żałować, że zgodziłem się na podróż wraz z tobą...}{[Posępnie.]  Och.  Tak więc stawiasz sprawę, co?  Przykro mi, ale zaczynam żałować, że zgodziłem się na podróż wraz z tobą...}{}{73}{}{}
+{288}{}{}{}{}{}{}
+{289}{Co miałeś na myśli?}{Co miałaś na myśli?}{}{31}{}{}
+{290}{Cofnij się, Perrimanie...}{}{5}{}{0}{so}
+{291}{Ty się cofać, Perry!}{}{-4}{}{0}{so}
+{292}{Przybliż się nieco, Perrimanie...}{}{5}{}{0}{sc}
+{293}{Ty przyjść bliżej, Perry!}{}{-4}{}{0}{sc}
+{294}{Poczekaj tu chwilę...}{}{5}{wa 0}{306}{wa}
+{295}{Ty tu czekać, Perry!}{}{-4}{wa 0}{306}{wa}
+{296}{Nie musisz już czekać, Perrimanie...}{}{5}{wa 1, pa -6577}{332}{uw 0 303}
+{297}{Ty już nie czekać, Perry...!}{}{-4}{wa 1, pa -6577}{332}{uw 0 303}
+{298}{Nie musisz już czekać, Perrimanie...}{}{5}{wa 1, pa 6577}{318}{}
+{299}{Ty już nie czekać, Perry...!}{}{-4}{wa 1, pa 6577}{318}{}
+{300}{Lepiej chyba będzie, jeśli opuścisz naszą grupę.}{}{5}{}{309}{lv}
+{301}{Ja chcieć ty stąd iść!}{}{-4}{}{309}{lv}
+{302}{[Wstecz]}{}{5}{}{174}{}
+{303}{Tak, oczywiście.  Jestem gotów wyruszyć, kiedy tylko zechcesz...}{Tak, oczywiście.  Jestem gotów wyruszyć, kiedy tylko zechcesz...}{}{32}{}{}
+{304}{E:}{}{1}{}{0}{}
+{306}{Tak, oczywiście.  Poczekam tu na ciebie.  Nie pozwól mi jednak stać tak bezczynnie zbyt długo.  Kto wie, co może się wtedy wydarzyć...}{Tak, oczywiście.  Poczekam tu na ciebie.  Nie pozwól mi jednak stać tak bezczynnie zbyt długo.  Kto wie, co może się wtedy wydarzyć...}{}{33}{}{}
+{307}{E:}{}{1}{}{0}{}
+{309}{No, no!  Kto by się tego spodziewał?  Bardzo mi przykro, że zostawiasz mnie samego, przyjacielu!  Naprawdę dobrze mi się z tobą podróżowało.  Ale kto wie...? Być może nasze ścieżki jeszcze się kiedyś zejdą.  Do zobaczenia...}{No, no!  Kto by się tego spodziewał?  Bardzo mi przykro, że zostawiasz mnie samego, moja droga!  Naprawdę dobrze mi się z tobą podróżowało.  Ale kto wie...? Być może nasze ścieżki jeszcze się kiedyś zejdą.  Do zobaczenia...}{}{34}{}{lf31 1}
+{310}{E:}{}{1}{}{0}{}
+{312}{Hej!  Miło cię spotkać ponownie, przyjacielu!  Cóż cię tu na powrót sprowadza?}{Hej!  Miło cię spotkać ponownie, moja droga!  Cóż cię tu na powrót sprowadza?}{}{35}{}{}
+{313}{Przyłączysz się do mnie?}{}{1}{pa -6577}{332}{jo 0 335}
+{314}{Przyłączysz się do mnie?}{}{1}{pa 6577}{318}{}
+{315}{Wygląda na to, że jesteś na mnie zły, Perrimanie.  Mogę temu jakoś zaradzić?}{}{5}{re -20}{268}{}
+{316}{Uch... Ty się złościć?  Ja móc coś zrobić dla ty, Perry?}{}{-4}{re -20}{268}{}
+{317}{E:}{}{1}{}{0}{}
+{318}{[Perriman obrzuca Geoffreya gniewnym spojrzeniem.]  Przykro mi, ale nie będę podróżował z kimś pokroju Geoffreya Tarellonda-Ashe'a.  Ten człowiek to jedno wielkie źródło kłopotów...}{[Perriman obrzuca Geoffreya gniewnym spojrzeniem.]  Przykro mi, ale nie będę podróżował z kimś pokroju Geoffreya Tarellonda-Ashe'a.  Ten człowiek to jedno wielkie źródło kłopotów...}{}{36}{}{}
+{319}{Perrimanie!  Geoffrey jest mym lojalnym... no... eee... przyjacielem... }{}{1}{lf5 0}{328}{lf5 1}
+{320}{Perrimanie... Sądzę, że mógłbyś zrobić dla mnie wyjątek...}{}{1}{lf5 1, ch 20}{326}{}
+{321}{Rozumiem cię.  Chwila, zaraz się go pozbędę...}{}{1}{lf5 1}{0}{lv}
+{322}{Musisz więc nas opuścić, Perrimanie.}{}{1}{lf5 1}{309}{lv}
+{323}{Wygląda na to, że jesteś na mnie zły, Perrimanie.  Mogę temu jakoś zaradzić?}{}{5}{re -20}{268}{}
+{324}{Uch... Ty się złościć?  Ja móc coś zrobić dla ty, Perry?}{}{-4}{re -20}{268}{}
+{325}{E:}{}{1}{lf5 1}{0}{}
+{326}{[Wydaje się rozdarty, lecz kiwa głową na znak zgody.]  Tak... Chyba masz rację.  Zapamiętaj jednak, że ostrzegałem, iż to zły pomysł!  Tarellond-Ashe nie jest niczyim przyjacielem!}{[Wydaje się rozdarty, lecz kiwa głową na znak zgody.]  Tak... Chyba masz rację.  Zapamiętaj jednak, że ostrzegałem, iż to zły pomysł!  Tarellond-Ashe nie jest niczyim przyjacielem!}{}{37}{}{}
+{327}{Przyłączysz się do mnie?}{}{1}{}{318}{jo 0 335}
+{328}{Wiesz, jestem pewien, że cię jakoś przekonał o tym, że jest dobrym kompanem.  Fakty świadczą jednak przeciwko niemu. Ten osobnik to po prostu kwintesencja zła... Do szpiku kości przeżarty czarną nekromancją.  Zważ choćby to, że nie starczyło mu charakteru, by skończyć studia w Tulii.  Dla mnie to po prostu niewybaczalne.  Przykro mi. Obawiam się, że przyjdzie ci wybrać pomiędzy mną a nim...}{Wiesz, jestem pewien, że cię jakoś przekonał o tym, iż jest dobrym kompanem.  Fakty świadczą jednak przeciwko niemu. Ten osobnik to po prostu kwintesencja zła... Do szpiku kości przeżarty czarną nekromancją.  Zważ choćby to, że nie starczyło mu charakteru, by skończyć studia w Tulii.  Dla mnie to po prostu niewybaczalne.  Przykro mi. Obawiam się, że przyjdzie ci wybrać pomiędzy mną a nim...}{}{38}{}{}
+{329}{Ależ, Perrimanie...}{}{5}{}{-15}{}
+{330}{Uch... Perry...}{}{-4}{}{-15}{}
+{332}{Coś jeszcze?}{Coś jeszcze?}{}{39}{}{}
+{333}{K:}{}{1}{}{174}{}
+{334}{E:}{}{1}{}{0}{}
+{335}{O, tak!  Me życie stało się znacznie bardziej monotonne, gdy odszedłeś.  Ruszajmy!}{O, tak!  Me życie stało się znacznie bardziej monotonne, gdy odeszłaś.  Ruszajmy!}{}{40}{}{lf31 0}
+{336}{E:}{}{1}{}{0}{}
+{338}{O, tu jesteś!  Myślałem, że zostawiłeś mnie na dobre!  Nawet nie wiesz, jak się cieszę, że wróciłeś cały i zdrowy.  Potrzeba ci czegoś?}{O, tu jesteś!  Myślałem, że zostawiłaś mnie na dobre!  Nawet nie wiesz, jak się cieszę, że wróciłaś cała i zdrowa.  Potrzeba ci czegoś?}{}{41}{}{}
+{339}{Nie chciałbyś się do mnie ponownie przyłączyć, Perrimanie?}{}{1}{pa -6577}{332}{jo 0 344}
+{340}{Nie chciałbyś się do mnie ponownie przyłączyć, Perrimanie?}{}{1}{pa 6577}{318}{}
+{341}{E:}{}{1}{}{0}{}
+{344}{Jasne!  Aż się palę do tego, by z tobą wyruszyć!  W drogę!}{Jasne!  Aż się palę do tego, by z tobą wyruszyć!  W drogę!}{}{42}{}{}
+{345}{E:}{}{1}{}{0}{}
+{352}{Co prawda nigdy tu wcześniej nie byłem, mam jednak kilka podręczników, które opisywały to miejsce.  Zwie się ono chyba Zamglone Wzgórza.  Wiąże się chyba z ową przepowiednią Panarii... Zresztą, powinna gdzieś tu być ich wspaniała świątynia.  Z tego, co pamiętam z książek, popadła w zapomnienie...}{Co prawda nigdy tu wcześniej nie byłem, mam jednak kilka podręczników, które opisywały to miejsce.  Zwie się ono chyba Zamglone Wzgórza.  Wiąże się chyba z ową przepowiednią Panarii... Zresztą, powinna gdzieś tu być ich wspaniała świątynia.  Z tego, co pamiętam z książek, popadła w zapomnienie...}{}{43}{}{}
+{353}{K:}{}{1}{}{195}{}
+{354}{E:}{}{1}{}{0}{}
+{356}{To Tarant, mój drogi!  Jedno z najwspanialszych miast, jakie pamiętają dzieje Arcanum!  Z liczną ludnością ludzką, pozostające pod wielkim wpływem najnowszych zdobyczy techniki, najwyraźniej nieprzychylne magii...  Cóż... Wszak nie ma miejsc idealnych.   Zawsze chciałem odwiedzić tutejszy uniwersytet...}{To Tarant, moja droga!  Jedno z najwspanialszych miast, jakie pamiętają dzieje Arcanum!  Z liczną ludnością ludzką, pozostające pod wielkim wpływem najnowszych zdobyczy techniki, najwyraźniej nieprzychylne magii...  Cóż... Wszak nie ma miejsc idealnych.   Zawsze chciałem odwiedzić tutejszy uniwersytet...}{}{44}{}{}
+{357}{K:}{}{1}{}{195}{}
+{358}{E:}{}{1}{}{0}{}
+{360}{To mi wygląda na Czarnokorzeń.  Mała wioska rybacka i zarazem port.  Wiele lat temu miała tu miejsce pewna wojna... Król Kambrii, Pretor, najechał to miasto i spalił doszczętnie.   Wiele musiało wody w rzekach przepłynąć, ale wygląda na to, że miasto całkiem dobrze się odbudowało...}{To mi wygląda na Czarnokorzeń.  Mała wioska rybacka i zarazem port.  Wiele lat temu miała tu miejsce pewna wojna... Król Kambrii, Pretor, najechał to miasto i spalił doszczętnie.   Wiele musiało wody w rzekach przepłynąć, ale wygląda na to, że miasto całkiem dobrze się odbudowało...}{}{45}{}{}
+{361}{K:}{}{1}{}{195}{}
+{362}{E:}{}{1}{}{0}{}
+{364}{To Dernholm, stolica Kambrii.  To właśnie stąd, już od ponad pięćdziesięciu lat, Król Pretor rządzi swymi włościami... Z upływem czasu sprawy mają się tu jednak coraz gorzej.  Królestwo owo doświadczyło miażdżącej porażki w wojnie z Tarantem, podczas której zginął ojciec Pretora.  Od tego czasu nic już tu nie jest takie, jak dawniej...}{To Dernholm, stolica Kambrii.  To właśnie stąd, już od ponad pięćdziesięciu lat, Król Pretor rządzi swymi włościami... Z upływem czasu sprawy mają się tu jednak coraz gorzej.  Królestwo owo doświadczyło miażdżącej porażki w wojnie z Tarantem, podczas której zginął ojciec Pretora.  Od tego czasu nic już tu nie jest takie, jak dawniej...}{}{46}{}{}
+{365}{K:}{}{1}{}{195}{}
+{366}{E:}{}{1}{}{0}{}
+{368}{O Ashbury?  Oj, obawiam się, że niezbyt wiele.  Wiem, że to spore miasto portowe i że jest tu gdzieś wiekowe zamczysko... Relikt z czasów monarchii.  Wiesz, Ashbury - tak jak i Tarant - stanowi część Zjednoczonego Królestwa.  [Śmieje się.]  No cóż, może jednak mam na jego temat większą wiedzę, niż początkowo podejrzewałem...}{O Ashbury?  Oj, obawiam się, że niezbyt wiele.  Wiem, że to spore miasto portowe i że jest tu gdzieś wiekowe zamczysko... Relikt z czasów monarchii.  Wiesz, Ashbury - tak jak i Tarant - stanowi część Zjednoczonego Królestwa.  [Śmieje się.]  No cóż, może jednak mam na jego temat większą wiedzę, niż początkowo podejrzewałem...}{}{47}{}{}
+{369}{K:}{}{1}{}{195}{}
+{370}{E:}{}{1}{}{0}{}
+{372}{Dałbym głowę, że to Stillwater... Niewielkie miasteczko górnicze.  Stało się o nim głośno z jednego powodu - legendarnej bestii, zwanej Gigantem ze Stillwater.   To zapewne typowe wioskowe bajdy, porywane i pożerane dzieci i inne tego typu bzdury.  [Rozgląda się wokół.]  Choć prawdę mówiąc, nikt dokładnie nie wie, na co można się natknąć w tych górach.}{Dałbym głowę, że to Stillwater... Niewielkie miasteczko górnicze.  Stało się o nim głośno z jednego powodu - legendarnej bestii, zwanej Gigantem ze Stillwater.   To zapewne typowe wioskowe bajdy, porywane i pożerane dzieci i inne tego typu bzdury.  [Rozgląda się wokół.]  Choć prawdę mówiąc, nikt dokładnie nie wie, na co można się natknąć w tych górach.}{}{48}{}{}
+{373}{K:}{}{1}{}{195}{}
+{374}{E:}{}{1}{}{0}{}
+{376}{O! To przecież Tulia!  Była mi domem przez ostatnie dwadzieścia lat!  Próżno by szukać w Arcanum miejsca, które by było od niej bardziej niezwykłe.  Rezyduje tu Mistrz Magii Simeon Tor... To dość srogi, ale i sprawiedliwy osobnik... Nie ma chyba drugiego takiego maga, który by mu dorównywał potęgą!  Jest tu też, rzecz jasna, Fontanna Pelojiana, a także posiadłości wielkich magów i... Och, wybacz!  Gdy opowiadam o tym mieście, jakoś mnie tak często ponosi...}{O! To przecież Tulia!  Była mi domem przez ostatnie dwadzieścia lat!  Próżno by szukać w Arcanum miejsca, które by było od niej bardziej niezwykłe.  Rezyduje tu Mistrz Magii Simeon Tor... To dość srogi, ale i sprawiedliwy osobnik... Nie ma chyba drugiego takiego maga, który by mu dorównywał potęgą!  Jest tu też, rzecz jasna, Fontanna Pelojiana, a także posiadłości wielkich magów i... Och, wybacz!  Gdy opowiadam o tym mieście, jakoś mnie tak często ponosi...}{}{49}{}{}
+{377}{K:}{}{1}{}{195}{}
+{378}{E:}{}{1}{}{0}{}
+{380}{Czyż to nie owiane legendami T'sen-Ang?!  Siedziba mrocznych elfów!  Nigdy mi nawet przez myśl nie przeszło, że miasto to w ogóle istnieje... A już na pewno nie śniło mi się, że mogę do niego kiedyś zawitać!  [Rozgląda się wokół niepewnie.]  Nie wiem tylko, czy należy się cieszyć z faktu, że tu jesteśmy...  Winniśmy pamiętać, by dość ostrożnie wybierać tych, z którymi będziemy prowadzić rozmowy...}{Czyż to nie owiane legendami T'sen-Ang?!  Siedziba mrocznych elfów!  Nigdy mi nawet przez myśl nie przeszło, że miasto to w ogóle istnieje... A już na pewno nie śniło mi się, że mogę do niego kiedyś zawitać!  [Rozgląda się wokół niepewnie.]  Nie wiem tylko, czy należy się cieszyć z faktu, że tu jesteśmy...  Winniśmy pamiętać, by dość ostrożnie wybierać tych, z którymi będziemy prowadzić rozmowy...}{}{50}{}{}
+{381}{K:}{}{1}{}{195}{}
+{382}{E:}{}{1}{}{0}{}
+{534}{Skłamałbym przyznając, że mam na ten temat dużo do powiedzenia, mój drogi.  Jak dotąd zbyt mało czasu spędziłem poza murami Tulii.  Niedawno jednak przechodziłem obok ich sklepu... Na szyldzie dostrzegłem pewien znak, którego jednak nie jestem w stanie w pełni zidentyfikować... To jakiś pradawny symbol, który jakoś mało przyjemnie mi się kojarzy...}{Skłamałbym, przyznając, że mam na ten temat dużo do powiedzenia, moja droga.  Jak dotąd zbyt mało czasu spędziłem poza murami Tulii.  Niedawno jednak przechodziłem obok ich sklepu... Na szyldzie dostrzegłem pewien znak, którego jednak nie jestem w stanie w pełni zidentyfikować... To jakiś pradawny symbol, który jakoś mało przyjemnie mi się kojarzy...}{}{51}{}{}
+{535}{K:}{}{1}{}{195}{}
+{536}{E:}{}{1}{}{0}{}
+{538}{O Gilbercie Batesie?  To ktoś związany z tą przeklętą technologią, tak?  Gdybym tylko mógł, nie miałbym nic wspólnego z takimi ludźmi...}{O Gilbercie Batesie?  To ktoś związany z tą przeklętą technologią, tak?  Gdybym tylko mógł, nie miałbym nic wspólnego z takimi ludźmi...}{}{52}{}{}
+{539}{K:}{}{1}{}{195}{}
+{540}{E:}{}{1}{}{0}{}
+{542}{Wiem, że znajduje się gdzieś u wschodniego wybrzeża, nie potrafiłbym jednak dokładnie powiedzieć, jak się tam dostać...}{Wiem, że znajduje się gdzieś u wschodniego wybrzeża, nie potrafiłbym jednak dokładnie powiedzieć, jak się tam dostać...}{}{53}{}{}
+{543}{K:}{}{1}{}{195}{}
+{544}{E:}{}{1}{}{0}{}
+{546}{O Wyspie Rozpaczy?  To kolonia karna, czyż nie?  Z tego, co udało mi się wyczytać, to dość przerażające miejsce.  Świta mi w głowie, że w którejś z kronik wyczytałem coś o pewnym zesłańcu... Chyba wiązał się z tym jakiś skandal...}{O Wyspie Rozpaczy?  To kolonia karna, czyż nie?  Z tego, co udało mi się wyczytać, to dość przerażające miejsce.  Świta mi w głowie, że w którejś z kronik wyczytałem coś o pewnym zesłańcu... Chyba wiązał się z tym jakiś skandal...}{}{54}{}{}
+{547}{K:}{}{1}{}{195}{}
+{548}{E:}{}{1}{}{0}{}
+{550}{Tak, oczywiście!  To dom krasnoludzkiego króla Loghaire'a Grzmiącego Kamienia.  Co prawda kilku spośród tuliańskiej starszyzny dane było go spotkać, sądzę jednak, że już od dłuższego czasu nikt go na własne oczy nie widział...}{Tak, oczywiście!  To dom krasnoludzkiego króla Loghaire'a Grzmiącego Kamienia.  Co prawda kilku spośród tuliańskiej starszyzny dane było go spotkać, sądzę jednak, że już od dłuższego czasu nikt go na własne oczy nie widział...}{}{55}{}{}
+{551}{K:}{}{1}{}{195}{}
+{552}{E:}{}{1}{}{0}{}
+{554}{Jasne, że nie, mój stary druhu!  Tylko nieliczni spośród tych, w których żyłach nie płynie elfia krew, znają dokładne położenie pradawnego Miasta na Szczytach Drzew.  Doszły mnie słuchy, że to istny cud... Fantastyczne miejsce, przepełnione pradawną magią...}{Jasne, że nie, droga pani!  Tylko nieliczni spośród tych, w których żyłach nie płynie elfia krew, znają dokładne położenie pradawnego Miasta na Szczytach Drzew.  Doszły mnie słuchy, że to istny cud... Fantastyczne miejsce, przepełnione pradawną magią...}{}{56}{}{}
+{555}{K:}{}{1}{}{195}{}
+{556}{E:}{}{1}{}{0}{}
+{558}{Wiem, że rezyduje tam królowa elfów... Nosi imię, które wywodzi się ze starożytnego elfiego języka, a znaczy ono, jak sądzę, Srebrna Pani.  Jestem też przekonany, iż ma ona córkę... Ale wiesz - nigdy nie uważałem się za eksperta w dziedzinie elfich tradycji...}{Wiem, że rezyduje tam królowa elfów... Nosi imię, które wywodzi się ze starożytnego elfiego języka, a znaczy ono, jak sądzę, Srebrna Pani.  Jestem też przekonany, iż ma ona córkę... Ale wiesz - nigdy nie uważałem się za eksperta w dziedzinie elfich tradycji...}{}{57}{}{}
+{559}{K:}{}{1}{}{195}{}
+{560}{E:}{}{1}{}{0}{}
+{562}{Jasne, że tak!  Co prawda nigdy tam nie byłem, sporo jednak o tym czytałem!  To jedna z ostatnich wielkich monarchii Arcanum, choć i ona - z tego, co wiem - zaczyna powoli wkraczać na ścieżki technologii.  Cóż, o gustach się nie dyskutuje...  Aha!  Jeśli mnie pamięć nie myli, znajduje się tam też główna świątynia Panarii.}{Jasne, że tak!  Co prawda nigdy tam nie byłem, sporo jednak o tym czytałem!  To jedna z ostatnich wielkich monarchii Arcanum, choć i ona - z tego, co wiem - zaczyna powoli wkraczać na ścieżki technologii.  Cóż, o gustach się nie dyskutuje...  Aha!  Jeśli mnie pamięć nie myli, znajduje się tam też główna świątynia Panarii.}{}{58}{}{}
+{563}{K:}{}{1}{}{195}{}
+{564}{E:}{}{1}{}{0}{}
+{566}{Cóż, to dość tajemnicze, prawie mityczne istoty, czyż nie?  Chodzi mi o to, że żyją raczej w ukryciu i nie rozgłaszają wszem i wobec swego istnienia.   Pamiętam, że jeden z naszych starszych wspomniał mi kiedyś, iż w tuliańskich archiwach znaleźć można było księgę, która opowiadała o mrocznych elfach... Zaginęła jednak i nikt nie ma pojęcia, co się z nią stało.  Czyż to nie dziwne...?}{Cóż, to dość tajemnicze, prawie mityczne istoty, czyż nie?  Chodzi mi o to, że żyją raczej w ukryciu i nie rozgłaszają wszem i wobec swego istnienia.   Pamiętam, że jeden z naszych starszych wspomniał mi kiedyś, iż w tuliańskich archiwach znaleźć można było księgę, która opowiadała o mrocznych elfach... Zaginęła jednak i nikt nie ma pojęcia, co się z nią stało.  Czyż to nie dziwne...?}{}{59}{}{}
+{567}{K:}{}{1}{}{195}{}
+{568}{E:}{}{1}{}{0}{}
+{570}{O Arronaksie?  To elf, który żył w czasie Ery Legend.  Hmm... Członek Rady Elfów, jeden z tych o bardziej radykalnych poglądach, jeśli mi pamięć nie płata figli.  Wydaje mi się, że to właśnie on rozpoczął wojnę z Nasrudinem... On sam zaś został skazany na wygnanie niedługo po niej.  A! Teraz zaś życzy ci śmierci, czyż nie?}{O Arronaksie?  To elf, który żył w czasie Ery Legend.  Hmm... Członek Rady Elfów, jeden z tych o bardziej radykalnych poglądach, jeśli mi pamięć nie płata figli.  Wydaje mi się, że to właśnie on rozpoczął wojnę z Nasrudinem... On sam zaś został skazany na wygnanie niedługo po niej.  A! Teraz zaś życzy ci śmierci, czyż nie?}{}{60}{}{}
+{571}{K:}{}{1}{}{195}{}
+{572}{E:}{}{1}{}{0}{}
+{574}{Stał na czele Rady Elfów za czasów Ery Legend.  Mag o wielkiej potędze, do tego filozof... Z danych, które udało mi się zebrać, mogę śmiało wywnioskować, iż Panarii wręcz uczynili z niego bóstwo.  Coś mi świta, że jego szczątki spoczywają gdzieś w Kaladonie.}{Stał na czele Rady Elfów za czasów Ery Legend.  Mag o wielkiej potędze, do tego filozof... Z danych, które udało mi się zebrać, mogę śmiało wywnioskować, iż Panarii wręcz uczynili z niego bóstwo.  Coś mi świta, że jego szczątki spoczywają gdzieś w Kaladonie.}{}{61}{}{}
+{575}{K:}{}{1}{}{195}{}
+{576}{E:}{}{1}{}{0}{}
+{578}{O Thanatos?  Obawiam się, że nie ma zbyt wielu źródeł na jej temat.  Ośmielę się wysnuć przypuszczenie, że bierze się to z tego, iż nikt jeszcze stamtąd nie wrócił żywy... Pamiętam z tych nielicznych pozycji, które o niej wspominają, że dosłownie roi się tam od wszelkiej maści złych bestii.  Nie jestem co prawda osobą, która nie lubi poznawać nowych miejsc, gdy ma ku temu sposobność... Muszę jednak przyznać, że jakoś mi niespieszno do tej straszliwej wyspy.}{O Thanatos?  Obawiam się, że nie ma zbyt wielu źródeł na jej temat.  Ośmielę się wysnuć przypuszczenie, że bierze się to z tego, iż nikt jeszcze stamtąd nie wrócił żywy... Pamiętam z tych nielicznych pozycji, które o niej wspominają, że dosłownie roi się tam od wszelkiej maści złych bestii.  Nie jestem co prawda osobą, która nie lubi poznawać nowych miejsc, gdy ma ku temu sposobność... Muszę jednak przyznać, że jakoś mi niespieszno do tej straszliwej wyspy.}{}{62}{}{}
+{579}{K:}{}{1}{}{195}{}
+{580}{E:}{}{1}{}{0}{}
+{582}{Nie przypominam sobie, żebym kiedykolwiek o nich słyszał. Jestem jednak przekonany, iż ktoś w Tulii wiedziałby, gdzie ich szukać...}{Nie przypominam sobie, żebym kiedykolwiek o nich słyszał. Jestem jednak przekonany, iż ktoś w Tulii wiedziałby, gdzie ich szukać...}{}{63}{}{}
+{583}{Doprawdy?  Mógłbyś mi wyjawić, gdzie leży Tulia...?}{}{5}{}{586}{}
+{584}{Uch... Ty mi powiedzieć gdzie ona być...?}{}{-4}{}{586}{}
+{586}{Cóż... Wolałbym nie, jednak - biorąc pod uwagę zaistniałe okoliczności - chyba nie mam zbytniego wyboru.  Znajduje się w tym miejscu. [Wskazuje je na twej mapie.]  Przypuszczam, że będziesz się zachowywał odpowiednio, gdy już tam dotrzemy?  W każdym razie mam taką nadzieję...}{Cóż... Wolałbym nie, jednak - biorąc pod uwagę zaistniałe okoliczności - chyba nie mam zbytniego wyboru.  Znajduje się w tym miejscu. [Wskazuje je na twej mapie.]  Przypuszczam, że będziesz się zachowywała odpowiednio, gdy już tam dotrzemy?  W każdym razie mam taką nadzieję...}{}{64}{}{mm 11}
+{587}{K:}{}{1}{}{195}{}
+{588}{E:}{}{1}{}{0}{}
+{590}{Och!  Wiąże się z tym stara i niezwykle ciekawa opowieść!  Przypuszcza się, że właśnie tam miała miejsce decydująca bitwa między Nasrudinem i Arronaksem!  Co prawda nikt nie ma pewności, że tak właśnie było, to jednak czyni tę opowieść znacznie bardziej intrygującą, nie sądzisz? }{Och!  Wiąże się z tym stara i niezwykle ciekawa opowieść!  Przypuszcza się, że właśnie tam miała miejsce decydująca bitwa między Nasrudinem i Arronaksem!  Co prawda nikt nie ma pewności, że tak właśnie było, to jednak czyni tę opowieść znacznie bardziej intrygującą, nie sądzisz? }{}{65}{}{}
+{591}{K:}{}{1}{}{195}{}
+{592}{E:}{}{1}{}{0}{}
+{594}{O Otchłani?  W sumie nic... Mogę jedynie wspomnieć, że jest to niewątpliwie najokropniejsze miejsce, jakie miałem okazję oglądać.  Nigdy jeszcze nie tęskniłem za murami Tulii tak bardzo jak teraz.}{O Otchłani?  W sumie nic... Mogę jedynie wspomnieć, że jest to niewątpliwie najokropniejsze miejsce, jakie miałem okazję oglądać.  Nigdy jeszcze nie tęskniłem za murami Tulii tak bardzo jak teraz.}{}{66}{}{}
+{595}{K:}{}{1}{}{195}{}
+{596}{E:}{}{1}{}{0}{}
+{598}{O Kerghanie?  Niewiele powstało dzieł, które by traktowały o tym pradawnym nekromancie.  Wiem, że był członkiem Rady Elfów... To jedyny człowiek, który w niej kiedykolwiek zasiadał. Skazano go na wygnanie po tym, gdy odkryto, iż parał się mrocznymi sztukami.  Gdyby ktoś taki jak on stanął po jednej stronie barykady, nie chciałbym znaleźć się po jej drugiej... Jeśli rozumiesz, co chcę przez to powiedzieć.}{O Kerghanie?  Niewiele powstało dzieł, które by traktowały o tym pradawnym nekromancie.  Wiem, że był członkiem Rady Elfów... To jedyny człowiek, który w niej kiedykolwiek zasiadał. Skazano go na wygnanie po tym, gdy odkryto, iż parał się mrocznymi sztukami.  Gdyby ktoś taki jak on stanął po jednej stronie barykady, nie chciałbym znaleźć się po jej drugiej... Jeśli rozumiesz, co chcę przez to powiedzieć.}{}{67}{}{}
+{599}{K:}{}{1}{}{195}{}
+{600}{E:}{}{1}{}{0}{}
+{602}{W chwili obecnej?  Wiesz... Sugerowałbym, że powinieneś wyłączyć tę grę i iść w końcu do łóżka!  Finito! Kaput!  Wygraliśmy!  Bez urazy, mam jednak wrażenie, że czasami nie grzeszysz błyskotliwością.}{W chwili obecnej?  Wiesz... Sugerowałbym, że powinnaś wyłączyć tę grę i iść w końcu do łóżka!  Finito! Kaput!  Wygraliśmy!  Bez urazy, mam jednak wrażenie, że czasami nie grzeszysz błyskotliwością.}{}{68}{}{}
+{603}{K:}{}{1}{}{195}{}
+{604}{E:}{}{1}{}{0}{}
+{610}{Ależ oczywiście!  To będzie dla mnie zaszczyt.  Nie chciałbym być jakoś niegrzeczny, jednak - zgodnie z tym, co nakazuje nasza tradycja - powinienem pobrać za taką usługę opłatę w wysokości 500 sztuk złota... Masz tyle?}{Ależ oczywiście!  To będzie dla mnie zaszczyt.  Nie chciałbym być jakoś niegrzeczny, jednak - zgodnie z tym, co nakazuje nasza tradycja - powinienem pobrać za taką usługę opłatę w wysokości 500 sztuk złota... Masz tyle?}{}{74}{}{}
+{611}{Tak.  Oto zapłata za trening...}{}{5}{$$500}{615}{}
+{612}{Tak, ale może wrócimy do tego kiedy indziej.  Jeszcze jedno...}{}{5}{$$500}{174}{}
+{613}{Nie... Wrócimy do tego nieco później.  Jeszcze jedno...}{}{5}{$$-499}{174}{}
+{614}{E:}{}{5}{}{0}{}
+{615}{No to świetnie!  Pozwól, że ci co nieco zaprezentuję... [Czyni to.] No i udało się!  Jesteś teraz Ekspertem Leczenia!  Dobrze się spisałeś!}{No to świetnie!  Pozwól, że ci co nieco zaprezentuję... [Czyni to.] No i udało się!  Jesteś teraz Ekspertką Leczenia!  Dobrze się spisałaś!}{}{75}{}{$$-500, tr 10 2}
+{616}{Dziękuję.  Jeszcze jedno...}{}{5}{}{174}{}
+{617}{E:}{}{5}{}{0}{}
+

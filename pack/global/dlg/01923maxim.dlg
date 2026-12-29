@@ -1,0 +1,155 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{3}{Panie. Pozwól by ktoś prosty zajął ci chwilę twojego drogocennego czasu.}{}{5}{re-40, ch-14}{140}{re41 }
+{4}{Przepraszam? Chyba coś źle słyszę.}{}{5}{re-40, ch15}{150}{re50 }
+{5}{Nie podoba mi się twój ton, głupcze!}{}{5}{re-40}{160}{re-10 }
+{6}{Mam ze sobą aparat ze zdjęciami twoich maszyn w locie.}{}{5}{in5607, qa1141 1, qb1141 2}{200}{qu1141 4, in5607 }
+{7}{Mówiłeś, że skonstruujesz dla mnie karabin automatyczny.}{}{5}{in5678, in2026, qu1141 4, lf15 0}{-2}{lf15 1 }
+{8}{Jeśli przyniosę ci ten dowód, wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{lf2 1, qu1141 0, tr12 2, sk12 18}{52}{ }
+{9}{Jakiego rodzaju dowodu potrzebujesz, by wykazać, że twoje samoloty latały?}{}{5}{lf2 1, qu1141 0, tr12 -1}{81}{ }
+{10}{K:}{}{5}{lf1 1, re41, qa1141 2}{22}{ }
+{11}{E:}{}{5}{}{0}{ }
+{12}{Nazywam się Hieronimus Maxim. Jestem wynalazcą karabinu automatycznego i niedawno wykradzionego samolotu - maszyny latającej, która jest cięższa od powietrza. [Przez chwilę wygląda na dość rozkojarzonego, by po chwili szybko wyciągnąć do ciebie prawicę.] Och, przepraszam, wybacz mi moje zamyślenie. Właśnie podziwiałem całe moje zrujnowane życie.}{Nazywam się Hieronimus Maxim. Jestem wynalazcą karabinu automatycznego i niedawno wykradzionego samolotu - maszyny latającej, która jest cięższa od powietrza. [Przez chwilę wygląda na dość rozkojarzonego, by po chwili szybko wyciągnąć do ciebie prawicę.] Och, przepraszam, wybacz mi moje zamyślenie. Właśnie podziwiałem całe moje zrujnowane życie.}{}{}{}{ }
+{13}{To ty jesteś Maxim? Szukam cię, abyś wytrenował mnie do poziomu mistrzowskiego w naprawianiu.}{}{5}{tr12 2, sk12 18}{32}{lf3 1 }
+{14}{Co się stało z twoją fabryką?}{}{5}{ra-8}{42}{ }
+{15}{Co się stało z twoją fabryką?}{}{5}{ra 8}{62}{ }
+{16}{To ty jesteś Maxim? Szukam cię, abyś wytrenował mnie do poziomu mistrzowskiego w naprawianiu.}{}{5}{tr12 2, sk12 -17}{350}{ }
+{22}{Jakie masz do mnie pytania?}{Jakie masz do mnie pytania?}{}{}{}{ }
+{23}{Mógłbyś mi naprawić parę rzeczy?}{}{5}{}{0}{ri }
+{27}{Czy zainteresuje cię wiadomość, że udało mi się zobaczyć, jak twoje maszyny latały?}{}{5}{lf4 0, qb1141 3}{220}{lf4 1 }
+{28}{Dlaczego ogry ukradły twoje latające maszyny?}{}{5}{ra8, qb1141 3}{250}{ }
+{29}{Dlaczego ogry ukradły twoje latające maszyny?}{}{5}{ra-8, qb1141 3}{270}{ }
+{30}{Wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{tr12 -2, sk12 18, qu1141 4}{330}{ }
+{31}{E:}{}{5}{}{0}{ }
+{32}{Z przyjemnością bym ci pomógł, ale wkrótce muszę opuścić miasto, zanim wtrącą mnie do więzienia.}{Z przyjemnością bym ci pomógł, ale wkrótce muszę opuścić miasto, zanim wtrącą mnie do więzienia.}{}{}{}{ }
+{33}{Co się stało?}{}{5}{ra-8}{42}{ }
+{34}{Co się stało?}{}{5}{ra8}{62}{ }
+{42}{Te przeklęte, głupie ogry ukradły prototypy moich latających machin i doszczętnie spaliły moją fabrykę. Na dokładkę pobiły mnie do utraty przytomności. A teraz doradcy Króla nazywają mnie oszustem i twierdzą, że stworzenie maszyny latającej cięższej od powietrza jest niemożliwe. Twierdzą, że zaaranżowałem to wszystko, aby ukryć swoją porażkę. Jeśli nie znajdę jakiegoś dowodu, jestem skończony.}{Te przeklęte, głupie ogry ukradły prototypy moich latających machin i doszczętnie spaliły moją fabrykę. Na dokładkę pobiły mnie do utraty przytomności. A teraz doradcy Króla nazywają mnie oszustem i twierdzą, że stworzenie maszyny latającej cięższej od powietrza jest niemożliwe. Twierdzą, że zaaranżowałem to wszystko, aby ukryć swoją porażkę. Jeśli nie znajdę jakiegoś dowodu, jestem skończony.}{}{}{}{lf2 1 }
+{43}{Jeśli przyniosę ci dowód, czy wtedy mnie wyszkolisz?}{}{5}{lf3 1, sk12 18}{52}{qu1141 1 }
+{44}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0}{81}{qu1141 1 }
+{45}{Nie możesz po prostu zbudować kolejnej?}{}{5}{}{210}{ }
+{46}{Zdarzyło mi się widzieć, jak twoje maszyny latały.}{}{5}{lf4 0}{220}{lf4 1 }
+{47}{Dlaczego oni ci ukradli te twoje latające maszyny?}{}{5}{ra8}{250}{ }
+{48}{Jeśli przyniosę ci ten dowód, wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{lf3 0, tr12 2, sk12 18}{52}{qu1141 1 }
+{49}{Dlaczego oni ukradli ci te twoje latające maszyny?}{}{5}{ra-8}{270}{ }
+{51}{E:}{}{5}{}{0}{ }
+{52}{Z całą pewnością. O niebo bardziej wolałbym udowodnić im, jak są głupi, niż po prostu podwinąć ogon i uciec stąd. Ale jak mógłbyś wykazać, że one naprawdę latały?}{Z całą pewnością. O niebo bardziej wolałbym udowodnić im, jak są głupi, niż po prostu podwinąć ogon i uciec stąd. Ale jak mogłabyś wykazać, że one naprawdę latały?}{}{}{}{qu1141 2 }
+{53}{A co gdybyś dostał ode mnie aparat ze zdjęciami pokazującymi je w czasie lotu?}{}{15}{ni5607}{72}{ }
+{54}{Nie wiem, ale znajdę jakiś dowód.}{}{-14}{ni5607}{101}{ }
+{55}{Już mi się to udało. Oto aparat ze zdjęciami przedstawiającymi je w locie.}{}{5}{in5607}{131}{in5607 }
+{62}{Jacyś twoi czystej krwi bracia, ogry, ukradły moje prototypy latającej maszyny i spaliły fabrykę. Na dokładkę pobiły mnie do utraty przytomności. A teraz doradcy Króla nazywają mnie oszustem i twierdzą, że stworzenie maszyny latającej cięższej od powietrza jest niemożliwe. Twierdzą, że zaaranżowałem to wszystko, aby ukryć swoją porażkę. Jeśli nie znajdę jakiegoś dowodu, jestem skończony.}{Jacyś twoi czystej krwi bracia, ogry, ukradły moje prototypy latającej maszyny i spaliły fabrykę. Na dokładkę pobiły mnie do utraty przytomności. A teraz doradcy Króla nazywają mnie oszustem i twierdzą, że stworzenie maszyny latającej cięższej od powietrza jest niemożliwe. Twierdzą, że zaaranżowałem to wszystko, aby ukryć swoją porażkę. Jeśli nie znajdę jakiegoś dowodu, jestem skończony.}{}{}{}{lf2 1 }
+{63}{Jeśli przyniosę ci dowód, czy wtedy mnie wyszkolisz?}{}{5}{lf3 1}{52}{qu1141 1 }
+{64}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0}{81}{qu1141 1 }
+{65}{Udało mi się zobaczyć je w locie.}{}{5}{lf4 0}{220}{lf4 1 }
+{66}{Dlaczego oni ci ukradli te twoje latające maszyny?}{}{5}{}{250}{ }
+{67}{Nie możesz po prostu zbudować kolejnej?}{}{5}{}{210}{ }
+{71}{E:}{}{5}{}{0}{ }
+{72}{[Uśmiecha się.] To wystarczy. Na pewno cię wyszkolę, jeśli przyniesiesz mi dowód w postaci zdjęć.}{[Uśmiecha się.] To wystarczy. Na pewno cię wyszkolę, jeśli przyniesiesz mi dowód w postaci zdjęć.}{}{}{}{ }
+{73}{W takim razie wrócę z tym dowodem.}{}{5}{}{0}{ }
+{81}{Cokolwiek, co udowodniłoby, że były zdolne do lotu.}{Cokolwiek, co udowodniłoby, że były zdolne do lotu.}{}{}{}{ }
+{82}{Powiedzmy, że znajdę taki dowód. Ile byłbyś skłonny za niego dać?}{}{5}{}{320}{qu1141 1 }
+{90}{E:}{}{5}{}{0}{ }
+{91}{Cóż, na wolnym rynku można by za to dostać niezłą sumkę monet, gdybyś nie miał z tego osobistego pożytku.}{Cóż, na wolnym rynku można by za to dostać niezłą sumkę monet, gdybyś nie miała z tego osobistego pożytku.}{}{}{}{ }
+{92}{Dobra. Gdzie można zacząć go szukać?}{}{-14}{ni5607}{116}{qu1141 2 }
+{93}{Czy zapis fotograficzny przedstawiający je w locie byłby wystarczający?}{}{15}{ni5607}{111}{qu1141 2 }
+{99}{Oto aparat ze zdjęciami przedstawiającymi je w locie. Czy to wystarczy?}{}{5}{in5607}{121}{in5607 }
+{100}{Nie sądzę. Miłego dnia. }{}{5}{}{0}{ }
+{101}{Mam nadzieję, iż odniesiesz sukces. Dla naszego obopólnego dobra.}{Mam nadzieję, iż odniesiesz sukces. Dla naszego obopólnego dobra.}{}{}{}{ }
+{102}{W takim razie wrócę z tym dowodem.}{}{5}{}{0}{ }
+{111}{[Uśmiecha się.] To wystarczy.}{[Uśmiecha się.] To wystarczy.}{}{}{}{ }
+{112}{W takim razie wrócę z tym dowodem.}{}{5}{}{0}{ }
+{116}{Nie mam zielonego pojęcia, od czego masz zacząć...}{Nie mam zielonego pojęcia, od czego masz zacząć...}{}{}{}{ }
+{117}{To chyba najlepiej będzie, jak już rozpocznę poszukiwania.}{}{5}{}{0}{ }
+{121}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! [Przekopuje się przez różne części na podłodze.] A oto i pajęczak medyczny, którego ci obiecałem. Och, możesz także wziąć te plany. Na wypadek gdybyś ich kiedykolwiek potrzebował.}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! [Przekopuje się przez różne części na podłodze.] A oto i pajęczak medyczny, którego ci obiecałem. Och, możesz także wziąć te plany. Na wypadek gdybyś ich kiedykolwiek potrzebowała.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{122}{Dziękuję.}{}{5}{}{126}{qu1141 4 }
+{123}{Czy mógłbyś mnie też wyszkolić na mistrza naprawiania?}{}{5}{tr12 2, sk12 18}{310}{qu1141 4 }
+{124}{Czy mógłbyś mnie też wyszkolić na mistrza naprawiania?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{125}{}{}{}{}{}{ }
+{126}{Aha, ponieważ byłeś dla mnie taki uczynny - gdybyś kiedykolwiek potrzebował karabinu automatycznego, wystarczy, iż przyniesiesz mi wszystkie części. Złożę go dla ciebie. Czy wspominałem ci, że jestem także jego wynalazcą?}{Aha, ponieważ byłaś dla mnie taka uczynna - gdybyś kiedykolwiek potrzebowała karabinu automatycznego, wystarczy, iż przyniesiesz mi wszystkie części. Złożę go dla ciebie. Czy wspominałem ci, że jestem także jego wynalazcą?}{}{}{}{ }
+{130}{Jakie elementy byłyby potrzebne?}{}{5}{}{300}{ }
+{131}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! A teraz z przyjemnością nauczę cię wszystkich tajników sztuki naprawiania!}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! A teraz z przyjemnością nauczę cię wszystkich tajników sztuki naprawiania!}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{132}{Dziękuję.}{}{5}{}{126}{qu1141 4 }
+{140}{Och, proszę, nie płaszcz się. Przepraszam za moją nieuprzejmość, mam ostatnio nieco zły okres. W czym mogę ci pomóc?}{Och, proszę, nie płaszcz się. Przepraszam za moją nieuprzejmość, mam ostatnio nieco zły okres. W czym mogę ci pomóc?}{}{}{}{ }
+{141}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{142}{K:}{}{5}{lf1 1}{22}{ }
+{143}{Muszę się na tobie odegrać, głupcze!}{}{5}{}{0}{fl 315 ,co}
+{149}{E:}{}{5}{}{0}{ }
+{150}{Och, niezmiernie mi przykro! Pomyliłem cię z jedną z tych wielu pijawek, które regularnie się u mnie pojawiają. Czy są jakieś słowa, w których mógłbym wyrazić swój żal za to, iż nie potraktowałem cię z należytym szacunkiem?}{Och, niezmiernie mi przykro! Pomyliłem cię z jedną z tych wielu pijawek, które regularnie się u mnie pojawiają. Czy są jakieś słowa, w których mógłbym wyrazić swój żal za to, iż nie potraktowałem cię z należytym szacunkiem?}{}{}{}{ }
+{151}{Nie ma sprawy, naprawdę. Czy mogę zapytać o twe imię?}{}{5}{lf1 0}{12}{lf1 1 }
+{152}{K:}{}{5}{lf1 1}{22}{ }
+{153}{Błagaj o życie, ty zapchlony kundlu!}{}{5}{}{0}{fl 315 ,co}
+{159}{E:}{}{5}{}{0}{ }
+{160}{Ani ja o twoje, psie! Zejdź mi z oczu, zanim będę musiał dać ci nauczkę!}{Ani ja o twoje, psie! Zejdź mi z oczu, zanim będę musiał dać ci nauczkę!}{}{}{}{ }
+{161}{Wybacz mój wybuch. Nie jestem przy zdrowych zmysłach.}{}{5}{}{170}{re+5 }
+{162}{Śmiało, spróbuj, i śmiało, giń!}{}{5}{}{0}{fl 315 ,co}
+{169}{E:}{}{5}{}{0}{ }
+{170}{Szalony? Powinienem był wiedzieć. Wyglądasz dokładnie jak jeden z tych brudnych, nieumytych zarzygańców, których można spotkać w wariatkowie.}{Szalona? Powinienem był wiedzieć. Wyglądasz dokładnie jak jeden z tych brudnych, nieumytych zarzygańców, których można spotkać w wariatkowie.}{}{}{}{ }
+{171}{Tak, panie, jestem tylko kundlem dręczonym zaburzeniami psychicznymi.}{}{5}{}{180}{re+5 }
+{172}{Wkrótce będziesz wyglądać jak ci, których widuje się w kostnicy!}{}{5}{}{0}{fl 315 ,co}
+{179}{E:}{}{5}{}{0}{ }
+{180}{Sądzę, że nie można mieć komuś za złe jego choroby. Właśnie takim cię bogowie stworzyli, prawda?}{Sądzę, że nie można mieć komuś za złe jego choroby. Właśnie taką cię bogowie stworzyli, prawda?}{}{}{}{ }
+{181}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{182}{K:}{}{5}{lf1 1}{22}{ }
+{183}{Pewien rozszalały wariat o skłonnościach do morderstw właśnie ma zamiar wydrzeć ci serce z klatki piersiowej!}{}{5}{}{0}{fl 315 ,co}
+{189}{E:}{}{5}{}{0}{ }
+{190}{[Jego dłonie z niesamowitą szybkością, zręcznością i gracją przesuwają się nad przekazanymi mu obrobionymi częściami.] Proszę bardzo, panie.}{[Jego dłonie z niesamowitą szybkością, zręcznością i gracją przesuwają się nad przekazanymi mu obrobionymi częściami.] Proszę bardzo, pani.}{}{}{}{ }
+{191}{A:}{}{5}{}{0}{ }
+{200}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! Jestem niezmiernie wdzięczny za twoją pomoc.}{Tak! Oczyszczenie z zarzutów! Dziękuję ci za to niezmiernie. Nie tylko dostanę zgodę, aby dalej prowadzić swoje prace, ale także wystawię na pośmiewisko tych doradców! Jestem niezmiernie wdzięczny za twoją pomoc.}{}{}{}{ }
+{201}{Wytrenowałbyś mnie na mistrza naprawiania?}{}{5}{tr12 2, sk12 18}{330}{ }
+{202}{To byłby, jak uważam, pajęczak medyczny.}{}{5}{tr12 -1}{340}{ }
+{203}{Wytrenowałbyś mnie na mistrza naprawiania?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{210}{Brak pieniędzy. To wszystko działo się za pieniądze Króla. To właśnie dlatego jego doradcy tak na mnie teraz naskoczyli. Nie dostanę następnych pieniędzy bez żadnego dowodu. Błędne koło, bez dwóch zdań.}{Brak pieniędzy. To wszystko działo się za pieniądze Króla. To właśnie dlatego jego doradcy tak na mnie teraz naskoczyli. Nie dostanę następnych pieniędzy bez żadnego dowodu. Błędne koło, bez dwóch zdań.}{}{}{}{ }
+{211}{Jeśli przyniosę ci takie potwierdzenie, wytrenowałbyś mnie wtedy?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{212}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0, qu1141 0}{81}{qu1141 1 }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Widziałeś, jak latały? Gdzie? Gdzie są moje samoloty?}{Widziałaś, jak latały? Gdzie? Gdzie są moje samoloty?}{}{}{}{ }
+{221}{Ogry rozbiły je po zestrzeleniu Zefira.}{}{5}{ra-8}{230}{ }
+{222}{Ogry rozbiły je po zestrzeleniu Zefira.}{}{5}{ra8}{290}{ }
+{230}{Te głupie, zrodzone z chowu wsobnego, ciemne bestie! Zniszczyły moje arcydzieła! I po co, żeby zabić niewinnych ludzi?! Dranie!}{Te głupie, zrodzone z chowu wsobnego, ciemne bestie! Zniszczyły moje arcydzieła! I po co, żeby zabić niewinnych ludzi?! Dranie!}{}{}{}{ }
+{231}{Mogę powiedzieć, że udało mi się zobaczyć, jak twoje maszyny latały. Czy to by pomogło?}{}{5}{}{240}{ }
+{240}{Przykro mi to mówić, ale obawiam się, że twoje słowo nie wystarczy. Potrzebuję namacalnego dowodu, którego nie da się podważyć.}{Przykro mi to mówić, ale obawiam się, że twoje słowo nie wystarczy. Potrzebuję namacalnego dowodu, którego nie da się podważyć.}{}{}{}{ }
+{241}{Jeśli przyniosę ci ten dowód, wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{242}{Jeśli przyniosę ci dowód, czy wtedy mnie wyszkolisz?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{243}{Dlaczego oni ci ukradli te twoje latające maszyny?}{}{5}{ra8}{250}{ }
+{244}{Nie możesz po prostu zbudować kolejnej?}{}{5}{}{210}{ }
+{245}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{246}{Dlaczego oni ci ukradli te twoje latające maszyny?}{}{5}{ra-8}{270}{ }
+{249}{Muszę iść.}{}{5}{}{0}{ }
+{250}{Nie wiem, ale wątpię, by przyszło im to łatwo. Start w tych maszynach jest właściwie dość prosty, ale lądowanie to zupełnie inna sprawa.}{Nie wiem, ale wątpię, by przyszło im to łatwo. Start w tych maszynach jest właściwie dość prosty, ale lądowanie to zupełnie inna sprawa.}{}{}{}{ }
+{251}{Udało mi się zobaczyć, jak latali twoimi maszynami.}{}{5}{lf4 0}{220}{lf4 1 }
+{260}{Jeśli przyniosę ci dowód, że latały, czy mnie wtedy wyszkolisz?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{261}{Jeśli przyniosę ci takie potwierdzenie, wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{262}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{269}{E:}{}{5}{}{0}{ }
+{270}{Nie wiem, ale wątpię, by przyszło im to łatwo. Start w tych maszynach jest właściwie dość prosty, ale lądowanie to zupełnie inna sprawa, szczególnie dla istot o tak podrzędnych umysłach.}{Nie wiem, ale wątpię, by przyszło im to łatwo. Start w tych maszynach jest właściwie dość prosty, ale lądowanie to zupełnie inna sprawa, szczególnie dla istot o tak podrzędnych umysłach.}{}{}{}{ }
+{271}{Udało mi się zobaczyć, jak latali twoimi maszynami.}{}{5}{lf4 0}{220}{lf4 1 }
+{280}{Jeśli przyniosę ci dowód, że latały, czy mnie wtedy wyszkolisz?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{281}{Jeśli przyniosę ci takie potwierdzenie, wytrenowałbyś mnie do poziomu mistrzowskiego w naprawianiu?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{282}{Jakiego typu dowodu potrzebujesz?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{289}{E:}{}{5}{}{0}{ }
+{290}{Dranie! Jak mogli użyć moich arcydzieł do siania tak bezsensownego zniszczenia?}{Dranie! Jak mogli użyć moich arcydzieł do siania tak bezsensownego zniszczenia?}{}{}{}{ }
+{291}{Mogę powiedzieć, że udało mi się zobaczyć, jak twoje maszyny latały. Czy to by pomogło?}{}{5}{}{240}{ }
+{300}{Musiałbyś przynieść mi mechanizm ładujący i karabin Claringtona.}{Musiałabyś przynieść mi mechanizm ładujący i karabin Claringtona.}{}{}{}{ru2175 }
+{301}{Tak się składa, że mam to wszystko przy sobie.}{}{5}{in5678, in2026}{-2}{ }
+{302}{Zapamiętam to. Miłego dnia. }{}{5}{}{0}{ }
+{310}{Oczywiście! Wszystko dla człowieka, dzięki któremu nie wypędzono mnie z miasta! [Trenuje cię na mistrza naprawiania.]}{Oczywiście! Wszystko dla panienki, dzięki której nie wypędzono mnie z miasta! [Trenuje cię na mistrzynię naprawiania.]}{}{}{}{tr12 3, rp1019 }
+{311}{Dziękuję.}{}{5}{}{126}{ }
+{315}{Walczmy więc na śmierć i życie, żałosny psie!}{Walczmy więc na śmierć i życie, żałosny psie!}{}{}{}{ }
+{320}{Mógłbym ci dać eksperymentalnego mechanicznego pajęczaka, nad którym pracuję. Przyda się w starciu, bo będzie cię automatycznie leczyć!}{Mógłbym ci dać eksperymentalnego mechanicznego pajęczaka, nad którym pracuję. Przyda się w starciu, bo będzie cię automatycznie leczyć!}{}{}{}{ }
+{321}{Czy zapis fotograficzny przedstawiający je w locie byłby wystarczający?}{}{15}{ni5607}{111}{qu1141 2 }
+{322}{Jakieś pomysły, gdzie zacząć poszukiwania?}{}{-14}{ni5607}{116}{qu1141 2 }
+{323}{Oto aparat ze zdjęciami przedstawiającymi je w locie. Czy to wystarczy?}{}{5}{in5607}{121}{in5607 }
+{329}{Nie sądzę, żeby mi się w jakikolwiek sposób przydało to urządzenie.}{}{5}{}{91}{ }
+{330}{To dla mnie przyjemność móc wtajemniczyć cię w arkana mistrzowskiej sztuki naprawiania. [Trenuje cię na mistrza naprawiania.]}{To dla mnie przyjemność móc wtajemniczyć cię w arkana mistrzowskiej sztuki naprawiania. [Trenuje cię na mistrzynię naprawiania.]}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{331}{Dziękuję.}{}{5}{lf15 0}{126}{qu1141 4 }
+{332}{Dziękuję.}{}{5}{lf15 1}{0}{qu1141 4 }
+{340}{[Przekopuje się przez różne części na podłodze.] On tu gdzieś musi być... och, tak! Oto i on! Pierwszy na świecie pajęczak medyczny! [Wręcza ci go.] Och, możesz także wziąć te plany. Na wypadek gdybyś ich kiedykolwiek potrzebował.}{[Przekopuje się przez różne części na podłodze.] On tu gdzieś musi być... och, tak! Oto i on! Pierwszy na świecie pajęczak medyczny! [Wręcza ci go.] Och, możesz także wziąć te plany. Na wypadek gdybyś ich kiedykolwiek potrzebowała.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{342}{Czy mógłbyś mnie też wyszkolić na mistrza naprawiania?}{}{5}{tr12 2, sk12 18}{330}{qu1141 4 }
+{343}{Czy mógłbyś mnie też wyszkolić na mistrza naprawiania?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{349}{Dziękuję.}{}{5}{}{0}{ }
+{350}{Brakuje ci umiejętności potrzebnych do szkolenia na mistrza. Poza tym obawiam się, że wkrótce będę musiał opuścić miasto, zanim wtrącą mnie do więzienia.}{Brakuje ci umiejętności potrzebnych do szkolenia na mistrzynię. Poza tym obawiam się, że wkrótce będę musiał opuścić miasto, zanim wtrącą mnie do więzienia.}{}{}{}{ }
+{351}{Czemu? Co się stało?}{}{5}{ra-8}{42}{ }
+{352}{Czemu? Co się stało?}{}{5}{ra 8}{62}{ }
+{360}{Oczywiście. Wróć do mnie, gdy tylko twoje umiejętności osiągną wymagany poziom.}{Oczywiście. Wróć do mnie, gdy tylko twoje umiejętności osiągną wymagany poziom.}{}{}{}{ }
+{361}{E:}{}{1}{}{0}{ }
+

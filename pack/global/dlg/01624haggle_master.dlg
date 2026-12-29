@@ -1,0 +1,121 @@
+{1}{Witam pana.}{Witam panią.  Wygląda pani wspaniale.}{}{}{}{re 50}
+{2}{Witam ponownie, panie Morat.  Czy mogę panu zadać kilka pytań?}{}{5}{lf1 1}{43}{}
+{3}{I ja ciebie, dobry gnomie.  Czy mogę spytać o twe imię?}{}{5}{lf1 0}{16}{}
+{4}{Witam, gnomie.  Jak się nazywasz?}{}{5}{lf1 0}{16}{}
+{5}{Mam jednak zamiar zapłacić panu za trening tyle, ile pan zażąda.}{}{5}{qu1106 1}{101}{qu1106 2}
+{6}{Nie udało mi się jeszcze zebrać funduszy wystarczających na opłacenie pana...}{}{5}{qu1106 2}{58}{}
+{7}{Udało mi się zebrać sumę, jakiej zażądał pan za szkolenie.}{}{5}{qu1106 2, $$10000}{65}{qu1106 3}
+{8}{Udało mi się zebrać sumę, jakiej zażądał pan za szkolenie.}{}{5}{qu1106 2, $$-9999}{82}{}
+{9}{Ja pytać pan Muurata o coś?}{}{-4}{lf1 1}{43}{}
+{10}{Eee... Cześć.  Jak pan się nazywać?}{}{-4}{lf1 0}{16}{}
+{11}{Ja iść po pieniądz... Potem ty mnie nauczyć.}{}{-4}{qu1106 1}{101}{qu1106 2}
+{12}{Ja wciąż szukać duży pieniądz...  Bardzo trudne.}{}{-4}{qu1106 2}{58}{}
+{13}{Ja mieć dość pieniądz!  Ja mieć dość pieniądz!  Ty mnie teraz nauczyć!}{}{-4}{qu1106 2, $$10000}{65}{qu1106 3}
+{14}{Ja mieć dość pieniądz!  Ja mieć dość pieniądz!  Ty mnie teraz nauczyć!}{}{-4}{qu1106 2, $$-9999}{82}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{J.M. Morat, do usług.  Czy mogę również poznać pańskie miano?}{J.M. Morat, do usług.  Czy mogę również poznać pani miano?}{}{}{}{lf1 1}
+{17}{Ależ oczywiście. Nazywam się @pcname@.}{}{5}{}{24}{}
+{18}{Nazywam się @pcname@.}{}{5}{}{24}{}
+{19}{To pan jest Mistrzem Targu!  Miło mi pana poznać.  Nazywam się @pcname@.}{}{5}{tr9 2, tr9 -2}{54}{}
+{20}{Ty Mistrz Targu!  Ja szukać... Ja znaleźć!   Nazywać się @pcname@.}{}{-4}{tr9 2, tr9 -2}{54}{}
+{21}{Eee... co?}{}{-4}{}{22}{}
+{22}{Pańskie imię.  Proszę, aby mi pan podał swoje imię, jeśli byłby pan łaskaw...}{Pani imię.  Proszę, aby mi pani podała swoje imię, jeśli byłaby pani łaskawa...}{}{}{}{}
+{23}{Aha. Nazywać się @pcname@.}{}{-4}{}{24}{}
+{24}{Co pana sprowadza do tego przybytku, @pcname@?  Pozwolę sobie polecić panu tutejsze piwo.  Jest niewątpliwie najlepsze w Tarancie.}{Co panią sprowadza do tego przybytku, @pcname@?  Pozwolę sobie polecić pani tutejsze piwo.  Jest niewątpliwie najlepsze w Tarancie.}{}{}{}{}
+{25}{Jestem tu od niedawna.  Czy mogę panu zadać kilka pytań?}{}{5}{}{43}{}
+{26}{Chcę się napić.  Mam kilka pytań...}{}{5}{}{43}{}
+{27}{Ja dopiero co tu trafić.  Ja o coś spytać?}{}{-4}{}{43}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Doprawdy!  Cóż za brak kultury!  Chłopcy, zajmijcie się tym degeneratem!}{Doprawdy!  Cóż za brak kultury!  Chłopcy, zajmijcie się tą degeneratką!}{}{}{}{}
+{30}{Ach!  Cuda, które można zobaczyć w Tarancie...!  Jeśli będzie pan miał okazję, to lokomotywa jest obowiązkowym punktem każdego zorganizowanego zwiedzania.}{Ach!  Cuda, które można zobaczyć w Tarancie...!  Jeśli będzie pani miała okazję, to lokomotywa jest obowiązkowym punktem każdego zorganizowanego zwiedzania.}{}{}{}{}
+{31}{Krąży o niej sporo plotek. Z pewnością zadziwi mnie jej potęga.}{}{5}{}{37}{}
+{32}{Technologiczna machina piekielna!  Krąży o niej sporo plotek.}{}{5}{}{37}{}
+{33}{Wątpię, aby była aż tak niesamowita.  Coś jeszcze?}{}{5}{}{37}{}
+{34}{Loko-motyw?  Pewno być ciekawe...  Więcej?}{}{-4}{}{37}{}
+{35}{Zła bestia teknologii!  Ja o niej słyszeć.  Ja nie wiedzieć...}{}{-4}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Odchodząc od technologii, mogę panu polecić Wielką Bibliotekę.  W żadnym innym miejscu nie znajdzie pan tak wielkich zasobów wiedzy!  Można zapomnieć o całym świecie, gdy człowiek zanurzy się w oceanie naszej historii.  Szczerze ją polecam.}{Odchodząc od technologii, mogę pani polecić Wielką Bibliotekę.  W żadnym innym miejscu nie znajdzie pani tak wielkich zasobów wiedzy!  Można zapomnieć o całym świecie, gdy człowiek zanurzy się w oceanie naszej historii.  Szczerze ją polecam.}{}{}{}{}
+{38}{Z radością ją odwiedzę.  Czy mogę spytać o coś innego?}{}{5}{}{43}{}
+{39}{To mi się z pewnością spodoba!  Czy mogę pytać dalej?}{}{5}{}{43}{}
+{40}{Hmm...  Może.  Może coś jeszcze...}{}{5}{}{43}{}
+{41}{Nie wiedzieć.  Ja nie czytać dobrze. Jeszcze pytać?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Ależ oczywiście.  Proszę pytać, o co pan chce...  Odpowiem najlepiej, jak potrafię.}{Ależ oczywiście.  Proszę pytać, o co pani chce...  Odpowiem najlepiej, jak potrafię.}{}{}{}{}
+{44}{Jestem w Tarancie od niedawna.  Co by pan polecił jako warte zwiedzenia?}{}{5}{me 0}{30}{}
+{45}{Chcę osiągnąć mistrzostwo w targowaniu się.  Byłby pan skłonny mnie szkolić?}{}{5}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{46}{Chcę osiągnąć mistrzostwo w targowaniu się.  Byłby pan skłonny mnie szkolić?}{}{5}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{47}{Co może mi pan powiedzieć o tym miejscu?}{}{5}{me 1,  tr9 -1}{30}{}
+{48}{Jest pan naprawdę troszkę zbyt miły.  Z przykrością zawiadamiam pana, że za chwilę pan zginie...}{}{5}{}{}{co, fl 29}
+{49}{Ja tu być pierwszy raz.  Co ja robić najpierw?}{}{-4}{}{30}{}
+{50}{Ty mnie nauczyć?  Ja być Mistrz, jak ty?}{}{-4}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{51}{Ty mnie nauczyć?  Ja być Mistrz, jak ty?}{}{-4}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{52}{Ty być zbyt miły.  Coś być nie tak.  Ja cię teraz zabić.}{}{-4}{}{}{co, fl 29}
+{53}{E:}{}{1}{}{0}{}
+{54}{Owszem.  Jestem znany jako Mistrz Targu.  Aby o mnie usłyszeć, musiał pan przejść jakąś zorganizowaną formę doskonalenia się w tej dziedzinie. A więc jest pan w niej ekspertem?}{Owszem.  Jestem znany jako Mistrz Targu.  Aby o mnie usłyszeć, musiała pani przejść jakąś zorganizowaną formę doskonalenia się w tej dziedzinie. A więc jest pani w niej ekspertem?}{}{}{}{}
+{55}{Tak!  Bardzo pilnie się uczę.  Czy mogę pana prosić o przysługę?}{}{5}{}{43}{}
+{56}{Taaa!  Ja eks-pert!  Ja dobrze umieć!  Ja o coś poprosić?}{}{-4}{}{43}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Proszę się nie przejmować.  Będę tu czekał, aż zbierze pan potrzebną sumę.  Ach, emerytura będzie wspaniała!...}{Proszę się nie przejmować.  Będę tu czekał, aż zbierze pani potrzebną sumę.  Ach, emerytura będzie wspaniała!...}{}{}{}{}
+{59}{Będę nadal dążyć do postawionego przez pana celu.  Nie mogę się doczekać mojego szkolenia.}{}{5}{}{0}{}
+{60}{To zbyt męczące.  Może będzie łatwiej, gdy pana po prostu zabiję...}{}{5}{}{}{co, fl 29}
+{61}{Do-oo-bra.  Ja zebrać piniondz. Potem ty mnie nauczyć.}{}{-4}{}{0}{}
+{62}{K:}{}{1}{}{43}{}
+{63}{To być za trudne.  Łatwiej, jak ty trup...}{}{-4}{}{}{co, fl 29}
+{64}{E:}{}{1}{}{0}{}
+{65}{Brawo, mój drogi!  Wiedziałem, że może się panu udać.  Tak właśnie czułem, że jest pan pierwszym od dłuższego czasu uczniem, który ma dość wytrwałości, aby osiągnąć mistrzostwo w targowaniu się.  Czy mogę prosić o złoto?}{O to chodzi, proszę pani!  Wiedziałem, że może się pani udać.  Tak właśnie czułem, że jest pani pierwszą od dłuższego czasu uczennicą, która ma dość wytrwałości, aby osiągnąć mistrzostwo w targowaniu się.  Czy mogę prosić o złoto?}{}{}{}{}
+{66}{Tak.  Zadanie było dosyć trudne.  Proszę...}{}{5}{}{71}{$$ -10000}
+{67}{Proszę, panie Morat.  Wracając do sprawy szkolenia...}{}{5}{}{71}{$$ -10000}
+{68}{Biorąc pod uwagę cały ten wysiłek sądzę, że pieniądze lepiej zostawię dla siebie! }{}{5}{}{}{co, fl 29}
+{69}{Masz.  To być bardzo trudno zebrać!}{}{-4}{}{71}{$$ -10000}
+{70}{Ja chyba to zatrzymać.  Trudno być to pozbierać.  Zamiast tego cię zabić...}{}{-4}{}{}{co, fl 29}
+{71}{Doskonała robota!  Naprawdę doskonała!  Teraz rzeczywiście podzielę się z panem moimi tajemnicami i uczynię z pana Mistrza Targu.  Proszę słuchać uważnie... Aby osiągnąć mistrzostwo w sztuce targowania się, wystarczy tylko zdać sobie sprawę, że ludzie kierują się niskimi pobudkami.  Proszę im odpowiednio pochlebić i zjednać ich sobie, a sprzedadzą panu wszystko!}{Doskonała robota!  Naprawdę doskonała!  Teraz rzeczywiście podzielę się z panią moimi tajemnicami i uczynię z pani Mistrzynię Targu.  Proszę słuchać uważnie... Aby osiągnąć mistrzostwo w sztuce targowania się, wystarczy tylko zdać sobie sprawę, że ludzie kierują się niskimi pobudkami.  Proszę im odpowiednio pochlebić i zjednać ich sobie, a sprzedadzą pani wszystko!}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{72}{Jest pan bardzo mądry, panie Morat.  Zapamiętam sobie pańskie słowa.}{}{5}{}{76}{}
+{73}{Tylko tyle?!  Dostałeś wszystkie te pieniądze za TO?!  Broń się!}{}{5}{}{}{co, fl 29}
+{74}{Ty mądry.  Ja dobrze słuchać... Teraz ja Mistrz!}{}{-4}{}{76}{}
+{75}{To wszystko?!  Ty nie mówić nic nowe!  Ja cię teraz pobić, brać z powrotem piniondz!}{}{-4}{}{}{co, fl 29}
+{76}{Dodatkowo pozwoli pan, że przekażę panu mojego "tajnego pomocnika".  Proszę.  Nazywam go moim "Pierścieniem Mistrza Targu".  Jeśli będzie się pan spodziewał trudnej i ważnej transakcji, niech pan go zawsze nosi!  Druga strona zrobi wszystko, czego pan zechce!  Życzę panu szczęścia...  Od dziś jestem na emeryturze!}{Dodatkowo pozwoli pani, że przekażę pani mojego "tajnego pomocnika".  Proszę.  Nazywam go moim "Pierścieniem Mistrza Targu".  Jeśli będzie się pani spodziewała trudnej i ważnej transakcji, niech pani go zawsze nosi!  Druga strona zrobi wszystko, czego pani zechce!  Życzę pani szczęścia.  Od dziś jestem na emeryturze!}{}{}{}{in -2817}
+{77}{Dziękuję za przekazaną wiedzę i podarek, panie Morat.}{}{5}{}{0}{}
+{78}{Świetnie.  Teraz się pana pozbędę i odzyskam moje złoto...}{}{5}{}{}{co, fl 29}
+{79}{Ja dziękować, pan Muuraty.  Ja być teraz Mistrz!  Fajno!  Cześć!}{}{-4}{}{0}{}
+{80}{Ojejku!  Ja Mistrz. Teraz ty umrzeć, a ja zabrać moja piniondz.}{}{-4}{}{}{co, fl 29}
+{81}{E:}{}{1}{}{0}{}
+{82}{O, chwileczkę.  Obawiam się, że niewłaściwie obliczył pan sumę.  Wygląda na to, że brakuje kilku monet.  Bardzo proszę wrócić tu z całą sumą.}{O, chwileczkę.  Obawiam się, że niewłaściwie obliczyła pani sumę.  Wygląda na to, że brakuje kilku monet.  Bardzo proszę wrócić tu z całą sumą.}{}{}{}{}
+{83}{Och, tak mi przykro...  Wrócę z właściwą kwotą.}{}{5}{}{0}{}
+{84}{O ma głupoto...  Zupełnie wyleciało mi z głowy, żeby cię zabić...  Niech no naprawię tę pomyłkę...}{}{5}{}{}{co, fl 29}
+{85}{Uch.  Ups!  Ja pewno źle policzyć.  Ja iść po więcej.}{}{-4}{}{0}{}
+{86}{Nie!  Ty źle liczyć!  Kłamca!  Ja cię teraz dorwać!}{}{-4}{}{}{co, fl 29}
+{87}{Może chciałby pan nieco się podszkolić i zdobyć status Mistrza Targu?  Z pewnością dysponuje pan odpowiednim doświadczeniem.  Wydaje mi się, że to pozycja wprost dla pana stworzona.  Jednak muszę pana prosić o przysługę, zanim zacznę pana nauczać...}{Może chciałaby pani nieco się podszkolić i zdobyć status Mistrzyni Targu?  Z pewnością dysponuje pani odpowiednim doświadczeniem.  Wydaje mi się, że to pozycja wprost dla pani stworzona.  Jednak muszę panią prosić o przysługę, zanim zacznę panią nauczać...}{}{}{}{}
+{88}{Co mam zrobić?}{}{5}{}{91}{}
+{89}{Co ja mieć robić?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Jestem mistrzem w sztuce targowania się od bardzo, bardzo dawna.  Mam już tego dość.  Bardzo chętnie opuszczę zajmowaną dotąd pozycję i przejdę na emeryturę.  Z radością przekażę panu moje stanowisko Mistrza Targu, pod warunkiem, że dostarczy mi pan 10000 sztuk złota, które pozwolą mi na odejście na emeryturę i życie na poziomie, do jakiego zdążyłem się już przyzwyczaić.  Co pan na to?}{Jestem mistrzem w sztuce targowania się od bardzo, bardzo dawna.  Mam już tego dość.  Bardzo chętnie opuszczę zajmowaną dotąd pozycję i przejdę na emeryturę.  Z radością przekażę pani moje stanowisko Mistrza Targu, pod warunkiem, że dostarczy mi pani 10000 sztuk złota, które pozwolą mi na odejście na emeryturę i życie na poziomie, do jakiego zdążyłem się już przyzwyczaić.  Co pani na to?}{}{}{}{qu1106 1}
+{92}{To spora suma.  Ale zbiorę ją, jeśli takie ma pan życzenie.}{}{5}{$$-9999}{101}{qu1106 2}
+{93}{Już dysponuję odpowiednią gotówką!  Zaczynamy naukę?}{}{5}{$$10000}{113}{qu1106 2}
+{94}{Muszę się nad tym poważnie zastanowić.  To bardzo duża suma.}{}{5}{}{0}{}
+{95}{Może ci pomóc rozstać się z życiem?! Będzie taniej!}{}{5}{}{}{co, fl 29}
+{96}{Rany! Mnóstwo duża piniondz.  Ale ja zebrać, jak ty chcieć...}{}{-4}{$$-9999}{101}{qu1106 2}
+{97}{Ja mieć taki piniondz.  Ja chcieć nauka.}{}{-4}{$$10000}{113}{qu1106 2}
+{98}{Uch.  To duża piniondz.  Ja się namyśleć, potem wrócić.}{}{-4}{}{0}{}
+{99}{To za dużo!  Ja nie zebrać...  Może ja tylko cię zabić?}{}{-4}{}{}{co, fl 29}
+{100}{E:}{}{1}{}{0}{}
+{101}{Wspaniale!  Z pewnością mężczyzna o pańskich umiejętnościach nie będzie miał żadnych problemów z zebraniem takiej sumy.  Proszę wrócić, gdy się to panu uda, a wyszkolę pana.  Będzie pan najlepszym Mistrzem Targu w historii! Jestem tego pewien.}{Wspaniale!  Z pewnością kobieta o pani umiejętnościach nie będzie miała żadnych problemów z zebraniem takiej sumy.  Proszę wrócić, gdy się to pani uda, a wyszkolę panią.  Będzie pani najlepszą Mistrzynią Targu w historii! Jestem tego pewien.}{}{}{}{}
+{102}{Dziękuję panu, panie Morat.  Wkrótce powrócę ze złotem.}{}{5}{}{0}{}
+{103}{Dobra.  Ja iść po piniondz...  Potem ty mnie trenować.  Dobrze.}{}{-4}{}{0}{}
+{104}{K:}{}{1}{}{43}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Hmm.  Tak.  Widzę, że jest pan Ekspertem Targowania się, co samo w sobie jest dużym osiągnięciem.  Niestety obawiam się, że poziom pańskich umiejętności nie jest wystarczający do osiągnięcia mistrzostwa.  Proszę pana, @pcname@, aby podwyższył pan najpierw swe umiejętności Targowania się.  Wtedy ponownie rozważę pańską prośbę.  Z niecierpliwością oczekuję na pański powrót...}{Hmm.  Tak.  Widzę, że jest pani Ekspertem Targowania się, co samo w sobie jest dużym osiągnięciem.  Niestety obawiam się, że poziom pani umiejętności nie jest wystarczający do osiągnięcia mistrzostwa.  Proszę panią, @pcname@, aby podwyższyła pani najpierw swe umiejętności Targowania się.  Wtedy ponownie rozważę pani prośbę.  Z niecierpliwością oczekuję na pani powrót...}{}{}{}{}
+{107}{Dziękuję.  Wrócę wkrótce.}{}{5}{}{0}{}
+{108}{Co?!  Ta wyniosłość mnie obraża.  Broń się!}{}{5}{}{}{co, fl 29}
+{109}{Dzięki.  Ja się poprawić, potem wrócić.}{}{-4}{}{0}{}
+{110}{K:}{}{1}{}{43}{}
+{111}{Co?  Ja jeszcze nie dość umieć?  Ja ci zaraz pokazać!}{}{-4}{}{}{co, fl 29}
+{112}{E:}{}{1}{}{0}{}
+{113}{Wspaniale!  Każdy, kto ma na tyle przezorności, by odkładać odpowiednią sumę pieniędzy na nadarzające się okazje, poradzi sobie jako Mistrz Targu. Jestem tego pewien!}{Wspaniale!  Każdy, kto ma na tyle przezorności, by odkładać odpowiednią sumę pieniędzy na nadarzające się okazje, poradzi sobie jako Mistrz Targu. Jestem tego pewien!}{}{}{}{}
+{114}{Dziękuję.  Co mi pan może jeszcze poradzić?}{}{5}{}{116}{$$ -10000}
+{115}{Ja dziękować.  Ja chcieć usłyszeć więcej.}{}{-4}{}{116}{$$ -10000}
+{116}{Proszę słuchać uważnie... Aby zostać mistrzem w sztuce targowania się, wystarczy tylko zdać sobie sprawę, że ludzie kierują się niskimi pobudkami.  Proszę im odpowiednio pochlebić i zjednać ich sobie, a sprzedadzą panu wszystko! Przy właściwym zastosowaniu ta prosta tajemnica negocjacji podniesie pański status do Mistrza Targu.}{Proszę słuchać uważnie... Aby zostać mistrzem w sztuce targowania się, wystarczy tylko zdać sobie sprawę, że ludzie kierują się niskimi pobudkami.  Proszę im odpowiednio pochlebić i zjednać ich sobie, a sprzedadzą pani wszystko! Przy właściwym zastosowaniu ta prosta tajemnica negocjacji uczyni z pani Mistrzynię Targu.}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{117}{Jest pan bardzo mądry, panie Morat.  Zapamiętam sobie pańskie słowa.}{}{5}{}{76}{}
+{118}{Tylko tyle?!  Dostałeś wszystkie te pieniądze za to?!  Broń się!}{}{5}{}{}{co, fl 29}
+{119}{Ty mądry.  Ja dobrze słuchać... Teraz ja Mistrz!}{}{-4}{}{76}{}
+{120}{To wszystko?!?  Ty nie mówić nic nowe!  Ja cię teraz pobić i zabrać mój piniondz!}{}{-4}{}{}{co, fl 29}
+

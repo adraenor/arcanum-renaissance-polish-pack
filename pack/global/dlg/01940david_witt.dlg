@@ -1,0 +1,162 @@
+{1}{G:}{}{}{}{}{} 
+{2}{Witaj, panie. Czy mogę spytać o twe imię?}{}{5}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{3}{Hm... Zastanawiało mnie, kim jesteś i co tutaj robisz?}{}{5}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{4}{Witaj ponownie, Davidzie. Czy mogę ci zadać kilka pytań?}{}{5}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{5}{Hmm! Mam do ciebie kilka pytań, Davidzie...}{}{5}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{6}{Nie udało mi się jeszcze odkryć, co zabija twoje króliki...}{}{5}{QU1137 2}{93}{} 
+{7}{Już wiem, co się działo z twoimi królikami...}{}{5}{QU1137 3}{97}{} 
+{8}{Witaj, Davidzie.}{}{5}{QU1137 4, lf4 0, gf2377 1}{}{fl 151} 
+{9}{Witaj ponownie, Davidzie. Czy mogę ci zadać kilka pytań?}{}{5}{lf4 1, gf2377 1}{}{co, fl 143} 
+{10}{Nie mam jeszcze lekarstwa dla Cynthii...}{}{5}{QU1138 2, ni3605}{152}{} 
+{11}{Mam lekarstwo dla Cynthii!}{}{5}{qa1138 1, in3605}{156}{} 
+{12}{Witaj, Davidzie.}{}{5}{QU1138 4}{166}{} 
+{13}{Witaj, Davidzie.}{}{5}{QU1138 6}{}{co, fl 143} 
+{14}{Uch... cześć. Ja pytać twoje imię?}{}{-4}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{15}{Uch... jak się nazywać?}{}{-4}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{} 
+{16}{Eee... Cześć, David. Ja o coś zapytać?}{}{-4}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{17}{Eee... Ja o coś David zapytać?}{}{-4}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{} 
+{18}{Ja jeszcze nie wiedzieć, co krzywdzić królik...}{}{-4}{QU1137 2}{93}{} 
+{19}{Ja odkryć, co krzywdzić królik...}{}{-4}{QU1137 3}{97}{} 
+{20}{Eee... Cześć David.}{}{-4}{QU1137 4, lf4 0, gf2377 1}{}{fl 151} 
+{21}{Eee... Cześć David. Ja o coś zapytać?}{}{-4}{lf4 1, gf2377 1}{}{co, fl 143} 
+{22}{Ja jeszcze nie mieć rzeczy dla twoje dziecko...}{}{-4}{QU1138 2, ni3605}{152}{} 
+{23}{Ja mieć rzecz dla twoje dziecko!}{}{-4}{qa1138 1, in3605}{156}{} 
+{24}{Eee... Cześć, David.}{}{-4}{QU1138 4}{166}{} 
+{25}{Eee... Cześć, David.}{}{-4}{QU1138 6}{}{co, fl 143} 
+{26}{E:}{}{1}{}{0}{} 
+{35}{Nazywam się David Wit i jestem właścicielem tej farmy.}{Nazywam się David Wit i jestem właścicielem tej farmy.}{}{}{}{lf1 1} 
+{36}{Co na niej uprawiasz?}{}{5}{}{39}{} 
+{37}{Co ty uprawiać na farma?}{}{-4}{}{39}{} 
+{38}{E:}{}{1}{}{0}{} 
+{39}{Hm. Właściwie niczego tutaj nie uprawiam. To ferma zwierząt futerkowych... hoduję króliki. Moje futra uważane są za najmilsze w dotyku i najlepsze jakościowo okrycia w całym kraju! Moje produkty odnajdziesz we wszystkich najlepszych garderobach... jako ozdobniki kobiecych sukni balowych, podszycia męskich zimowych płaszczy... futra z mojej farmy otulają dzieci dostojników, które dopiero co przyszły na ten świat.}{Hm. Właściwie niczego tutaj nie uprawiam. To ferma zwierząt futerkowych... hoduję króliki. Moje futra uważane są za najmilsze w dotyku i najlepsze jakościowo okrycia w całym kraju! Moje produkty odnajdziesz we wszystkich najlepszych garderobach... jako ozdobniki kobiecych sukni balowych, podszycia męskich zimowych płaszczy... futra z mojej farmy otulają dzieci dostojników, które dopiero co przyszły na ten świat.}{}{}{}{} 
+{40}{Ojej. Wychodzi na to, że całkiem nieźle sobie tutaj radzisz.}{}{5}{}{45}{} 
+{41}{Futra! Wielu przychodzi tutaj protestować?}{}{5}{}{87}{} 
+{42}{Ojej. Ty bogaty?}{}{-4}{}{45}{} 
+{43}{Futra! Ty widzieć wielu, co nie lubić krzywdzić królik?}{}{-4}{}{87}{} 
+{44}{E:}{}{1}{}{0}{} 
+{45}{Tia... Dobrze się wiodło mnie i mojej córce. Przynajmniej do niedawna...}{Tia... Dobrze się wiodło mnie i mojej córce. Przynajmniej do niedawna...}{}{}{}{} 
+{46}{Wiodło? Co się stało?}{}{5}{}{49}{} 
+{47}{Co się stało?}{}{-4}{}{49}{} 
+{48}{E:}{}{1}{}{0}{} 
+{49}{Ostatnimi czasy zaczęło się dziać coś bardzo dziwnego. Każdej nocy jeden z moich królików jest mordowany i częściowo pożerany. Wszystkie znaki wskazują na jakąś dużą bestię, ale nikomu innemu w okolicy nic takiego się nie przydarzyło. Nikt też nie widział niczego dziwnego. Byłbym bardzo wdzięczny, gdybyś pomógł mi rozwiązać ten problem - oczywiście jeśli masz trochę czasu.}{Ostatnimi czasy zaczęło się dziać coś bardzo dziwnego. Każdej nocy jeden z moich królików jest mordowany i częściowo pożerany. Wszystkie znaki wskazują na jakąś dużą bestię, ale nikomu innemu w okolicy nic takiego się nie przydarzyło. Nikt też nie widział niczego dziwnego. Byłbym bardzo wdzięczny, gdybyś pomogła mi rozwiązać ten problem - oczywiście jeśli masz trochę czasu.}{}{}{}{QU1137 1} 
+{50}{Spróbuję. Jak długo to się już dzieje?}{}{5}{}{53}{QU1137 2} 
+{51}{Ja spróbować. To się dziać długo?}{}{-4}{}{53}{QU1137 2} 
+{52}{F:}{}{1}{}{0}{} 
+{53}{Zabójstwa zaczęły się, kiedy księżyc był po raz ostatni w tej samej kwadrze... Jeśli będzie się to dalej dziać tak szybko, to za kolejne dwa cykle będę zrujnowany! Króliki mnożą się szybko... ale nie tak szybko!}{Zabójstwa zaczęły się, kiedy księżyc był po raz ostatni w tej samej kwadrze... Jeśli będzie się to dalej dziać tak szybko, to za kolejne dwa cykle będę zrujnowany! Króliki mnożą się szybko... ale nie tak szybko!}{}{}{}{} 
+{54}{A może to pies? Masz psa? ...albo może to wilk?}{}{5}{}{59}{} 
+{55}{Mieszkasz tu sam?}{}{5}{}{65}{} 
+{56}{Ty mieć psa? Albo mieć wilka?}{}{-4}{}{59}{} 
+{57}{Ty tu jeden sam?}{}{-4}{}{65}{} 
+{58}{E:}{}{1}{}{0}{} 
+{59}{Wilków nie ma w promieniu kilku mil. Nie trzymam żadnego psa... kiedyś już tego próbowałem. Za dużo roboty, aby oduczyć je straszenia królików. Jednak nigdy nie miałem takiego, który by je pożerał...}{Wilków nie ma w promieniu kilku mil. Nie trzymam żadnego psa... kiedyś już tego próbowałem. Za dużo roboty, aby oduczyć je straszenia królików. Jednak nigdy nie miałem takiego, który by je pożerał...}{}{}{}{} 
+{60}{Czy ktoś jeszcze mieszka tutaj z tobą?}{}{5}{}{65}{} 
+{61}{Hmm... A to zagadka... Jest tu jeszcze ktoś, z kim mogę porozmawiać?}{}{5}{}{65}{} 
+{62}{Ty tu jeden sam?}{}{-4}{}{65}{} 
+{63}{Hmm... a to dziw. Ja móc rozmawiać z kto inny o tym?}{}{-4}{}{65}{} 
+{64}{E:}{}{1}{}{0}{} 
+{65}{Mieszka ze mną moja córka. Możesz z nią porozmawiać, jeśli chcesz. Niejednej nocy znika gdzieś z domu... Podejrzewam, że wykrada się, aby spotkać się ze swoim narzeczonym. [Puszcza oko.] Ach... być znowu młodym...}{Mieszka ze mną moja córka. Możesz z nią porozmawiać, jeśli chcesz. Niejednej nocy znika gdzieś z domu... Podejrzewam, że wykrada się, aby spotkać się ze swoim narzeczonym. [Puszcza oko.] Achh... być znowu młodym...}{}{}{}{lf3 1} 
+{66}{Pozwól mi z nią porozmawiać. Zobaczę czy uda mi się dowiedzieć czegoś jeszcze.}{}{5}{}{0}{} 
+{67}{Ja z nią rozmawiać. Może ona coś widzieć.}{}{-4}{}{0}{} 
+{68}{E:}{}{1}{}{0}{} 
+{69}{@pcname@, co mogę dla ciebie zrobić?}{@pcname@, co mogę dla ciebie zrobić?}{}{}{}{} 
+{70}{Co się ostatnio działo na farmie?}{}{5}{QB1137 1}{49}{} 
+{71}{Czy w związku z rosnącą świadomością społeczną masz wielu protestujących?}{}{5}{lf2 0}{87}{} 
+{72}{Czy ktoś jeszcze mieszka tutaj z tobą?}{}{5}{lf3 0}{65}{} 
+{73}{Coś się tu dziać ciekawe?}{}{-4}{QB1137 1}{49}{} 
+{74}{Ty widzieć wielu, co nie lubić, jak ty krzywdzić królik?}{}{-4}{lf2 0}{87}{} 
+{75}{Ty tu jeden sam?}{}{-4}{lf3 0}{65}{} 
+{76}{T:15, 13, 12}{}{1}{}{78}{} 
+{77}{E:}{}{1}{}{0}{} 
+{78}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{} 
+{79}{Co się ostatnio działo na farmie?}{}{5}{QB1137 1}{49}{} 
+{80}{Czy w związku z rosnącą świadomością społeczną masz wielu protestujących?}{}{5}{lf2 0}{87}{} 
+{81}{Czy ktoś jeszcze mieszka tutaj z tobą?}{}{5}{lf3 0}{65}{} 
+{82}{Coś się tu dziać ciekawe?}{}{-4}{QB1137 1}{49}{} 
+{83}{Ty widzieć wielu, co nie lubić, jak ty krzywdzić królik?}{}{-4}{lf2 0}{87}{} 
+{84}{Ty tu jeden sam?}{}{-4}{lf3 0}{65}{} 
+{85}{T:15, 13, 12}{}{1}{}{78}{} 
+{86}{E:}{}{1}{}{0}{} 
+{87}{Doskonale wiem, jak się rozprawiać z tymi cholernymi bufoniastymi typkami... [Poklepuje pistolet w kaburze przy biodrze.]}{Doskonale wiem, jak się rozprawiać z tymi cholernymi bufoniastymi typkami... [Poklepuje pistolet w kaburze przy biodrze.]}{}{}{}{} 
+{88}{O rety...}{}{5}{}{78}{} 
+{89}{I:}{}{1}{}{78}{re-5} 
+{90}{Dokładnie tak.}{}{5}{}{78}{} 
+{91}{Eee... Och!}{}{-4}{}{78}{} 
+{92}{To dobrze... ja lubić!}{}{-4}{}{78}{} 
+{93}{To takie frustrujące! ...Nie potrafię tego rozgryźć. Jeśli wkrótce czegoś nie odkryjemy, będę zrujnowany...}{To takie frustrujące! ...Nie potrafię tego rozgryźć. Jeśli wkrótce czegoś nie odkryjemy, będę zrujnowany...}{}{}{}{} 
+{94}{Będę dalej szukać. Żegnaj.}{}{5}{}{0}{} 
+{95}{Ja dalej szukać.}{}{-4}{}{0}{} 
+{96}{E:}{}{1}{}{0}{} 
+{97}{Naprawdę? Co? Co to takiego?}{Naprawdę? Co? Co to takiego?}{}{}{}{} 
+{98}{Obawiam się, że to sprawka twojej córki...}{}{5}{gf2377 0}{103}{} 
+{99}{Obawiam się, że to sprawka wilkołaka...}{}{5}{gf2377 1}{125}{} 
+{100}{Mi być przykro... Chodzić o twoje dziecko...}{}{-4}{gf2377 0}{103}{} 
+{101}{Mi być przykro... To być wilkołak.}{}{-4}{gf2377 1}{125}{} 
+{102}{E:}{}{1}{}{0}{} 
+{103}{[Z niedowierzaniem] Moja córka! O czym ty mówisz, panie?}{[Z niedowierzaniem] Moja córka! O czym ty mówisz, pani?}{}{}{}{} 
+{104}{Przykro mi, że muszę ci o tym powiedzieć... ale stała się wilkołakiem.}{}{5}{}{107}{} 
+{105}{Ona, eee... Yyy... Być wilczyłak.}{}{-4}{}{107}{} 
+{106}{E:}{}{1}{}{0}{} 
+{107}{Wilkołak! O nie! Tylko nie moje maleństwo! To niemożliwe! Co mamy robić?}{Wilkołak! O nie! Tylko nie moje maleństwo! To niemożliwe! Co mamy robić?}{}{}{}{qu1137 4} 
+{108}{Prawdopodobnie będziemy musieli ją zabić...}{}{5}{}{110}{} 
+{109}{Ona musieć umrzeć...}{}{-4}{}{110}{} 
+{110}{Nie! Nie krzywdź jej! Po śmierci jej matki ona jest wszystkim, co mi pozostało na tym świecie... Proszę! Jesteś wędrowcem... Może słyszałeś o jakimś lekarstwie?}{Nie! Nie krzywdź jej! Po śmierci jej matki ona jest wszystkim, co mi pozostało na tym świecie... Proszę! Dużo wędrujesz... Może słyszałaś o jakimś lekarstwie?}{}{}{}{} 
+{111}{Nie. Nie zdarzyło mi się.}{}{5}{}{116}{} 
+{112}{Nie. Nie zdarzyło mi się. Musimy ją zabić, zanim kogoś skrzywdzi!}{}{5}{}{116}{} 
+{113}{Nie. Ja nie wiedzieć.}{}{-4}{}{116}{} 
+{114}{Nie. Ja nie wiedzieć. Ona musieć umrzeć! Żeby kogoś jeszcze nie skrzywdzić...}{}{-4}{}{116}{} 
+{115}{E:}{}{1}{}{0}{} 
+{116}{Proszę cię, panie... jeśli kiedyś w swoich podróżach natrafisz przypadkiem na lekarstwo, pomyśl o nas. Słyszałem, że w wielkim mieście magów, Tulii, można znaleźć niezwykłe lekarstwa. Może gdybyś tam poszukał... Ale nie krzywdź jej! Będę ją zamykać na noc! Przysięgam, że będę! Nikomu nic złego nie zrobi.}{Proszę cię, pani... jeśli kiedyś w swoich podróżach natrafisz przypadkiem na lekarstwo, pomyśl o nas. Słyszałem, że w wielkim mieście magów, Tulii, można znaleźć niezwykłe lekarstwa. Może gdybyś tam poszukała... Ale nie krzywdź jej! Będę ją zamykać na noc! Przysięgam, że będę! Nikomu nic złego nie zrobi.}{}{}{}{QU1138 1} 
+{117}{Nie skrzywdzę jej. Jeśli kiedykolwiek znajdę lekarstwo, wrócę z nim.}{}{5}{}{122}{QU1138 2} 
+{118}{To jest zbyt niebezpieczne! Ona musi umrzeć!}{}{5}{}{}{co, fl 124} 
+{119}{Dobra. Ja jej nie krzywdzić. Jak ja znaleźć... to przynieść.}{}{-4}{}{122}{QU1138 2} 
+{120}{Nie! Ona skrzywdzić kogoś! Ona musieć umrzeć!}{}{-4}{}{}{co, fl 124} 
+{121}{E:}{}{1}{}{0}{} 
+{122}{Och, dziękuję ci, @pcname@! Dziękuję! Muszę cię teraz opuścić. Idę porozmawiać z Cynthią. To będzie dla niej straszne przeżycie. Będę się modlić, abyś wrócił do nas jak najszybciej. Żegnaj.}{Och, dziękuję ci, @pcname@! Dziękuję! Muszę cię teraz opuścić. Idę porozmawiać z Cynthią. To będzie dla niej straszne przeżycie. Będę się modlić, abyś wróciła do nas jak najszybciej. Żegnaj.}{}{}{}{} 
+{123}{E:}{}{1}{}{0}{} 
+{124}{Po moim trupie!}{Po moim trupie!}{}{}{}{} 
+{125}{Wilkołak! A niech mnie! To by tłumaczyło, dlaczego nikt nigdy nie widział niczego podczas dnia, prawda? Mam nadzieję, że zabiłeś tego potwora?}{Wilkołak! A niech mnie! To by tłumaczyło, dlaczego nikt nigdy nie widział niczego podczas dnia, prawda? Mam nadzieję, że zabiłaś tego potwora?}{}{}{}{} 
+{126}{Tak. Ale...}{}{5}{}{131}{qu1137 4} 
+{127}{Tak. Nie będzie cię już niepokoić. Muszę ruszać w drogę...}{}{5}{}{145}{qu1137 4} 
+{128}{Tia. Ale...}{}{-4}{}{131}{qu1137 4} 
+{129}{Tia. To już nie krzywdzić królik. Ja teraz iść...}{}{-4}{}{145}{qu1137 4} 
+{130}{E:}{}{1}{}{0}{} 
+{131}{Ale? Ale co? [Na jego twarzy maluje się zrozumienie] Nie! Powiedz mi, że to nie była ona! Kto był wilkołakiem?}{Ale? Ale co? [Na jego twarzy maluje się zrozumienie] Nie! Powiedz mi, że to nie była ona! Kto był wilkołakiem?}{}{}{}{} 
+{132}{Obawiam się, że jest tak jak właśnie podejrzewałeś... To Cynthia zmieniała się w wilkołaka.}{}{5}{}{137}{} 
+{133}{Gdy udało mi się zabić potwora, przemienił się w twoją córkę...}{}{5}{}{137}{} 
+{134}{Tia. To twoje dziecko...}{}{-4}{}{137}{} 
+{135}{Ja zabić wilkołak, on zmienić się w twoje dziecko...}{}{-4}{}{137}{} 
+{136}{E:}{}{1}{}{0}{} 
+{137}{[Zdruzgotany rozpaczą] NIEEEEE! To niemożliwe! Tylko nie moje dziecko! Moja słodka, mała córeczka! [Nagle patrzy na ciebie szalonym wzrokiem.] Ty! Zabiłeś moją córkę!}{[Zdruzgotany rozpaczą] NIEEEEE! To niemożliwe! Tylko nie moje dziecko! Moja słodka, mała córeczka! [Nagle patrzy na ciebie szalonym wzrokiem.] Ty! Zabiłaś moją córkę!}{}{}{}{} 
+{138}{Tak mi przykro! Nie było mi wiadomo, że to ona...}{}{5}{}{}{fl 144} 
+{139}{Była wilkołakiem! Musiała umrzeć!}{}{5}{}{}{co, fl 143} 
+{140}{Mi być przykro! Ja nie wiedzieć, że to ona...}{}{-4}{}{}{fl 144} 
+{141}{Ona wilczyłak! Ona musi umrzeć!}{}{-4}{}{}{co, fl 143} 
+{142}{E:}{}{1}{}{0}{} 
+{143}{[W szaleństwie z rozpaczy] Zabiłeś moją córkę! Zabiłeś moją córkę!}{[W szaleństwie z rozpaczy] Zabiłaś moją córkę! Zabiłaś moją córkę!}{}{}{}{} 
+{144}{[Szlocha niepohamowanie] Wiem... Wiem, że to nie była twoja wina... Jak to się stało? Proszę! Idź! Idź już sobie! Chcę... muszę zostać sam...}{[Szlocha niepohamowanie] Wiem... Wiem, że to nie była twoja wina... Jak to się stało? Proszę! Idź! Idź już sobie! Chcę... muszę zostać sam...}{}{}{}{} 
+{145}{Tak szybko? Czekaj! Masz, weź 350 monet za to, że mi pomogłeś. Wiem, że nie jest to wiele, ale to chociaż tyle, co mogę zrobić. Okazałeś się taki pomocny! Cynthia się na pewno ucieszy, że jej ukochane króliki nie są już w niebezpieczeństwie! Oby szczęście sprzyjało ci w podróżach. Dziękuję ci, @pcname@!}{Tak szybko? Czekaj! Masz, weź 350 monet za to, że mi pomogłaś. Wiem, że nie jest to wiele, ale to chociaż tyle, co mogę zrobić. Okazałaś się taka pomocna! Cynthia się na pewno ucieszy, że jej ukochane króliki nie są już w niebezpieczeństwie! Oby szczęście sprzyjało ci w podróżach. Dziękuję ci, @pcname@!}{}{}{}{$$350} 
+{146}{Eee... dobrze. Na pewno będzie szczęśliwa. Żegnaj.}{}{5}{}{0}{} 
+{147}{Hm... Dzięki. Wilkołak nie będzie cię już więcej niepokoił. Ale...}{}{5}{}{131}{lf4 1} 
+{148}{Eee... dobra. Ona zadowolona. Yyy... Pa-pa.}{}{-4}{}{0}{} 
+{149}{Hm... Dzięki. To już nie krzywdzić królik. Ale...}{}{-4}{}{131}{lf4 1} 
+{150}{E:}{}{1}{}{0}{} 
+{151}{Odejdź stąd! Wiem, że zrobiłeś tylko to, o co cię poprosiłem... Ale nigdy ci nie wybaczę tego, że zabiłeś Cynthię. Precz stąd.}{Odejdź! Wiem, że zrobiłaś tylko to, o co cię poprosiłem... Ale nigdy ci nie wybaczę tego, że zabiłaś Cynthię. Precz stąd.}{}{}{}{} 
+{152}{Musi gdzieś być jakieś lekarstwo! Proszę, @pcname@, nie zaprzestawaj swoich poszukiwań.}{Musi gdzieś być jakieś lekarstwo! Proszę, @pcname@, nie zaprzestawaj swoich poszukiwań.}{}{}{}{} 
+{153}{Będę dalej szukać.}{}{5}{}{0}{} 
+{154}{Ja dalej szukać.}{}{-4}{}{0}{} 
+{155}{E:}{}{1}{}{0}{} 
+{156}{Znalazłeś? Gdzie? Gdzie ono było? Pozwól, daj mi je zobaczyć! [Zabiera od ciebie miksturę.]}{Znalazłaś? Gdzie? Gdzie ono było? Pozwól, daj mi je zobaczyć! [Zabiera od ciebie miksturę.]}{}{}{}{in3605, qu1138 4, fp} 
+{157}{Tak jak podejrzewałeś, było w Tulii.}{}{5}{}{160}{} 
+{158}{W Tulia, tak jak ty mówić.}{}{-4}{}{160}{} 
+{159}{E:}{}{1}{}{0}{} 
+{160}{Tajniki magii nigdy nie przestaną mnie zadziwiać! To dla ciebie, @pcname@. Odkładałem pieniądze, mając nadzieję, że znajdziesz coś, co pomoże mojej Cynthii. Masz, oto tysiąc monet. Mam nadzieję, że wystarczą jako nagroda. [Uszczęśliwiony] Zaraz jej to dam! Żegnaj! Dziękuję ci po stokroć!}{Tajniki magii nigdy nie przestaną mnie zadziwiać! To dla ciebie, @pcname@. Odkładałem pieniądze, mając nadzieję, że znajdziesz coś, co pomoże mojej Cynthii. Masz, oto tysiąc monet. Mam nadzieję, że wystarczą jako nagroda. [Uszczęśliwiony] Zaraz jej to dam! Żegnaj! Dziękuję ci po stokroć!}{}{}{}{$$1000} 
+{161}{To bardzo hojne z twojej strony! Dziękuję!}{}{5}{}{0}{} 
+{162}{To była bardzo trudna podróż. Dziękuję ci za te monety. Na pewno się przydadzą.}{}{5}{}{0}{} 
+{163}{Ojej! Dzięki.}{}{-4}{}{0}{} 
+{164}{Było trudno znaleźć. Te monety coś pomóc. Dzięki.}{}{-4}{}{0}{} 
+{165}{E:}{}{1}{}{0}{} 
+{166}{Bardzo ci dziękuję, @pcname@, że uzdrowiłeś moją córkę. Czy mogę coś dla ciebie zrobić?}{Bardzo ci dziękuję, @pcname@, że uzdrowiłaś moją córkę. Czy mogę coś dla ciebie zrobić?}{}{}{}{} 
+{167}{A:}{}{1}{re-80}{78}{re+5} 
+{168}{T:15, 13, 12}{}{1}{}{78}{} 
+{169}{E:}{}{1}{}{0}{} 
+

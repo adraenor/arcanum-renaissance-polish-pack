@@ -1,0 +1,202 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam, krasnoludzie! Czy mogę zapytać, kim jesteś?}{}{5}{lf16 0, ra -2, re 41}{14}{lf16 1}
+{3}{Witam, krasnoludzki bracie! Czy mogę zapytać, kim jesteś?}{}{5}{lf16 0, ra 2, re 41}{14}{lf16 1}
+{4}{Poczekaj chwilę, krasnoludzie! Na czym polega problem?}{}{5}{lf16 0, ra -2, re -40}{274}{lf16 1}
+{5}{Poczekaj, krasnoludzki bracie. Co cię trapi?}{}{5}{lf16 0, ra 2, re -40}{274}{lf16 1}
+{6}{Cześć, Binghamie. Czy mogę z tobą porozmawiać o paru rzeczach...?}{}{5}{lf16 1, re 41}{53}{}
+{7}{Bingham? Czemu jesteś taki opryskliwy?}{}{5}{lf16 1, re -40}{274}{}
+{8}{Cześć! Ja nie mądrala... Kto ty?}{}{-4}{lf16 0, re 41}{14}{lf16 1}
+{9}{Uch... co? Czemu wściekły?}{}{-4}{lf16 0, re -40}{274}{lf16 1}
+{10}{Hej Bingo! Ja mieć pytania...}{}{-4}{lf16 1, re 41}{198}{}
+{11}{Bingo? Czemu być niemiły?}{}{-4}{lf16 1, re -40}{274}{}
+{14}{Jestem Bingham Schulefest, opiekun tego cmentarza. W czym mogę ci pomóc?}{Jestem Bingham Schulefest, opiekun tego cmentarza. W czym mogę ci pomóc?}{}{}{}{}
+{15}{Bingham Schulefest? To mi nie brzmi jak krasnoludzkie imię...}{}{5}{pa 6411}{25}{}
+{16}{Bingham Schulefest? To mi nie brzmi jak krasnoludzkie imię...}{}{5}{pa -6411}{39}{}
+{17}{Bingo Szulefest!}{}{-4}{}{19}{}
+{19}{Nie, nie... Bingham! BING-HAM! Załapałeś?}{Nie, nie... Bingham! BING-AM! Załapałaś?}{}{}{}{}
+{20}{Bingo! Bingo!}{}{-4}{}{22}{}
+{22}{[Westchnienie.] Wygląda na to, że dla ciebie już nie ma nadziei, mój przyjacielu. [Śmieje się.] W czym mogę ci pomóc?}{[Westchnienie.] Wygląda na to, że dla ciebie już nie ma nadziei, moja przyjaciółko. [Śmieje się.] W czym mogę ci pomóc?}{}{}{}{}
+{23}{Mieć pytania, Bingo!}{}{-4}{}{198}{}
+{25}{Nie brzmi... Rozumiesz, wychowałem się w Kaladonie i chociaż mam prawdziwe krasnoludzkie imię, mojej rodziny w ogóle nie interesuje starożytna historia krasnoludów... Jesteśmy miejskimi krasnoludami i jesteśmy z tego dumni! To nowy świat i większości tutejszych krasnoludów to odpowiada... No, jest jeszcze syn mojego sąsiada... Jak mu tam było? Chyba Malcolm Schulefest... Ciągle wymyślał coś o swoim starożytnym klanie i tym podobne... Hej! Poczekaj chwilę! Tam jest!}{Nie brzmi... Rozumiesz, wychowałem się w Kaladonie i chociaż mam prawdziwe krasnoludzkie imię, mojej rodziny w ogóle nie interesuje starożytna historia krasnoludów... Jesteśmy miejskimi krasnoludami i jesteśmy z tego dumni! To nowy świat i większości tutejszych krasnoludów to odpowiada... No, jest jeszcze syn mojego sąsiada... Jak mu tam było? Chyba Malcolm Schulefest... Ciągle wymyślał coś o swoim starożytnym klanie i tym podobne... Hej! Poczekaj chwilę! Tam jest!}{}{}{}{}
+{26}{Cóż to, Binghamie?}{}{5}{}{30}{}
+{30}{Tam jest! Malcolm! [Wskazuje na Magnusa.] Nie widzieliśmy cię od 50 lat! Gdzieś się podziewał? Twój ojciec zaczynał się martwić! Wiesz, masz dopiero 150 lat...}{Tam jest! Malcolm! [Wskazuje na Magnusa.] Nie widzieliśmy cię od 50 lat! Gdzieś się podziewał? Twój ojciec zaczynał się martwić! Wiesz, masz dopiero 150 lat...}{}{}{}{}
+{31}{O nim mówisz? [Wskazujesz na Magnusa.]}{}{5}{}{33}{}
+{33}{Tak! To na pewno on! Jak dobrze cię widzieć, Malcolmie! Gdzie byłeś... znów wyruszyłeś na jedną z tych szalonych wypraw, by odnaleźć nasz "zaginiony Klan"? [Bingham mruga do ciebie.] Mały Malcolm... Co za wyobraźnia!}{Tak! To na pewno on! Jak dobrze cię widzieć, Malcolmie! Gdzie byłeś... znów wyruszyłeś na jedną z tych szalonych wypraw, by odnaleźć nasz "zaginiony Klan"? [Bingham mruga do ciebie.] Mały Malcolm... Co za wyobraźnia!}{}{}{}{ru 2095}
+{34}{Czy możesz chwilę poczekać, Binghamie? Uch... Magnus?}{}{5}{}{-5}{}
+{39}{Nie brzmi... Rozumiesz, wychowałem się w Kaladonie i chociaż mam prawdziwe krasnoludzkie imię, mojej rodziny w ogóle nie interesuje starożytna historia krasnoludów... Jesteśmy miejskimi krasnoludami i jesteśmy z tego dumni! Nazwisko rodowe zmieniono już wiele pokoleń temu...}{Nie brzmi... Rozumiesz, wychowałem się w Kaladonie i chociaż mam prawdziwe krasnoludzkie imię, mojej rodziny w ogóle nie interesuje starożytna historia krasnoludów... Jesteśmy miejskimi krasnoludami i jesteśmy z tego dumni! Nazwisko rodowe zmieniono już wiele pokoleń temu...}{}{}{}{}
+{40}{Rozumiem. Czy mogę z tobą porozmawiać o paru rzeczach...?}{}{5}{}{53}{}
+{53}{Ależ oczywiście, pytaj...}{Ależ oczywiście, pytaj...}{}{}{}{}
+{54}{Co mi możesz powiedzieć o tym cmentarzu?}{}{5}{}{68}{}
+{55}{Szukam Posiadłości Miska...}{}{5}{lf6 0, qu1048 2}{73}{}
+{56}{Udało mi się porozmawiać z żoną Victora Miska...}{}{5}{lf6 0, gf2005 0, gf2006 1}{88}{}
+{57}{Udało mi się zobaczyć grób Victora Miska...}{}{5}{lf6 0, gf2005 1, gf2006 0}{79}{}
+{58}{Potrzebuję twojej pomocy w wykopywaniu starego Victora Miska...}{}{5}{lf6 0, gf2005 1, gf2006 1}{112}{}
+{59}{Mam te 500 sztuk złota... Oto one...}{}{5}{lf6 0, lf1 1}{190}{$$-500}
+{60}{Mam te 475 sztuk złota... Oto one...}{}{5}{lf6 0, lf2 1}{190}{$$-475}
+{61}{Mam te 450 sztuk złota... Oto one...}{}{5}{lf6 0, lf3 1}{190}{$$-450}
+{62}{Mam te 425 sztuk złota... Oto one...}{}{5}{lf6 0, lf4 1}{190}{$$-425}
+{63}{Mam te 400 sztuk złota... Oto one...}{}{5}{lf6 0, lf5 1}{190}{$$-400}
+{64}{Co wiesz o Roseburgu i tamtejszym Sklepie z Pamiątkami?}{}{5}{ru2002, lf7 0}{193}{lf7 1}
+{65}{E:}{}{5}{}{0}{}
+{68}{Niewiele mogę powiedzieć, przyjacielu. To tylko miejsce, gdzie Kaladon chowa swoich zmarłych. Pracuję tu od 80 lat i widziałem, jak wiele ciał tu trafiało i stąd odchodziło. Mógłbym opowiedzieć niejedną historię...}{Niewiele mogę powiedzieć, przyjaciółko. To tylko miejsce, gdzie Kaladon chowa swoich zmarłych. Pracuję tu od 80 lat i widziałem, jak wiele ciał tu trafiało i stąd odchodziło. Mógłbym opowiedzieć niejedną historię...}{}{}{}{}
+{69}{Pewnie, pewnie. Czy mogę zadać ci jeszcze parę pytań?}{}{5}{}{53}{}
+{73}{Posiadłość Miska? Jest kawałek stąd na południe, wzdłuż drogi. To dość duży dom, więc łatwo go znajdziesz...}{Posiadłość Miska? Jest kawałek stąd na południe, wzdłuż drogi. To dość duży dom, więc łatwo go znajdziesz...}{}{}{}{}
+{74}{Dziękuję ci, Binghamie. Jeszcze tylko parę rzeczy...}{}{5}{}{53}{}
+{75}{Dziękuję. Pójdę już.}{}{5}{}{0}{}
+{76}{Dobra! Ale ja jeszcze mieć pytania, Bingo!}{}{-4}{}{198}{}
+{77}{Dobra! Ja iść zobaczyć, Bingo! Pa-pa!}{}{-4}{}{0}{}
+{79}{No tak, Victora pochowaliśmy zaledwie kilka dni temu. Smutna historia. Zaczął tracić rozum, a potem znaleziono go wyrzuconego na brzeg przy dokach. Stary Victor po prostu się utopił...}{No tak, Victora pochowaliśmy zaledwie kilka dni temu. Smutna historia. Zaczął tracić rozum, a potem znaleziono go wyrzuconego na brzeg przy dokach. Stary Victor po prostu się utopił...}{}{}{}{}
+{80}{Z kim mogę jeszcze porozmawiać o panu Misku?}{}{5}{}{82}{}
+{82}{Możesz spróbować z wdową Misk... mieszka na południe stąd, kawałek dalej wzdłuż drogi, w Posiadłości Miska. Jeśli masz jeszcze pytania, zna odpowiedzi...}{Możesz spróbować z wdową Misk... mieszka na południe stąd, kawałek dalej wzdłuż drogi, w Posiadłości Miska. Jeśli masz jeszcze pytania, zna odpowiedzi...}{}{}{}{}
+{83}{Dziękuję ci, Binghamie. Jeszcze tylko parę rzeczy...}{}{5}{}{53}{}
+{84}{Pójdę i z nią porozmawiam. Żegnaj, Binghamie...}{}{5}{}{0}{}
+{88}{Tak... to naprawdę smutna historia, prawda? Pochowaliśmy go niecałe cztery dni temu...}{Tak... to naprawdę smutna historia, prawda? Pochowaliśmy go niecałe cztery dni temu...}{}{}{}{}
+{89}{Tak, w rzeczy samej. Czy choć trochę znałeś Victora?}{}{5}{}{94}{}
+{90}{Czy możesz mi pokazać, gdzie został pochowany?}{}{5}{}{105}{}
+{91}{E:}{}{5}{}{0}{}
+{94}{Znałem starego Victora... w ostatnich miesiącach był szalony jak kura z trzema nogami. Ciągle tu przychodził... sprawdzał swoje miejsce na cmentarzu i takie tam. Większość ludzi kupuje miejsce na grób z wyprzedzeniem, ale nigdy nie spotkałem nikogo, kto chciałby je tak często ODWIEDZAĆ...}{Znałem starego Victora... w ostatnich miesiącach był szalony jak kura z trzema nogami. Ciągle tu przychodził... sprawdzał swoje miejsce na cmentarzu i takie tam. Większość ludzi kupuje miejsce na grób z wyprzedzeniem, ale nigdy nie spotkałem nikogo, kto chciałby je tak często ODWIEDZAĆ...}{}{}{}{}
+{95}{Jak myślisz, czemu chciał to robić?}{}{5}{}{100}{}
+{96}{E:}{}{5}{}{0}{}
+{100}{Kto wie? Czasem po prostu przesiadywał tu godzinami i gadał sam do siebie... Zawsze był strzępkiem nerwów, rozglądał się za każdym razem, gdy usłyszał nawet najmniejszy hałas... Biedaczek powinien zostać zamknięty w wariatkowie... }{Kto wie? Czasem po prostu przesiadywał tu godzinami i gadał sam do siebie... Zawsze był strzępkiem nerwów, rozglądał się za każdym razem, gdy usłyszał nawet najmniejszy hałas... Biedaczek powinien zostać zamknięty w wariatkowie... }{}{}{}{}
+{101}{Czy możesz mi pokazać, gdzie został pochowany?}{}{5}{}{105}{}
+{102}{E:}{}{5}{}{0}{}
+{105}{Oczywiście... To ostatni grób w trzecim rzędzie w górę stąd...}{Oczywiście... To ostatni grób w trzecim rzędzie w górę stąd...}{}{}{}{}
+{106}{Rozejrzę się... Dzięki, Binghamie.}{}{5}{}{}{fl 109}
+{109}{Przyjemność po mojej stronie... Będę tu, jeśli będziesz miał jakieś pytania...}{Nie krępuj się... Będę tu, jeśli będziesz miała jakieś pytania...}{}{}{}{}
+{112}{Rozkopać jego grób? Po kiego?}{Rozkopać jego grób? Po kiego?}{}{}{}{}
+{113}{Zaufaj mi, bracie krasnoludzie... To dla dobra nas wszystkich...}{}{5}{ra 2}{154}{}
+{114}{Żałuję, że nie mogę ci powiedzieć, Binghamie. Zaufaj mi, to ważne...}{}{5}{ra -2, ch 15}{157}{}
+{115}{Żałuję, że nie mogę ci powiedzieć, Binghamie. Zaufaj mi, to ważne...}{}{5}{ra -2, ch -14}{143}{}
+{116}{Ile trzeba zapłacić, żebyś przestał węszyć?}{}{5}{}{166}{}
+{117}{Radzę ci po prostu to zrobić, Binghamie...}{}{5}{lf15 0}{123}{lf15 1}
+{118}{Potrzebować pomocy, Bingo! Proszę?}{}{-4}{}{211}{}
+{119}{E:}{}{5}{}{}{}
+{120}{E:}{}{-4}{}{}{}
+{123}{Co? Czy ty mi grozisz?}{	Co? Czy ty mi grozisz?}{}{}{}{}
+{124}{Na to wygląda. Zrobisz jak ci każę, czy nie?}{}{5}{}{129}{}
+{125}{Nie... Żałuję, że nie mogę ci wyjawić powodów. Będziesz musiał mi zaufać...}{}{5}{}{143}{}
+{126}{Porozmawiajmy w innym języku... Ile to będzie kosztowało?}{}{5}{}{166}{}
+{127}{E:}{}{5}{}{0}{}
+{129}{Na pewno nie. [Staje twardo, patrząc na ciebie wyzywająco.] Może i jestem miejskim krasnoludem, ale i tak stawię czoła takim jak ty. Szukasz guza, chłopcze?}{Na pewno nie. [Staje twardo, patrząc na ciebie wyzywająco.] Może i jestem miejskim krasnoludem, ale i tak stawię czoła takim jak ty, nawet jeśli jesteś kobietą. Szukasz guza, dziewczyno?}{}{}{}{}
+{130}{Co za pech, Binghamie. Ale śmierć przychodzi po nas wszystkich...}{}{5}{lf17 0}{-14}{lf17 1}
+{131}{Nie. Naprawdę nie mogę ci powiedzieć, czemu muszę wykopać Miska...}{}{5}{}{143}{}
+{132}{Dajmy spokój tym kłótniom. Każdy krasnolud ma swoją cenę...}{}{5}{}{166}{}
+{133}{E:}{}{5}{}{0}{}
+{135}{Cieszę się, że zdecydowałeś się uspokoić. Jestem pewien, że jesteśmy w stanie jakoś to załatwić...}{Cieszę się, że zdecydowałaś się uspokoić. Jestem pewien, że jesteśmy w stanie jakoś to załatwić...}{}{}{}{}
+{136}{Dobrze, ale nie mogę ci powiedzieć, czemu muszę rozkopać ten grób...}{}{5}{}{143}{}
+{137}{Może przyjmiesz zapłatę za fatygę...}{}{5}{}{166}{}
+{138}{E:}{}{5}{}{0}{}
+{143}{Przykro mi, przyjacielu, ale stawką jest moja praca. Co się dzieje? Czemu chcesz wykopać Victora Miska?}{Przykro mi, przyjaciółko, ale stawką jest moja praca. Co się dzieje? Czemu chcesz wykopać Victora Miska?}{}{}{}{}
+{144}{To długa historia, Binghamie. [Opowiedz mu ją...]}{}{5}{}{147}{}
+{145}{To nie twoja sprawa. Może moglibyśmy się dogadać...?}{}{5}{}{166}{}
+{147}{Rozumiem. Więc musisz odnaleźć tę książkę, byś mógł odnaleźć jakieś Mroczne Elfy? Całkiem niezła historia. I wszystko dlatego, że przeżyłeś katastrofę tego sterowca, o którym czytałem?}{Rozumiem. Więc musisz odnaleźć tę książkę, byś mogła odnaleźć jakieś Mroczne Elfy? Całkiem niezła historia. I wszystko dlatego, że przeżyłaś katastrofę tego sterowca, o którym czytałem?}{}{}{}{}
+{148}{Tak... Z deszczu pod rynnę...}{}{5}{}{}{co, fl 150}
+{150}{Nawet nie wiesz, jak bardzo masz rację! Giń!}{Nawet nie wiesz, jak bardzo masz rację! Giń!}{}{}{}{ru 2096}
+{154}{Hmm. Rozumiem. Dobrze... Jesteś krasnoludem i do tego wyglądasz mi na godnego zaufania. Oto co musisz zrobić... Weź tę łopatę...}{Hmm. Rozumiem. Dobrze... jesteś krasnoludką, a do tego wyglądasz na godną zaufania. Oto, co musisz zrobić... weź tę łopatę...}{}{}{}{}
+{155}{Dobrze...[Weź łopatę od Binghama.]}{}{5}{}{163}{in -5614}
+{157}{Cóż, mam wrażenie, że jesteś całkiem uczciwym gościem. Dobrze, pomogę ci. Oto co musisz zrobić... Najpierw weź tę łopatę...}{Cóż, mam wrażenie, że jesteś całkiem uczciwą panną. Dobrze, pomogę ci. Oto co musisz zrobić... Najpierw weź tę łopatę...}{}{}{}{}
+{158}{Dobrze...[Weź łopatę od Binghama.]}{}{5}{}{163}{in -5614}
+{160}{Tak, oczywiście. Najpierw weź tę łopatę...}{Tak, oczywiście. Najpierw weź tę łopatę...}{}{}{}{}
+{161}{Dobrze...[Weź łopatę od Binghama.]}{}{5}{}{163}{in -5614}
+{163}{Teraz... jak widziałeś, grób Victora jest jeszcze świeży... nie powinieneś mieć kłopotów z rozkopaniem go. ALE!!! Musisz poczekać do zmroku... przy bramie stoją strażnicy, ale zasypiają, gdy zachodzi słońce. Jeśli zachowasz ciszę, bez problemu rozkopiesz grób starego Victora...}{Teraz... jak widziałaś, grób Victora jest jeszcze świeży... nie powinnaś mieć kłopotów z rozkopaniem go. ALE!!! Musisz poczekać do zmroku... przy bramie stoją strażnicy, ale zasypiają, gdy zachodzi słońce. Jeśli zachowasz ciszę, bez problemu rozkopiesz grób starego Victora...}{}{}{}{lf6 1}
+{164}{Tak zrobię... Dziękuję za pomoc, Binghamie...}{}{5}{}{}{fl 109}
+{166}{Tak... stary Bingham słynie z tego, że w odpowiedniej chwili - i za odpowiednią cenę - potrafi przymknąć oko. Mógłbym ci w tym pomóc za... no nie wiem... może 500 sztuk złota?}{Tak... stary Bingham słynie z tego, że w odpowiedniej chwili - i za odpowiednią cenę - potrafi przymknąć oko. Mógłbym ci w tym pomóc za... no nie wiem... może 500 sztuk złota?}{}{}{}{}
+{167}{To uczciwa cena... Oto pieniądze...}{}{5}{$$500, ha -13}{190}{$$-500}
+{168}{Brzmi dobrze... Wrócę, gdy zdobędę pieniądze...}{}{5}{$$-499, ha -13}{0}{lf1 1}
+{169}{Może trochę opuścisz cenę...}{}{5}{ha 14}{174}{}
+{170}{E:}{}{5}{}{0}{}
+{174}{Hmm. Jaką cenę? Jestem krasnoludem, który ceni swoje złoto.}{Hmm. Jaką cenę? Jestem krasnoludem, który ceni swoje złoto...}{}{}{}{}
+{175}{Nie skusisz się na 475?}{}{5}{ha 14}{180}{lf2 1}
+{176}{A co powiesz na 450?}{}{5}{ha 15}{180}{lf3 1}
+{177}{Nie zapłacę więcej niż 425...}{}{5}{ha 16}{180}{lf4 1}
+{178}{400 brzmi rozsądniej...}{}{5}{ha 17}{180}{lf5 1}
+{180}{Nie mam zwyczaju rozdawać pieniędzy, ale wygląda na to, że udało ci się mnie przekonać... Zgoda! A masz złoto?}{Nie mam zwyczaju rozdawać pieniędzy, ale wygląda na to, że udało ci się mnie przekonać... Zgoda! A masz złoto?}{}{}{}{}
+{181}{Oczywiście... jest tutaj...}{}{5}{lf2 1, $$475}{190}{$$-475}
+{182}{Nie, ale przyniosę ją z powrotem, gdy tylko ją zdobędę...}{}{5}{lf2 1, $$-474}{0}{}
+{183}{Oczywiście... jest tutaj...}{}{5}{lf3 1, $$450}{190}{$$-450}
+{184}{Nie, ale przyniosę ją z powrotem, gdy tylko ją zdobędę...}{}{5}{lf3 1, $$-449}{0}{}
+{185}{Oczywiście... jest tutaj...}{}{5}{lf4 1, $$425}{190}{$$-425}
+{186}{Nie, ale przyniosę ją z powrotem, gdy tylko ją zdobędę...}{}{5}{lf4 1, $$-424}{0}{}
+{187}{Oczywiście... jest tutaj...}{}{5}{lf5 1, $$400}{190}{$$-400}
+{188}{Nie, ale przyniosę ją z powrotem, gdy tylko ją zdobędę...}{}{5}{lf5 1, $$-399}{0}{}
+{190}{Dobra! Miło się z tobą robi interesy!}{Dobra! Miło się z tobą robi interesy!}{}{}{}{}
+{191}{Nawzajem, Binghamie. A teraz co do rozkopywania grobu...}{}{5}{}{160}{}
+{193}{Roseburg? Niewiele wiem o tym miejscu ani o sklepie, o którym mówisz, ale wiem, gdzie leży. Tuż na północ od Kaladonu... Masz, zaznaczę ci to na mapie...}{Roseburg? Niewiele wiem o tym miejscu ani o sklepie, o którym mówisz, ale wiem, gdzie leży. Tuż na północ od Kaladonu... Masz, zaznaczę ci to na mapie...}{}{}{}{mm 13, ss 13}
+{194}{Dziękuję, Binghamie... Czy mogę zadać ci parę pytań?}{}{5}{}{53}{}
+{195}{E:}{}{5}{}{0}{}
+{196}{Dobra, Bingo! Pa-pa!}{}{-4}{}{0}{}
+{198}{Oczywiście, mój tępy przyjacielu!}{Oczywiście, moja tępa przyjaciółko!}{}{}{}{}
+{199}{Musieć znaleźć po-po-sia-dłość M-M-Miska...?}{}{-4}{lf14 0, qu1048 2}{73}{}
+{200}{Ja gadać z panią Misk...}{}{-4}{lf14 0, gf2005 0, gf2006 1}{255}{}
+{201}{Ja widzieć nagrobek Miska!}{}{-4}{lf14 0, gf2005 1, gf2006 0}{263}{}
+{202}{Wykopać Victora Miska, Bingo?}{}{-4}{lf14 0, gf2005 1, gf2006 1}{112}{}
+{203}{Ja przynieść pieniądze z powrotem, Bingo!}{}{-4}{lf12 1, lf14 0}{237}{$$-600}
+{204}{Ja przynieść pieniądze z powrotem, Bingo!}{}{-4}{lf8 1, lf14 0}{237}{$$-575}
+{205}{Ja przynieść pieniądze z powrotem, Bingo!}{}{-4}{lf9 1, lf14 0}{237}{$$-550}
+{206}{Ja przynieść pieniądze z powrotem, Bingo!}{}{-4}{lf10 1, lf14 0}{237}{$$-525}
+{207}{Ja przynieść pieniądze z powrotem, Bingo!}{}{-4}{lf11 1, lf14 0}{237}{$$-500}
+{208}{Gdzie Ro-o-se-bo-ro-ough, skle-e-ep z pamiątkami?}{}{-4}{ru2002, lf13 0}{193}{lf13 1}
+{209}{Eee... Nie pytań! Lecieć! Pa-pa!}{}{-4}{}{0}{}
+{211}{Przykro mi, ale muszę dbać o swoją pracę. Co zrobisz dla mnie?}{Przykro mi, ale muszę dbać o swoją pracę. Co zrobisz dla mnie?}{}{}{}{}
+{212}{Ja płacić, Bingo! Piniondz!}{}{-4}{}{215}{}
+{213}{E:}{}{-4}{}{0}{}
+{215}{No, teraz mówisz moim językiem, chłopcze! Nie mógłbym ci pomóc za mniej niż 600 sztuk złota!}{No, teraz mówisz moim językiem, dziewczyno! Nie mógłbym ci pomóc za mniej niż 600 sztuk złota!}{}{}{}{}
+{216}{Dobra! Tu piniondz!}{}{-4}{$$600, ha-13}{237}{}
+{217}{Dobra! Ja przynieść piniondz, gdy mieć!}{}{-4}{$$-599, ha -13}{0}{lf12 1}
+{218}{Za dużo! Za dużo!}{}{-4}{ha 14}{221}{}
+{219}{E:}{}{-4}{}{0}{}
+{221}{Hmm... A o jakiej sumie myślałeś?}{Hmm... A o jakiej sumie myślałaś?}{}{}{}{}
+{222}{Ja chcieć 575...!}{}{-4}{ha 14}{227}{lf8 1}
+{223}{Ty 550?}{}{-4}{ha 15}{227}{lf9 1}
+{224}{525! Nie więcej!}{}{-4}{ha 16}{227}{lf10 1}
+{225}{500 dobra suma!}{}{-4}{ha 17}{227}{lf11 1}
+{227}{Na Albericha! Jak na takiego tępaka, to nieźle się targujesz! Zgoda! A masz pieniądze?}{Na Albericha! Jak na taką tępą babę, to nieźle się targujesz! Zgoda! A masz pieniądze?}{}{}{}{}
+{228}{Tak! Masz, Bingo!}{}{-4}{lf8 1, $$575}{237}{$$-575}
+{229}{Nie, ale ja niedługo przynieść!}{}{-4}{lf8 1, $$-574}{0}{}
+{230}{Tak! Masz, Bingo!}{}{-4}{lf9 1, $$550}{237}{$$-550}
+{231}{Nie, ale ja niedługo przynieść!}{}{-4}{lf9 1, $$-549}{0}{}
+{232}{Tak! Masz, Bingo!}{}{-4}{lf10 1, $$525}{237}{$$-525}
+{233}{Nie, ale ja niedługo przynieść!}{}{-4}{lf10 1, $$-524}{0}{}
+{234}{Tak! Masz, Bingo!}{}{-4}{lf11 1, $$500}{237}{$$-500}
+{235}{Nie, ale ja niedługo przynieść!}{}{-4}{lf11 1, $$-499}{0}{}
+{237}{Miło się z tobą robi interesy, przyjacielu!}{Miło się z tobą robi interesy, przyjaciółko!}{}{}{}{lf14 1}
+{238}{Ty tera pomóc mi wykopać Miska?}{}{-4}{}{240}{}
+{240}{Oczywiście. Najpierw weź tę łopatę...}{Oczywiście. Najpierw weź tę łopatę...}{}{}{}{in -5614}
+{241}{Łopaaataaa?}{}{-4}{}{243}{}
+{243}{A... teraz... (Muszę z tym uważać. Ten nie jest zbyt pojętny.) Powiem to powoli... POCZEKAJ DO ZACHODU SŁOŃCA...DOBRZE?}{A... teraz... (Muszę z tym uważać. Ta nie jest zbyt pojętna.) Powiem to powoli... POCZEKAJ DO ZACHODU SŁOŃCA...DOBRZE?}{}{}{}{}
+{244}{Zachód słońca! Ciemno! Strasznie! Dobra?}{}{-4}{}{246}{}
+{246}{TAK! BARDZO DOBRZE! STRAŻNICY BĘDĄ SPAĆ! WTEDY MOŻESZ ROZKOPAĆ GRÓB MISKA! DOBRA?}{TAK! BARDZO DOBRZE! STRAŻNICY BĘDĄ SPAĆ! WTEDY MOŻESZ ROZKOPAĆ GRÓB MISKA! DOBRA?}{}{}{}{}
+{247}{Dobra, Bingo! Ja czekać, potem kopać!}{}{-4}{}{249}{}
+{249}{DOBRA! (To może kosztować mnie pracę, ale tych pieniędzy nie mogę odrzucić...) PA-PA!}{DOBRA! (To może kosztować mnie pracę, ale tych pieniędzy nie mogę odrzucić...) PA-PA!}{}{}{}{}
+{250}{Dobra, Bingo! Pa-pa!}{}{-4}{}{0}{}
+{252}{Roseburg? Niewiele wiem o tym miejscu ani o sklepie, o którym mówisz, ale wiem, gdzie leży. Tuż na północ od Kaladonu... Masz, zaznaczę ci to na mapie...}{Roseburg? Niewiele wiem o tym miejscu ani o sklepie, o którym mówisz, ale wiem, gdzie leży. Tuż na północ od Kaladonu... Masz, zaznaczę ci to na mapie...}{}{}{}{mm 13}
+{253}{Dzięki, Bingo!}{}{-4}{}{0}{}
+{255}{Pani Misk? Tak, to tragiczna historia. Stary Victor był bardziej szalony niż kura z trzema nogami... pod koniec można było pomyśleć, że ma mniej rozumu niż ty, mój przyjacielu o małym rozumku!}{Pani Misk? Tak, to tragiczna historia. Stary Victor był bardziej szalony niż kura z trzema nogami... pod koniec można było pomyśleć, że ma mniej rozumu niż ty, moja przyjaciółko o małym rozumku!}{}{}{}{}
+{256}{Uch... oki! Gdzie pochowany?}{}{-4}{}{259}{}
+{257}{E:}{}{-4}{}{0}{}
+{259}{To ostatni grób w trzecim rzędzie w górę stąd...}{To ostatni grób w trzecim rzędzie w górę stąd...}{}{}{}{}
+{260}{Ja iść zobaczyć!}{}{-4}{}{}{fl 270}
+{261}{Czekaj! Więcej pytań!}{}{-4}{}{198}{}
+{263}{Tak... to smutna historia. Pochowaliśmy go cztery dni temu...}{Tak... to smutna historia. Pochowaliśmy go cztery dni temu...}{}{}{}{}
+{264}{Kto jeszcze o nim wiedzieć?}{}{-4}{}{266}{}
+{266}{Możesz spróbować z wdową Misk. Mieszka kawałek stąd na południe, przy drodze. Powinna odpowiedzieć na pozostałe pytania...}{Możesz spróbować z wdową Misk. Mieszka kawałek stąd na południe, przy drodze. Powinna odpowiedzieć na pozostałe pytania...}{}{}{}{}
+{267}{Dobra, Bingo! Dzięki.}{}{-4}{}{}{fl 270}
+{268}{Czekaj! Więcej pytań!}{}{-4}{}{198}{}
+{270}{Dobra! Nie zgub się! Jeśli będziesz czegoś potrzebował, wróć i zapytaj starego Binghama!}{Dobra! Nie zgub się! Jeśli będziesz czegoś potrzebowała, wróć i zapytaj starego Binghama!}{}{}{}{}
+{274}{[Chrząknięcie] Powiem ci coś, przyjacielu... Jestem dość tolerancyjnym krasnoludem, ale nie mogę cię znieść. Czemu po prostu sobie nie pójdziesz...?}{Ech. Powiem ci, przyjaciółko... jestem dość tolerancyjnym krasnoludem, ale nie mogę znieść twojego widoku. Czemu po prostu sobie nie pójdziesz...?}{}{}{}{}
+{275}{Poczekaj chwilę. Porozmawiajmy o tym racjonalnie...}{}{5}{}{283}{re +10}
+{276}{Twoje serce jeszcze gorzej zniesie moje ostrze...}{}{5}{}{}{re -10, co, fl 293}
+{277}{Ja wiem, że mało rozumu mieć, ale ja starać się być miło! Pytać ciebie?}{}{-4}{}{198}{re +20}
+{278}{Krasnolud wyglądać śmiesznie! Bałagan w brodzie! Gupia broda!}{}{-4}{}{}{re -10, co, fl 293}
+{279}{Widzę, że nie zmienisz zdania. Żegnaj.}{}{5}{}{0}{}
+{280}{Dobra... [chlip] Ja ciem zostawić.}{}{-4}{}{0}{}
+{283}{Ale jesteś tak ODPYCHAJĄCY... Nie jestem pewien, czy zdołam o tym zapomnieć...}{Ale jesteś tak ODPYCHAJĄCA... Nie jestem pewien, czy zdołam o tym zapomnieć...}{}{}{}{}
+{284}{Zrobię wszystko, abyś zmienił zdanie...}{}{5}{}{288}{re +10}
+{285}{Będzie ci łatwiej zapomnieć po dekapitacji...}{}{5}{}{}{re -10, co, fl 293}
+{286}{Przykro mi, że tak to widzisz. Pójdę już.}{}{5}{}{0}{}
+{288}{Dobra, przyjacielu. Widzę, że uczciwie próbujesz mnie przekonać. Pójdę z tobą na kompromis...}{Dobra, przyjaciółko. Widzę, że uczciwie próbujesz mnie przekonać. Pójdę z tobą na kompromis...}{}{}{}{}
+{289}{Bardzo się cieszę. Czy mogę zapytać, jak masz na imię?}{}{5}{lf16 0}{14}{lf16 1}
+{290}{To cudownie, Binghamie. Czy mogę zadać ci parę pytań?}{}{5}{lf16 1}{53}{}
+{291}{E:}{}{5}{}{0}{}
+{293}{Co? Nawet wytrzymałość takiego miejskiego krasnoluda jak ja ma swoje granice! Pogrzebię cię tu, na tym cmentarzu!}{Co? Nawet wytrzymałość takiego miejskiego krasnoluda jak ja ma swoje granice! Pogrzebię cię tu, na tym cmentarzu!}{}{}{}{}
+

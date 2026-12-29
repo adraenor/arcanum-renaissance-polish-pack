@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:10, 4}{}{1}{}{25}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{To przyjemność móc cię obsługiwać, wielki czarodzieju. Czego potrzebujesz?}{To przyjemność móc cię obsługiwać, wielka czarodziejko. Czego potrzebujesz?}{}{}{}{re +10}
+{9}{T:10, 4}{}{1}{}{25}{}
+{10}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{11}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{@pcname@, dziękuję za zainteresowanie ofertą mojego sklepu. Co mogę dla ciebie zrobić?}{@pcname@, dziękuję za zainteresowanie ofertą mojego sklepu. Co mogę dla ciebie zrobić?}{}{}{}{}
+{15}{T:10, 4}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Wyglądasz na mężczyznę związaną z technologią. Nie pasujesz tu.}{Wyglądasz na kobietę związaną z technologią. Nie pasujesz tu.}{}{}{}{lf1 1}
+{20}{I:}{}{1}{}{0}{re -5}
+{21}{F:}{}{1}{}{0}{re -2}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{Czy mogę coś jeszcze dla ciebie zrobić?}{Czy mogę coś jeszcze dla ciebie zrobić?}{}{}{}{}
+{26}{T:10, 4}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Oprócz typowych strojów i osprzętu magicznego posiadam bogaty asortyment wzmocnionego magią uzbrojenia i opancerzenia. W sprzedaży mam również wybór najlepszych zwojów magicznych. Jeśli potrzebna będzie panu moja rada, chętnie służę pomocą.}{Oprócz typowych strojów i osprzętu magicznego posiadam bogaty asortyment wzmocnionego magią uzbrojenia i opancerzenia. W sprzedaży mam również wybór najlepszych zwojów magicznych. Jeśli potrzebna będzie pani moja rada, chętnie służę pomocą.}{}{}{}{}
+{31}{T:10, 4}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Czego poszukujesz, @pcname@?}{Czego poszukujesz, @pcname@?}{}{}{}{}
+{36}{T:10, 4}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Proszę! Nie chcę, żeby to się odbiło na jakości moich magicznych towarów. Natychmiast opuść mój sklep!}{Proszę! Nie chcę, żeby to się odbiło na jakości moich magicznych towarów. Natychmiast opuść mój sklep!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -5}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Opuść mój sklep, ty nowoczesne wynaturzenie!}{Opuść mój sklep, ty nowoczesne wynaturzenie!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -5}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

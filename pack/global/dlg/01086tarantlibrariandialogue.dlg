@@ -1,0 +1,241 @@
+{1}{Przepraszam, czy ma pan kartę członkowską?}{Przepraszam, czy ma pani kartę członkowską?}{}{}{}{}
+{2}{Niestety, nie mam.}{}{5}{}{115}{}
+{3}{Kartę członkowską? Członkostwa w czym?}{}{5}{}{115}{}
+{4}{Gdzie ja jestem?}{}{5}{}{169}{}
+{5}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0,qa1022 1}{94}{lf12 1}
+{6}{Eee... Cześć.}{}{-4}{lf13 0}{204}{}
+{7}{Gdzie ja być?}{}{-4}{lf13 1}{202}{}
+{8}{Ugh... książka... szukać książki.}{}{-4}{lf12 0, qa1022 1}{208}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Dzień dobry. Witam w Bibliotece Taranckiej. Czy chciałby pan zostać jednym z naszych cenionych członków?}{Dzień dobry. Witam w Bibliotece Taranckiej. Czy chciałaby pani zostać jedną z naszych cenionych członkiń?}{}{}{}{}
+{11}{Członkostwo?}{}{5}{lf8 0}{98}{}
+{12}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o tym, co oferuje biblioteka?}{}{5}{lf9 0}{103}{}
+{13}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0,qa1022 1}{89}{lf12 1}
+{14}{Uch... książka... szukać książka.}{}{-4}{lf12 0,qa1022 1}{208}{}
+{15}{G:}{G:}{}{}{}{}
+{16}{Oto pieniądze za kartę członkowską.}{}{5}{lf10 1,$$ 1500, lf13 0}{165}{$$ -1500}
+{17}{Oto pieniądze za kartę członkowską.}{}{5}{lf4 1,$$ 2000,lf13 0}{165}{$$ -2000}
+{18}{Oto pieniądze za kartę członkowską.}{}{5}{lf6 1,$$ 1000,lf13 0}{165}{$$ -1000}
+{19}{Oto pieniądze za kartę członkowską.}{}{5}{lf7 1,$$ 500,lf13 0}{165}{$$ -500}
+{20}{Oto pieniądze za kartę członkowską.}{}{5}{lf3 1,$$ 5000,lf13 0}{165}{$$ -5000}
+{21}{Ile kosztuje karta członkowska?}{}{5}{lf3 1,$$ -5000,lf13 0}{53}{}
+{22}{Ile kosztuje karta członkowska?}{}{5}{lf10 1,$$ -1500,lf13 0}{56}{}
+{23}{Ile kosztuje karta członkowska?}{}{5}{lf4 1,$$ -2000,lf13 0}{59}{}
+{24}{Ile kosztuje karta członkowska?}{}{5}{lf6 1,$$ -1000,lf13 0}{62}{}
+{25}{Ile kosztuje karta członkowska?}{}{5}{lf7 1,$$ -500,lf13 0}{65}{}
+{26}{Interesuje mnie wasza karta członkowska.}{}{5}{lf8 0,lf13 0}{98}{}
+{27}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o waszej instytucji?}{}{5}{lf9 0}{103}{}
+{28}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0,lf13 0,re 45,qa1022 1}{89}{lf12 1}
+{29}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0,lf13 0,re -44,qa1022 1}{94}{lf12 1}
+{30}{"T'sen-Ang: Groza wśród Mrocznych Elfów". Macie to?}{}{5}{lf17 0,lf13 1,qa1022 1}{183}{}
+{31}{Chcę przejrzeć książki. Do widzenia.}{}{5}{lf13 1}{0}{}
+{32}{I:}{}{5}{re -39,re 10}{0}{re -5}
+{33}{I:}{}{5}{re -9}{42}{}
+{34}{Cześć.}{}{-4}{}{204}{}
+{35}{Szukać książki.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 0}{208}{}
+{36}{Szukać książki.}{}{-4}{qa1022 1,lf13 1,lf17 0}{223}{}
+{37}{Ugh... książka... szukać książki.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 1}{216}{}
+{38}{Pieniądze! Mieć monety na człon-kostwo!}{}{-4}{$$ 6000,lf18 1,lf13 0}{221}{$$ -6000}
+{39}{Mieć pieniądze na człon-kostwo!}{}{-4}{$$ 5000,lf19 1,lf13 0}{221}{$$ -5000}
+{40}{E:}{}{1}{}{0}{}
+{41}{Z przykrością muszę pana poinformować, że nie jest już pan mile widziany w Bibliotece Taranckiej. Proszę wyjść.}{Z przykrością muszę panią poinformować, że nie jest już pani mile widziana w Bibliotece Taranckiej. Proszę wyjść.}{}{}{}{}
+{42}{Nie życzymy sobie takich jak ty wśród nas! Twoja karta członkowska została unieważniona. Proszę o opuszczenie naszych pomieszczeń... NATYCHMIAST!}{Nie życzymy sobie takich jak ty wśród nas! Twoja karta członkowska została unieważniona. Proszę o opuszczenie naszych pomieszczeń...NATYCHMIAST!}{}{}{}{}
+{43}{Chwileczkę! To było tylko udawanie durnia!}{}{5}{ch 19}{49}{}
+{44}{Chwila! Ja się tylko z tobą wygłupiać!}{}{5}{ch -18}{0}{fl 48}
+{45}{Oddajcie mi pieniądze.}{}{5}{}{0}{fl 48}
+{46}{Dobra. To miejsce i tak się do niczego nie nadaje.}{}{5}{}{0}{gf2011 1 }
+{47}{E:}{}{5}{}{0}{gf2011 1 }
+{48}{Wynoś się!!!}{Wynoś się!!!}{}{}{}{gf2011 1 }
+{49}{Ten jeden raz ci wybaczę, ale uważaj.}{Ten jeden raz ci wybaczę, ale uważaj.}{}{}{}{}
+{50}{A:}{}{5}{}{0}{re 39}
+{51}{I:}{}{5}{}{0}{fl 48}
+{52}{E:}{}{5}{}{0}{re 29}
+{53}{Dożywotnie członkostwo kosztuje w chwili obecnej 5000 sztuk złota.}{Dożywotnie członkostwo kosztuje w chwili obecnej 5000 sztuk złota.}{}{}{}{}
+{54}{Muszę przyznać, że cena ta wydaje się być nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{55}{E:}{}{1}{}{0}{}
+{56}{Dożywotnie członkostwo kosztuje w chwili obecnej 1500 sztuk złota.}{Dożywotnie członkostwo kosztuje w chwili obecnej 1500 sztuk złota.}{}{}{}{}
+{57}{Muszę przyznać, że cena ta wydaje się być nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{58}{E:}{}{1}{}{0}{}
+{59}{Dożywotnie członkostwo kosztuje w chwili obecnej 2000 sztuk złota.}{Dożywotnie członkostwo kosztuje w chwili obecnej 2000 sztuk złota.}{}{}{}{}
+{60}{Muszę przyznać, że cena ta wydaje się być nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{61}{E:}{}{1}{}{0}{}
+{62}{Dożywotnie członkostwo kosztuje w chwili obecnej 1000 sztuk złota.}{Dożywotnie członkostwo kosztuje w chwili obecnej 1000 sztuk złota.}{}{}{}{}
+{63}{Muszę przyznać, że cena ta wydaje się być nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{64}{E:}{}{1}{}{0}{}
+{65}{Dożywotnie członkostwo kosztuje w chwili obecnej 500 sztuk złota.}{Dożywotnie członkostwo kosztuje w chwili obecnej 500 sztuk złota.}{}{}{}{}
+{66}{Muszę przyznać, że cena ta wydaje się być nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{67}{E:}{}{1}{}{0}{}
+{68}{W czym mogę panu pomóc?}{W czym mogę pani pomóc?}{}{}{}{}
+{69}{Oto pieniądze za kartę członkowską.}{}{5}{lf10 1, $$ 1500, lf13 0}{165}{$$ -1500}
+{70}{Oto pieniądze za kartę członkowską.}{}{5}{lf4 1, $$ 2000, lf13 0}{165}{$$ -2000}
+{71}{Oto pieniądze za kartę członkowską.}{}{5}{lf6 1, $$ 1000, lf13 0}{165}{$$ -1000}
+{72}{Oto pieniądze za kartę członkowską.}{}{5}{lf7 1, $$ 500, lf13 0}{165}{$$ -500}
+{73}{Oto pieniądze za kartę członkowską.}{}{5}{lf3 1, $$ 5000, lf13 0}{165}{$$ -5000}
+{74}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf3 1, $$ -5000, lf13 0}{53}{}
+{75}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf10 1, $$ -1500, lf13 0}{56}{}
+{76}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf4 1, $$ -2000, lf13 0}{59}{}
+{77}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf6 1, $$ -1000, lf13 0}{62}{}
+{78}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf7 1, $$ -500, lf13 0}{65}{}
+{79}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0, qa1022 1, lf13 0}{94}{lf12 1}
+{80}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{81}{Wspomniała pani coś o członkostwie?}{}{5}{lf8 0}{98}{}
+{82}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o waszej instytucji?}{}{5}{lf9 0}{103}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Czego pan szuka?}{Czego pani szuka?}{}{}{}{}
+{85}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{lf12 0, qa 1022 1, lf13 0}{94}{lf12 1}
+{86}{Wspomniała pani coś o członkostwie?}{}{5}{lf8 0}{98}{}
+{87}{Czy macie "T'sen-Ang: Groza wśród Mrocznych Elfów"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Podejrzewam, że mamy egzemplarz. Przykro mi jednak, bez karty członkowskiej nie mogę panu pomóc.}{Podejrzewam, że mamy egzemplarz. Przykro mi jednak, bez karty członkowskiej nie mogę pani pomóc.}{}{}{}{}
+{90}{Członkostwo?}{}{5}{lf8 0}{98}{}
+{91}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o waszej instytucji?}{}{5}{lf9 0}{103}{}
+{92}{K:}{}{5}{}{68}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{Podejrzewam, że mamy egzemplarz. Jednak bez karty członkowskiej nie mogę pozwolić panu go przejrzeć.}{Podejrzewam, że mamy egzemplarz. Jednak bez karty członkowskiej nie mogę pozwolić pani go przejrzeć.}{}{}{}{}
+{95}{Członkostwo?}{}{5}{}{115}{}
+{96}{Co to za miejsce?}{}{5}{lf10 0}{169}{}
+{97}{Jeszcze raz, ile kosztuje członkostwo?}{}{5}{lf10 1}{124}{}
+{98}{Zgadza się. Każdy, kto chce przeglądać nasze pełne wiedzy woluminy, musi zostać członkiem. Biblioteka Tarancka mieści niezliczone księgi na najrozmaitsze tematy.}{Zgadza się. Każdy, kto chce przeglądać nasze pełne wiedzy woluminy, musi zostać członkiem. Biblioteka Tarancka mieści niezliczone księgi na najrozmaitsze tematy.}{}{}{}{}
+{99}{Ile kosztuje karta członkowska?}{}{5}{}{124}{lf8 1}
+{100}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o tym, co oferuje biblioteka?}{}{5}{lf9 0}{103}{}
+{101}{K:}{}{5}{}{68}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{To jest wielka Biblioteka Tarancka. Powstała 60 lat temu, gdy Król postanowił udostępnić ludności swój obszerny księgozbiór.}{ To jest wielka Biblioteka Tarancka. Powstała 60 lat temu, gdy Król postanowił udostępnić ludności swój obszerny księgozbiór.}{}{}{}{}
+{104}{Król? Tarant ma króla?}{}{5}{}{107}{}
+{105}{Wspomniała pani coś o członkostwie?}{}{5}{lf8 0}{98}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{Tarant już nie ma Króla. To bardzo smutna historia. Niektórzy mówią, że gdy technologia zaczęła zyskiwać na znaczeniu, Król chciał powoli uprzemysławiać Tarant. Inni uważali, że Król ograniczał ludziom dostęp do technologii. Choć królestwo kwitło, na dworze królewskim panował zamęt.}{Tarant już nie ma Króla. To bardzo smutna historia. Niektórzy mówią, że gdy technologia zaczęła zyskiwać na znaczeniu, Król chciał powoli uprzemysławiać Tarant. Inni uważali, że Król ograniczał ludziom dostęp do technologii. Choć królestwo kwitło, na dworze królewskim panował zamęt.}{}{}{}{lf9 1}
+{108}{Słucham dalej.}{}{5}{}{111}{}
+{109}{Wspomniała pani coś o członkostwie?}{}{5}{lf8 0}{98}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Tak... Gildia Gnomów-Handlarzy zyskiwała coraz większą władzę. Pewnego dnia Króla znaleziono martwego. Królowa i Książę zaginęli. Ponieważ nie było następców tronu, dwór królewski rozwiązano, a Gildia Gnomów-Handlarzy przejęła władzę.}{Tak... Gildia Gnomów-Handlarzy zyskiwała coraz większą władzę. Pewnego dnia Króla znaleziono martwego. Królowa i Książę zaginęli. Ponieważ nie było następców tronu, dwór królewski rozwiązano, a Gildia Gnomów-Handlarzy przejęła władzę.}{}{}{}{}
+{112}{Bardzo intrygująca opowieść. Proszę mi opowiedzieć o członkostwie.}{}{5}{lf8 0}{98}{}
+{113}{K:}{}{5}{}{68}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Wszyscy nasi czytelnicy-naukowcy mają członkostwo. Biblioteka Tarancka wymaga członkostwa od każdego, kto chce czytać nasze księgi. Dzięki temu trzymamy z dala niepożądane osoby.}{Wszyscy nasi czytelnicy-naukowcy mają członkostwo. Biblioteka Tarancka wymaga członkostwa od każdego, kto chce czytać nasze księgi. Dzięki temu trzymamy z dala niepożądane osoby.}{}{}{}{lf12 1}
+{116}{Ile kosztuje karta członkowska?}{}{5}{lf8 0}{120}{}
+{117}{Co to za miejsce?}{}{5}{}{169}{}
+{118}{Moja droga pani, proszę nie oceniać mnie po wyglądzie.}{}{5}{ch 13}{179}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Czy musimy dalej odgrywać tę farsę? To chyba dla ciebie oczywiste, że nie jesteś tu w swoim żywiole. Pub znajduje się kawałek dalej przy tej ulicy.}{Czy musimy dalej odgrywać tę farsę? To chyba dla ciebie oczywiste, że nie jesteś tu w swoim żywiole. Pub znajduje się kawałek dalej przy tej ulicy.}{}{}{}{}
+{121}{Proszę mi tylko powiedzieć, ile kosztuje karta członkowska.}{}{5}{ra -7,ra -8}{129}{lf8 1}
+{122}{Proszę mi tylko powiedzieć, ile kosztuje karta członkowska.}{}{5}{ra -1,ra -2,ra -3,ra -4,ra -5,ra -6}{133}{lf8 1}
+{123}{Zapomnij! Idę do pubu. Do widzenia!}{}{5}{}{0}{}
+{124}{Dożywotnie członkostwo kosztuje zaledwie 1500 sztuk złota.}{Dożywotnie członkostwo kosztuje zaledwie 1500 sztuk złota.}{}{}{}{lf10 1}
+{125}{Chcę je wykupić, oto opłata.}{}{5}{lf10 1,$$ 1500}{165}{$$ -1500, lf13 1}
+{126}{Chcę je wykupić, ale opłata wydaje się dość wysoka.}{}{5}{ha 14}{142}{}
+{127}{K:}{}{5}{}{68}{}
+{128}{E:}{}{1}{}{0}{}
+{129}{Dożywotnie członkostwo kosztuje zaledwie 2000 sztuk złota.}{Dożywotnie członkostwo kosztuje zaledwie 2000 sztuk złota.}{}{}{}{lf4 1}
+{130}{Interesuje mnie członkostwo w bibliotece.}{}{5}{}{137}{}
+{131}{K:}{}{5}{}{68}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{Dożywotnie członkostwo kosztuje zaledwie 5000 sztuk złota.}{Dożywotnie członkostwo kosztuje zaledwie 5000 sztuk złota.}{}{}{}{lf3 1}
+{134}{Interesuje mnie członkostwo w bibliotece.}{}{5}{}{137}{}
+{135}{K:}{}{5}{}{68}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{[Zszokowana] Naprawdę!? O rety...}{[Zszokowana] Naprawdę!? O rety...}{}{}{}{}
+{138}{Owszem, oto opłata członkowska.}{}{5}{lf4 1,$$ 2000}{165}{$$ -2000, lf13 1}
+{139}{Owszem, oto opłata członkowska.}{}{5}{lf3 1,$$ 5000}{165}{$$ -5000, lf13 1}
+{140}{Jak najbardziej. Ale cena wydaje się nieco wygórowana.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{141}{Tak, ale nie w tej chwili. Wrócę później.}{}{5}{}{0}{}
+{142}{Biblioteka kryje ogromny skarb wiedzy dostępny wyłącznie dla jej zamożnych członków. Pytam z ciekawości - jaką cenę uznałby pan za uczciwą?}{Biblioteka kryje ogromny skarb wiedzy dostępny wyłącznie dla jej zamożnych członków. Pytam z ciekawości - jaką cenę uznałaby pani za uczciwą?}{}{}{}{}
+{143}{2000 sztuk złota}{}{5}{ha 14,lf3 1}{147}{lf3 0,lf4 1}
+{144}{1000 sztuk złota}{}{5}{ha 14,lf4 1}{151}{lf4 0,lf6 1}
+{145}{500 sztuk złota}{}{5}{ha 14,lf10 1}{155}{lf10 0, lf7 1}
+{146}{Nieważne.}{}{5}{}{0}{}
+{147}{Pańska oferta jest do przyjęcia. Jeśli ma pan 2000 sztuk złota, otrzyma pan swoją kartę członkowską.}{Pani oferta jest do przyjęcia. Jeśli ma pani 2000 sztuk złota, otrzyma pani swoją kartę członkowską.}{}{}{}{lf4 1}
+{148}{Oto opłata. Dziękuję.}{}{5}{$$ 2000}{165}{$$ -2000, lf13 1}
+{149}{Oto ona.}{}{5}{$$ -1999}{159}{}
+{150}{Wrócę później.}{}{5}{}{0}{}
+{151}{Pańska oferta jest kusząca, niech będzie 1000 sztuk złota!}{Pani oferta jest kusząca, niech będzie 1000 sztuk złota!}{}{}{}{lf6 1}
+{152}{Oto opłata. Dziękuję.}{}{5}{$$ 1000}{165}{$$ -1000, lf13 1}
+{153}{Oto ona.}{}{5}{$$ -999,lf4 1}{159}{}
+{154}{Wrócę później.}{}{1}{}{0}{}
+{155}{W normalnych okolicznościach nie przyjęłabym takiej oferty, ale trudno mi się panu oprzeć.}{W normalnych okolicznościach nie przyjęłabym takiej oferty, ale trudno mi się pani oprzeć.}{}{}{}{lf7 1}
+{156}{Oto opłata. Dziękuję.}{}{5}{$$ 500}{165}{$$ -500, lf13 1}
+{157}{Oto ona.}{}{5}{$$ -499,lf10 1}{162}{}
+{158}{Wrócę później.}{}{1}{}{0}{}
+{159}{Tak jak myślałam! Proszę wrócić, gdy zdobędzie pan pieniądze, a porozmawiamy o członkostwie.}{Tak jak myślałam! Proszę wrócić, gdy zdobędzie pani pieniądze, a porozmawiamy o członkostwie.}{}{}{}{}
+{160}{K:}{}{5}{}{84}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{Proszę wrócić, gdy będzie pan miał odpowiednią sumę pieniędzy. Karta członkowska będzie na pana czekać.}{Proszę wrócić, gdy będzie pani miała odpowiednią sumę pieniędzy. Karta członkowska będzie na panią czekać.}{}{}{}{}
+{163}{K:}{}{5}{}{68}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Dziękuję i zapraszam. Ma pan teraz swobodę przeglądania i wypożyczania ksiąg z tej wielkiej Biblioteki.}{Dziękuję i zapraszam. Ma pani teraz swobodę przeglądania i wypożyczania ksiąg z tej wielkiej Biblioteki.}{}{}{}{lf13 1}
+{166}{K:}{}{5}{re 45}{68}{}
+{167}{K:}{}{5}{re -44}{84}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{To jest wielka Biblioteka Tarancka. Z pewnością przeczytał pan napis nad wejściem. ...O ile umie pan czytać.}{To jest wielka Biblioteka Tarancka. Z pewnością przeczytała pani napis nad wejściem. ...O ile umie pani czytać.}{}{}{}{lf1 1}
+{170}{Niech mi pani uwierzy, mam za sobą staranne wykształcenie.}{}{15}{}{179}{}
+{171}{Proszę mi wybaczyć, szanowna pani, chodziło mi tylko o nawiązanie rozmowy.}{}{10}{ch 13}{179}{}
+{172}{Umiem czytać... trochę.}{}{-9}{}{176}{}
+{173}{Ile kosztuje członkostwo?}{}{5}{lf12 1}{120}{}
+{174}{Tak, oczywiście, że umiem czytać!}{}{10}{}{176}{}
+{175}{E:}{}{1}{}{0}{}
+{176}{Z pewnością. Ale tutaj nie będziesz tego robić. Książki Biblioteki Taranckiej są przeznaczone wyłącznie dla członków.}{Z pewnością. Ale tutaj nie będziesz tego robić. Książki Biblioteki Taranckiej są przeznaczone wyłącznie dla członków.}{}{}{}{}
+{177}{Ile kosztuje członkostwo?}{}{5}{}{120}{}
+{178}{E:}{}{1}{}{0}{}
+{179}{Och? Proszę mi wybaczyć. Zdawałoby się, że praca w bibliotece nauczyła mnie nie oceniać książki po okładce. W czym mogę pomóc?}{Och? Proszę mi wybaczyć. Zdawałoby się, że praca w bibliotece nauczyła mnie nie oceniać książki po okładce. W czym mogę pomóc?}{}{}{}{re 55}
+{180}{Proszę. Czy mogłaby mi pani opowiedzieć trochę o waszej instytucji?}{}{5}{lf9 0}{103}{}
+{181}{Wspomniała pani coś o członkostwie?}{}{5}{lf8 0}{98}{lf8 1}
+{182}{E:}{}{1}{}{0}{}
+{183}{"T'sen-Ang: Groza wśród Mrocznych Elfów"? Brzmi groźnie...}{"T'sen-Ang: Groza wśród Mrocznych Elfów"? Brzmi groźnie...}{}{}{}{}
+{184}{Czy biblioteka posiada egzemplarz?}{}{5}{}{185}{}
+{185}{Czy wie pan, kto jest jej autorem?}{Czy wie pani, kto jest jej autorem?}{}{}{}{}
+{186}{Renford A. Terwilliger}{}{5}{}{187}{}
+{187}{Proszę chwilę zaczekać, pójdę to sprawdzić.}{Proszę chwilę zaczekać, pójdę to sprawdzić.}{}{}{}{}
+{188}{[Czekaj]}{}{5}{}{190}{}
+{189}{[Wyjdź]}{}{5}{}{0}{}
+{190}{Przykro mi, proszę pana. Nie zdołałam znaleźć "T'sen-Ang: Groza wśród Mrocznych Elfów". Udało mi się za to znaleźć inną pozycję, która mogłaby pana zainteresować.}{Przykro mi, proszę pani. Nie zdołałam znaleźć "T'sen-Ang: Groza wśród Mrocznych Elfów". Udało mi się za to znaleźć inną pozycję, która mogłaby panią zainteresować.}{}{}{}{}
+{191}{Nie, dziękuję. Do widzenia.}{}{5}{}{0}{}
+{192}{Jaka to książka?}{}{5}{}{193}{}
+{193}{Tytuł tej książki brzmi "Klątwa T'sen-Ang". Wygląda na to, że to książka o tej, której pan szukał.}{Tytuł tej książki brzmi "Klątwa T'sen-Ang". Wygląda na to, że to książka o tej, której pani szukała.}{}{}{}{}
+{194}{Nie tego potrzebuję. Dziękuję za poszukiwania.}{}{5}{}{0}{}
+{195}{Brzmi ciekawie. Czy mogę ją wypożyczyć?}{}{5}{}{196}{}
+{196}{Tak, oczywiście, proszę pana. [Wręcza panu książkę.]}{Tak, oczywiście, proszę pani. [Wręcza pani książkę.]}{}{}{}{in -5206, lf17 1}
+{197}{Dziękuję.}{}{5}{}{199}{}
+{198}{E:}{}{1}{}{0}{}
+{199}{Czy mogę panu pomóc w znalezieniu czegoś jeszcze?}{Czy mogę pani pomóc w znalezieniu czegoś jeszcze?}{}{}{}{}
+{200}{K:}{}{5}{}{68}{}
+{201}{E:}{}{1}{}{0}{}
+{202}{Witaj, @pcname@, pamiętaj, żeby się dobrze obchodzić z książkami.}{Witaj, @pcname@, pamiętaj, żeby się dobrze obchodzić z książkami.}{}{}{}{}
+{203}{Dobrze, będę o nie dbać.}{}{-4}{}{0}{}
+{204}{Proszę wyjść! To nie miejsce dla ciebie. Nawet nie umiesz czytać.}{Proszę wyjść! To nie miejsce dla ciebie. Nawet nie umiesz czytać.}{}{}{}{}
+{205}{Szukać książki.}{}{-4}{lf12 0,qa1022 1,lf18 0,lf17 0}{208}{}
+{206}{Szukać książki.}{}{-4}{qa1022 1,lf18 1,lf13 1,lf17 0}{223}{}
+{207}{E:}{}{1}{}{0}{}
+{208}{A co ty byś zrobił z książką? Nawet nie umiesz czytać!}{A co ty byś zrobiła z książką? Nawet nie umiesz czytać!}{}{}{}{}
+{209}{Hę?}{}{-4}{}{211}{}
+{210}{E:}{}{-4}{}{0}{}
+{211}{Mogę dla ciebie zrobić choć tyle. Daj mi 6000 sztuk złota na członkostwo, a pozwolę ci popatrzeć na wszystkie nasze książki.}{Mogę dla ciebie zrobić choć tyle. Daj mi 6000 sztuk złota na członkostwo, a pozwolę ci popatrzeć na wszystkie nasze książki.}{}{}{}{lf18 1,lf20 1}
+{212}{Masz.}{}{-4}{$$ 6000}{221}{$$ -6000}
+{213}{Potrzebować książka o mroczne, straszne elfy.}{}{-4}{}{216}{}
+{214}{Nie... Za dużo. Za dużo!!! [Zacznij płakać]}{}{-4}{ps 14}{218}{}
+{215}{E:}{}{1}{}{0}{}
+{216}{Przynieś mi pieniądze na członkostwo, a ci pomogę.}{Przynieś mi pieniądze na członkostwo, a ci pomogę.}{}{}{}{}
+{217}{E:}{}{1}{}{0}{}
+{218}{Ciiicho, nie rób sceny. Hej... jak przestaniesz płakać, obniżę do 5000, ale nie mniej.}{Ciiicho, nie rób sceny. Hej... jak przestaniesz płakać, obniżę do 5000, ale nie mniej.}{}{}{}{lf19 1,lf18 0}
+{219}{Buu... masz... buuu... bierz pieniądze... buuu}{}{-4}{$$ 5000}{221}{$$ -5000}
+{220}{E:}{}{1}{}{0}{}
+{221}{O rety! Skąd TY wziąłeś taką wielką sumę pieniędzy?... Umowa to jednak umowa. Możesz popatrzeć na książki, ale bądź bardzo ostrożny... i ich nie podrzyj!}{O rety! Skąd TY wzięłaś taką wielką sumę pieniędzy?... Umowa to jednak umowa. Możesz popatrzeć na książki, ale bądź bardzo ostrożna... i ich nie podrzyj!}{}{}{}{lf13 1}
+{222}{Potrzebować znaleźć książka ze straszne, mroczne elfy.}{}{-4}{}{223}{}
+{223}{Musisz mi o niej więcej powiedzieć. Albo nie będę w stanie jej znaleźć!}{Musisz mi o niej więcej powiedzieć. Albo nie będę w stanie jej znaleźć!}{}{}{}{}
+{224}{Tang-sing i zgroza Mroczne Elfy.}{}{-4}{}{225}{}
+{225}{[Wyraźnie ma dość.] To niemożliwe! Spróbuję znaleźć ci książkę z Mrocznymi Elfami.}{[Wyraźnie ma dość.] To niemożliwe! Spróbuję znaleźć ci książkę z Mrocznymi Elfami.}{}{}{}{}
+{226}{[Czekaj]}{}{-4}{}{229}{}
+{227}{Chcieć książka ze straszne elfy.}{}{-4}{re 30}{233}{re -5}
+{228}{Chcieć książka ze straszne elfy!}{}{-4}{re -29}{237}{}
+{229}{[Przerzuca stos książek w szafie]}{[Przerzuca stos książek w szafie]}{}{}{}{}
+{230}{[Czekaj]}{}{-4}{}{239}{}
+{231}{Chcieć książka ze straszne elfy.}{}{-4}{re 30}{233}{re -5}
+{232}{Chcieć książka ze straszne elfy!}{}{-4}{re -29}{237}{}
+{233}{[Ignoruje Cię, przeglądając szafę z książkami.]}{[Ignoruje Cię, przeglądając szafę z książkami.]}{}{}{}{}
+{234}{[Czekaj]}{}{-4}{}{239}{}
+{235}{Chcieć książka ze straszne elfy.}{}{-4}{re 30}{233}{re -5}
+{236}{Chcieć książka ze straszne elfy!}{}{-4}{re -29}{237}{}
+{237}{Będziesz musiał poczekać! Próbuję ją dla ciebie znaleźć!}{Będziesz musiała poczekać! Próbuję ją dla ciebie znaleźć!}{}{}{}{}
+{238}{[Czekaj]}{}{-4}{}{229}{}
+{239}{Masz! W tej książce są Mroczne Elfy: "T'sen-Ang: Groza wśród Mrocznych Elfów"... Zabieraj ją i zmiataj stąd!}{Masz! W tej książce są Mroczne Elfy: "T'sen-Ang: Groza wśród Mrocznych Elfów"... Zabieraj ją i zmiataj stąd!}{}{}{}{in -5206,lf17 1}
+{240}{Aaa... ja się cieszyć.}{}{-4}{}{0}{}
+

@@ -1,0 +1,172 @@
+{1}{G:}{}{}{}{}{}
+{2}{Czy mogę prosić pana o przedstawienie się?}{}{5}{lf1 0, re 41}{43}{}
+{3}{Pozdrawiam pana, panie Fitzgerald!  Czy mogę prosić o poświęcenie mi chwili pańskiego czasu?}{}{5}{lf1 1, re 41}{85}{}
+{4}{Proszę pana!  To było kompletnie nieuzasadnione!}{}{5}{lf1 0, re -40}{17}{}
+{5}{Błagam o wybaczenie mi tej obrazy, panie Fitzgerald.}{}{5}{lf1 1, re -40}{39}{}
+{6}{Spróbuję zdobyć dla pana laskę K'an T'au.}{}{5}{qu1101 1, ni 2020}{115}{qu1101 2}
+{7}{Nie udało mi się jeszcze przedrzeć przez zabezpieczenia S'nel N'fa.}{}{5}{qu1101 2, ni 2020}{90}{re +5}
+{8}{Posiadam potężną laskę K'an T'au.}{}{5}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{9}{Kto ty być? }{}{-4}{lf1 0, re 41}{43}{}
+{10}{Co?  To nie być miłe!}{}{-4}{lf1 0, re -40}{17}{}
+{11}{Eee...  Cześć, pan Fitzgerald.  Ja pytać o coś?}{}{-4}{lf1 1, re 41}{85}{}
+{12}{Ja przepraszać, jak ja zrobić coś złego, pan Ficgerald.}{}{-4}{lf1 1, re -40}{39}{}
+{13}{Ja próbować zdobyć laska.}{}{-4}{qu1101 1, ni 2020}{115}{qu1101 2}
+{14}{Ja jeszcze nie mieć laska...}{}{-4}{qu1101 2, ni 2020}{90}{re +5}
+{15}{Ja mieć laska!}{}{-4}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Tylko głupi szarak pozdrawia jastrzębia na głos.}{Tylko głupi szarak pozdrawia jastrzębia na głos.}{}{}{}{}
+{18}{Proszę, szlachetny panie, mam do pana tylko kilka pytań.}{}{5}{lf1 0}{39}{re +5}
+{19}{Cóż za ciekawa metafora.  Jest pan niezłym intelektualistą.}{}{5}{lf1 0}{39}{re+15}
+{20}{Mam tylko jedno czy dwa pytania, panie Fitzgerald.  Proszę na nie odpowiedzieć.}{}{5}{lf1 1}{85}{}
+{21}{Obawiam się, że ten "szarak" ma dość pańskiej pyszałkowatości.}{}{5}{}{28}{re -5}
+{22}{Eee... szary?  Moje włosy być szare?}{}{-4}{}{28}{re -5}
+{23}{Ja nie być żaden ptak, wariacie!}{}{-4}{}{28}{re -10}
+{24}{Proszę pan...  Ja tylko chcieć o coś spytać...}{}{-4}{lf1 0}{39}{re +5}
+{25}{Oooo!  Ty być mądry, co? }{}{-4}{lf1 0}{39}{re+15}
+{26}{Proszę, pan Ficgerald.  Ja tylko chcieć spytać o coś więcej...}{}{-4}{lf1 1}{85}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jak widzę, ktoś o twoim rodowodzie najwyraźniej nie jest w stanie ogarnąć zawiłych subtelności.}{Jak widzę, ktoś o twoim rodowodzie najwyraźniej nie jest w stanie ogarnąć zawiłych subtelności.}{}{}{}{}
+{29}{Nie było moim zamiarem cię urazić.  Przepraszam.}{}{5}{lf1 0}{39}{re +5}
+{30}{Nie... Za chwilę to tobie zabraknie mózgu.  Broń się!}{}{5}{}{}{co, fl 38}
+{31}{Eee... Ja przepraszać.  Ja nie chcieć cię rozgniewywać.}{}{-4}{lf1 0}{39}{re +5}
+{32}{Eee...co?}{}{-4}{}{35}{re -5}
+{33}{Ja dorwać wredny gnom!}{}{-4}{}{}{co, fl 38}
+{34}{E:}{}{1}{}{0}{}
+{35}{Podobnie, jak nie jest w stanie prowadzić rozmowy na poziomie.    Wynoś się stąd, prostaku!}{Podobnie, jak nie jest w stanie prowadzić rozmowy na poziomie.    Wynoś się stąd, prostaczko!}{}{}{}{}
+{36}{Wredny! Teraz ty zginąć!}{}{-4}{}{}{co, fl 38}
+{37}{E:}{}{1}{}{0}{}
+{38}{Ach... Śmierć przychodzi szybko po tych, których istnienie jest nieuzasadnione.}{Ach... Śmierć przychodzi szybko po tych, których istnienie jest nieuzasadnione.}{}{}{}{}
+{39}{Może pomyliłem się przy mojej poprzedniej ocenie.  Na chwilę wstrzymam się z ostateczną oceną.  Proszę, czego pan sobie życzy?}{Może pomyliłem się przy mojej poprzedniej ocenie.  Na chwilę wstrzymam się z ostateczną oceną.  Proszę, czego pani sobie życzy?}{}{}{}{}
+{40}{Dziękuję.  Czy mogę się spytać o pańskie imię?}{}{5}{lf1 0}{43}{re +5}
+{41}{Dzięki.  Jak pan się nazywać?}{}{-4}{lf1 0}{43}{re +5}
+{42}{E:}{}{1}{}{0}{}
+{43}{Ach...  Musi pan być w Tarancie od niedawna, jeśli nie wie pan, kim jestem. Pozwoli pan, że się przedstawię.   Nazywam się Frederick T. Fitzgerald.  Może słyszał pan o mnie, przypadkiem?  W pewnych kręgach uchodzę za legendę.}{Ach...  Musi pani być w Tarancie od niedawna, jeśli nie wie pani, kim jestem. Pozwoli pani, że się przedstawię.   Nazywam się Frederick T. Fitzgerald.  Może słyszała pani o mnie, przypadkiem?  W pewnych kręgach uchodzę za legendę.}{}{}{}{lf1 1}
+{44}{A tak.  Pańskie zdolności włamywacza urastają w Tarancie do rangi mitu.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{45}{Chyba sobie coś przypominam o F. Fitzgeraldzie... Jest pan może złodziejem?}{}{5}{tr7 1, tr7 -1}{50}{re +5}
+{46}{Eee...przykro mi, ale nie. Czym się pan konkretnie zajmuje?}{}{5}{sk7 -4, tr7 -1}{68}{}
+{47}{Och!  Ty być sławny włamywacz!  Ty mądry!}{}{-4}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{48}{Eee...  Może złodziej?}{}{-4}{tr7 1, tr7 -1}{50}{re +5}
+{49}{Eee... Nie. Przepraszać.  Co ty robić?}{}{-4}{sk7 -4, tr7 -1}{68}{}
+{50}{Przynajmniej obraca się pan we właściwych kręgach.  Ma pan rację.  Jestem najsławniejszym włamywaczem w Tarancie.}{Przynajmniej obraca się pani we właściwych kręgach.  Ma pani rację.  Jestem najsławniejszym włamywaczem w Tarancie.}{}{}{}{}
+{51}{To zaszczyt pana poznać.  Pańskie życie musi być godne pozazdroszczenia.}{}{5}{}{59}{re +5}
+{52}{Imponujące.  To musi być niezwykle ekscytujące zajęcie.}{}{5}{}{59}{}
+{53}{Plotki mówią również, że jest pan Mistrzem w wykrywaniu pułapek...}{}{5}{}{64}{re +5}
+{54}{Koniec twojego złodziejstwa, Fitzgerald!}{}{5}{}{}{co, fl 38}
+{55}{Wow!  Miło pana poznać, pan Ficgerald!}{}{-4}{}{59}{}
+{56}{Ja słyszeć, że pan być Mistrzu w widzenie pułapków...}{}{-4}{}{64}{re +5}
+{57}{Ty już nie być złodziej, Ficgerald!}{}{-4}{}{}{co, fl 38}
+{58}{E:}{}{1}{}{0}{}
+{59}{Nie przeczę, że odpowiada mi mój rozgłos niesławnego Włamywacza z Tarantu.  Przeglądanie miejscowej gazety i spostrzeżenie, że moje wysiłki z poprzedniej nocy były dość ważne, aby zasłużyć na wzmiankę, powoduje dużą satysfakcję.  Tak, to dość przyjemne - bycie Mistrzem w swoim fachu.}{Nie przeczę, że odpowiada mi mój rozgłos niesławnego Włamywacza z Tarantu.  Przeglądanie miejscowej gazety i spostrzeżenie, że moje wysiłki z poprzedniej nocy były dość ważne, aby zasłużyć na wzmiankę, powoduje dużą satysfakcję.  Tak, to dość przyjemne - bycie Mistrzem w swoim fachu.}{}{}{}{}
+{60}{Czy to prawda, że oprócz tego jest pan też Mistrzem w wykrywaniu pułapek?}{}{5}{}{64}{}
+{61}{Ty być też Mistrzu w widzenie pułapków?}{}{-4}{}{64}{}
+{62}{K:}{}{1}{}{85}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{O tak...   Oprócz mych zdolności radzenia sobie z zamkami jestem również Mistrzem w wykrywaniu pułapek, co ma niebagatelne znaczenie w moim zawodzie.  Nie można być zbyt ostrożnym, usiłując odebrać komuś jego cenioną własność.}{O tak...   Oprócz mych zdolności radzenia sobie z zamkami jestem również Mistrzem w wykrywaniu pułapek, co ma niebagatelne znaczenie w moim zawodzie.  Nie można być zbyt ostrożnym, usiłując odebrać komuś jego cenioną własność.}{}{}{}{}
+{65}{Ja także pragnę osiągnąć mistrzostwo w wykrywaniu pułapek.}{}{5}{}{70}{re -5}
+{66}{Ty mnie też nauczyć na Mistrzu?}{}{-4}{}{70}{re -5}
+{67}{E:}{}{1}{}{0}{}
+{68}{Powiedzmy tylko, że jestem tu, w Tarancie, cenionym i wyróżniającym się obywatelem.   Musi mi pan wybaczyć... Mam sporo ważnych spraw do załatwienia.  Miło mi było pana poznać.}{Powiedzmy tylko, że jestem tu, w Tarancie, cenionym i wyróżniającym się obywatelem.   Musi mi pani wybaczyć... Mam sporo ważnych spraw do załatwienia.  Miło mi było panią poznać.}{}{}{}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Obawiam się, że brakuje panu zarówno uczciwości, jak i umiejętności wymaganych do zostania Mistrzem w wykrywaniu pułapek.}{Obawiam się, że brakuje pani zarówno uczciwości, jak i umiejętności wymaganych do zostania Mistrzynią w wykrywaniu pułapek.}{}{}{}{}
+{71}{Jestem już po treningu eksperckim, a moja żądza dalszej wiedzy nie słabnie.}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{}
+{72}{Zdaję sobie sprawę, że jestem dopiero osobą początkującą, ale odznaczam się przy tym wyjątkową ambicją.}{}{5}{tr7 1, tr7 -1}{143}{}
+{73}{Mam status eksperta!  Jak pan śmie twierdzić inaczej!}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{74}{Mam już za sobą trening ekspercki!}{}{5}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{75}{Ja być ekspert i chcieć się dalej uczyć.}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{}
+{76}{Ja wiedzieć, że dopiero zaczynać.  Ale ja chcieć wiedzieć więcej.}{}{-4}{tr7 1, tr7 -1}{143}{}
+{77}{Ja być ekspert!  Ty mnie uczyć!}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{78}{Ja być ekspert!  Ty mnie uczyć!}{}{-4}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Muszę przyznać, że dysponuje pan minimalnymi zdolnościami wymaganymi, aby osiągnąć mistrzostwo.   Mimo wszystko wciąż mam pewne wątpliwości dotyczące pańskich osiągnięć.  Aby udowodnił pan swoją wartość i zdolności, musi pan przejść sprawdzian, zanim rozpoczniemy trening.}{Muszę przyznać, że dysponuje pani minimalnymi zdolnościami wymaganymi, aby osiągnąć mistrzostwo.   Mimo wszystko wciąż mam pewne wątpliwości dotyczące pani osiągnięć.  Aby udowodniła pani swoją wartość i zdolności, musi pani przejść sprawdzian, zanim rozpoczniemy trening.}{}{}{}{}
+{81}{Możemy zaczynać.  Jakie są szczegóły?}{}{5}{}{97}{}
+{82}{Sprawdzian?  Jakiego rodzaju?}{}{5}{}{97}{}
+{83}{Co to być?}{}{-4}{}{97}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Czego pan teraz chce?}{Czego pani teraz chce?}{}{}{}{}
+{86}{C:}{}{5}{}{85}{}
+{87}{Ja także pragnę osiągnąć mistrzostwo w wykrywaniu pułapek.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{88}{Ja chcieć zostać Mistrzu w widzenie pułapków.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Najwyraźniej nie pomyliłem się, oceniając pańskie zdolności.  Nie jest pan gotów na zostanie Mistrzem.  Proszę mnie nie nachodzić więcej przed wykonaniem zadania. }{Najwyraźniej nie pomyliłem się, oceniając pani zdolności.  Nie jest pani gotowa na zostanie Mistrzynią.  Proszę mnie nie nachodzić więcej przed wykonaniem zadania. }{}{}{}{}
+{91}{Pańska ocena jest nieprawidłowa!  Wrócę tu z laską.}{}{5}{}{0}{re +5}
+{92}{Zaraz się pan przekona, ile potrafię!}{}{5}{}{}{co, fl 100}
+{93}{Ty się mylić!  Ja ZDOBYĆ laska!  Ja ci pokazać!}{}{-4}{}{0}{re +5}
+{94}{Może najlepiej być, jak ja cię zabić...}{}{-4}{}{}{co, fl 100}
+{95}{K:}{}{1}{}{85}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Wiele pokoleń temu żył wielki elfi czarodziej, zwany K'an T'au.  Stworzył ogromnie potężną laskę.  Opowieści mówią, że każdy, kto ją dzierżył, był w stanie dostrzec wszystkie ukryte rzeczy.  W dodatku laska miała rzekomą zdolność natychmiastowego przenoszenia właściciela z jednego miejsca na drugie.  Zaiste, wielu wrogów usiłowało ją zdobyć, jednak żadnemu się nie udało.}{Wiele pokoleń temu żył wielki elfi czarodziej, zwany K'an T'au.  Stworzył ogromnie potężną laskę.  Opowieści mówią, że każdy, kto ją dzierżył, był w stanie dostrzec wszystkie ukryte rzeczy.  W dodatku laska miała rzekomą zdolność natychmiastowego przenoszenia właściciela z jednego miejsca na drugie.  Zaiste, wielu wrogów usiłowało ją zdobyć, jednak żadnemu się nie udało.}{}{}{}{}
+{98}{Proszę mówić dalej.}{}{5}{}{101}{}
+{99}{Eh-heh... }{}{-4}{}{101}{}
+{100}{Skoro chcesz śmierci, niech tak będzie...  Głupcze.}{Skoro chcesz śmierci, niech tak będzie...  Głupia jesteś.}{}{}{}{}
+{101}{Z biegiem lat umysł K'an T'au zaczął zawodzić.  Odseparował się od świata w swoim wielkim zamku, S'nel N'fa.  Wraz z pogarszaniem się jego zdrowia wielki czarodziej rozmieszczał kolejne warstwy pułapek wewnątrz i wokół swej posiadłości, aby chronić swe dzieło.  Mówi się, że przez zamek prowadzi tylko jedna bezpieczna droga, a jedynie sam K'an T'au wiedział, jak nią przejść.}{Z biegiem lat umysł K'an T'au zaczął zawodzić.  Odseparował się od świata w swoim wielkim zamku, S'nel N'fa.  Wraz z pogarszaniem się jego zdrowia wielki czarodziej rozmieszczał kolejne warstwy pułapek wewnątrz i wokół swej posiadłości, aby chronić swe dzieło.  Mówi się, że przez zamek prowadzi tylko jedna bezpieczna droga, a jedynie sam K'an T'au wiedział, jak nią przejść.}{}{}{}{}
+{102}{Teraz widzę, dlaczego interesuje pana ta laska.}{}{5}{}{106}{re +5}
+{103}{Pozostaje ona ukryta aż do dziś?  Te pułapki muszą być śmiertelnie groźne!}{}{5}{}{106}{}
+{104}{Wow!  Te pułapki musieć być groźne!}{}{-4}{}{106}{}
+{105}{E:}{}{1}{}{0}{re -5}
+{106}{[Unosi brwi.]  Wydaje mi się, że laska K'an T'au byłaby doskonałym uzupełnieniem moich umiejętności.  Proszę mi ją dostarczyć, a otrzyma pan tytuł mistrzowski, którego tak pan pożąda.}{Wydaje mi się, że laska K'an T'au byłaby doskonałym uzupełnieniem moich umiejętności.  Proszę mi ją dostarczyć, a otrzyma pani tytuł mistrzowski, którego tak pani pożąda.}{}{}{}{qu1101 1}
+{107}{Przyjmuję zadanie.  Wkrótce wrócę tu z laską.}{}{5}{ni 2020}{115}{qu1101 2}
+{108}{Najwyraźniej chce pan mojej śmierci. Udowodnię panu, że się pan myli.}{}{5}{ni 2020}{115}{qu1101 2}
+{109}{To zadanie wydaje się być niemal niemożliwe do wykonania.  Muszę je przemyśleć...}{}{5}{}{0}{}
+{110}{To będzie proste.  Mam już rzeczoną laskę...}{}{5}{in 2020}{151}{qu1101 4}
+{111}{To być trudne... Ale ja zdobyć laska.}{}{-4}{ni 2020}{115}{qu1101 2}
+{112}{Hmm...  Brzmieć trudno.  Ja to najpierw przemyśleć.}{}{-4}{}{0}{}
+{113}{Ja już mieć laska. Ty patrzeć. [Pokaż mu laskę.]}{}{-4}{in 2020}{151}{qu1101 4}
+{114}{E:}{}{1}{}{0}{}
+{115}{Jak sobie pan życzy.  Pozwolę sobie podzielić się z panem lokalizacją zamku S'nel N'fa.  Być może jeszcze się spotkamy...}{Jak sobie pani życzy.  Pozwolę sobie podzielić się z panią lokalizacją zamku S'nel N'fa.  Być może jeszcze się spotkamy...}{}{}{}{mm 40}
+{116}{Może pan być tego pewien!}{}{5}{}{0}{}
+{117}{Proszę się nie martwić...  Wrócę na swój trening.}{}{5}{}{0}{}
+{118}{Ja wkrótce wracać!}{}{-4}{}{0}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{... @pcname@?!  Wrócił pan z zamku S'nel N'fa!?!    [Jest bardzo wyraźnie wstrząśnięty] ...khm...eee...   Proszę mi wybaczyć niedostatki w manierach.  Nie spodziewałem się pana zobaczyć...eee...w tak krótkim odstępie czasu.  Zdobył pan laskę K'an T'au?}{... @pcname@?!  Wróciła pani z zamku S'nel N'fa!?!    [Jest bardzo wyraźnie wstrząśnięty] ...khm...eee...   Proszę mi wybaczyć niedostatki w manierach.  Nie spodziewałem się pani zobaczyć...eee...w tak krótkim odstępie czasu.  Zdobyła pani laskę K'an T'au?}{}{}{}{qu1101 4}
+{121}{Zadanie wykonane.  Chcę teraz odbyć szkolenie mistrzowskie.}{}{5}{}{127}{}
+{122}{Ha!  Stary głupcze!  Wątpiłeś we mnie, czyż nie?  A jednak jestem z powrotem!}{}{5}{}{127}{}
+{123}{Mam laskę! I jestem tu, aby cię zniszczyć!}{}{5}{}{}{co, fl 100}
+{124}{Ja mieć laska!  Teraz ja chcieć zostać Mistrzu!}{}{-4}{}{127}{}
+{125}{Ja mieć laska!  Teraz dla ciebie czas umrzeć!}{}{-4}{}{}{co, fl 100}
+{126}{E:}{}{1}{}{0}{}
+{127}{Tak... Tak...  Pańska wartość została ze wszech miar potwierdzona!  Natychmiast zakończę pański trening mistrzowski.  Proszę dać mi laskę, abym mógł ją dokładniej obejrzeć.}{Tak... Tak...  Pani wartość została ze wszech miar potwierdzona!  Natychmiast zakończę pani trening mistrzowski.  Proszę dać mi laskę, abym mógł ją dokładniej obejrzeć.}{}{}{}{}
+{128}{Proszę, "Mistrzu".}{}{5}{}{137}{in 2020}
+{129}{[Drwiąco] Więc już się nadaję?  Pośpiesz się z tym treningiem, starcze.}{}{5}{}{137}{re -10, in 2020}
+{130}{Do diabła z treningiem...   Pożądam tylko twojej śmierci!}{}{5}{}{}{co, fl 100}
+{131}{Najpierw trening.  Potem laska.}{}{5}{ps 12}{166}{}
+{132}{Masz...  "Mistrzu".}{}{-4}{}{137}{in 2020}
+{133}{[Drwiąco] Ja już się nadawać?  Ty mnie trenować, stary człowiek!}{}{-4}{}{137}{re -10, in 2020}
+{134}{Diabli wziąć trening...  Ja tylko chcieć, cobyś ty zdechł!}{}{-4}{}{}{co, fl 100}
+{135}{Ty mnie najpierw trenować... Potem ja ci dać laska.}{}{-4}{ps 12}{166}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Wspaniały przedmiot.  To z pewnością moja najcenniejsza własność.  Eee... A teraz...  Ja...khm...   Eee...  Za udowodnienie zarówno swego poświęcenia naszej sztuce jak i koniecznych w niej umiejętności, niniejszym kończę pański trening i nadaję panu tytuł Mistrza w Wykrywaniu Pułapek.   Proszę, to wypełnia naszą umowę.}{Wspaniały przedmiot.  To z pewnością moja najcenniejsza własność.  Eee... A teraz...  Ja...khm...   Eee...  Za udowodnienie zarówno swego poświęcenia naszej sztuce jak i koniecznych w niej umiejętności, niniejszym kończę pani trening i nadaję pani tytuł Mistrzyni w Wykrywaniu Pułapek.   ...Proszę, to wypełnia naszą umowę.}{}{}{}{tr7 3, rq2167}
+{138}{Dziękuję i opuszczam pana.}{}{5}{}{0}{}
+{139}{Świetnie!  Teraz zginiesz za swoją zuchwałość!}{}{5}{}{}{co, fl 100}
+{140}{Dzięki.  Ja teraz iść.  Cześć!}{}{-4}{}{0}{}
+{141}{Świetnie!  Teraz dla ciebie czas umrzeć!  Niegrzeczny gość!}{}{-4}{}{}{co, fl 100}
+{142}{E:}{}{1}{}{0}{}
+{143}{Ach!  Cóż za zuchwalstwo!  Nie mogę uwierzyć, że marnowałem na ciebie swój cenny czas!  Nie pokazuj mi się na oczy, aż nie zdobędziesz co najmniej statusu eksperta w wykrywaniu pułapek!}{Ach!  Cóż za zuchwalstwo!  Nie mogę uwierzyć, że marnowałem na ciebie swój cenny czas!  Nie pokazuj mi się na oczy, aż nie zdobędziesz co najmniej statusu eksperta w wykrywaniu pułapek!}{}{}{}{}
+{144}{Może i ekspertem w wykrywaniu pułapek nie jestem, ale zabić cię i tak mogę!}{}{5}{}{}{co, fl 100}
+{145}{Ja może nie ekspert, ale i tak myśleć, że móc cię zabić!}{}{-4}{}{}{co, fl 100}
+{146}{E:}{}{1}{}{0}{}
+{147}{Ach!  Cóż za zuchwalstwo!  Nie mogę uwierzyć, że marnowałem na ciebie swój cenny czas!  Nie pokazuj mi się więcej na oczy, aż nie posiądziesz umiejętności pozwalających na trening mistrzowski!}{Ach!  Cóż za zuchwalstwo!  Nie mogę uwierzyć, że marnowałem na ciebie swój cenny czas!  Nie pokazuj mi się więcej na oczy, aż nie posiądziesz umiejętności pozwalających na trening mistrzowski!}{}{}{}{}
+{148}{Każdy twój oddech jest zmarnowany!  Pozwól, że temu zaradzę...}{}{5}{}{}{co, fl 100}
+{149}{Ty mówić i marnować oddech!  Może ja zrobić, żeby ty więcej nie mówić...}{}{-4}{}{}{co, fl 100}
+{150}{E:}{}{1}{}{0}{}
+{151}{Zdobył pan laskę K'an T'au?    [Jest bardzo wyraźnie wstrząśnięty] ...khm...eee...   Nie sądziłem, że to możliwe!...   Proszę!  Proszę mi ją dać, abym mógł się jej dokładnie przyjrzeć.  Z pewnością nadam panu status Mistrza.}{Zdobyła pani laskę K'an T'au?    [Jest bardzo wyraźnie wstrząśnięty] ...khm...eee...   Nie sądziłem, że to możliwe!...   Proszę!  Proszę mi ją dać, abym mógł się jej dokładnie przyjrzeć.  Z pewnością nadam pani status Mistrzyni.}{}{}{}{}
+{152}{Proszę.  To rzeczywiście potężny przedmiot.}{}{5}{}{159}{}
+{153}{Nie sądzę.  To oczywiste, że nie zasługuje pan na jej potęgę.}{}{5}{}{}{co, fl 100}
+{154}{Sądzę, że najpierw należy mi się trening.  Potem dostanie pan laskę.}{}{5}{ps 12}{166}{}
+{155}{Masz.  Tam być silna magia...}{}{-4}{}{159}{}
+{156}{Nie...  Ja myśleć, że ty nie dość dobry dla ona.}{}{-4}{}{}{co, fl 100}
+{157}{Najpierw trening.  Potem dać laska.}{}{-4}{ps 12}{166}{}
+{158}{E:}{}{1}{}{0}{}
+{159}{Wspaniały przedmiot.  To z pewnością moja najcenniejsza własność.  Eee... a teraz...  Ja...khm...   Eee...   Za udowodnienie mistrzostwa w naszej sztuce nadaję panu niniejszym tytuł Mistrza w Wykrywaniu Pułapek.   ...Jest mi pan teraz równy.}{Wspaniały przedmiot.  To z pewnością moja najcenniejsza własność.  Eee... a teraz...  Ja...khm...   Eee...   Za udowodnienie mistrzostwa w naszej sztuce nadaję pani niniejszym tytuł Mistrzyni w Wykrywaniu Pułapek.   ...Jest mi pani teraz równa.}{}{}{}{tr7 3, in 2020, rq2167}
+{160}{Dziękuję i opuszczam pana.}{}{5}{}{0}{}
+{161}{Na równi z tobą?  Chyba to mnie przypada tytuł mistrza!}{}{5}{}{}{co, fl 100}
+{162}{Wydaje mi się, że w naszym zawodzie powinien być tylko jeden Mistrz...}{}{5}{}{}{co, fl 100}
+{163}{Dzięki.  Ja teraz iść.  Cześć!}{}{-4}{}{0}{}
+{164}{Ja myśleć, że jeden Mistrzu wystarczać.  Czas, żeby ty ginął...}{}{-4}{}{}{co, fl 100}
+{165}{E:}{}{1}{}{0}{}
+{166}{Cóż za dziwna umowa.  [Przez chwilę się zastanawia.]  Dobrze więc...  Eee... A teraz...  Ja...khm...   Eee...   Za udowodnienie mistrzostwa w naszej sztuce, niniejszym nadaję panu tytuł Mistrza w Wykrywaniu Pułapek.   Od tej chwili jest mi pan równy.  A teraz... Proszę o laskę.}{Cóż za dziwna umowa.  [Przez chwilę się zastanawia.]  Dobrze więc...  Eee... A teraz...  Ja...khm...   Eee...   Za udowodnienie mistrzostwa w naszej sztuce, niniejszym nadaję pani tytuł Mistrzyni w Wykrywaniu Pułapek.   Od tej chwili jest mi pani równa.  A teraz... Proszę o laskę.}{}{}{}{tr7 3, rq2167}
+{167}{Oto laska.  Opuszczam pana teraz.}{}{5}{}{0}{in 2020}
+{168}{Na równi z tobą?  Nie, dopóki to ja dzierżę laskę K'an T'au.}{}{5}{}{}{co, fl 100}
+{169}{Nie jest pan godzien tej laski.  Śmierć czeka...}{}{5}{}{}{co, fl 100}
+{170}{Oto być laska.  Ja teraz iść.  Cześć!}{}{-4}{}{0}{in 2020}
+{171}{Ja mieć laska.  Ja Mistrzu. Teraz zginiesz...}{}{-4}{}{}{co, fl 100}
+

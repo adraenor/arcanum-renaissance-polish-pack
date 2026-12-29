@@ -1,0 +1,15 @@
+{1}{Z całego serca dziękuję ci za wskrzeszenie! Mam nadzieję, że już nigdy nie będę musiał przechodzić przez tę przykrą sprawę! Ha! Bez obrazy dla zmarłych, ale wszyscy są tam takimi cholernymi smutasami...}{Z całego serca dziękuję ci za wskrzeszenie! Mam nadzieję, że już nigdy nie będę musiał przechodzić przez tę przykrą sprawę! Ha! Bez obrazy dla zmarłych, ale wszyscy są tam takimi cholernymi smutasami...}{}{1}{}{re 60}
+{2}{Nie ma sprawy, Franklin. Czy zechcesz ponownie się przyłączyć?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Ty chcieć przyłączyć?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Tak! Ruszajmy dalej, dobrze?}{Tak! Ruszajmy dalej, dobrze?}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Witaj ponownie...}{Witaj ponownie...}{}{3}{}{}
+{8}{Zastanawiam się, Franklinie, czy nie zechciałbyś się do mnie znowu przyłączyć...}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Ty chcieć przyłączyć?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{4}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Cóż! To jest dopiero pech! Umarłem! To ta przygoda, w którą naprawdę nie chciałem się wplątać! Jeśli to nie sprawi kłopotu, zechciałbyś mnie wskrzesić? Wolałbym raczej znaleźć się tam niż bratać się tutaj z duchami. Ha!}{Cóż! To jest dopiero pech! Umarłem! To ta przygoda, w którą naprawdę nie chciałem się wplątać! Jeśli to nie sprawi kłopotu, zechciałabyś mnie wskrzesić? Wolałbym raczej znaleźć się tam niż bratać się tutaj z duchami. Ha!}{}{5}{}{}
+{17}{Ha! Wspaniale! Drogi kolego, z całego serca dziękuję za wskrzeszenie!}{Ha! Wspaniale! Droga pani, z całego serca dziękuję za wskrzeszenie!}{}{6}{}{}
+

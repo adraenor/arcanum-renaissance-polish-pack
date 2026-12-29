@@ -1,0 +1,33 @@
+{1}{Hem? Czego chcesz?}{Hem? Czego chcesz?}{}{}{}{}
+{2}{Przychodzę wziąć trochę piwa, strażniku.}{}{5}{qu1085 2}{7}{}
+{3}{Niczego. Przepraszam, że przeszkadzam. Do widzenia.}{}{5}{}{0}{}
+{4}{Uch... ja przyjść po piwo...}{}{-4}{qu1085 2}{7}{}
+{5}{E:}{}{-4}{}{0}{}
+{7}{Tak? [Poklepuje broń przy pasie.] A kto cię przysłał po to piwo, chłopcze na posyłki?}{Tak? [Poklepuje broń przy pasie.] A kto cię przysłał po to piwo, dziewczynko?}{}{}{}{}
+{8}{Pani Miranda Tears, ty ciemna maso...}{}{5}{}{}{co, fl 17}
+{9}{A kto miałby mnie przysłać? Jestem z Klanu Mauga...}{}{5}{ps 12, lf1 0}{27}{}
+{10}{A kto miałby mnie przysłać? Jestem z Klanu Mauga...}{}{5}{ps -11, lf1 0}{19}{}
+{11}{Nikt konkretny. Już sobie pójdę...}{}{5}{}{}{fl 15}
+{12}{Uch... ty dać mi piwo, albo ja rozwalić ci łeb...}{}{-4}{}{}{co, fl 17}
+{13}{Uch... nikt. Ja chcieć pić...}{}{-4}{}{}{fl 15}
+{15}{No, zmiataj stąd. I żebym ciebie tu więcej nie widział...}{No, zmiataj stąd. I żebym ciebie tu więcej nie widział...}{}{}{}{}
+{17}{Miranda Tears! Jesteś z Gangu Pollocka! Już nie żyjesz!}{Miranda Tears! Jesteś z Gangu Pollocka! Już nie żyjesz!}{}{}{}{}
+{19}{[Przygląda ci się.] Nie wiem, kim jesteś, nieznajomy. Ale co ważniejsze, jesteś kiepskim kłamcą. A kłamstwo o przynależności do Klanu Mauga to jedna z najgłupszych rzeczy, jakie można wymyślić. Wynoś się stąd natychmiast, a może zapomnę o tym komukolwiek powiedzieć...}{[Przygląda ci się.] Nie wiem, kim jesteś, łajzo. Ale co ważniejsze, kiepsko kłamiesz. A kłamstwo o przynależności do Klanu Mauga to jedna z najgłupszych rzeczy, jakie można wymyślić. Wynoś się stąd natychmiast, a może zapomnę o tym komukolwiek powiedzieć...}{}{}{}{lf1 1}
+{20}{Jeżeli TY jesteś członkiem Klanu, to nie mam się czym przejmować.}{}{5}{}{}{co, fl 25}
+{22}{Ja chyba cie tera zabić.}{}{-4}{}{}{co, fl 25}
+{23}{E:}{}{1}{}{0}{}
+{25}{To była głupia odzywka, koleś. Teraz umrzesz...}{To była głupia odzywka dziewczyno. Teraz umrzesz...}{}{}{}{}
+{27}{[Wygląda, jakby się wahał.] Ja... eee... muszę przyznać, kolego, że nigdy dotąd cię tu nie widziałem. Jesteś w Klanie od niedawna?}{[Wygląda, jakby się wahał.] Ja... eee... muszę przyznać, dziewczyno, że nigdy dotąd cię tu nie widziałem. Jesteś w Klanie od niedawna?}{}{}{}{}
+{28}{Tak... właśnie udało mi się przejść... eee... obrzędy inicjacyjne...}{}{5}{}{19}{}
+{29}{Tak... właśnie wracam prosto od samego Dariana Mauga...}{}{5}{}{32}{}
+{30}{Wiesz, jak to jest... nikt się tu tak naprawdę nie zna nawzajem...}{}{5}{}{19}{}
+{32}{[Wygląda jakby nie był do końca przekonany.] Od samego Mauga, co? Uch... a czy on sam nie był tu wczoraj po skrzynkę piwa...?}{[Wygląda jakby nie był do końca przekonany.] Od samego Mauga, co? Uch... a czy on sam nie był tu wczoraj po skrzynkę piwa...?}{}{}{}{}
+{33}{Ktoś mu ją ukradł z domu...}{}{5}{}{19}{}
+{34}{Chyba chce jeszcze jedną, tak na wszelki wypadek...}{}{5}{}{19}{}
+{35}{Wątpisz, że Maug jest w stanie sam wypić skrzynkę piwa?}{}{5}{}{37}{}
+{37}{Nie... oczywiście, że nie... chciałem powiedzieć...}{Nie... oczywiście, że nie... chciałem powiedzieć...}{}{}{}{}
+{38}{Po prostu mnie wpuść, strażniku...}{}{5}{}{40}{}
+{40}{Dobrze... oto klucz. [Podaje ci klucz i nachyla się ku tobie.] Posłuchaj... czy mogłoby to zostać między nami? Maug nie lubi, jak ktoś wątpi w jego możliwości, jeśli chodzi o picie, wiesz, o czym mówię?}{Dobrze... oto klucz. [Podaje ci klucz i nachyla się ku tobie.] Posłuchaj... czy mogłoby to zostać między nami? Maug nie lubi, jak ktoś wątpi w jego możliwości, jeśli chodzi o picie, wiesz, o czym mówię?}{}{}{}{in -4411}
+{41}{Oczywiście, kolego. Twoja tajemnica będzie bezpieczna...}{}{5}{}{}{fl 43}
+{43}{Dzięki, brachu. Doceniam to...}{Dzięki, dziewczyno. Doceniam to...}{}{}{}{}
+

@@ -1,0 +1,237 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam, proszę pana. A kim pan jest?}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Witaj ponownie, Guntherze. Masz chwilę?}{}{5}{lf1 1}{20}{}
+{4}{Cześć! Ja mieć mały rozum! Kto ty?}{}{-4}{lf1 0}{10}{lf1 1}
+{5}{Cześć, Gunter! Ja mieć pytania!}{}{-4}{lf1 1}{260}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[Chudy mężczyzna przed tobą dba o wygląd - zamiast szat nosi elegancki garnitur. Na nosie ma cienkie okulary w złotych oprawkach. Ma delikatną twarz, ale oczy zdradzają siłę ciała i charakteru oraz nietuzinkową inteligencję. Uważnie ci się przygląda.] Być może. Nazywam się Willhelm. Gunther Willhelm.}{[Chudy mężczyzna przed tobą dba o wygląd - zamiast szat nosi elegancki garnitur. Na nosie ma cienkie okulary w złotych oprawkach. Ma delikatną twarz, ale oczy zdradzają siłę ciała i charakteru oraz nietuzinkową inteligencję. Uważnie ci się przygląda.]  Być może. Nazywam się Willhelm. Gunther Willhelm.}{}{}{}{}
+{11}{Miło mi pana poznać. Czym dokładnie się pan tutaj zajmuje?}{}{5}{}{15}{}
+{12}{Cześć, Gunter! Ja mieć pytania!}{}{-4}{}{260}{}
+{15}{Jestem kościelnym historykiem. Mam tu wiele obowiązków, od tłumaczenia przez renowację dokumentów aż po badanie autentyczności odnalezionych tekstów. Jeśli coś jest napisane i ma związek z Panarii, to moim zadaniem jest o tym wiedzieć. Czy to satysfakcjonująca odpowiedź?}{Jestem kościelnym historykiem. Mam tu wiele obowiązków, od tłumaczenia przez renowację dokumentów aż po badanie autentyczności odnalezionych tekstów. Jeśli coś jest napisane i ma związek z Panarii, to moim zadaniem jest o tym wiedzieć. Czy to satysfakcjonująca odpowiedź?}{}{}{}{}
+{16}{Tak, nawet bardzo. Czy mogę zadać kilka pytań?}{}{5}{}{20}{}
+{20}{Co chciałbyś wiedzieć?}{Co chciałabyś wiedzieć?}{}{}{}{}
+{21}{Opowiedz mi o swojej pracy...}{}{5}{}{30}{}
+{22}{Udało mi się odkryć coś związanego ze szczątkami Nasrudina...}{}{5}{gf2016 1, lf6 0, lf7 0, gf2020 0}{205}{}
+{23}{Udało mi się odkryć coś związanego ze szczątkami Nasrudina...}{}{5}{gf2016 1, lf6 1, lf7 0, gf2020 0}{170}{}
+{24}{Udało mi się odkryć coś związanego ze szczątkami Nasrudina...}{}{5}{gf2016 1, lf6 0, lf7 1, gf2020 0}{205}{}
+{25}{Udało mi się odkryć prawdę o Mannoksie...}{}{5}{gf2020 1}{230}{}
+{26}{E:}{}{5}{}{0}{}
+{30}{Co cię interesuje w mojej pracy?}{Co cię interesuje w mojej pracy?}{}{}{}{}
+{31}{Nad czym obecnie pracujesz?}{}{5}{}{38}{}
+{32}{Na dziedzińcu stoi pomnik... kogo przedstawia?}{}{5}{gf2022 0}{57}{}
+{33}{Mam kilka pytań dotyczących Św. Mannoksa...}{}{5}{gf2022 1}{70}{}
+{34}{Mam pytania dotyczące szczątków Nasrudina...}{}{5}{}{108}{}
+{35}{Jeszcze kilka ogólnych pytań...}{}{5}{}{20}{}
+{36}{E:}{}{5}{}{0}{}
+{38}{[Gunther wskazuje księgi na stole. Porusza się szybko i precyzyjnie.] Obecnie pracuję nad starszymi przekładami Archeonu... Znalazłem kilka interesujących rozbieżności, którym się przyglądam.}{[Gunther wskazuje księgi na stole. Porusza się szybko i precyzyjnie.] Obecnie pracuję nad starszymi przekładami Archeonu... Znalazłem kilka interesujących rozbieżności, którym się przyglądam.}{}{}{}{}
+{39}{Czym jest Archeon?}{}{5}{}{52}{}
+{40}{Rozbieżności? Co masz na myśli?}{}{5}{}{43}{}
+{41}{E:}{}{5}{}{0}{}
+{43}{W tym wczesnym egzemplarzu znalazłem kilka różnic w niektórych ustępach. Na przykład Archeon taki, jakim go dziś czytamy, odnosi się do naszego zakonu jako do "Panarii". Słowo Panarii w starym języku oznacza "sługę światła" lub "wyznawcę". Ale w tym starym egzemplarzu jesteśmy określani mianem "Pan-R'nes", co oznacza "obrońców bramy". Bardzo dziwne...}{W tym wczesnym egzemplarzu znalazłem kilka różnic w niektórych ustępach. Na przykład Archeon taki, jakim go dziś czytamy, odnosi się do naszego zakonu jako do "Panarii". Słowo Panarii w starym języku oznacza "sługę światła" lub "wyznawcę". Ale w tym starym egzemplarzu jesteśmy określani mianem "Pan-R'nes", co oznacza "obrońców bramy". Bardzo dziwne...}{}{}{}{lf2 1, gf2031 1, gf2040 1, ru 2067}
+{44}{Interesujące. Coś jeszcze?}{}{5}{}{48}{}
+{45}{Rozumiem. Mam jeszcze kilka ogólnych pytań o twoją pracę.}{}{5}{}{30}{}
+{46}{E:}{}{5}{}{0}{}
+{48}{Kilka mniejszych spraw... Wciąż pracuję nad tłumaczeniami. Być może pomówimy o tym później...}{Kilka mniejszych spraw... Wciąż pracuję nad tłumaczeniami. Być może pomówimy o tym później...}{}{}{}{}
+{49}{Oczywiście. Mam jeszcze kilka ogólnych pytań o twoją pracę.}{}{5}{}{30}{}
+{50}{E:}{}{5}{}{0}{}
+{52}{Archeon? To zbiór nauk i przepowiedni religii Panarii. Jeśli jeszcze go nie widziałeś, to jeden egzemplarz znajduje się w gablocie w samej świątyni. Aleksander, Pierwszy Akolita, może ci go pokazać...}{Archeon? To zbiór nauk i przepowiedni religii Panarii. Jeśli jeszcze go nie widziałaś, to jeden egzemplarz znajduje się w gablocie w samej świątyni. Aleksander, Pierwszy Akolita, może ci go pokazać...}{}{}{}{}
+{53}{Rozumiem. Wspominałeś coś o rozbieżnościach?}{}{5}{}{43}{}
+{54}{Rozumiem. Mam jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{}{30}{}
+{55}{E:}{}{5}{}{0}{}
+{57}{To pomnik Św. Mannoksa, członka wczesnej starszyzny kościoła.}{To pomnik Św. Mannoksa, członka wczesnej starszyzny kościoła.}{}{}{}{}
+{58}{Dlaczego uczyniono go świętym?}{}{5}{}{60}{}
+{60}{Św. Mannox jest jedynym, który RZEKOMO [Patrzy na ciebie znad okularów.] dostąpił "wniebowstąpienia". To znaczy, że pojawił się duch Nasrudina i zabrał jego ciało prosto z tego poziomu istnienia na inny.}{Św. Mannox jest jedynym, który RZEKOMO [Patrzy na ciebie znad okularów.] dostąpił "wniebowstąpienia". To znaczy, że pojawił się duch Nasrudina i zabrał jego ciało prosto z tego poziomu istnienia na inny.}{}{}{}{gf2022 1}
+{61}{Powiedziałeś "rzekomo", Guntherze. Nie wierzysz w to?}{}{5}{}{63}{}
+{63}{[Gunther się uśmiecha.] Nie mam wątpliwości, że Mannox był bardzo świętym człowiekiem. Moje przekonanie, że okoliczności są niejednoznaczne, nie zmienia tego faktu, niezależnie od tego, co miałoby to mówić o mojej własnej wierze...}{[Gunther się uśmiecha.] Nie mam wątpliwości, że Mannox był bardzo świętym człowiekiem. Moje przekonanie, że okoliczności są niejednoznaczne, nie zmienia tego faktu, niezależnie od tego, co miałoby to mówić o mojej własnej wierze...}{}{}{}{}
+{64}{Ale podobno byli naoczni świadkowie tego wydarzenia...}{}{5}{gf2025 1}{78}{}
+{65}{Czy byli naoczni świadkowie tego wydarzenia?}{}{5}{gf2025 0}{78}{}
+{70}{Czego chcesz się dowiedzieć o Św. Mannoksie?}{Czego chcesz się dowiedzieć o Św. Mannoksie?}{}{}{}{}
+{71}{Guntherze, wierzysz we wniebowstąpienie?}{}{5}{}{63}{}
+{72}{Co jeszcze o nim wiesz, Guntherze?}{}{5}{}{85}{}
+{73}{Aleksander wydawał się jakiś... dziwny, gdy o nim mówił...}{}{5}{gf2026 1}{85}{}
+{74}{Pomówmy o naocznych świadkach wniebowstąpienia...}{}{5}{gf2025 1}{78}{}
+{75}{Czy byli naoczni świadkowie jego wniebowstąpienia?}{}{5}{gf2025 0}{78}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{Było dwóch naocznych świadków wniebowstąpienia Mannoksa; jeden był elfem i nazywał się R'aan-Dar, a drugi... jakżeż to on się nazywał... K'an Hua, jak sądzę. Ich opisy tego wydarzenia były niemal identyczne i tak pięknie napisane...}{Było dwóch naocznych świadków wniebowstąpienia Mannoksa; jeden był elfem i nazywał się R'aan-Dar, a drugi... jakżeż to on się nazywał... K'an Hua, jak sądzę. Ich opisy tego wydarzenia były niemal identyczne i tak pięknie napisane...}{}{}{}{lf3 1}
+{79}{Aleksander wydawał się jakiś... dziwny, gdy o nim mówił...}{}{5}{gf2026 1}{88}{}
+{80}{K'an Hua? Czy to nie ta sama osoba, która znalazła szczątki?}{}{5}{lf4 1}{134}{}
+{81}{Jeszcze kilka pytań o Mannoksa...}{}{5}{}{70}{}
+{82}{E:}{}{5}{0}{0}{}
+{85}{Prawie wszystkie zapiski dotyczące życia Wielkiego Świętego zaginęły przez lata. Bardzo mało wiadomo o nim albo o tym, co robił, zanim został... khm... wzięty. [Lekki uśmiech.] Oczywiście są też zwykłe, niepotwierdzone opowieści o cudach. [Wygląda, jakby przywoływał się do porządku. Prostuje się.] No i oczywiście jest Aleksander...}{Prawie wszystkie zapiski dotyczące życia Wielkiego Świętego zaginęły przez lata. Bardzo mało wiadomo o nim albo o tym, co robił, zanim został... khm... wzięty. [Lekki uśmiech.] Oczywiście są też zwykłe, niepotwierdzone opowieści o cudach. [Wygląda, jakby przywoływał się do porządku. Prostuje się.] No i oczywiście jest Aleksander...}{}{}{}{}
+{86}{Co masz na myśli? Co ma z nim wspólnego Aleksander?}{}{5}{}{88}{}
+{88}{Nie słyszałeś? Prawie nigdy o tym nie mówi... Ma dość skromności za nas wszystkich. Aleksander jest bezpośrednim potomkiem Mannoksa. Jego rodzina piastuje stanowisko Pierwszego Akolity od 1500 lat...}{Nie słyszałaś? Prawie nigdy o tym nie mówi... Ma dość skromności za nas wszystkich. Aleksander jest bezpośrednim potomkiem Mannoksa. Jego rodzina piastuje stanowisko Pierwszego Akolity od 1500 lat...}{}{}{}{gf2024 1, ru 2069}
+{89}{Nie, nic o tym nie było mi wiadomo. To spore dziedzictwo.}{}{5}{}{91}{}
+{91}{O, tak. I nie ma lepszego człowieka, aby je udźwignąć - Aleksander sam zasługuje na miano świętego. Niewielu ludzi obdarzam szacunkiem, przyjacielu. Aleksander to szlachetny duch... Wiesz coś o nim?}{O, tak. I nie ma lepszego człowieka, aby je udźwignąć - Aleksander sam zasługuje na miano świętego. Niewielu ludzi obdarzam szacunkiem, przyjaciółko. Aleksander to szlachetny duch... Wiesz coś o nim?}{}{}{}{}
+{92}{Nie. Opowiedz coś więcej...}{}{5}{}{97}{}
+{93}{Może później. Jeszcze kilka pytań o Mannoksa...}{}{5}{}{70}{}
+{94}{Czy możesz odpowiedzieć na parę kolejnych pytań dotyczących twojej pracy?}{}{5}{}{30}{}
+{95}{E:}{}{5}{}{0}{}
+{97}{Aleksander nie zawsze był tu z nami, w świątyni. Pierwszy Akolita każdej świątyni Panarii jest przywódcą duchowym i wojennym. Symbolicznie przejmuje na siebie te role, zupełnie tak, jak Nasrudin wiele lat temu. Większość Akolitów nie przejmuje się tym za bardzo... Co najwyżej poproszą miejscową straż o podstawowy trening bojowy. Ale nie Aleksander...}{Aleksander nie zawsze był tu z nami, w świątyni. Pierwszy Akolita każdej świątyni Panarii jest przywódcą duchowym i wojennym. Symbolicznie przejmuje na siebie te role zupełnie tak, jak Nasrudin wiele lat temu. Większość Akolitów nie przejmuje się tym za bardzo... Co najwyżej poproszą miejscową straż o podstawowy trening bojowy. Ale nie Aleksander...}{}{}{}{}
+{98}{Co on zrobił?}{}{5}{}{100}{}
+{100}{Aleksander opuścił nas na 10 lat i uczył się u najstraszniejszych i najbardziej szanowanych mistrzów w różnych dyscyplinach bojowych. Udał się z pielgrzymką na Pustkowia Vendigroth i żył tam sam, dopóki nie uznał, że jest gotów na objęcie stanowiska. Jeśli nic nie wiesz o Pustkowiach, to wiedz, że w całym Arcanum nie ma straszniejszego miejsca.}{Aleksander opuścił nas na 10 lat i uczył się u najstraszniejszych i najbardziej szanowanych mistrzów w różnych dyscyplinach bojowych. Udał się z pielgrzymką na Pustkowia Vendigroth i żył tam sam, dopóki nie uznał, że jest gotów na objęcie stanowiska. Jeśli nic nie wiesz o Pustkowiach, to wiedz, że w całym Arcanum nie ma straszniejszego miejsca.}{}{}{}{}
+{101}{A więc jest wytrenowanym wojownikiem?}{}{5}{}{103}{}
+{103}{W całym Kaladonie nie ma groźniejszego człowieka. Doskonale zna też dwie lub trzy szkoły magii, podobnie jak my wszyscy ze starszyzny Panarii. Od czasów samego Wielkiego Świętego świątynia nie była w bezpieczniejszych rękach...}{W całym Kaladonie nie ma groźniejszego człowieka. Doskonale zna też dwie lub trzy szkoły magii, podobnie jak my wszyscy ze starszyzny Panarii. Od czasów samego Wielkiego Świętego świątynia nie była w bezpieczniejszych rękach...}{}{}{}{}
+{104}{Interesujące. Czy mogę zadać jeszcze kilka pytań o Mannoksa?}{}{5}{}{70}{}
+{105}{Czy możesz odpowiedzieć na parę kolejnych pytań dotyczących twojej pracy?}{}{5}{}{30}{}
+{106}{E:}{}{5}{}{0}{}
+{108}{Co chcesz o nich wiedzieć?}{Co chcesz o nich wiedzieć?}{}{}{}{}
+{109}{A co TY o nich wiesz?}{}{5}{lf5 0}{115}{lf5 1}
+{110}{Czy myślisz, że są prawdziwe?}{}{5}{lf5 1}{121}{}
+{111}{Czy księgi kościelne mówią, kto je odkrył?}{}{5}{lf5 1}{126}{}
+{112}{Jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{lf5 1}{30}{}
+{113}{E:}{}{5}{lf5 1}{0}{}
+{115}{Ja? Wiem o nich bardzo niewiele, poza dokumentami, które mamy w związku z ich odkryciem, oraz kilkoma pracami badawczymi dotyczącymi samego sarkofagu. Hadrian, archeolog, wiedziałby więcej o szczegółach...}{Ja? Wiem o nich bardzo niewiele, poza dokumentami, które mamy w związku z ich odkryciem, oraz kilkoma pracami badawczymi dotyczącymi samego sarkofagu. Hadrian, archeolog, wiedziałby więcej o szczegółach...}{}{}{}{}
+{116}{Czy myślisz, że są prawdziwe?}{}{5}{}{121}{}
+{117}{Czy księgi kościelne mówią, kto je odkrył?}{}{5}{}{126}{}
+{118}{Jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{}{30}{}
+{119}{E:}{}{5}{}{0}{}
+{121}{[Zniża głos.] Prawdę mówiąc, to nie wiem. Dokładnie badałem napisy na sarkofagu... Wszystko wydaje się w porządku. Ale jak dla mnie to wszystko jest za proste, zbyt do siebie pasujące. Kto go na przykład pochował? Nic o tym nie wiadomo. Nie ma wątpliwości, że elf posiadający jego pozycję musiał zostać pochowany z wszelkimi honorami, ale kto to zrobił? Nie wiemy...}{[Zniża głos.] Prawdę mówiąc, to nie wiem. Dokładnie badałem napisy na sarkofagu... Wszystko wydaje się w porządku. Ale jak dla mnie to wszystko jest za proste, zbyt do siebie pasujące. Kto go na przykład pochował? Nic o tym nie wiadomo. Nie ma wątpliwości, że elf posiadający jego pozycję musiał zostać pochowany z wszelkimi honorami, ale kto to zrobił? Nie wiemy...}{}{}{}{}
+{122}{Czy księgi kościelne mówią, kto je odkrył?}{}{5}{}{126}{}
+{123}{Jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{}{30}{}
+{124}{E:}{}{5}{}{0}{}
+{126}{Tak... spójrzmy... [Wyciąga z półki zużyty tom.] Aha... tutaj. Ten elf nazywał się K'an Hua.}{Tak... spójrzmy... [Wyciąga z półki zużyty tom.] Aha... tutaj. Ten elf nazywał się K'an Hua.}{}{}{}{lf4 1}
+{127}{Czy świadek wniebowstąpienia nie nazywał się K'an Hua?}{}{5}{ lf3 1}{134}{}
+{128}{Czy myślisz, że są prawdziwe?}{}{5}{}{121}{}
+{129}{Jeszcze kilka pytań dotyczących szczątków...}{}{5}{}{108}{}
+{130}{Jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{}{30}{}
+{131}{E:}{}{5}{}{0}{}
+{134}{Tak... w każdym razie imię się zgadza. Sprawdźmy daty... Szczątki odkryto w przeciągu kilku lat od wniebowstąpienia Św. Mannoksa. Nigdy nie zdawałem sobie z tego sprawy, ale masz rację. To mogła być ta sama osoba.}{Tak... w każdym razie imię się zgadza. Sprawdźmy daty... Szczątki odkryto w przeciągu kilku lat od wniebowstąpienia Św. Mannoksa. Nigdy nie zdawałem sobie z tego sprawy, ale masz rację. To mogła być ta sama osoba.}{}{}{}{gf2032 1, gf2040 1, ru 2070}
+{135}{Imię K'an Hua już obiło mi się o uszy...}{}{5}{gf2026 1, lf7 0, lf6 0}{142}{}
+{136}{Nie uważasz, że to dziwne? Może aż nazbyt wygodne?}{}{5}{gf2026 0, lf7 0, lf6 0}{250}{}
+{137}{Szczątki... Sądzisz, że są prawdziwe?}{}{5}{}{121}{}
+{138}{Jeszcze kilka pytań dotyczących szczątków...}{}{5}{}{108}{}
+{139}{Jeszcze kilka ogólnych pytań o twoją pracę...}{}{5}{}{30}{}
+{140}{E:}{}{5}{}{0}{}
+{142}{Tak? Jesteś również naukowcem?}{Tak? Jesteś również uczoną?}{}{}{}{}
+{143}{Nie, ale mam inną opowieść... [Opowiedz mu wszystko.]}{}{5}{}{147}{}
+{144}{Eee... Może coś mi wpadło w ucho przypadkiem...}{}{5}{}{161}{lf7 1}
+{145}{E:}{}{5}{}{0}{}
+{147}{Rozumiem. [Gunther przygląda ci się w zamyśleniu.] Mówisz, że to TY jesteś jedyną osobą, która przeżyła katastrofę sterowca IFS Zefir?}{Rozumiem. [Gunther przygląda ci się w zamyśleniu.] Mówisz, że to TY jesteś jedyną osobą, która przeżyła katastrofę sterowca IFS Zefir?}{}{}{}{}
+{148}{Tak.}{}{5}{}{152}{lf6 1, lf7 0}
+{149}{Nie... Chodziło mi o kogoś innego...}{}{5}{}{161}{lf7 1, lf6 0}
+{150}{E:}{}{5}{}{0}{}
+{152}{[Gunther milczy przez długą chwilę. Potem lekko się uśmiecha i ujmuje twoją dłoń.] Zastanawiałem się, kiedy mi powiesz. Szukałem cię od dawna. Pełno było plotek, słyszeliśmy, że możesz się zgłosić. Jestem ci bardzo wdzięczny za twoje zaufanie...}{[Gunther milczy przez długą chwilę. Potem lekko się uśmiecha i ujmuje twoją dłoń.] Zastanawiałem się, kiedy mi powiesz. Szukałem cię od dawna. Pełno było plotek, słyszeliśmy, że możesz się zgłosić. Jestem ci bardzo wdzięczny za twoje zaufanie...}{}{}{}{ru 2068}
+{153}{Dziękuję ci, Guntherze. Naprawdę muszę zobaczyć te szczątki...}{}{5}{}{155}{}
+{155}{Posłuchaj, przyjacielu. Nie każdy tu będzie ci chciał pomóc. Archeolog Hadrian jest tym, z którym musisz pomówić, ale uważaj... To stary i lojalny przyjaciel, ale nie uwierzy w ciebie od razu. On jest najlepszym źródłem informacji o szczątkach i ewentualnym dostępie do nich, ale postępuj ostrożnie... Może trzeba się będzie uciec do podstępu...}{Posłuchaj, przyjaciółko. Nie każdy tu będzie ci chciał pomóc. Archeolog Hadrian jest tym, z którym musisz pomówić, ale uważaj... To stary i lojalny przyjaciel, ale nie uwierzy w ciebie od razu. On jest najlepszym źródłem informacji o szczątkach i ewentualnym dostępie do nich, ale postępuj ostrożnie... Może trzeba się będzie uciec do podstępu...}{}{}{}{ru 2071}
+{156}{Zapamiętam to, Guntherze. Dziękuję za pomoc.}{}{5}{}{158}{}
+{158}{Nie, to ja ci dziękuję, przyjacielu. Wróć do mnie, gdy zobaczysz szczątki i powiedz, co znalazłeś... Może będę ci w stanie pomóc, jeśli będziesz wiedział, czego szukasz.}{Nie, to ja ci dziękuję, przyjaciółko. Wróć do mnie, gdy zobaczysz szczątki i powiedz, co znalazłaś... Może będę ci w stanie pomóc, jeśli będziesz wiedziała, czego szukasz.}{}{}{}{lf10 1}
+{159}{Tak zrobię, Guntherze. Do widzenia...}{}{5}{}{0}{}
+{161}{Rozumiem. [Gunther przygląda ci się przez chwilę, myśląc.]  Jeśli interesują cię szczątki, to idź do archeologa Hadriana - on może ci najbardziej pomóc.}{Rozumiem. [Gunther przygląda ci się przez chwilę, myśląc.]  Jeśli interesują cię szczątki, to idź do archeologa Hadriana - on może ci najbardziej pomóc.}{}{}{}{lf10 1}
+{162}{Dobrze, Guntherze. Dziękuję ci za pomoc i do widzenia.}{}{5}{}{0}{}
+{165}{Pomów z Hadrianem i wróć do mnie. Może wtedy będziemy mieli więcej wspólnych tematów...}{Pomów z Hadrianem i wróć do mnie. Może wtedy będziemy mieli więcej wspólnych tematów...}{}{}{}{}
+{170}{Witam z powrotem! Rozumiem, że rozmawiałeś z Hadrianem? Dowiedziałeś się tego, co chciałeś?}{Witam z powrotem! Rozumiem, że rozmawiałaś z Hadrianem? Dowiedziałaś się tego, co chciałaś?}{}{}{}{}
+{171}{Udało mi się coś znaleźć, ale nie wiem, co to oznacza... [Opowiedz mu.]}{}{5}{}{173}{}
+{173}{Interesujące. Wygląda na to, że wodzono nas za nos... Ale dlaczego? Przypuszczam, że pierwsi członkowie starszyzny kościoła mogli uważać, że opowieść o wniebowstąpieniu umocni wiarę ludzi... ale kosztem życia innego człowieka? Trudno mi w to uwierzyć... ALE! Znalazłem coś, co, jak sądzę, może potwierdzić, że szczątki są fałszywe...}{Interesujące. Wygląda na to, że wodzono nas za nos... Ale dlaczego? Przypuszczam, że pierwsi członkowie starszyzny kościoła mogli uważać, że opowieść o wniebowstąpieniu umocni wiarę ludzi... ale kosztem życia innego człowieka? Trudno mi w to uwierzyć... ALE! Znalazłem coś, co, jak sądzę, może potwierdzić, że szczątki są fałszywe...}{}{}{}{}
+{174}{Co, Guntherze? Co znalazłeś?}{}{5}{lf9 0}{181}{lf9 1}
+{175}{Poczekaj, było coś jeszcze... [Opowiedz o krwawej wiadomości.]}{}{5}{gf2096 1, lf15 0}{177}{lf15 1}
+{177}{[Gunther myśli przez chwilę.] Nie mam pojęcia, co oznacza pęknięty pierścień, ale słowa są napisane w starym Panarum - martwym języku używanym kiedyś przez starszyznę kościoła. Pierwsze oznacza 'lustro' lub 'przeciwieństwo'... Drugie natomiast to 'prawda'. Jeśli chodzi o sens całej wiadomości, to nie wiem. Myślę, że możemy założyć, że Mannox próbował nam coś przekazać.}{[Gunther myśli przez chwilę.] Nie mam pojęcia, co oznacza pęknięty pierścień, ale słowa są napisane w starym Panarum - martwym języku używanym kiedyś przez starszyznę kościoła. Pierwsze oznacza 'lustro' lub 'przeciwieństwo'... Drugie natomiast to 'prawda'. Jeśli chodzi o sens całej wiadomości, to nie wiem. Myślę, że możemy założyć, że Mannox próbował nam coś przekazać.}{}{}{}{ru 2072}
+{178}{A co TY znalazłeś, Guntherze?}{}{5}{lf9 0}{181}{lf9 1}
+{179}{Gdzie więc znajdują się jego szczątki?}{}{5}{lf9 1}{193}{}
+{181}{Pamiętasz, jak wspominałem o pracy nad starszymi tłumaczeniami? Znalazłem kolejny ustęp różniący się od współczesnego Archeonu. Znasz fragment, w którym jest mowa o miejscu ostatecznego spoczynku Nasrudina?}{Pamiętasz, jak wspominałem o pracy nad starszymi tłumaczeniami? Znalazłem kolejny ustęp różniący się od współczesnego Archeonu. Znasz fragment, w którym jest mowa o miejscu ostatecznego spoczynku Nasrudina?}{}{}{}{}
+{182}{Tak... Aleksander o nim wspominał...}{}{5}{gf2021 1}{185}{}
+{183}{Nie, nigdy nie udało mi się go usłyszeć...}{}{5}{gf2021 0}{185}{}
+{185}{Dzisiejszy Archeon mówi: "...Nasrudin podjął podróż na południowy kraniec lądu i tam spoczął." Egzemplarz, który tłumaczę, mówi prawie dokładnie to samo, z jedną małą różnicą. Otóż stoi tam: "...Nasrudin PRZEKROCZYŁ WODĘ i podjął podróż na południowy kraniec lądu."}{Dzisiejszy Archeon mówi: "...Nasrudin podjął podróż na południowy kraniec lądu i tam spoczął." Egzemplarz, który tłumaczę, mówi prawie dokładnie to samo, z jedną małą różnicą. Otóż stoi tam: "...Nasrudin PRZEKROCZYŁ WODĘ i podjął podróż na południowy kraniec lądu." Wiesz, co to oznacza?}{}{}{}{gf2037 1, gf2040 1}
+{186}{Co sugerujesz, Guntherze?}{}{5}{}{189}{}
+{189}{Mówię, że nie sądzę, aby Nasrudin został pochowany tu, w Kaladonie... Zawsze zakładaliśmy, że pisma mówiły o GŁÓWNYM LĄDZIE, a po "znalezieniu" szczątków oczywiście nikt już tego nie sprawdzał.}{Mówię, że nie sądzę, aby Nasrudin został pochowany tu, w Kaladonie... Zawsze zakładaliśmy, że pisma mówiły o GŁÓWNYM LĄDZIE, a po "znalezieniu" szczątków oczywiście nikt już tego nie sprawdzał.}{}{}{}{}
+{190}{Gdzie więc znajdują się jego szczątki?}{}{5}{ lf9 1}{193}{}
+{191}{Poczekaj, było coś jeszcze... [Opowiedz o krwawej wiadomości.]}{}{5}{gf2096 1, lf15 0}{177}{lf15 1}
+{193}{Najbardziej na południe wysunięty kraniec JAKIEGOKOLWIEK lądu w Arcanum leży na wyspie Thanatos... na południe stąd. Myślę, że właśnie tam należy się teraz udać. Mogę cię poprosić o przysługę? Gdyby udało ci się znaleźć trochę czasu przed wyjazdem, czy mógłbyś odkryć prawdziwą historię Św. Mannoksa? Są tutaj ludzie, którzy chętnie znajdą odpowiedzialnych...}{Najbardziej na południe wysunięty kraniec JAKIEGOKOLWIEK lądu w Arcanum leży na wyspie Thanatos... na południe stąd. Myślę, że właśnie tam należy się teraz udać. Mogę cię poprosić o przysługę? Gdyby udało ci się znaleźć trochę czasu przed wyjazdem, czy mogłabyś odkryć prawdziwą historię Św. Mannoksa? Są tutaj ludzie, którzy chętnie znajdą odpowiedzialnych...}{}{}{}{ru 2073, ss 17}
+{194}{Może tak zrobię. Jak myślisz, dlaczego to wszystko zrobiono?}{}{5}{gf2029 0}{197}{}
+{195}{Może tak zrobię. Jak myślisz, dlaczego to wszystko zrobiono?}{}{5}{gf2029 1}{200}{}
+{197}{Nie wiem, przyjacielu. Może boją się czegoś związanego z prawdziwymi szczątkami Nasrudina. Powinieneś poszukać jego prawdziwego miejsca spoczynku. Tam, jak sądzę, poznasz odpowiedzi na swoje pytania...}{Nie wiem, przyjaciółko. Może boją się czegoś związanego z prawdziwymi szczątkami Nasrudina. Powinnaś poszukać jego prawdziwego miejsca spoczynku. Tam, jak sądzę, poznasz odpowiedzi na swoje pytania...}{}{}{}{}
+{198}{Tak zrobię, Guntherze. Dziękuję i miłego dnia...}{}{5}{}{0}{lf12 1, fl 203}
+{200}{Nie wiem, przyjacielu. Może boją się czegoś w prawdziwych szczątkach Nasrudina. Sądzę, że powinieneś poszukać jego prawdziwego miejsca spoczynku. Tam poznasz odpowiedzi na swoje pytania...}{Nie wiem, przyjaciółko. Może boją się czegoś w prawdziwych szczątkach Nasrudina. Sądzę, że powinnaś poszukać jego prawdziwego miejsca spoczynku. Tam poznasz odpowiedzi na swoje pytania...}{}{}{}{}
+{201}{Tak zrobię, Guntherze. Dziękuję i miłego dnia...}{}{5}{}{0}{lf12 1, fl 203}
+{203}{Powodzenia...}{Powodzenia...}{}{}{}{}
+{205}{Naprawdę? Co konkretnie znalazłeś?}{Naprawdę? Co konkretnie znalazłaś?}{}{}{}{}
+{206}{[Opowiedz o szczątkach.]}{}{5}{}{214}{}
+{214}{[Gunther milczy przez długą chwilę.] Rozumiem. To bardzo ciekawe. Ja również niedawno odkryłem coś, co może to wyjaśnić. Ale powiedz mi, przyjacielu... twoje zainteresowanie tą sprawą... Czy wynika wyłącznie z archeologicznej ciekawości? Wydaje mi się, że masz głębszą motywację...}{[Gunther milczy przez długą chwilę.] Rozumiem. To bardzo ciekawe. Ja również niedawno odkryłem coś, co może to wyjaśnić. Ale powiedz mi, przyjaciółko... twoje zainteresowanie tą sprawą... Czy wynika wyłącznie z archeologicznej ciekawości? Wydaje mi się, że masz głębszą motywację...}{}{}{}{}
+{215}{Masz rację... [Opowiedz mu wszystko, co się wydarzyło.]}{}{5}{}{218}{lf6 1, lf7 0}
+{216}{Nie. Po prostu uważam, że to wszystko jest przeraźliwie interesujące...}{}{5}{}{224}{lf6 0, lf7 1}
+{218}{Rozumiem. [Gunther przygląda ci się w zamyśleniu.] Mówisz, że to TY jesteś jedyną osobą, która przeżyła katastrofę sterowca IFS Zefir?}{Rozumiem. [Gunther przygląda ci się w zamyśleniu.] Mówisz, że to TY jesteś jedyną osobą, która przeżyła katastrofę sterowca IFS Zefir?}{}{}{}{}
+{219}{Tak.}{}{5}{}{221}{}
+{221}{[Gunther milczy przez długą chwilę. Potem lekko się uśmiecha i ujmuje twoją dłoń.] Zastanawiałem się, kiedy mi powiesz. Szukałem cię od dawna. Pełno było plotek, słyszeliśmy, że możesz się zgłosić. Jestem ci bardzo wdzięczny za twoje zaufanie...}{[Gunther milczy przez długą chwilę. Potem lekko się uśmiecha i ujmuje twoją dłoń.] Zastanawiałem się, kiedy mi powiesz. Szukałem cię od dawna. Pełno było plotek, słyszeliśmy, że możesz się zgłosić. Jestem ci bardzo wdzięczny za twoje zaufanie...}{}{}{}{}
+{222}{A ja się cieszę, że mogę ci zaufać, Guntherze. Co sądzisz o tej tajemnicy?}{}{5}{}{173}{}
+{224}{[Gunther patrzy na ciebie prawie smutno.] Przypuszczam, że wszyscy mamy jakieś powody. Wiem, że to już nie twoja sprawa, ale... Docenimy każdą pomoc. Jeśli dowiesz się czegoś więcej o Mannoksie, może o tym pomówimy...}{[Gunther patrzy na ciebie prawie smutno.] Przypuszczam, że wszyscy mamy jakieś powody. Wiem, że to już nie twoja sprawa, ale... Docenimy każdą pomoc. Jeśli dowiesz się czegoś więcej o Mannoksie, może o tym pomówimy...}{}{}{}{}
+{225}{Może się tym zajmę, ale wciąż muszę odkryć inną tajemnicę...}{}{5}{gf2096 0}{227}{}
+{226}{Poczekaj, było coś jeszcze... [Opowiedz o wiadomości napisanej krwią.]}{}{5}{gf2096 1, lf15 0}{328}{lf15 1}
+{227}{Chwileczkę... Weź to. [Wręcza ci świstek papieru.] Myślę, że może to rzucić nieco światła na to, na czym polega twoje prawdziwe zadanie. Wielu z nas ukrywa to, kim naprawdę jest. Czasami trudno przez to stwierdzić, komu można zaufać... Rozumiem to. Powodzenia w twoim zadaniu, przyjacielu...}{Chwileczkę... Weź to. [Wręcza ci świstek papieru.] Myślę, że może to rzucić nieco światła na to, na czym polega twoje prawdziwe zadanie. Wielu z nas ukrywa to, kim naprawdę jest. Czasami trudno przez to stwierdzić, komu można zaufać... Rozumiem to. Powodzenia w twoim zadaniu, przyjaciółko...}{}{}{}{in -5207, gf2037 1, gf2040 1}
+{228}{Do widzenia...}{}{5}{}{0}{lf12 1}
+{230}{Tak? A co to jest?}{Tak? A co to jest?}{}{}{}{}
+{231}{[Opowiedz o dzienniku.]}{}{5}{}{233}{}
+{233}{[Gunther milczy przez długą chwilę. Potem...] Wygląda na to, że od samego początku byliśmy zwodzeni. A teraz rozumiem, dlaczego najpierw nazywano nas "obrońcami bramy". Zostaliśmy obarczeni wielką odpowiedzialnością... Zaczniemy się z niej wywiązywać.}{[Gunther milczy przez długą chwilę. Potem...] Wygląda na to, że od samego początku byliśmy zwodzeni. A teraz rozumiem, dlaczego najpierw nazywano nas "obrońcami bramy". Zostaliśmy obarczeni wielką odpowiedzialnością... Zaczniemy się z niej wywiązywać.}{}{}{}{}
+{234}{Co mam teraz robić, Guntherze?}{}{5}{}{237}{}
+{237}{Jeśli jeszcze tego nie zrobiłeś, to pójdź i powiedz Aleksandrowi o swoich odkryciach. Myślę, że będzie chciał uciąć sobie bardzo długą pogawędkę z niektórymi przełożonymi. Cieszę się, że nie jestem jednym z nich. [Gunther uśmiecha się złośliwie.]}{Bądź tak dobra i powiedz Aleksandrowi o swoich odkryciach. Myślę, że będzie chciał uciąć sobie bardzo długą pogawędkę z niektórymi przełożonymi. Cieszę się, że nie jestem jednym z nich. [Gunther uśmiecha się złośliwie.]}{}{}{}{ru 2074}
+{238}{A potem?}{}{5}{lf6 1, ss -16}{241}{}
+{239}{A potem?}{}{5}{lf7 1, ss -16}{244}{}
+{240}{Tak zrobię. Żegnaj, Guntherze...}{}{5}{ss 17}{0}{lf11 1}
+{241}{Udaj się na Thanatos, znajdź miejsce spoczynku Nasrudina i znajdź odpowiedzi na swoje pytania. Życzę ci powodzenia w twej wyprawie, przyjacielu...}{Udaj się na Thanatos, znajdź miejsce spoczynku Nasrudina i znajdź odpowiedzi na swoje pytania. Życzę ci powodzenia w twej wyprawie, przyjaciółko...}{}{}{}{ss 17}
+{242}{Dziękuję, Guntherze. Miłego dnia.}{}{5}{}{0}{lf11 1}
+{244}{Nie wiem, co ci jeszcze mogę powiedzieć. Udzieliłem ci wszelkich możliwych wskazówek. Żegnaj...}{Nie wiem, co ci jeszcze mogę powiedzieć. Udzieliłem ci wszelkich możliwych wskazówek. Żegnaj...}{}{}{}{}
+{245}{Do widzenia.}{}{5}{}{0}{lf11 1}
+{247}{Dziękuję za pomoc. Mam nadzieję, że znajdziesz to, czego szukasz...}{Dziękuję za pomoc. Mam nadzieję, że znajdziesz to, czego szukasz...}{}{}{}{}
+{250}{Bardzo cię interesuje ta cała sprawa, przyjacielu. O co ci tak naprawdę chodzi?}{Bardzo cię interesuje ta cała sprawa, przyjaciółko. O co ci tak naprawdę chodzi?}{}{}{}{}
+{251}{To długa historia... [Opowiedz mu wszystko, co się wydarzyło.]}{}{5}{}{147}{}
+{252}{Eee... Zawsze bardzo mnie interesowała historia...}{}{5}{}{161}{lf7 1}
+{253}{E:}{}{5}{}{0}{}
+{255}{Powodzenia... Jeśli dowiesz się czegoś więcej o Św. Mannoksie, wróć tu, a porozmawiamy.}{Powodzenia... Jeśli dowiesz się czegoś więcej o Św. Mannoksie, wróć tu, a porozmawiamy.}{}{}{}{}
+{260}{Oczywiście... czego potrzebujesz?}{Oczywiście... czego potrzebujesz?}{}{}{}{}
+{261}{Musieć znaleźć Nasrodin!}{}{-4}{gf2016 0, lf13 0, gf2020 0}{270}{}
+{262}{Ja zaglądać do trumny! Potrzebować pomocy!}{}{-4}{gf2016 1, lf13 0, gf2020 0}{279}{}
+{263}{Ja dalej musieć znaleźć Nasrudina, Gunter!}{}{-4}{lf13 1, gf2020 0}{300}{}
+{264}{Ja znaleźć dziennik Maniksa, Gunter!}{}{-4}{gf2020 1}{320}{}
+{265}{E:}{}{-4}{}{0}{}
+{270}{Niestety, to nie ze mną należy rozmawiać na ten temat. Jego szczątki znajdują się w niższych katakumbach, Aleksander pokaże ci, gdzie. Ale tak naprawdę to musisz pomówić z archeologiem Hadrianem. Jego biuro znajduje się tuż dalej w korytarzu.}{Niestety, to nie ze mną należy rozmawiać na ten temat. Jego szczątki znajdują się w niższych katakumbach, Aleksander pokaże ci, gdzie. Ale tak naprawdę to musisz pomówić z archeologiem Hadrianem. Jego biuro znajduje się tuż dalej w korytarzu.}{}{}{}{}
+{271}{Eee... Dobra. Co ty robić, Gunter?}{}{-4}{}{275}{}
+{272}{Pytania!}{}{-4}{}{260}{}
+{273}{E:}{}{-4}{}{0}{}
+{275}{Jestem kościelnym historykiem. Badam dokumenty i zapiski, trochę tłumaczę i takie tam. Obecnie pracuję nad niedawno odkrytym starym egzemplarzem Archeonu. Jeśli przyjdziesz później, może będę ci mógł coś pokazać...}{Jestem kościelnym historykiem. Badam dokumenty i zapiski, trochę tłumaczę i takie tam. Obecnie pracuję nad niedawno odkrytym starym egzemplarzem Archeonu. Jeśli przyjdziesz później, może będę ci mógł coś pokazać...}{}{}{}{}
+{276}{Ja mieć pytania!}{}{-4}{}{260}{}
+{277}{E:}{}{-4}{}{0}{}
+{279}{Naprawdę? Jesteś zaradniejszy, niż myślałem! Co znalazłeś?}{Naprawdę? Jesteś zaradniejsza, niż myślałem! Co znalazłaś?}{}{}{}{}
+{280}{Ja znaleźć czaszka!}{}{-4}{}{284}{}
+{281}{E:}{}{-4}{}{0}{}
+{284}{Pokazałeś ją Hadrianowi?}{Pokazałaś ją Hadrianowi?}{}{}{}{}
+{285}{Ja znaleźć kościotrup bez jeden palc. Hadrian mówić może to Manix?}{}{-4}{ru 2101}{288}{}
+{286}{Hmm... nie-e.}{}{-4}{ru -2101}{}{fl 339}
+{288}{Interesujące. Co jeszcze widziałeś? }{Interesujące. Co jeszcze widziałaś? Krwawy obraz, powiadasz?}{}{}{}{}
+{289}{Ja znaleźć też czaszka! On mówić, że to nie z elf... To z człowiek!}{}{-4}{ru 2079}{292}{}
+{290}{Eee... nie bardzo...}{}{-4}{ru -2079}{300}{}
+{292}{Mannox? Dlaczego mieliby go tam pochować? Coś tu nie gra. Coś jeszcze?}{Mannox? Dlaczego mieliby go tam pochować? Coś tu nie gra. Coś jeszcze?}{}{}{}{}
+{293}{Ja widzieć obra-obrazek z krwi! [Opowiedz o nim.]}{}{-4}{gf2096 1}{296}{}
+{294}{Nie, ja chyba nie myśleć...}{}{-4}{gf2096 0}{300}{}
+{296}{Może wiadomość od Mannoksa? Co to znaczy? Te słowa napisano w starym Panarum - martwym języku używanym kiedyś przez starszyznę kościelną. Pierwsze oznacza "lustro" lub "przeciwieństwo", drugie natomiast to "prawda". Nie mam pojęcia, co oznacza pęknięty pierścień. Bardzo, bardzo dziwne...}{Może wiadomość od Mannoksa? Co to znaczy? Te słowa napisano w starym Panarum - martwym języku używanym kiedyś przez starszyznę kościelną. Pierwsze oznacza "lustro" lub "przeciwieństwo", drugie natomiast to "prawda". Nie mam pojęcia, co oznacza pęknięty pierścień. Bardzo, bardzo dziwne...}{}{}{}{lf13 1, ru 2072}
+{297}{Gunter! Musieć znaleźć Nasrodin! Ty pomóc!}{}{-4}{}{300}{}
+{298}{E:}{}{-4}{}{0}{}
+{300}{Znalazłem wskazówkę... Pamiętasz, jak ci mówiłem, że pracuję nad tłumaczeniem starego egzemplarza Archeonu?}{Znalazłem wskazówkę... Pamiętasz, jak ci mówiłem, że pracuję nad tłumaczeniem starego egzemplarza Archeonu?}{}{}{}{}
+{301}{Tłu-moo-czyć Ar-ke-on?... Eee...}{}{-4}{}{304}{}
+{302}{E:}{}{-4}{}{0}{}
+{304}{Nieważne. Jest ustęp opisujący, gdzie umarł Nasrudin... W dzisiejszym Archeonie czytamy: "...Nasrudin podjął podróż na południowy kraniec lądu i tam spoczął."}{Nieważne. W ustępie opisującym śmierć Nasrudina, dzisiejszy Archeon mówi: "...Nasrudin podjął podróż na południowy kraniec lądu i tam spoczął." }{}{}{}{}
+{305}{Eeee... że co?}{}{-4}{}{308}{}
+{306}{E:}{}{-4}{}{0}{}
+{308}{Posłuchaj... Egzemplarz, który tłumaczę, mówi prawie dokładnie to samo, z jedną małą różnicą. Otóż stoi tam: "...Nasrudin PRZEKROCZYŁ WODĘ i podjął podróż na południowy kraniec lądu." }{Posłuchaj... Egzemplarz, który tłumaczę, mówi prawie dokładnie to samo, z jedną małą różnicą. Otóż stoi tam: "...Nasrudin PRZEKROCZYŁ WODĘ i podjął podróż na południowy kraniec lądu." }{}{}{}{}
+{309}{Eee... On pójść popływać?}{}{-4}{}{312}{}
+{310}{E:}{}{-4}{}{0}{}
+{312}{O bogowie... nie, nie. Tak łatwo było uwierzyć, że to szczątki Nasrudina, bo myśleliśmy, że znajdują się we właściwym miejscu... na południowym krańcu GŁÓWNEGO KONTYNENTU. Ale to nie jego szczątki! Przekroczył wodę! Najbardziej na południe wysunięty kraniec JAKIEGOKOLWIEK lądu w Arcanum leży na wyspie Thanatos...}{O bogowie... nie, nie. Tak łatwo było uwierzyć, że to szczątki Nasrudina, bo myśleliśmy, że znajdują się we właściwym miejscu... na południowym krańcu GŁÓWNEGO KONTYNENTU. Ale to nie jego szczątki! Przekroczył wodę! Najbardziej na południe wysunięty kraniec JAKIEGOKOLWIEK lądu w Arcanum leży na wyspie Thanatos...}{}{}{}{ru 2073}
+{313}{Tha-a-na-to-s?}{}{-4}{}{316}{}
+{314}{E:}{}{-4}{}{0}{}
+{316}{Tak! Jeśli szukasz szczątków Nasrudina, to właśnie tam powinieneś zacząć. Posłuchaj, przyjacielu... Nie jesteś najjaśniejszą gwiazdą na niebie i to naprawdę nie twoja sprawa, ale wiem, że całkiem sporo osób tutaj nie miałoby nic przeciwko rozwikłaniu tajemnicy Mannoksa. Jeśli uda ci się rozszyfrować wiadomość, wróć tu...}{Tak! Jeśli szukasz szczątków Nasrudina, to właśnie tam powinnaś zacząć. Posłuchaj, przyjaciółko... Nie jesteś najjaśniejszą gwiazdą na niebie, i to naprawdę nie twoja sprawa, ale wiem, że całkiem sporo osób tutaj nie miałoby nic przeciwko rozwikłaniu tajemnicy Mannoksa. Jeśli uda ci się rozszyfrować wiadomość, wróć tu...}{}{}{}{ss 17, gf2037 1}
+{317}{Zrobi się! Dziękować, Gunter!}{}{-4}{}{0}{lf12 1}
+{320}{Co? Co masz na myśli? Rozszyfrowałeś wiadomość?}{Co? Co masz na myśli? Rozszyfrowałaś wiadomość?}{}{}{}{}
+{321}{Ty popatrzeć! [Pokaż mu dziennik.]}{}{-4}{}{323}{}
+{323}{Musisz to pokazać Aleksandrowi, jeśli jeszcze tego nie uczyniłeś. Może tego nie wiesz, ale on jest bezpośrednim potomkiem Mannoksa... Jego rodzina piastuje stanowisko Pierwszego Akolity od 1500 lat. Będzie BARDZO zainteresowany rozwikłaniem tej sprawy...}{Musisz to pokazać Aleksandrowi. Może tego nie wiesz, ale on jest bezpośrednim potomkiem Mannoksa... Jego rodzina piastuje stanowisko Pierwszego Akolity od 1500 lat. Będzie BARDZO zainteresowany rozwikłaniem tej sprawy...}{}{}{}{ru 2069, ru 2074}
+{324}{Eee... pokazać Aksandru, Gunter! Cześć!}{}{-4}{}{}{lf11 1, fl 326}
+{326}{Żegnam cię, przyjacielu. Życzę ci szczęścia, gdziekolwiek cię zaprowadzi przygoda...}{Żegnam cię, przyjaciółko. Życzę ci szczęścia, gdziekolwiek cię zaprowadzi przygoda...}{}{}{}{}
+{328}{Mogę ci powiedzieć tyle... Ze słów w wiadomości, którą widziałeś, pierwsze znaczy "przeciwieństwo", a drugie "prawda". Nie mam pojęcia, co oznacza pęknięty pierścień...}{Mogę ci powiedzieć tyle... Ze słów w wiadomości, którą widziałaś, pierwsze znaczy "przeciwieństwo", a drugie "prawda". Nie mam pojęcia, co oznacza pęknięty pierścień...}{}{}{}{ru 2072}
+{329}{Interesujące. Naprawdę muszę już iść...}{}{5}{lf12 0}{227}{}
+{330}{Dziękuję, Guntherze. Sprawdzę to dokładniej...}{}{5}{lf12 1}{}{lf14 1, fl 332}
+{331}{Pa-pa, Gunter!}{}{-4}{lf12 1}{}{lf14 1, fl 332}
+{332}{Dziękuję ci, przyjacielu. Nie mogę się doczekać, aż usłyszę, co odkryłeś...}{Dziękuję ci, przyjaciółko. Nie mogę się doczekać, aż usłyszę, co odkryłaś...}{}{}{}{}
+{334}{Witam ponownie... Odkryłeś coś nowego związanego ze szczątkami Nasrudina?}{Witam ponownie... Odkryłaś coś nowego związanego ze szczątkami Nasrudina?}{}{}{}{}
+{335}{Tak... [Opowiedz o wiadomości napisanej krwią.]}{}{5}{gf2096 1, lf15 0}{328}{lf15 1}
+{336}{TAK! Widzieć krwawy obrazek... [Opowiedz o wiadomości napisanej krwią.]}{}{-4}{gf2096 1, lf15 0}{328}{lf15 1}
+{337}{Nie, jeszcze nie...}{}{5}{}{}{fl 339}
+{338}{Hmm... nie.}{}{-4}{}{}{fl 339}
+{339}{Szkoda. Jeśli jednak zdołasz coś odkryć, to wróć i opowiedz mi o tym...}{Szkoda. Jeśli jednak zdołasz coś odkryć, to wróć i opowiedz mi o tym...}{}{}{}{}
+

@@ -1,0 +1,109 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Chyba źle cię rozumiem...}{}{5}{re-40, ch10}{260}{re50 }
+{4}{Proszę wybaczyć mi to najście, panie. Nie mam zamiaru pana obrazić.}{}{5}{re-40, ch-9}{270}{re41 }
+{5}{Jeszcze raz się tak do mnie odezwiesz, a gorzko tego pożałujesz.}{}{5}{re-40, sk2 8}{260}{re45 }
+{6}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
+{7}{Mam już za sobą "rozmowę" z duchem twojej matki.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
+{8}{Udało mi się porozmawiać z twoją siostrą.}{}{5}{gf2584 1}{180}{re-5 }
+{9}{Udało mi się odzyskać dla ciebie twoją kopalnię. [Podajesz mu akt własności.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
+{10}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{lf3 1, qu1152 1}{60}{qu1152 2 }
+{11}{Dlaczego twoja siostra wyjechała do Dernholmu?}{}{5}{ru2210, lf6 0}{140}{ }
+{12}{Niech pan się do mnie odnosi z odrobiną szacunku.}{}{5}{re-40, sk2 4, sk13 -3, ch-9}{260}{re45 }
+{13}{Niech pan się do mnie odnosi z odrobiną szacunku.}{}{5}{re-40, sk13 4, ch-9}{260}{re45 }
+{14}{Chcę cię tylko poinformować, głupcze, że oddaję kopalnię twojej siostrze.}{}{5}{in6698}{0}{lf4 1, re-15, fl 200}
+{15}{Chyba dobrze by było porozmawiać z twoją siostrą.}{}{5}{lf6 1, lf10 0}{120}{ }
+{16}{Czy możesz mi powiedzieć, jak dostać się do Dernholmu?}{}{5}{ar-5, lf6 1, lf10 0}{100}{ }
+{18}{W:}{}{-4}{}{0}{fl 150}
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Ten dziwny gość patrzy na ciebie krzywo i zaczyna się pocić.] Ja... ja jestem Percival Toone. Dlaczego o to pytasz?}{[Ten dziwny gość patrzy na ciebie krzywo i zaczyna się pocić.] Ja... ja jestem Percival Toone. Dlaczego o to pytasz?}{}{}{}{ }
+{21}{Chcę zadać ci parę pytań dotyczących twojej matki.}{}{5}{gf2574 1}{30}{ }
+{22}{Dlaczego jesteś taki zdenerwowany?}{}{5}{}{50}{ }
+{30}{Mojej matki? A więc nie jesteś tu, by... uch, co chcesz wiedzieć o mojej drogiej matce?}{Mojej matki? A więc nie jesteś tu, by... uch, co chcesz wiedzieć o mojej drogiej matce?}{}{}{}{ }
+{31}{Po co? Za kogo mnie wziąłeś?}{}{5}{}{50}{ }
+{32}{Mówiono mi o pewnych... "sprawach" w związku z twoją matką...}{}{5}{}{40}{ }
+{40}{[Potrząsa smutno głową.] Moja biedna matka... jak pewnie wiesz, popełniła samobójstwo. Byliśmy zmuszeni sprzedać kopalnię, gdy skończyło się w niej srebro. Krótko potem matka postradała zmysły. Poszła do kopalni, zwolniła wszystkich pracowników i zabiła się.}{[Potrząsa smutno głową.] Moja biedna matka... jak pewnie wiesz, popełniła samobójstwo. Byliśmy zmuszeni sprzedać kopalnię, gdy skończyło się w niej srebro. Krótko potem matka postradała zmysły. Poszła do kopalni, zwolniła wszystkich pracowników i zabiła się.}{}{}{}{lf2 1 }
+{41}{Dlaczego tak cię zdenerwowało moje pytanie o to, kim jesteś?}{}{5}{qu1152 0}{50}{ }
+{42}{Być może mogę pomóc uwolnić ducha twojej matki.}{}{5}{qu1152 1}{60}{qu1152 2 }
+{43}{Mam już za sobą "rozmowę" z duchem twojej matki.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
+{49}{Przyjmij wyrazy współczucia. Do widzenia.}{}{5}{qu1152 1}{0}{ }
+{50}{Co? Eee... eee, ja... [Wyraźnie uchodzi z niego powietrze.] Myślałem, że przychodzisz mnie zabić. Ten... "biznesmen", któremu byłem zmuszony sprzedać kopalnię, nie ma wielkich skrupułów. Jest bardzo zdenerwowany tym, że ruda w kopalni się "psuje". [Zrozpaczony, załamuje ręce.] Muszę znaleźć sposób na uwolnienie mojej matki, bo to jej duch jakoś psuje rudę. [Patrzy na ciebie błagalnie.]}{Co? Eee... eee, ja... [Wyraźnie uchodzi z niego powietrze.] Myślałem, że przychodzisz mnie zabić. Ten... "biznesmen", któremu byłem zmuszony sprzedać kopalnię, nie ma wielkich skrupułów. Jest bardzo zdenerwowany tym, że ruda w kopalni się "psuje". [Zrozpaczony, załamuje ręce.] Muszę znaleźć sposób na uwolnienie mojej matki, bo to jej duch jakoś psuje rudę. [Patrzy na ciebie błagalnie.]}{}{}{}{qu1152 1 }
+{51}{Może ja mogę ci pomóc.}{}{5}{}{60}{qu1152 2 }
+{52}{Zabić cię? Gnomy raczej nie słyną jako groźni zabójcy.}{}{5}{ra5}{70}{ }
+{53}{Zabić cię? Niziołki raczej nie słyną jako groźni zabójcy.}{}{5}{ra6}{70}{ }
+{54}{Duch twojej matki?}{}{5}{lf2 0}{40}{ }
+{55}{Mam już za sobą "rozmowę" z duchem twojej matki.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
+{59}{Przyjmij wyrazy współczucia. Do widzenia.}{}{5}{}{0}{ }
+{60}{Och... to by było wspaniałe! [Klaszcze w dłonie.] Byłbym ci niezmiernie wdzięczny, gdybyś mógł to zrobić. Otrzymałbyś również nagrodę w wysokości 500 monet.}{Och... to by było wspaniałe! [Klaszcze w dłonie.] Byłbym ci niezmiernie wdzięczny, gdybyś mogła to zrobić. Otrzymałabyś również nagrodę w wysokości 500 monet.}{}{}{}{ }
+{61}{Wrócę, gdy zbadam tę sprawę.}{}{5}{}{0}{ }
+{70}{[Śmieje się.] Tak... cóż, jestem ostatnio bardzo roztrzęsiony. Jestem w rozsypce. [Potrząsa głową.]}{[Śmieje się.] Tak... cóż, jestem ostatnio bardzo roztrzęsiony. Jestem w rozsypce. [Potrząsa głową.]}{}{}{}{ }
+{71}{Może ja mogę ci pomóc w rozwiązaniu twoich problemów.}{}{5}{}{60}{qu1152 2 }
+{79}{Przyjmij wyrazy współczucia. Do widzenia.}{}{5}{}{0}{ }
+{80}{Nap..p..rawdę? Co powiedziała?}{Nap..p..rawdę? Co powiedziała?}{}{}{}{lf3 1 }
+{81}{Powiedziała: "Saro, moja droga Saro". Kim jest Sara?}{}{5}{}{90}{ }
+{90}{[Wygląda na zniesmaczonego.] Sara. [Niemal wypluwa to imię.] Sara. To moja siostra. Naprawdę okropna osoba. Porzuciła nas... odeszła stąd, żeby pojechać do Dernholmu, do tego walącego się królestwa! Jakaż to zniewaga dla naszej rodziny!}{[Wygląda na zniesmaczonego.] Sara. [Niemal wypluwa to imię.] Sara. To moja siostra. Naprawdę okropna osoba. Porzuciła nas... odeszła stąd, żeby pojechać do Dernholmu, do tego walącego się królestwa! Jakaż to zniewaga dla naszej rodziny!}{}{}{}{gf2578 1, ru2210 }
+{91}{Rozumiem. Czy mógłbyś mi powiedzieć, gdzie leży Dernholm?}{}{5}{ar-5}{100}{ }
+{92}{Chyba dobrze by było porozmawiać z twoją siostrą.}{}{5}{ar5}{120}{ }
+{93}{Dlaczego to zrobiła?}{}{5}{}{140}{ }
+{100}{Dlaczego? Dlaczego chcesz to wiedzieć? Chcesz z nią porozmawiać, prawda? Uważam, że to nierozsądne... to znaczy, ona nie powie ci nic przydatnego.}{Dlaczego? Dlaczego chcesz to wiedzieć? Chcesz z nią porozmawiać, prawda? Uważam, że to nierozsądne... to znaczy, ona nie powie ci nic przydatnego.}{}{}{}{ }
+{101}{To jednak może nieco pomóc. Muszę przecież od czegoś zacząć...}{}{5}{}{110}{ }
+{102}{Może dobrze by było porozmawiać z obecnym właścicielem kopalni?}{}{5}{}{160}{ }
+{103}{Dlaczego twoja siostra wyjechała do Dernholmu?}{}{5}{}{140}{ }
+{109}{Jak sobie życzysz. W takim razie ruszam w drogę.}{}{5}{}{0}{ }
+{110}{NIE! To znaczy, eee, nie bardzo wiem, jak tam dotrzeć... Pozostaje ci chyba szukać odpowiedzi gdzie indziej...}{NIE! To znaczy, eee, nie bardzo wiem, jak tam dotrzeć... Pozostaje ci chyba szukać odpowiedzi gdzie indziej...}{}{}{}{ }
+{111}{Może dobrze by było porozmawiać z obecnym właścicielem kopalni?}{}{5}{}{160}{ }
+{119}{Przepraszam za poruszenie tego tematu. Teraz już sobie pójdę.}{}{5}{}{0}{ }
+{120}{Dlaczego? Dlaczego chcesz to zrobić? Zapewniam cię, że ona ci w niczym nie pomoże. To byłoby nierozsądne... to znaczy, nie powie ci niczego, co mogłoby ci pomóc.}{Dlaczego? Dlaczego chcesz to zrobić? Zapewniam cię, że ona ci w niczym nie pomoże. To byłoby nierozsądne... to znaczy, nie powie ci niczego, co mogłoby ci pomóc.}{}{}{}{ }
+{121}{Ale też niczemu to nie zaszkodzi, a od czegoś w końcu muszę zacząć...}{}{5}{}{130}{ }
+{130}{Nie! To znaczy, eee, nie wiem na pewno, czy ona, eee, nadal mieszka w Dernholmie. Tak właściwie, gdy się nad tym zastanawiam, chyba już tam nie mieszka... Pozostaje ci chyba szukać odpowiedzi gdzie indziej...}{Nie! To znaczy, eee, nie wiem na pewno, czy ona, eee, nadal mieszka w Dernholmie. Tak właściwie, gdy się nad tym zastanawiam, chyba już tam nie mieszka... Pozostaje ci chyba szukać odpowiedzi gdzie indziej...}{}{}{}{lf10 1 }
+{131}{Przepraszam za poruszenie tego tematu. Teraz już sobie pójdę.}{}{5}{}{0}{ }
+{140}{Kto może to wiedzieć? Zawsze była strasznie drażliwa i niemiła dla mnie. Kiedy odeszła, złamała mojej matce serce.}{Kto może to wiedzieć? Zawsze była strasznie drażliwa i niemiła dla mnie. Kiedy odeszła, złamała mojej matce serce.}{}{}{}{lf6 1 }
+{141}{Może jeśli z nią porozmawiam...}{}{5}{ar-5}{120}{ }
+{148}{Hmm. Chyba mogę ci zaproponować pomoc...}{}{5}{qu1152 1}{60}{qu1152 2 }
+{149}{Rozumiem. Teraz już sobie pójdę.}{}{5}{ar5}{0}{ }
+{150}{Och, jakież to osobliwe, imbecyl. Zostaw mnie w spokoju, głupcze. Nie mam czasu na takich jak ty.}{Och, jakież to osobliwe, imbecylka. Zostaw mnie w spokoju, głupia. Nie mam czasu na takich jak ty.}{}{}{}{ }
+{160}{On? Eee, cóż, nie mieszka w okolicy, tylko w Tarancie. Nie sądzę, żeby też mógł ci pomóc. Rozmowa z nim byłaby wręcz niebezpieczna. To raczej podejrzany typ, rozumiesz.}{On? Eee, cóż, nie mieszka w okolicy, tylko w Tarancie. Nie sądzę, żeby też mógł ci pomóc. Rozmowa z nim byłaby wręcz niebezpieczna. To raczej podejrzany typ, rozumiesz.}{}{}{}{ }
+{161}{Mimo to, gdybyś mógł mi powiedzieć, gdzie w Tarancie można go znaleźć...}{}{5}{}{170}{ }
+{169}{Rozumiem. Teraz już sobie pójdę.}{}{5}{}{0}{ }
+{170}{Tarant... cóż, rozumiesz, ja tam, eee, nigdy właściwie nie byłem, a poza tym, jak już mówiłem, spotkanie z tym człowiekiem to kiepski pomysł.}{Tarant... cóż, rozumiesz, ja tam, eee, nigdy właściwie nie byłem, a poza tym, jak już mówiłem, spotkanie z tym człowiekiem to kiepski pomysł.}{}{}{}{ }
+{178}{Myślę, że i tak ci pomogę, niezależnie od tego.}{}{5}{qu1152 1}{60}{qu1152 2 }
+{179}{W takim razie, do widzenia.}{}{5}{}{0}{ }
+{180}{Co zrobiłeś? Ty psie! Jej nie można ufać! Ona mnie nienawidzi!}{Co zrobiłaś? Ty zdziro! Jej nie można ufać! Ona mnie nienawidzi!}{}{}{}{ }
+{181}{Opowiedziała mi, jak sprzedałeś kopalnię wbrew woli waszej matki.}{}{5}{}{190}{ }
+{190}{Ona o niczym nie wie! Moje życie było w niebezpieczeństwie! Stanton by mnie zabił! Musiałem sprzedać kopalnię... byłem mu winien pieniądze. Srebro się wyczerpało, a żelazo nie przynosiło dość szybko wystarczających dochodów!}{Ona o niczym nie wie! Moje życie było w niebezpieczeństwie! Stanton by mnie zabił! Musiałem sprzedać kopalnię... byłem mu winien pieniądze. Srebro się wyczerpało, a żelazo nie przynosiło dość szybko wystarczających dochodów!}{}{}{}{ }
+{191}{Och, przy okazji dostała ode mnie akt własności kopalni.}{}{5}{gf2586 1}{0}{lf4 1, re-15, fl 200}
+{192}{Uspokój się, staram się tylko dowiedzieć, jak mogę ci pomóc.}{}{5}{gf2586 0}{205}{ }
+{199}{Wynoś się stąd i zostaw mnie w spokoju!}{Wynoś się stąd i zostaw mnie w spokoju!}{}{}{}{ }
+{200}{Na bogów! Jesteś niegodziwą osobą! Chcesz mnie zrujnować! Wynoś się! Wynoś się!}{Na bogów! Jesteś niegodziwą osobą! Chcesz mnie zrujnować! Wynoś się! Wynoś się!}{}{}{}{ }
+{205}{[Odzyskuje nieco spokoju.] Ja, eee, przepraszam. Łatwo tracę panowanie nad sobą, rozumiesz. Oczywiście, musisz zrobić to, co uważasz za słuszne.}{[Odzyskuje nieco spokoju.] Ja, eee, przepraszam. Łatwo tracę panowanie nad sobą, rozumiesz. Oczywiście, musisz zrobić to, co uważasz za słuszne.}{}{}{}{ }
+{206}{Wrócę, kiedy uzyskam więcej informacji.}{}{5}{}{0}{ }
+{215}{Och, dziękuję, dziękuję, dziękuję! Teraz, kiedy kopalnia wróciła w ręce naszej rodziny, może duch mojej matki wreszcie zazna spokoju... a ja będę mógł znowu sprzedać kopalnię. Skoro już jej nie ma, powinna przynieść niezły zysk. Ciekawe...}{Och, dziękuję, dziękuję, dziękuję! Teraz, kiedy kopalnia wróciła w ręce naszej rodziny, może duch mojej matki wreszcie zazna spokoju... a ja będę mógł znowu sprzedać kopalnię. Skoro już jej nie ma, powinna przynieść niezły zysk. Ciekawe...}{}{}{}{ }
+{216}{Przepraszam, a nie jesteś mi winien pieniędzy?}{}{5}{}{225}{ }
+{225}{Och, tak, ile tam było, 300 monet?}{Och, tak, ile tam było, 300 monet?}{}{}{}{ }
+{226}{Nie, 500.}{}{5}{}{235}{ }
+{235}{[Wygląda na niezadowolonego.] Dobrze. Skoro muszę. Oto pieniądze.}{[Wygląda na niezadowolonego.] Dobrze. Skoro muszę. Oto pieniądze.}{}{}{}{$$500, lf5 1 }
+{236}{Dziękuję. Miło było robić z tobą interesy.}{}{5}{}{0}{ }
+{240}{Tak, o co chodzi? O co chodzi?}{Tak, o co chodzi? O co chodzi?}{}{}{}{ }
+{241}{Udało mi się porozmawiać z twoją siostrą.}{}{5}{}{180}{re-5 }
+{242}{Twoja siostra dostała ode mnie waszą kopalnię.}{}{5}{}{0}{lf4 1, re-15, fl 200}
+{249}{E:}{}{1}{}{0}{ }
+{250}{To wspaniale! Nie ma już ani mojej matki, ani siostry, mogę sprzedać kopalnię i nieźle zarobić... ach! Cóż za cudowny dzień!}{To wspaniale! Nie ma już ani mojej matki, ani siostry, mogę sprzedać kopalnię i nieźle zarobić... ach! Cóż za cudowny dzień!}{}{}{}{ }
+{260}{[Wzdryga się.] Och, proszę mi wybaczyć, drogi panie, naprawdę nie chciałem pana obrazić. Co... co mogę dla pana zrobić?}{[Wzdryga się.] Och, proszę mi wybaczyć, droga pani, naprawdę nie chciałem pani obrazić. Co... co mogę dla pani zrobić?}{}{}{}{ }
+{261}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{262}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
+{263}{Mam już za sobą "rozmowę" z duchem twojej matki.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
+{264}{Udało mi się porozmawiać z twoją siostrą.}{}{5}{gf2584 1}{180}{re-5 }
+{265}{Udało mi się odzyskać dla ciebie twoją kopalnię. [Podajesz mu akt własności.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
+{266}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{lf3 1, qu1152 1}{60}{ }
+{267}{Dlaczego twoja siostra pojechała do Dernholmu?}{}{5}{ru2210, lf6 0}{140}{ }
+{269}{E:}{}{1}{}{0}{ }
+{270}{[Spogląda na ciebie podejrzliwie.] To... to żaden kłopot... ja, eee, nie chciałem... eee, co mogę dla ciebie zrobić?}{[Spogląda na ciebie podejrzliwie.] To... to żaden kłopot... ja, eee, nie chciałem... eee, co mogę dla ciebie zrobić?}{}{}{}{ }
+{271}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{272}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{qu1152 1, gf2577 0}{60}{qu1152 2 }
+{273}{Mam już za sobą "rozmowę" z duchem twojej matki.}{}{5}{gf2577 1, qa1152 1, qb1152 2, lf3 0}{80}{lf3 1 }
+{274}{Udało mi się porozmawiać z twoją siostrą.}{}{5}{gf2584 1}{180}{re-5 }
+{275}{Udało mi się odzyskać dla ciebie twoją kopalnię. [Podajesz mu akt własności.]}{}{5}{in6698}{215}{in6698, gf2585 1, qu1152 4, rp1047, re+15 }
+{276}{Decyzja podjęta: pomogę ci w związku z twoim "problemem".}{}{5}{lf3 1, qu1152 1}{60}{qu1152 2 }
+{277}{Dlaczego twoja siostra pojechała do Dernholmu?}{}{5}{ru2210, lf6 0}{140}{ }
+{279}{E:}{}{1}{}{0}{ }
+

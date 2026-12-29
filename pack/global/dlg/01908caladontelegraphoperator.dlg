@@ -1,0 +1,62 @@
+{1}{Czym może ci dzisiaj służyć Kaladoński Urząd Telegraficzny? Może chciałbyś wysłać telegram?}{Czym może ci dzisiaj służyć Kaladoński Urząd Telegraficzny? Może chciałabyś wysłać telegram?}{}{}{}{ }
+{2}{Chcę wysłać telegram do prof. Eakinsa z Uniwersytetu Taranckiego.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{10}{ }
+{8}{Nie potrzebować pomocy. Cześć.}{}{-4}{}{0}{ }
+{9}{Nie dziś, dziękuję.}{}{5}{}{0}{ }
+{10}{[Przekłada jakieś papiery.] Zobaczmy... to będzie 5 monet. Czy to ci odpowiada?}{[Przekłada jakieś papiery.] Zobaczmy... to będzie 5 monet. Czy to ci odpowiada?}{}{}{}{ }
+{11}{Tak. Proszę. [Daj mu monety.]}{}{5}{$$5}{20}{$$-5 }
+{13}{Trochę mi brakuje do tej kwoty.}{}{5}{$$-5}{0}{fl 30}
+{19}{Może kiedy indziej. Dobrego dnia.}{}{5}{}{0}{ }
+{20}{Co ma zawierać telegram?}{Co ma zawierać telegram?}{}{}{}{lf1 1 }
+{21}{L'anamelach jest na wolności. Doradź mi, proszę, sposób powstrzymania go.}{}{5}{re41}{110}{gf2378 1 }
+{22}{L'anamelach jest na wolności. Doradź mi, proszę, sposób powstrzymania go.}{}{5}{re-40}{115}{gf2378 1 }
+{30}{Wróć, kiedy będziesz w stanie zapłacić za telegram. Dobrego dnia.}{Wróć, kiedy będziesz w stanie zapłacić za telegram. Dobrego dnia.}{}{}{}{ }
+{40}{Czego chcesz od Urzędu Telegraficznego? Jestem pewien, że nie mamy nic dla kogoś twojego... pokroju.}{Czego chcesz od Urzędu Telegraficznego? Jestem pewien, że nie mamy nic dla kogoś twojego... pokroju.}{}{}{}{ }
+{41}{Muszę wysłać telegram do prof. Eakinsa z Uniwersytetu Taranckiego.}{}{5}{gf2214 1, gf2385 1, ch-13, gf2480 0, gf2736 0, qu1103 0}{49}{ }
+{43}{Muszę wysłać telegram do prof. Eakinsa z Uniwersytetu Taranckiego.}{}{5}{gf2214 1, gf2385 1, ch14, gf2480 0, gf2736 0, qu1103 0}{70}{re50 }
+{44}{Mogę dać ci szybkiego kopniaka w głowę.}{}{5}{}{80}{re-10 }
+{48}{E:}{}{1}{}{0}{ }
+{49}{[Przekłada jakieś papiery i patrzy na ciebie podejrzliwie.] To będzie kosztować cię 15 monet. Nie sądzę, żebyś znając cenę nadal był zainteresowany.}{[Przekłada jakieś papiery i patrzy na ciebie podejrzliwie.] To będzie kosztować cię 15 monet. Nie sądzę, żebyś znając cenę nadal była zainteresowana.}{}{}{}{ }
+{50}{Proszę. [Daj mu monety.]}{}{5}{$$15}{20}{$$-15}
+{52}{Trochę mi brakuje do tej kwoty.}{}{5}{$$-2}{0}{fl 69}
+{58}{E:}{}{1}{}{0}{ }
+{69}{Czemu marnujesz mój czas? Wiedziałem, że nie miałeś tu żadnej sprawy.}{Czemu marnujesz mój czas? Wiedziałem, że nie miałaś tu żadnej sprawy.}{}{}{}{ }
+{70}{Och, niech mi pan wybaczy. Pomyliłem pana z kimś z niższej klasy. Mam nadzieję, że zechce mi pan wybaczyć moją impertynencję. [Przekłada jakieś papiery.] To będzie pana kosztować... cóż, zważywszy na moje chamstwo, powiedzmy, że będzie to za darmo.}{Och, niech mi pani wybaczy. Pomyliłem panią z kimś z niższej klasy. Mam nadzieję, że zechce mi pani wybaczyć moją impertynencję. [Przekłada jakieś papiery.] To będzie panią kosztować... cóż, zważywszy na moje chamstwo, powiedzmy, że będzie to za darmo.}{}{}{}{ }
+{71}{Dziękuję.}{}{5}{}{20}{ }
+{75}{Dziękuję, proszę przyjść ponownie.}{Dziękuję, proszę przyjść ponownie.}{}{}{}{ }
+{80}{Nie bawi mnie to, co wśród was - łotrów - uchodzi za poczucie humoru. Sugeruję, żebyś wyszedł.}{Nie bawi mnie to, co wśród was - łotrów - uchodzi za poczucie humoru. Sugeruję, żebyś wyszła.}{}{}{}{ }
+{81}{Najpierw chcę wysłać telegram do prof. Eakinsa z Uniwersytetu Taranckiego.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{90}{ }
+{82}{Po tym, jak zakończę twoje mizerne życie.}{}{5}{}{0}{fl 85 ,co}
+{84}{E:}{}{5}{}{0}{ }
+{85}{Straże!}{Straże!}{}{}{}{ }
+{90}{[Przekłada jakieś papiery i patrzy na ciebie podejrzliwie.] To będzie cię kosztować 25 monet. Nie sądzę, żebyś nadal był zainteresowany, znając cenę.}{[Przekłada jakieś papiery i patrzy na ciebie podejrzliwie.] To będzie cię kosztować 25 monet. Nie sądzę, żebyś nadal była zainteresowana, znając cenę.}{}{}{}{ }
+{91}{W porządku, proszę. [Daj mu monety.]}{}{5}{$$25}{20}{$$-25 }
+{92}{Trochę mi brakuje do tej kwoty.}{}{5}{$$-25}{0}{fl 69}
+{93}{To niedorzeczne!}{}{5}{}{100}{ }
+{99}{E:}{}{5}{}{0}{ }
+{100}{Może zwrócisz większą uwagę na swoje maniery, jeśli chcesz w przyszłości płacić rozsądne stawki za telegramy w MOIM urzędzie.}{Może zwrócisz większą uwagę na swoje maniery, jeśli chcesz w przyszłości płacić rozsądne stawki za telegramy w MOIM urzędzie.}{}{}{}{ }
+{101}{W porządku, proszę. [Daj mu monety.]}{}{5}{$$25}{20}{$$-25 }
+{102}{Trochę mi brakuje do tej kwoty.}{}{5}{$$-25}{0}{fl 69}
+{103}{Zmęczyłeś mnie. Teraz zginiesz.}{}{5}{}{0}{fl 85 ,co}
+{109}{E:}{}{5}{}{0}{ }
+{110}{Niezwłocznie wyślę wiadomość. Proszę sprawdzić później, czy nie ma jakiejś odpowiedzi. Dobrego dnia.}{Niezwłocznie wyślę wiadomość. Proszę sprawdzić później, czy nie ma jakiejś odpowiedzi. Dobrego dnia.}{}{}{}{ }
+{111}{E:}{}{1}{}{-8}{ }
+{115}{Niezwłocznie wyślę wiadomość. Wszystko, żeby tylko pozbyć się ciebie z mojego urzędu. Możesz później sprawdzić, czy nie ma odpowiedzi, ale nie mogę sobie wyobrazić taranckiego profesora odpowiadającego na wiadomość od kogoś takiego jak ty. Dobrego dnia.}{Niezwłocznie wyślę wiadomość. Wszystko, żeby tylko pozbyć się ciebie z mojego urzędu. Możesz później sprawdzić, czy nie ma odpowiedzi, ale nie mogę sobie wyobrazić taranckiego profesora odpowiadającego na wiadomość od kogoś takiego jak ty. Dobrego dnia.}{}{}{}{ }
+{116}{E:}{}{1}{}{-8}{ }
+{120}{Tak? Czym urząd telegraficzny może ci służyć?}{Tak? Czym urząd telegraficzny może ci służyć?}{}{}{}{ }
+{121}{Jest już odpowiedź na mój telegram?}{}{5}{in-5246}{135}{ }
+{122}{Jest już odpowiedź na mój telegram?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{129}{Dziś nic nie przyszło.}{}{5}{}{0}{ }
+{130}{Na dzień dzisiejszy nic nie ma. Spróbuj później.}{Na dzień dzisiejszy nic nie ma. Spróbuj później.}{}{}{}{ }
+{135}{Tak, jest. I razem z nią przyszła książka. Proszę. [Wręcza ci je.]}{Tak, jest. I razem z nią przyszła książka. Proszę. [Wręcza ci je.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{149}{Dziękuję. Do widzenia.}{}{5}{}{0}{ }
+{150}{Och, czego teraz chcesz? [Przewraca oczyma.]}{Och, czego teraz chcesz? [Przewraca oczyma.]}{}{}{}{ }
+{151}{Dostałeś już odpowiedź na mój telegram?}{}{5}{in-5246, ch-13}{160}{ }
+{152}{Dostałeś już odpowiedź na mój telegram?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{153}{Dostałeś już odpowiedź na mój telegram?}{}{5}{in-5246, ch14}{170}{re50 }
+{159}{Dziś nic nie przyszło.}{}{5}{}{0}{ }
+{160}{Jestem zdumiony, ale otrzymaliśmy odpowiedź. Razem z nią przyszła książka, mimo że nie wiem, co dobrego przyniesie komuś takiemu jak ty. [Daje ci je.]}{Jestem zdumiony, ale otrzymaliśmy odpowiedź. Razem z nią przyszła książka, mimo że nie wiem, co dobrego przyniesie komuś takiemu jak ty. [Daje ci je.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{161}{Ciężka książka jest zawsze dobra do rozbijania takiej głowy jak twoja!}{}{5}{}{0}{fl 85 ,co}
+{169}{Dziękuję. Dobrego dnia.}{}{5}{}{0}{ }
+{170}{Ach tak, jest, panie! Proszę, oto odpowiedź, przyszła razem z książką. Proszę przyjąć moje przeprosiny. Nie wiem, co sobie myślałem. Musiałem pomylić pana z kimś innym.}{Ach tak, jest, pani! Proszę, oto odpowiedź, przyszła razem z książką. Proszę przyjąć moje przeprosiny. Nie wiem, co sobie myślałem. Musiałem pomylić panią z kimś innym.}{}{}{}{in-5246, in-5229, lf2 1 }
+{171}{Dziękuję. Dobrego dnia.}{}{5}{}{0}{ }
+

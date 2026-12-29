@@ -1,0 +1,81 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Chyba coś źle słyszę...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{Proszę mi wybaczyć moją obecność, szanowny panie. Nie chcę pana urazić.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Odezwij się do mnie tak jeszcze raz, a cię zabiję.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Chcę jeszcze trochę porozmawiać o tym statku...}{}{5}{lf1 1, re41, ss17}{90}{ }
+{8}{Ja chcieć rozmawiać o statek!}{}{-4}{lf1 1, ss17}{90}{ }
+{9}{Masz statek na sprzedaż?}{}{5}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{10}{Ty mieć łódki, co ja móc kupić?}{}{-4}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Jestem mistrzem szkutnictwa tutaj, w Czarnokorzeniu. Miło mi cię poznać.}{Jestem mistrzem szkutnictwa tutaj, w Czarnokorzeniu. Miło mi cię poznać.}{}{}{}{ }
+{21}{Szkutnikiem? Masz jakieś statki na sprzedaż?}{}{5}{ss17}{30}{ }
+{22}{Szkutnikiem? Masz jakieś statki na sprzedaż?}{}{5}{ss-16}{0}{fl 80}
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Uśmiecha się do ciebie szeroko.] Tak, w zasadzie to tak. [Wskazuje na znajdujący się za nim statek.] Właśnie skończyliśmy go budować. Okazja! Jedyne 50000 monet!}{[Uśmiecha się do ciebie szeroko.] Tak, w zasadzie to tak. [Wskazuje na znajdujący się za nim statek.] Właśnie skończyliśmy go budować. Okazja! Jedyne 50000 monet!}{}{}{}{lf4 1 }
+{31}{50000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 35000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{50000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 25000?}{}{5}{tr9 3}{50}{ }
+{33}{Umowa stoi.}{}{5}{$$50000}{60}{$$-50000 }
+{34}{Nie mam tylu monet. Może jednak coś wymyślimy?}{}{5}{}{70}{ }
+{36}{To za dużo!}{}{-4}{}{70}{ }
+{37}{Dobra!}{}{-4}{$$50000}{60}{$$-50000 }
+{38}{Ja pójść.}{}{-4}{}{0}{ }
+{39}{Będzie trzeba to przemyśleć. Żegnaj.}{}{5}{}{0}{ }
+{40}{Hmm. Na dobrą sprawę nie rozumiem, dlaczego ja się jeszcze nad tym zastanawiam. Przeważnie nie targuję się o takie dobre statki. [Namyśla się przez chwilę.] Dobra! 35000 to dobra cena!}{Hmm. Na dobrą sprawę nie rozumiem, dlaczego ja się jeszcze nad tym zastanawiam. Przeważnie nie targuję się o takie dobre statki. [Namyśla się przez chwilę.] Dobra! 35000 to dobra cena!}{}{}{}{ }
+{41}{Umowa stoi.}{}{5}{$$35000}{60}{$$-35000 }
+{42}{Nie mam w tej chwili tylu monet. Wkrótce wrócę.}{}{5}{}{0}{lf2 1 }
+{50}{Hmm. Na dobrą sprawę nie rozumiem, dlaczego ja się jeszcze nad tym zastanawiam. Przeważnie nie targuję się o takie dobre statki. [Namyśla się przez chwilę.] Dobra! 25000 to dobra cena!}{Hmm. Na dobrą sprawę nie rozumiem, dlaczego ja się jeszcze nad tym zastanawiam. Przeważnie nie targuję się o takie dobre statki. [Namyśla się przez chwilę.] Dobra! 25000 to dobra cena!}{}{}{}{ }
+{51}{Umowa stoi.}{}{5}{$$25000}{60}{$$-25000 }
+{52}{Nie mam w tej chwili tylu monet. Wkrótce wrócę.}{}{5}{}{0}{lf3 1 }
+{60}{Wspaniale! Statek należy do pana! Pomyślnych wiatrów!}{Wspaniale! Statek należy do pani! Pomyślnych wiatrów!}{}{}{}{gf2670 1, re+25 }
+{61}{Dziękuję.}{}{5}{}{0}{ }
+{70}{[Śmieje się.] Przykro mi niezmiernie, ale nie mam żadnego zaginionego dziedzictwa rodowego, które mógłbyś dla mnie odzyskać! Ha! 50000 to ostateczna cena.}{[Śmieje się.] Przykro mi niezmiernie, ale nie mam żadnego zaginionego dziedzictwa rodowego, które mogłabyś dla mnie odzyskać! Ha! 50000 to ostateczna cena.}{}{}{}{ }
+{71}{Jesteś pewien? 50000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 35000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{Jesteś pewien? 50000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 25000?}{}{5}{tr9 3}{50}{ }
+{73}{No to stoi.}{}{5}{$$50000}{60}{$$-50000 }
+{74}{Dobra!}{}{-4}{$$50000}{60}{$$-50000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Rozumiem. W takim razie, miłego dnia.}{}{5}{}{0}{ }
+{80}{Nie w tej chwili. Właśnie kończymy pracę nad tym statkiem. [Wskazuje statek za sobą.] Proponuję wrócić później.}{Nie w tej chwili. Właśnie kończymy pracę nad tym statkiem. [Wskazuje statek za sobą.] Proponuję wrócić później.}{}{}{}{ }
+{90}{Tak?}{Tak?}{}{}{}{ }
+{91}{Mam pieniądze na kupno tego statku.}{}{5}{lf2 1, $$35000}{60}{$$-35000 }
+{92}{Mam pieniądze na kupno tego statku.}{}{5}{lf3 1, $$25000}{60}{$$-25000 }
+{93}{Chcę złożyć kontrofertę dotyczącą twojego statku.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Chcę złożyć kontrofertę dotyczącą twojego statku.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{Mam pieniądze na kupno tego statku.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$50000}{60}{$$-50000 }
+{96}{Ja mieć pieniądze na statek!}{}{-4}{$$50000}{60}{$$-50000 }
+{97}{Masz może jakiś na sprzedaż?}{}{5}{lf3 0, lf2 0}{30}{ }
+{98}{Ile za ten statek?}{}{-4}{lf3 0, lf2 0}{30}{ }
+{99}{Nic. Żegnaj.}{}{5}{}{0}{ }
+{100}{A jaka to miałaby być?}{A jaka to miałaby być?}{}{}{}{ }
+{101}{35000 monet.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{25000 monet.}{}{5}{tr9 3}{50}{ }
+{110}{O rety, idiota. JA BYĆ FACET, CO BUDOWAĆ STATKI. TY CO CHCIEĆ?}{O rety, idiotka. JA BYĆ FACET, CO BUDOWAĆ STATKI. TY CO CHCIEĆ?}{}{}{}{ }
+{111}{Statki? Ty mieć jakiś co ja móc kupić?}{}{-4}{ss17}{30}{ }
+{112}{Statki? Ty mieć jakiś co ja móc kupić?}{}{-4}{ss-16}{0}{fl 80}
+{119}{E:}{}{1}{}{0}{ }
+{120}{Przepraszam bardzo. Gdzie się podziało moje dobre wychowanie? Nie wiem, o co mi mogło chodzić... co mogę dla ciebie zrobić?}{Przepraszam, gdzie się podziało moje wychowanie? Nie wiem, o co mi mogło chodzić... co mogę dla ciebie zrobić?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Chcę porozmawiać jeszcze o tym statku...}{}{5}{lf1 1, ss17}{90}{ }
+{123}{Masz statek na sprzedaż?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{129}{E:}{}{1}{}{0}{ }
+{130}{Tak, cóż, zazwyczaj nie zadaję się z ludźmi tak... podłego charakteru.}{Tak, cóż, zazwyczaj nie zadaję się z ludźmi tak... podłego charakteru.}{}{}{}{ }
+{131}{Potrzebuję tylko chwili twojego czasu, panie...}{}{5}{}{140}{re41 }
+{132}{Jak często cię biją, świnio?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Och, w porządku. Co takiego?}{Och, w porządku. Co takiego?}{}{}{}{ }
+{141}{Czy może mi pan powiedzieć, kim pan jest?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Chcę porozmawiać jeszcze o tym statku...}{}{5}{lf1 1, ss17}{90}{re45 }
+{143}{Masz statek na sprzedaż?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{149}{E:}{}{1}{}{0}{ }
+{150}{Jestem mistrzem szkutnictwa tutaj, w Czarnokorzeniu. A teraz, jeśli to wszystko...}{Jestem mistrzem szkutnictwa tutaj, w Czarnokorzeniu. A teraz, jeśli to wszystko...}{}{}{}{ }
+{151}{Szkutnikiem? Masz jakieś statki na sprzedaż?}{}{5}{ss17}{30}{re50 }
+{152}{Szkutnikiem? Masz jakieś statki na sprzedaż?}{}{5}{ss-16}{0}{re50, fl 80}
+{159}{E:}{}{1}{}{0}{ }
+{160}{Nie sądzę, proszę pana. Moi tutejsi przyjaciele zapewniają mi więcej niż wystarczającą ochronę. Niemniej przepraszam, jeśli pana uraziłem. Co mogę dla pana zrobić?}{Nie sądzę, proszę pani. Moi tutejsi przyjaciele zapewniają mi więcej niż wystarczającą ochronę. Niemniej przepraszam, jeśli panią uraziłem. Co mogę dla pani zrobić?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Chcę porozmawiać jeszcze o tym statku...}{}{5}{lf1 1, ss17}{90}{ }
+{163}{Masz statek na sprzedaż?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{169}{E:}{}{1}{}{0}{ }
+

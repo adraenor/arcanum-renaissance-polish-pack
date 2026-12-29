@@ -1,0 +1,45 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Proszę pana, czy mogę zadać pytanie?}{}{5}{re-40, gf2677 0}{11}{}
+{3}{Czy mogę pana o coś zapytać?}{}{5}{re41, gf2677 0}{29}{}
+{4}{Uch... ja o coś zapytać... proooszę?}{}{-4}{re-40, gf2677 0}{11}{}
+{5}{Eee... ja o coś zapytać?}{}{-4}{re41, gf2677 0}{29}{}
+{6}{Co z tym szkoleniem?}{}{5}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{7}{Uch... ja dostać szkolenie?}{}{-4}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{8}{Jesteś wolny!}{}{5}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{9}{Uch... ty być wolny!}{}{-4}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Normalnie nie poświęciłbym ci ani chwili, kolego... ale nie mam tu lepszej rozrywki, więc chwilę ci poświęcę.}{Normalnie nie poświęciłbym ci ani chwili, paniusiu... ale nie mam tu lepszej rozrywki, więc musisz wystarczyć. Czego chcesz?}{}{}{}{}
+{12}{Za co siedzisz?}{}{5}{}{40}{}
+{13}{Uch... Dlaczemu tu siedzisz?}{}{-4}{}{40}{}
+{14}{}{}{}{}{}{}
+{16}{F:}{}{1}{}{0}{}
+{29}{Jakbym nie miał nic lepszego do roboty. Czego chcesz?}{No proszę! Co za miły widok. Co mogę dla ciebie zrobić, słodziutka?}{}{}{}{}
+{30}{Ciekawi mnie, za co tu siedzisz.}{}{5}{}{40}{}
+{31}{Uch... Dlaczemu tu siedzisz?}{}{-4}{}{40}{}
+{32}{}{}{}{}{}{}
+{34}{F:}{}{1}{}{0}{}
+{40}{Phi! Jakiś głupiec obraził mnie w knajpie! Uczyłem go dobrych manier, gdy przeklęci strażnicy wpadli do środka i mnie wywlekli. Gdyby dali mi jeszcze kilka minut, dałbym temu kmiotkowi nauczkę, której nigdy by nie zapomniał. [Porusza rękami, jakby wbijał komuś sztylet w plecy.]}{Phi! Jakiś głupiec obraził mnie w knajpie! Uczyłem go dobrych manier, gdy przeklęci strażnicy wpadli do środka i mnie wywlekli. Gdyby dali mi jeszcze kilka minut, dałbym temu kmiotkowi nauczkę, której nigdy by nie zapomniał. [Porusza rękami, jakby wbijał komuś sztylet w plecy.]}{}{}{}{}
+{41}{Ojej!}{}{1}{sk4 -8, tr4 -1}{}{fl 46}
+{42}{Znasz się na atakach z zaskoczenia, co?}{}{5}{sk4 9, tr4 1, tr4 -1}{47}{}
+{43}{Uch... ty dobry w dźganiu w plecy?}{}{-4}{sk4 9, tr4 1, tr4 -1}{47}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Phi! Mam cię już dość! Zostaw mnie w spokoju!}{Phi! Mam cię już dość! Zostaw mnie w spokoju!}{}{}{}{}
+{47}{Czy się znam? I to jak... Powiedz, czy przypadkiem nie szukasz szkolenia na eksperta w mojej szczególnej "dziedzinie"?}{Czy się znam? I to jak... Powiedz, czy przypadkiem nie szukasz szkolenia na eksperta w mojej szczególnej "dziedzinie"?}{}{}{}{}
+{48}{Chcę zostać ekspertem w dziedzinie ataków z zaskoczenia...}{}{5}{}{51}{}
+{49}{Uch... taak. Ja chcieć być ekspert od ataku zza skoczenia.}{}{-4}{}{51}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{Mam propozycję. Wpłać za mnie kaucję. Wiesz... wyciągnij mnie stąd, a ja cię wyszkolę. Co ty na to?}{Mam propozycję. Wpłać za mnie kaucję. Wiesz... wyciągnij mnie stąd, a ja cię wyszkolę. Co ty na to?}{}{}{}{gf2680 1}
+{52}{Zastanowię się nad tym.}{}{5}{}{0}{}
+{53}{Z kim mam porozmawiać?}{}{5}{}{57}{}
+{54}{Uch... ja pomyśleć.}{}{-4}{}{0}{}
+{55}{Z kim ja mieć rozmawiać?}{}{-4}{}{57}{}
+{56}{F:}{}{1}{}{0}{}
+{57}{Z naczelnikiem. Przyjdź do mnie, gdy już wpłacisz kaucję. Wtedy cię wyszkolę.}{Z naczelnikiem. Przyjdź do mnie, gdy już wpłacisz kaucję. Wtedy cię wyszkolę.}{}{}{}{}
+{58}{Wrócę niebawem.}{}{5}{}{0}{}
+{59}{Uch... ja wrócić.}{}{-4}{}{0}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{No! Dzięki, kolego!}{Hej! Dziękuję pani!}{}{}{}{}
+{62}{Bardzo ci dziękuję, @pcname@! [Przez chwilę pokazuje ci techniki, których wcześniej nie widziałeś.] Dobrze. Osiągasz teraz poziom ekspercki w Ataku z Zaskoczenia. Muszę ruszać. Jeszcze raz dziękuję.}{Bardzo ci dziękuję, @pcname@! [Przez chwilę pokazuje ci techniki, których wcześniej nie widziałaś.] Dobrze. Osiągasz teraz poziom ekspercki w Ataku z Zaskoczenia. Muszę ruszać. Jeszcze raz dziękuję.}{}{}{}{tr4 2}
+{63}{Żegnaj, Jerroldzie.}{}{5}{}{-3}{}
+{64}{Uch... Na-ra.}{}{-4}{}{-3}{}
+

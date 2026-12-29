@@ -1,0 +1,108 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Co wiesz, przyjacielu?}{}{5}{}{-5}{}
+{3}{Uch... co się dziać?}{}{-4}{}{-5}{}
+{5}{Och, niewiele. Straszna sprawa z tą katastrofą IFS Zefira, prawda? Wiesz coś może o tym, przyjacielu?}{Och, niewiele. Straszna sprawa z tą katastrofą IFS Zefira, prawda? Wiesz coś może o tym, przyjaciółko?}{}{}{}{}
+{6}{Pewnie. Jestem jedyną osobą, która przeżyła... [Opowiedz całą historię.]}{}{5}{gf2476 0}{}{co, fl 49}
+{7}{Nie. Nic mi o tym nie wiadomo...}{}{5}{gf2476 0}{22}{}
+{8}{O, tak! Ja być w latajoncy statek! [Opowiedz całą historię.]}{}{-4}{gf2476 0}{}{co, fl 49}
+{9}{Nie... ja nie wiedzieć nic o tym...}{}{-4}{gf2476 0}{22}{}
+{10}{Pewnie. Jestem jedyną osobą, która przeżyła... [Opowiedz całą historię.]}{}{5}{gf2476 1}{167}{}
+{11}{Nie. Nic mi o tym nie wiadomo...}{}{5}{gf2476 1}{165}{}
+{12}{O, tak! Ja być w latajoncy statek! [Opowiedz całą historię.]}{}{-4}{gf2476 1}{167}{}
+{13}{Nie... ja nie wiedzieć nic o tym...}{}{-4}{gf2476 1}{165}{}
+{22}{Naprawdę? Jesteś tego pewien, mój panie? Wydaje mi się, że chyba wiesz o tym więcej, niż się przyznajesz...}{Naprawdę? Jesteś tego pewna, miła pani? Wydaje mi się, że chyba wiesz o tym więcej, niż się przyznajesz...}{}{}{}{}
+{23}{Przecież mówię, że nic o tym nie wiem, przyjacielu...}{}{5}{ps 15}{39}{}
+{24}{Przecież mówię, że nic o tym nie wiem, przyjacielu...}{}{5}{ps -14}{}{co, fl 49}
+{25}{Ja ci mówić... ja wiedzieć nic...}{}{-4}{ps 15}{39}{}
+{26}{Ja ci mówić... ja wiedzieć nic...}{}{-4}{ps -14}{}{co, fl 49}
+{28}{Hej! To ty jesteś tym facetem, który przeżył katastrofę sterowca! Czytałem o tobie w Kurierze Taranckim!}{Hej! To ty jesteś tą dziewczyną, która przeżyła katastrofę sterowca! Czytałem o tobie w Kurierze Taranckim!}{}{}{}{}
+{29}{Tak... to ja.}{}{5}{gf2476 0}{}{co, fl 49}
+{30}{Przepraszam... to musi być jakaś pomyłka...}{}{5}{ps 19, gf2476 0}{39}{}
+{31}{Przepraszam... to musi być jakaś pomyłka...}{}{5}{ps -18, gf2476 0}{41}{}
+{32}{O, tak! To ja!}{}{-4}{gf2476 0}{}{co, fl 49}
+{33}{To nie ja. Kto inny...}{}{-4}{ps 19, gf2476 0}{39}{}
+{34}{To nie ja. Kto inny...}{}{-4}{ps -18, gf2476 0}{41}{}
+{35}{Tak... to ja.}{}{5}{gf2476 1}{167}{}
+{36}{Przepraszam... to musi być pomyłka...}{}{5}{gf2476 1}{165}{}
+{37}{O, tak! To ja!}{}{-4}{gf2476 1}{167}{}
+{38}{To nie ja. Kto inny...}{}{-4}{gf2476 1}{165}{}
+{39}{Rozumiem. Hmm. Widocznie to jednak był kto inny. Tak więc miłego dnia, panie...}{Rozumiem. Hmm. Widocznie to jednak był kto inny. Tak więc miłego dnia, pani...}{}{}{}{}
+{40}{E:}{}{1}{}{0}{lf1 1}
+{41}{Nie, jestem tego pewien. I cholernie nie lubię, gdy ktoś mnie okłamuje, panie. Ani trochę...}{Nie, jestem tego pewien. I cholernie nie lubię, gdy ktoś mnie okłamuje, panienko. Ani trochę...}{}{}{}{}
+{42}{Powtarzam, ja nie jestem tą osobą...}{}{5}{}{}{co, fl 49}
+{43}{Nie! Ja nie wiedzieć co ty mówić!}{}{-4}{}{}{co, fl 49}
+{49}{Głupcze, nie ukryjesz się przed nami! Jesteśmy Ręką Molochańską! Giń!}{Głupia, nie ukryjesz się przed nami! Jesteśmy Ręką Molochańską! Giń!}{}{}{}{}
+{61}{Czy słyszałeś o panu Gilbercie Batesie? To straszne, co się z nim stało... jego nazwisko szargane w gazetach i takie tam... Nieprawdaż, przyjacielu?}{Czy słyszałaś o panu Gilbercie Batesie? To straszne, co się z nim stało... jego nazwisko szargane w gazetach i takie tam... Nieprawdaż, przyjaciółko?}{}{}{}{}
+{62}{Nic o tym nie wiem...}{}{5}{ps 19}{69}{}
+{63}{Nic o tym nie wiem...}{}{5}{ps -18}{78}{}
+{64}{Tak, naprawdę straszne...}{}{5}{}{69}{}
+{65}{Eee, ja nie wiedzieć o co chodzi...}{}{-4}{ps 19}{69}{}
+{66}{Eee, ja nie wiedzieć o co chodzi...}{}{-4}{ps -18}{78}{}
+{67}{Ta, prawda, to smutne...}{}{-4}{}{69}{}
+{69}{Rozumiem. Przysiągłbym, że słyszałeś... ale widzę, że się myliłem. Na twoje szczęście. Miłego dnia, proszę pana.}{Rozumiem. Przysiągłbym, że słyszałaś... ale widzę, że się myliłem. Na twoje szczęście. Miłego dnia, proszę pani.}{}{}{}{}
+{70}{E:}{}{1}{}{0}{lf1 1}
+{75}{Tak. To naprawdę straszne. Szczególnie dla ciebie...}{Tak. To naprawdę straszne. Szczególnie dla ciebie...}{}{}{}{}
+{76}{Co...?}{}{1}{}{}{co, fl 82}
+{78}{Naprawdę, przyjacielu? Wiesz, patrząc na ciebie mógłbym przysiąc, że jednak wiesz całkiem dużo o tej sprawie. CAŁKIEM dużo...}{Naprawdę, moja droga? Wiesz, patrząc na ciebie mógłbym przysiąc, że jednak wiesz całkiem dużo o tej sprawie. CAŁKIEM dużo...}{}{}{}{}
+{79}{Powtarzam: nie wiem, o czym mówisz...}{}{5}{}{}{co, fl 82}
+{80}{Uch... ja nie wiedzieć...}{}{-4}{}{}{co, fl 82}
+{82}{Ty zdradziecki parszywcu! Pan Bates przesyła swoje pozdrowienia!}{Ty zdradziecka, parszywa bestio! Pan Bates przesyła swoje pozdrowienia!}{}{}{}{}
+{84}{A, piję sobie coś tylko. Hej... może chwilkę pogramy w intelekt? Założysz się o 20 monet, że nie będziesz znał odpowiedzi na pytanie, które ci zadam?}{A, piję sobie coś tylko. Hej... może chwilkę pogramy w intelekt? Założysz się o 20 monet, że nie będziesz znała odpowiedzi na pytanie, które ci zadam?}{}{}{}{}
+{85}{Pewnie.}{}{5}{}{97}{}
+{86}{Nie mam 20 monet. Może zamiast tego zagramy w kości?}{}{5}{}{93}{}
+{87}{Zdecydowanie wolę zagrać w kości...}{}{5}{}{93}{}
+{88}{Um... pewnie!}{}{-4}{}{97}{}
+{89}{Nie mieć pieniędzy... może gramy w kości?}{}{-4}{}{93}{}
+{90}{Ja bardziej lubić kości...}{}{-4}{}{93}{}
+{91}{E:}{}{1}{}{93}{}
+{93}{Nie, naprawdę uważam, iż powinieneś odpowiedzieć na to pytanie. Oczywiście nic nie płacąc.}{Nie, naprawdę uważam, iż powinnaś odpowiedzieć na to pytanie. Oczywiście nic nie płacąc.}{}{}{}{}
+{94}{W porządku...}{}{5}{}{97}{}
+{95}{Uch... dobra!}{}{-4}{}{97}{}
+{97}{Kim jest ten kłamliwy, tchórzliwy, pozbawiony honoru parszywiec, który zdradził Gilberta Batesa?}{Kim jest ta kłamliwa, tchórzliwa, pozbawiona honoru parszywa istota, która zdradziła Gilberta Batesa?}{}{}{}{}
+{98}{Edward Willoughsby}{}{1}{}{}{co, fl 105}
+{99}{Cedric Appleby}{}{1}{}{}{co, fl 105}
+{100}{Franklin Payne}{}{1}{}{}{co, fl 105}
+{101}{Nasrudin}{}{1}{}{}{co, fl 105}
+{102}{Ja, ty wstrętna świnio!}{}{5}{}{}{co, fl 107}
+{103}{To ja, głupku!}{}{-4}{}{}{co, fl 107}
+{105}{Błąd! To ty, idioto! Pan Bates cię pozdrawia!}{Błąd! To ty, idioto! Pan Bates cię pozdrawia!}{}{}{}{}
+{107}{Świnia! Pan Bates przesyła swoje pozdrowienia!}{Ty ladacznico! Pan Bates przesyła swoje pozdrowienia!}{}{}{}{}
+{110}{Nic. I radzę panu zachować swoje pytania dla siebie. Miłego dnia, proszę pana...}{Nic się nie dzieje. I radzę pani zachować swoje pytania dla siebie. Miłego dnia, proszę pani...}{}{}{}{}
+{111}{E:}{}{1}{}{0}{lf1 1}
+{115}{Próbuję się spokojnie napić, a tu przychodzisz i zawracasz mi głowę. To bardzo niegrzeczne z twojej strony. Będę ci musiał dać nauczkę...}{Próbuję się spokojnie napić, a tu przychodzisz i zawracasz mi głowę. To bardzo niegrzeczne z twojej strony. Będę ci musiał dać nauczkę...}{}{}{}{}
+{116}{Proszę, panie. Nie krzywdź mnie. Jestem słabą i nic niewartą istotą.}{}{5}{}{147}{}
+{117}{[Skromnie.] Musi być COŚ, co można by w tej sprawie zrobić...}{0}{5}{}{140}{}
+{118}{NAPRAWDĘ radzę ci, panie, żebyś mnie przeprosił...}{}{5}{}{-25}{}
+{119}{Może powinieneś, panie, ponownie przemyśleć swoje zdanie o mnie...}{}{5}{ch 13}{137}{}
+{120}{Nikt tak do mnie nie mówi. Walczmy na śmierć i życie!}{}{5}{}{}{co, fl 126}
+{121}{Ja grzecznie prosić ty się ode mnie odczepić!}{}{-4}{}{147}{}
+{122}{Ty do mnie tak nie mówić. Ty mnie przeprosić!}{}{-4}{}{-25}{}
+{123}{Uch... ja chyba rozwalić ci głowa...}{}{-4}{}{}{}
+{126}{Stanąłeś na drodze złej osobie!}{Stanęłaś na drodze złej osobie!}{}{}{}{}
+{128}{[Ogląda cię, oceniając twoją oczywistą siłę.] Hmm. Możliwe, że masz rację. Zajmę się swoimi sprawami...}{[Ogląda cię, oceniając twoją oczywistą siłę.] Hmm. Możliwe, że masz rację. Zajmę się swoimi sprawami...}{}{}{}{}
+{129}{E:}{}{1}{}{0}{lf1 1}
+{131}{[Ogląda cię, oceniając twoją siłę.] Przepraszać? Takiego cherlaka? Niedoczekanie, panie. Nie, myślę, że zasługujesz na to, co cię czeka...}{[Ogląda cię, oceniając twoją siłę.] Przepraszać? Taką cherlaczkę? Niedoczekanie, panienko. Nie, myślę, że zasługujesz na to, co cię czeka...}{}{}{}{}
+{132}{Czekaj!}{}{5}{}{}{co, fl 126}
+{133}{Dobra. Sam prosisz się o śmierć, głupcze...!}{}{5}{}{}{co, fl 126}
+{134}{Uch... czekaj...!}{}{-4}{}{}{co, fl 126}
+{135}{Ja ciebie zabić na śmierć...}{}{-4}{}{}{co, fl 126}
+{137}{[Patrzy na ciebie, próbując cię ocenić wzrokiem.] Tia, może i masz rację. Nie wyglądasz bądź co bądź na takiego złego kolesia. Miłego dnia, panie...}{[Patrzy na ciebie, próbując cię ocenić wzrokiem.] Tia, może i masz rację. Nie wyglądasz bądź co bądź na taką złą kobitkę. Miłego dnia...}{}{}{}{}
+{138}{E:}{}{5}{}{0}{lf1 1}
+{140}{[Spogląda na ciebie głodnym wzrokiem.] Pewnie, mała... daj mi całusa, a nic ci się złego nie stanie. Co ty na to?}{[Spogląda na ciebie głodnym wzrokiem.] Pewnie, mała... daj mi całusa, a nic ci się złego nie stanie. Co ty na to?}{}{}{}{}
+{141}{Oczywiście. [Pocałuj go.]}{}{5}{}{144}{}
+{142}{Całować? Takiego żałosnego, wstrętnego robala jak ty...?}{}{5}{}{}{co, fl 126}
+{144}{Dobra dziewczynka! [Klepie cię po tyłku.] A teraz uciekaj i nie wchodź mi więcej w drogę...}{Dobra dziewczynka! [Klepie cię po tyłku.] A teraz uciekaj i nie wchodź mi więcej w drogę...}{}{}{}{}
+{145}{E:}{}{5}{}{0}{}
+{147}{[Chichocze.] Pewnie. Zostawię cię, tchórzu. Jak tylko pocałujesz mnie w stopy. No, dawaj...}{[Chichocze.] Pewnie. Zostawię cię, dziwko. Jak tylko pocałujesz mnie w stopy. No, dawaj...}{}{}{}{}
+{148}{Oczywiście, panie. [Pocałuj go w stopy.]}{}{5}{}{153}{}
+{149}{Ty głupi karaluchu! Zginiesz za samą propozycję...}{}{5}{}{}{co, fl 126}
+{150}{Dobra! [Pocałuj go w stopy.]}{}{-4}{}{153}{}
+{151}{Uch... ja cię może zabić...}{}{-4}{}{}{co, fl 126}
+{153}{Grzeczny chłopiec! Rób, co ci każą, a wszystko będzie w porządku. [Klepie cię po głowie.] A teraz uciekaj.}{Grzeczna dziewczynka! Rób, co ci każą, a wszystko będzie w porządku. [Klepie cię po głowie.] A teraz uciekaj.}{}{}{}{}
+{154}{E:}{}{5}{}{0}{lf1 1}
+{160}{Daj mi spokój, panie...}{Daj mi spokój, paniusiu..}{}{}{}{}
+{165}{Lepiej mi nie kłam, przyjacielu. [Poważnie kiwa głową.] Ręka nie będzie ci już przeszkadzać.}{Lepiej mi nie kłam, przyjaciółko. [Poważnie kiwa głową.] Ręka nie będzie ci już przeszkadzać.}{}{}{}{}
+{166}{E:}{}{1}{}{0}{lf1 1}
+{167}{Powinieneś, panie, bardziej uważać, z kim rozmawiasz o takich rzeczach. [Mężczyzna odsłania amulet Ręki Molochańskiej, który nosi na karku.] Nie będziemy ci więcej przeszkadzać. Ale inni mogą nie być tacy wyrozumiali.}{Powinnaś, pani, bardziej uważać, z kim rozmawiasz o takich rzeczach. [Mężczyzna odsłania amulet Ręki Molochańskiej, który nosi na karku.] Nie będziemy ci więcej przeszkadzać. Ale inni mogą nie być tacy wyrozumiali.}{}{}{}{}
+{168}{E:}{}{1}{}{0}{lf1 1}
+

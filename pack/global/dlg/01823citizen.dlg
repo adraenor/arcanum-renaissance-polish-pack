@@ -1,0 +1,662 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę cię o coś spytać?}{}{5}{ me 0, re41, ss3}{21}{}
+{3}{Przepraszam, że przeszkadzam, ale nie mam złych zamiarów...}{}{5}{re-40, ch-10}{568}{}
+{4}{Czy mogę cię o coś spytać?}{}{5}{ me0, re41, ss-2}{47}{}
+{5}{Odezwij się do mnie w ten sposób jeszcze raz, a wyrwę ci ten jęzor.}{}{5}{re-40, sk2 12}{593}{re45}
+{6}{Nie trzeba od razu być tak grubiańskim.}{}{5}{re-40, ch11}{593}{re50}
+{7}{Witaj. Czy mogę cię o coś spytać?}{}{5}{ me 1, re41, ss3}{37}{}
+{8}{Nie trzeba od razu być tak grubiańskim.}{}{5}{re-40, ch-10, sk2 8, sk13 -7}{660}{re41}
+{9}{Czy mogę cię o coś spytać?}{}{5}{ me1, re41, ss-2}{71}{}
+{10}{Nie trzeba od razu być tak grubiańskim.}{}{5}{re-40, ch-10,  sk13 8}{660}{re41}
+{11}{Ja zapytać o coś?}{}{-4}{ me 0, re41, ss3}{21}{}
+{12}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40, ss3}{27}{re41}
+{13}{Eee... Ja zapytać o coś?}{}{-4}{me0, re41,  ss-2}{47}{}
+{14}{Eee... Ja zapytać o coś?}{}{-4}{ me0, re-40, ss-2}{55}{re41}
+{15}{Eee... Ja chcieć na Wyspa Rospaczy.}{}{-4}{ss5, ss-6}{}{fl 625}
+{16}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re41, ss3}{37}{}
+{17}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40, ss3}{42}{re41}
+{18}{Eee... Ja zapytać o coś?}{}{-4}{me1, re41, ss-2}{71}{}
+{19}{Eee... Ja zapytać o coś?}{}{-4}{me1, re-40, ss-2}{63}{re41}
+{20}{E:}{}{1}{}{0}{}
+{21}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{22}{R:$0,1040-1049}{}{1}{}{33}{}
+{23}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{24}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{25}{C:}{}{1}{}{33}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{28}{R:$0,1040-1049}{}{1}{}{33}{}
+{29}{C:}{}{1}{}{33}{}
+{30}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{31}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Czy można jeszcze w czymś pomóc?}{Czy można jeszcze w czymś pomóc?}{}{}{}{}
+{34}{}{}{}{}{}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Czego ci potrzeba?}{Czego ci potrzeba?}{}{}{}{}
+{38}{R:$0,1040-1049}{}{1}{}{33}{}
+{40}{C:}{}{1}{}{33}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{43}{R:$0,1040-1049}{}{1}{}{33}{}
+{45}{C:}{}{1}{}{33}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{48}{R:$0,1040-1049}{}{1}{}{82}{}
+{49}{Jak się dostać na Wyspę Rozpaczy?}{}{5}{ss5, ss-6}{}{fl 625}
+{50}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ss2, ss-2}{77}{}
+{51}{Ja szukać dom Batesa?}{}{-4}{ss2, ss-2}{77}{}
+{52}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{53}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{56}{R:$0,1040-1049}{}{1}{}{82}{}
+{57}{Jak się dostać na Wyspę Rozpaczy?}{}{5}{ss5, ss-6}{}{fl 625}
+{58}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ss2, ss-2}{77}{}
+{59}{Ja szukać dom Batesa?}{}{-4}{ss2, ss-2}{77}{}
+{60}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{61}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{64}{R:$0,1040-1049}{}{1}{}{82}{}
+{65}{Jak się dostać na Wyspę Rozpaczy?}{}{5}{ss5, ss-6}{}{fl 625}
+{66}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ss2, ss-2}{77}{}
+{67}{Ja szukać dom Batesa?}{}{-4}{ss2, ss-2}{77}{}
+{68}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{69}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Czego ci potrzeba?}{Czego ci potrzeba?}{}{}{}{}
+{72}{R:$0,1040-1049}{}{1}{}{33}{}
+{73}{Jak się dostać na Wyspę Rozpaczy?}{}{5}{ss5, ss-6}{}{fl 625}
+{74}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ss2, ss-2}{77}{}
+{75}{Ja szukać dom Batesa?}{}{-4}{ss2, ss-2}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Ach tak. Mieszka w północno-wschodniej części miasta. To niedaleko stąd. East End Avenue 50, na końcu Kensington Broadway. Ale jeśli chce się pan z nim zobaczyć, nie radzę marnować na to czasu.}{Ach tak. Mieszka w północno-wschodniej części miasta. To niedaleko stąd. East End Avenue 50, na końcu Kensington Broadway. Ale jeśli chce się pani z nim zobaczyć, nie radzę marnować na to czasu.}{}{}{}{ru2199}
+{78}{Tak, a to dlaczego?}{}{5}{}{604}{}
+{79}{Czemu?}{}{-4}{}{604}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Czy można jeszcze w czymś pomóc?}{Czy można jeszcze w czymś pomóc?}{}{}{}{}
+{84}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ss2, ss-2}{77}{}
+{85}{Ja szukać dom Batesa?}{}{-4}{ss2, ss-2}{77}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Eem... jesteś tym mężczyzną... z gazet! Przeżyłeś tę potworną katastrofę!}{Hm... Eem... jesteś tą kobietą... z gazet! Przeżyłaś tę potworną katastrofę!}{}{}{}{lf10 1}
+{88}{Eee... Nie. Coś ci się pomyliło.}{}{5}{}{93}{}
+{89}{Tak... Tak.}{}{5}{}{97}{}
+{90}{Eee... Nie.}{}{-4}{}{93}{}
+{91}{Eee... Taa. To ja.}{}{-4}{}{97}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{O... Przepraszam pana. Wygląda pan dokładnie jak osoba na zdjęciu w gazecie... W czym mogę pomóc?}{O... Przepraszam panią. Wygląda pani dokładnie jak osoba na zdjęciu w gazecie... W czym mogę pomóc?}{}{}{}{}
+{94}{R:$0,1040-1049}{}{1}{}{33}{}
+{95}{C:}{}{1}{}{33}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Ogromnie miło mi pana poznać! Proszę! Parę monet może się panu przydać. Czy mogę jeszcze coś dla pana zrobić?}{Och biedactwo! Musiałaś być przerażona. Kobieta nigdy nie powinna stykać się z takimi tragediami! Proszę! Parę monet może ci się przydać. Czy mogę jeszcze coś dla ciebie zrobić?}{}{}{}{re+10, $$25}
+{98}{R:$0,1040-1049}{}{1}{}{33}{}
+{99}{Jak się dostać na Wyspę Rozpaczy?}{}{5}{ss5, ss-6}{}{fl 625}
+{100}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{101}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{102}{Czy możesz wskazać mi drogę do posiadłości Gilberta Batesa?}{}{5}{ ss2, ss-2}{77}{}
+{103}{Ja szukać dom Batesa?}{}{-4}{ ss2, ss-2}{77}{}
+{104}{C:}{}{1}{}{33}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{G:}{G:}{}{}{}{}
+{107}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{116}{}
+{108}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{123}{}
+{109}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{136}{}
+{110}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{143}{}
+{111}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{116}{}
+{112}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{123}{}
+{113}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{136}{}
+{114}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{143}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{117}{Jakie wieści krążą ostatnio po mieście?}{}{5}{gf2751 0}{652}{}
+{118}{Co ty wiedzieć o to miejsce?}{}{-4}{gf2751 0}{652}{}
+{119}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{120}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{121}{R:$0,1070-1080}{}{1}{gf2751 1}{130}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{124}{R:$0,1070-1080}{}{1}{gf2751 1}{130}{}
+{125}{Jakie wieści ostatnio krążą?}{}{5}{gf2751 0}{652}{}
+{126}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{127}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{128}{Co ty wiedzieć o to miejsce?}{}{-4}{gf2751 0}{652}{}
+{129}{E:}{}{1}{}{0}{}
+{130}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{132}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{133}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{134}{C:}{}{1}{}{130}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{@pcname@, witaj ponownie. Co mogę dla ciebie zrobić?}{@pcname@, witaj ponownie. Co mogę dla ciebie zrobić?}{}{}{}{}
+{137}{R:$0,1070-1080}{}{1}{}{130}{}
+{139}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{140}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{141}{C:}{}{1}{}{130}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{144}{R:$0,1070-1080}{}{1}{}{130}{}
+{145}{I:}{}{1}{}{0}{re-2}
+{146}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{147}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{148}{C:}{}{1}{}{130}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{G:}{G:}{}{}{}{}
+{151}{Można zająć ci chwilkę?}{}{5}{me 0, re41, gf2342 1, lf11 1}{172}{}
+{152}{Proszę, potrzebuję tylko paru informacji.}{}{5}{re -40}{533}{}
+{153}{Można zająć ci chwilkę?}{}{5}{me0, re41, GF2342 0, lf11 0}{197}{}
+{154}{Nie trzeba od razu być tak grubiańskim.}{}{5}{ re-40, sk2 4, ch-9, sk13 -3}{670}{re41}
+{155}{Można zająć ci chwilkę?}{}{5}{re41, GF2342 1,  lf11 0, ar-21}{230}{}
+{156}{Można zająć ci chwilkę?}{}{5}{me 1, re41, gf2342 0, lf11 1}{187}{}
+{157}{Można zająć ci chwilkę?}{}{5}{me 1, re41, gf2342 1, lf11 1, lf12 1}{187}{}
+{158}{Odezwij się do mnie w ten sposób jeszcze raz, a wyrwę ci ten jęzor.}{}{5}{ re-40, sk2 4}{553}{re45}
+{159}{Można zająć ci chwilkę?}{}{5}{me1, re41, GF2342 0, lf11 0}{218}{}
+{160}{Nie trzeba od razu być tak grubiańskim.}{}{5}{re-40, ch10}{553}{re50}
+{161}{Eee... Ja porozmawiać z ty?}{}{-4}{re41, gf2342 1, lf11 1}{172}{}
+{162}{Eee... Ja porozmawiać z ty.}{}{-4}{ re -40, gf2342 1, lf11 1}{177}{re41}
+{163}{Eee... Ja porozmawiać z ty?}{}{-4}{ re41, GF2342 0, lf11 0}{197}{}
+{164}{Eee... Ja porozmawiać z ty.}{}{-4}{ re-40, GF2342 0, lf11 0}{204}{re41}
+{165}{Ty pomóc ja?}{}{-4}{re41, GF2342 1,  lf11 0, ar-21}{238}{}
+{166}{Uch...Ty pomóc mi?}{}{-4}{re41, GF2342 1,  lf11 0, ar21}{172}{re41}
+{167}{Można zająć ci chwilkę?}{}{5}{re41, GF2342 1,  lf11 0, ar21}{172}{}
+{168}{Nie trzeba od razu być tak grubiańskim.}{}{5}{ re-40, ch-9, sk13 4}{670}{re41}
+{171}{E:}{}{1}{}{0}{}
+{172}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{173}{R:$0, 1020-1033}{}{1}{}{182}{}
+{174}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{175}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{176}{E:}{}{1}{}{0}{}
+{177}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{178}{R:$0, 1020-1033}{}{1}{}{182}{}
+{179}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{180}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{181}{E:}{}{1}{}{0}{}
+{182}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{184}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{185}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{186}{E:}{}{1}{}{0}{}
+{187}{Czego potrzebujesz?}{Witaj ponownie. Czego potrzebujesz?}{}{}{}{}
+{188}{R:$0, 1020-1033}{}{1}{}{182}{}
+{189}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{190}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{191}{E:}{}{1}{}{0}{}
+{192}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{193}{R:$0, 1020-1033}{}{1}{}{182}{}
+{194}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{195}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{198}{R:$0, 1020-1033}{}{1}{}{182}{}
+{199}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{200}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{201}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{}{226}{}
+{202}{Kataf-strofa sterowca! Eee... Na wzgórzach!}{}{-4}{}{226}{}
+{203}{E:}{}{1}{}{0}{}
+{204}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{205}{R:$0, 1020-1033}{}{1}{}{182}{}
+{206}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{207}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{208}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{}{226}{}
+{209}{Kataf-strofa sterowca! Eee... Na wzgórzach!}{}{-4}{}{226}{}
+{210}{E:}{}{1}{}{0}{}
+{211}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{212}{R:$0, 1020-1033}{}{1}{}{182}{}
+{213}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{214}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{215}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{}{226}{}
+{216}{Kataf-strofa sterowca! Eee... Na wzgórzach!}{}{-4}{}{226}{}
+{217}{E:}{}{1}{}{0}{}
+{218}{Witaj ponownie. Czego potrzebujesz?}{Witaj ponownie. Czego potrzebujesz?}{}{}{}{}
+{219}{R:$0, 1020-1033}{}{1}{}{182}{}
+{221}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{}{226}{}
+{222}{Kataf-strofa sterowca! Eee... Na wzgórzach!}{}{-4}{}{226}{}
+{223}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{224}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{225}{E:}{}{1}{}{0}{}
+{226}{To doprawdy okropne. Powinieneś natychmiast poinformować o tym policjanta.}{To doprawdy okropne. Powinnaś natychmiast poinformować o tym policjanta.}{}{}{}{lf11 1}
+{227}{Może tak zrobię.}{}{5}{}{182}{}
+{228}{Um...ach...uuum...hi hi. Ee, dobra?}{}{-4}{}{182}{}
+{229}{E:}{}{1}{}{0}{}
+{230}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{231}{R:$0, 1020-1033}{}{1}{}{182}{}
+{233}{Możesz mi coś powiedzieć na temat tego pierścienia?}{}{5}{lf12 0}{262}{}
+{234}{Ty wiedzieć coś o pierścień?}{}{-4}{lf12 0}{262}{}
+{235}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{236}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{237}{E:}{}{1}{}{0}{}
+{238}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{239}{R:$0, 1020-1033}{}{1}{}{182}{}
+{241}{Możesz mi coś powiedzieć na temat tego pierścienia?}{}{5}{}{262}{}
+{242}{Ty wiedzieć coś o pierścień?}{}{-4}{}{262}{}
+{243}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{244}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{245}{E:}{}{1}{}{0}{}
+{246}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{247}{R:$0, 1020-1033}{}{1}{}{182}{}
+{249}{Możesz mi coś powiedzieć na temat tego pierścienia?}{}{5}{}{262}{}
+{250}{Ty wiedzieć coś o pierścień?}{}{-4}{}{262}{}
+{251}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{252}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{253}{E:}{}{1}{}{0}{}
+{254}{Witaj ponownie. Czego potrzebujesz?}{@pcname@, witaj ponownie. Czego potrzebujesz?}{}{}{}{}
+{255}{R:$0, 1020-1033}{}{1}{}{182}{}
+{257}{Możesz mi coś powiedzieć na temat tego pierścienia?}{}{5}{}{262}{}
+{258}{Ty wiedzieć coś o pierścień?}{}{-4}{}{262}{}
+{259}{Czy możesz mi powiedzieć, jak się dostać do Dernholmu?}{}{5}{gf2578 1, ar-5}{650}{}
+{260}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{261}{E:}{}{1}{}{0}{}
+{262}{Hmm. Niezły... Ale nie jestem odpowiednią osobą, żeby o to pytać. Możesz spróbować u importera Ristezze... on z pewnością będzie coś wiedział.}{Hmm. Niezły... Ale nie jestem odpowiednią osobą, żeby o to pytać. Możesz spróbować u importera Ristezze... on z pewnością będzie coś wiedział.}{}{}{}{lf12 1}
+{263}{R:$0, 1020-1033}{}{1}{}{182}{}
+{265}{E:}{}{1}{}{0}{}
+{266}{G:}{G:}{}{}{}{}
+{267}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41, ss14}{284}{}
+{268}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40, ss14}{291}{}
+{269}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me0, re41, ss13, ss-13}{318}{}
+{270}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me0, re-40, ss13, ss-13}{326}{}
+{271}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41, ss14}{304}{}
+{272}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40, ss14}{311}{}
+{273}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me1, re41, ss13, ss-13}{342}{}
+{274}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me1, re-40, ss13, ss-13}{334}{}
+{275}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41, ss14}{284}{}
+{276}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40, ss14}{291}{}
+{277}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me0, re41, ss13, ss-13}{318}{}
+{278}{Eee... Ja zapytać o coś?}{}{-4}{me0, re-40, ss13, ss-13}{326}{}
+{279}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41, ss14}{304}{}
+{280}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40, ss14}{311}{}
+{281}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me1, re41, ss13, ss-13}{342}{}
+{282}{Eee... Ja zapytać o coś?}{}{-4}{me1, re-40, ss13, ss-13}{334}{}
+{283}{E:}{}{1}{}{0}{}
+{284}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{285}{R:$0, 1155-1165}{}{1}{}{298}{}
+{287}{C:}{}{1}{}{298}{}
+{288}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{289}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{290}{E:}{}{1}{}{0}{}
+{291}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{292}{R:$0, 1155-1165}{}{1}{}{298}{}
+{293}{C:}{}{1}{}{298}{}
+{294}{I:}{}{1}{}{0}{re-2}
+{295}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{296}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{297}{E:}{}{1}{}{0}{}
+{298}{Czy można jeszcze w czymś pomóc?}{Czy można jeszcze w czymś pomóc?}{}{}{}{}
+{300}{C:}{}{1}{}{298}{}
+{301}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{302}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{303}{E:}{}{1}{}{0}{}
+{304}{@pcname@, witaj ponownie. Mam nadzieję, że wszystko u ciebie w porządku. Czego ci potrzeba?}{@pcname@, witaj ponownie. Mam nadzieję, że wszystko u ciebie w porządku. Czego ci potrzeba?}{}{}{}{}
+{305}{R:$0, 1155-1165}{}{1}{}{298}{}
+{306}{A:}{}{1}{}{298}{re+2}
+{307}{C:}{}{1}{}{298}{}
+{308}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{309}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{310}{E:}{}{1}{}{0}{}
+{311}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{312}{R:$0, 1155-1165}{}{1}{}{298}{}
+{313}{I:}{}{1}{}{0}{re-2}
+{314}{C:}{}{1}{}{298}{}
+{315}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{316}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{317}{E:}{}{1}{}{0}{}
+{318}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{319}{R:$0, 1155-1165}{}{1}{}{355}{}
+{321}{Czy możesz wskazać mi drogę do domu Victora Miska?}{}{5}{ss12, ss-13}{350}{}
+{322}{Ja szukać dom Miska?}{}{-4}{ss12, ss-13}{350}{}
+{323}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{324}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{325}{E:}{}{1}{}{0}{}
+{326}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{327}{R:$0, 1155-1165}{}{1}{}{355}{}
+{328}{I:}{}{1}{}{0}{re-2}
+{329}{Czy możesz wskazać mi drogę do domu Victora Miska?}{}{5}{ss12, ss-13}{350}{}
+{330}{Ja szukać dom Miska?}{}{-4}{ss12, ss-13}{350}{}
+{331}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{332}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{333}{E:}{}{1}{}{0}{}
+{334}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{335}{R:$0, 1155-1165}{}{1}{}{355}{}
+{336}{I:}{}{1}{}{0}{re-2}
+{337}{Czy możesz wskazać mi drogę do domu Victora Miska?}{}{5}{ss12, ss-13}{350}{}
+{338}{Ja szukać dom Miska?}{}{-4}{ss12, ss-13}{350}{}
+{339}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{340}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{341}{E:}{}{1}{}{0}{}
+{342}{Witaj ponownie, @pcname@. Mam nadzieję, że wszystko u ciebie w porządku. Czego ci potrzeba?}{Witaj ponownie, @pcname@. Mam nadzieję, że wszystko u ciebie w porządku. Czego ci potrzeba?}{}{}{}{}
+{343}{R:$0, 1155-1165}{}{1}{}{298}{}
+{344}{C:}{}{1}{}{298}{re+2}
+{345}{Czy możesz wskazać mi drogę do domu Victora Miska?}{}{5}{ss12, ss-13}{350}{}
+{346}{Ja szukać dom Miska?}{}{-4}{ss12, ss-13}{350}{}
+{347}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{348}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{349}{E:}{}{1}{}{0}{}
+{350}{Rezydencja Miska mieści się na Gray Wolf Terrace nr 9.}{Rezydencja Miska mieści się na Gray Wolf Terrace nr 9. }{}{}{}{}
+{351}{R:$0, 1155-1165}{}{1}{}{298}{}
+{352}{A:}{}{1}{}{298}{re+2}
+{353}{C:}{}{1}{}{298}{}
+{354}{E:}{}{1}{}{0}{}
+{355}{Czy można jeszcze w czymś pomóc?}{Czy można jeszcze w czymś pomóc?}{}{}{}{}
+{357}{Czy możesz wskazać mi drogę do domu Victora Miska?}{}{5}{ss12, ss-13}{350}{}
+{358}{Ja szukać dom Miska?}{}{-4}{ss12, ss-13}{350}{}
+{359}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{626}{}
+{360}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{626}{}
+{361}{E:}{}{1}{}{0}{}
+{362}{G:}{G:}{}{}{}{}
+{363}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{372}{}
+{364}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{378}{}
+{365}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{389}{}
+{366}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{395}{}
+{367}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{372}{}
+{368}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{378}{}
+{369}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{389}{}
+{370}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{395}{}
+{371}{E:}{}{1}{}{0}{}
+{372}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{374}{C:}{}{1}{}{384}{}
+{375}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{376}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{377}{E:}{}{1}{}{0}{}
+{378}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{379}{I:}{}{1}{}{0}{re-2}
+{380}{C:}{}{1}{}{384}{}
+{381}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{382}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{383}{E:}{}{1}{}{0}{}
+{384}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{385}{C:}{}{1}{}{384}{}
+{386}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{387}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{388}{E:}{}{1}{}{0}{}
+{389}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{390}{A:}{}{1}{}{384}{re+2}
+{391}{C:}{}{1}{}{384}{}
+{392}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{393}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{394}{E:}{}{1}{}{0}{}
+{395}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{396}{I:}{}{1}{}{0}{re-2}
+{397}{C:}{}{1}{}{384}{}
+{398}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{399}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{400}{E:}{}{1}{}{0}{}
+{401}{G:}{G:}{}{}{}{}
+{402}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{411}{}
+{403}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{418}{}
+{404}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{431}{}
+{405}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{438}{}
+{406}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{411}{}
+{407}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{418}{}
+{408}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{431}{}
+{409}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{438}{}
+{410}{E:}{}{1}{}{0}{}
+{411}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{412}{R:$0,1175-1184}{}{1}{}{425}{}
+{413}{A:}{}{1}{}{425}{re+2}
+{414}{C:}{}{1}{}{425}{}
+{415}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{416}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{417}{E:}{}{1}{}{0}{}
+{418}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{419}{R:$0,1175-1184}{}{1}{}{425}{}
+{420}{I:}{}{1}{}{0}{re-2}
+{421}{C:}{}{1}{}{425}{}
+{422}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{423}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{424}{E:}{}{1}{}{0}{}
+{425}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{427}{C:}{}{1}{}{425}{}
+{428}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{429}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{430}{E:}{}{1}{}{0}{}
+{431}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{432}{R:$0,1175-1184}{}{1}{}{425}{}
+{433}{A:}{}{1}{}{425}{re+2}
+{434}{C:}{}{1}{}{425}{}
+{435}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{436}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{437}{E:}{}{1}{}{0}{}
+{438}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{439}{R:$0,1175-1184}{}{1}{}{425}{}
+{440}{I:}{}{1}{}{0}{re-2}
+{441}{C:}{}{1}{}{425}{}
+{442}{Jak się dostać do Qintarry?}{}{5}{ss8, ss-8}{634}{}
+{443}{Ja chcieć do Kin Tary.}{}{-4}{ss8, ss-8}{634}{}
+{444}{E:}{}{1}{}{0}{}
+{445}{G:}{G:}{}{}{}{}
+{446}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{455}{}
+{447}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{462}{}
+{448}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{475}{}
+{449}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{482}{}
+{450}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{455}{}
+{451}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{462}{}
+{452}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{475}{}
+{453}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{482}{}
+{454}{E:}{}{1}{}{0}{}
+{455}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{456}{R:$0,1090-1099}{}{1}{}{469}{}
+{457}{Czy możesz mi powiedzieć, jak się dostać do Qintarry?}{}{5}{ss 8}{682}{}
+{458}{Ja chcieć do Kin Tary.}{}{-4}{ss 8}{682}{}
+{459}{C:}{}{1}{ss -7}{469}{}
+{460}{C:}{}{1}{ss 9}{469}{}
+{461}{E:}{}{1}{}{0}{}
+{462}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{463}{R:$0,1090-1099}{}{1}{}{469}{}
+{464}{Czy możesz mi powiedzieć, jak się dostać do Qintarry?}{}{5}{ss 8}{682}{}
+{465}{Ja chcieć do Kin Tary.}{}{-4}{ss 8}{682}{}
+{466}{C:}{}{1}{ss -7}{469}{}
+{467}{C:}{}{1}{ss 9}{469}{}
+{468}{E:}{}{1}{}{0}{}
+{469}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{470}{Czy możesz mi powiedzieć, jak się dostać do Qintarry?}{}{5}{ss 8}{682}{}
+{471}{Ja chcieć do Kin Tary.}{}{-4}{ss 8}{682}{}
+{472}{C:}{}{1}{ss -7}{469}{}
+{473}{C:}{}{1}{ss 9}{469}{}
+{474}{E:}{}{1}{}{0}{}
+{475}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{476}{R:$0,1090-1099}{}{1}{}{469}{}
+{477}{Czy możesz mi powiedzieć, jak się dostać do Qintarry?}{}{5}{ss 8}{682}{}
+{478}{Ja chcieć do Kin Tary.}{}{-4}{ss 8}{682}{}
+{479}{C:}{}{1}{ss -7}{469}{}
+{480}{C:}{}{1}{ss 9}{469}{}
+{481}{E:}{}{1}{}{0}{}
+{482}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{483}{R:$0,1090-1099}{}{1}{}{469}{}
+{484}{Czy możesz mi powiedzieć, jak się dostać do Qintarry?}{}{5}{ss 8}{682}{}
+{485}{Ja chcieć do Kin Tary.}{}{-4}{ss 8}{682}{}
+{486}{C:}{}{1}{ss -7}{469}{}
+{487}{C:}{}{1}{ss 9}{469}{}
+{488}{E:}{}{1}{}{0}{}
+{489}{G:}{G:}{}{}{}{}
+{490}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{499}{}
+{491}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{504}{}
+{492}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{513}{}
+{493}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{518}{}
+{494}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{499}{}
+{495}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{504}{}
+{496}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{513}{}
+{497}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{518}{}
+{498}{E:}{}{1}{}{0}{}
+{499}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{500}{R:$0,1110-1117}{}{1}{}{509}{}
+{501}{A:}{}{1}{}{509}{re+2}
+{502}{C:}{}{1}{}{509}{}
+{503}{E:}{}{1}{}{0}{}
+{504}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{505}{R:$0,1110-1117}{}{1}{}{509}{}
+{506}{I:}{}{1}{}{0}{re-2}
+{507}{C:}{}{1}{}{509}{}
+{508}{E:}{}{1}{}{0}{}
+{509}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{511}{C:}{}{1}{}{509}{}
+{512}{E:}{}{1}{}{0}{}
+{513}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{514}{R:$0,1110-1117}{}{1}{}{509}{}
+{516}{C:}{}{1}{}{509}{}
+{517}{E:}{}{1}{}{0}{}
+{518}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{519}{R:$0,1110-1117}{}{1}{}{509}{}
+{520}{I:}{}{1}{}{0}{re-2}
+{521}{C:}{}{1}{}{509}{}
+{522}{E:}{}{1}{}{0}{}
+{533}{Nie wiem, nie przepadam za tobie podobnymi...}{Nie wiem, nie przepadam za tobie podobnymi...}{}{}{}{}
+{534}{Zajmę tylko chwilkę...}{}{5}{}{538}{re45}
+{535}{A przepadasz za bolesną śmiercią, głupcze?}{}{5}{}{0}{lf1 1, re-10, fl 548}
+{536}{Ani ja za podobnymi tobie. Ale potrzebuję informacji.}{}{5}{}{538}{}
+{537}{Nie potrzeba mi twojego chamstwa. Idę sobie.}{}{5}{}{0}{}
+{538}{Cóż, skoro już wiemy, na czym stoimy... czego ci potrzeba?}{Cóż, skoro już wiemy, na czym stoimy... czego ci potrzeba?}{}{}{}{}
+{539}{Czy mogę cię o coś spytać?}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{540}{Czy mogę cię o coś spytać?}{}{5}{ GF2342 0, lf11 0}{187}{}
+{541}{Mogę cię o coś spytać?}{}{5}{ GF2342 1,  lf12 0, lf11 0}{238}{}
+{542}{Czy mogę cię o coś spytać?}{}{5}{gf2342 0, lf11 1}{187}{}
+{543}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{gf2342 0, lf11 0}{226}{}
+{544}{Czy mogę cię o coś spytać?}{}{5}{GF2342 1,  lf12 1, lf11 0}{172}{}
+{547}{Może później. Muszę już iść.}{}{5}{}{0}{}
+{548}{Coś takiego! Zostaw mnie, zanim wezwę policjanta, żeby spuścił ci porządne lanie!}{Coś takiego! Zostaw mnie, zanim wezwę policjanta, żeby spuścił ci porządne lanie!}{}{}{}{}
+{549}{Nie mam panu nic więcej do powiedzenia!}{Nie mam pani nic więcej do powiedzenia!}{}{}{}{}
+{553}{O, tak, proszę pana... Przepraszam pana, nie wiem, co mi przyszło do głowy. Proszę powiedzieć, w czym mogę pomóc.}{O, tak, proszę pani... Przepraszam panią, nie wiem, co mi przyszło do głowy. Proszę powiedzieć, w czym mogę pomóc.}{}{}{}{}
+{554}{Potrzebuję informacji.}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{555}{Potrzebuję informacji.}{}{5}{ GF2342 0, lf11 0}{187}{}
+{556}{Potrzebuję informacji.}{}{5}{GF2342 1,  lf11 0, ar-21}{238}{}
+{557}{Potrzebuję informacji.}{}{5}{gf2342 0, lf11 1}{187}{}
+{558}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{gf2342 0, lf11 0}{226}{}
+{559}{Potrzebuję informacji.}{}{5}{ GF2342 1,  lf11 0, ar21}{172}{}
+{562}{Może później. Muszę iść.}{}{5}{}{0}{}
+{568}{Mówiąc delikatnie, sama twoja obecność napawa mnie obrzydzeniem.}{Mówiąc delikatnie, sama twoja obecność napawa mnie obrzydzeniem.}{}{}{}{}
+{569}{Zajmę tylko chwilkę...}{}{5}{}{578}{re45}
+{570}{Odwzajemniam to uczucie... Ale potrzebuję pewnych informacji.}{}{5}{}{578}{}
+{577}{Jeśli tego chcesz, to już sobie idę.}{}{5}{}{0}{}
+{578}{Cóż... dopóki będziesz się grzecznie odzywać, mogę się zniżyć do krótkiej rozmowy z tobą. Czego ci potrzeba?}{Cóż... dopóki będziesz się grzecznie odzywać, mogę się zniżyć do krótkiej rozmowy z tobą. Czego ci potrzeba?}{}{}{}{}
+{579}{Czy mogę cię o coś spytać?}{}{5}{ss3}{27}{}
+{580}{Czy mogę cię o coś spytać?}{}{5}{ ss-2}{55}{}
+{581}{Czy mogę cię o coś spytać?}{}{5}{GF2030 1, lf10 0}{87}{}
+{582}{Grzecznie się odzywać? A co powiesz na kolano w facjatę?}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{583}{Po dłuższym zastanowieniu muszę iść.}{}{5}{}{0}{}
+{584}{}{}{}{}{}{}
+{585}{}{}{}{}{}{}
+{586}{}{}{}{}{}{}
+{587}{}{}{}{}{}{}
+{588}{Jeśli natychmiast nie zostawisz mnie w spokoju, nie pozostanie mi nic innego, jak wezwać policjanta, żeby rozprawił się z tobą, nic niewartym ścierwem!}{Jeśli natychmiast nie zostawisz mnie w spokoju, nie pozostanie mi nic innego, jak wezwać policjanta, żeby rozprawił się z tobą, nic niewartym ścierwem!}{}{}{}{}
+{589}{}{}{}{}{}{}
+{590}{}{}{}{}{}{}
+{591}{}{}{}{}{}{}
+{592}{}{}{}{}{}{}
+{593}{O, tak, panie... Przepraszam pana, nie wiem, co mi się ubzdurało. Proszę powiedzieć, w czym mogę pomóc.}{O, tak, pani... Przepraszam panią, nie wiem, co mi się ubzdurało. Proszę powiedzieć, w czym mogę pomóc.}{}{}{}{}
+{594}{Potrzebuję informacji.}{}{5}{ss3}{27}{}
+{595}{Potrzebuję informacji.}{}{5}{ ss-2}{55}{}
+{596}{Potrzebuję informacji.}{}{5}{GF2030 1, lf10 0}{87}{}
+{597}{Za późno na to. Moim jedynym wyjściem jest teraz sprawienie ci wielkiego bólu.}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{598}{Po dłuższym zastanowieniu muszę iść.}{}{5}{}{0}{}
+{599}{}{}{}{}{}{}
+{600}{}{}{}{}{}{}
+{601}{}{}{}{}{}{}
+{602}{}{}{}{}{}{}
+{603}{}{}{}{}{}{}
+{604}{Niezły z niego samotnik. Z tego, co wiem, nikt nie dostaje pozwolenia na zobaczenie się z nim. Ale jeśli chcesz się dobrze pośmiać, znajdź starego Cedrica Appleby'ego, jego najpoważniejszego rywala. Mieszka chyba na Low Dervish Way 1, na skrzyżowaniu Dervish i Lion's Head Circle.}{Niezły z niego samotnik. Z tego, co wiem, nikt nie dostaje pozwolenia na zobaczenie się z nim. Ale jeśli chcesz się dobrze pośmiać, znajdź starego Cedrica Appleby'ego, jego najpoważniejszego rywala. Mieszka chyba na Low Dervish Way 1, na skrzyżowaniu Dervish i Lion's Head Circle.}{}{}{}{ru2198}
+{605}{Co w nim ma być śmiesznego?}{}{5}{}{614}{}
+{606}{Dlaczego? On być śmieszny głupiutki człowieczek?}{}{-4}{}{614}{}
+{607}{}{}{}{}{}{}
+{608}{}{}{}{}{}{}
+{609}{}{}{}{}{}{}
+{610}{}{}{}{}{}{}
+{611}{}{}{}{}{}{}
+{612}{}{}{}{}{}{}
+{613}{}{}{}{}{}{}
+{614}{Nienawidzi starego Gilberta. Zupełnie wariuje, jeśli chociaż wspomni się przy nim Batesa. Zawsze stara się go zdyskredytować w ten lub inny sposób.}{Nienawidzi starego Gilberta. Zupełnie wariuje, jeśli chociaż wspomni się przy nim Batesa. Zawsze stara się go zdyskredytować w ten lub inny sposób.}{}{}{}{}
+{615}{Dlaczego?}{}{1}{}{622}{}
+{616}{Dziękuję za informacje.}{}{5}{}{82}{}
+{617}{Dzięki.}{}{-4}{}{82}{}
+{618}{}{}{}{}{}{}
+{619}{}{}{}{}{}{}
+{620}{}{}{}{}{}{}
+{621}{}{}{}{}{}{}
+{622}{Zazdrość. Bates jest geniuszem, a Appleby nie skonstruowałby przyzwoitego silnika parowego nawet, gdyby chodziło o jego życie.}{Zazdrość. Bates jest geniuszem, a Appleby nie skonstruowałby przyzwoitego silnika parowego nawet, gdyby chodziło o jego życie.}{}{}{}{}
+{623}{Rozumiem. Dziękuję za poświęcony mi czas.}{}{5}{}{82}{}
+{624}{Dzięki.}{}{-4}{}{82}{}
+{625}{Wyspa Rozpaczy! Och... Cóż, przypuszczam, że w Ashbury może ci się udać coś znaleźć. Ale nikt o zdrowych zmysłach nigdy nie "zechce" się tam udać!}{Wyspa Rozpaczy! Och... Cóż, przypuszczam, że w Ashbury może ci się udać coś znaleźć. Ale nikt o zdrowych zmysłach nigdy nie "zechce" się tam udać!}{}{}{}{re-3}
+{626}{Hmm... Nie jestem pewien. Może spróbujesz popytać wśród mieszkańców Stillwater.}{Hmm... Nie jestem pewien. Może spróbujesz popytać wśród mieszkańców Stillwater.}{}{}{}{}
+{627}{Dziękuję za informacje.}{}{5}{}{0}{}
+{628}{Dzięki.}{}{-4}{}{0}{}
+{629}{A można wiedzieć, gdzie znajduje się Stillwater?}{}{5}{ar-10}{631}{}
+{630}{A gdzie być Stillwater?}{}{-4}{ar-10}{631}{}
+{631}{Ależ tak, oczywiście. To dokładnie tutaj. [Pokazuje miejsce na twojej mapie.]}{Ależ tak, oczywiście. To dokładnie tutaj. [Pokazuje miejsce na twojej mapie.]}{}{}{}{mm10}
+{632}{Dziękuję za informacje.}{}{5}{}{0}{}
+{633}{Dzięki.}{}{-4}{}{0}{}
+{634}{Hmm... Nie mam pewności. Jeśli mnie pamięć nie myli, to będzie gdzieś w okolicach Stillwater.}{Hmm... Nie mam pewności. Jeśli mnie pamięć nie myli, to będzie gdzieś w okolicach Stillwater.}{}{}{}{}
+{635}{Dziękuję za informacje.}{}{5}{ar10}{0}{}
+{636}{Dzięki.}{}{-4}{ar10}{0}{}
+{637}{A można wiedzieć, gdzie znajduje się Stillwater?}{}{5}{ar-10}{639}{}
+{638}{A gdzie być Stillwater?}{}{-4}{ar-10}{639}{}
+{639}{Oczywiście. To dokładnie tutaj. [Pokazuje miejsce na twojej mapie.]}{Oczywiście. To dokładnie tutaj. [Pokazuje miejsce na twojej mapie.]}{}{}{}{mm10}
+{640}{Dziękuję za informacje.}{}{5}{}{0}{}
+{641}{Dzięki.}{}{-4}{}{0}{}
+{650}{Oczywiście. Pokażę ci na twojej mapie.}{Oczywiście. Pokażę ci na twojej mapie.}{}{}{}{mm5}
+{651}{Dziękuję za informacje.}{}{5}{}{0}{}
+{652}{Podobno tuż na zachód stąd znajdują się ruiny starej świątyni. Ludzie mówią, że mogą tam być niewyobrażalne skarby!}{Podobno tuż na zachód stąd znajdują się ruiny starej świątyni. Ludzie mówią, że mogą tam być niewyobrażalne skarby!}{}{}{}{mm56, gf2751 1}
+{653}{K:}{}{1}{}{130}{}
+{654}{E:}{}{1}{}{0}{}
+{655}{}{}{}{}{}{}
+{656}{}{}{}{}{}{}
+{657}{}{}{}{}{}{}
+{658}{}{}{}{}{}{}
+{659}{}{}{}{}{}{}
+{660}{Sądzę, że nie... czego ode mnie chcesz?}{Sądzę, że nie... czego ode mnie chcesz?}{}{}{}{}
+{661}{Potrzebuję informacji.}{}{5}{ss3}{27}{}
+{662}{Potrzebuję informacji.}{}{5}{ ss-2}{55}{}
+{663}{Potrzebuję informacji.}{}{5}{GF2030 1, lf10 0}{87}{}
+{664}{Chcę usłyszeć twój krzyk agonii, ty niewychowana świnio!}{}{5}{}{0}{lf1 1, re-10, fl 588}
+{665}{Po dłuższym zastanowieniu stwierdzam, że muszę iść.}{}{5}{}{0}{}
+{666}{}{}{}{}{}{}
+{667}{}{}{}{}{}{}
+{668}{}{}{}{}{}{}
+{669}{}{}{}{}{}{}
+{670}{Hmm. Chyba ma pan rację. Czego pan ode mnie chce?}{Hmm. Chyba ma pani rację. Czego pani ode mnie chce?}{}{}{}{}
+{671}{Potrzebuję informacji.}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{672}{Potrzebuję informacji.}{}{5}{ GF2342 0, lf11 0}{187}{}
+{673}{Potrzebuję informacji.}{}{5}{GF2342 1,  lf11 0, ar-21}{238}{}
+{674}{Potrzebuję informacji.}{}{5}{gf2342 0, lf11 1}{187}{}
+{675}{Na wzgórzach miała miejsce okropna katastrofa sterowca.}{}{5}{gf2342 0, lf11 0}{226}{}
+{676}{Potrzebuję informacji.}{}{5}{ GF2342 1,  lf11 0, ar21}{172}{}
+{679}{Może później. Muszę iść.}{}{5}{}{0}{}
+{680}{}{}{}{}{}{}
+{681}{}{}{}{}{}{}
+{682}{Hmm... Nie wiem. Możesz spróbować zapytać Myrtha. Mieszka nieco na północ od Spadającego Młota.}{Hmm... Nie wiem. Możesz spróbować zapytać Myrtha. Mieszka nieco na północ od Spadającego Młota.}{}{}{}{gf2754 1}
+{683}{Dziękuję.}{}{5}{}{469}{}
+{684}{Eee... Dzięki.}{}{-4}{}{469}{}
+{685}{E:}{}{1}{}{0}{}
+{686}{}{}{}{}{}{}
+{687}{}{}{}{}{}{}
+{688}{}{}{}{}{}{}
+{689}{}{}{}{}{}{}
+{690}{G:}{G:}{}{}{}{}
+{691}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 0, re41}{700}{}
+{692}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 0, re -40}{705}{}
+{693}{Witaj. Czy mogę cię o coś spytać?}{}{5}{me 1, re41}{714}{}
+{694}{To było grubiańskie. Chcę cię o coś spytać...}{}{5}{me 1, re-40}{719}{}
+{695}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 0, re41}{700}{}
+{696}{Eee... Ja zapytać o coś?}{}{-4}{me 0, re -40}{705}{}
+{697}{Eee... Cześć. Ja zapytać o coś?}{}{-4}{me 1, re41}{714}{}
+{698}{Eee... Ja zapytać o coś?}{}{-4}{me 1, re-40}{719}{}
+{699}{E:}{}{1}{}{0}{}
+{700}{Czego panu potrzeba?}{Czego pani potrzeba?}{}{}{}{}
+{701}{R:$0,1185-1194}{}{1}{}{710}{}
+{703}{C:}{}{1}{}{710}{}
+{704}{E:}{}{1}{}{0}{}
+{705}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{706}{R:$0,1185-1194}{}{1}{}{710}{}
+{707}{I:}{}{1}{}{0}{re-2}
+{708}{C:}{}{1}{}{710}{}
+{709}{E:}{}{1}{}{0}{}
+{710}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{711}{}{}{}{}{}{}
+{712}{C:}{}{1}{}{710}{}
+{713}{E:}{}{1}{}{0}{}
+{714}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{715}{R:$0,1185-1194}{}{1}{}{710}{}
+{716}{A:}{}{1}{}{710}{re+2}
+{717}{C:}{}{1}{}{710}{}
+{718}{E:}{}{1}{}{0}{}
+{719}{@pcname@, o co chodzi?}{@pcname@, o co chodzi?}{}{}{}{}
+{720}{R:$0,1185-1194}{}{1}{}{710}{}
+{721}{I:}{}{1}{}{0}{re-2}
+{722}{C:}{}{1}{}{710}{}
+{723}{E:}{}{1}{}{0}{}
+

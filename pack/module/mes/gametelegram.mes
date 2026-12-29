@@ -1,0 +1,70 @@
+// This message file contains text to be used in game-supplied telegrams.
+// Only the message line numbers 1000 or higher are valid
+// Each new telegram begins on a multiple of 10, and can use up to 10
+// lines, which must be consecutive. Each line appears in the telegram
+// in one big paragraph, with the word STOP between each line
+// The first two blocks, at 1000 and 1010, are reserved for UI use
+
+{1000}{KLASA}
+{1001}{USŁUGI}
+{1002}{Klasa A Dobra}
+{1003}{Klasa B Dostateczna}
+{1004}{Klasa C Słaba}
+{1005}{Związek Tarancki}
+{1006}{Telegraf}
+{1007}{SYMBOLE}
+{1008}{ST-Stop}
+{1009}{ET-Koniec}
+
+{1010}{NR-Brak odpowiedzi}
+{1011}{Towarzystwo NIE PONOSI ODPOWIEDZIALNOŚCI poza obowiązkiem dochowania należytej staranności i dobrej wiary przy przesyłaniu wiadomości, przy czym dokłada wszelkich starań w obrębie własnej linii w mieście Tarant.}
+{1012}{ STOP }
+
+{1020}{Pan Ristezze
+}
+{1021}{Lista przedmiotów, które pan zamówił:
+
+Amulet elfów/trzecie królestwo....300 sz
+Srebrny pierścień..............150 sz
+Ognisty kamień................400 sz
+
+}
+{1022}{Prosimy o kontakt, jeśli którykolwiek z tych przedmiotów nie spełnia Pańskich oczekiwań.}
+{1023}{
+
+Winston Schuyler
+P. Schuyler i Synowie
+Ul. Devonshire 44
+Miasto Tarant}
+{1030}{Do firmy P. Schuyler i Synowie
+}
+{1031}{Proszę przyjąć ten telegram jako moje zobowiązanie do zapłaty za sygnet, który kazałem wykonać dla mojego syna, Gilberta Batesa.
+}
+{1032}{Przekazałem należność zgodnie z Państwa wskazówkami. Za dwa tygodnie przyjadę do Tarantu odebrać sygnet.
+}
+{1033}{Z poważaniem,
+
+Benjamin Bates}
+
+{1040}{Odkryłem coś interesującego w sprawie naszych "przyjaciół" z dziwnymi amuletami.}
+{1041}{Wyruszam, aby sprawdzić moje przypuszczenia na ich temat. Najpokorniej przepraszam, że nie mogę się z wami spotkać w Tarancie.}
+{1042}{Rozumiem, że to wszystko może być nieco niepokojące dla was obojga. Jeśli macie pytania dotyczące religii Panarii, wstąpcie do dowolnej świątyni i porozmawiajcie z kapłanem.}
+{1043}{Zdaje się, że jedna ze świątyń znajduje się w Tarancie, na północnym krańcu Lion's Head Circle.}
+{1044}{Gdy tylko będziecie mogli, udajcie się do wioski Stillwater.}
+{1045}{W karczmie "Pod Krwawiącą Różą" zostawię u karczmarza wiadomość, gdzie możecie mnie znaleźć.}
+{1046}{Joachim}
+
+{1050}{
+Profesor Thomas Eakins
+Uniwersytet Tarancki
+
+}
+{1051}{L'anamelach. To doprawdy złe wieści.}
+{1052}{Przesłałem egzemplarz Legendy o T'erre d' V'nt, który powinien zawierać wszelkie informacje potrzebne ci do pokonania bestii.}
+{1053}{NIE PRÓBUJ walczyć z demonem, dopóki nie zapoznasz się z treścią tego tomu. Inaczej sprawy nieuchronnie przybiorą katastrofalny obrót.}
+{1054}{Powodzenia.}
+{1055}{
+
+Prof. Eakins}
+
+

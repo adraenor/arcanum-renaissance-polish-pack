@@ -1,0 +1,181 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Powiedziano mi, że mam pana zapytać o morderstwa.}{}{5}{gf2210 1, re41, re-60, lf1 0}{15}{lf1 1 }
+{3}{Czy mógłby pan poświęcić mi chwilę?}{}{5}{re-40, ch-15}{105}{ }
+{4}{Uważaj lepiej, co mówisz.}{}{5}{re-40, sk2 -14, ch-15, gf2210 1}{65}{re-5 }
+{5}{Słucham?}{}{5}{re-40, ch16, gf2210 1}{125}{re50 }
+{6}{Mam nowe wiadomości, o których chcę porozmawiać.}{}{5}{qu1100 2}{135}{ }
+{7}{Mam zamiar poszukać mordercy z Whytechurch.}{}{5}{qu1100 1, lf10 0}{95}{ }
+{8}{Uważaj lepiej, co mówisz.}{}{5}{re-40, sk2 15, gf2210 1}{45}{re50 }
+{9}{Powiedziano mi, że mam pana zapytać o morderstwa.}{}{5}{gf2210 1, re61, lf1 0}{260}{lf1 1 }
+{10}{Czy są jakieś nowe wiadomości na temat tych morderstw?}{}{5}{gf2252 1, gf2210 0, lf1 0}{15}{lf1 1 }
+{11}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
+{12}{Moja decyzja jest taka: pomogę panu rozwiązać problem z demonem.}{}{5}{qu1100 1, lf10 1}{470}{qu1100 2 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{[Spogląda na ciebie w zamyśleniu, żując stare, w połowie wypalone cygaro.] Nie mam czasu na zabawianie podróżnych. Dlaczego miałbym słuchać twojej gadaniny?}{[Spogląda na ciebie w zamyśleniu, żując stare, w połowie wypalone cygaro.] Nie mam czasu na zabawianie podróżnych. Dlaczego miałbym słuchać twojej gadaniny?}{}{}{}{ }
+{16}{Chcę ofiarować ci swoją pomoc.}{}{5}{}{25}{ }
+{17}{Ponieważ mogę cię zabić, zanim którykolwiek ze strażników zdąży ci pomóc.}{}{5}{sk2 15}{45}{re+10 }
+{18}{Ponieważ mogę cię zabić, zanim którykolwiek ze strażników zdąży ci pomóc.}{}{5}{sk2 -14}{65}{re-10 }
+{19}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1}{440}{ }
+{24}{E:}{}{1}{}{0}{lf1 0 }
+{25}{Wspaniale! Przybysz z obcych stron chce nam pomóc! W zasadzie nie mam nic do stracenia... Ci wszyscy idioci, którzy dla mnie pracują i tak nie mogą nic znaleźć. Pierwsze morderstwo zostało popełnione na Whytechurch Landing 1, pomiędzy ulicami Grey Wolf Terrace i Temple. Drugie miało miejsce przy Dragon Turnabout 21, od ulicy Temple. Idź sprawdzić te miejsca i zostaw mnie w spokoju.}{Wspaniale! Przybyszka z obcych stron chce nam pomóc! W zasadzie nie mam nic do stracenia... Ci wszyscy idioci, którzy dla mnie pracują i tak nie mogą nic znaleźć. Pierwsze morderstwo zostało popełnione na Whytechurch Landing 1, pomiędzy ulicami Grey Wolf Terrace i Temple. Drugie miało miejsce przy Dragon Turnabout 21, od ulicy Temple. Idź sprawdzić te miejsca i zostaw mnie w spokoju.}{}{}{}{qu1100 1, ru2205 }
+{26}{Czy ma pan może jakieś wskazówki, które byłyby w stanie mi pomóc? }{}{5}{}{35}{ }
+{27}{Dziękuję. Do widzenia.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{34}{Po przemyśleniu całej sprawy, zmieniam zdanie. Nie chcę się angażować.}{}{5}{}{0}{ }
+{35}{Morderca z Whytechurch, jak ochrzciła go prasa, bardzo lubi prostytutki. Mamy tam jedną, nazywa się Renee. Zdążyła zobaczyć tego degenerata, gdy kroił jej przyjaciółkę. Tak się przeraziła, że zażądała, abyśmy ją zamknęli dla jej własnego bezpieczeństwa. Jeśli chcesz, możesz iść z nią porozmawiać.}{Morderca z Whytechurch, jak ochrzciła go prasa, bardzo lubi prostytutki. Mamy tam jedną, nazywa się Renee. Zdążyła zobaczyć tego degenerata, gdy kroił jej przyjaciółkę. Tak się przeraziła, że zażądała, abyśmy ją zamknęli dla jej własnego bezpieczeństwa. Jeśli chcesz, możesz iść z nią porozmawiać.}{}{}{}{gf2212 1 }
+{36}{Rozumiem. To świetny pomysł. Do widzenia.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{37}{Czy możesz powiedzieć mi coś więcej na temat zbrodni? }{}{5}{}{390}{ }
+{38}{Rozmowa z nią już za mną. Teraz ruszam obejrzeć miejsca morderstw.}{}{5}{gf2256 1}{0}{ }
+{44}{"Kroił ją"? Oj, nie podoba mi się to. Do widzenia.}{}{5}{}{0}{ }
+{45}{[Szczerzy do ciebie zęby w szerokim uśmiechu.] Podobasz mi się, masz prawdziwy hart ducha, chłopie! Przydałby mi się ktoś o twoim usposobieniu do pomocy. [Odwraca się i krzyczy.] PRACUJĘ Z BANDĄ KOMPLETNYCH KRETYNÓW!}{[Uśmiecha się do ciebie szeroko.] Podobasz mi się! Widzę, że jesteś kobietą obdarzoną  niepospolitym hartem ducha!  Przydałby mi się ktoś taki do pomocy. [Odwraca się i krzyczy.] PRACUJĘ Z BANDĄ KOMPLETNYCH KRETYNÓW!}{}{}{}{ }
+{46}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 1}{55}{ }
+{47}{Ja nie żartuję.  Zabiję cię tak, aby wywołać jak największy ból.}{}{5}{}{0}{fl 252 ,co}
+{48}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 0, gf2252 1}{55}{ }
+{49}{Czy mogę pomóc w jakimś śledztwie?}{}{5}{gf2210 0, gf2252 0}{430}{ }
+{55}{Żaden z imbecyli pracujących dla mnie nie wniósł niczego nowego do śledztwa.  Oto lista miejsc morderstw. Powiadomię strażników, żeby cię wpuścili. Idź i sprawdź te miejsca, może tobie uda się coś znaleźć.}{Żaden z imbecyli pracujących dla mnie nie wniósł niczego nowego do śledztwa.  Oto lista miejsc morderstw. Powiadomię strażników, żeby cię wpuścili. Idź i sprawdź te miejsca, może tobie uda się coś znaleźć.}{}{}{}{ }
+{56}{Czy ma pan może jakieś wskazówki, które byłyby w stanie mi pomóc? }{}{5}{}{35}{ }
+{57}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
+{63}{Dziękuję. Do widzenia.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{64}{Po przemyśleniu całej sprawy, zmieniam zdanie. Nie chcę się angażować.}{}{5}{}{0}{ }
+{65}{Wynoś się gdzie indziej ze swoją głupotą, imbecylu.}{Wynoś się gdzie indziej ze swoją głupotą, imbecylko.}{}{}{}{ }
+{66}{Proszę, to nie miała być obraza. Błagam o wybaczenie.}{}{5}{}{75}{re+5 }
+{67}{A więc nadszedł czas na twoją śmierć.}{}{5}{}{0}{fl 252 ,co}
+{75}{Najpierw mnie obrażasz, a potem błagasz o wybaczenie? Jesteś nie tylko idiotą, ale i skończonym tchórzem.}{Najpierw mnie obrażasz, a potem błagasz o wybaczenie? Jesteś nie tylko idiotką, ale i skończonym tchórzem.}{}{}{}{ }
+{76}{Nie takim znowu skończonym tchórzem.}{}{10}{ch10, re-41}{85}{re41 }
+{77}{A ty jesteś już całkowicie martwy.}{}{5}{}{0}{fl 252 ,co}
+{78}{Ma pan zupełną rację. Jestem tchórzem.}{}{5}{ch-9}{0}{re-10, fl 280}
+{79}{Nie takim znowu skończonym tchórzem.}{}{10}{ch10, re40}{85}{re+10 }
+{85}{Widzę, że przynajmniej masz poczucie humoru. Po co tu przychodzisz? }{Widzę, że przynajmniej masz poczucie humoru. Po co tu przychodzisz? }{}{}{}{ }
+{86}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 1}{25}{ }
+{87}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 0, gf2252 1}{25}{ }
+{88}{Czy jest jakieś śledztwo, w którym mogę pomóc?}{}{5}{gf2210 0, gf2252 0}{420}{ }
+{89}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
+{94}{E:}{}{5}{}{0}{lf1 0 }
+{95}{Poczekaj, zawiadomię dziennikarzy prasowych. Jestem szczęśliwy jak małolata z pierwszej klasy, że ktoś taki, jak ty oferuje swoją pomoc takim mieszczuchom, jak my. }{Poczekaj, zawiadomię dziennikarzy prasowych. Jestem szczęśliwy jak małolata z pierwszej klasy, że ktoś taki, jak ty oferuje swoją pomoc takim mieszczuchom, jak my. }{}{}{}{ }
+{96}{[Sarkastycznie] Cieszy mnie, że udało mi się wnieść odrobinę radości do twojego życia.}{}{5}{}{0}{qu1100 2, gf2211 1, fl 290}
+{97}{Czy ma pan jakieś wskazówki, które byłyby w stanie mi pomóc? }{}{5}{}{35}{qu1100 2, gf2211 1 }
+{105}{Nie mam ani chwili do stracenia na takich jak ty.}{Nie mam ani chwili do stracenia na takich jak ty.}{}{}{}{ }
+{106}{Widzę, że nie nadaję się nawet do czyszczenia pańskich butów.}{}{5}{ch-12}{115}{re41 }
+{107}{Na szczęście ja mam chwilkę, żeby cię wykastrować.}{}{5}{}{0}{fl 252 ,co}
+{108}{Sądzę, że twój czas nie będzie stracony.}{}{5}{ch13}{115}{re41 }
+{114}{E:}{}{1}{}{0}{ }
+{115}{Twoja postawa intryguje mnie. Czego ty tak naprawdę chcesz?}{Twoja postawa intryguje mnie. Czego ty tak naprawdę chcesz?}{}{}{}{ }
+{116}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 1}{25}{ }
+{117}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 0, gf2252 1}{25}{ }
+{118}{Czy mogę pomóc w jakimś śledztwie?}{}{5}{gf2210 0, gf2252 0}{420}{ }
+{119}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
+{124}{E:}{}{5}{}{0}{ }
+{125}{Proszę mi wybaczyć zniewagę, proszę pana. Na co dzień mam do czynienia ze zwyrodnialcami i czasami się zapominam.}{Proszę mi wybaczyć zniewagę, proszę pani. Na co dzień mam do czynienia ze zwyrodnialcami i czasami się zapominam.}{}{}{}{ }
+{126}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 1}{260}{ }
+{127}{Chcę zaoferować pomoc w rozwiązaniu sprawy morderstw.}{}{5}{gf2210 0, gf2252 1}{260}{ }
+{128}{Czy mogę pomóc w jakimś śledztwie?}{}{5}{gf2210 0, gf2252 0}{430}{ }
+{129}{Mam już za sobą rozmowę z duchem jednej z ofiar morderstw.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
+{134}{E:}{}{1}{}{0}{ }
+{135}{O co chodzi?}{O co chodzi?}{}{}{}{ }
+{136}{Miałeś rację, profesor powiedział, że muszę znaleźć nóż.}{}{5}{qa1103 1, qb1103 3, pa -6617}{240}{re-5 }
+{137}{Miałeś rację. Odnalezienie Ostrza Xerxesa było dobrą zabawą. }{}{5}{qu1103 4, lf3 0, gf2722 0}{220}{gf2215 1 }
+{138}{W jednym z domów udało mi się znaleźć zapadnię, ale nie udało mi się z niej skorzystać.}{}{5}{gf2213 1, lf4 0}{145}{lf4 1 }
+{139}{Udało mi się dostrzec imię "L'anamelach", wypisane, o dziwo, zieloną krwią.}{}{5}{gf2214 1, lf5 0}{185}{lf5 1 }
+{140}{Miałeś rację, profesor powiedział, że muszę znaleźć nóż.}{}{5}{qa1103 1, qb1103 3, pa 6617}{490}{re-5 }
+{141}{Gdzie miało miejsce ostatnie morderstwo?}{}{5}{lf2 1}{165}{ }
+{142}{Miałeś rację. Odnalezienie Ostrza Xerxesa było dobrą zabawą. }{}{5}{qu1103 4, lf3 1, gf2722 0}{230}{gf2215 1 }
+{143}{Miałeś rację. Odnalezienie Ostrza Xerxesa było dobrą zabawą. }{}{5}{qu1103 4, gf2722 1}{230}{gf2215 1 }
+{144}{E:}{}{5}{}{0}{ }
+{145}{To pozostałości po starych kanałach miejskich. Żadna rozumna istota w całym Arcanum nie dałaby rady ich podnieść. Gdy pracownicy kanalizacji muszą się tam dostać, używają jakiegoś urządzenia. Poza tym mamy teraz kolejne morderstwo, którym trzeba się zająć.}{To pozostałości po starych kanałach miejskich. Żadna rozumna istota w całym Arcanum nie dałaby rady ich podnieść. Gdy pracownicy kanalizacji muszą się tam dostać, używają jakiegoś urządzenia. Poza tym mamy teraz kolejne morderstwo, którym trzeba się zająć.}{}{}{}{ }
+{146}{Jeśli wskażesz mi miejsce ostatniego morderstwa, zaraz ruszę.}{}{5}{}{165}{ }
+{147}{Czy mógł to być demon lub jakieś inne magiczne stworzenie?}{}{10}{}{175}{ }
+{148}{Ale mężczyzna, którego opisała Renee, był raczej wątłej budowy.}{}{5}{gf2219 1}{370}{ }
+{154}{Po przemyśleniu całej sprawy, zmieniam zdanie. Nie chcę się angażować.}{}{5}{}{0}{lf2 1 }
+{165}{To któryś z pokojów w karczmie "Pod Grzybkiem", na ulicy King's Way 23. }{To któryś z pokojów w karczmie "Pod Grzybkiem", na ulicy King's Way 23. }{}{}{}{gf2467 1, lf2 0 }
+{166}{Wrócę niedługo.}{}{5}{}{0}{ }
+{175}{Na bogów, mam nadzieję, że nie. Te magiczne sprawy przyprawiają mnie o ból głowy. Zaledwie 2 lata temu jeden z takich stworów szalał po mieście i musiałem szukać jakiegoś głupiego sztyletu, żeby go zabić.}{Na bogów, mam nadzieję, że nie. Te magiczne sprawy przyprawiają mnie o ból głowy. Zaledwie 2 lata temu jeden z takich stworów szalał po mieście i musiałem szukać jakiegoś głupiego sztyletu, żeby go zabić.}{}{}{}{ }
+{176}{Jeśli wskażesz mi miejsce ostatniego morderstwa, zaraz ruszę.}{}{5}{}{165}{ }
+{185}{A niech to szlag! Brzmi jak imię demona. [Łapie się za głowę.] Nienawidzę demonów. Czy mówiłem ci już o demonie Aamlechu, który tu szalał? Musiałem przedzierać się przez opuszczone przez bogów bagna, żeby znaleźć jakiś niedorzecznie wyglądający sztylet, którym mógłbym zabić tę bestię. Czemu nie można kupić porządnego sztyletu ceremonialnego w sklepie na rogu?}{A niech to szlag! Brzmi jak imię demona. [Łapie się za głowę.] Nienawidzę demonów. Czy mówiłem ci już o demonie Aamlechu, który tu szalał? Musiałem przedzierać się przez opuszczone przez bogów bagna, żeby znaleźć jakiś niedorzecznie wyglądający sztylet, którym mógłbym zabić tę bestię. Czemu nie można kupić porządnego sztyletu ceremonialnego w sklepie na rogu?}{}{}{}{ }
+{186}{Co mam zrobić?}{}{5}{}{195}{ }
+{187}{Ale prostytutka powiedziała, że był to mężczyzna o wątłej budowie, być może elf.}{}{5}{gf2219 1}{360}{ }
+{188}{Ale zielona krew? I po co miałby się podpisywać?}{}{5}{}{400}{ }
+{195}{Z takimi pytaniami idź do demonologa. Wysłałbym cię do tego samego, który mi pomógł, ale on miał, ech, raczej nieprzyjemne spotkanie z demonem, na którego polowałem.  Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{Z takimi pytaniami idź do demonologa. Wysłałbym cię do tego samego, który mi pomógł, ale on miał, ech, raczej nieprzyjemne spotkanie z demonem, na którego polowałem.  Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{}{}{}{ }
+{196}{Coś jeszcze?}{}{5}{gf2722 0}{205}{ }
+{197}{Coś jeszcze?}{}{5}{gf2722 1}{475}{ }
+{204}{}{}{}{}{}{ }
+{205}{Lepiej przygotuj się na walkę z potwornymi stworzeniami w wilgotnych lochach. Cholerne demony! Kiedy w końcu trafi mi się sprawa do rozwiązania na jakiejś przyjemnej tropikalnej wyspie? Jestem za stary na te banialuki. Pospiesz się, bo jeśli królewscy doradcy zwietrzą, że morderca jest demonem, spróbują wezwać Payne'a.}{Lepiej przygotuj się na walkę z potwornymi stworzeniami w wilgotnych lochach. Cholerne demony! Kiedy w końcu trafi mi się sprawa do rozwiązania na jakiejś przyjemnej tropikalnej wyspie? Jestem za stary na te banialuki. Pospiesz się, bo jeśli królewscy doradcy zwietrzą, że morderca jest demonem, spróbują wezwać Payne'a.}{}{}{}{ }
+{206}{Przedstawiasz to wszystko w niezwykle atrakcyjnym świetle.}{}{5}{}{300}{ }
+{207}{Kim jest Payne?}{}{5}{}{215}{lf3 1 }
+{214}{Jeszcze wrócę, proszę pana.}{}{5}{}{0}{ }
+{215}{To przeceniany, nadęty, zarozumiały łowca grubej zwierzyny. Facet wytropił i zabił niemal wszystko, co możesz sobie wyobrazić, i wszyscy biegną do niego przy najmniejszej oznace kłopotów. Nie potrzebuję jego aroganckiego wtrącania się do mojego śledztwa. Sam umiem sobie z tym poradzić, dziękuję bardzo.}{To przeceniany, nadęty, zarozumiały łowca grubej zwierzyny. Facet wytropił i zabił niemal wszystko, co możesz sobie wyobrazić, i wszyscy biegną do niego przy najmniejszej oznace kłopotów. Nie potrzebuję jego aroganckiego wtrącania się do mojego śledztwa. Sam umiem sobie z tym poradzić, dziękuję bardzo.}{}{}{}{ru2141 }
+{216}{Sam sobie poradzisz? Masz chyba na myśli, że ja sobie poradzę?}{}{5}{}{300}{re-5 }
+{219}{Rozumiem. Więc lepiej już sobie pójdę.}{}{5}{}{0}{ }
+{220}{Mogę tylko powiedzieć, że cieszę się, iż padło na ciebie, a nie na mnie. Po przejrzeniu wszystkich dowodów wydaje mi się jasne, że stwór ukrywa się w starych kanałach. Idź do wejścia do kanałów na końcu tej ulicy, strażnik cię wpuści. Uwiń się szybko, zanim wezwą Payne'a. Nie potrzebuję tu tego typa.}{Mogę tylko powiedzieć, że cieszę się, iż padło na ciebie, a nie na mnie. Po przejrzeniu wszystkich dowodów wydaje mi się jasne, że stwór ukrywa się w starych kanałach. Idź do wejścia do kanałów na końcu tej ulicy, strażnik cię wpuści. Uwiń się szybko, zanim wezwą Payne'a. Nie potrzebuję tu tego typa.}{}{}{}{ }
+{221}{W porządku.}{}{5}{}{0}{ }
+{222}{Kim jest ten cały Payne?}{}{5}{}{215}{ }
+{223}{Jakiej zapłaty mogę się spodziewać?}{}{5}{lf6 0}{310}{lf6 1 }
+{230}{Mogę tylko powiedzieć, że cieszę się, iż padło na ciebie, a nie na mnie. Po przejrzeniu wszystkich dowodów wydaje mi się jasne, że stwór ukrywa się w starych kanałach. Idź do wejścia do kanałów na końcu tej ulicy, strażnicy cię wpuszczą.}{Mogę tylko powiedzieć, że cieszę się, iż padło na ciebie, a nie na mnie. Po przejrzeniu wszystkich dowodów wydaje mi się jasne, że stwór ukrywa się w starych kanałach. Idź do wejścia do kanałów na końcu tej ulicy, strażnicy cię wpuszczą.}{}{}{}{ }
+{231}{W porządku.}{}{5}{}{0}{ }
+{232}{Jakiej zapłaty mogę się spodziewać?}{}{5}{lf6 0}{310}{lf6 1 }
+{240}{W takim razie po co tu jesteś? Mówiłem ci, żebyś się pospieszył. Payne już przyjechał. Przez ciebie wyjdę na idiotę.}{W takim razie po co tu jesteś? Mówiłem ci, żebyś się pospieszyła. Payne już przyjechał. Przez ciebie wyjdę na idiotę.}{}{}{}{ }
+{241}{A więc już sobie pójdę.}{}{5}{}{0}{ }
+{242}{Kim jest ten Payne?}{}{5}{lf3 0}{215}{ }
+{243}{To niezbyt trudne zadanie.}{}{5}{}{300}{re-10 }
+{250}{}{}{}{}{}{ }
+{252}{Podpisałeś swój własny akt zgonu, głupcze!}{Podpisałaś swój własny akt zgonu, głupia!}{}{}{}{ }
+{260}{Cieszę się, że w końcu ktoś z choć śladową inteligencją zainteresował się sprawą.  [Odwraca się i krzyczy.] WSZYSCY MOI PRACOWNICY TO TĘPE MAŁPY!}{Cieszę się, że w końcu ktoś z choć śladową inteligencją zainteresował się sprawą.  [Odwraca się i krzyczy.] WSZYSCY MOI PRACOWNICY TO TĘPE MAŁPY!}{}{}{}{ }
+{261}{Dziękuję. Chyba. Co możesz mi powiedzieć o tych morderstwach?}{}{5}{}{270}{ }
+{262}{Chyba nie powinieneś krzyczeć na swoich pomocników. }{}{5}{}{340}{re-5 }
+{263}{E:}{}{5}{}{0}{lf1 0 }
+{270}{Dziennikarze nazywają tego maniaka Mordercą z Whytechurch, od jego ulubionej dzielnicy miasta. Oto lista miejsc morderstw. Jeśli chcesz pomóc, możesz je sprawdzić.}{Dziennikarze nazywają tego maniaka Mordercą z Whytechurch, od jego ulubionej dzielnicy miasta. Oto lista miejsc morderstw. Jeśli chcesz pomóc, możesz je sprawdzić.}{}{}{}{ }
+{271}{Czy ma pan może jakieś wskazówki, które byłyby w stanie mi pomóc? }{}{5}{}{330}{ }
+{272}{Dziękuję. Do widzenia.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{279}{Po przemyśleniu całej sprawy, zmieniam zdanie. Nie chcę się angażować.}{}{5}{}{0}{ }
+{280}{Twój widok mnie zniesmacza. Nie mam czasu na osoby twojego pokroju. }{Twój widok mnie zniesmacza. Nie mam czasu na osoby twojego pokroju. }{}{}{}{ }
+{290}{Zatem, panie Holmesie, poinformuję straż, że przyjdzie pan obejrzeć te domy.}{Zatem, pani Holmes, poinformuję straż, że przyjdzie pani obejrzeć te domy.}{}{}{}{ }
+{300}{[Unosi ręce z niesmakiem.] Czy teraz mam jeszcze znosić tę twoją niedorzeczną arogancję? Jeśli chcesz podjąć się tej roboty, świetnie, jeśli nie, zostaw mnie w spokoju.}{[Unosi ręce z niesmakiem.] Czy teraz mam jeszcze znosić tę twoją niedorzeczną arogancję? Jeśli chcesz podjąć się tej roboty, świetnie, jeśli nie, zostaw mnie w spokoju.}{}{}{}{ }
+{301}{Spokojnie, zajmę się tą robotą.}{}{5}{}{0}{ }
+{306}{A tak przy okazji, nie mówiłeś jeszcze, jak wyglądać będzie moje wynagrodzenie.}{}{5}{lf6 0}{310}{lf6 1 }
+{310}{Cholerna chciwość...! Na szczęście nie muszę płacić ci za tę robotę. Rodzice jednej z ofiar to bardzo zamożna para z wyższych sfer. Oferują nagrodę w wysokości 2000 sztuk złota za postawienie mordercy przed wymiarem sprawiedliwości. A teraz ruszaj i zajmij się tym przeklętym stworem!}{Cholerna chciwość...! Na szczęście nie muszę płacić ci za tę robotę. Rodzice jednej z ofiar to bardzo zamożna para z wyższych sfer. Oferują nagrodę w wysokości 2000 sztuk złota za postawienie mordercy przed wymiarem sprawiedliwości. A teraz ruszaj i zajmij się tym przeklętym stworem!}{}{}{}{ }
+{311}{Brzmi dobrze. Do widzenia.}{}{5}{}{0}{ }
+{319}{Nie chcę ryzykować życia dla tak marnej zapłaty.}{}{5}{}{0}{fl 350}
+{320}{Pozbyłeś się tego demona! Dobra robota. Dziękuję bogom, że tym razem nie ja musiałem to robić. Oto zapłata za zabicie przeklętego stwora.}{Pozbyłaś się tego demona! Dobra robota. Dziękuję bogom, że tym razem nie ja musiałem to robić. Oto zapłata za zabicie przeklętego stwora.}{}{}{}{$$2000 }
+{321}{Cała przyjemność po mojej stronie.}{}{5}{}{0}{lf7 1 }
+{330}{Ten cholernik lubi prostytutki. Mamy jedną taką w celi z tyłu. Zdążyła spojrzeć na tego degenerata, gdy kroił jej przyjaciółkę. Tak się przeraziła, że zażądała, byśmy ją zamknęli, dla jej własnego bezpieczeństwa. Jeśli chcesz, możesz iść z nią porozmawiać.}{Ten cholernik lubi prostytutki. Mamy jedną taką w celi z tyłu. Zdążyła spojrzeć na tego degenerata, gdy kroił jej przyjaciółkę. Tak się przeraziła, że zażądała, byśmy ją zamknęli, dla jej własnego bezpieczeństwa. Jeśli chcesz, możesz iść z nią porozmawiać.}{}{}{}{gf2212 1 }
+{331}{Rozumiem. To świetny pomysł. Do widzenia.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{339}{"Kroił ją"? Oj, nie podoba mi się to. Do widzenia.}{}{5}{}{0}{ }
+{340}{Ach, nie podoba się panu, prawda? Nie obchodzi mnie, co pan myśli. Przyszedł pan pomóc, czy nie?}{Ach, nie podoba się pani, prawda? Nie obchodzi mnie, co pani myśli. Przyszła pani pomóc, czy nie?}{}{}{}{ }
+{341}{Jestem tu, żeby pomóc. Co możesz mi powiedzieć o tych morderstwach?}{}{5}{}{270}{ }
+{349}{Jednak nie chcę z tobą współpracować. Do widzenia.}{}{5}{}{0}{lf1 0 }
+{350}{Wspaniale. Wynoś się stąd i zostaw mnie w spokoju!}{Wspaniale. Wynoś się stąd i zostaw mnie w spokoju!}{}{}{}{ }
+{360}{To naprawdę dziwne. Nie wiem zbyt wiele na temat demonów. Wiem tylko, że ich wszystkich nienawidzę.}{To naprawdę dziwne. Nie wiem zbyt wiele na temat demonów. Wiem tylko, że ich wszystkich nienawidzę.}{}{}{}{ }
+{361}{Co mam teraz robić?}{}{5}{}{195}{ }
+{370}{O co ci chodzi? To nie miałoby znaczenia, nawet gdyby był najsilniejszym ogrem w Arcanum. Potrzebnych byłoby co najmniej kilku takich, żeby podnieść te stare pokrywy bez specjalnych urządzeń.}{O co ci chodzi? To nie miałoby znaczenia, nawet gdyby był najsilniejszym ogrem w Arcanum. Potrzebnych byłoby co najmniej kilku takich, żeby podnieść te stare pokrywy bez specjalnych urządzeń.}{}{}{}{ }
+{371}{To dziwne. Gdzie miało miejsce najnowsze morderstwo?}{}{5}{}{165}{ }
+{372}{Ale Renee nie widziała nikogo wchodzącego lub wychodzącego z domu. }{}{5}{}{380}{ }
+{380}{Nie widziała, jak wychodził, bo właśnie uciekała z domu, krzycząc histerycznie. Maniak prawdopodobnie włamał się tam, zanim Emily weszła do środka. Wiem tylko, że tych pokryw nie da się podnieść.}{Nie widziała, jak wychodził, bo właśnie uciekała z domu, krzycząc histerycznie. Maniak prawdopodobnie włamał się tam, zanim Emily weszła do środka. Wiem tylko, że tych pokryw nie da się podnieść.}{}{}{}{ }
+{381}{Gdzie miało miejsce ostatnie morderstwo?}{}{5}{}{165}{ }
+{382}{Czy mógł to być demon lub jakieś inne magiczne stworzenie?}{}{10}{}{175}{ }
+{390}{Lubi wycinać swoim ofiarom serca, dodam, z chirurgiczną precyzją. Wygląda na to, że atakuje wyłącznie prostytutki. Według najlepszego rysopisu, jaki mamy, to wątła postać, być może elf.}{Lubi wycinać swoim ofiarom serca, dodam, z chirurgiczną precyzją. Wygląda na to, że atakuje wyłącznie prostytutki. Według najlepszego rysopisu, jaki mamy, to wątła postać, być może elf.}{}{}{}{ }
+{391}{Rozumiem. Porozmawiam teraz z tą prostytutką.}{}{5}{}{0}{qu1100 2, gf2211 1 }
+{399}{Ta rozmowa źle wpływa na mój żołądek. Muszę już iść.}{}{5}{}{0}{ }
+{400}{Kto może wiedzieć, dlaczego demon robi to, co robi... oprócz demonologa, oczywiście. Musisz znaleźć jakiegoś, z którym można pogadać. Wysłałbym cię do tego, który mi pomógł, ale miał on, ech, raczej niefortunne spotkanie z demonem, na którego polowałem. Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{Kto może wiedzieć, dlaczego demon robi to, co robi... oprócz demonologa, oczywiście. Musisz znaleźć jakiegoś, z którym można pogadać. Wysłałbym cię do tego, który mi pomógł, ale miał on, ech, raczej niefortunne spotkanie z demonem, na którego polowałem. Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{}{}{}{ }
+{401}{Coś jeszcze?}{}{5}{}{205}{ }
+{410}{Dzięki jeszcze raz za pozbycie się demona. Dzięki tobie dobrze tu wypadam.}{Dzięki jeszcze raz za pozbycie się demona. Dzięki tobie dobrze tu wypadam.}{}{}{}{ }
+{420}{Czy jesteś stróżem prawa?}{Czy jesteś stróżem prawa?}{}{}{}{ }
+{421}{Nie, po prostu przyszło mi do głowy, że mogę pomóc.}{}{5}{}{25}{ }
+{430}{[Szeroko się do ciebie uśmiecha.] Jesteś tu nowy, prawda? Nie słyszałeś o morderstwach z Whytechurch?}{[Szeroko się do ciebie uśmiecha.] Jesteś tu nowa, prawda? Nie słyszałaś o morderstwach z Whytechurch?}{}{}{}{ }
+{431}{Nie, ale oferuję moją pomoc, jeżeli jej potrzebujecie.}{}{5}{}{260}{ }
+{440}{Jedna z tych, co? No, wykrztuś to. Co powiedziała?}{Jedna z tych, co? No, wykrztuś to. Co powiedziała?}{}{}{}{ }
+{441}{Powiedziała, że zabił ją demon o imieniu L'anamelach.}{}{5}{}{450}{ }
+{450}{A niech to szlag! Demony! [Łapie się za głowę.] Nienawidzę demonów. Czy mówiłem ci już o demonie Aamlechu, który tu szalał? Musiałem przedzierać się przez opuszczone przez bogów bagna, żeby znaleźć jakiś niedorzecznie wyglądający sztylet i móc zabić tę bestię. Czemu nie można kupić porządnego sztyletu ceremonialnego w sklepie na rogu?}{A niech to szlag! Demony! [Łapie się za głowę.] Nienawidzę demonów. Czy mówiłem ci już o demonie Aamlechu, który tu szalał? Musiałem przedzierać się przez opuszczone przez bogów bagna, żeby znaleźć jakiś niedorzecznie wyglądający sztylet i móc zabić tę bestię. Czemu nie można kupić porządnego sztyletu ceremonialnego w sklepie na rogu?}{}{}{}{ }
+{451}{Absolutnie nie mam pojęcia.}{}{5}{}{460}{ }
+{460}{Cieszę się, że dobrowolnie zgłaszasz się do pomocy. Teraz musisz sobie znaleźć dobrego demonologa. Wysłałbym cię do tego, który mi pomógł, ale miał on, ech, raczej niefortunne spotkanie z demonem, na którego polowałem. Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{Cieszę się, że dobrowolnie zgłaszasz się do pomocy. Teraz musisz sobie znaleźć dobrego demonologa. Wysłałbym cię do tego, który mi pomógł, ale miał on, ech, raczej niefortunne spotkanie z demonem, na którego polowałem. Demony nie lubią, gdy demonolodzy zdradzają ich tajemnice, co?}{}{}{}{ }
+{461}{Coś jeszcze?}{}{5}{}{205}{qu1100 2 }
+{462}{Nie zamierzam się w to wplątywać, po prostu przynoszę informację. Do widzenia.}{}{5}{}{0}{qu1100 1, lf10 1 }
+{470}{Tak, jak ci mówiłem, musisz znaleźć demonologa, który ci pomoże.}{Tak jak ci mówiłem, musisz znaleźć demonologa, który ci pomoże.}{}{}{}{ }
+{471}{Coś jeszcze?}{}{5}{}{205}{ }
+{475}{Lepiej przygotuj się na walkę z potwornymi stworzeniami w wilgotnych lochach. Cholerne demony! Kiedy w końcu trafi mi się sprawa do rozwiązania na jakiejś przyjemnej tropikalnej wyspie? Jestem za stary na te banialuki. Pospiesz się, bo jeśli królewscy doradcy zwietrzą, że morderca jest demonem, spróbują wezwać łowcę nagród.}{Lepiej przygotuj się na walkę z potwornymi stworzeniami w wilgotnych lochach. Cholerne demony! Kiedy w końcu trafi mi się sprawa do rozwiązania na jakiejś przyjemnej tropikalnej wyspie? Jestem za stary na te banialuki. Pospiesz się, bo jeśli królewscy doradcy zwietrzą, że morderca jest demonem, spróbują wezwać łowcę nagród.}{}{}{}{ }
+{476}{Przedstawiasz to wszystko w niezwykle atrakcyjnym świetle.}{}{5}{}{300}{ }
+{489}{Jeszcze wrócę, proszę pana.}{}{5}{}{0}{ }
+{490}{W takim razie po co tu jesteś? Mówiłem ci, żebyś się pospieszył. Łowca nagród już przyjechał. Przez ciebie wyjdę na idiotę.}{W takim razie po co tu jesteś? Mówiłem ci, żebyś się pospieszyła. Łowca nagród już przyjechał. Przez ciebie wyjdę na idiotę.}{}{}{}{ }
+{491}{W takim razie już ruszam.}{}{5}{}{0}{ }
+{492}{To niezbyt trudne zadanie.}{}{5}{}{300}{re-10 }
+{500}{Masz talent do kompletnego partolenia roboty, prawda? Ponieważ trzeba było wzywać pomoc z zewnątrz, by zabić mordercę, moja posada wisi na włosku! Dzięki za nic, głupcze!}{Masz talent do kompletnego partolenia roboty, prawda? Ponieważ trzeba było wzywać pomoc z zewnątrz, by zabić mordercę, moja posada wisi na włosku! Dzięki za nic, głupia!}{}{}{}{ }
+{501}{Nikt nie będzie mnie obrażał bezkarnie, psie!  [Spoliczkuj go.]}{}{5}{}{0}{co, fl 252}
+{509}{E:}{}{1}{}{0}{ }
+

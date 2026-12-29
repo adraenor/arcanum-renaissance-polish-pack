@@ -1,0 +1,76 @@
+{1}{[Kobieta naprzeciw ciebie jest wysoka, dobrze zbudowana i ma dwie blizny biegnące od kącików oczu aż po szczękę. Sprawia to wrażenie, jak gdyby płakała.] Czego chcesz? Masz jakiś powód, żeby zawracać mi głowę, czy tylko lubisz igrać z diabłem?}{Czego chcesz? Masz jakiś powód, żeby zawracać mi głowę, czy tylko lubisz igrać z diabłem?}{}{}{}{}
+{2}{Jeżeli sugerujesz, że moje życie jest w niebezpieczeństwie, to poważnie się mylisz.}{}{5}{}{9}{re -10}
+{3}{Jeden z twoich ludzi powiedział mi, że mogę z tobą porozmawiać o pracy...}{}{5}{gf2172 1}{19}{}
+{4}{Ja myśleć, że ty głupio gadać, babo...}{}{-4}{}{9}{}
+{5}{Gość powiedzieć, żeby ja cie zapytać o robota...}{}{-4}{gf2172 1}{19}{}
+{6}{E:}{}{1}{}{}{lf1 1, fl 17}
+{9}{Naprawdę? [Gwałtownie się ku tobie odwraca, a w jej dłoniach pojawia się para ostrzy.] Chcesz sprawdzić tę teorię, nieznajomy? Wypruję z ciebie flaki szybciej niż z morbihańskiego kolenia...}{Naprawdę? [Gwałtownie się ku tobie odwraca, a w jej dłoniach pojawia się para ostrzy.] Chcesz sprawdzić tę teorię, zdziro? Wypruję z ciebie flaki szybciej niż z morbihańskiego kolenia...}{}{}{}{}
+{10}{Będzie to dla mnie przyjemność, droga pani...}{}{5}{}{}{co, fl 15}
+{11}{Nie, dziękuję, chyba już sobie pójdę...}{}{5}{}{}{lf1 1, fl 17}
+{12}{No! My się bić!}{}{-4}{}{}{co, fl 15}
+{13}{E:}{}{-4}{}{}{lf1 1, fl 17}
+{15}{Śmiałe słowa jak na nieboszczyka...}{Śmiałe słowa jak na nieboszczkę...}{}{}{}{}
+{17}{Tak... zmykaj, psie. Jeżeli jeszcze raz tu przyjdziesz bez powodu, to pożałujesz...}{Tak... zmykaj, zdziro. Jeżeli jeszcze raz tu przyjdziesz bez powodu, to pożałujesz...}{}{}{}{}
+{19}{Ach tak? [Omiata cię wzrokiem.] Hmm. Może będziemy mieć dla ciebie zlecenie albo dwa. Wiesz, dla kogo będziesz pracować...?}{Ach tak? [Omiata cię wzrokiem.] Hmm. Może będziemy mieć dla ciebie zlecenie albo dwa. Wiesz, dla kogo będziesz pracować...?}{}{}{}{}
+{20}{Tak... wspomniano mi o półogrze imieniem Pollock...}{}{5}{}{23}{}
+{21}{Uch... Po-l-l-ak-k?}{}{-4}{}{23}{}
+{23}{Tak, nazywa się Pollock i nie jest zbyt wyrozumiałym ogrem, jeśli wiesz o co mi chodzi. [Para ostrzy błyska spod jej zbroi.] Jeżeli zadając się z Pollockiem zrobisz jeden błąd, to już nigdy więcej nie popełnisz żadnego błędu. Mówimy tym samym językiem, kolego?}{Tak, nazywa się Pollock i nie jest zbyt wyrozumiałym ogrem, jeśli wiesz o co mi chodzi. [Para ostrzy błyska spod jej zbroi.] Jeżeli zadając się z Pollockiem zrobisz jeden błąd, to już nigdy więcej nie popełnisz żadnego błędu. Mówimy tym samym językiem, panienko?}{}{}{}{}
+{24}{Oczywiście...}{}{5}{}{29}{}
+{25}{Chyba nie chcę się mieszać w takie sprawy...}{}{5}{}{0}{lf1 1, fl 17}
+{26}{No!}{}{-4}{}{29}{}
+{27}{Uch... Mnie się to nie podobać... Ja chyba już pójść...}{}{-4}{}{0}{lf1 1, fl 17}
+{29}{Dobrze. Próbuję ci powiedzieć, że z takim człowiekiem jak Pollock nie wchodzi się w interesy, chyba że jest się gotowym wejść w nie na całego. Wielu typków myślało, że chce należeć do jego gangu, ale potem zobaczyli zbyt wiele, przestraszyli się i próbowali uciec. [Uśmiecha się złowieszczo.] A wtedy do akcji wkraczam ja...}{Dobrze. Próbuję ci powiedzieć, że z takim człowiekiem jak Pollock nie wchodzi się w interesy, chyba że jest się gotowym wejść w nie na całego. Wielu typków myślało, że chce należeć do jego gangu, ale potem zobaczyli zbyt wiele, przestraszyli się i próbowali uciec. [Uśmiecha się złowieszczo.] A wtedy do akcji wkraczam ja...}{}{}{}{}
+{30}{A kim ty jesteś, jeżeli wolno zapytać?}{}{5}{}{35}{}
+{31}{Chyba nie chcę się mieszać w takie sprawy...}{}{5}{}{0}{lf1 1, fl 17}
+{32}{Kto ty, pani?}{}{-4}{}{35}{}
+{33}{Uch... Mnie się to nie podobać... Ja chyba już pójść...}{}{-4}{}{0}{lf1 1, fl 17}
+{35}{Nazywam się Tears... Miranda Tears. Zajmuję się sprawami Pollocka, rozmaitymi sprawami. Na przykład pilnuję, żeby nie pracował dla niego żaden mięczak. Jeżeli Pollockowi coś lub ktoś [rzuca ci wymowne spojrzenie] się nie podoba, to wtedy Miranda się tym zajmuje.}{Nazywam się Tears... Miranda Tears. Zajmuję się sprawami Pollocka, rozmaitymi sprawami. Na przykład pilnuję, żeby nie pracował dla niego żaden mięczak. Jeżeli Pollockowi coś lub ktoś [rzuca ci wymowne spojrzenie] się nie podoba, to wtedy Miranda się tym zajmuje.}{}{}{}{}
+{36}{No i co? Kiedy skończysz gadać i dasz mi jakąś robotę?}{}{5}{ch 15}{43}{re +5}
+{37}{No i co? Kiedy skończysz gadać i dasz mi jakąś robotę?}{}{5}{ch -14}{46}{re -10}
+{38}{Oczywiście, Mirando. Czy możemy porozmawiać o moim zatrudnieniu?}{}{5}{}{50}{}
+{39}{Chyba nie chcę się mieszać w takie sprawy...}{}{5}{}{}{lf1 1, fl 17}
+{40}{Dobra! Ja chcieć robota!}{}{-4}{}{50}{}
+{41}{Uch... Mnie się to nie podobać... Ja chyba już pójść...}{}{-4}{}{}{lf1 1, fl 17}
+{43}{[Przygląda ci się uważnie, po czym wybucha śmiechem.] Chyba dasz sobie radę w Gangu Pollocka, koleżko. Może jesteś jeszcze trochę zielony, ale chyba umiesz się zachować. Myślę, że możemy zrobić jakiś interes...}{[Przygląda ci się uważnie, po czym wybucha śmiechem.] Chyba dasz sobie radę w Gangu Pollocka. Może jesteś jeszcze trochę zielona, ale chyba umiesz się zachować. Myślę, że możemy zrobić jakiś interes...}{}{}{}{}
+{44}{A więc bierzmy się do rzeczy...}{}{5}{}{50}{}
+{46}{[Chwyta cię za poły, ostrze błyska koło twojego gardła.] Możesz myśleć, koleżko, że wiesz, jak rozmawia się tu, w Kotle, ale lepiej nie zadzieraj z Mirandą Tears. Zwracając się do mnie, masz mi okazywać szacunek, zrozumiano?}{[Chwyta cię za poły, ostrze błyska koło twojego gardła.] Możesz myśleć, siostro, że wiesz, jak rozmawia się tu, w Kotle, ale lepiej nie zadzieraj z Mirandą Tears. Zwracając się do mnie, masz mi okazywać szacunek, zrozumiano?}{}{}{}{}
+{47}{Oczywiście, Mirando. Wybacz mi tę odzywkę. Wróćmy do tej pracy...}{}{5}{}{50}{re +5}
+{48}{Okazuję szacunek tylko tym, którzy na niego zasługują, zdziro.}{}{5}{}{}{co, fl 15}
+{50}{Tak... robota... Cóż, nie jest zbyt trudna, szczególnie dla kogoś, kto ma trochę oleju w głowie. W okolicy ostatnio zaczyna nam brakować piwa, a Pollock nie lubi, gdy mu brakuje piwa...}{Tak... robota... Cóż, nie jest zbyt trudna, szczególnie dla kogoś, kto ma trochę oleju w głowie. W okolicy ostatnio zaczyna nam brakować piwa, a Pollock nie lubi, gdy mu brakuje piwa...}{}{}{}{}
+{51}{Rozumiem. Co mam zrobić?}{}{5}{}{54}{}
+{52}{Och... dobra. Skond piwo?}{}{-4}{}{54}{}
+{54}{Jest w Kotle taki niewielki magazyn, tylko parę przecznic na północ stąd. Należy do Klanu Mauga i jest pełen piwa. Zwykle przed wejściem stoi jeden strażnik, a drugi patroluje teren wokoło. Przynieś skrzynkę piwa, a porozmawiamy o dalszych możliwościach zatrudnienia...}{Jest w Kotle taki niewielki magazyn, tylko parę przecznic na północ stąd. Należy do Klanu Mauga i jest pełen piwa. Zwykle przed wejściem stoi jeden strażnik, a drugi patroluje teren wokoło. Przynieś skrzynkę piwa, a porozmawiamy o dalszych możliwościach zatrudnienia...}{}{}{}{qu1085 1}
+{55}{Zrobię to.}{}{5}{}{66}{qu1085 2, rp 1003}
+{56}{Nie ma mowy. Nie będę chłopcem na posyłki ani dla ciebie, ani dla Pollocka.}{}{5}{}{60}{}
+{57}{Dobra! Ja pójść po piwo...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{58}{Uch... Nie ma mowy. Ja nie chcieć robić twoja gupia robota...}{}{-4}{}{60}{}
+{60}{Co? [Przysuwa się do ciebie z groźbą w oczach.] Radzę, koleżko, żebyś zmienił zdanie. Jest już trochę za późno, żeby się wykręcić. Więc jak będzie?}{Co? [Przysuwa się do ciebie z groźbą w oczach.] Radzę, panienko, żebyś zmieniła zdanie. Jest już trochę za późno, żeby się wykręcić. Więc jak będzie?}{}{}{}{}
+{61}{Nie będę się powtarzać. NIE biorę tego zlecenia...}{}{5}{}{}{co, fl 15}
+{62}{Dobrze. Zrobię to...}{}{5}{}{66}{qu1085 2, rp 1003}
+{63}{Uch... ty mnie męczyć, baba. Ja rozwalić ci głowa...}{}{-4}{}{}{co, fl 15}
+{64}{Dobra, Manda, ja brać robota...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{66}{Dobrze. Wróć tu, gdy będziesz mieć to piwo. Rozegraj sprawę jak należy, a może już wkrótce poznasz Pollocka osobiście...}{Dobrze. Wróć tu, gdy będziesz mieć to piwo. Rozegraj sprawę jak należy, a może już wkrótce poznasz Pollocka osobiście...}{}{}{}{}
+{67}{Będę na to czekać. Do widzenia...}{}{5}{}{0}{lf1 1}
+{68}{E:}{}{-4}{}{0}{lf1 1}
+{70}{A CIEBIE co tak szybko sprowadza z powrotem?}{A CIEBIE co tak szybko sprowadza z powrotem?}{}{}{}{}
+{71}{Nic konkretnego...}{}{5}{}{}{co, fl 84}
+{72}{Jeden z twoich ludzi powiedział mi, że mogę z tobą porozmawiać o pracy...}{}{5}{gf 2172 1, qu1085 0}{19}{}
+{73}{Nadal pracuję nad tą twoją sprawą z piwem...}{}{5}{ni 5646, qu1085 2, lf2 0}{86}{}
+{74}{Nadal pracuję nad tą twoją sprawą z piwem...}{}{5}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{75}{Mam skrzynkę piwa... oto ona...}{}{5}{in 5646, qu1085 2}{90}{in 5646}
+{76}{Uch... nie wiem...}{}{-4}{}{}{co, fl 84}
+{77}{Uch... gość powiedzieć, żeby ja cie zapytać o robota...}{}{-4}{gf 2172 1, qu1085 0}{19}{}
+{78}{Ciongle jeszcze szukać piwo...}{}{-4}{ni 5646, qu1085 2, lf2 0}{86}{}
+{79}{Ciongle jeszcze szukać piwo...}{}{-4}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{80}{Ja przynieść piwo... masz!}{}{-4}{in 5646, qu1085 2}{90}{in 5646}
+{84}{Mówiłam, żebyś nie wracał tu bez ważnego powodu. Teraz za to zapłacisz...}{Mówiłam, żebyś nie wracała tu bez ważnego powodu. Teraz za to zapłacisz...}{}{}{}{}
+{86}{No to dlaczego tu siedzisz zamiast wyjść i rozwiązać ten problem? [Odpycha cię.] Wynoś się stąd i nie wracaj tu bez ważnego powodu...}{No to dlaczego tu siedzisz zamiast wyjść i rozwiązać ten problem? [Odpycha cię.] Wynoś się stąd i nie wracaj tu bez ważnego powodu...}{}{}{}{}
+{87}{Dobrze. Wrócę, gdy już je zdobędę.}{}{5}{}{0}{lf2 1}
+{88}{E:}{}{-4}{}{0}{lf2 1}
+{90}{Tak? Dobra robota. Witaj w Gangu Pollocka. Opowiedziałam mu o tobie - chce cię widzieć jak najszybciej. Jeżeli pójdziesz w południową część Kotła, znajdziesz jego dom. Przekaż strażnikowi, że Miranda powiedziała, że możesz wejść. Tylko się pilnuj i nie rób nic głupiego. Pollock będzie na ciebie czekał...}{Tak? Dobra robota. Witaj w Gangu Pollocka. Opowiedziałam mu o tobie - chce cię widzieć jak najszybciej. Jeżeli pójdziesz w południową część Kotła, znajdziesz jego dom. Przekaż strażnikowi, że Miranda powiedziała, że możesz wejść. Tylko się pilnuj i nie rób nic głupiego. Pollock będzie na ciebie czekał...}{}{}{}{qu1085 4, gf2189 1}
+{91}{Zrobię tak, Mirando. Miłego dnia życzę...}{}{5}{}{0}{lf3 1}
+{92}{E:}{}{-4}{}{0}{lf3 1}
+{94}{Idź porozmawiać z Pollockiem... powiedz mu, że przysłała cię Miranda...}{Idź porozmawiać z Pollockiem... powiedz mu, że przysłała cię Miranda...}{}{}{}{}
+{95}{[Patrzy na ciebie z wściekłością, a przy jej nadgarstkach błyskają sztylety.] Wiem, że należysz do Klanu Mauga. Zjeżdżaj stąd, zanim stanie ci się coś złego...}{[Patrzy na ciebie z wściekłością, a przy jej nadgarstkach błyskają sztylety.] Wiem, że należysz do Klanu Mauga. Zjeżdżaj stąd, zanim stanie ci się coś złego...}{}{}{}{}
+{100}{[Kobieta patrzy na ciebie z wściekłością.] Nie słyszałeś? Szef nie żyje. Gang Pollocka jest skończony i ja także. [Odwraca się od ciebie, potrząsając głową.] Precz mi z oczu...}{[Kobieta patrzy na ciebie z wściekłością.] Nie słyszałaś? Szef nie żyje. Gang Pollocka jest skończony i ja także. [Odwraca się od ciebie, potrząsając głową.] Precz mi z oczu...}{}{}{}{}
+

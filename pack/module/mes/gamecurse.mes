@@ -1,0 +1,78 @@
+// This is the Curse Message File
+// Each Cursebl starts on a multiple of 10
+// The first line is the log entry. This line is mandatory.
+// The second line is the effect number that should be applied when the Curse activates. This line is mandatory.
+// The third line is the message that appears when the Curse activates. This line is optional.
+
+{500}{Za zabicie Madame Toussaude spada na ciebie starożytna cygańska klątwa krwi.}
+{501}{114}
+{502}{Cygańska Klątwa Krwi!}
+
+{510}{Za zabicie Molly Williamson spada na ciebie złowroga Klątwa Zarazy Żylastego Pete'a! Czujesz, jak słabnie twoje ciało, niemal jak podczas choroby.}
+{511}{176}
+{512}{Klątwa Zarazy Żylastego Pete'a!}
+
+{520}{UŻYJ TEJ KLĄTWY!}
+{521}{XXX}
+{522}{UŻYJ TEJ KLĄTWY!}
+
+{530}{UŻYJ TEJ KLĄTWY!}
+{531}{XXX}
+{532}{UŻYJ TEJ KLĄTWY!}
+
+{540}{UŻYJ TEJ KLĄTWY!}
+{541}{XXX}
+{542}{UŻYJ TEJ KLĄTWY!}
+
+{550}{Złożywszy ofiarę bogu Bolowi bez ochrony Moorindala, padasz ofiarą klątwy Ter'ela, boga mądrości.}
+{551}{203}
+{552}{Klątwa Ter'ela!}
+
+{560}{Złożywszy ofiarę bogu Torgowi bez ochrony Moorindala, padasz ofiarą klątwy Makaala, boga łowów.}
+{561}{204}
+{562}{Klątwa Makaala!}
+
+{570}{Złożywszy ofiarę bogu Shakarowi bez ochrony Moorindala, padasz ofiarą klątwy Albericha, Kamiennego Boga.}
+{571}{205}
+{572}{Klątwa Albericha!}
+
+{580}{Złożywszy ofiarę bogu Kerlinowi bez ochrony Moorindala, padasz ofiarą klątwy Geshtianny, bogini miłości.}
+{581}{206}
+{582}{Klątwa Geshtianny!}
+
+{590}{Przeklął cię Halcyon!}
+{591}{206}
+{592}{Klątwa Halcyona!}
+
+{600}{Złożywszy ofiarę bogu Makaalowi bez ochrony Halcyona, padasz ofiarą klątwy Torga, boga Ogrzego Serca.}
+{601}{207}
+{602}{Klątwa Torga!}
+
+{610}{Złożywszy ofiarę bogu Ter'elowi bez ochrony Halcyona, padasz ofiarą klątwy Bola, boga złodziei.}
+{611}{208}
+{612}{Klątwa Bola!}
+
+{620}{Złożywszy ofiarę bogini Geshtiannie bez ochrony Halcyona, padasz ofiarą klątwy Kerlina, złotego boga.}
+{621}{209}
+{622}{Klątwa Kerlina!}
+
+{630}{Złożywszy ofiarę bogu Alberichowi bez ochrony Halcyona, padasz ofiarą klątwy Shakara, boga wojny.}
+{631}{210}
+{632}{Klątwa Shakara!}
+
+{640}{Przeklął cię Moorindal!}
+{641}{210}
+{642}{Klątwa Moorindala!}
+
+{650}{Przeklęła cię Kai'tan!}
+{651}{210}
+{652}{Klątwa Kai'tan!}
+
+{660}{Przeklął cię Velorien!}
+{661}{210}
+{662}{Klątwa Veloriena!}
+
+// Messages used by the curse module
+
+{1000}{Przeklęto cię!}
+

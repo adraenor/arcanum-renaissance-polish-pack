@@ -1,0 +1,76 @@
+{1}{Ej, czego?}{Ej, czego?}{}{}{}{ }
+{2}{Czy mogę zapytać, jak się nazywasz?}{}{5}{re41, qu1039 4, lf1 0, lf2 0, lf3 0}{20}{ }
+{3}{Czy nie znasz jegomościa, który nazywa się Lukan?}{}{5}{re41, gf2121 1, qb1039 2, lf1 0, lf2 0, lf3 0}{50}{ }
+{4}{Czy mogę zapytać, jak się nazywasz?}{}{5}{re41, qu1062 4, qb1039 2, lf1 0, lf2 0, lf3 0}{120}{ }
+{5}{Czy mogę zapytać, jak się nazywasz?}{}{5}{re-40, qu1039 4, lf1 0, lf2 0, lf3 0}{20}{re+15 }
+{6}{Czy nie znasz jegomościa, który nazywa się Lukan?}{}{5}{re-40, gf2121 1, qb1039 2, lf1 0, lf2 0, lf3 0}{150}{ }
+{7}{Czy mogę zapytać, jak się nazywasz?}{}{5}{re-40, qu1062 4, qb1039 2, lf1 0, lf2 0, lf3 0}{120}{re+15 }
+{8}{Whurgle?}{}{-4}{ qu1039 4}{130}{ }
+{9}{Czy ty znać Luka?}{}{-4}{gf2121 1, qb1039 2, qb1033 2}{180}{ }
+{10}{Ughaberg?}{}{-4}{qu1062 4, qb1039 2}{140}{ }
+{11}{Jednak chcę wstąpić w szeregi złodziei.}{}{5}{lf1 1}{70}{ }
+{12}{Czy masz jakieś wieści dla kogoś po fachu?}{}{5}{lf2 1}{30}{ }
+{13}{Udało mi się ukraść dziennik Batesa. Czy masz dla mnie jakieś informacje?}{}{5}{lf3 1}{30}{ }
+{14}{To ja jestem tą osobą, która pomogła pani Pettibone. Masz jakieś informacje?}{}{5}{lf10 1}{30}{ }
+{15}{Ja pomóc złodziej Lukkan w Zagmlone Zgórza!}{}{-4}{qu1033 4}{180}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Jak się nazywam? Ale przecież to ty jesteś tutaj figurą, nieprawdaż, @pcname@? Wiem o tobie wszystko, o tak. Jesteś facetem, który zdradził Batesa! Ha! Gratulacje, stary!}{Jak się nazywam? Ale przecież to ty jesteś tutaj figurą, nieprawdaż, @pcname@? Wiem o tobie wszystko, o tak. Jesteś babką, która zdradziła Batesa! Ha! Gratulacje, droga pani!}{}{}{}{ }
+{21}{Musiałeś mnie z kimś pomylić.}{}{5}{}{110}{ }
+{22}{Widzę, że moja sława mnie wyprzedza.}{}{5}{}{30}{ }
+{29}{Muszę już iść. Do widzenia.}{}{5}{}{0}{ }
+{30}{Nie inaczej, mój panie. Mam koleżkę, z którym powinieneś się zapoznać. Nazywa się Thaddeus Mynor. Jest tutejszym łącznikiem Gildii.}{Nie inaczej, moja pani. Mam koleżkę, z którym powinnaś się zapoznać. Nazywa się Thaddeus Mynor. Jest tutejszym łącznikiem Gildii.}{}{}{}{ }
+{31}{Gildii?}{}{5}{}{40}{ }
+{32}{Gili?}{}{-4}{}{40}{ }
+{40}{To luźny związek złodziei, ot co. Pozwala nam nie wchodzić sobie nawzajem w paradę. Thaddeus zawsze wie o najlepszych robótkach. Powinieneś go odwiedzić, jego dom znajduje się na rogu Westrel South i ulicy Quilton. Przekażę mu, żeby się ciebie spodziewał.}{To luźny związek złodziei, ot co. Pozwala nam nie wchodzić sobie nawzajem w paradę. Thaddeus zawsze wie o najlepszych robótkach. Powinnaś go odwiedzić, jego dom znajduje się na rogu Westrel South i ulicy Quilton. Przekażę mu, żeby się ciebie spodziewał.}{}{}{}{ru2153 }
+{41}{Dziękuję...chyba.}{}{5}{}{0}{gf2122 1 }
+{42}{Gurgle.}{}{-4}{}{0}{gf2122 1 }
+{50}{[Wybucha niekontrolowanym śmiechem.] Ach, ten Niemądry! Prawdziwy z niego geniusz, oj tak. To twój znajomy?}{[Wybucha niekontrolowanym śmiechem.] Ach, ten Niemądry! Prawdziwy z niego geniusz, oj tak. Znacie się?}{}{}{}{ }
+{51}{Nieszczególnie. Ale to on wspomniał mi o gildii złodziei...}{}{5}{}{60}{ }
+{60}{Ach tak? Nigdy nie wiedział, kiedy trzymać ten swój głupi język za zębami. No więc co? Uważasz się za złodzieja, tak?}{Ach tak? Nigdy nie wiedział, kiedy trzymać ten swój głupi język za zębami. No więc co? Uważasz się za złodziejkę, tak?}{}{}{}{ }
+{61}{Nieszczególnie. Ale chętnie wstąpię do tego fachu.}{}{5}{}{80}{ }
+{62}{Być może, a czemu pytasz?}{}{5}{}{100}{ }
+{63}{Tak, w rzeczy samej.}{}{5}{}{70}{ }
+{64}{Hem?}{}{-4}{}{70}{ }
+{70}{W takim razie powinieneś poznać porządnego gościa imieniem Thaddeus Mynor. Jest tutejszym łącznikiem Gildii.}{W takim razie powinnaś poznać porządnego gościa imieniem Thaddeus Mynor. Jest tutejszym łącznikiem Gildii.}{}{}{}{ }
+{71}{Gildii?}{}{5}{}{40}{ }
+{72}{Gili?}{}{-4}{}{40}{ }
+{80}{Jesteś tego pewien, czy tylko podoba ci się myśl o pełnym atrakcji życiu złodzieja?}{Jesteś tego pewna, czy tylko podoba ci się myśl o pełnym atrakcji życiu złodziejki?}{}{}{}{ }
+{81}{Nie mam wątpliwości.}{}{5}{}{70}{ }
+{82}{Muszę to jeszcze przemyśleć.}{}{5}{}{90}{lf1 1 }
+{90}{He, he. Tak myślałem. Cóż, jeżeli kiedyś się zdecydujesz, powinieneś mnie odszukać, ot co.}{He, he. Tak myślałem. Cóż, jeżeli kiedyś się zdecydujesz, powinnaś mnie odszukać, ot co.}{}{}{}{ }
+{91}{Tak zrobię. Do widzenia.}{}{5}{}{0}{ }
+{100}{Hej, przecież to ty zadajesz tutaj pytania, nieprawdaż, koleżko? Jeżeli jesteś złodziejem, to może mam jakieś informacje, które mogą ci się przydać. Więc jesteś złodziejem czy nie?}{Hej, przecież to ty zadajesz tutaj pytania, nieprawdaż, laleczko? Jeżeli jesteś złodziejką, to może mam jakieś informacje, które mogą ci się przydać. Więc jesteś złodziejką czy nie?}{}{}{}{ }
+{101}{Tak, jestem.}{}{5}{}{70}{ }
+{102}{Uważam tę rozmowę za zakończoną. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{110}{To szkoda, miałem ciekawą wiadomość dla tego, kto zdradził Batesa. Jeżeli przypadkiem go spotkasz, przyślij go do mnie, dobrze?}{To szkoda, miałem ciekawą wiadomość dla tej, która zdradziła Batesa. Jeżeli przypadkiem ją spotkasz, przyślij ją do mnie, dobrze?}{}{}{}{ }
+{111}{Tak zrobię. Do widzenia.}{}{5}{}{0}{lf3 1 }
+{112}{No dobrze, to mnie udało się ukraść dziennik Batesa. Masz dla mnie jakieś informacje?}{}{5}{}{30}{ }
+{120}{Moje imię jest tu nieistotne, ale ty, ty jesteś @pcname@, facet, który pomógł pani Pettibone, co?}{Moje imię jest tu nieistotne, ale ty, ty jesteś @pcname@, babeczka, która pomogła pani Pettibone, co?}{}{}{}{ }
+{121}{Musiałeś mnie z kimś pomylić.}{}{5}{}{210}{ }
+{122}{Widzę, że moja sława mnie wyprzedza.}{}{5}{}{30}{ }
+{129}{Muszę już iść. Do widzenia.}{}{5}{}{0}{ }
+{130}{Niech mnie licho! Nie mogę uwierzyć, że to ty jesteś tym gościem, który tak załatwił starego Batesa! Przecież ty jesteś kompletnym idiotą! No, to już przechodzi wszelkie pojęcie!}{Niech mnie licho! Nie mogę uwierzyć, że to ty jesteś tą babką, która tak załatwiła starego Batesa! Przecież ty jesteś kompletną idiotką! No, to już przechodzi wszelkie pojęcie!}{}{}{}{ }
+{131}{Yyy?}{}{-4}{}{30}{ }
+{140}{Niech mnie licho! Nie mogę uwierzyć, że to ty jesteś tym gościem, który pomógł pani Pettibone! Przecież ty jesteś kompletnym idiotą! No, to już przechodzi wszelkie pojęcie!}{Niech mnie licho! Nie mogę uwierzyć, że to ty jesteś tą babką, która pomogła pani Pettibone! Przecież ty jesteś kompletną idiotką! No, to już przechodzi wszelkie pojęcie!}{}{}{}{ }
+{141}{Yyy?}{}{-4}{}{30}{ }
+{150}{Może tak, a może nie. [Mierzy cię wzrokiem.] Chyba cię nie lubię, koleś.}{Może tak, a może nie. [Mierzy cię wzrokiem.] Chyba cię nie lubię, panienko.}{}{}{}{ }
+{151}{Pokornie proszę o wybaczenie, mój panie. Potrzebuję jedynie pewnej informacji.}{}{5}{}{160}{ }
+{152}{Parę ciosów w głowę może cię trochę utemperować.}{}{5}{}{170}{ }
+{160}{Zjeżdżaj stąd, wazeliniarzu! Prosić mnie o wybaczenie. Ha!}{Zjeżdżaj stąd, zdziro! Prosić mnie o wybaczenie. Ha!}{}{}{}{ }
+{161}{Przepraszam pana. Do widzenia.}{}{5}{}{0}{lf4 1 }
+{162}{Właściwie to wolę, żebyś błagał mnie o litość, psie!}{}{5}{}{170}{ }
+{170}{Ej, uspokój się. Nie trzeba się od razu awanturować. Tylko tak sobie z tobą żartowałem. Co chcesz wiedzieć o naszym starym głupku, co?}{Ej, uspokój się. Nie trzeba się od razu awanturować. Tylko tak sobie z tobą żartowałem. Co chcesz wiedzieć o naszym starym głupku, co?}{}{}{}{ }
+{171}{Wspomniał mi o gildii złodziei...}{}{5}{}{60}{ }
+{180}{Widzę, że jesteś znajomym starego głupka, co? Chociaż jesteś od niego nieco bystrzejszy. W czym mogę ci pomóc?}{Widzę, że jesteś znajomą starego głupka, co? Chociaż jesteś od niego nieco bystrzejsza. W czym mogę ci pomóc?}{}{}{}{ }
+{182}{Ja mówić o złodzieju!!! Ty mi pomóc, dobra?}{}{-4}{}{30}{ }
+{190}{Hej, to nasz stary wazeliniarz! Zmiataj stąd tchórzu.}{Hej, to nasza stara lizuska! Zmiataj stąd, tchórzliwa babo.}{}{}{}{ }
+{191}{Przepraszam. Do widzenia.}{}{5}{}{0}{ }
+{192}{Ciężko ci będzie obrażać ludzi, kiedy nie będziesz mieć zębów.}{}{5}{}{170}{ }
+{200}{Hej, bracie, jak leci?}{Hej, siostro, jak leci?}{}{}{}{ }
+{201}{Zawsze miło spotkać kogoś z naszych, nie?}{Zawsze miło spotkać kogoś z naszych, nie?}{}{}{}{ }
+{202}{Jak się miewasz brachu?}{Jak się miewasz siostro?}{}{}{}{ }
+{203}{Trzymasz się z daleka od stróżów prawa, co?}{Trzymasz się z daleka od stróżów prawa, co?}{}{}{}{ }
+{210}{To szkoda, miałem ciekawą wiadomość dla dobrodzieja pani Pettibone. Jeżeli przypadkiem go spotkasz, przyślij go do mnie, dobrze?}{To szkoda, miałem ciekawą wiadomość dla dobrodziejki pani Pettibone. Jeżeli przypadkiem ją spotkasz, przyślij ją do mnie, dobrze?}{}{}{}{ }
+{211}{Tak zrobię. Do widzenia.}{}{5}{}{0}{lf10 1 }
+{212}{No dobrze, to ja jestem tą osobą, która pomogła pani Pettibone. Masz jakieś informacje?}{}{5}{}{30}{ }
+

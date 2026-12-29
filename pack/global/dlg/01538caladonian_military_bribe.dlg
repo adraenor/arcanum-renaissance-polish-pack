@@ -1,0 +1,21 @@
+{1}{Witam pana. [To szorstki krasnolud, poznaczony wojennymi bliznami.] Czy mógłbym zająć panu chwilę?}{Witam panią. [To szorstki krasnolud, poznaczony wojennymi bliznami.] Czy mógłbym zająć pani chwilę?}{}{}{}{}
+{2}{Oczywiście...}{}{5}{}{5}{}
+{3}{Nie. Muszę bezzwłocznie udać się do komnaty doradców...}{}{5}{}{9}{}
+{5}{[Krótko kiwa głową.] Dziękuję ci. Będę mówił krótko i do rzeczy. Nazywam się generał Veers. Reprezentuję Armię Kaladońską...}{[Krótko kiwa głową.] Dziękuję ci. Będę mówił krótko i do rzeczy. Nazywam się generał Veers. Reprezentuję Armię Kaladońską...}{}{}{}{}
+{6}{Witam, generale.  W czym mogę służyć?}{}{5}{}{-12}{}
+{9}{[Wydaje się zirytowany twoją odmową, ale się opanowuje.] Myślę, że wyszłoby ci to na dobre, gdybyś mnie jednak wysłuchał...}{[Wydaje się zirytowany twoją odmową, ale się opanowuje.] Myślę, że wyszłoby ci to na dobre, gdybyś mnie jednak wysłuchała...}{}{}{}{}
+{10}{Może masz rację, generale.  Proszę, kontynuuj...}{}{5}{}{5}{}
+{11}{Przecież mówię... Nie mam czasu na takie rzeczy...}{}{5}{}{13}{}
+{13}{Rozumiem. Cóż, będę tu, aż wejdziesz na obrady. Wróć, jeśli zechcesz porozmawiać.}{Rozumiem. Cóż, będę tu, aż wejdziesz na obrady. Wróć, jeśli zechcesz porozmawiać.}{}{}{}{}
+{16}{[Przygląda ci się uważnie przez chwilę. Wydaje się, że podejmuje co do ciebie decyzję.] Może jednak NIE mamy o czym rozmawiać. Tylko mężczyzna obeznany ze sztuką walki może zrozumieć to, co mam do powiedzenia...}{[Przygląda ci się uważnie przez chwilę. Wydaje się, że podejmuje co do ciebie decyzję.] Może jednak NIE mamy o czym rozmawiać. Tylko kobieta obeznana ze sztuką walki może zrozumieć to, co mam do powiedzenia...}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Przygląda ci się uważnie przez chwilę. Wydaje się, że podejmuje co do ciebie decyzję.] Widzę, że jesteś mężczyzną dobrze obeznanym ze sztuką wojenną. Chyba będziesz w stanie zrozumieć nasze stanowisko w negocjacjach i, być może, uda ci się nam pomóc....}{[Przygląda ci się uważnie przez chwilę. Wydaje się, że podejmuje co do ciebie decyzję.] Widzę, że jesteś kobietą dobrze obeznaną ze sztuką wojenną. Chyba będziesz w stanie zrozumieć nasze stanowisko w negocjacjach i, być może, uda ci się nam pomóc....}{}{}{}{}
+{20}{Oczywiście.  W czym mogę ci pomóc?}{}{5}{}{22}{}
+{22}{Czy wiesz, że Zjednoczone Królestwo wymaga, aby połowa oddziałów nowych członków służyła w Zjednoczonych Batalionach? Rozumiemy to stanowisko, lecz sądzimy, że Kaladon musi na stałe zachować swoją regularną armię. Jeśli się zgodzisz i dopilnujesz, by zapisano to w porozumieniu, damy ci 2000 sztuk złota. [Puszcza do ciebie oko.] Łupy wojenne...}{Czy wiesz, że Zjednoczone Królestwo wymaga, aby połowa oddziałów nowych członków służyła w Zjednoczonych Batalionach? Rozumiemy to stanowisko, lecz sądzimy, że Kaladon musi na stałe zachować swoją regularną armię. Jeśli się zgodzisz i dopilnujesz, by zapisano to w porozumieniu, damy ci 2000 sztuk złota. [Puszcza do ciebie oko.] Łupy wojenne...}{}{}{}{gf2235 1}
+{23}{Rozumiem twoje racje.  Pomyślę nad tym...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Jeśli uda ci się wygrać tę walkę, wróć tu po zakończeniu obrad.}{Jeśli uda ci się wygrać tę walkę, wróć tu po zakończeniu obrad.}{}{}{}{}
+{27}{Salutuję ci! [Tak też czyni.] W moich oczach jesteś bohaterem! [Wręcza ci ciężką sakwę ze złotem.] Obyś zawsze zwyciężał...}{Salutuję ci! [Tak też czyni.] W moich oczach jesteś bohaterką! [Wręcza ci ciężką sakwę ze złotem.] Obyś zawsze zwyciężała...}{}{}{}{$$2000}
+{28}{Dziękuję, i do widzenia...}{}{1}{}{0}{lf3 1}
+{30}{Zawsze będziesz bohaterem w oczach Armii Kaladońskiej!}{Zawsze będziesz bohaterką w oczach Armii Kaladońskiej!}{}{}{}{}
+{32}{[Generał wydaje się nie dostrzegać, że stoisz tuż przed nim.]}{[Generał wydaje się nie dostrzegać, że stoisz tuż przed nim.]}{}{}{}{}
+

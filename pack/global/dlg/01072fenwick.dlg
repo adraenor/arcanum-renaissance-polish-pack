@@ -1,0 +1,190 @@
+{1}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{}{}{}{}
+{2}{Kim jesteś?}{}{5}{gf1055 0, lf1 0, lf5 0, re41}{43}{lf1 1}
+{3}{Kim jesteś?}{}{5}{gf1055 1, lf1 0, lf5 0, re41}{51}{lf1 1}
+{4}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0, re41}{62}{}
+{5}{Muszę z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0, re41}{78}{}
+{6}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0, re41}{70}{}
+{7}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0, re41}{85}{}
+{8}{Mam ze sobą Giganta ze Stillwater, żeby ci go pokazać. [Pokaż mu pułapkę.]}{}{5}{lf2 1, in5610, lf5 0, re41}{96}{}
+{9}{Czy na pewno Gigant to mistyfikacja? Muszę znaleźć jego skórę.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1, re41}{105}{}
+{10}{Proszę wybaczyć mi najście, szanowny panie.}{}{5}{re-40}{195}{re+10}
+{11}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1, re41}{78}{}
+{12}{Nie podoba mi się pański ton. Radzę przeprosić.}{}{5}{ch-13, re-40}{220}{re-10}
+{13}{Ja przynieść gigant.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{14}{Kto ty?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{15}{Kto ty?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{16}{Ja chcieć rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{17}{Ja chcieć rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{18}{Radzę zmienić ton, mój panie.}{}{5}{ch14, re-40}{225}{re+20}
+{19}{E:}{}{1}{}{0}{}
+{20}{He! Większość "magów" woli działać subtelnie, ale ty chyba nie, co?}{He! Większość "magów" woli działać subtelnie, ale ty chyba nie, co?}{}{}{}{}
+{21}{Nie było moim zamiarem popisywać się talentem. Czy mogę ci zadać kilka pytań?}{}{5}{}{125}{}
+{24}{A czy umieranie powolną, bolesną śmiercią jest wystarczająco subtelne?}{}{5}{}{0}{fl  176 , co}
+{25}{E:}{}{5}{}{0}{}
+{26}{Kto tu wpuścił to zwierzę? Cholerni asystenci i tak nie wiedzą, jak przygotować okazy do sekcji. Tym zajmę się sam.}{Kto tu wpuścił to zwierzę? Cholerni asystenci i tak nie wiedzą, jak przygotować okazy do sekcji. Tym zajmę się sam.}{}{}{}{}
+{27}{Bee.}{}{1}{}{0}{co}
+{28}{He he. Przeważnie nosimy tu jakieś ubrania, chłopcze.}{O rany. Nie jesteśmy tu przyzwyczajeni do widoku roznegliżowanych kobiet. Osobiście uważam, że powinno się to zdarzać częściej.}{}{}{}{}
+{29}{Wybacz mi brak odzienia, ale czy mogę o coś spytać?}{}{5}{}{125}{}
+{30}{Kto ty?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{31}{Kto ty?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{32}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{33}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{34}{Cześć.}{}{-4}{}{0}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{O co chodzi z tym strojem?}{Rzadko widujemy tu taki strój, ale muszę przyznać, że dobrze w nim pani wygląda. Zawsze powtarzam: im mniej ubrań na kobietach, tym lepiej.}{}{}{}{}
+{37}{Wybacz mi mój strój, ale czy mogę o coś spytać?}{}{5}{}{125}{}
+{38}{Kto ty?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{39}{Kto ty?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{40}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{41}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{42}{Cześć.}{}{-4}{}{0}{}
+{43}{Cóż, skoro chcesz wiedzieć, jestem dyrektorem tutejszego Stowarzyszenia Zoologicznego. Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury.}{Cóż, skoro chcesz wiedzieć, jestem dyrektorem tutejszego Stowarzyszenia Zoologicznego. Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury.}{}{}{}{}
+{44}{Ty jesteś doktor Fenwick? Nie takie były moje oczekiwania.}{}{5}{gf2125 1}{58}{}
+{45}{Doktorze Fenwick, jestem tutaj po to, żeby z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1}{78}{}
+{46}{Czym zajmuje się Stowarzyszenie Zoologiczne?}{}{5}{}{120}{}
+{47}{Ty Fen Wick?}{}{-4}{gf2125 1}{144}{}
+{48}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1}{149}{}
+{49}{Pa-pa.}{}{-4}{}{0}{}
+{50}{E:}{}{5}{}{0}{}
+{51}{Cóż, skoro chcesz wiedzieć, jestem szefem tego tutaj Stowarzyszenia Zoologicznego. Doktor Tristan Fenwick, oto ja. Czemu śmierdzisz niedźwiedzim moczem, chłopcze?}{Cóż, skoro chcesz wiedzieć, jestem szefem tego tutaj Stowarzyszenia Zoologicznego. Doktor Tristan Fenwick, oto ja. Czemu śmierdzisz niedźwiedzim moczem, dziewczyno?}{}{}{}{lf1 1}
+{52}{To dlatego, że... hm, nieważne. Naprawdę jesteś doktorem Fenwickiem?}{}{5}{gf2125 1}{58}{}
+{53}{Doktorze Fenwick, jestem tutaj po to, żeby z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1}{78}{}
+{54}{Czym zajmuje się Stowarzyszenie Zoologiczne?}{}{5}{}{120}{}
+{55}{Ty Fen Wick?}{}{-4}{gf2125 1}{144}{}
+{56}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1}{149}{}
+{57}{E:}{}{5}{}{0}{}
+{58}{Tak. Często mi się to zdarza. Większość bierze mnie za woźnego albo coś w tym rodzaju. Pewnie dlatego, że zupełnie nie interesują mnie te nadęte bzdury, które wygadują różni "doktorzy".}{Tak. Często mi się to zdarza. Większość bierze mnie za woźnego albo coś w tym rodzaju. Pewnie dlatego, że zupełnie nie interesują mnie te nadęte bzdury, które wygadują różni "doktorzy".}{}{}{}{}
+{59}{Doktorze Fenwick, jestem tutaj po to, żeby z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1}{78}{}
+{60}{Czym zajmuje się Stowarzyszenie Zoologiczne?}{}{5}{}{120}{}
+{61}{E:}{}{5}{}{0}{}
+{62}{Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury.}{Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury.}{}{}{}{lf1 1}
+{63}{Ty jesteś Doktor Fenwick? Nie takie były moje oczekiwania.}{}{5}{gf2125 1}{58}{}
+{64}{Doktorze Fenwick, jestem tutaj po to, żeby z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1}{78}{}
+{65}{Czym zajmuje się Stowarzyszenie Zoologiczne?}{}{5}{}{120}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury. Czemu zalatuje od ciebie niedźwiedzim moczem, chłopcze?}{Doktor Tristan Fenwick, to ja. Do usług i te wszystkie bzdury. Czemu zalatuje od ciebie niedźwiedzim moczem, młoda damo?}{}{}{}{lf1 1}
+{71}{To dlatego, że... hm, nieważne. Naprawdę jesteś doktorem Fenwickiem?}{}{5}{gf2125 1}{58}{}
+{72}{Doktorze Fenwick, jestem tutaj po to, żeby z panem porozmawiać o Gigancie ze Stillwater.}{}{5}{gf2125 1}{78}{}
+{73}{Czym zajmuje się Stowarzyszenie Zoologiczne?}{}{5}{}{120}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{Gigant ze Stillwater? Co z nim? Powiedz tylko, że to nie kolejna teoria szaleńca. Jedyne takie teorie, które są coś warte, to moje. I nie zapominaj o tym. He, he.}{Gigant ze Stillwater? Co z nim? Powiedz tylko, że to nie kolejna teoria szaleńca. Jedyne takie teorie, które są coś warte, to moje. I nie zapominaj o tym. He, he.}{}{}{}{}
+{79}{Udało mi się go schwytać! [Pokaż mu pułapkę.]}{}{5}{in 5610}{96}{}
+{80}{Udało mi się go złapać, ale nie mam go przy sobie.}{}{5}{ni 5610}{91}{}
+{84}{W takim razie lepiej dopracuję swoje teorie. Miłego dnia.}{}{5}{}{0}{}
+{85}{Gigant ze Stillwater? Co z nim? Powiedz tylko, że to nie kolejna teoria szaleńca. Jedyne takie teorie, które są coś warte, to moje. I nie zapominaj o tym. He, he. Na wszystkich bogów, co to za zapach? Śmierdzi niedźwiedzim moczem!}{Gigant ze Stillwater? Co z nim? Powiedz tylko, że to nie kolejna teoria szaleńca. Jedyne takie teorie, które są coś warte, to moje. I nie zapominaj o tym. He, he. Na wszystkich bogów, co to za zapach? Śmierdzi niedźwiedzim moczem!}{}{}{}{}
+{86}{Nie wiem, ale udało mi się schwytać Giganta! [Pokaż mu pułapkę.]}{}{5}{in 5610}{96}{}
+{87}{Nie wiem. Udało mi się schwytać Giganta, ale nie mam go przy sobie.}{}{5}{ni 5610}{91}{}
+{90}{W takim razie lepiej jeszcze przemyślę moją teorię. Miłego dnia.}{}{5}{}{0}{}
+{91}{Dobre sobie! Złapałeś giganta! Chętnie bym to zobaczył.}{Dobre sobie! Złapałaś giganta! Chętnie bym to zobaczył.}{}{}{}{lf2 1}
+{92}{To prawda. Pójdę po niego i przyniosę go.}{}{5}{}{0}{}
+{93}{Nie potrzebuję pańskich szyderstw, proszę pana. Do widzenia.}{}{5}{}{0}{}
+{96}{Hahahahahahaha! Och, uwielbiam takich dowcipnisiów. Niebieski królik! Ha! Ale trzeba przyznać, nieźle go pomalowano.}{Hahahahahahaha! Och, uwielbiam takich dowcipnisiów. Niebieski królik! Ha! Ale trzeba przyznać, nieźle go pomalowano.}{}{}{}{gf1054 1, ru2102}
+{97}{To gigant, nie królik. Wiesz, że umie zmieniać kształt, prawda?}{}{5}{}{99}{}
+{98}{Doktor Hippington go zbadał i zapewnia mnie, że to gigant.}{}{5}{lf4 0}{110}{}
+{99}{Chyba nie wierzysz na serio w te wszystkie bzdury o Gigancie ze Stillwater? Ha! Gigantopithecus Arcanus! Uwielbiam to! Cała ta sprawa to mistyfikacja, chłopcze!}{Chyba nie wierzysz na serio w te wszystkie bzdury o Gigancie ze Stillwater? Ha! Gigantopithecus Arcanus! Uwielbiam to! Cała ta sprawa to mistyfikacja, młoda damo!}{}{}{}{}
+{100}{To nie może być fałszerstwo. Muszę znaleźć jego skórę.}{}{5}{}{105}{}
+{101}{Doktor Hippington ma bogatą kolekcję dowodów na jego istnienie.}{}{5}{lf4 0}{110}{}
+{104}{Nie potrzebuję twoich szyderstw, panie. Miłego dnia.}{}{5}{}{0}{}
+{105}{Jedynie w muzeum H.T. Parnella znajdziesz coś tak jawnie fałszywego. Chyba rzeczywiście mają tam na wystawie skleconą byle jak skórę "Giganta ze Stillwater".}{Jedynie w muzeum H.T. Parnella znajdziesz coś tak jawnie fałszywego. Chyba rzeczywiście mają tam na wystawie skleconą byle jak skórę "Giganta ze Stillwater".}{}{}{}{lf3 1, gf1063 1, ru2103}
+{106}{Nie mogę w to uwierzyć. A co z teoriami Doktora Hippingtona?}{}{5}{lf4 0}{110}{lf5 1}
+{107}{... ale ja potrzebować skóra?}{}{-4}{lf4 0}{169}{}
+{108}{Jeej.}{}{-4}{}{0}{}
+{109}{Dziękuję za pomoc. Miłego dnia.}{}{5}{}{0}{lf5 1}
+{110}{Hippington? Czy już kompletnie mu się pomieszało w tej łepetynie! Biedak myśli, że gigant jest prawdziwy. Całe jego rozumowanie opiera się na błędnej rekonstrukcji szkieletu złożonego z kości gigantów zmieszanych z małpimi i kto może wiedzieć, czego tam jeszcze nie ma. Nigdy nie był zbyt błyskotliwy.}{Hippington? Czy już kompletnie mu się pomieszało w tej łepetynie! Biedak myśli, że gigant jest prawdziwy. Całe jego rozumowanie opiera się na błędnej rekonstrukcji szkieletu złożonego z kości gigantów zmieszanych z małpimi i kto może wiedzieć, czego tam jeszcze nie ma. Nigdy nie był zbyt błyskotliwy.}{}{}{}{lf4 1}
+{111}{On mówi, że jesteś geniuszem.}{}{5}{}{115}{}
+{112}{To nie może być fałszerstwo. Muszę znaleźć jego skórę.}{}{5}{lf3 0}{105}{}
+{113}{To doprawdy smutne. Muszę iść.}{}{5}{}{0}{}
+{115}{He! To tylko dowodzi, że jest szalony. Wyobraź sobie, że nazywa mnie geniuszem. Gdybym był geniuszem, zarabiałbym prawdziwe pieniądze zamiast pracować tutaj.}{He! To tylko dowodzi, że jest szalony. Wyobraź sobie, że nazywa mnie geniuszem. Gdybym był geniuszem, zarabiałbym prawdziwe pieniądze zamiast pracować tutaj.}{}{}{}{}
+{116}{Niezależnie od tego, czy to mistyfikacja, muszę jakoś znaleźć skórę giganta.}{}{5}{lf3 0}{105}{}
+{117}{E:}{}{5}{}{0}{}
+{120}{Cóż, wedle katalogu, "zajmujemy się zwierzętami i ich życiem, włączając w to budowę, fizjologię, rozwój i klasyfikację gatunków". Ktoś mógłby powiedzieć, że tylko marnujemy pieniądze podatników.
+         }{Cóż, wedle katalogu, "zajmujemy się zwierzętami i ich życiem, włączając w to budowę, fizjologię, rozwój i klasyfikację gatunków". Ktoś mógłby powiedzieć, że tylko marnujemy pieniądze podatników.
+         }{}{}{}{}
+{121}{Czy mogę ci zadać kilka pytań?}{}{5}{}{125}{}
+{122}{Dziękuję za poświęcony mi czas.}{}{5}{}{0}{}
+{125}{Pytaj.}{Pytaj.}{}{}{}{}
+{126}{Kim jesteś?}{}{5}{gf1055 0, lf1 0}{43}{lf1 1}
+{127}{Kim jesteś?}{}{5}{gf1055 1, lf1 0}{51}{lf1 1}
+{128}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 0}{62}{}
+{129}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0}{78}{}
+{130}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 1}{70}{}
+{131}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0}{85}{}
+{132}{Mam tu Giganta ze Stillwater do pokazania. [Pokaż mu pułapkę.]}{}{5}{lf2 1, in5610}{96}{}
+{133}{Czy na pewno ten gigant to mistyfikacja? Muszę znaleźć jego skórę.}{}{5}{lf3 0, ni 5612, lf4 1}{105}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{Taaa. To się zdarza. Większość ludzi bierze mnie za sprzątacza albo kogoś w tym rodzaju. Co z tobą? Twoje spojrzenie jest dość przygłupie, chłopcze.}{Taaa. To się zdarza. Większość ludzi bierze mnie za sprzątacza albo kogoś w tym rodzaju. Co z tobą? Twoje spojrzenie jest dość przygłupie, młoda damo.}{}{}{}{}
+{145}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1}{149}{}
+{146}{Do widzenia.}{}{-4}{}{0}{}
+{149}{Gigant ze Stillwater? Rozumiem, że ktoś o twoim ograniczonym rozumie może w niego wierzyć. To wiara normalnych ludzi wprawia mnie w zakłopotanie. To mistyfikacja. Co z nim?}{Gigant ze Stillwater? Rozumiem, że ktoś o twoim ograniczonym rozumie może w niego wierzyć. To wiara normalnych ludzi wprawia mnie w zakłopotanie. To mistyfikacja. Co z nim?}{}{}{}{}
+{150}{Mam go! [Pokaż mu pułapkę.]}{}{-4}{in 5610}{159}{}
+{151}{Mam go!}{}{-4}{ni 5610}{155}{lf2 1}
+{152}{Cześć.}{}{-4}{}{0}{}
+{155}{Z pewnością, z pewnością. Z wielką chęcią go zobaczę. Proszę, przychodź tu ze mną posiedzieć, zawsze kiedy będziesz mieć na to ochotę. Rozśmieszasz mnie chłopcze.}{Z pewnością, z pewnością. Z wielką chęcią go zobaczę. Proszę, przychodź tu ze mną posiedzieć, zawsze kiedy będziesz mieć na to ochotę. Rozśmieszasz mnie młoda damo.}{}{}{}{}
+{156}{Do widzenia.}{}{-4}{}{0}{}
+{159}{Ach! Czy pomalowałeś tego królika sam? To zabawne! Kto ci podsunął ten pomysł?}{Ach! Czy pomalowałaś tego królika sama? To zabawne! Kto ci podsunął ten pomysł?}{}{}{}{gf1054 1, ru2102}
+{160}{Hippington?}{}{-4}{}{164}{}
+{161}{Ja go złapać. Potrzebować skóry giganta.}{}{-4}{}{169}{}
+{164}{Hippington? Biedak wciąż próbuje udowodnić, że gigant istnieje. Nie mogę uwierzyć, że aż tak się pogrążył.}{Hippington? Biedak wciąż próbuje udowodnić, że gigant istnieje. Nie mogę uwierzyć, że aż tak się pogrążył.}{}{}{}{lf4 1}
+{165}{... ale ja potrzebować skóra?}{}{-4}{}{169}{}
+{169}{Stary H.T. Parnell ma jedną fałszywą na wystawie... IDŹ ZAPYTAĆ W MUZEUM.}{Stary H.T. Parnell ma jedną fałszywą na wystawie... IDŹ ZAPYTAĆ W MUZEUM.}{}{}{}{gf1063 1, ru2103}
+{170}{Dzięki.}{}{-4}{}{0}{lf5 1}
+{172}{Czy wiesz, że zalatuje od ciebie niedźwiedzim moczem? Musisz się nauczyć dokładniej myć, synu. Dobrze. Gigant ze Stillwater. Jest fałszerstwem. Coś jeszcze?}{Czy wiesz że zalatuje od ciebie niedźwiedzim moczem? Musisz się nauczyć dokładniej myć, dziewczyno. Dobrze. Gigant ze Stillwater. Jest fałszerstwem. Coś jeszcze?}{}{}{}{}
+{173}{Mam go! [Pokaż mu pułapkę.]}{}{-4}{in 5610}{159}{}
+{174}{Mam go!}{}{-4}{ni 5610}{155}{lf2 1}
+{175}{Cześć.}{}{-4}{}{0}{}
+{176}{He! Przynieś go synu!}{Hehe! Przynieś go tutaj, maleńka!}{}{}{}{}
+{178}{Czemu mi to robisz? Pozwól mi odpocząć.}{Czemu mi to robisz? Pozwól mi odpocząć.}{}{}{}{}
+{179}{Jak sprawić, żeby Gigant ze Stillwater zmienił postać?}{}{5}{gf1054 0, gf1057 1, ni 5610}{185}{}
+{180}{Gdzie mogę znaleźć skórę Giganta ze Stillwater?}{}{5}{qa1043 1, gf1093 0, ni5612, ni5613, gf1054 1}{189}{}
+{181}{Jak sprawić, żeby Gigant ze Stillwater zmienił postać?}{}{5}{gf1054 0, in 5610}{192}{}
+{182}{E:}{}{1}{}{0}{}
+{185}{Hahahahah! Przywołałeś mnie z zaświatów tylko po to? Gigant ze Stillwater nie istnieje. To mistyfikacja! Zaraz jeszcze pokażesz mi niebieskiego królika!}{Hahahahah! Przywołałaś mnie z zaświatów tylko po to? Gigant ze Stillwater nie istnieje. To mistyfikacja! Zaraz jeszcze pokażesz mi niebieskiego królika!}{}{}{}{gf1054 1, ru2102}
+{186}{Nieważne, potrzebuję skóry Giganta ze Stillwater.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{187}{E:}{}{5}{}{0}{}
+{189}{Salon cudów H.T. Parnella ma jedną sztuczną na wystawie. To jest jedyne miejsce na świecie gdzie ją znajdziesz.}{Salon cudów H.T. Parnella ma jedną sztuczną na wystawie. To jest jedyne miejsce na świecie gdzie ją znajdziesz.}{}{}{}{gf1063 1, ru2103}
+{190}{E:}{}{5}{}{0}{}
+{192}{Hahahahah! Przywołałeś mnie z zaświatów tylko po to? Gigant ze Stillwater nie istnieje. To mistyfikacja! Ale podoba mi się odcień niebieskiego, na jaki pomalowałeś królika.}{Hahahahah! Przywołałaś mnie z zaświatów tylko po to? Gigant ze Stillwater nie istnieje. To mistyfikacja! Ale podoba mi się odcień niebieskiego, na jaki pomalowałaś królika.}{}{}{}{gf1054 1, ru2102}
+{193}{Nieważne, potrzebuję skóry Giganta ze Stillwater.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{194}{E:}{}{5}{}{0}{}
+{195}{Nie wiem. Generalnie nie lubię osób twojego pokroju.}{Nie wiem. Generalnie nie lubię osób twojego pokroju.}{}{}{}{}
+{196}{Postaram się więc jak najlepiej zachowywać. Mam jeszcze parę pytań...}{}{5}{}{200}{re+10}
+{197}{Nigdy nie przepadałem za takimi jak ty, świnio. Chyba cię teraz zabiję.}{}{5}{}{0}{fl 176 ,co}
+{198}{W takim razie już pójdę.}{}{5}{}{0}{}
+{200}{Chyba wytrzymam cię przez parę minut. Nie wydajesz się tak straszny jak inni twojego pokroju. Czego ci potrzeba?}{Chyba wytrzymam cię przez parę minut. Nie wydajesz się tak straszna jak inni twojego pokroju. Czego ci potrzeba?}{}{}{}{}
+{201}{Kim jesteś?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{202}{Kim jesteś?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{203}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{204}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{205}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{206}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{207}{Mam ze sobą Giganta ze Stillwater, żeby ci go pokazać. [Pokaż mu pułapkę.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{208}{Czy na pewno Gigant to mistyfikacja? Muszę znaleźć jego skórę.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{210}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{212}{Ja już przynieść gigant.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{213}{Kto ty?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{214}{Kto ty?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{215}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{216}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{217}{Cześć.}{}{-4}{}{0}{}
+{218}{E:}{}{5}{}{0}{}
+{220}{Nigdy nie przeproszę kogoś takiego jak ty! Wynoś się stąd!}{Nigdy nie przeproszę kogoś takiego jak ty! Wynoś się stąd!}{}{}{}{}
+{221}{W takim razie umrzesz w męczarniach!}{}{5}{}{0}{fl 176 ,co}
+{223}{Cóż, przepraszam że przeze mnie tak strasznie się zdenerwowałeś. Czy możemy porozmawiać?}{}{5}{}{195}{re+10}
+{224}{Pójdę sobie, jeśli takie jest twoje życzenie.}{}{5}{}{0}{}
+{225}{Oczywiście, oczywiście! Proszę przyjąć moje przeprosiny, szanowny panie. Nie wiem, co mnie napadło! W czym mogę pomóc?}{Oczywiście, oczywiście! Proszę przyjąć moje przeprosiny, szanowna pani. Nie wiem, co mnie napadło! W czym mogę pomóc?}{}{}{}{}
+{226}{Kim jesteś?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{227}{Kim jesteś?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{228}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{229}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{230}{Muszę porozmawiać z doktorem Fenwickiem na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{231}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{232}{Mam ze sobą Giganta ze Stillwater, żeby ci go pokazać. [Pokaż mu pułapkę.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{233}{Czy na pewno Gigant to mistyfikacja? Muszę znaleźć jego skórę.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{235}{Muszę z panem porozmawiać na temat Giganta ze Stillwater.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{237}{Ja już przynieść gigant.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{238}{Kto ty?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{239}{Kto ty?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{240}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{241}{Ja rozmawiać Fen-wick o Gigant ze Still Water.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{242}{E:}{}{1}{}{0}{}
+

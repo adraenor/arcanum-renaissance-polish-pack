@@ -1,0 +1,99 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Zechciej mi, panie, wybaczyć. Czy mogę zadać ci pytanie?}{}{5}{re-40, ch-14}{17}{re+10 }
+{3}{Szukam Klanu Czarnej Góry. Możesz mi pomóc?}{}{5}{re41, gf1036 0, lf2 0}{27}{lf2 1 }
+{4}{Słuchaj, skazańcu, nie podoba mi się twoja postawa.}{}{5}{re-40, gf1036 0, ch-14}{132}{re -10 }
+{5}{Przepraszam, mówisz do mnie?}{}{5}{re-40, gf1036 0, ch15}{112}{re +15 }
+{6}{Czy można w tej okolicy znaleźć jakąś przygodę?}{}{5}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{7}{Dzie krasnale?}{}{-4}{gf1036 0, lf2 0}{151}{lf2 1 }
+{8}{Ty mieć praca za monety?}{}{-4}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{9}{Co możesz mi powiedzieć o wędrownych kobietach?}{}{5}{gf2135 1}{122}{lf3 1 }
+{10}{Czy mogę wejść i prosić Thorvalda o audiencję?}{0}{5}{re41, gf1058 1, gf2133 0}{42}{gf2133 1 }
+{11}{Czy mogę wejść i prosić Thorvalda o audiencję?}{1}{5}{re41, gf1058 1, gf2133 0}{72}{gf2133 1}
+{12}{Czy mogę wejść i prosić Thorvalda o audiencję?}{}{5}{re-40, gf1058 1, gf2133 0}{92}{ }
+{13}{Ja wleźć?}{}{-4}{gf1058 1, gf2133 0}{92}{ }
+{14}{Udało mi się zgładzić dla ciebie zaczarowanego stwora.}{}{5}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
+{15}{Ja już zabić zły potwór.}{}{-4}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
+{16}{E:}{}{1}{}{0}{ }
+{17}{Nie lubię cię, ale jeśli nie będziesz zadzierać nosa, to chyba mogę odpowiedzieć na kilka pytań.}{Nie lubię cię, ale jeśli nie będziesz zadzierać nosa, to chyba mogę odpowiedzieć na kilka pytań.}{}{}{}{ }
+{18}{Szukam Klanu Czarnej Góry. Możesz mi pomóc?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{19}{Czy można w tej okolicy znaleźć jakąś przygodę?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{20}{Czy walnięcie cię na odlew w pysk będzie zadzieraniem nosa, głupku?}{}{5}{}{132}{re-10 }
+{25}{Nie muszę tego wysłuchiwać. Żegnam.}{}{5}{}{0}{ }
+{27}{Klan? Nie słyszałem, żeby były tu jakieś klany. Musiałbyś porozmawiać o tym z Thorvaldem.}{Klan? Nie słyszałem, żeby były tu jakieś klany. Musiałabyś porozmawiać o tym z Thorvaldem.}{}{}{}{ }
+{28}{Thorvald? A kto to taki?}{}{5}{}{32}{ }
+{32}{Thorvald to przywódca tej enklawy. Rozsądza tu wszystkie spory. Lecz żeby się z nim zobaczyć, musisz porozmawiać najpierw z Ogdinem, jego strażnikiem.}{Thorvald to przywódca tej enklawy. Rozsądza tu wszystkie spory. Lecz żeby się z nim zobaczyć, musisz porozmawiać najpierw z Ogdinem, jego strażnikiem.}{}{}{}{gf1058 1 }
+{33}{Czy mogę wejść teraz?}{0}{5}{re41}{42}{gf2133 1 }
+{34}{Czy mogę wejść teraz?}{1}{5}{re41}{72}{gf2133 1 }
+{35}{Czy mogę wejść teraz?}{}{5}{re-40}{92}{ }
+{36}{Ja tera wleźć?}{}{-4}{}{72}{ }
+{41}{E:}{}{1}{}{0}{ }
+{42}{Kobiety są tu zawsze mile widziane. Możesz wejść, lecz wpierw musisz poznać zasady. Są tylko dwie - możesz robić co zechcesz tak długo, jak nie wchodzisz tym komuś innemu w paradę, zaś w wypadku sporu od wyroku Thorvalda nie ma odwołania.}{Kobiety są tu zawsze mile widziane. Możesz wejść, lecz wpierw musisz poznać zasady. Są tylko dwie - możesz robić co zechcesz tak długo, jak nie wchodzisz tym komuś innemu w paradę, zaś w wypadku sporu od wyroku Thorvalda nie ma odwołania.}{}{}{}{in-4410, gf2133 1 }
+{43}{A:}{}{5}{}{52}{ }
+{52}{Jeszcze jedno. Muszę cię ostrzec przed wałęsaniem się poza osadą.}{Jeszcze jedno. Muszę cię ostrzec przed wałęsaniem się poza osadą.}{}{}{}{ }
+{53}{Dlaczego?}{}{5}{}{62}{ }
+{54}{Bo co?}{}{-4}{}{62}{ }
+{62}{Straciliśmy sporo ludzi przez magicznego potwora, na którego nasza broń palna nie działa. Na własne oczy widziałem, jak żywcem pożera człowieka, którego broń nie wypaliła.}{Straciliśmy sporo ludzi przez magicznego potwora, na którego nasza broń palna nie działa. Na własne oczy widziałem, jak żywcem pożera człowieka, którego broń nie wypaliła.}{}{}{}{qu1071 1 }
+{63}{Dziękuję za ostrzeżenie.}{}{5}{gf2134 0}{0}{ }
+{64}{Gdzie jest ten potwór? Zabiję go dla ciebie, oczywiście za odpowiednią opłatą.}{}{5}{gf2134 0}{82}{ }
+{65}{Udało mi się już go zgładzić, mój panie.}{}{5}{gf2134 1}{170}{re+10 }
+{66}{Ja już zabić zły potwór.}{}{-4}{gf2134 1}{170}{re+10 }
+{67}{Gdzie być zły potwór? Ja zabić. Za monety.}{}{-4}{gf2134 0}{82}{ }
+{72}{Pewnie, lecz wpierw musisz poznać zasady. Są tylko dwie - możesz robić co zechcesz tak długo, jak nie wchodzisz tym komuś innemu w paradę, zaś w wypadku sporu od wyroku Thorvalda nie ma odwołania.}{Pewnie, lecz wpierw musisz poznać zasady. Są tylko dwie - możesz robić co zechcesz tak długo, jak nie wchodzisz tym komuś innemu w paradę, zaś w wypadku sporu od wyroku Thorvalda nie ma odwołania.}{}{}{}{in-4410, gf2133 1 }
+{73}{A:}{}{5}{}{52}{ }
+{82}{Sądzimy, że mieszka na północ stąd. To wszystko, co wiemy. Będziesz musiał sam wytropić jego legowisko. Za zabicie go dostaniesz potężny magiczny amulet, lecz nie mogę ci powiedzieć, jaką mocą jest obdarzony. Nigdy nie został zidentyfikowany.}{Sądzimy, że mieszka na północ stąd. To wszystko, co wiemy. Będziesz musiała sama wytropić jego legowisko. Za zabicie go dostaniesz potężny magiczny amulet, lecz nie mogę ci powiedzieć, jaką mocą jest obdarzony. Nigdy nie został zidentyfikowany.}{}{}{}{ }
+{83}{Umowa stoi.}{}{5}{gf2133 1}{0}{qu1071 2 }
+{84}{Muszę to jeszcze przemyśleć.}{}{5}{gf2133 1}{0}{lf1 1 }
+{85}{Dobra! Ja to zrobić!}{}{-4}{gf2133 1}{0}{qu1071 2 }
+{86}{Yyy... Ja się zastanowić.}{}{-4}{gf2133 1}{0}{lf1 1 }
+{92}{Sądzę, że mogę cię wpuścić, lecz miej się na baczności. Jeden fałszywy ruch, a będę musiał zrobić ci krzywdę. Rozumiemy się?}{Sądzę, że mogę cię wpuścić, lecz miej się na baczności. Jeden fałszywy ruch, a będę musiał zrobić ci krzywdę. Rozumiemy się?}{}{}{}{ }
+{93}{Będę uważać. Dziękuję.}{}{5}{}{0}{in-4410 }
+{94}{Zrobię co zechcę. Żaden skazaniec nie będzie mi rozkazywał.}{}{5}{}{132}{re-10 }
+{95}{Fajno!}{}{-4}{}{0}{in-4410 }
+{102}{Tylko jeżeli nie dbasz o swoje życie. W okolicy grasuje zaczarowana bestia. Na własne oczy widziałem, jak pożera mężczyznę, którego broń się zacięła. Jej magia sprawia, że nasza broń palna jest bezużyteczna.}{Tylko jeżeli nie dbasz o swoje życie. W okolicy grasuje zaczarowana bestia. Na własne oczy widziałem, jak pożera mężczyznę, którego broń się zacięła. Jej magia sprawia, że nasza broń palna jest bezużyteczna.}{}{}{}{qu1071 1 }
+{103}{Gdzie jest ten potwór? Zabiję go dla ciebie, oczywiście za odpowiednią opłatą.}{}{5}{}{82}{ }
+{104}{Brzmi to jak dla mnie zbyt ryzykownie. Do widzenia.}{}{5}{}{0}{ }
+{105}{Udało mi się już zgładzić potwora, mój panie.}{}{5}{gf2134 1}{170}{re+10 }
+{106}{Ja już zabić zły potwór.}{}{-4}{gf2134 1}{170}{re+10 }
+{107}{Gdzie być zły potwór? Ja zabić. Za monety.}{}{-4}{}{82}{ }
+{108}{E:}{}{-4}{}{0}{ }
+{112}{Najmocniej przepraszam, mój panie. Nie wiedziałem, że mam do czynienia z osobą szlachetnego rodu. Myślałem, że należysz do tej hołoty, którą nam morze wyrzuca na brzeg. Zechciej mi wybaczyć.}{Najmocniej przepraszam, moja pani. Nie wiedziałem, że mam do czynienia z osobą szlachetnego rodu. Myślałem, że należysz do tej hołoty, którą nam morze wyrzuca na brzeg. Zechciej mi wybaczyć.}{}{}{}{ }
+{113}{Często to słyszę. Czy możesz wskazać mi drogę do Klanu Czarnej Góry?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{114}{Czy można w tej okolicy znaleźć jakąś przygodę?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{115}{Co możesz mi powiedzieć o wędrownych kobietach?}{}{5}{gf2135 1, lf3 0}{122}{lf3 1 }
+{116}{Takiej zniewagi nie można wybaczyć, psie! Broń się!}{}{5}{}{0}{fl 210 ,co}
+{121}{E:}{}{1}{}{0}{ }
+{122}{Te pyskate ladacznice nie chcą mieć nic wspólnego ze skrawkiem cywilizacji, który udało nam się tu zbudować. Myślą, że są zbyt dobre, żeby nam służyć. Niewdzięcznice!}{Te pyskate ladacznice nie chcą mieć nic wspólnego ze skrawkiem cywilizacji, który udało nam się tu zbudować. Myślą, że są zbyt dobre, żeby nam służyć. Mam nadzieję, że nie jesteś im podobna, pani.}{}{}{}{ }
+{123}{Jak mogły to wszystko porzucić?}{}{5}{}{190}{re-5 }
+{124}{Nie chcę mieć nic wspólnego z takimi nieokrzesanymi ulicznicami!}{0}{5}{}{200}{re+5 }
+{125}{Wolę należeć do ich grona niż do twojego, wieprzu!}{0}{5}{}{132}{re-10 }
+{126}{K:}{}{5}{}{180}{ }
+{127}{E:}{}{1}{}{0}{ }
+{132}{Życzysz sobie, bym wypruł ci flaki, świnio?}{Życzysz sobie, bym wypruł ci flaki, ladacznico?}{}{}{}{ }
+{133}{Spróbuj, trupie.}{}{5}{}{0}{fl 210 ,co}
+{134}{Po namyśle przyznaję, że moje słowa chyba były nie na miejscu.}{}{5}{}{141}{ }
+{141}{Lepiej, żeby się więcej nie powtórzyło, łajdaku.}{Lepiej, żeby się więcej nie powtórzyło, kobieto.}{}{}{}{ }
+{142}{Spróbuję nad sobą panować. Czy mogę cię o coś zapytać?}{}{5}{}{17}{ }
+{146}{E:}{}{1}{}{0}{ }
+{151}{Czego chcesz, półmózgu?}{Czego chcesz, półmózgu?}{}{}{}{ }
+{152}{Krasnale! Krasnale! Dzie krasnale?}{}{-4}{}{160}{ }
+{153}{Nic.}{}{-4}{}{0}{ }
+{160}{Krasnale? Chodzi ci o krasnoludy, głupku? Musiałbyś porozmawiać o tym z Thorvaldem.}{Krasnale? Chodzi ci o krasnoludy, idiotko? Musiałabyś porozmawiać o tym z Thorvaldem.}{}{}{}{ }
+{161}{Kto Torwald?}{}{-4}{}{32}{ }
+{162}{Wurg.}{}{-4}{}{0}{ }
+{170}{Wspaniale. Nasza drobna społeczność gorąco ci dziękuje. A oto dowód naszej wdzięczności.}{Wspaniale. Nasza drobna społeczność gorąco ci dziękuje. A oto dowód naszej wdzięczności.}{}{}{}{in -2810, qu1071 4 }
+{171}{Dziękuję. Czy mogę wejść?}{}{5}{gf2133 0}{72}{ }
+{172}{K:}{}{5}{}{180}{ }
+{173}{E:}{}{1}{}{0}{ }
+{180}{O co chcesz spytać?}{O co chcesz spytać?}{}{}{}{ }
+{181}{Czy można w tej okolicy znaleźć jakąś przygodę?}{}{5}{qb1071 1}{102}{ }
+{182}{Szukam Klanu Czarnej Góry. Możesz mi pomóc?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{183}{Co możesz mi powiedzieć o wędrownych kobietach?}{}{5}{lf3 0, gf2135 1}{122}{lf3 1 }
+{190}{Nie podoba mi się sarkazm w twoim głosie, nieznajomy.}{Nie podoba mi się sarkazm w twoim głosie, nieznajoma.}{}{}{}{ }
+{191}{Nie było moim zamiarem cię obrazić. Czy mogę ci zadać pytanie?}{}{5}{}{180}{ }
+{192}{Nie podoba mi się, że oddychasz tak blisko mnie, psie.}{}{5}{}{132}{re-10 }
+{193}{E:}{}{1}{}{0}{ }
+{200}{Oto postawa, jaką tu doceniamy.}{Oto postawa, jaką tu doceniamy.}{}{}{}{ }
+{201}{K:}{}{5}{}{180}{ }
+{202}{E:}{}{1}{}{0}{ }
+{210}{Właśnie załatwiłeś sobie lanie, chłoptasiu!}{Właśnie załatwiłaś sobie lanie, kobieto!}{}{}{}{ }
+

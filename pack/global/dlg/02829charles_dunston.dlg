@@ -1,0 +1,62 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Dzień dobry, proszę pana. Czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{35}{}
+{3}{Dzień dobry, panie Dunston. Czy mogę zająć panu chwilę?}{}{5}{me 1, re 41}{39}{}
+{4}{Proszę pana! Dopiero co się poznaliśmy! Gdzie pańskie maniery?}{}{5}{me 0, re -40}{11}{}
+{5}{Panie Dunston! Czy to moje zachowanie pana uraziło?}{}{5}{me 1, re -40}{11}{}
+{6}{Cześć! Ty kto?}{}{-4}{me 0}{35}{}
+{7}{Cześć, Czuki! Ja zadać kilka pytań?}{}{-4}{me 1}{39}{}
+{8}{E:}{}{-4}{}{0}{}
+{11}{Przeważnie opiniami na te tematy nie dzielę się z nikim, ale teraz jest to silniejsze ode mnie... jesteś jednym z najbardziej niemiłych osobników, jakich kiedykolwiek widziały moje oczy. Proszę! Myślę, że byłoby najlepiej dla nas obu, gdybyś mnie teraz już zostawił.}{Przeważnie opiniami na te tematy nie dzielę się z nikim, ale teraz jest to silniejsze ode mnie... jesteś jedną z najbardziej niemiłych osobniczek, jakie kiedykolwiek widziały moje oczy. Proszę! Myślę, że byłoby najlepiej dla nas obojga, gdybyś mnie teraz już zostawiła.}{}{}{}{}
+{12}{Słucham? Może zechce pan jeszcze raz przemyśleć swoje słowa...}{}{5}{ch 12}{30}{}
+{13}{Proszę pana! Z pewnością zdołamy o tym zapomnieć...}{}{5}{me 0}{25}{re +15}
+{14}{Panie Dunston! Czy nie da się przejść do porządku nad dzielącymi nas różnicami...?}{}{5}{me 1}{25}{re +15}
+{15}{Jeszcze jedno takie słowo, a pocałujesz podłogę, kretynie...}{}{5}{}{}{co, fl 23}
+{16}{E:}{}{5}{}{0}{}
+{18}{Przepraszam... czy dobrze pana zrozumiałem? Nie sądzę, przyjacielu, żeby zasmakowały ci kłopoty, które tu na ciebie czekają. Radzę trzymać język na wodzy...}{Przepraszam... czy dobrze panią zrozumiałem? Nie sądzę, żeby zasmakowały pani kłopoty, które tu panią czekają. Radzę trzymać język na wodzy...}{}{}{}{}
+{19}{Być może z mojej strony padło o słowo za dużo. Przyjmij moje przeprosiny...}{}{5}{}{25}{re +15}
+{20}{Jedyny kłopot, jaki przewiduję, to znalezienie miejsca, gdzie pozbędę się twoich zwłok...}{}{5}{}{}{co, fl 23}
+{21}{E:}{}{5}{}{0}{}
+{23}{Doskonale. Sam o to prosiłeś...}{Doskonale. Sama o to prosiłaś...}{}{}{}{}
+{25}{[Mężczyzna przygląda ci się surowo, zamyślony.] Może poświęcę ci chwilę lub dwie. Tylko mów szybko...}{[Mężczyzna przygląda ci się surowo, zamyślony.] Może poświęcę ci chwilę lub dwie. Tylko mów szybko...}{}{}{}{}
+{26}{Dziękuję, proszę pana. Czy mogę spytać, kim pan jest?}{}{5}{me 0}{35}{re +5}
+{27}{Dziękuję, panie Dunston. Czy ma pan chwilę lub dwie?}{}{5}{me 1}{39}{}
+{28}{E:}{}{5}{}{0}{}
+{30}{[Mężczyzna wydaje się zaskoczony twoimi manierami, po czym lekko się kłania.] Widzę, że język wyprzedził moje dobre wychowanie, proszę pana. Niech pan przyjmie moje najpokorniejsze przeprosiny. W czym mogę panu pomóc?}{[Mężczyzna wydaje się zaskoczony twoimi manierami, po czym lekko się kłania.] Widzę, że język wyprzedził moje dobre wychowanie, proszę pani. Niech pani przyjmie moje najpokorniejsze przeprosiny. W czym mogę pani pomóc?}{}{}{}{}
+{31}{Przyjmuję przeprosiny, proszę pana. Czy mogę spytać, jak się pan nazywa?}{}{5}{me 0}{35}{}
+{32}{Było, minęło. Czy mogę ci zadać kilka pytań?}{}{5}{me 1}{39}{}
+{33}{E:}{}{5}{}{0}{}
+{35}{Tak, oczywiście! Jestem Charles Dunston... zarządca elektrowni i wodociągów w Tarancie. Miło mi cię poznać...}{Tak, oczywiście! Jestem Charles Dunston... zarządca elektrowni i wodociągów w Tarancie. Miło mi cię poznać...}{}{}{}{}
+{36}{Mnie również miło, proszę pana. Ma pan chwilę?}{}{5}{}{39}{}
+{37}{Cześć! Ja @PCNAME@! Ja cię coś spytać?}{}{-4}{}{39}{}
+{39}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{40}{Co pan tu robi, panie Dunston?}{}{5}{}{50}{}
+{41}{Widzę, że zamknął pan niektóre odcinki kanałów. Dlaczego?}{}{5}{gf2655 1}{55}{}
+{42}{Czy jest jakiś sposób, aby dostać się do kanałów i trochę się tam rozejrzeć?}{}{5}{}{65}{}
+{43}{Co ty tu robić, Czuki?}{}{-4}{}{50}{}
+{44}{Uch... widzieć znaki, że ty zamknąć kannały? Dlaczego ty to zrobić?}{}{-4}{gf2655 1}{55}{}
+{45}{Może ja się rozejrzeć po kannały, Czuk? Mogę? Mogę?}{}{-4}{}{65}{}
+{46}{E:}{}{1}{}{0}{}
+{50}{Tutaj, w zakładzie? Regulujemy zużycie energii elektrycznej w mieście i czuwamy nad sprawnym działaniem kanalizacji. Tarant to miasto zaawansowane technicznie, proszę pana, a utrzymanie wszystkiego w ruchu to praca na pełen etat. No i ostatnio mamy problemy ze starymi kanałami...}{Tutaj, w zakładzie? Regulujemy zużycie energii elektrycznej w mieście i czuwamy nad sprawnym działaniem kanalizacji. Tarant to miasto zaawansowane technicznie, proszę pani, a utrzymanie wszystkiego w ruchu to praca na pełen etat. No i ostatnio mamy problemy ze starymi kanałami...}{}{}{}{}
+{51}{Jakie to są problemy, panie Dunston?}{}{5}{}{55}{}
+{52}{Jakie prób-lemy, Czuki?}{}{-4}{}{55}{}
+{53}{E:}{}{1}{}{0}{}
+{55}{Cóż, jak łatwo sobie wyobrazić, nie ma lepszego miejsca dla robactwa i złowrogich stworzeń niż kanalizacja. Niestety, gdy się tam zadomowią, niemal niemożliwe jest utrzymanie ich WEWNĄTRZ kanałów. [Kręci głową.] Były nawet ofiary śmiertelne...}{Cóż, jak łatwo sobie wyobrazić, nie ma lepszego miejsca dla robactwa i złowrogich stworzeń niż kanalizacja. Niestety, gdy się tam zadomowią, niemal niemożliwe jest utrzymanie ich WEWNĄTRZ kanałów. [Kręci głową.] Były nawet ofiary śmiertelne...}{}{}{}{}
+{56}{Przykro mi to słyszeć. Czy zamknęliście zatem wszystkie kanały?}{}{5}{}{60}{}
+{57}{To niedobrze. Więc wy zamknąć je wszystkie?}{}{-4}{}{60}{}
+{58}{E:}{}{1}{}{0}{}
+{60}{Nie... tylko najgorsze odcinki. Niektóre kanały są wciąż dostępne z ulicy, choć i po nich odradzałbym się włóczyć. Nie tylko stworzenia tam znajdziesz...}{Nie... tylko najgorsze odcinki. Niektóre kanały są wciąż dostępne z ulicy, choć i po nich odradzałbym się włóczyć. Nie tylko stworzenia tam znajdziesz...}{}{}{}{}
+{61}{Rozumiem. Czy w jakiś sposób mogę zejść do STARYCH kanałów?}{}{5}{}{65}{}
+{62}{Uch... ja móc wejść do stare kanały?}{}{-4}{}{65}{}
+{63}{E:}{}{1}{}{0}{}
+{65}{[Stanowczo zaciska szczękę.] NIE. Nikomu nie wolno tam zejść bez mojej zgody. I od razu mówię, że NIKT jej nie dostanie. To moje ostatnie słowo. Prowadzi tam tylko jedna droga, a żeby z niej skorzystać, trzeba najpierw mnie minąć.}{[Stanowczo zaciska szczękę.] NIE. Nikomu nie wolno tam zejść bez mojej zgody. I od razu mówię, że NIKT jej nie dostanie. To moje ostatnie słowo. Prowadzi tam tylko jedna droga, a żeby z niej skorzystać, trzeba najpierw mnie minąć.}{}{}{}{}
+{66}{Rozumiem. Czyli nie ma innego zejścia poza tym tutaj?}{}{5}{}{75}{}
+{67}{W takim razie nie widzę problemu. Po prostu cię zabiję i zejdę na dół...}{}{5}{}{}{co,fl 23}
+{68}{Ty być pewien, że nie ma inne zejście niż tutaj?}{}{-4}{}{75}{}
+{69}{Dobra! W takim razie ja cię zabić i zejść!}{}{-4}{}{}{co,fl 23}
+{70}{E:}{}{1}{}{0}{}
+{75}{Nie. Jak już mówiłem, o ile mi wiadomo, zamknęliśmy wszystkie wejścia do starych kanałów, kiedy uznałem to za konieczne. Może istnieje inne wejście, ale jeśli tak, nic o nim nie wiem.}{Nie. Jak już mówiłem, o ile mi wiadomo, zamknęliśmy wszystkie wejścia do starych kanałów, kiedy uznałem to za konieczne. Może istnieje inne wejście, ale jeśli tak, nic o nim nie wiem.}{}{}{}{}
+{76}{Rozumiem. Cóż, w takim razie chyba przebiję cię na wylot i zejdę tędy...}{}{5}{}{}{co,fl 23}
+{77}{Szkoda. Wygląda, że ja cię teraz zabić i zejść!}{}{-4}{}{}{co,fl 23}
+{78}{K:}{}{1}{}{39}{}
+{79}{E:}{}{1}{}{0}{}
+

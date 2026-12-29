@@ -1,0 +1,19 @@
+{1}{Najwyższy czas! Wreszcie mnie wskrzesiłeś. Przypuszczam, że czekasz na podziękowanie?}{Najwyższy czas! Wreszcie mnie wskrzesiłaś. Przypuszczam, że czekasz na podziękowanie?}{}{1}{}{}
+{2}{Przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{4}{Mogę łatwo odesłać cię z powrotem, głupcze.}{}{5}{}{0}{fl 25 ,co}
+{9}{E:}{}{1}{}{0}{}
+{10}{Chyba na razie tak. Nie mam nic lepszego do roboty.}{Chyba na razie tak. Nie mam nic lepszego do roboty.}{}{2}{}{}
+{11}{Cieszę się, że się ze mną zgadzasz. Chodźmy.}{}{5}{}{-10}{}
+{12}{My teraz iść, głupiutki Virgil.}{}{-4}{}{-10}{}
+{15}{Zostaw mnie w spokoju.}{Zostaw mnie w spokoju.}{}{3}{}{}
+{16}{E:}{}{1}{}{0}{}
+{20}{Proszę, uwolnij mnie! Nie mogę wytrzymać bólu! Och, jak boli!}{Proszę, uwolnij mnie! Nie mogę wytrzymać bólu! Och, jak boli!}{}{4}{}{}
+{25}{Czekałem na to, ty nadęty głupcze!}{Czekałem na to, ty nadęta, głupia kobieto!}{}{5}{}{}
+{26}{Przypuszczam, że wróciłeś po podziękowanie?}{Przypuszczam, że wróciłaś po podziękowanie?}{}{6}{}{}
+{27}{Przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10}
+{28}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10}
+{29}{Mogę łatwo odesłać cię z powrotem, głupcze.}{}{5}{}{0}{fl 25 ,co}
+{34}{E:}{}{1}{}{0}{}
+{35}{Przypuszczam, że oczekujesz podziękowań za wskrzeszenie mnie?}{Przypuszczam, że oczekujesz podziękowań za wskrzeszenie mnie?}{}{7}{}{}
+

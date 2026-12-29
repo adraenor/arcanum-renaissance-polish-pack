@@ -1,0 +1,178 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj.}{}{5}{re 41, lf1 0, ru-2216}{41}{}
+{3}{Przepraszam "pana".}{}{5}{re -40, lf1 0, ru-2216}{35}{}
+{4}{Witaj ponownie, Kietzel.}{}{5}{re 41, lf1 1, lf2 0, ru-2216}{58}{}
+{5}{Kietzel, ostatnio stwierdziłeś, że mnie nie lubisz...}{}{5}{re -40, lf1 1, lf2 0, ru-2216}{58}{}
+{6}{Witaj, Kietzel...}{}{5}{re 41, ru2216, GF2658 0, lf3 0}{121}{}
+{7}{Znowu się spotykamy, Kietzel...}{}{5}{re -40, ru2216, GF2658 0, lf3 0}{121}{re 45}
+{8}{Witaj, Kietzel...}{}{5}{re 41, ru2216, GF2658 1, lf4 0}{145}{}
+{9}{Znowu się spotykamy, Kietzel...}{}{5}{re -40, ru2216, GF2658 1, lf4 0}{145}{re 45}
+{10}{Kietzel, czy możesz udzielić mi szkolenia w łucznictwie na stopień mistrzowski?}{}{5}{rq2216, tr0 2, tr0 -2, qu1004 0}{131}{}
+{11}{Muszę jeszcze zbadać te ruiny.}{}{5}{lf2 1, qa1004 1, qb1004 2}{154}{}
+{12}{Udało mi się znaleźć łuk, Kietzel!}{}{5}{in 2001, lf9 0}{156}{}
+{13}{Mam już za sobą badanie ruin, Kietzel, ale nie było w nich łuku.}{}{5}{in 2001, lf9 0}{168}{lf9 1}
+{14}{Mam pieniądze, o które prosiłeś za szkolenie, Kietzel.}{}{5}{$$2000, lf5 1, lf9 1}{181}{}
+{15}{Muszę jeszcze zebrać więcej pieniędzy na szkolenie, Kietzel.}{}{5}{lf5 1, $$-1999, lf9 1}{0}{}
+{16}{Udało mi się poprawić umiejętności, Kietzel.}{}{5}{lf6 1}{184}{}
+{18}{Eee... Witaj.}{}{-4}{re 41, lf1 0, ru-2216}{41}{}
+{19}{Eee... To niemiło.}{}{-4}{re -40, lf1 0, ru-2216}{35}{}
+{20}{Eee... Dobry, Kietzel.}{}{-4}{re 41, lf1 1, lf2 0, ru-2216}{58}{}
+{21}{Kietzel dalej mie nie lubić. Ja przepraszać...}{}{-4}{re -40, lf1 1, lf2 0, ru-2216}{58}{}
+{22}{Eee... Tu ja, Kietzel.}{}{-4}{re 41, ru2216, GF2658 0, lf3 0}{121}{}
+{23}{Eee... Tu ja, Kietzel.}{}{-4}{re -40, ru2216, GF2658 0, lf3 0}{121}{re 45}
+{24}{Eee... Tu ja, Kietzel.}{}{-4}{re 41, ru2216, GF2658 1, lf4 0}{145}{}
+{25}{Eee... Tu ja, Kietzel.}{}{-4}{re -40, ru2216, GF2658 1, lf4 0}{145}{re 45}
+{26}{Kietzel, ja chcieć być mistrz łuka. Ty uczy?}{}{-4}{rq2216, tr0 2, tr0 -2, qu1004 0}{131}{}
+{27}{Eee... Ja jeszcze nie widzieć wszystkich ruin.}{}{-4}{lf2 1, qa1004 1, qb1004 2}{154}{}
+{28}{Ja ma łuk!}{}{-4}{in 2001, lf9 0}{156}{}
+{29}{Eee... Ja widzieć wszystkie ruiny... tam nie być żadnego łuka.}{}{-4}{in 2001, lf9 0}{168}{lf9 1}
+{30}{Ja mieć piniondz dla nauka!}{}{-4}{$$2000, lf5 1, lf9 1}{181}{}
+{31}{Ja trzeba wiencej piniondz dla nauka...}{}{-4}{lf5 1, $$-1999, lf9 1}{0}{}
+{32}{Ja teraz lepiej strzelać z łuka...}{}{-4}{lf6 1}{184}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Nie mam czasu dla takich jak "ty", nieznajomy.}{Nie mam czasu dla takich jak "ty", nieznajoma.}{}{}{}{}
+{36}{Nie było moim celem urazić cię, dobry panie. Jestem tylko zwykłą osobą z daleka, podróżującą po tej wspaniałej krainie.}{}{5}{}{46}{re +5}
+{37}{Eee... Ja przepraszać. Ja daleko wędrować. Ja nie chcieć złościć.}{}{-4}{}{46}{re +5}
+{39}{F:}{}{1}{}{0}{re -2}
+{40}{E:}{}{1}{}{0}{}
+{41}{Proszę mi wybaczyć, panie, ale nie mam czasu na rozmowę.}{Proszę mi wybaczyć, pani, ale nie mam czasu na rozmowę.}{}{}{}{}
+{42}{Nie chcę się narzucać. Jestem tylko kimś, kto podróżuje i szuka informacji.}{}{5}{}{46}{}
+{43}{Ja chodzić daleko. Ja tylko pytać różne rzeczy.}{}{-4}{}{46}{}
+{44}{F:}{}{1}{}{0}{re-2}
+{45}{E:}{}{1}{}{0}{}
+{46}{Podróżnik, tak? I jakie wspaniałe miejsca naszej krainy udało ci się zobaczyć?}{Podróżniczka, tak? I jakie wspaniałe miejsca naszej krainy udało ci się zobaczyć?}{}{}{}{}
+{47}{Wiele ciekawych miejsc, od urokliwych Zamglonych Wzgórz po wspaniałe miasto Tarant.}{}{5}{}{51}{}
+{48}{Ja widzieć Zagmlona Wzgórza i wielki Tarant.}{}{-4}{}{51}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{No proszę, to odległe miejsca. Miło spotkać kogoś, kto też lubi przygody. Obawiam się, że takich jak my jest coraz mniej. Zbyt wielu przedkłada wygody znajomych miejsc i dużych miast nad wolność otwartych, dzikich przestrzeni. Pozwól, że się przedstawię: jestem Kietzel Pierce.}{No proszę, to odległe miejsca. Miło spotkać kogoś, kto też lubi przygody. Obawiam się, że takich jak my jest coraz mniej. Zbyt wielu przedkłada wygody znajomych miejsc i dużych miast nad wolność otwartych, dzikich przestrzeni. Pozwól, że się przedstawię: jestem Kietzel Pierce.}{}{}{}{lf1 1}
+{52}{Bardzo mi miło. Jestem @pcname@.}{}{5}{}{58}{re +2}
+{53}{Jestem @pcname@.}{}{5}{}{58}{}
+{54}{Mnie miło znać Kietzel. Ja @pcname@.}{}{-4}{}{58}{re +2}
+{55}{Ja @pcname@.}{}{-4}{}{58}{}
+{56}{F:}{}{1}{}{0}{re-2}
+{57}{E:}{}{1}{}{0}{}
+{58}{Powiedz mi, @pcname@, czy twoje przygody nadal będą cię wiodły w dalekie strony? Czy też obecna wyprawa dobiega już końca?}{Powiedz mi, @pcname@, czy twoje przygody nadal będą cię wiodły w dalekie strony? Czy też obecna wyprawa dobiega już końca?}{}{}{}{}
+{59}{Myślę, że będę jeszcze sporo podróżować. Czy mogę wiedzieć, czemu pytasz?}{}{5}{}{65}{}
+{60}{Wątpię, aby moje podróże dobiegały kresu. Dlaczego pytasz?}{}{5}{}{65}{}
+{62}{Eee...  Ja więcej łazić. Jeszcze nie koniec.}{}{-4}{}{65}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Zaginął jeden z moich uczniów. Muszę szybko udać się do Kaladonu i nie mam czasu go szukać. Obawiam się, że mogło mu się stać coś złego.}{Zaginął jeden z moich uczniów. Muszę szybko udać się do Kaladonu i nie mam czasu go szukać. Obawiam się, że mogło mu się stać coś złego.}{}{}{}{}
+{66}{Uczniów?}{}{5}{}{71}{}
+{67}{Ty uczy?}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Ależ oczywiście... jestem Mistrzem Łucznictwa. Od czasu do czasu ludzie proszą mnie, żebym ich uczył. Uczę ich za pieniądze lub proszę o wypełnienie dla mnie zadania.  Młodego Dudleya poprosiłem o to drugie.}{Ależ oczywiście... jestem Mistrzem Łucznictwa. Od czasu do czasu ludzie proszą mnie, żebym ich uczył. Uczę ich za pieniądze lub proszę o wypełnienie dla mnie zadania.  Młodego Dudleya poprosiłem o to drugie.}{}{}{}{}
+{72}{A co kazałbyś mi zrobić?}{}{5}{tr0 -1}{77}{}
+{73}{Mistrzu Łucznictwa! Od dawna cię szukam, Kietzel!}{}{5}{tr0 2}{92}{}
+{74}{Co Kietzel chcieć ja zrobić?}{}{-4}{tr0 -1}{77}{}
+{75}{Mistrz od łuka! Ja szukać od dawna! }{}{-4}{tr0 2}{92}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Jeśli przypadkiem go odnajdziesz, powiedz mu, że musiałem na wezwanie Króla udać się do Kaladonu. Niech mnie tam szuka.}{Jeśli przypadkiem go odnajdziesz, powiedz mu, że musiałem na wezwanie Króla udać się do Kaladonu. Niech mnie tam szuka.}{}{}{}{ru2216}
+{78}{Dobrze, zrobię to.}{}{5}{}{84}{re +5}
+{79}{Eee... Ja zrobić.}{}{-4}{}{84}{re +5}
+{82}{F:}{}{1}{}{0}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Dziękuję. Nazywa się Dudley Crosston. To chłopak rasy ludzkiej, przeciętnego wzrostu i postury. Kiedy ostatni raz go widziałem, przed niespełna miesiącem, miał na sobie zwykły strój podróżny, był uzbrojony w łuk i nóż i miał zapasy na dwa tygodnie. Ruszył na północ.}{Dziękuję. Nazywa się Dudley Crosston. To chłopak rasy ludzkiej, przeciętnego wzrostu i postury. Kiedy ostatni raz go widziałem, przed niespełna miesiącem, miał na sobie zwykły strój podróżny, był uzbrojony w łuk i nóż i miał zapasy na dwa tygodnie. Ruszył na północ.}{}{}{}{}
+{85}{Jeśli go spotkam, przekażę mu twoją wiadomość.}{}{5}{}{90}{}
+{86}{Eee... Dobra.}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Dziękuję, @pcname@. Miło mi było cię poznać. Czas mi ruszać do Kaladonu. Oby twoja podróż wiele cię nauczyła. Do widzenia.}{Dziękuję, @pcname@. Miło mi było cię poznać. Czas mi ruszać do Kaladonu. Oby twoja podróż wiele cię nauczyła. Do widzenia.}{}{}{}{lf2 1}
+{91}{E:}{}{1}{}{-9}{}
+{92}{Szukasz mnie? Czy mogę wiedzieć, dlaczego?}{Szukasz mnie? Czy mogę wiedzieć, dlaczego?}{}{}{}{}
+{93}{Powiedziano mi, że możesz mnie wytrenować do stopnia mistrzowskiego w łucznictwie.}{}{5}{}{96}{}
+{94}{Eee... Ja też chcieć być mistrz łuka.}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Och... Widzisz, naprawdę muszę udać się do Kaladonu. Król zażądał mojej obecności, a ja zaraz wyruszam. [Przez chwilę zastanawia się nad problemem, w końcu kiwa głową, jakby podjął decyzję.] No dobrze. Mam dla ciebie propozycję, @pcname@.}{Och... Widzisz, naprawdę muszę udać się do Kaladonu. Król zażądał mojej obecności, a ja zaraz wyruszam. [Przez chwilę zastanawia się nad problemem, w końcu kiwa głową, jakby podjął decyzję.] No dobrze. Mam dla ciebie propozycję, @pcname@.}{}{}{}{}
+{97}{Tak?}{}{5}{}{100}{}
+{98}{Eee... Co chcieć?}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Mój uczeń, Dudley, wykonywał zadanie na moją prośbę. Naturalnie miało mu ono zapewnić stopień mistrza łucznictwa. Skoro zaginął, powierzę ci to samo zadanie w nadziei, że któremuś z was uda się je należycie wykonać. Czy taki układ ci odpowiada?}{Mój uczeń, Dudley, wykonywał zadanie na moją prośbę. Naturalnie miało mu ono zapewnić stopień mistrza łucznictwa. Skoro zaginął, powierzę ci to samo zadanie w nadziei, że któremuś z was uda się je należycie wykonać. Czy taki układ ci odpowiada?}{}{}{}{}
+{101}{Tak. Co mam zrobić?}{}{5}{}{105}{}
+{102}{Eee... Dobra. Co ja zrobić?}{}{-4}{}{105}{}
+{103}{F:}{}{1}{}{0}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Przede wszystkim w trakcie wędrówki wypatruj Dudleya, Dudleya Crosstona. To chłopak rasy ludzkiej, przeciętnego wzrostu i postury. Kiedy ostatni raz go widziałem, przed niespełna miesiącem, miał na sobie zwykły strój podróżny, był uzbrojony w łuk i nóż i miał zapasy na dwa tygodnie. Jeśli go spotkasz, powiedz mu, żeby spotkał się ze mną w Kaladonie, a nie w Czarnokorzeniu.}{Przede wszystkim w trakcie wędrówki wypatruj Dudleya, Dudleya Crosstona. To chłopak rasy ludzkiej, przeciętnego wzrostu i postury. Kiedy ostatni raz go widziałem, przed niespełna miesiącem, miał na sobie zwykły strój podróżny, był uzbrojony w łuk i nóż i miał zapasy na dwa tygodnie. Jeśli go spotkasz, powiedz mu, żeby spotkał się ze mną w Kaladonie, a nie w Czarnokorzeniu.}{}{}{}{}
+{106}{Dobrze... a jakie zadanie mam wykonać?}{}{5}{}{111}{}
+{107}{Eee... Dobra. Co jeszcze ja zrobić?}{}{-4}{}{111}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Na północ stąd leżą ruiny Świątyni Szabo. Wedle legendy w głębi jej komnat zaginął wspaniały łuk zwany Łukiem Eklezjasty. Nie miałem czasu sprawdzić, czy legenda jest prawdziwa, ale uznałem, że będzie to właściwe zadanie dla ucznia aspirującego do miana Mistrza. Właśnie z tym zadaniem wysłałem Dudleya. Czy również zechcesz się go podjąć?}{Na północ stąd leżą ruiny Świątyni Szabo. Wedle legendy w głębi jej komnat zaginął wspaniały łuk zwany Łukiem Eklezjasty. Nie miałem czasu sprawdzić, czy legenda jest prawdziwa, ale uznałem, że będzie to właściwe zadanie dla ucznia aspirującego do miana Mistrza. Właśnie z tym zadaniem wysłałem Dudleya. Czy również zechcesz się go podjąć?}{}{}{}{}
+{112}{Tak.}{}{5}{}{116}{}
+{113}{Eee... Dobra.}{}{-4}{}{116}{}
+{114}{F:}{}{1}{}{0}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Dobrze. Ruiny znajdują się tutaj. [Wskazuje miejsce na twojej mapie.] Niech twoja wędrówka będzie szybka, a zdobyta wiedza cenna. Pamiętaj, będę w Kaladonie. Przynieś mi tam wieści oraz łuk, jeśli istnieje. Na razie żegnaj, @pcname@.}{Dobrze. Ruiny znajdują się tutaj. [Wskazuje miejsce na twojej mapie.] Niech twoja wędrówka będzie szybka, a zdobyta wiedza cenna. Pamiętaj, będę w Kaladonie. Przynieś mi tam wieści oraz łuk, jeśli istnieje. Na razie żegnaj, @pcname@.}{}{}{}{qu1004 2, MM53, re +10, ru2216}
+{117}{Spotkamy się w Kaladonie. Do widzenia.}{}{5}{}{-9}{}
+{118}{Eee... dobra. Pa-pa.}{}{-4}{}{-9}{}
+{119}{E:}{}{1}{}{-9}{}
+{120}{Do widzenia.}{Do widzenia.}{}{}{}{}
+{121}{Och! @pcname@! Z początku cię nie poznałem! Powiedz, czy masz jakieś wieści o Dudleyu?}{Och! @pcname@! Z początku cię nie poznałem! Powiedz, czy masz jakieś wieści o Dudleyu?}{}{}{}{}
+{122}{Nie.}{}{5}{}{125}{}
+{123}{Przykro mi, ale nie udało mi się go spotkać.}{}{5}{}{125}{}
+{124}{Eee... Nie.}{}{-4}{}{125}{}
+{125}{[Wygląda na zasmuconego.] Cóż... bardzo ci dziękuję za wypatrywanie chłopaka. Pozostaje mi mieć nadzieję, że postanowił wrócić do domu i nie uznał za konieczne mnie o tym poinformować. Dziękuję ci, @pcname@.}{[Wygląda na zasmuconego.] Cóż... bardzo ci dziękuję za wypatrywanie chłopaka. Pozostaje mi mieć nadzieję, że postanowił wrócić do domu i nie uznał za konieczne mnie o tym poinformować. Dziękuję ci, @pcname@.}{}{}{}{lf3 1}
+{126}{Nie ma za co. Do widzenia.}{}{5}{tr0 -1}{0}{}
+{127}{Nie ma za co. Czy możesz udzielić mi szkolenia w łucznictwie na stopień mistrzowski, Kietzel?}{}{-4}{tr0 2}{131}{}
+{128}{Eee... Dobra. Pa-pa.}{}{5}{tr0 -1}{0}{}
+{129}{Dobra. Kietzel, ja chcieć być mistrz łuka...}{}{-4}{tr0 2}{131}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{Mogę cię wyszkolić... [Przez chwilę się zastanawia.] Dudley wykonywał zadanie na moją prośbę. Naturalnie miało mu ono zapewnić stopień mistrza łucznictwa. Skoro jeszcze go nie ukończył, powierzę ci to samo zadanie. Czy taki układ ci odpowiada?}{Mogę cię wyszkolić... [Przez chwilę się zastanawia.] Dudley wykonywał zadanie na moją prośbę. Naturalnie miało mu ono zapewnić stopień mistrza łucznictwa. Skoro jeszcze go nie ukończył, powierzę ci to samo zadanie. Czy taki układ ci odpowiada?}{}{}{}{}
+{132}{Tak. Co mam zrobić?}{}{5}{}{136}{}
+{133}{Eee... Dobra. Co ja zrobić?}{}{-4}{}{136}{}
+{134}{F:}{}{1}{}{0}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{Na północ od Czarnokorzenia leżą ruiny świątyni. Wedle legendy w głębi jej komnat zaginął wspaniały łuk. Nie miałem czasu sprawdzić, czy legenda jest prawdziwa, ale uznałem, że będzie to właściwe zadanie dla ucznia aspirującego do miana Mistrza. Właśnie z tym zadaniem wysłałem Dudleya. Czy ty również podejmiesz się tej wyprawy?}{Na północ od Czarnokorzenia leżą ruiny świątyni. Wedle legendy w głębi jej komnat zaginął wspaniały łuk. Nie miałem czasu sprawdzić, czy legenda jest prawdziwa, ale uznałem, że będzie to właściwe zadanie dla ucznia aspirującego do miana Mistrza. Właśnie z tym zadaniem wysłałem Dudleya. Czy ty również podejmiesz się tej wyprawy?}{}{}{}{}
+{137}{Tak.}{}{5}{}{141}{}
+{138}{Eee... Dobra.}{}{-4}{}{141}{}
+{139}{F:}{}{1}{}{0}{}
+{140}{E:}{}{1}{}{0}{}
+{141}{Dobrze. Ruiny znajdują się tutaj. [Wskazuje miejsce na twojej mapie.] Niech twoja wędrówka będzie szybka, a zdobyta wiedza cenna. Przez jakiś czas będę w Kaladonie. Przynieś mi tu łuk, jeśli istnieje. Na razie żegnaj, @pcname@.}{Dobrze. Ruiny znajdują się tutaj. [Wskazuje miejsce na twojej mapie.] Niech twoja wędrówka będzie szybka, a zdobyta wiedza cenna. Przez jakiś czas będę w Kaladonie. Przynieś mi tu łuk, jeśli istnieje. Na razie żegnaj, @pcname@.}{}{}{}{qu1004 2, MM53, re +10, ru2216}
+{142}{Wrócę tu z nim niebawem. Do widzenia.}{}{5}{}{0}{}
+{143}{Eee... dobra. Pa-pa.}{}{-4}{}{0}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{Och! @pcname@! Z początku cię nie poznałem! Powiedz, czy masz jakieś wieści o Dudleyu?}{Och! @pcname@! Z początku cię nie poznałem! Powiedz, czy masz jakieś wieści o Dudleyu?}{}{}{}{}
+{146}{Mam! Udało mi się odnaleźć go w Dernholmie. Wstąpił tam do straży łuczniczej.}{}{5}{}{148}{}
+{147}{Ta! On w Dernholm. On tam strażować i strzelać z łuka.}{}{-4}{}{148}{}
+{148}{[Widać, że twoje słowa przyniosły mu ulgę, a zarazem go rozdrażniły.] Dernholm! ...Wstąpił do służby królewskiej, tak? Cóż! Chłopak mógł przynajmniej poinformować mnie o swoim zamiarze, żebym się nie martwił! ...Dziękuję ci, @pcname@! Dziękuję, że poświęciłeś czas, by przynieść mi te wieści. Wielki ciężar spadł mi z serca.}{[Widać, że twoje słowa przyniosły mu ulgę, a zarazem go rozdrażniły.] Dernholm! ...Wstąpił do służby królewskiej, tak? Cóż! Chłopak mógł przynajmniej poinformować mnie o swoim zamiarze, żebym się nie martwił! ...Dziękuję ci, @pcname@! Dziękuję, że poświęciłaś czas, by przynieść mi te wieści. Wielki ciężar spadł mi z serca.}{}{}{}{lf4 1, rq2216, xp 5}
+{149}{Nie ma za co. Żegnaj, Kietzel.}{}{5}{tr0 -1}{0}{}
+{150}{Nie ma za co. Czy możesz udzielić mi szkolenia w łucznictwie na stopień mistrzowski, Kietzel?}{}{-4}{tr0 2}{131}{}
+{151}{Eee... Dobra. Pa-pa.}{}{5}{tr0 -1}{0}{}
+{152}{Dobra. Kietzel, ja chcieć być mistrz łuka. Ty uczyć?}{}{-4}{tr0 2}{131}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Koniecznie chcę się przekonać, czy ten łuk istnieje. Proszę, @pcname@, nie zwlekaj.}{Koniecznie chcę się przekonać, czy ten łuk istnieje. Proszę, @pcname@, nie zwlekaj.}{}{}{}{}
+{155}{E:}{}{1}{}{0}{}
+{156}{Wspaniale! Proszę, pozwól mi się mu przyjrzeć. [Bierze od ciebie łuk, zachwycając się jego doskonałym wykonaniem i pięknem.] Wspaniałe dzieło, doprawdy wspaniałe. Bardzo ci dziękuję. Natychmiast rozpoczniemy szkolenie. Pokaż mi, jaką przyjmujesz postawę z łukiem.}{Wspaniale! Proszę, pozwól mi się mu przyjrzeć. [Bierze od ciebie łuk, zachwycając się jego doskonałym wykonaniem i pięknem.] Wspaniałe dzieło, doprawdy wspaniałe. Bardzo ci dziękuję. Natychmiast rozpoczniemy szkolenie. Pokaż mi, jaką przyjmujesz postawę z łukiem.}{}{}{}{qu1004 4, in 2001}
+{157}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 18}{189}{}
+{158}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 -17}{166}{}
+{159}{[Kietzel poprawia twoją postawę i pokazuje ci, jak skorygować celowanie. Następnie demonstruje ci kilka nowych technik, dzięki którym lepiej posługujesz się łukiem.] Twoje szkolenie dobiegło końca, @pcname@. Życzę ci powodzenia w podróży. Do widzenia.}{[Kietzel poprawia twoją postawę i pokazuje ci, jak skorygować celowanie. Następnie demonstruje ci kilka nowych technik, dzięki którym lepiej posługujesz się łukiem.] Twoje szkolenie dobiegło końca, @pcname@. Życzę ci powodzenia w podróży. Do widzenia.}{}{}{}{tr0 3, rq2162, rp1012}
+{160}{Dziękuję ci, Kietzel. Do widzenia.}{}{5}{}{0}{}
+{161}{Eee... Dzięki, Kietzel. Pa-pa.}{}{-4}{}{0}{}
+{162}{E:}{}{1}{}{0}{}
+{165}{Myślisz, że możesz się ze MNĄ mierzyć, łotrze!?}{Myślisz, że możesz się ze MNĄ mierzyć, łajdaczko!?}{}{}{}{}
+{166}{[Przez chwilę ocenia twoje umiejętności.] Przykro mi to mówić, @pcname@, ale nie sądzę, żebyś miał już dość umiejętności, by zostać Mistrzem Łucznictwa. Proszę, wyrusz w teren i ćwicz strzelanie z łuku. Gdy twoje umiejętności dostatecznie wzrosną, wróć do mnie, a wtedy cię wyszkolę.}{[Przez chwilę ocenia twoje umiejętności.] Przykro mi to mówić, @pcname@, ale nie sądzę, żebyś miała już dość umiejętności, by zostać Mistrzynią Łucznictwa. Proszę, wyrusz w teren i ćwicz strzelanie z łuku. Gdy twoje umiejętności dostatecznie wzrosną, wróć do mnie, a wtedy cię wyszkolę.}{}{}{}{lf6 1}
+{167}{E:}{}{1}{}{0}{}
+{168}{Przykro mi. Mam nadzieję, że przynajmniej udało ci się znaleźć jakieś bogactwa, dzięki którym podróż się opłaciła. Cóż, zwykle za moje usługi pobieram od uczniów opłatę 5000 sztuk złota. Ale z uwagi na to, że (wprawdzie bezowocnie) wykonałeś dla mnie zadanie, obniżę tę sumę do 2000 sztuk złota. Czy masz odpowiednie fundusze, by rozpocząć szkolenie, @pcname@?}{Przykro mi. Mam nadzieję, że przynajmniej udało ci się znaleźć jakieś bogactwa, dzięki którym podróż się opłaciła. Cóż, zwykle za moje usługi pobieram od uczniów opłatę 5000 sztuk złota. Ale z uwagi na to, że (wprawdzie bezowocnie) wykonałaś dla mnie zadanie, obniżę tę sumę do 2000 sztuk złota. Czy masz odpowiednie fundusze, by rozpocząć szkolenie, @pcname@?}{}{}{}{qu1004 6}
+{169}{2000! To trochę dużo, zważywszy na wyprawę, którą trzeba mi było odbyć.}{}{5}{}{175}{re-5}
+{170}{Tak. Proszę. [Wręcz mu 2000 monet.]}{}{5}{$$2000}{181}{}
+{171}{Wrócę później, kiedy uzupełnię braki finansowe.}{}{5}{$$-1999}{0}{lf5 1}
+{172}{2000! To być za dużo!}{}{-4}{}{175}{re-5}
+{173}{Eee... dobra. [Wręcz mu 2000 monet.]}{}{-4}{$$2000}{181}{}
+{174}{Eee... Ja iść po więcej piniondz. Potem wrócić.}{}{-4}{$$-1999}{0}{lf5 1}
+{175}{Taka jest moja cena, @pcname@. Moja wiedza i umiejętności są wartościowe. Myślę, że należy mi się wdzięczność za to, że dla ciebie obniżam cenę!}{Taka jest moja cena, @pcname@. Moja wiedza i umiejętności są wartościowe. Myślę, że należy mi się wdzięczność za to, że dla ciebie obniżam cenę!}{}{}{}{}
+{176}{Dobrze. Proszę. [Wręcz mu 2000 monet.]}{}{5}{$$2000}{181}{}
+{177}{Wrócę później, kiedy uzupełnię braki finansowe.}{}{5}{$$-1999}{0}{lf5 1}
+{178}{Eee... Dobra. [Wręcz mu 2000 monet.]}{}{-4}{$$2000}{181}{}
+{179}{Eee... Ja iść po więcej piniondz. Potem wrócić.}{}{-4}{$$-1999}{0}{lf5 1}
+{180}{F:}{}{1}{}{0}{re-5}
+{181}{Jestem ci dozgonnie wdzięczny. Natychmiast rozpoczniemy trening. Pokaż mi swoją postawę przy strzale z łuku.}{Jestem ci dozgonnie wdzięczny. Natychmiast rozpoczniemy trening. Pokaż mi swoją postawę przy strzale z łuku.}{}{}{}{$$-2000, lf5 0}
+{182}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 18}{159}{}
+{183}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 -17}{166}{}
+{184}{Bardzo dobrze, @pcname@. Pokaż mi jeszcze raz swoją postawę przy strzale z łuku.}{Bardzo dobrze, @pcname@. Pokaż mi jeszcze raz swoją postawę przy strzale z łuku.}{}{}{}{}
+{185}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 18}{159}{}
+{186}{[Trzymasz łuk, jak przy celowaniu w punkt po drugiej stronie pomieszczenia.]}{}{1}{sk0 -17}{}{fl 187}
+{187}{Obawiam się, że musisz jeszcze trochę potrenować, @pcname@. Nie jesteś jeszcze gotów.}{Obawiam się, że musisz jeszcze trochę potrenować, @pcname@. Nie jesteś jeszcze gotowa.}{}{}{}{}
+{188}{Spotkamy się w Kaladonie, @pcname@. Do widzenia.}{Spotkamy się w Kaladonie, @pcname@.  Do widzenia.}{}{}{}{}
+{189}{[Kietzel poprawia twoją postawę i pokazuje ci, jak celować. Następnie demonstruje kilka nowych technik, dzięki którym lepiej władasz łukiem.] Twoje szkolenie dobiegło końca, @pcname@. Dziękuję ci za ten wspaniały łuk. Życzę ci powodzenia w podróży. Żegnaj.}{[Kietzel poprawia twoją postawę i pokazuje ci, jak celować. Następnie demonstruje kilka nowych technik, dzięki którym lepiej władasz łukiem.] Twoje szkolenie dobiegło końca, @pcname@. Dziękuję ci za ten wspaniały łuk. Życzę ci powodzenia w podróży. Żegnaj.}{}{}{}{tr0 3, rq2162, rp1012}
+{190}{Dziękuję, Kietzel. Żegnaj.}{}{5}{}{0}{}
+{191}{Dziękuję, ale chyba wezmę teraz ten łuk z powrotem...}{}{5}{}{}{co, fl 165}
+{192}{Yyy... Dzięka, Kijesel. Pa, pa.}{}{-4}{}{0}{}
+{193}{Yyy... Dzięka... Ale ja chyba chcieć ten łuk z powrotem...}{}{-4}{}{}{co, fl 165}
+{194}{E:}{}{1}{}{0}{}

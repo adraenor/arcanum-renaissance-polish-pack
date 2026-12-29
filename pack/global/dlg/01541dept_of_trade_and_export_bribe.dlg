@@ -1,0 +1,18 @@
+{1}{Witam pana. Czy mogę zająć panu chwilę?}{Dziękuję, że się zatrzymałaś.  Czy możemy porozmawiać?}{}{}{}{}
+{2}{Proszę.}{}{5}{}{5}{}
+{3}{Nie. Muszę bezzwłocznie udać się do komnaty doradców.}{}{5}{}{8}{}
+{5}{[Uśmiecha się niemal drapieżnie.  Jest bardzo ładna.]  Jestem taka zadowolona, że zdecydowałeś się poświęcić mi swój czas.  [Przysuwa się bliżej do ciebie; czujesz zapach jej perfum.]  Reprezentuję Ministerstwo Handlu i Eksportu Kaladonu.}{[Uśmiecha się niemal drapieżnie.  Jest bardzo ładna.]  Jestem taka zadowolona, że zdecydowałaś się poświęcić mi swój czas.  [Przysuwa się bliżej do ciebie; czujesz zapach jej perfum.]  Reprezentuję Ministerstwo Handlu i Eksportu Kaladonu.}{}{}{}{}
+{6}{Jak mogę pomóc?}{}{5}{}{15}{}
+{8}{[Wydaje się nieco zniechęcona, ale kładzie ci rękę na ramieniu.] Jestem pewna, że zechcesz zobaczyć... to znaczy usłyszeć, co mam do zaoferowania...}{[Wydaje się nieco zniechęcona, ale kładzie ci rękę na ramieniu.] Jestem pewna, że zechcesz zobaczyć... to znaczy usłyszeć, co mam do zaoferowania...}{}{}{}{}
+{9}{Hmm.  Może jednak możemy chwilę porozmawiać...}{}{5}{}{5}{}
+{10}{Przecież mówię... Nie mam czasu na takie rzeczy...}{}{5}{}{12}{}
+{12}{[Patrzy na ciebie namiętnie.]  Myślę, że pożałujesz swojej rezygnacji z tego, co mogłam ci dać.  Ale jestem cierpliwą kobietą... Wróć, kiedy zechcesz, zanim zaczną się negocjacje, a ja... opowiem ci ...o całej sprawie.}{[Patrzy na ciebie namiętnie.]  Myślę, że pożałujesz swojej rezygnacji z tego, co mogłam ci dać.  Ale jestem cierpliwą kobietą... Wróć, kiedy zechcesz, zanim zaczną się negocjacje, a ja... opowiem ci... o całej sprawie.}{}{}{}{}
+{15}{Och, mogłabym wymyślić tak wiele sposobów, ale w tej chwili myślę, że dla wszystkich najlepiej byłoby dojść do kompromisu w sprawie kaladońskich szlaków żeglugowych. Uważam, że Kaladon ma prawo pobierać opłatę nawet od członków Zjednoczonego Królestwa. Opłata byłaby pobierana bezterminowo. [Przysuwa się bliżej, prawie szepcze ci do ucha.] Zgadzasz się, prawda...?}{Och, mogłabym wymyślić tak wiele sposobów, ale w tej chwili myślę, że dla wszystkich najlepiej byłoby dojść do kompromisu w sprawie kaladońskich szlaków żeglugowych. Uważam, że Kaladon ma prawo pobierać opłatę nawet od członków Zjednoczonego Królestwa. Opłata byłaby pobierana bezterminowo. [Przysuwa się bliżej, prawie szepcze ci do ucha.] Zgadzasz się, prawda...?}{}{}{}{gf2241 1}
+{16}{Jakie będą korzyści z mojej zgody?}{}{5}{}{18}{}
+{18}{[Przyciska się do ciebie. Przez materiał sukni czujesz jej okrągłości.] Korzyści mogłoby być wiele, ale mogę ci zagwarantować 800 sztuk złota. [Patrzy ci prosto w oczy.]}{[Przyciska się do ciebie. Przez materiał sukni czujesz jej okrągłości.] Korzyści mogłoby być wiele, ale mogę ci zagwarantować 800 sztuk złota. [Patrzy ci prosto w oczy.]}{}{}{}{}
+{19}{To brzmi interesująco.  Zastanowię się...}{}{5}{}{}{lf1 1, fl 21}
+{21}{Nie mogę się doczekać, żeby zobaczyć, jak się... spiszesz. Jeśli ci się powiedzie, wróć tu po nagrodę...}{Z przyjemnością oczekuję naszego następnego spotkania.  Jeśli ci się powiedzie, wróć tu po nagrodę...}{}{}{}{}
+{23}{Ach... widzę, że wróciłeś. I tak świetnie się spisałeś. [Nachyla się nad tobą, oddychając ci do ucha, gdy wręcza ci sakwę pełną złota.] Nasze spotkanie sprawiło mi ogromną przyjemność. Do widzenia...}{Ach... widzę, że wróciłaś. I tak świetnie się spisałaś. [Nachyla się nad tobą, oddychając ci do ucha, gdy wręcza ci sakwę pełną złota.] Nasze spotkanie sprawiło mi ogromną przyjemność. Do widzenia...}{}{}{}{$$800}
+{24}{Dziękuję i do widzenia...}{}{5}{}{0}{lf2 1}
+{26}{Na zawsze zachowam wspomnienie o panu. Nie wątpię, że będzie mnie rozgrzewało w nocy...}{Na zawsze zachowam wspomnienie o pani. Nie wątpię, że będzie mnie rozgrzewało w nocy...}{}{}{}{}
+

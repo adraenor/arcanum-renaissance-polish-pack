@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witam pana. Czy mogę spytać, w której szkole osiągnął pan mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, wielki czarodzieju?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, jeśli czujesz się urażony, magu. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę się spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczny jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie, proszę pana.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Gavinie? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Mistrzu Gavinie, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uch! ...Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Wybacz, że przeszkadzam, mistrzu Gavinie. Czy mogę zadać ci pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Mistrzu Gavinie, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywasz?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywasz, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Gavinie, moje umiejętności w Szkole Białej Nekromancji się poprawiły.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{19}{Mistrzu Gavinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Chcę osiągnąć mistrzostwo w Szkole Białej Nekromancji.}{}{5}{gf2411 0, ma30, lf1 1, sc12 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, mistrzu Gavinie.}{}{5}{LF7 1, gf2424 0}{115}{}
+{22}{Panie, próba mistrzowska Białej Nekromancji ukończona!}{}{5}{gf2424 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jam jest Bilko Gavin, Mistrz Białej Nekromancji. Jak mogę ci pomóc?}{Jam jest Bilko Gavin, Mistrz Białej Nekromancji. Jak mogę ci pomóc?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt pana poznać.}{}{5}{sc12 1, sc12 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt pana poznać.}{}{5}{sc12 5, lf5 0}{78}{}
+{31}{Czy uważasz, że technika jest zagrożeniem dla magii?}{}{5}{sc12 0, lf3 0}{65}{}
+{32}{Proszę pana, czy mógłby pan opowiedzieć mi o Białej Nekromancji?}{}{5}{sc12 0, lf2 0}{57}{}
+{33}{Co to biała ne-kromka-nacja?}{}{-4}{sc12 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika szkodzić magia?}{}{-4}{sc12 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc12 0}{0}{}
+{36}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{37}{Mistrzu Gavinie, moje umiejętności w Szkole Białej Nekromancji się poprawiły.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{38}{Mistrzu Gavinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Białej Nekromancji.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{40}{Czy uważasz, że technika jest zagrożeniem dla magii?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, mistrzu Gavinie, opowiedz mi o Białej Nekromancji.}{}{5}{lf2 0}{57}{}
+{42}{Co to biała ne-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika szkodzić magia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś więcej?}{Czy potrzebujesz czegoś więcej?}{}{}{}{}
+{47}{Mistrzu Gavinie, moje umiejętności w Szkole Białej Nekromancji się poprawiły.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{48}{Mistrzu Gavinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Białej Nekromancji.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{50}{Czy uważasz, że technologia jest zagrożeniem dla magii?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, mistrzu Gavinie, opowiedz mi o Białej Nekromancji.}{}{5}{lf2 0}{57}{}
+{52}{Nie, panie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co to biała ne-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika szkodzić magia?}{}{-4}{lf3 0}{65}{}
+{55}{Nie-e.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Szkoła Białej Nekromancji wykorzystuje magię do natychmiastowego uzdrawiania. To magia o niezrównanej mocy, gdyż potrafi przezwyciężyć słabości śmiertelnych ciał, pokonując nawet śmierć.}{Szkoła Białej Nekromancji wykorzystuje magię do natychmiastowego uzdrawiania. To magia o niezrównanej mocy, gdyż potrafi przezwyciężyć słabości śmiertelnych ciał, pokonując nawet śmierć.}{}{}{}{lf2 1}
+{58}{Niezwykłe osiągnięcie! Bez wątpienia najwspanialsza ze wszystkich magii, proszę pana.}{}{5}{}{46}{re+2}
+{59}{Bardzo interesujące...}{}{5}{}{46}{}
+{60}{Ha! Nie potrzebuję magii, żeby się wyleczyć... Słyszałeś kiedyś o medycynie?}{}{5}{ma-29}{46}{re-2}
+{61}{Czy uważasz, że technika jest zagrożeniem dla magii?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika szkodzić magia?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Wcale nie, @pcname@. Choć atrakcyjna, technologia nigdy nie będzie w stanie leczyć ciała w takim samym stopniu jak magia... Gdy ludzie zdadzą sobie z tego sprawę, znów uznają magię za jedyną prawdziwą metodę leczenia, pozostawiając technologię daleko w tyle.}{Wcale nie, @pcname@. Choć atrakcyjna, technologia nigdy nie będzie w stanie leczyć ciała w takim samym stopniu jak magia... Gdy ludzie zdadzą sobie z tego sprawę, znów uznają magię za jedyną prawdziwą metodę leczenia, pozostawiając technologię daleko w tyle.}{}{}{}{lf3 1}
+{66}{Tak. Całym sercem się z tobą zgadzam, Mistrzu Gavinie.}{}{5}{}{46}{re+3}
+{67}{Proponuję, byś się dokładniej przyjrzał sprawie, ponieważ teraz jesteś w błędzie.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Proszę pana, czy mógłby pan opowiedzieć mi o Białej Nekromancji?}{}{5}{lf2 0}{57}{}
+{70}{Co to biała ne-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Miło mi ujrzeć w tobie adepta Białej Nekromancji. Jest to zdecydowanie najbardziej przydatna magia. Ja również czuję się zaszczycony, że mogę poznać kogoś takiego jak ty.}{Miło mi ujrzeć w tobie adeptkę Białej Nekromancji. Jest to zdecydowanie najbardziej przydatna magia. Ja również czuję się zaszczycony, że mogę poznać kogoś takiego jak ty.}{}{}{}{lf4 1}
+{74}{Dziękuję. Czy uważasz, że technologia jest zagrożeniem dla magii?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję, panie. Czy mógłby mi pan powiedzieć więcej o Białej Nekromancji?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję, mistrzu Gavinie.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Cieszę się, że władasz wszystkimi zaklęciami Białej Nekromancji. Gratuluję osiągnięcia. Twoja moc uzdrawiania musi być bardzo pożądana. Jeśli wolno spytać, czy trudno było ci nauczyć się zaklęcia Wskrzeszenia?}{Cieszę się, że władasz wszystkimi zaklęciami Białej Nekromancji. Gratuluję osiągnięcia. Twoja moc uzdrawiania musi być bardzo pożądana. Jeśli wolno spytać, czy trudno było ci nauczyć się zaklęcia Wskrzeszenia?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, panie. Wierzę jednak, że wysiłek się opłacił.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, panie. Wydaje mi się jednak, że wysiłek się opłacił.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, panie. Wydaje mi się jednak, że wysiłek się opłacił.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Chociaż opanowałeś każde zaklęcie Białej Nekromancji, wyczuwam słabość twojej aury magicznej. Przypuszczam, że studiowałeś także technikę. [Spogląda z lekką dezaprobatą.] Jeśli kiedyś zechcesz poprawić swe umiejętności magiczne, wróć do mnie. Być może masz jeszcze czego się nauczyć.}{Chociaż opanowałaś każde zaklęcie Białej Nekromancji, wyczuwam słabość twojej aury magicznej. Przypuszczam, że studiowałaś także technikę. [Spogląda z lekką dezaprobatą.] Jeśli kiedyś zechcesz poprawić swe umiejętności magiczne, wróć do mnie. Być może masz jeszcze czego się nauczyć.}{}{}{}{lf8 1}
+{90}{Czy uważasz, że technika jest zagrożeniem dla magii?}{}{5}{lf3 0}{65}{}
+{91}{Wolę zachować równowagę między magią a technologią, mistrzu Gavinie.}{}{5}{}{46}{re-2}
+{92}{Panie, sądzę, że z czasem technologia stanie się podstawą naszego życia.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Wyczuwam, że twoja magia jest silna, @pcname@... Zastanawiam się, czy chciałbyś zostać Mistrzem Białej Nekromancji?}{Wyczuwam, że twoja magia jest silna, @pcname@... Zastanawiam się, czy chciałabyś zostać Mistrzynią Białej Nekromancji?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie czuję się jeszcze na siłach, Mistrzu Gavinie.}{}{5}{}{46}{}
+{99}{F:}{}{1}{}{0}{re-2}
+{100}{E:}{}{1}{}{0}{}
+{101}{Mistrzostwo wymaga, abyś najpierw przeszedł bardzo trudny test. Jeśli ci się to uda, zostaniesz nagrodzony umiejętnością rzucania wszystkich zaklęć Białej Nekromancji dwukrotnie mniejszym wysiłkiem... Czy chciałbyś podejść do testu?}{Mistrzostwo wymaga, abyś najpierw przeszła bardzo trudny test. Jeśli ci się to uda, zostaniesz nagrodzona umiejętnością rzucania wszystkich zaklęć Białej Nekromancji dwukrotnie mniejszym wysiłkiem... Czy chciałabyś podejść do testu?}{}{}{}{}
+{102}{Tak, proszę pana.}{}{5}{}{106}{}
+{103}{Tak!}{}{5}{}{106}{}
+{104}{Nie sądzę, Mistrzu.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Białej Nekromancji ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Białej Nekromancji ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, proszę pana.}{}{5}{}{111}{}
+{108}{Muszę to przemyśleć, proszę pana.}{}{5}{}{46}{}
+{109}{Nie, proszę pana, dziękuję.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{}{}{}{in-2844, lf7 1, gf2411 1}
+{112}{Dziękuję, Mistrzu Gavinie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś gotów, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś gotowa, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i wykonam ten test. Dziękuję.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Tylko niewielu mogłem pogratulować takiego sukcesu. Poczujesz niedługo, że twoja moc w naszej szkole została dwukrotnie powiększona. Niech twoja magia roztacza nad tobą wiele radości i sprzyja dobremu zdrowiu do dni ostatnich!}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Tylko niewielu mogłem pogratulować takiego sukcesu. Poczujesz niedługo, że twoja moc w naszej szkole została dwukrotnie powiększona. Niech twoja magia roztacza nad tobą wiele radości i sprzyja dobremu zdrowiu do dni ostatnich!}{}{}{}{lf9 1}
+{120}{Dziękuję, Mistrzu Gavinie.}{}{5}{}{0}{}
+{121}{Dziękuję, Mistrzu Gavinie. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+

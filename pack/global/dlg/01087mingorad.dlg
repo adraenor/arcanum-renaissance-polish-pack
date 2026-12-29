@@ -1,0 +1,386 @@
+{1}{G: 1 20, 2 20, 3 20, 5 20, 6 20, 7 30, 8 30, 9 2}{G: 1 20, 2 20, 3 20, 5 20, 6 20, 7 30, 8 30, 9 2}{}{1}{}{ }
+{2}{Gdy moi strażnicy poinformowali mnie, że siepacz Ręki Molochańskiej pragnie się ze mną zobaczyć, nie mogłam dojść, o czym też miałbyś ze mną mówić.}{Gdy moi strażnicy poinformowali mnie, że siepaczka Ręki Molochańskiej pragnie się ze mną zobaczyć, nie mogłam dojść, o czym też miałabyś ze mną mówić.}{}{2}{}{gf2001 1 }
+{3}{Chcę złożyć raport z poszukiwań osoby, która przeżyła katastrofę sterowca.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{4}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{5}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{8}{Ty wygnać krasnoludy, nie?}{}{-4}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{9}{Ty wygnać krasnoludy, nie?}{}{-4}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{10}{Ja tu mówić o mnie... eee... to znaczy o osoba z katastrofa sterowca.}{}{-4}{}{55}{ }
+{11}{Nie służę Ręce Molochańskiej. Chcę się przyłączyć do was.}{}{5}{na -100, gf1096 0}{216}{ }
+{12}{Ja nie Ręka. Ja chcieć do was.}{}{-4}{na -100, gf1096 0}{216}{ }
+{14}{E:}{}{-4}{}{0}{ }
+{15}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{20}{Dlaczego siepacz Ręki Molochańskiej stoi w mojej komnacie, popisując się zdolnościami magicznymi?}{Dlaczego siepaczka Ręki Molochańskiej stoi w mojej komnacie, popisując się zdolnościami magicznymi?}{}{3}{}{gf2001 1 }
+{21}{Proszę o wybaczenie. Jestem tu, gdyż potrzebuję pewnych informacji.}{}{5}{}{40}{ }
+{29}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{30}{Czy to normalne u zabójców Ręki Molochańskiej, że ściągają na siebie uwagę nieodpowiednim strojem?}{Czy to normalne u zabójców Ręki Molochańskiej, że ściągają na siebie uwagę nieodpowiednim strojem?}{}{4}{}{gf2001 1 }
+{31}{Proszę o wybaczenie. Jestem tu, gdyż potrzebuję pewnych informacji.}{}{5}{}{40}{ }
+{32}{Ja przepraszać, ale musieć zapytać.}{}{-4}{}{40}{ }
+{38}{E:}{}{-4}{}{0}{ }
+{39}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{40}{Tak, o co chodzi? Wykrztuś to wreszcie, jestem zajęta. Mam niewiele czasu dla takich najemników jak ty.}{Tak, o co chodzi? Wykrztuś to wreszcie, jestem zajęta. Mam niewiele czasu dla takich najemników jak ty.}{}{5}{}{ }
+{41}{Chcę złożyć raport z poszukiwań osoby, która przeżyła katastrofę sterowca.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{42}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{43}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{46}{Ty wygnać krasnoludy, nie?}{}{-4}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{47}{Ty wygnać krasnoludy, nie?}{}{-4}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{48}{Ja tu gadać o mnie... eee... znaczy o osoba, co przeżyć katastrofa latajoncego statku.}{}{-4}{}{55}{ }
+{49}{Nie służę Ręce Molochańskiej. Chcę się przyłączyć do was.}{}{5}{na -100, gf1096 0}{216}{ }
+{50}{Ja nie Ręka. Ja chcieć do was.}{}{-4}{na -100, gf1096 0}{216}{ }
+{52}{E:}{}{-4}{}{0}{ }
+{53}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{55}{Znając sławę Ręki, zakładam, że jesteś tu, by donieść mi, iż odnaleziono i zgładzono osobę ocalałą z katastrofy?}{Znając sławę Ręki, zakładam, że jesteś tu, by donieść mi, iż odnaleziono i zgładzono osobę ocalałą z katastrofy?}{}{6}{}{lf10 1 }
+{56}{Niezupełnie. W sprawę wmieszali się Panarii.}{}{12}{gf2004 1, lf9 0}{66}{ }
+{57}{Zgadza się. Zlecenie zostało wypełnione przeze mnie, osobiście.}{}{5}{ps12, lf1 0}{151}{lf5 1 }
+{58}{Zgadza się. Zlecenie zostało wypełnione przeze mnie, osobiście.}{}{5}{ps-11}{295}{re-5, lf5 1 }
+{59}{Mamy kłopot z odnalezieniem osoby ocalałej z katastrofy.}{}{5}{}{265}{lf5 1 }
+{60}{To ja jestem osobą ocalałą z katastrofy. Dlaczego próbujecie mnie zabić?}{}{10}{ch15}{247}{lf5 1 }
+{62}{Ja... eee... zabić osoba z katastrofa sterowca.}{}{-4}{}{295}{ }
+{63}{Gupie Pa-na-rje myśleć, że tamten z latajoncego statku być Nasrodin?}{}{-4}{lf9 0}{71}{ }
+{64}{E:}{}{-4}{}{0}{lf10 0 }
+{65}{Muszę jeszcze dokładniej to zbadać. Do widzenia.}{}{5}{}{0}{lf10 0 }
+{66}{Wmieszali się? W jaki sposób? [Uśmiecha się do siebie, jakbyś powiedział coś zabawnego. Nie masz pewności, ale wydaje ci się, że się tobą bawi.]}{Wmieszali się? W jaki sposób? [Uśmiecha się do siebie, jakbyś powiedziała coś zabawnego. Nie masz pewności, ale wydaje ci się, że się tobą bawi.]}{}{7}{}{ }
+{67}{Wierzą, że to on jest spełnieniem jakiejś przepowiedni.}{1}{5}{}{71}{ }
+{68}{Wierzą, że to ona jest spełnieniem jakiejś przepowiedni.}{0}{5}{}{71}{ }
+{71}{Nie sądzę, żebyśmy musieli się przejmować Panarii. Są niegroźni.}{Nie sądzę, żebyśmy musieli się przejmować Panarii. Są niegroźni.}{}{8}{}{lf9 1 }
+{72}{Skąd ta pewność? Sądzę, że ukrywają go przed nami.}{1}{5}{}{78}{ }
+{73}{Skąd ta pewność? Sądzę, że ukrywają ją przed nami.}{0}{5}{}{78}{ }
+{74}{Dobra. Eeee... Gdzie być krasnoludy z Czarna Góra?}{}{-4}{}{328}{ }
+{77}{E:}{}{1}{}{0}{ }
+{78}{Myślę, że szukasz byle jakiego pretekstu, by usprawiedliwić fakt, że Ręka nie jest w stanie odnaleźć osoby ocalałej z katastrofy.}{Myślę, że szukasz byle jakiego pretekstu, by usprawiedliwić fakt, że Ręka nie jest w stanie odnaleźć osoby ocalałej z katastrofy.}{}{9}{}{lf16 1 }
+{79}{Jak śmiesz oskarżać Rękę Molochańską o podstęp!}{}{5}{}{347}{re -10 }
+{80}{Jesteśmy efektywniejsi, gdy daje nam się wszystkie potrzebne informacje.}{}{5}{ps12, lf1 0}{86}{ }
+{81}{Jesteśmy efektywniejsi, gdy daje nam się wszystkie potrzebne informacje.}{}{5}{ps-11}{211}{re -5 }
+{85}{W takim razie najlepiej będzie, jeśli wznowię poszukiwania osoby ocalałej z katastrofy. Do widzenia.}{}{5}{}{0}{lf5 1 }
+{86}{[Długo przygląda ci się uważnie, zanim odpowie.] I cóż, twoim zdaniem, przed tobą ukrywamy?}{[Długo przygląda ci się uważnie, zanim odpowie.] I cóż, twoim zdaniem, przed tobą ukrywamy?}{}{10}{}{ }
+{87}{Istnieje jakiś związek między wygnaniem Klanu Czarnej Góry a osobą ocalałą z katastrofy.}{}{5}{}{93}{ }
+{88}{Musimy wiedzieć, dokąd wygnano Klan Czarnej Góry.}{}{5}{ra -2}{191}{lf3 1 }
+{89}{Musimy wiedzieć, dokąd wygnano Klan Czarnej Góry.}{}{5}{ra2}{305}{lf3 1 }
+{93}{Co ten ewentualny związek miałby wspólnego z odnalezieniem i zgładzeniem osoby ocalałej z katastrofy?}{Co ten ewentualny związek miałby wspólnego z odnalezieniem i zgładzeniem osoby ocalałej z katastrofy?}{}{11}{}{ }
+{94}{Musimy wiedzieć, jak pracuje umysł ofiary, by móc przewidzieć jej posunięcia.}{1}{5}{}{101}{ }
+{95}{Nie wyobrażaj sobie, że wiesz, jak działa Ręka.}{}{5}{}{338}{re -10 }
+{96}{Musimy wiedzieć, jak pracuje umysł ofiary, by móc przewidzieć jej posunięcia.}{0}{5}{}{101}{ }
+{101}{Jedynym "związkiem" byłaby informacja, którą krasnolud-uciekinier przekazał osobie ocalałej. Sądzimy, że nic o sobie nie wiedzieli, zanim weszli na pokład sterowca.}{Jedynym "związkiem" byłaby informacja, którą krasnolud-uciekinier przekazał osobie ocalałej. Sądzimy, że nic o sobie nie wiedzieli, zanim weszli na pokład sterowca.}{}{12}{}{ }
+{102}{To bardzo ciekawe. Skąd konkretnie uciekł ten krasnolud?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{103}{Jakiego rodzaju informacje krasnolud przekazał osobie ocalałej?}{}{5}{}{107}{ }
+{104}{To bardzo ciekawe. Skąd konkretnie uciekł ten krasnolud?}{}{5}{lf3 0}{191}{lf3 1 }
+{107}{Oczywiście nie możemy być pewni, ale zakładamy, że miało to coś wspólnego z wygnaniem krasnoludów do Otchłani. Niestety Stennar, krasnolud ze sterowca, był jednym z naszych najzdolniejszych inżynierów. Jego strata znacząco przesunęła terminy ukończenia prac.}{Oczywiście nie możemy być pewni, ale zakładamy, że miało to coś wspólnego z wygnaniem krasnoludów do Otchłani. Niestety Stennar, krasnolud ze sterowca, był jednym z naszych najzdolniejszych inżynierów. Jego strata znacząco przesunęła terminy ukończenia prac.}{}{13}{}{qu1016 4 }
+{108}{Dlaczego krasnoludy zostały wygnane do Otchłani?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{109}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{116}{ }
+{110}{Dlaczego krasnoludy zostały wygnane do Otchłani?}{}{5}{lf3 0}{310}{lf3 1 }
+{111}{Atak na sterowiec był więc próbą zabicia Stennara.}{}{5}{lf17 0, gf1009 0}{540}{lf17 1 }
+{112}{Atak na sterowiec był więc próbą zabicia Stennara.}{}{5}{lf17 0, gf1009 1}{545}{lf17 1 }
+{116}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{}{14}{}{ }
+{117}{Po ucieczce tego Stennara Arronax musiał wpaść w furię.}{}{5}{}{121}{ }
+{121}{A czego się spodziewał? Kazał im konstruować technologiczną bramę, aby osłabić pieczęcie, co pozwoli mu na powrót do tego świata i dziwi się, gdy jeden z nich ucieka z jej pomocą? }{A czego się spodziewał? Kazał im konstruować technologiczną bramę, aby osłabić pieczęcie, co pozwoli mu na powrót do tego świata i dziwi się, gdy jeden z nich ucieka z jej pomocą? }{}{15}{}{ }
+{122}{Dlaczego Arronax nie wrócił? Stennarowi się udało.}{}{5}{}{126}{ }
+{126}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł bez żadnego ryzyka prześlizgnąć się przez najmniejsze przejście. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim rozdarcie byłoby odpowiednio duże, to... byłaby to potworna śmierć, oględnie mówiąc.}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł bez żadnego ryzyka prześlizgnąć się przez najmniejsze przejście. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim rozdarcie byłoby odpowiednio duże, to... byłaby to potworna śmierć, oględnie mówiąc.}{}{16}{}{lf2 1, gf1096 1, ss 15, ru2104, ru2105, gf2000 1 }
+{127}{Myślę, że mam już dość informacji, aby kontynuować. Do widzenia.}{}{5}{ra 3, ch16}{315}{ }
+{128}{Myślę, że mam już dość informacji, aby kontynuować. Do widzenia.}{}{5}{ra 3, ch-15}{0}{ }
+{129}{Myślę, że mam już dość informacji, aby kontynuować. Do widzenia.}{}{5}{ra -3}{0}{ }
+{131}{Nie mam czasu na krasnoludzkie biadolenie. Myślałam, że wstępując do Ręki Molochańskiej, wyrzekłeś się wszelkich innych więzi. To, co zrobiłam lub czego nie zrobiłam jakimś twoim kuzynom z chowu wsobnego, nie powinno cię już obchodzić. [Przerywa i spogląda na ciebie z pogardą, po czym wysyczy ostatnie słowo...] Krasnoludzie.}{Nie mam czasu na krasnoludzkie biadolenie. Myślałam, że wstępując do Ręki Molochańskiej, wyrzekłaś się wszelkich innych więzi. To, co zrobiłam lub czego nie zrobiłam jakimś twoim kuzynom z chowu wsobnego, nie powinno cię już obchodzić. [Przerywa i spogląda na ciebie z pogardą, po czym wysyczy ostatnie słowo...] Krasnoludko.}{}{17}{}{ }
+{132}{Sprawa Klanu Czarnej Góry bezpośrednio wiąże się z naszymi poszukiwaniami rozbitka ze sterowca.}{}{5}{}{78}{ }
+{141}{Cooo? Ja musieć znaleźć wygonione krasnoludy.}{}{-4}{}{328}{ }
+{146}{Co cię obchodzi ta banda krasnoludów z chowu wsobnego? Powinieneś teraz polować na rozbitka ze sterowca, zamiast marnować mój czas, zabójco.}{Co cię obchodzi ta banda krasnoludów z chowu wsobnego? Powinnaś teraz polować na rozbitka ze sterowca, zamiast marnować mój czas, zabójczyni.}{}{18}{}{ }
+{147}{Sprawa Klanu Czarnej Góry bezpośrednio wiąże się z naszymi poszukiwaniami rozbitka ze sterowca.}{}{5}{}{78}{ }
+{148}{Co? Ja musieć znaleźć wygonione krasnoludy.}{}{-4}{}{328}{ }
+{151}{Wspaniale! Rozumiem, że przyszedłeś po zapłatę?}{Wspaniale! Rozumiem, że przyszłaś po zapłatę?}{}{19}{}{ }
+{152}{Właśnie.}{}{5}{ps12}{158}{ }
+{154}{Nie, potrzebuję więcej informacji.}{}{5}{}{166}{ }
+{158}{Oto ustalona suma. [Podaje ci monety.]}{Oto ustalona suma. [Podaje ci monety.]}{}{20}{}{$$2000, lf1 1 }
+{159}{Potrzebuję też zdobyć więcej informacji dla Ręki.}{}{5}{}{166}{ }
+{165}{E:}{}{5}{}{0}{ }
+{166}{Dlaczego Ręka jest zainteresowana naszymi sprawami?}{Dlaczego Ręka jest zainteresowana naszymi sprawami?}{}{21}{}{ }
+{167}{To stało się także naszą sprawą. Osoba, która przeżyła katastrofę, zabiła kilku członków Ręki.}{}{5}{ps12}{171}{ }
+{168}{To stało się także naszą sprawą. Osoba, która przeżyła katastrofę, zabiła kilku członków Ręki.}{}{5}{ps-11}{176}{ }
+{171}{Dobrze. Jakich informacji potrzebujesz?}{Dobrze. Jakich informacji potrzebujesz?}{}{22}{}{ }
+{172}{Dokąd wygnano Klan Czarnej Góry?}{}{5}{}{191}{lf3 1 }
+{173}{Szukamy związku pomiędzy Klanem Czarnej Góry i rozbitkiem.}{}{5}{}{101}{ }
+{175}{To będzie musiało poczekać. Do widzenia.}{}{5}{}{0}{ }
+{176}{[Patrzy na ciebie podejrzliwie.] Od kiedy to Ręka Molochańska tak się przejmuje stratami związanymi z wypełnianiem jej uświęconego obowiązku?}{[Patrzy na ciebie podejrzliwie.] Od kiedy to Ręka Molochańska tak się przejmuje stratami związanymi z wypełnianiem jej uświęconego obowiązku?}{}{23}{}{ }
+{177}{Organizacja jako taka tego nie robi, ale wśród martwych znalazł się mój brat!}{}{5}{}{181}{ }
+{178}{Od kiedy to jesteś ekspertką w sprawach Ręki Molochańskiej?}{}{5}{}{338}{re -10 }
+{181}{Nie potrzebuję twoich wybuchów emocji. Jestem pewna, że twoi zwierzchnicy też chętnie usłyszą o twojej niestabilności.}{Nie potrzebuję twoich wybuchów emocji. Jestem pewna, że twoi zwierzchnicy też chętnie usłyszą o twojej niestabilności.}{}{24}{}{ }
+{182}{Wydawało mi się, że skoro to ja odpowiadam za śmierć rozbitka, mogłabyś mi pomóc.}{}{5}{}{187}{ }
+{183}{Ty zdziro bez serca! Mój brat nie żyje, a ty sobie stroisz żarty!}{}{5}{}{352}{re -10 }
+{185}{Nie będzie takiej potrzeby. Pozwolę sobie odejść.}{}{5}{}{0}{ }
+{187}{Niestety byłeś w błędzie, żałosny śmieciu. Wynoś się, zanim wezwę straże.}{Niestety byłaś w błędzie, żałosny śmieciu. Wynoś się, zanim wezwę straże.}{}{25}{}{ }
+{188}{Roznieciłaś gniew Ręki Molochańskiej. Teraz zginiesz.}{}{5}{}{0}{co }
+{190}{E:}{}{5}{}{0}{ }
+{191}{Ręki Molochańskiej nie powinno obchodzić miejsce pobytu kilku bezwartościowych krasnoludów.}{Ręki Molochańskiej nie powinno obchodzić miejsce pobytu kilku bezwartościowych krasnoludów.}{}{26}{}{ }
+{192}{Wydaje nam się, że rozbitek próbował się z nimi skontaktować.}{}{5}{}{196}{ }
+{194}{Wykorzystujemy informacje na sposoby, których... nawet nie jesteś w stanie ogarnąć.}{}{5}{lf3 1}{338}{lf4 1 }
+{196}{Dla kogoś o ograniczonych możliwościach, takiego jak ta osoba, byłoby to niemożliwe. Tym sposobem nic się nie dowiesz.}{Dla kogoś o ograniczonych możliwościach, takiego jak ta osoba, byłoby to niemożliwe. Tym sposobem nic się nie dowiesz.}{}{27}{}{ }
+{197}{Jak sądzisz, co krasnolud powiedział rozbitkowi?}{}{5}{}{107}{ }
+{200}{Dlaczego tak bardzo ci zależy na zdobyciu informacji dotyczących Klanu Czarnej Góry? Już ci powiedziałam, że nie kontaktowali się ze sobą przed wejściem na pokład sterowca. Wydaje mi się, że szukasz odpowiedzi, które nie powinny cię obchodzić.}{Dlaczego tak bardzo ci zależy na zdobyciu informacji dotyczących Klanu Czarnej Góry? Już ci powiedziałam, że nie kontaktowali się ze sobą przed wejściem na pokład sterowca. Wydaje mi się, że szukasz odpowiedzi, które nie powinny cię obchodzić.}{}{28}{}{ }
+{201}{Ja... eee... mam zdobyć te informacje z rozkazu przełożonych.}{}{5}{}{206}{ }
+{202}{Nie ośmielaj się sądzić, że wiesz, co interesuje Rękę Molochańską!}{}{5}{}{338}{re -10 }
+{205}{Przyślę więc kogo innego po te odpowiedzi. Do widzenia.}{}{5}{}{0}{ }
+{206}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Kto, jak mówisz, cię tu przysłał? Twoje pytania zaczynają mnie niepokoić.}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Kto, jak mówisz, cię tu przysłał? Twoje pytania zaczynają mnie niepokoić.}{}{29}{}{ }
+{207}{To moja obecność wzbudza twój niepokój. Widzę tę żądzę w twoich oczach.}{}{5}{}{344}{re -10 }
+{208}{Przejrzałaś mnie. Jestem tu, bo chcę się do was przyłączyć.}{}{5}{al -10}{216}{ }
+{210}{Przyślę więc kogo innego po te odpowiedzi. Do widzenia.}{}{5}{}{0}{ }
+{211}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Niepokoi mnie twoje podejście do tej sprawy. Otwarcie podzieliliśmy się informacjami z Ręką Molochańską, a ty tu przychodzisz i oskarżasz nas o ukrywanie przed wami faktów.}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Niepokoi mnie twoje podejście do tej sprawy. Otwarcie podzieliliśmy się informacjami z Ręką Molochańską, a ty tu przychodzisz i oskarżasz nas o ukrywanie przed wami faktów.}{}{30}{}{ }
+{212}{To moja obecność wzbudza twój niepokój. Widzę tę żądzę w twoich oczach.}{}{5}{}{344}{re -10 }
+{213}{Robię tylko to, co mi kazano. Wolę pracować bezpośrednio dla ciebie.}{}{5}{al -10}{216}{ }
+{215}{Przyślę więc kogo innego po te odpowiedzi. Do widzenia.}{}{5}{}{0}{ }
+{216}{Wydaje ci się, że to jakiś klub towarzyski, do którego możesz wstąpić dla kaprysu?}{Wydaje ci się, że to jakiś klub towarzyski, do którego możesz wstąpić dla kaprysu?}{}{31}{}{ }
+{217}{Wiem, że nie macie nic przeciwko przemocy, jeśli pomaga w wykonaniu planu.}{}{5}{}{220}{ }
+{218}{He, he. Ja chcieć do klub. Brzmieć fajnie.}{}{-4}{}{251}{ }
+{220}{Planu? Jakiego planu?}{Planu? Jakiego planu?}{}{32}{}{ }
+{221}{Może ty mi powiesz?}{}{5}{}{226}{ }
+{226}{To nie takie proste. Najpierw musisz udowodnić, że jesteś tego godzien.}{To nie takie proste. Najpierw musisz udowodnić, że jesteś tego godna.}{}{33}{}{ }
+{227}{W jaki sposób?}{}{5}{}{231}{ }
+{230}{Nie mam zamiaru niczego ci udowadniać. Do widzenia.}{}{5}{}{0}{lf7 1 }
+{231}{Wymorduj wszystkich mieszkańców Stillwater, a odpowiem na każde twoje pytanie.}{Wymorduj wszystkich mieszkańców Stillwater, a odpowiem na każde twoje pytanie.}{}{34}{}{qu1025 1 }
+{232}{Dlaczego miałabyś chcieć wyrżnięcia miasta pełnego niewinnych ludzi?}{}{5}{}{528}{re -5 }
+{233}{Zrobi się. [Prawda]}{}{5}{gf2010 0}{239}{gf2003 1, qu1025 2 }
+{234}{Zrobi się. [Kłamstwo]}{}{5}{gf2010 0}{239}{ }
+{235}{Już po mieszkańcach tej żałosnej mieściny. Moja robota!}{}{5}{gf2010 1}{478}{qu1025 4 }
+{236}{Nie będę zabijać niewinnych ludzi bez powodu!}{}{5}{}{242}{ }
+{239}{Nie mogę się doczekać, aż usłyszę wszystkie te wspaniałe szczegóły. Gdy ukończysz swój "test", odpowiem na twoje pytania.}{Nie mogę się doczekać, aż usłyszę wszystkie te wspaniałe szczegóły. Gdy ukończysz swój "test", odpowiem na twoje pytania.}{}{35}{}{ }
+{240}{E:}{}{1}{}{0}{ }
+{242}{Więc tak naprawdę nie chcesz się do nas przyłączyć? Próbujesz tylko uratować swoją skórę, co? Kim jesteś?}{Więc tak naprawdę nie chcesz się do nas przyłączyć? Próbujesz tylko uratować swoją skórę, co? Kim jesteś?}{}{36}{}{lf7 1 }
+{243}{To ja jestem rozbitkiem ze sterowca. Dlaczego próbujecie mnie zabić?}{}{14}{ch15}{247}{ }
+{244}{To ja jestem rozbitkiem ze sterowca. Dlaczego próbujecie mnie zabić?}{}{5}{ch -14}{0}{fl 365 ,co}
+{245}{Eee... nikim. Muszę iść. Do widzenia.}{}{5}{}{356}{re -5 }
+{247}{Aaach, rozbitek ze sterowca. Muszę przyznać, że podziwiam twoją odwagę - wejść w paszczę lwa... Przypuszczam, że nie zaszkodzi ci wszystkiego powiedzieć, w końcu i tak za parę minut umrzesz. Czego chcesz się dowiedzieć przed śmiercią?}{Aaach, rozbitka ze sterowca. Muszę przyznać, że podziwiam twoją odwagę - wejść w paszczę lwa... Przypuszczam, że nie zaszkodzi ci wszystkiego powiedzieć, w końcu i tak za parę minut umrzesz. Czego chcesz się dowiedzieć przed śmiercią?}{}{37}{}{ }
+{248}{Gdzie, w imię wszystkich bogów, są te cholerne krasnoludy?!}{}{5}{}{270}{ }
+{249}{Może i zginę za parę minut, ale ty zginiesz teraz!}{}{5}{}{0}{co }
+{251}{Fajnie? Ty imbecylu! Pewnie dla ciebie niczym nie usprawiedliwiona przemoc i zabijanie to zabawa.}{Fajnie? Ty imbecylko! Pewnie dla ciebie niczym nie usprawiedliwiona przemoc i zabijanie to zabawa.}{}{38}{}{ }
+{252}{Zabijać fajnie! Skrzypce fajne!}{}{-4}{}{255}{ }
+{253}{Nie. Zabijanie be.}{}{-4}{}{356}{ }
+{255}{Hmm. Zawsze się przyda jeszcze jeden zidiociały morderca do co mniej delikatnych przedsięwzięć. Czy jesteś gotów zrobić coś, aby udowodnić swoją przydatność?}{Hmm. Zawsze się przyda jeszcze jeden zidiociały morderca do co mniej delikatnych przedsięwzięć. Czy jesteś gotowa zrobić coś, aby udowodnić swoją przydatność?}{}{39}{}{ }
+{256}{Przydać się! Przydać się! Ja zaraz zabić!}{}{-4}{}{258}{ }
+{258}{Podoba mi się twój entuzjazm. Musisz się udać do Stillwater... słyszysz? STILLWATER. I zabić tam wszystkich. Rozumiesz?}{Podoba mi się twój entuzjazm. Musisz się udać do Stillwater... słyszysz? STILLWATER. I zabić tam wszystkich. Rozumiesz?}{}{40}{}{qu1025 1 }
+{259}{Zabić wszyscy. Stilwater. Teraz idę zabić. Cześć.}{}{-4}{}{0}{qu1025 2, gf2003 1 }
+{260}{Ja już zabić Stilwater. Odpowiedzieć mi na pytanie?}{}{-4}{gf2010 1}{478}{qu1025 4 }
+{261}{Nie. Zabić tylko złe ludzie.}{}{-4}{}{262}{ }
+{262}{Niedobrze. Chyba będę cię musiała teraz zabić.}{Niedobrze. Chyba będę cię musiała teraz zabić.}{}{41}{}{ }
+{263}{Ja cię najpierw zabić! Ty niedobra.}{}{-4}{}{0}{co }
+{265}{Przybywasz tutaj, aby marnować mój czas wiadomościami o twojej niekompetencji?}{Przybywasz tutaj, aby marnować mój czas wiadomościami o twojej niekompetencji?}{}{42}{}{ }
+{266}{Ukrywacie przed nami informacje.}{}{5}{}{78}{ }
+{269}{Przepraszam za zmarnowany czas. Do widzenia.}{}{5}{}{0}{ }
+{270}{Klan Czarnej Góry został wygnany do Otchłani, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{Klan Czarnej Góry został wygnany do Otchłani, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{}{43}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{271}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{273}{ }
+{273}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{}{44}{}{gf1096 1, ru2104 }
+{274}{Dziękuję za informacje, muszę już iść.}{}{5}{ra -3}{278}{ }
+{275}{Przypuszczam, że czas najwyższy, żebyś mnie teraz zabiła?}{}{5}{ra3, ch17}{280}{ }
+{276}{Ucieczka Stennara mogła wam poważnie pokrzyżować plany.}{}{5}{lf17 0}{560}{lf17 1 }
+{277}{Dziękuję za informacje, muszę już iść.}{}{5}{ra3, ch -16}{278}{ }
+{278}{Jeśli masz na myśli udanie się na spotkanie ze swoim stwórcą, to tak. Czas na twoją śmierć.}{Jeśli masz na myśli udanie się na spotkanie ze swoim stwórcą, to tak. Czas na twoją śmierć.}{}{45}{}{ }
+{279}{Ty pierwsza.}{}{5}{}{0}{co }
+{280}{Nie tak szybko, może istnieje sposób, żebym się dała przekonać do... darowania ci życia. [Przeszywa cię palącym spojrzeniem.]}{Nie tak szybko, może istnieje sposób, żebym się dała przekonać do... darowania ci życia. [Przeszywa cię palącym spojrzeniem.]}{}{46}{}{ }
+{281}{Co masz na myśli?}{}{5}{}{283}{ }
+{283}{[Przysuwa się do ciebie, aż jest tak blisko, że czujesz na twarzy jej oddech.] Ja... czegoś od ciebie... potrzebuję.}{[Przysuwa się do ciebie, aż jest tak blisko, że czujesz na twarzy jej oddech.] Ja... czegoś od ciebie... potrzebuję.}{}{47}{}{ }
+{284}{Czy sugerujesz to, o czym myślę?}{}{5}{}{287}{ }
+{287}{Wyjątkowa rozkosz wydaje się być uczciwą ceną za twoją wolność, nie sądzisz? Jak brzmi twoja decyzja?}{Wyjątkowa rozkosz wydaje się być uczciwą ceną za twoją wolność, nie sądzisz? Jak brzmi twoja decyzja?}{}{48}{}{ }
+{288}{Z przyjemnością "zarobię" na swoją wolność.}{}{5}{}{-25}{re +25 }
+{289}{Nie tknę takiej brudnej dziwki jak ty, nawet żeby ratować własne życie.}{}{5}{}{0}{fl 366 ,co}
+{290}{Piękno mojej Raven przyćmiewa twoje, żałosna istoto.}{}{5}{gf2007 1}{0}{fl 366 ,co}
+{292}{Możesz iść. Choć sama chętnie bym cię znów zobaczyła, nie wolno ci wrócić. Niezależnie od osobistych uczuć, musiałabym cię zabić.}{Możesz iść. Choć sama chętnie bym cię znów zobaczyła, nie wolno ci wrócić. Niezależnie od osobistych uczuć, musiałabym cię zabić.}{}{49}{}{gf2008 1 }
+{293}{Zapamiętam nasze spotkanie. Żegnam cię.}{}{5}{}{0}{ }
+{294}{Śmierć byłaby lepsza od tego przeżycia.}{}{5}{}{0}{fl 366 ,co}
+{295}{Nie jesteś przekonującym kłamcą. Co skłoniło cię do przypuszczania, że możesz mnie zwieść w tej sprawie? Chcesz sprawdzić naszą inteligencję, czy umrzeć?}{Nie kłamiesz przekonująco. Co skłoniło cię do przypuszczania, że możesz mnie zwieść w tej sprawie? Chcesz sprawdzić naszą inteligencję, czy umrzeć?}{}{50}{}{ }
+{296}{Jestem tu, aby upewnić się, że nie mamy do czynienia z głupcami.}{}{5}{}{300}{re -5 }
+{297}{Ja tu sprawdzić, czy wy głupie, czy nie.}{}{-4}{}{328}{ }
+{300}{Mam nadzieję, że rozwiałam twoje głupiutkie wątpliwości. A teraz zmykaj, zanim w dobitny sposób pokażę ci, jak zabójca powinien wykonywać swoją pracę.}{Mam nadzieję, że rozwiałam twoje głupiutkie wątpliwości. A teraz zmykaj, zanim w dobitny sposób pokażę ci, jak zabójca powinien wykonywać swoją pracę.}{}{51}{}{ }
+{301}{Jestem tu, aby uzyskać informacje, które przed nami zatailiście.}{}{5}{ps-11}{211}{ }
+{302}{Proszę bardzo, próbuj. Ale zginiesz, zanim mnie dotkniesz.}{}{5}{}{0}{co }
+{303}{Jestem tu, aby uzyskać informacje, które przed nami zatailiście.}{}{5}{ps12}{86}{ }
+{304}{Pójdę więc. Do widzenia.}{}{5}{}{0}{ }
+{305}{Nie mam czasu na krasnoludzkie biadolenie. Myślałam, że przyłączając się do Ręki Molochańskiej porzuciłeś wszystkie inne więzy, a Ręki nie powinno obchodzić miejsce pobytu kilku bezwartościowych krasnoludów.}{Nie mam czasu na krasnoludzkie biadolenie. Myślałam, że przyłączając się do Ręki Molochańskiej porzuciłaś wszystkie inne więzy, a Ręki nie powinno obchodzić miejsce pobytu kilku bezwartościowych krasnoludów.}{}{52}{}{ }
+{306}{Wydaje nam się, że rozbitek może próbować się z nimi skontaktować.}{}{5}{}{196}{ }
+{308}{Wykorzystujemy informacje na sposoby, których... nawet nie jesteś w stanie ogarnąć.}{}{5}{lf3 1}{338}{lf4 1 }
+{310}{Musi ci wystarczyć wiedza, że byli fragmentem większego planu, który wykonujemy.}{Musi ci wystarczyć wiedza, że byli fragmentem większego planu, który wykonujemy.}{}{53}{}{ }
+{311}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{ps12}{116}{ }
+{312}{Potrzebuję dokładniejszych informacji.}{}{5}{ps-11}{206}{ }
+{315}{[Przerywa i przygląda ci się, jakby widziała cię po raz pierwszy.] Jeśli mogę ci zabrać chwilę, chciałabym pomówić o czymś innym. [Przeszywa cię palącym spojrzeniem.]}{[Przerywa i przygląda ci się, jakby widziała cię po raz pierwszy.] Jeśli mogę ci zabrać chwilę, chciałabym pomówić o czymś innym. [Przeszywa cię palącym spojrzeniem.]}{}{54}{}{ }
+{316}{A konkretnie?}{}{5}{}{318}{ }
+{318}{Mężczyźni przejawiający prawdziwego, elfiego ducha są w dzisiejszych czasach rzadkością... [Przysuwa się do ciebie, aż jest tak blisko, że czujesz na twarzy jej oddech.] Ja... czegoś od ciebie... potrzebuję.}{Kobiety przejawiające prawdziwego, elfiego ducha są w dzisiejszych czasach rzadkością... [Przysuwa się do ciebie, aż jest tak blisko, że czujesz na twarzy jej oddech.] Ja... czegoś od ciebie... potrzebuję.}{}{55}{}{ }
+{319}{Czy sugerujesz to, o czym myślę?}{}{5}{}{321}{ }
+{321}{[Zaczyna cię sugestywnie głaskać po ramieniu.] Nie masz chyba nic przeciwko chwili wyjątkowej rozkoszy, prawda?}{[Zaczyna cię sugestywnie głaskać po ramieniu.] Nie masz chyba nic przeciwko chwili wyjątkowej rozkoszy, prawda?}{}{56}{}{ }
+{322}{W żadnym wypadku. Z przyjemnością ci usłużę.}{}{5}{}{-30}{gf2009 1 }
+{323}{Nie tknę takiej brudnej dziwki jak ty, nawet żeby ratować własne życie.}{}{5}{}{366}{fl 366 ,co}
+{324}{Piękno mojej Raven przyćmiewa twoje, żałosna istoto.}{}{5}{gf2007 1}{366}{fl 366 ,co}
+{325}{Nie, nie mam. Ale mam palące obowiązki, muszę już ruszać.}{}{5}{}{511}{lf8 1, re -10 }
+{328}{[Przeszywa cię miażdżącym spojrzeniem.] Pytam się, co taki kompletny idiota w ogóle robi, odzywając się do mnie?}{[Przeszywa cię miażdżącym spojrzeniem.] Pytam się, co taka kompletna idiotka w ogóle robi, odzywając się do mnie?}{}{57}{}{ }
+{329}{Uchh... Ja musieć znaleźć Górskie Krasnoludy.}{}{-4}{}{331}{ }
+{331}{Natychmiast wynoś się stąd, idioto. Ta informacja cię nie dotyczy.}{Natychmiast wynoś się stąd, idiotko. Ta informacja cię nie dotyczy.}{}{58}{}{ }
+{332}{Ale ja musieć znaleźć Górskie Krasnoludy.}{}{-4}{}{334}{ }
+{333}{E:}{}{1}{}{0}{ }
+{334}{Nie powtórzę ci rozkazu opuszczenia moich komnat, głupcze.}{Nie powtórzę ci rozkazu opuszczenia moich komnat, idiotko.}{}{59}{}{ }
+{335}{Ale ja musieć znaleźć Górskie Krasnoludy.}{}{-4}{}{0}{co }
+{336}{Uch... Ja nie chcieć być mochejan. Ja tu się przyłączyć do elfów.}{}{-4}{na -100, gf1096 0}{216}{ }
+{337}{E:}{}{1}{}{0}{ }
+{338}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Niepokoi mnie twoje podejście. Postępowaliśmy z wami otwarcie i uczciwie, a ty tu przychodzisz, żądając niepotrzebnych informacji i obrażając moją inteligencję!}{[Pochyla się w twoją stronę, roztaczając aurę wrogości.] Niepokoi mnie twoje podejście. Postępowaliśmy z wami otwarcie i uczciwie, a ty tu przychodzisz, żądając niepotrzebnych informacji i obrażając moją inteligencję!}{}{60}{}{ }
+{339}{To moja obecność cię martwi. W twoich oczach widzę żądzę.}{}{5}{}{344}{re -10 }
+{340}{Robię tylko to, co mi kazano. Wolę chyba jednak pracować bezpośrednio dla ciebie.}{}{5}{al -10}{216}{ }
+{342}{Przyślę więc kogo innego po te odpowiedzi. Do widzenia.}{}{5}{}{0}{ }
+{344}{Lepiej stąd wyjdź, zanim ci wydrapię oczy, leniwa kreaturo!}{Lepiej stąd wyjdź, zanim ci wydrapię oczy, leniwa kreaturo!}{}{61}{}{lf11 1 }
+{345}{Nie możesz zaprzeczyć swoim prawdziwym uczuciom.}{}{5}{}{0}{fl 366 ,co}
+{346}{Jeśli tak właśnie sądzisz, to odejdę.}{}{5}{}{0}{ }
+{347}{Słuchaj, molochańska zakało, nie znoszę twoich głupich popisów. Pytaj, o co musisz, i wynoś się stąd.}{Słuchaj, molochańska zakało, nie znoszę twoich głupich popisów. Pytaj, o co musisz, i wynoś się stąd.}{}{62}{}{ }
+{348}{Potrzebuję wszystkich informacji, które przed nami ukrywaliście.}{}{5}{ps12}{86}{ }
+{349}{Potrzebuję wszystkich informacji, które przed nami ukrywaliście.}{}{5}{ps-11}{211}{re -5 }
+{350}{Nikt, kto obraża Rękę Molochańską, nie dożywa następnego dnia! Giń, pogańska świnio!}{}{5}{}{0}{co }
+{352}{Jeśli natychmiast stąd nie wyjdziesz, molochańska zakało, nie skończy się na drwinach!}{Jeśli natychmiast stąd nie wyjdziesz, molochańska zakało, nie skończy się na drwinach!}{}{63}{}{ }
+{353}{Trudno ci będzie być tak wyniosłą bez języka, dziwko!}{}{5}{}{0}{co }
+{354}{Pójdę więc.}{}{5}{}{0}{lf11 1 }
+{356}{Chyba nie rozumiesz, w jaką sytuację się wpakowałeś. Albo udowodnisz swoją wartość, wyrzynając mieszkańców Stillwater, albo zabiję cię na miejscu!}{Chyba nie rozumiesz, w jaką sytuację się wpakowałaś. Albo udowodnisz swoją wartość, wyrzynając mieszkańców Stillwater, albo zabiję cię na miejscu!}{}{64}{}{ }
+{357}{Zrobi się. [Prawda]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{358}{Zrobi się. [Kłamstwo]}{}{5}{}{239}{ }
+{359}{Dobra. Ja to zrobić. [Kłamstwo]}{}{-4}{}{239}{ }
+{360}{Nigdy nie zabiję niewinnego. Na szczęście ty z niewinnością nie masz nic wspólnego.}{}{5}{}{0}{co }
+{363}{Dobra. Ja to zrobić. [Prawda]}{}{-4}{}{239}{gf2003 1, qu1025 2 }
+{364}{Ja raczej ciebie zabić.}{}{-4}{}{0}{co }
+{365}{Niestety, nigdy się nie dowiesz, gdyż zaraz zginiesz!}{Niestety, nigdy się nie dowiesz, gdyż zaraz zginiesz!}{}{65}{}{ }
+{366}{Za strojenie sobie ze mnie żartów zapłacisz powolną i bolesną śmiercią!}{Za strojenie sobie ze mnie żartów zapłacisz powolną i bolesną śmiercią!}{}{66}{}{ }
+{369}{Mam nadzieję, że twoja wizyta warta była zachodu i że uzyskałeś wszystkie potrzebne informacje. [Mruga do ciebie.]}{Mam nadzieję, że twoja wizyta warta była zachodu i że uzyskałaś wszystkie potrzebne informacje. [Mruga do ciebie.]}{}{67}{}{ }
+{370}{Tak, tak. Była dość... niezapomniana. Niestety muszę już odejść.}{}{5}{}{0}{fl 373}
+{371}{Tak naprawdę była to kompletna strata czasu, podobnie jak ty.}{}{5}{}{0}{fl 366 ,co}
+{373}{Do widzenia.}{Do widzenia.}{}{68}{}{ }
+{374}{Myślałeś, że żartowałam, mówiąc, abyś nigdy nie wracał? Teraz muszę cię zabić!}{Myślałaś, że żartowałam, mówiąc, abyś nigdy nie wracała? Teraz muszę cię zabić!}{}{69}{}{ }
+{375}{Zakładam, że skoro tu jesteś, to miasto Stillwater już nie istnieje?}{Zakładam, że skoro tu jesteś, to miasto Stillwater już nie istnieje?}{}{70}{}{ }
+{376}{Zgadza się. Gdzie jest Klan Czarnej Góry?}{}{5}{gf2010 1}{385}{qu1025 4 }
+{377}{Nie, jeszcze nie...}{}{5}{gf2010 0}{380}{lf12 1 }
+{378}{Taaa! Informacje?}{}{-4}{gf2010 1}{385}{qu1025 4 }
+{379}{Ech, nie...}{}{-4}{gf2010 0}{380}{lf12 1 }
+{380}{Jeśli wrócisz tu nie zabiwszy wszystkich mieszkańców tego cholernego miasta, to zginiesz. Do widzenia.}{Jeśli wrócisz tu nie zabiwszy wszystkich mieszkańców tego cholernego miasta, to zginiesz. Do widzenia.}{}{71}{}{ }
+{381}{Tak naprawdę mam dla ciebie wiadomość od Raven. Giń, ladacznico!}{}{5}{gf2002 1}{0}{co }
+{382}{Decyzja zapadła: łatwiej będzie po prostu zabić ciebie.}{}{5}{}{0}{co }
+{383}{Ja cię zabić w zamian.}{}{-4}{}{0}{ }
+{384}{E:}{}{1}{}{0}{ }
+{385}{Zostali wygnani w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{Zostali wygnani w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{}{72}{}{ss 15, qu1016 4, gf2000 1 }
+{386}{Ty mądra. Ty wykorzystać Bates.}{}{-4}{}{388}{ }
+{387}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{388}{ }
+{388}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{[Śmieje się.] Po tych wszystkich latach wymyślania wiarygodnego pretekstu, by wygnać grupę krasnoludów, ten młody głupek wpada tam i wychodzi z ich cenną technologią! Sam Arronax nie wymyśliłby lepszego scenariusza.}{}{73}{}{gf1096 1, ru2104 }
+{389}{Teraz, kiedy mi to powiedziałaś, mogę wypruć ci flaki i patrzeć, jak się wijesz!}{}{5}{}{0}{fl 366 ,co}
+{390}{Coś jeszcze?}{}{5}{}{488}{ }
+{391}{Co teraz robić?}{}{-4}{}{488}{ }
+{392}{Ucieczka Stennara mogła wam poważnie pokrzyżować plany.}{}{5}{lf17 0}{550}{lf17 1 }
+{393}{E:}{}{-4}{}{506}{ }
+{394}{Pójdę więc.}{}{5}{}{506}{ }
+{395}{G: 1 414, 2 414, 3 414, 5 414, 6 414, 7 424, 8 424, 9 396}{G: 1 414, 2 414, 3 414, 5 414, 6 414, 7 424, 8 424, 9 396}{}{74}{}{ }
+{396}{O co znowu chodzi?}{O co znowu chodzi?}{}{75}{}{gf2001 1 }
+{397}{Chcę złożyć raport z poszukiwań osoby, która przeżyła katastrofę sterowca.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{398}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{399}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{402}{Ty wygnać krasnoludy, nie?}{}{-4}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{403}{Ty wygnać krasnoludy, nie?}{}{-4}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{404}{Ja tu mówić o mnie... eee... to znaczy o osoba z katastrofa sterowca.}{}{-4}{}{55}{ }
+{405}{Nie służę Ręce Molochańskiej. Chcę się przyłączyć do was.}{}{5}{na -100, gf1096 0}{216}{ }
+{406}{Ja nie z Ręka. Ja tu się przyłączyć.}{}{-4}{na -100, gf1096 0}{216}{ }
+{408}{Mam więcej pytań.}{}{5}{qa1026 1}{570}{re-5 }
+{409}{Ja mieć więcej pytań do zadania.}{}{-4}{qa1026 1}{570}{re-5 }
+{410}{Nie udostępniacie Ręce ważnych informacji...}{}{5}{lf16 1, lf5 1, ps12, lf4 0}{86}{ }
+{412}{E:}{}{-4}{}{0}{ }
+{413}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{414}{Dlaczego siepacz Ręki Molochańskiej stoi w mojej komnacie, popisując się zdolnościami magicznymi?}{Dlaczego siepaczka Ręki Molochańskiej stoi w mojej komnacie, popisując się zdolnościami magicznymi?}{}{76}{}{gf2001 1 }
+{415}{Proszę o wybaczenie. Jestem tu, gdyż potrzebuję pewnych informacji.}{}{5}{}{40}{ }
+{423}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{424}{Czy to normalne u zabójców Ręki Molochańskiej, że ściągają na siebie uwagę nieodpowiednim strojem?}{Czy to normalne u zabójców Ręki Molochańskiej, że ściągają na siebie uwagę nieodpowiednim strojem?}{}{77}{}{gf2001 1 }
+{425}{Proszę o wybaczenie. Jestem tu, gdyż potrzebuję pewnych informacji.}{}{5}{}{40}{ }
+{426}{Ja przepraszać, ale musieć zapytać.}{}{-4}{}{40}{ }
+{432}{E:}{}{-4}{}{0}{ }
+{433}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{434}{Tak, o co chodzi? Wykrztuś to wreszcie, jestem zajęta. Mam niewiele czasu dla takich najemników jak ty.}{Tak, o co chodzi? Wykrztuś to wreszcie, jestem zajęta. Mam niewiele czasu dla takich najemników jak ty.}{}{78}{}{ }
+{435}{Chcę złożyć raport z poszukiwań osoby, która przeżyła katastrofę sterowca.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{436}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{437}{Chcę pomówić o wygnaniu przez ciebie krasnoludów.}{}{5}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{440}{Ty wygnać krasnoludy, nie?}{}{-4}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{441}{Ty wygnać krasnoludy, nie?}{}{-4}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{442}{Ja tu mówić o mnie... eee... to znaczy o osoba z katastrofa sterowca.}{}{-4}{}{55}{ }
+{443}{Nie służę Ręce Molochańskiej. Chcę się przyłączyć do was.}{}{5}{na -100, gf1096 0}{216}{ }
+{444}{Ja nie z Ręka. Ja tu się przyłączyć.}{}{-4}{na -100, gf1096 0}{216}{ }
+{446}{E:}{}{-4}{}{0}{ }
+{447}{Bardzo przepraszam. Muszę iść.}{}{5}{}{0}{ }
+{449}{Przepraszam, ale kim jesteś?}{Przepraszam, ale kim jesteś?}{}{79}{}{ }
+{450}{Nie pamiętasz mnie?}{}{5}{}{453}{ }
+{451}{Plugawa kreaturo! Popamiętasz mnie, gdy ci wyrwę serce!}{}{5}{}{0}{co }
+{453}{O tak. Teraz cię pamiętam. Mieliśmy mały romans. O co chodzi?}{O tak. Teraz cię pamiętam. Miałyśmy mały romans. O co chodzi?}{}{80}{}{ }
+{454}{Wydawało mi się, że między nami było coś wyjątkowego.}{}{5}{}{456}{re -5 }
+{455}{Ośmielasz się próbować mnie odesłać? Zapłacisz za to swoim życiem!}{}{5}{}{0}{co }
+{456}{Nie śmiej sobie wyobrażać, że łączyło nas coś wyjątkowego. Wykorzystałam cię, tak jak setki innych przed tobą, wyłącznie dla własnej przyjemności. Nic więcej. A teraz precz, nudzisz mnie. Jeśli kiedyś wrócisz, zabiję cię dla własnej rozrywki.}{Nie śmiej sobie wyobrażać, że łączyło nas coś wyjątkowego. Wykorzystałam cię, tak jak setki innych przed tobą, wyłącznie dla własnej przyjemności. Nic więcej. A teraz precz, nudzisz mnie. Jeśli kiedyś wrócisz, zabiję cię dla własnej rozrywki.}{}{81}{}{lf14 1 }
+{457}{Przykro mi, muszę cię teraz zabić. Rozumiesz, to kwestia dumy.}{}{5}{}{0}{fl 366 ,co}
+{458}{Jeśli tak właśnie sądzisz, to odejdę.}{}{5}{}{0}{ }
+{460}{Proszę, uwolnij mnie... ten ból... Przeklinam cię...}{Proszę, uwolnij mnie... ten ból... Przeklinam cię...}{}{82}{}{ }
+{461}{Zamknij się. Muszę wiedzieć, gdzie jest Klan Czarnej Góry.}{}{5}{}{465}{ }
+{463}{Jesteś wolna.}{}{5}{}{0}{ }
+{465}{Klan Czarnej Góry został wygnany w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci, które nie pozwalają Arronaksowi powrócić. Proszę, ten ból...}{Klan Czarnej Góry został wygnany w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci, które nie pozwalają Arronaksowi powrócić. Proszę, ten ból...}{}{83}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{466}{Śmieję się z twojego bólu. Dlaczego zleciłaś Ręce moje zabójstwo?}{}{5}{}{468}{ }
+{467}{Uwalniam cię od tego świata.}{}{5}{}{0}{ }
+{468}{Stennar Kamieniarz uciekł przez bramę, aby ostrzec świat przed rychłym powrotem Arronaksa. Przekazał ci tę informację, zanim zdołaliśmy go powstrzymać. Nie wolno dopuścić, by cokolwiek zakłóciło przywrócenie elfiego porządku świata.}{Stennar Kamieniarz uciekł przez bramę, aby ostrzec świat przed rychłym powrotem Arronaksa. Przekazał ci tę informację, zanim zdołaliśmy go powstrzymać. Nie wolno dopuścić, by cokolwiek zakłóciło przywrócenie elfiego porządku świata.}{}{84}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{469}{Durna babo! Stennar nic mi nie powiedział!}{}{5}{}{472}{ }
+{470}{Dlaczego Arronax nie wrócił tą samą drogą co Stennar?}{}{5}{}{475}{ }
+{471}{Uwalniam twoją żałosną duszę.}{}{5}{}{0}{ }
+{472}{Niemożliwe... przybyłeś nas pokonać, a nic nie wiesz?}{Niemożliwe... przybyłaś nas pokonać, a nic nie wiesz?}{}{85}{}{ }
+{473}{Po prostu was nie lubię. Dlaczego Arronax nie wrócił tą samą drogą co Stennar?}{}{5}{}{475}{ }
+{474}{Uwalniam twoją żałosną duszę.}{}{5}{}{0}{ }
+{475}{Stennar nie miał absolutnie żadnych zdolności magicznych... zdołał się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka... Gdyby ktoś o magicznej potędze Arronaksa próbował przez nie przejść, zanim wyrwa stanie się dość duża, czekałaby go śmierć w straszliwych mękach...}{Stennar nie miał absolutnie żadnych zdolności magicznych... zdołał się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka... Gdyby ktoś o magicznej potędze Arronaksa próbował przez nie przejść, zanim wyrwa stanie się dość duża, czekałaby go śmierć w straszliwych mękach...}{}{86}{}{ }
+{476}{Mam nieodpartą chęć jeszcze tu posiedzieć i dalej cię torturować, ale muszę już lecieć.}{}{5}{}{0}{ }
+{478}{W takim razie witaj w naszej małej organizacji. Chcesz może coś wiedzieć?}{W takim razie witaj w naszej małej organizacji. Chcesz może coś wiedzieć?}{}{87}{}{ }
+{479}{Gdzie jest Klan Czarnej Góry? Dlaczego go wygnaliście?}{}{5}{}{481}{ }
+{480}{Gdzie krasnoludy z Czarna Góra?}{}{-4}{}{481}{ }
+{481}{Zostali wygnani w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{Zostali wygnani w Otchłań, aby skonstruować technologiczną bramę mającą na celu osłabienie pieczęci oddzielających nasz świat od Otchłani. Gdy skończą, Arronax powróci tryumfalnie na ten świat i wszystko uporządkuje.}{}{88}{}{qu1016 4, ss 15, ru2104, gf2000 1 }
+{482}{Ty mądra. Ty wykorzystać Bates.}{}{-4}{}{388}{ }
+{483}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{388}{ }
+{488}{Skoro już udowodniłeś swe oddanie naszej sprawie, musisz udać się do świątyni Panarii w Kaladonie i pomówić z K'an Hua. Znany jest tam tylko jako Wyższy Kapłan, ale uzyskasz audiencję, używając jego prawdziwego miana. Będzie miał dla ciebie zadanie.}{Skoro już udowodniłaś swe oddanie naszej sprawie, musisz udać się do świątyni Panarii w Kaladonie i pomówić z K'an Hua. Znany jest tam tylko jako Wyższy Kapłan, ale uzyskasz audiencję, używając jego prawdziwego miana. Będzie miał dla ciebie zadanie.}{}{89}{}{qu1026 2, gf2029 1, ru2106 }
+{489}{Panarii? Co oni mają wspólnego z tym wszystkim?}{}{5}{}{496}{ }
+{490}{Panarji? Co im do tego?}{}{-4}{}{496}{ }
+{496}{Na twoje pytania odpowie sam K'an Hua.}{Na twoje pytania odpowie sam K'an Hua.}{}{90}{}{ }
+{497}{Dziękuję za informacje. Do widzenia.}{}{5}{ra3, ch16}{315}{ }
+{498}{Dziękuję za informacje. Do widzenia.}{}{5}{ra3, ch-15}{0}{ }
+{499}{Dziękuję za informacje. Do widzenia.}{}{5}{ra -3}{0}{ }
+{500}{Eee, muszę się upewnić, że Arronax nie będzie znów usiłował mnie zabić.}{}{5}{}{520}{ }
+{501}{Teraz ja cię zabić, dobra?}{}{-4}{}{0}{fl 473 ,co}
+{502}{E:}{}{-4}{}{0}{ }
+{503}{Teraz już tego nie powstrzymasz! Arronax...}{Teraz już tego nie powstrzymasz! Arronax...}{}{91}{}{ }
+{506}{Nie tak szybko. Gdy już się do nas przyłączyłeś, musisz udać się do świątyni Panarii w Kaladonie i pomówić z K'an Hua. Znany jest tam tylko jako Wyższy Kapłan, ale uzyskasz audiencję, używając jego prawdziwego miana. Będzie miał dla ciebie zadanie.}{Nie tak szybko. Gdy już się do nas przyłączyłaś, musisz udać się do świątyni Panarii w Kaladonie i pomówić z K'an Hua. Znany jest tam tylko jako Wyższy Kapłan, ale uzyskasz audiencję, używając jego prawdziwego miana. Będzie miał dla ciebie zadanie.}{}{92}{}{qu1026 2, gf2029 1, ru2106 }
+{507}{Panarii? Co oni mają wspólnego z tym wszystkim?}{}{5}{}{496}{ }
+{508}{Panarji? Te religijne?}{}{-4}{}{509}{ }
+{509}{Tak, ci od religii, głupcze. Zostaw mnie teraz samą.}{Tak, ci od religii, idiotko. Zostaw mnie teraz samą.}{}{93}{}{ }
+{510}{E:}{}{1}{}{0}{ }
+{511}{Jeśli nie możesz mi poświęcić trochę swego "cennego" czasu, to idź sobie.}{Jeśli nie możesz mi poświęcić trochę swego "cennego" czasu, to idź sobie.}{}{94}{}{ }
+{512}{Cóż, może znajdę kilka wolnych chwil.}{}{5}{ch19}{-30}{gf2009 1 }
+{513}{Cóż, może znajdę kilka wolnych chwil.}{}{5}{ch-18}{516}{ }
+{514}{Chodziło mi tylko o to, by nie urazić twoich uczuć, flądro.}{}{5}{}{0}{fl 366 ,co}
+{515}{Proszę przyjąć moje najszczersze przeprosiny. Do widzenia.}{}{5}{}{0}{ }
+{516}{Nic mnie już nie obchodzą te twoje chwile, głupcze. Wynoś się.}{Nic mnie już nie obchodzą te twoje chwile, idiotko. Wynoś się.}{}{95}{}{ }
+{517}{Chodziło mi tylko o to, by nie urazić twoich uczuć, flądro.}{}{5}{}{0}{fl 366 ,co}
+{518}{Proszę przyjąć moje najszczersze przeprosiny. Do widzenia.}{}{5}{}{0}{ }
+{520}{Chyba już nie musisz się tym martwić, od kiedy przysiągłeś dopomóc w jego powrocie.}{Chyba już nie musisz się tym martwić, od kiedy przysięgłaś dopomóc w jego powrocie.}{}{96}{}{ }
+{521}{Dziękuję za informacje. Do widzenia.}{}{5}{ra3, ch16}{315}{ }
+{522}{Dziękuję za informacje. Do widzenia.}{}{5}{ra3, ch-15}{0}{ }
+{523}{Dziękuję za informacje. Do widzenia.}{}{5}{ra -3}{0}{ }
+{528}{Przyłączenie się do nas oznacza wykonywanie rozkazów bez żadnych zastrzeżeń. Z dobroci serca odpowiem jednak ten jeden raz. Stillwater leży zbyt blisko naszych ziem, a jego mieszkańcy sprzedają zapasy tym, którzy chcieliby zapuszczać się tam, gdzie nie powinni. Nikt nie ma prawa naruszać granic elfich ziem.}{Przyłączenie się do nas oznacza wykonywanie rozkazów bez żadnych zastrzeżeń. Z dobroci serca odpowiem jednak ten jeden raz. Stillwater leży zbyt blisko naszych ziem, a jego mieszkańcy sprzedają zapasy tym, którzy chcieliby zapuszczać się tam, gdzie nie powinni. Nikt nie ma prawa naruszać granic elfich ziem.}{}{97}{}{ }
+{529}{Są zbyt blisko? Przecież to miasto leży po drugiej stronie łańcucha górskiego!}{}{5}{}{533}{re -10 }
+{530}{Nie mogę zabijać niewinnych ludzi.}{}{5}{}{356}{re -5 }
+{531}{Brzmi sensownie. Załatwione. [Prawda]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{532}{Brzmi sensownie. Załatwione. [Kłamstwo]}{}{5}{}{239}{ }
+{533}{[Jej oczy pałają nienawiścią, gdy niespodziewanie atakuje cię z wściekłością.] Mówiłam ci, byś nie kwestionował rozkazów! [Wyraźnie próbuje się opanować.] Jeśli nie zabijesz wszystkich w Stillwater, każę cię zamęczyć na śmierć. Bardzo powoli.}{[Jej oczy pałają nienawiścią, gdy niespodziewanie atakuje cię z wściekłością.] Mówiłam ci, byś nie kwestionowała rozkazów! [Wyraźnie próbuje się opanować.] Jeśli nie zabijesz wszystkich w Stillwater, każę cię zamęczyć na śmierć. Bardzo powoli.}{}{98}{}{ }
+{534}{Brzmi sensownie. Załatwione. [Prawda]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{535}{Brzmi sensownie. Załatwione. [Kłamstwo]}{}{5}{}{239}{ }
+{536}{Nigdy nie zabiję niewinnego. Na szczęście ty z niewinnością nie masz nic wspólnego.}{}{5}{}{0}{fl 366 ,co}
+{540}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{}{99}{}{ }
+{541}{Dlaczego krasnoludy zostały wygnane w Otchłań?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{542}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{116}{ }
+{543}{Dlaczego krasnoludy zostały wygnane w Otchłań?}{}{5}{lf3 0}{310}{lf3 1 }
+{545}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates miał dość bogactwa i władzy, by sprawić nam kłopoty. Mógł nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata. To znaczy, dopóki go nie zabiłeś.}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates miał dość bogactwa i władzy, by sprawić nam kłopoty. Mógł nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata. To znaczy, dopóki go nie zabiłaś.}{}{100}{}{ }
+{546}{Dlaczego krasnoludy zostały wygnane w Otchłań?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{547}{Wykorzystanie w waszym planie Batesa było mistrzowskim posunięciem.}{}{5}{}{116}{ }
+{548}{Dlaczego krasnoludy zostały wygnane w Otchłań?}{}{5}{lf3 0}{310}{lf3 1 }
+{550}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{}{101}{}{ }
+{551}{Dlaczego Arronax nie wrócił? Stennarowi się udało.}{}{5}{}{554}{ }
+{554}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim wyrwa będzie dostatecznie duża, czekałaby go... co najmniej straszliwie bolesna śmierć.}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim wyrwa będzie dostatecznie duża, czekałaby go... co najmniej straszliwie bolesna śmierć.}{}{102}{}{ru2105, gf2000 1 }
+{555}{Coś jeszcze?}{}{5}{}{488}{ }
+{556}{Skoro już mi to powiedziałaś, mogę ci wypruć flaki i patrzeć, jak się wijesz!}{}{5}{}{0}{fl 366 ,co}
+{557}{Pójdę więc.}{}{5}{}{506}{ }
+{560}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{Wiedzieliśmy, że Stennar spróbuje się skontaktować z Batesem, a Bates ma dość bogactwa i władzy, by sprawić nam kłopoty. Mógłby nawet wynająć tylu magów, by wzmocnić pieczęcie na całe lata.}{}{103}{}{ }
+{561}{Dlaczego Arronax nie wrócił? Stennarowi się udało.}{}{5}{}{564}{ }
+{564}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim wyrwa będzie dostatecznie duża, czekałaby go... co najmniej straszliwie bolesna śmierć.}{Stennar nie miał absolutnie żadnych zdolności magicznych. Mógł się prześlizgnąć przez najmniejsze przejście bez żadnego ryzyka. Gdyby ktoś o magicznej potędze Arronaksa próbował przejść, zanim wyrwa będzie dostatecznie duża, czekałaby go... co najmniej straszliwie bolesna śmierć.}{}{104}{}{ru2105, gf2000 1 }
+{565}{Dziękuję za informacje, muszę już iść.}{}{5}{ra -3}{278}{ }
+{566}{Chyba nadszedł czas, żebyś mnie zabiła, prawda?}{}{5}{ra3, ch17}{280}{ }
+{567}{Dziękuję za informacje, muszę już iść.}{}{5}{ra3, ch -16}{278}{ }
+{570}{Kazałam ci udać się do Kaladonu i pomówić z K'an Hua. Nie mamy już o czym mówić. Do widzenia.}{Kazałam ci udać się do Kaladonu i pomówić z K'an Hua. Nie mamy już o czym mówić. Do widzenia.}{}{105}{}{ }
+

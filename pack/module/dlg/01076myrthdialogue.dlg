@@ -1,0 +1,329 @@
+{1}{Ach... Przepraszam, ale co pan robi w moim domu?}{Ach... Przepraszam, ale co pani robi w moim domu?}{}{}{}{}
+{2}{Proszę wybaczyć, że przeszkadzam, ale mam nadzieję, że zdoła mi pan pomóc.}{}{5}{re -35}{115}{re 20}
+{3}{Wybacz MI, elfie, ale będę chodzić tam, gdzie mi się żywnie podoba...}{}{5}{re -35}{130}{re 10}
+{4}{Proszę wybaczyć, że przeszkadzam, ale mam nadzieję, że zdoła mi pan pomóc.}{}{5}{re 36,re -59,ra -6}{91}{re 40}
+{5}{Proszę wybaczyć, że przeszkadzam, ale mam nadzieję, że zdoła mi pan pomóc.}{}{5}{re 36,re -59,ra 6}{14}{re 50}
+{6}{Proszę wybaczyć, że przeszkadzam, ale mam nadzieję, że zdoła mi pan pomóc.}{}{5}{re 60}{11}{}
+{7}{Powiedziano mi, że mógłbyś wiedzieć, gdzie znajduje się Qintarra...}{}{5}{qu1043 0, gf2754 1}{152}{}
+{8}{Przepraszam. Pójdę sobie...}{}{5}{}{0}{fl 89}
+{9}{Yyy.}{}{-4}{}{0}{fl 89}
+{10}{Gdzie żyć elfy?}{}{-4}{ss 8,ss-8}{237}{re 20}
+{11}{Nie przeszkadzasz mi, przyjacielu! Po prostu mnie zaskoczyłeś. Co mogę dla ciebie zrobić?}{Nie przeszkadzasz mi, przyjaciółko! Po prostu mnie zaskoczyłaś. Co mogę dla ciebie zrobić?}{}{}{}{}
+{12}{K:}{}{5}{}{91}{}
+{13}{E:}{}{5}{}{0}{}
+{14}{Mój drogi, nic nie mogę poradzić na twój wzrost!}{Moja droga, nic nie mogę poradzić na twój wzrost!}{}{}{}{}
+{15}{[Sarkazm.] To TAKIE zabawne.}{}{5}{}{18}{}
+{16}{Nie będę wysłuchiwać takich bredni od elfa!}{}{5}{}{21}{}
+{17}{Mam dosyć ciebie i twojej niewyparzonej gęby. Żegnaj.}{}{5}{}{21}{}
+{18}{Myślałem, że to...  Więc co mogę dla ciebie zrobić?}{Myślałem, że to...  Więc co mogę dla ciebie zrobić?}{}{}{}{}
+{19}{K:}{}{5}{}{91}{}
+{20}{E:}{}{5}{}{0}{}
+{21}{Nie ma powodu, żeby się denerwować... Odrobina humoru dobrze robi na duszę. A teraz, w czym mogę ci pomóc?}{Nie ma powodu, żeby się denerwować... Odrobina humoru dobrze robi na duszę. A teraz, w czym mogę ci pomóc?}{}{}{}{}
+{22}{K:}{}{5}{}{91}{}
+{23}{Naprawdę muszę już iść.}{}{5}{}{0}{re -5}
+{24}{G:}{G:}{}{}{}{}
+{25}{Gdzie żyć elfy??}{}{-4}{ss 8,ss-8,qu1043 0,qu 1018 2}{237}{}
+{26}{Ja znaleźć futerko! Dla ciebie!}{}{-4}{qu1043 2,in 5612,qu 1018 2}{250}{}
+{27}{Gdzie Gigant?}{}{-4}{qu1043 2,ni 5612,qu 1018 2}{246}{}
+{28}{Masz. Cały Gigant. [Pokaż mu klatkę.]}{}{-4}{qu1043 2,in 5610,lf7 0,qu 1018 2}{261}{lf7 1}
+{29}{Udało mi się schwytać Giganta. Spójrz... [Pokaż mu klatkę.]}{}{5}{qu1043 2,in 5610,lf7 0,qu 1018 2}{37}{lf7 1}
+{30}{Proszę... Oto skóra, którą ci przynoszę...}{}{5}{qu1043 2,in 5612,qu 1018 2}{48}{}
+{31}{Nie chciałeś tej skóry?}{}{5}{lf16 1,lf17 0}{100}{lf17 1}
+{32}{K:}{}{5}{}{91}{}
+{33}{Powiedziano mi, że mógłbyś wiedzieć, gdzie znajduje się Qintarra...}{}{5}{qu1043 0,qu 1018 2}{152}{}
+{34}{Z rozmowy z zoologiem wynika, że Gigant ze Stillwater to mistyfikacja.}{}{5}{qu1043 2,gf1054 1,gf1065 0,ni 5612,qu 1018 2}{57}{}
+{35}{Z rozmowy z zoologiem wynika, że Gigant ze Stillwater to mistyfikacja.}{}{5}{qu1043 2,gf1054 1,gf1065 1,ni 5612,qu 1018 2}{51}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Za kogo mnie masz, za głupka? Będziesz musiał się lepiej postarać. Jakbym miał się nabrać na te sztuczki...!}{Za kogo mnie masz, za głupka? Będziesz musiała się lepiej postarać. Jakbym miał się nabrać na te sztuczki...!}{}{}{}{}
+{38}{To Gigant! Ale teraz ma postać "królika"...}{}{5}{}{41}{}
+{39}{Masz. Czy to cię przekona? [Pokaż mu skórę.]}{}{5}{qu1043 2,in 5612}{48}{}
+{40}{Nieważne, idę sobie. Żegnaj.}{}{5}{}{0}{}
+{41}{Posłuchaj, przyjacielu. Wiesz, co trzeba zrobić. Dosyć tych błazeństw! Lubię sobie pożartować z innych tak jak każdy elf... ale to już absurd! Przynieś mi skórę, a dam ci informacje, których szukasz...}{Posłuchaj, proszę pani. Wiesz, co trzeba zrobić. Dosyć tych błazeństw! Lubię sobie pożartować z innych tak jak każdy elf... ale to już absurd! Przynieś mi skórę, a dam ci informacje, których szukasz...}{}{}{}{}
+{42}{Ale!}{}{5}{}{44}{}
+{43}{Masz. Czy to cię przekona? [Pokaż mu skórę.]}{}{5}{qu1043 2,in 5612}{48}{}
+{44}{Ufarbowana na niebiesko skóra królika też nie przejdzie.}{Ufarbowana na niebiesko skóra królika też nie przejdzie.}{}{}{}{}
+{45}{K:}{}{5}{re 21}{91}{}
+{46}{Masz. Czy to cię przekona? [Pokaż mu skórę.]}{}{5}{qu1043 2,in 5612}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{[Na jego twarzy maluje się prawdziwy szok] Co?!}{[Na jego twarzy maluje się prawdziwy szok] Co?!}{}{}{}{}
+{49}{Skóra, którą chciałeś. Masz.}{}{5}{}{203}{}
+{50}{Nieważne. Żegnaj.}{}{5}{}{0}{}
+{51}{Mistyfikacja? Co ty powiesz. [Lekki, prawie niedostrzegalny uśmieszek.]}{Mistyfikacja? Co ty powiesz. [Lekki, prawie niedostrzegalny uśmieszek.]}{}{}{}{}
+{52}{Tak, mistyfikacja. Chyba mnie nie nabierałeś, co?}{}{5}{}{54}{}
+{53}{Koniec tych gierek! Gdzie jest Qintarra?}{}{5}{}{81}{re 20}
+{54}{[Śmiejąc się] Przyłapałeś mnie! Ale dobrze zniosłeś żart! Tutaj, pokażę ci na mapie, gdzie leży Qintarra.}{[Śmiejąc się] Przyłapałaś mnie! Ale dobrze zniosłaś żart! Tutaj, pokażę ci na mapie, gdzie leży Qintarra.}{}{}{}{}
+{55}{A:}{}{5}{}{0}{}
+{56}{K:}{}{5}{}{91}{}
+{57}{Ha! Co naukowiec może wiedzieć o magicznych stworzeniach?}{Ha! Co naukowiec może wiedzieć o magicznych stworzeniach?}{}{}{}{}
+{58}{Był bardzo przekonujący.}{}{5}{}{60}{}
+{59}{Proszę... Muszę odnaleźć Qintarrę. To bardzo ważne!}{}{5}{}{109}{}
+{60}{Z pewnością, ale to nie zmienia naszej sytuacji. Nadal musisz przynieść mi skórę, bez względu na błędne opinie tego niewątpliwie szlachetnego zoologa...}{Z pewnością, ale to nie zmienia naszej sytuacji. Nadal musisz przynieść mi skórę, bez względu na błędne opinie tego niewątpliwie szlachetnego zoologa...}{}{}{}{}
+{61}{K:}{}{5}{re 21}{91}{}
+{62}{E:}{}{5}{}{0}{}
+{63}{Znowu ty? Mam nadzieję, że masz dobry powód, żeby mnie tak nachodzić...}{Znowu ty? Mam nadzieję, że masz dobry powód, żeby mnie tak nachodzić...}{}{}{}{}
+{64}{Gdzie żyć elfy??}{}{-4}{ss 8,ss-8, qu1043 0}{237}{}
+{65}{Masz. Przynoszę ci skórę Giganta...}{}{5}{qu1043 2,in 5612}{48}{}
+{66}{Moja znaleźć futerko! Dla twoja!}{}{-4}{qu1043 2,in 5612}{250}{}
+{67}{Gdzie Gigant?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{68}{Masz. Cały Gigant! [Pokaż mu klatkę.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{}
+{69}{Udało mi się schwytać Giganta. Spójrz... [Pokaż mu klatkę.]}{}{5}{qu1043 2,in 5610,lf7 0}{37}{}
+{70}{Powiedziano mi, że mógłbyś wiedzieć, gdzie znajduje się Qintarra...}{}{5}{qu1043 0}{152}{lf3 1}
+{71}{Mam tylko jedno pytanie... Czy mógłbyś mi na nie odpowiedzieć?}{}{5}{ch 10}{141}{}
+{72}{Mam tylko jedno pytanie... Czy mógłbyś mi na nie odpowiedzieć?}{}{5}{ch -9}{89}{}
+{73}{Z rozmowy z zoologiem wynika, że Gigant ze Stillwater to mistyfikacja.}{}{5}{qu1043 1,gf1054 1,gf1065 0,ni 5612}{57}{}
+{74}{Z rozmowy z zoologiem wynika, że Gigant ze Stillwater to mistyfikacja.}{}{5}{qu1043 1,gf1054 1,gf1065 1,ni 5612}{78}{}
+{75}{Nie chciałeś tej skóry?}{}{5}{lf16 1,lf17 0}{103}{lf17 1}
+{76}{Proszę, wybacz mi. Nie chcę stać się twoim wrogiem...}{}{5}{ch 14}{86}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Z niedowierzaniem.] Co!? Naprawdę mistyfikacja?}{[Z niedowierzaniem.] Co!? Naprawdę mistyfikacja?}{}{}{}{}
+{79}{Tak, to właśnie powiedział.}{}{5}{}{81}{}
+{80}{Mam dosyć twoich gierek! [Zaatakuj go.]}{}{5}{}{0}{co}
+{81}{Ha! Oczywiście, że to była mistyfikacja, ty durna pałko! Chciałem się tylko ciebie pozbyć! Daj mi tę mapę... Nie tylko jesteś irytujący, ale też niewiarygodnie tępy...}{Ha! Oczywiście, że to była mistyfikacja, ty durna pałko! Chciałem się tylko ciebie pozbyć! Daj mi tę mapę... Nie tylko jesteś irytująca, ale też niewiarygodnie tępa...}{}{}{}{}
+{82}{[Daj mu swoją mapę]}{}{5}{}{84}{}
+{83}{Większą satysfakcję dałoby mi zabicie cię.}{}{5}{}{0}{co}
+{84}{Właśnie tu. A tędy prowadzi przełęcz, przez którą będziesz musiał przejść. [Wskazuje miejsce na mapie, a potem odrzuca ją w twoją stronę] A teraz znikaj! Nie chcę cię już nigdy widzieć!}{Właśnie tu. A tędy prowadzi przełęcz, przez którą będziesz musiała przejść. [Wskazuje miejsce na mapie, a potem odrzuca ją w twoją stronę] A teraz znikaj! Nie chcę cię już nigdy widzieć!}{}{}{}{mm 17, mm 6, qu1018 4, ss 9, gf2681 1}
+{85}{E:}{}{5}{}{0}{}
+{86}{Wybaczam ci. Co mogę dla ciebie zrobić?}{Wybaczam ci. Co mogę dla ciebie zrobić?}{}{}{}{re 50}
+{87}{K:}{}{5}{}{91}{}
+{88}{E:}{}{5}{}{0}{}
+{89}{Radzę ci jak najszybciej stąd odejść.}{Radzę ci jak najszybciej stąd odejść.}{}{}{}{}
+{90}{E:}{}{5}{}{0}{}
+{91}{Co chcesz wiedzieć?}{Co chcesz wiedzieć?}{}{}{}{}
+{92}{C:}{}{5}{ss -7}{106}{}
+{93}{Czy możesz wskazać mi drogę do elfiego miasta Qintarry?}{}{5}{ss 8,ss-8,qu1043 0,qu 1018 2}{152}{lf3 1}
+{94}{Proszę, czy nie możesz mi powiedzieć, gdzie jest Qintarra?}{}{5}{ss 8,ss-8,qu1043 2,qu 1018 2}{109}{lf3 1}
+{95}{C:}{}{5}{ss 9}{106}{}
+{96}{Czy pochodzisz z elfiego miasta Qintarry?}{}{5}{lf1 0,lf3 1}{397}{lf1 1}
+{97}{Czemu mieszkasz tu, a nie w Qintarrze?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{98}{Czemu mieszkasz tu, a nie w Qintarrze?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{99}{E:}{}{5}{}{0}{}
+{100}{Oczywiście, że nie! Od początku tego nie chciałem.}{Oczywiście, że nie! Od początku tego nie chciałem.}{}{}{}{}
+{101}{K:}{}{5}{}{91}{}
+{102}{E:}{}{5}{}{0}{}
+{103}{NIE! Nigdy tego nie chciałem. A teraz radzę ci natychmiast odejść.}{NIE! Nigdy tego nie chciałem. A teraz radzę ci natychmiast odejść.}{}{}{}{re -5}
+{104}{K:}{}{5}{}{0}{fl 89}
+{105}{E:}{}{5}{}{0}{}
+{106}{Czy potrzebujesz jakiejś dalszej pomocy?}{Czy potrzebujesz jakiejś dalszej pomocy?}{}{}{}{}
+{107}{K:}{}{5}{}{91}{}
+{108}{E:}{}{5}{}{0}{}
+{109}{Nie. Jak już mówiłem, musisz przynieść mi skórę. Potraktuj to jako swoisty... "rytuał przejścia". [Uśmiecha się.]}{Nie. Jak już mówiłem, musisz przynieść mi skórę. Potraktuj to jako swoisty... "rytuał przejścia". [Uśmiecha się.]}{}{}{}{}
+{110}{Czy możesz mi podpowiedzieć, gdzie mogę tego szukać?}{}{5}{}{112}{}
+{111}{E:}{}{5}{}{0}{}
+{112}{Przykro mi, ale musisz sobie poradzić samodzielnie.}{Przykro mi, ale musisz sobie poradzić samodzielnie.}{}{}{}{}
+{113}{K:}{}{5}{}{91}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Nadzieja to wspaniała rzecz. Ale co każe ci myśleć, że naprawdę pomógłbym komuś takiemu jak ty?}{Nadzieja to wspaniała rzecz. Ale co każe ci myśleć, że naprawdę pomógłbym komuś takiemu jak ty?}{}{}{}{}
+{116}{Może uda mi się ci pomóc...}{}{5}{}{119}{}
+{117}{Czy mogę cię przekonać, byś odpowiedział mi na jedno pytanie?}{}{5}{ps 13}{141}{}
+{118}{Nieważne. Pójdę sobie...}{}{5}{}{0}{fl 89}
+{119}{Co? Nie potrzebuję TWOJEJ pomocy. Zwariowałeś? Nie potrzebuję pomocy, ani o nią nie prosiłem...}{Co? Nie potrzebuję TWOJEJ pomocy. Zwariowałaś? Nie potrzebuję pomocy, ani o nią nie prosiłem...}{}{}{}{}
+{120}{Wybacz mi to najście. Wrócę później...}{}{5}{}{0}{fl 89}
+{121}{Źle zaczęliśmy... Czy możemy zacząć od nowa?}{}{5}{ch 15}{91}{}
+{122}{Źle zaczęliśmy... Czy możemy zacząć od nowa?}{}{5}{ch -14}{89}{}
+{123}{Muszę powiedzieć, że NIE jesteś szczególnie gościnnym gospodarzem...}{}{5}{}{127}{re 20}
+{124}{Dobrze... Czego dokładnie potrzebujesz?}{Dobrze... Czego dokładnie potrzebujesz?}{}{}{}{re +5}
+{125}{K:}{}{5}{}{141}{}
+{126}{Nie chcę marnować więcej twego czasu. Życzę miłego dnia...}{}{5}{}{0}{}
+{127}{Gościnnym gospodarzem...?! Lepiej się stąd wynoś, przyjacielu. NATYCHMIAST.}{Gościnnym gospodarzem...?! Lepiej się stąd wynoś, paniusiu. NATYCHMIAST.}{}{}{}{}
+{128}{Nie zdawało mi się dotąd, że rozgniewany elf wygląda tak niedorzecznie...}{}{5}{}{0}{co}
+{129}{Tak zrobię. Życzę panu miłego dnia...}{}{5}{}{0}{}
+{130}{Nie chcę żadnych kłopotów. Proszę, zostaw mnie w spokoju.}{Nie chcę żadnych kłopotów. Proszę, zostaw mnie w spokoju.}{}{}{}{}
+{131}{Jest jeden kłopot... Już go masz, i to poważny. [Zaatakuj.]}{}{5}{}{0}{co}
+{132}{Dobrze. Pójdę sobie...}{}{5}{}{0}{}
+{133}{Szybko. Czego dokładnie ode mnie chcesz?}{Szybko. Czego dokładnie ode mnie chcesz?}{}{}{}{}
+{134}{Czy mogę zadać ci pytanie?}{}{5}{}{135}{}
+{135}{Powiedziałem ci... szybko.}{Powiedziałem ci... szybko.}{}{}{}{}
+{136}{C:}{}{5}{ss -7}{147}{}
+{137}{Czy możesz powiedzieć mi, jak dotrzeć do elfiego miasta Qintarry?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{138}{Czy możesz powiedzieć mi, jak dotrzeć do elfiego miasta Qintarry?}{}{5}{ss 8,ss-8,qu1043 1}{89}{}
+{139}{C:}{}{5}{ss 9}{147}{}
+{140}{Czy złe maniery to cecha WSZYSTKICH elfów?}{}{5}{ra -3}{89}{}
+{141}{Jedno pytanie.}{Jedno pytanie.}{}{}{}{}
+{142}{C:}{}{5}{ss -7}{147}{}
+{143}{Czy możesz powiedzieć mi, jak dotrzeć do elfiego miasta Qintarry?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{144}{Czy możesz powiedzieć mi, jak dotrzeć do elfiego miasta Qintarry?}{}{5}{ss 8,ss-8,qu1043 2,qu1018 2}{0}{fl 265}
+{145}{C:}{}{5}{ss 9}{147}{}
+{146}{Czy wszystkie elfy są tak niegrzeczne jak ty?}{}{5}{ra -3}{89}{}
+{147}{Na twoje pytanie już padła odpowiedź. Odejdź. Natychmiast.}{Na twoje pytanie już padła odpowiedź. Odejdź. Natychmiast.}{}{}{}{lf0 1}
+{148}{Dobrze. Pójdę sobie...}{}{5}{}{0}{}
+{149}{Mam ciebie dosyć! Wynoś się!}{Mam ciebie dosyć! Wynoś się!}{}{}{}{}
+{150}{Dobrze. Pójdę sobie...}{}{5}{}{0}{}
+{151}{Nie, dopóki nie odpowiesz na moje pytanie...}{}{5}{}{0}{co}
+{152}{Qintarra? Szukasz Qintarry?}{Qintarra? Szukasz Qintarry?}{}{}{}{}
+{153}{Tak, to właśnie mam na myśli. Wiesz, gdzie ona leży?}{}{5}{ra -3}{155}{lf15 1}
+{154}{Tak. Czy wiesz, gdzie ona leży?}{}{5}{ra 3}{267}{lf15 1}
+{155}{W lesie. Nawet głupiec to wie.}{W lesie. Nawet głupiec to wie.}{}{}{}{}
+{156}{Wiem, że w lesie.}{}{5}{}{158}{}
+{157}{Gdzie? Gdzie w lesie?}{}{5}{}{168}{}
+{158}{[Uśmiecha się.] Więc dlaczego pytasz mnie, gdzie ona jest?}{[Uśmiecha się.] Więc dlaczego pytasz mnie, gdzie ona jest?}{}{}{}{}
+{159}{Wiesz, gdzie leży Qintarra, czy nie?}{}{5}{}{161}{}
+{160}{Mam cię dość. Znajdę ją samodzielnie.}{}{5}{}{0}{re -10}
+{161}{Tak.}{Tak.}{}{}{}{}
+{162}{Wyduś to z siebie wreszcie!}{}{5}{}{164}{}
+{163}{Zapomnij!}{}{5}{}{0}{re -10}
+{164}{W Migotliwym Lesie. [Widzisz, jak powstrzymuje się od śmiechu.]}{W Migotliwym Lesie. [Widzisz, jak powstrzymuje się od śmiechu.]}{}{}{}{}
+{165}{Gdzie dokładnie w lesie znajduje się Qintarra?}{}{5}{}{168}{}
+{166}{To niedorzeczne. Chyba po prostu roztrzaskam ci łeb i będę mieć to z głowy.}{}{5}{lf15 1}{0}{co}
+{167}{Mam dość tych gierek. Życzę panu miłego dnia...}{}{5}{}{0}{re -10}
+{168}{Na drzewach. [Na jego twarzy pojawia się delikatny uśmiech.]}{Na drzewach. [Na jego twarzy pojawia się delikatny uśmiech.]}{}{}{}{}
+{169}{Na jakich drzewach?!}{}{5}{lf14 0}{164}{lf14 1}
+{170}{Proszę. Muszę pilnie odnaleźć Qintarrę...}{}{5}{}{173}{}
+{171}{Chyba przyjdzie mi wyciąć z ciebie tę informację...}{}{5}{lf15 1}{0}{co}
+{172}{Zapomnij. To strata czasu. Żegnaj.}{}{5}{}{0}{re -10}
+{173}{Dlaczego tak ważne jest dla ciebie znalezienie Qintarry, jeśli mogę spytać?}{Dlaczego tak ważne jest dla ciebie znalezienie Qintarry, jeśli mogę spytać?}{}{}{}{}
+{174}{Nie, nie mam nic przeciwko.}{}{5}{}{176}{}
+{175}{Proszę, po prostu powiedz mi to, czego muszę się dowiedzieć.}{}{5}{lf13 0}{155}{lf13 1}
+{176}{Więc? Czemu to takie ważne?}{Więc? Czemu to takie ważne?}{}{}{}{}
+{177}{Zniknął cały klan krasnoludów...}{}{5}{lf12 0}{189}{}
+{178}{[Niech czeka.]}{}{5}{}{180}{}
+{179}{Zapomnij.}{}{5}{}{0}{}
+{180}{No i...?}{No i...?}{}{}{}{}
+{181}{Zniknął cały klan krasnoludów...}{}{5}{lf12 0}{189}{lf12 1}
+{182}{[Niech czeka.]}{}{5}{}{183}{}
+{183}{No więc, powiesz mi czy nie?}{No więc, powiesz mi czy nie?}{}{}{}{}
+{184}{Dobrze... Zniknął cały klan krasnoludów...}{}{5}{lf12 0}{191}{lf12 1}
+{185}{Mowa była o tym, że nie mam nic przeciwko pytaniu, a nie że ci odpowiem.}{}{5}{}{187}{}
+{186}{Nudzisz mnie. Zdobędę tę informację w inny sposób.}{}{5}{}{0}{re -10}
+{187}{Ha! Bardzo dobrze! Mężczyzna, który myśli jak ja! [Śmieje się.] Qintarra... Tak, wiem, gdzie leży.}{Ha! Bardzo dobrze! Kobieta, która myśli jak ja! [Śmieje się.] Qintarra... Tak, wiem, gdzie leży.}{}{}{}{re +10}
+{188}{Możesz mi powiedzieć, gdzie ona jest?}{}{5}{}{194}{}
+{189}{Mów dalej...}{Mów dalej...}{}{}{}{}
+{190}{Ktoś w Qintarze może mi powiedzieć, co się stało.}{}{5}{}{191}{}
+{191}{[Przygląda ci się sceptycznie.]}{[Przygląda ci się sceptycznie.]}{}{}{}{}
+{192}{Czy powiesz mi, gdzie leży Qintarra?}{}{5}{}{161}{}
+{193}{Mam tego dość. Życzę panu miłego dnia...}{}{5}{}{0}{}
+{194}{Hmm. Elfy nie zdradzają takich informacji ot tak... ALE! Współczuję ci twego położenia. Pokażę ci, gdzie leży Qintarra... lecz najpierw musisz udowodnić, czego jesteś wart.}{Hmm. Elfy nie zdradzają takich informacji ot tak... ALE! Współczuję ci twego położenia. Pokażę ci, gdzie leży Qintarra... lecz najpierw musisz udowodnić, czego jesteś warta.}{}{}{}{}
+{195}{Jak mam to zrobić?}{}{5}{}{196}{}
+{196}{Nie jestem pewien, czy podołasz temu zadaniu... To rytuał przejścia dla młodych elfów, tradycja kulturowa. Bardzo stara i BARDZO trudna. [Uśmiecha się szeroko.]}{Nie jestem pewien, czy podołasz temu zadaniu... To rytuał przejścia dla młodych elfów, tradycja kulturowa. Bardzo stara i BARDZO trudna. [Uśmiecha się szeroko.]}{}{}{}{}
+{197}{Mogę to zrobić. Tylko powiedz mi, co mam robić.}{}{5}{}{198}{}
+{198}{Musisz mi przynieść skórę mistycznego Giganta ze Stillwater. Dopiero wtedy powierzę ci tajemnicę położenia miasta-matki...}{Musisz mi przynieść skórę mistycznego Giganta ze Stillwater. Dopiero wtedy powierzę ci tajemnicę położenia miasta-matki...}{}{}{}{qu1043 2}
+{199}{Jak się dobrze składa! Mam to, czego szukasz...}{}{5}{qu1043 2,in 5612}{203}{}
+{200}{Tego samego stworzenia, któremu wystawiono pomnik na rynku?}{}{5}{gf1067 1,lf6 0,ni 5612}{234}{lf6 1}
+{201}{Gigant ze Stillwater. Hmm. Co mi możesz o nim powiedzieć?}{}{5}{ni 5612}{230}{}
+{202}{Gdzie dokładnie znajdę to mistyczne stworzenie?}{}{5}{ni 5612}{226}{}
+{203}{Naprawdę? [Uśmiecha się zadowolony z siebie.] A skąd właściwie ją masz?}{Naprawdę? [Uśmiecha się zadowolony z siebie.] A skąd właściwie ją masz?}{}{}{}{}
+{204}{To długa historia, ale udało mi się własnoręcznie go złapać i obedrzeć ze skóry...}{}{5}{re -20}{218}{}
+{205}{To długa historia, ale udało mi się własnoręcznie go złapać i obedrzeć ze skóry...}{}{5}{re 21}{207}{re -10}
+{206}{Tak naprawdę udało mi się ją ukraść z muzeum H.T. Parnella w Tarancie...}{}{5}{}{223}{re +10}
+{207}{[Jego uśmiech zanika.] Trudno mi w to uwierzyć, przyjacielu.}{[Jego uśmiech zanika.] Trudno mi w to uwierzyć, proszę pani.}{}{}{}{}
+{209}{Tak! Wiem... Mnie też trudno było w to uwierzyć! Ale to prawda...}{}{5}{ps 8}{211}{}
+{210}{Tak naprawdę udało mi się ją ukraść z muzeum H.T. Parnella w Tarancie...}{}{5}{}{223}{}
+{211}{[Zadziwiony.] Myślałem... myślałem, że to tylko legenda! Jak ci się to udało?}{[Zadziwiony.] Myślałem... myślałem, że to tylko legenda! Jak ci się to udało?}{}{}{}{re +10,in 5612,qu1043 4}
+{212}{Szczegóły są przerażające i makabryczne... Ale udało mi się zwyciężyć.}{}{5}{}{213}{}
+{213}{Naprawdę, naprawdę imponujące. Niewielu spotkałem mężczyzn takich jak ty...}{Naprawdę, naprawdę imponujące. Niewiele spotkałem kobiet takich jak ty...}{}{}{}{}
+{214}{Dziękuję. A Qintarra? Możesz mi powiedzieć, gdzie ona jest?}{}{5}{}{215}{}
+{215}{Ach, tak! Oczywiście! Swymi czynami zdobyłeś to prawo. Qintarra jest dokładnie tu, a oto przełęcz, przez którą będziesz musiał przejść, by tam dotrzeć. [Wskazuje miejsce na twojej mapie.]}{Ach, tak! Oczywiście! Swymi czynami zdobyłaś to prawo. Qintarra jest dokładnie tu, a oto przełęcz, przez którą będziesz musiała przejść, by tam dotrzeć. [Wskazuje miejsce na twojej mapie.]}{}{}{}{mm17, re +5,mm 6,qu1018 4,ss 9, gf2681 1}
+{216}{K:}{}{5}{re 50}{91}{}
+{217}{E:}{}{5}{}{0}{}
+{218}{Niemożliwe, imbecylu! Gigant ze Stillwater to tylko legenda, bajka starych bab! Wysłałem cię na poszukiwania tylko dlatego, że sądziłem, iż nie wrócisz! Byłeś uciążliwy, a to był najłatwiejszy sposób, żeby się ciebie pozbyć...}{Niemożliwe, imbecylko! Gigant ze Stillwater to tylko legenda, bajka starych bab! Wysłałem cię na poszukiwania tylko dlatego, że sądziłem, iż nie wrócisz! Byłaś uciążliwa, a to był najłatwiejszy sposób, żeby się ciebie pozbyć...}{}{}{}{lf16 1,qu1043 4}
+{219}{Dobrze. Po prostu podaj mi położenie Qintarry... W ten sposób się mnie pozbędziesz...}{}{5}{}{221}{}
+{220}{Rozumiem. Może siłą wydrę z ciebie informację.}{}{5}{}{0}{co}
+{221}{Dobrze! Daj mi swoją mapę!}{Dobrze! Daj mi swoją mapę!}{}{}{}{gf2681 1}
+{222}{[Podaj mu swoją mapę.]}{}{5}{}{84}{}
+{223}{Ha! Bardzo dobrze! Jesteś sprytny i potrafisz przyjąć żart! Zasłużyłeś, żeby poznać położenie Qintarry. Pokażę ci na twojej mapie... [Wskazuje ci dwa miejsca na mapie.] A oto przełęcz, przez którą musisz przejść, żeby tam dotrzeć.}{Ha! Bardzo dobrze! Jesteś sprytna i potrafisz przyjąć żart! Zasłużyłaś, żeby poznać położenie Qintarry. Pokażę ci na twojej mapie... [Wskazuje ci dwa miejsca na mapie.] A oto przełęcz, przez którą musisz przejść, żeby tam dotrzeć.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
+{224}{A:}{}{5}{}{0}{}
+{225}{K:}{}{5}{re 21}{91}{}
+{226}{Radzę ci porozmawiać ze Stanleyem Xavierem Hippingtonem... On jest tutejszym ekspertem od Giganta ze Stillwater.}{Radzę ci porozmawiać ze Stanleyem Xavierem Hippingtonem... On jest tutejszym ekspertem od Giganta ze Stillwater.}{}{}{}{}
+{227}{Co możesz mi powiedzieć o tym Gigancie ze Stillwater?}{}{5}{lf4 0}{230}{lf4 1}
+{228}{Tego samego stworzenia, któremu wystawiono pomnik na rynku?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{229}{E:}{}{5}{}{0}{}
+{230}{To pradawne, mistyczne stworzenie. Z czasów sprzed Ery Legend. Straszliwa bestia, która podobno włada magią.}{To pradawne, mistyczne stworzenie. Z czasów sprzed Ery Legend. Straszliwa bestia, która podobno włada magią.}{}{}{}{}
+{231}{A gdzie mogę znaleźć tego Giganta ze Stillwater?}{}{5}{lf5 0}{226}{lf5 1}
+{232}{Tego samego stworzenia, któremu wystawiono pomnik na rynku?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{233}{E:}{}{5}{}{0}{}
+{234}{Tak.}{Tak.}{}{}{}{}
+{235}{Co możesz mi powiedzieć o tym Gigancie ze Stillwater?}{}{5}{lf4 0}{230}{lf4 1}
+{236}{A gdzie go mogę znaleźć?}{}{5}{lf5 0}{226}{lf5 1}
+{237}{Qintarra?}{Qintarra?}{}{}{}{}
+{238}{Tak! Gdzie?}{}{-4}{}{239}{}
+{239}{Powiedziałbym, że twoja głupota sprawia, że raczej nie znajdziesz Qintarry.}{Powiedziałbym, że twoja głupota sprawia, że raczej nie znajdziesz Qintarry.}{}{}{}{}
+{240}{Ja wiedzieć... Gdzie Kinn... Tar... A?}{}{-4}{}{241}{}
+{241}{Dobrze. [Zastanawia się przez chwilę]}{Dobrze. [Zastanawia się przez chwilę]}{}{}{}{}
+{242}{Merf??}{}{-4}{}{244}{}
+{243}{Hę?}{}{-4}{}{244}{}
+{244}{[Uśmiecha się.] Powiem ci, gdzie leży Qintarra, jeśli przyniesiesz mi skórę Giganta ze Stillwater...}{[Uśmiecha się.] Powiem ci, gdzie leży Qintarra, jeśli przyniesiesz mi skórę Giganta ze Stillwater...}{}{}{}{qu1043 2}
+{245}{Cu??}{}{-4}{}{246}{}
+{246}{Przynieś mi skórę Giganta ze Stillwater. Idź do Stanleya Hippingtona... Może będzie w stanie ci pomóc.}{Przynieś mi skórę Giganta ze Stillwater. Idź do Stanleya Hippingtona... Może będzie w stanie ci pomóc.}{}{}{}{}
+{247}{Gdzie Stan?}{}{-4}{}{0}{fl 249}
+{248}{Masz! Ja mieć tu jedną! Dla ciebie! Brać!}{}{-4}{qu1043 2,in 5612}{250}{}
+{249}{Jest tu gdzieś... Tu w Stillwater. Idź go odnaleźć. A teraz idź.}{Jest tu gdzieś... Tu w Stillwater. Idź go odnaleźć. A teraz idź.}{}{}{}{}
+{250}{[Na jego twarzy maluje się prawdziwy szok.] Co!?}{[Na jego twarzy maluje się prawdziwy szok.] Co!?}{}{}{}{}
+{251}{Ja znaleźć dla ty! Masz, patrz!}{}{-4}{}{252}{}
+{252}{To spleśniała, stara skóra niedźwiedzia z przyczepionym do niej porożem.}{To spleśniała, stara skóra niedźwiedzia z przyczepionym do niej porożem.}{}{}{}{}
+{253}{Nie. Mieć to z mu-zełum, to prawdziwe.}{}{-4}{}{254}{re +40}
+{254}{[Zgina się wpół, nie mogąc powstrzymać śmiechu.]}{[Zgina się wpół, nie mogąc powstrzymać śmiechu.]}{}{}{}{}
+{255}{Z czego ty się śmiać???}{}{-4}{}{257}{}
+{256}{Ty się ze mnie nie śmiać!! [Zaatakuj go.]}{}{-4}{}{0}{co}
+{257}{Umiesz przyjąć żart, mój mało rozgarnięty przyjacielu. [Nadal się śmieje.] Bardzo dobrze się spisałeś, @PCNAME@.}{Umiesz przyjąć żart, moja mało rozgarnięta przyjaciółko. [Nadal się śmieje.] Bardzo dobrze się spisałaś, @PCNAME@.}{}{}{}{}
+{258}{Ty mówić mi, gdzie Kinn Tara.}{}{-4}{}{259}{}
+{259}{Jasne, jasne... To tutaj. A oto przełęcz, przez którą będziesz musiał przejść, by tam dotrzeć. [Wskazuje miejsce na twojej mapie.] Powodzenia. Może nie jesteś aż tak bezradny, jak sądziłem...}{Jasne, jasne... To tutaj. A oto przełęcz, przez którą będziesz musiała przejść, by tam dotrzeć. [Wskazuje miejsce na twojej mapie.] Powodzenia. Może nie jesteś aż tak bezradna, jak sądziłem...}{}{}{}{mm 6,qu1018 4,ss 9, mm17,qu1043 4, gf2681 1}
+{260}{Pa-pa!}{}{-4}{}{0}{}
+{261}{Co? To nie jest Gigant! To królik, idioto! I w dodatku niebieski! Przynieś mi skórę Giganta, jeśli chcesz wiedzieć, gdzie leży Qintarra!}{Co? To nie jest Gigant! To królik, idiotko! I w dodatku niebieski! Przynieś mi skórę Giganta, jeśli chcesz wiedzieć, gdzie leży Qintarra!}{}{}{}{}
+{262}{Dobra...}{}{-4}{}{0}{fl 263}
+{263}{I nie chcę, żebyś wracał tu ze skórą niebieskiego królika!}{I nie chcę, żebyś wracała tu ze skórą niebieskiego królika!}{}{}{}{}
+{264}{Wróć jutro...}{Wróć jutro...}{}{}{}{}
+{265}{Już ci powiedziałem, co masz zrobić. Zdobądź dla mnie skórę, a powiem ci, gdzie leży Qintarra.}{Już ci powiedziałem, co masz zrobić. Zdobądź dla mnie skórę, a powiem ci, gdzie leży Qintarra.}{}{}{}{}
+{267}{Qintarra? Jesteś elfem! Postradałeś rozum?}{Qintarra? Jesteś elfką! Postradałaś rozum?}{}{}{}{}
+{268}{Nie, nie! Tylko nie jestem stąd.}{}{5}{}{272}{}
+{269}{Nie, wcale, Myrth. Rozumiesz, nie jestem z tego kontynentu.}{1}{5}{re 60, ch 19}{279}{}
+{270}{[Trzepocząc rzęsami] Nie, nie jestem stąd, Myrth.}{0}{5}{re 60, ch 10, lf8 0}{279}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{Nie do wiary! Elf, który nie zna położenia Qintarry? To niemożliwe!}{Nie do wiary! Elfka, która nie zna położenia Qintarry? To niemożliwe!}{}{}{}{}
+{273}{Naprawdę nie znam jej położenia, proszę pana. Nie pochodzę z tego kontynentu.}{}{5}{}{276}{}
+{274}{Chyba nietrudno byłoby mi powiedzieć, gdzie się znajduje?}{}{5}{}{155}{re-2}
+{275}{E:}{}{1}{}{0}{}
+{276}{[Widać, że ci nie wierzy.] [Sarkastycznie] Oczywiście. Elf z jakiejś dalekiej krainy stanął u moich progów i pyta o drogę do Qintarry... Codziennie mi się to zdarza.}{[Widać, że ci nie wierzy.] [Sarkastycznie] Oczywiście. Elfka z jakiejś dalekiej krainy stanęła u moich progów i pyta o drogę do Qintarry... Codziennie mi się to zdarza.}{}{}{}{}
+{277}{To prawda! Proszę! Muszę wiedzieć, gdzie leży.}{}{5}{}{155}{}
+{278}{E:}{}{1}{}{0}{}
+{279}{Ach... To wiele wyjaśnia. W takim razie proszę mi pozwolić pomóc panu w podróży. [Wskazuje miejsce na twojej mapie.] Tu leży Qintarra. Lecz proszę uważać. Droga do Qintarry wiedzie przez Przełęcz Hardina, niebezpieczne miejsce pełne dzikich bestii i zdradliwego oblodzenia. Życzę dobrej podróży. Uważaj na siebie w drodze, bracie.}{[Lekko się rumieni] Ach... To wiele wyjaśnia, proszę pani. W takim razie proszę mi pozwolić pomóc pani w podróży. [Wskazuje miejsce na twojej mapie.] Tu leży Qintarra. Lecz proszę uważać! Droga do Qintarry wiedzie przez Przełęcz Hardina, niebezpieczne miejsce pełne dzikich bestii i zdradliwego oblodzenia. Życzę bezpiecznej podróży, @pcname@.}{}{}{}{mm17,mm 6,qu1018 4,ss 9}
+{280}{Dziękuję.}{}{5}{}{0}{}
+{281}{E:}{}{1}{}{0}{}
+{372}{Jest taaak ciemno... tak zimno... czemu?...}{Jest taaak ciemno... zimno... czemu?...}{}{}{}{}
+{373}{To dlatego, że niestety nie żyjesz.}{}{5}{}{382}{}
+{374}{Potrzebuję jedynie odpowiedzi na pytanie, a potem zostawię cię w spokoju...}{}{5}{ss 8.ss -8}{385}{}
+{375}{Gdzie jest Gigant ze Stillwater, którego kazałeś mi znaleźć?}{}{5}{qu1043 2}{376}{}
+{376}{Żadnego...}{Żadnego...}{}{}{}{}
+{377}{Co przez to rozumiesz? Nie ma żadnych?}{}{5}{}{378}{}
+{378}{Tak...}{Tak...}{}{}{}{}
+{379}{Czyli nigdy nie udałoby mi się znaleźć Giganta ze Stillwater?}{}{5}{}{380}{}
+{380}{Nie...}{Nie...}{}{}{}{}
+{381}{Więc odpowiedz mi. Gdzie jest Qintarra?}{}{5}{}{387}{}
+{382}{Śmierć?...}{Śmierć?...}{}{}{}{}
+{383}{Potrzebuję jedynie odpowiedzi na pytanie, a potem zostawię cię w spokoju...}{}{5}{ss 8.ss -8}{385}{}
+{384}{Spoczywaj w pokoju...}{}{5}{}{}{}
+{385}{Pomóż mi... Proszę...}{Pomóż mi... Proszę...}{}{}{}{}
+{386}{Gdzie jest Qintarra?}{}{5}{}{387}{}
+{387}{Qintarra?...}{Qintarra?...}{}{}{}{}
+{388}{Tak, Qintarra.}{}{5}{}{389}{}
+{389}{W lesie.}{W lesie.}{}{}{}{}
+{390}{Gdzie w lesie?}{}{5}{}{391}{}
+{391}{Drzewa...}{Drzewa...}{}{}{}{}
+{392}{Gdzie żyją elfy z Qintarry?}{}{5}{}{393}{}
+{393}{Talans...}{Talans...}{}{}{}{}
+{394}{Tu, pokaż mi. [Unieś mapę przed duchem.]}{}{5}{}{395}{}
+{395}{Tu... [Zjawa wskazuje miejsce w głębi Migotliwego Lasu.] ...a tu górska przełęcz, przez którą trzeba przejść, żeby tam dotrzeć...}{Tu... [Zjawa wskazuje miejsce w głębi Migotliwego Lasu.] ...a tu górska przełęcz, przez którą trzeba przejść, żeby tam dotrzeć...}{}{}{}{mm 6,qu1018 4,ss 9, mm17}
+{396}{Spoczywaj w pokoju...}{}{5}{}{0}{}
+{397}{Tak. Jestem z Qintarry.}{Tak. Jestem z Qintarry.}{}{}{}{}
+{398}{Czemu mieszkasz tu, a nie w Qintarrze?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{399}{Czemu mieszkasz tu, a nie w Qintarrze?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{400}{K:}{}{5}{}{91}{}
+{401}{E:}{}{5}{}{0}{}
+{402}{Wiesz... Tak czasem bywa, gdy się jest elfem. Bywamy niespokojni, szukamy nowych doświadczeń. Co każde 100 lat ruszam, przyjmuję nową tożsamość, próbuję czegoś innego...}{Wiesz... Tak czasem bywa, gdy się jest elfem. Bywamy niespokojni, szukamy nowych doświadczeń. Co każde 100 lat ruszam, przyjmuję nową tożsamość, próbuję czegoś innego...}{}{}{}{}
+{403}{K:}{}{5}{}{91}{}
+{404}{E:}{}{1}{}{0}{}
+{405}{Możesz tego nie wiedzieć, ale niewielu elfów zostaje w jednym miejscu na długo. Większość z nas rozpoczyna nowe życie raz na mniej więcej 100 lat. Tacy już po prostu jesteśmy...}{Możesz tego nie wiedzieć, ale niewielu elfów zostaje w jednym miejscu na długo. Większość z nas rozpoczyna nowe życie raz na mniej więcej 100 lat. Tacy już po prostu jesteśmy...}{}{}{}{}
+{406}{K:}{}{5}{}{91}{}
+{407}{E:}{}{1}{}{0}{}
+{408}{G:}{G:}{}{}{}{}
+{409}{Gdzie żyć elfy??}{}{-4}{ss 8,ss-8,qu1043 0}{237}{}
+{410}{Moja znaleźć futerko! Dla twoja!}{}{-4}{qu1043 2,in 5612}{250}{}
+{411}{Gdzie Gigant?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{412}{Masz. Cały Gigant. [Pokaż mu klatkę.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{lf7 1}
+{413}{Cześć, Merf!}{}{-4}{qu1043 4}{0}{fl 418}
+{414}{Ty nie chcieć futra Giganta.}{}{-4}{qu1043 4,in 5612}{422}{}
+{415}{Ty mnie nabierać. Moja cię nie lubić.}{}{-4}{qu1043 4}{0}{re -10, fl 421}
+{418}{Mam nadzieję, że nie chowasz urazy, mój prostoduszny przyjacielu. Dobrze zniosłeś żart.}{Mam nadzieję, że nie chowasz urazy, moja prostoduszna przyjaciółko. Dobrze zniosłaś żart.}{}{}{}{}
+{421}{Chyba jesteś zbyt głupi, żeby zrozumieć żart. Oby nie aż tak głupi, żeby nie znaleźć wyjścia... A teraz znikaj.}{Chyba jesteś zbyt głupia, żeby zrozumieć żart. Oby nie aż tak głupia, żeby nie znaleźć wyjścia... A teraz znikaj.}{}{}{}{}
+{422}{Nie, nie. W porządku, możesz sobie to zatrzymać.}{Nie, nie. W porządku, możesz sobie to zatrzymać.}{}{}{}{}
+{423}{Eee...? Dobra, pa.}{}{-4}{}{0}{}
+{424}{Ty nie miły, ty wrobić moja! Ja cię nie lubić.}{}{-4}{}{0}{re -10, fl 421}
+

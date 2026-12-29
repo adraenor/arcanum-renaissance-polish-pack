@@ -1,0 +1,237 @@
+{1}{Baczność, panie! Stoisz przed obliczem Sir Garricka Stouta, Kapitana Dernholmskiej Straży, Mistrza Walki Wręcz! Chciałbyś coś powiedzieć, obywatelu?}{Baczność, pani! Stoisz przed obliczem Sir Garricka Stouta, Kapitana Dernholmskiej Straży, Mistrza Walki Wręcz! Chciałabyś coś powiedzieć, obywatelko?}{}{}{}{lf 1 1}
+{2}{Sir Garricku, chcę cię o coś zapytać...}{}{5}{}{37}{}
+{3}{Sir Garricku, twa biegłość w walce wręcz słynna jest w całym Arcanum.}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{4}{Ja móc coś spytać, Garrik?}{}{-4}{}{37}{}
+{5}{Ty mistrz walka ręcz?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{}{}{}{}{}{}
+{10}{Baczność, obywatelu! Znowu masz zaszczyt mnie spotkać... Mniemam, że mnie poznajesz, mnie - Sir Garricka Stouta, Mistrza Walki Wręcz?! O co chodzi?}{Baczność, obywatelko! Znowu masz zaszczyt mnie spotkać... Mniemam, że mnie poznajesz, mnie - Sir Garricka Stouta, Mistrza Walki Wręcz?! O co chodzi?}{}{}{}{}
+{11}{Sir Garricku... Chcę cię o coś zapytać...}{}{5}{}{37}{}
+{12}{Mam wiadomość od Adkina Chambersa.}{}{5}{qu 1105 2}{252}{}
+{13}{Mam wiadomość od Adkina Chambersa.}{}{5}{qu 1116 2}{252}{}
+{14}{Sir Garricku, twa biegłość w walce wręcz słynna jest w całym Arcanum.}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{15}{Uratuję Lady Druellę. Co mam robić?}{}{5}{qu1114 1}{152}{}
+{16}{Jeszcze pracuję nad tym, jak sprowadzić do ciebie Lady Druellę...}{}{5}{qu1114 2}{180}{}
+{17}{Lady Druella nie żyje. A ty jesteś następny w kolejce, Sir Garricku!}{}{5}{qu1114 6, gf2290 1}{}{co, fl 188}
+{18}{Udało mi się uwolnić Lady Druellę. Powierzam ją twojej opiece.}{}{5}{lf 13 1, qu1114 2}{-7}{}
+{19}{Jest ze mną Lady Druella i chce cię poślubić.}{}{5}{lf 13 1, qu1114 3}{-7}{}
+{20}{Nie udało mi się jej sprowadzić. Bardzo mi przykro.}{}{5}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{21}{Nie udało mi się jej sprowadzić. Bardzo mi przykro.}{}{5}{qu1114 5, gf2290 0}{183}{}
+{22}{Lady Druella nie żyje. A ty jesteś następny w kolejce, Sir Garricku!}{}{5}{qu1114 5, gf2290 1}{}{co, fl 188}
+{23}{Ja móc coś spytać, Sir Garik?}{}{-4}{}{37}{}
+{24}{Ja mieć wiadomość od Adkin.}{}{-4}{qu 1105 2}{252}{}
+{25}{Ja mieć wiadomość od Adkin.}{}{-4}{qu 1116 2}{252}{}
+{26}{Ty Mistrz Walka Ręcz?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{27}{Ja sprowadzić tu Lady. Co ja mieć robić?}{}{-4}{qu1114 1}{152}{}
+{28}{Ja jeszcze nie sprowadzić Lady...}{}{-4}{qu1114 2}{180}{}
+{29}{Miła Lady kaput. Mnie być przykro... Teraz ty być przykro!}{}{-4}{qu1114 6, gf2290 1}{}{co, fl 188}
+{30}{Ja mieć Lady! Ona cię nie lubić. Ja chcieć szkolenie.}{}{-4}{lf 13 1, qu1114 2}{-7}{}
+{31}{Ja mieć Lady! Ona mówić ona być twoja żona.}{}{-4}{lf 13 1, qu1114 3}{-7}{}
+{32}{Ja znaleźć miła Lady... Ja zgubić miła Lady... Co ja teraz robić?}{}{-4}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{33}{Ja nie sprowadzić Lady. Ja przepraszać...}{}{-4}{qu1114 5, gf2290 0}{183}{}
+{34}{Miła Lady kaput. Mnie być przykro... Teraz ty być przykro!}{}{-4}{qu1114 5, gf2290 1}{}{co, fl 188}
+{35}{F:}{}{1}{}{0}{}
+{36}{}{}{}{}{}{}
+{37}{Wybacz, wzywają mnie obowiązki... Postaraj się uwinąć szybko i nie trać mojego czasu na żadne błahostki!}{Wybacz, wzywają mnie obowiązki... Postaraj się uwinąć szybko i nie trać mojego czasu na żadne błahostki!}{}{}{}{}
+{38}{Uratuję Lady Druellę. Co mam robić?}{}{5}{qu1114 1}{152}{}
+{39}{Jeszcze pracuję nad tym, by sprowadzić do ciebie Lady Druellę...}{}{5}{qu1114 2}{180}{}
+{40}{Mam wiadomość od Adkina Chambersa.}{}{5}{qu 1105 2}{252}{}
+{41}{Mam wiadomość od Adkina Chambersa.}{}{5}{qu 1116 2}{252}{}
+{42}{Udało mi się uwolnić Lady Druellę. Powierzam ją twojej opiece.}{}{5}{lf 13 1, qu1114 2}{-7}{}
+{43}{Jest ze mną Lady Druella i chce ciebie poślubić.}{}{5}{lf 13 1, qu1114 3}{-7}{}
+{44}{Nie udało mi się jej sprowadzić. Bardzo mi przykro.}{}{5}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{45}{Nie udało mi się jej sprowadzić. Bardzo mi przykro.}{}{5}{qu1114 5, gf2290 0}{183}{}
+{46}{Lady Druella nie żyje. A ty jesteś następny w kolejce, Sir Garricku!}{}{5}{qu1114 5, gf2290 1}{}{co, fl 188}
+{47}{Lady Druella nie żyje. A ty jesteś następny w kolejce, Sir Garricku!}{}{5}{qu1114 6, gf2290 1}{}{co, fl 188}
+{48}{Ja sprowadzić tu Lady. Co ja mieć robić?}{}{-4}{qu1114 1}{152}{}
+{49}{Ja jeszcze nie sprowadzić Lady...}{}{-4}{qu1114 2}{180}{}
+{50}{Ja mieć wiadomość od Adkin.}{}{-4}{qu 1105 2}{252}{}
+{51}{Ja mieć wiadomość od Adkin.}{}{-4}{qu 1116 2}{252}{}
+{52}{Ja mieć Lady! Ona cię nie lubić. Ja chcieć szkolenie!}{}{-4}{lf 13 1, qu1114 2}{-7}{}
+{53}{Ja mieć Lady! Ona mówić ona być twoja żona.}{}{-4}{lf 13 1, qu1114 3}{-7}{}
+{54}{Ja znaleźć miła lady... Ja zgubić miła lady... Co ja teraz robić?}{}{-4}{lf 13 0, qu1114 3}{183}{qu1115 6}
+{55}{Ja nie sprowadzić Lady. Ja przepraszać...}{}{-4}{qu1114 5, gf2290 0}{183}{}
+{56}{Miła Lady kaput. Mnie być przykro... A teraz ty być przykro!}{}{-4}{qu1114 5, gf2290 1}{}{co, fl 188}
+{57}{Miła Lady kaput. Mnie być przykro... Teraz ty być przykro!}{}{-4}{qu1114 6, gf2290 1}{}{co, fl 188}
+{58}{Jestem ekspertem walki wręcz i szukam mistrza, który by mnie wyszkolił.}{}{5}{tr2 1, tr2 -2, qb1114 1}{80}{}
+{59}{Ty mistrz walka-wręcz? Ja chcieć ty mnie szkolić!}{}{-4}{tr2 1, tr2 -2, qb1114 1}{80}{}
+{60}{K:}{}{1}{}{0}{fl  72}
+{61}{E:}{}{1}{}{0}{}
+{62}{}{}{}{}{}{}
+{63}{}{}{}{}{}{}
+{64}{Czego chcesz? Zajmujesz mój cenny czas...}{Czego chcesz? Zajmujesz mój cenny czas...}{}{}{}{}
+{65}{C:}{}{5}{}{64}{}
+{66}{Nie jesteś czasem Mistrzem Walki Wręcz?}{}{5}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{67}{Dzieje się tu coś godnego uwagi?}{}{5}{}{0}{fl  72}
+{68}{H:}{}{1}{}{64}{}
+{69}{Ty mistrz walka-wręcz?}{}{-4}{tr2 1, tr2 -2, qu1114 0}{80}{}
+{70}{Dziać się tu coś?}{}{-4}{}{0}{fl  72}
+{71}{E:}{}{1}{}{0}{}
+{72}{No nie, panie! Nie mam czasu na tak przyziemne sprawy! Zostaw mnie w spokoju!}{No nie, pani! Nie mam czasu na tak przyziemne sprawy! Zostaw mnie w spokoju!}{}{}{}{re -10}
+{73}{Niczego od ciebie nie chcę, ty parszywy psie!}{Niczego od ciebie nie chcę, ty parszywy psie!}{}{}{}{}
+{74}{Parszywy psie?! Żądam satysfakcji! [Uderzasz go w twarz.]}{}{5}{}{}{co, fl 87}
+{75}{K:}{}{5}{}{64}{}
+{76}{E:}{}{5}{}{0}{}
+{77}{Ja nie pies! Ja cię zabić!}{}{-4}{}{}{co, fl 87}
+{78}{K:}{}{-4}{}{64}{}
+{79}{E:}{}{-4}{}{0}{}
+{80}{Tak, jestem Mistrzem Walki Wręcz. I nie mam sobie równych, jako iż nikomu jeszcze nie udało się mnie pokonać! O co chodzi?}{Tak, jestem Mistrzem Walki Wręcz. I nie mam sobie równych, jako iż nikomu jeszcze nie udało się mnie pokonać! O co chodzi?}{}{}{}{}
+{81}{Czy dzięki twojemu szkoleniu mogę osiągnąć takie mistrzostwo jak ty?}{}{5}{tr2 2, tr2 -2, sk2 18}{93}{}
+{82}{Mógłbyś udzielić mi szkolenia? Chcę podwyższyć me umiejętności walki wręcz.}{}{5}{tr2 -2, sk2 -17}{88}{}
+{84}{Ty mnie uczyć ja być też mistrz?}{}{-4}{tr2 2, tr2 -2, sk2 18}{93}{}
+{85}{Och! Ja chcieć umieć dobrze walczyć. Ty mnie uczyć?}{}{-4}{tr2 -2, sk2 -17}{88}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Spojrzyj w twarz śmierci, ty kupo łajna!}{Spojrzyj w twarz śmierci, ty kupo łajna!}{}{}{}{}
+{88}{Twe marne umiejętności nie stanowiłyby dla mnie żadnego wyzwania. Przebiłbym cię równie łatwo jak rybę na półmisku. Zostaw mnie w spokoju i nie przeszkadzaj mi więcej, póki nie osiągniesz poziomu godnego mej uwagi.}{Twe marne umiejętności nie stanowiłyby dla mnie żadnego wyzwania. Przebiłbym cię równie łatwo jak rybę na półmisku. Zostaw mnie w spokoju i nie przeszkadzaj mi więcej, póki nie osiągniesz poziomu godnego mej uwagi.}{}{}{}{}
+{89}{Jak śmiesz! Już ja ci zaprezentuję próbkę mych umiejętności!}{}{5}{}{}{co, fl 87}
+{90}{E:}{}{5}{}{0}{}
+{91}{Ja cię zabić!}{}{-4}{}{}{co, fl 87}
+{92}{E:}{}{-4}{}{0}{}
+{93}{Dysponujesz pewnymi umiejętnościami, wątpię jednak, czy kiedykolwiek choć zbliżą się one do moich. Jeśli naprawdę szukasz możliwości treningu, mam dla ciebie zadanie, które sprawdzi poziom twych umiejętności.}{Dysponujesz pewnymi umiejętnościami, wątpię jednak, czy kiedykolwiek choć zbliżą się one do moich. Jeśli naprawdę szukasz możliwości treningu, mam dla ciebie zadanie, które sprawdzi poziom twych umiejętności.}{}{}{}{}
+{94}{Słucham. Co to za zadanie?}{}{5}{}{101}{}
+{96}{E:}{}{5}{}{0}{}
+{97}{Już przewyższam cię mistrzostwem! Już ja ci to udowodnię!}{}{5}{}{}{co, fl 87}
+{98}{Dobra. Co ty chcieć ja robić?}{}{-4}{}{101}{}
+{99}{Ja już lepiej niż ty! Ja to udowodnić!}{}{-4}{}{}{co, fl 87}
+{100}{E:}{}{-4}{}{0}{}
+{101}{Sprawa tyczy się mej narzeczonej, Lady Druelli. To drobna piękność, delikatna jak przystało na damę dobrego urodzenia... Zmuszono mnie do pojedynku, którego miała nieszczęście być świadkiem. Zmiażdżyłem przeciwnika i obawiam się, że widok takiej przemocy był ponad siły jej wrażliwej natury.}{Sprawa tyczy się mej narzeczonej, Lady Druelli. To drobna piękność, delikatna jak przystało na damę dobrego urodzenia... Zmuszono mnie do pojedynku, którego miała nieszczęście być świadkiem. Zmiażdżyłem przeciwnika i obawiam się, że widok takiej przemocy był ponad siły jej wrażliwej natury.}{}{}{}{}
+{102}{Co stało się później?}{}{5}{}{106}{}
+{103}{Wybacz, muszę już iść.}{}{5}{}{0}{}
+{104}{Co się stać?}{}{-4}{}{106}{}
+{105}{E:}{}{-4}{}{0}{}
+{106}{Rzuciła się do panicznej ucieczki. Ruszyłem za nią, by ją uspokoić, ale kiedy odkryłem, gdzie się znajduje, było już za późno. Otaczało ją stado gyr-dolourów. Nie śmiałem się ujawnić, bo mógłbym spotęgować jej rozpacz i sprowokować bestie.}{Rzuciła się do panicznej ucieczki. Ruszyłem za nią, by ją uspokoić, ale kiedy odkryłem, gdzie się znajduje, było już za późno. Otaczało ją stado gyr-dolourów. Nie śmiałem się ujawnić, bo mógłbym spotęgować jej rozpacz i sprowokować bestie.}{}{}{}{}
+{107}{Gyr-doloury? A cóż to?}{}{5}{}{113}{}
+{108}{Wybacz, muszę już iść.}{}{5}{}{0}{}
+{109}{Dlaczego sam jej nie uratowałeś?}{}{5}{}{118}{}
+{110}{Giry Dolory? Co to?}{}{-4}{}{113}{}
+{111}{Czemu ty nie iść ją ratować?}{}{-4}{}{118}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{Okropne i wyjątkowo groźne bestie! Wyszukują słabych i straumatyzowanych, by żywić się ich silnymi emocjami. Ich ofiary trwają w przypominającym trans stanie emocjonalnej agonii... czasami przez wiele miesięcy, nim umrą. Gyr-doloury, zwykle polujące w stadzie, zapewniają ofiarom podstawowe środki do życia, by móc przedłużyć żerowanie.}{Okropne i wyjątkowo groźne bestie! Wyszukują słabych i straumatyzowanych, by żywić się ich silnymi emocjami. Ich ofiary trwają w przypominającym trans stanie emocjonalnej agonii... czasami przez wiele miesięcy, nim umrą. Gyr-doloury, zwykle polujące w stadzie, zapewniają ofiarom podstawowe środki do życia, by móc przedłużyć żerowanie.}{}{}{}{}
+{114}{Dlaczego sam jej nie uratowałeś?}{}{5}{}{118}{}
+{116}{Czemu ty nie iść ją ratować?}{}{-4}{}{118}{}
+{118}{Obawiam się, że moja obecność może jeszcze pogorszyć stan Lady Druelli, spychając jej świadomość w głębsze otchłanie oszalałego umysłu. To mogłoby strasznie rozwścieczyć gyr-doloury. Mogłyby jej wtedy wyrządzić poważną krzywdę.}{Obawiam się, że moja obecność może jeszcze pogorszyć stan Lady Druelli, spychając jej świadomość w głębsze otchłanie oszalałego umysłu. To mogłoby strasznie rozwścieczyć gyr-doloury. Mogłyby jej wtedy wyrządzić poważną krzywdę.}{}{}{}{}
+{119}{Rozumiem. Co mam więc zrobić?}{}{5}{}{130}{}
+{120}{Czy z czasem nie dojdzie do siebie i nie wróci?}{}{5}{}{125}{}
+{122}{Ja rozumieć. Co ty chcieć ja robić?}{}{-4}{}{130}{}
+{123}{Ona nie wyzdrowieć i wrócić, kiedy znów być szczęśliwa?}{}{-4}{}{125}{}
+{125}{W momencie, gdy ofiara zyskuje nowe siły i stara się od nich uciec, gyr-doloury zabijają ją i szukają kolejnej zdobyczy.}{W momencie, gdy ofiara zyskuje nowe siły i stara się od nich uciec, gyr-doloury zabijają ją i szukają kolejnej zdobyczy.}{}{}{}{}
+{126}{Rozumiem. Co mam więc zrobić?}{}{5}{}{130}{}
+{127}{Wybacz, muszę już iść.}{}{5}{}{0}{}
+{128}{Ja rozumieć. Co ty chcieć ja robić?}{}{-4}{}{130}{}
+{129}{E:}{}{-4}{}{0}{}
+{130}{Po pierwsze, musisz zabić wszystkie bestie.}{Po pierwsze, musisz zabić wszystkie bestie.}{}{}{}{}
+{131}{A co potem?}{}{5}{}{135}{}
+{132}{Dobrze?}{}{-4}{}{135}{}
+{135}{Potem zaś musisz porozmawiać z Lady Druellą. Powiedz jej o tym, jak bardzo pragnę ją poślubić. Niech wie, jak bardzo mi przykro z tego powodu, iż musiała oglądać to brutalne zajście. Powiedz jej, że chcę jej złożyć pewną propozycję...}{Potem zaś musisz porozmawiać z Lady Druellą. Powiedz jej o tym, jak bardzo pragnę ją poślubić. Niech wie, jak bardzo mi przykro z tego powodu, iż musiała oglądać to brutalne zajście. Powiedz jej, że chcę jej złożyć pewną propozycję...}{}{}{}{}
+{136}{Propozycję?}{}{5}{}{140}{}
+{138}{Popozycję? Co to?}{}{-4}{}{140}{}
+{140}{Podczas walki mój przeciwnik, Adkin Chambers, został poważnie oszpecony i oślepiony. Mieszka teraz na odludziu pod Stillwater, jako zdziwaczały pustelnik. Lady Druella go znała i bardzo przejęła się jego losem. Powiedz jej, że znalazłem sposób, by przywrócić mu wzrok.}{Podczas walki mój przeciwnik, Adkin Chambers, został poważnie oszpecony i oślepiony. Mieszka teraz na odludziu pod Stillwater, jako zdziwaczały pustelnik. Lady Druella go znała i bardzo przejęła się jego losem. Powiedz jej, że znalazłem sposób, by przywrócić mu wzrok.}{}{}{}{}
+{141}{Znalazłeś sposób na uleczenie ślepoty?}{}{5}{}{147}{}
+{142}{Uleczyć ślepotę? W jaki sposób?}{}{5}{}{147}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{Ty naprawić jego oczy?}{}{-4}{}{147}{}
+{145}{Naprawić oczy? Jak? Jak ty to zrobić?}{}{-4}{}{147}{}
+{146}{E:}{}{-4}{}{0}{}
+{147}{Tak. Zdobyłem magiczną miksturę, która po wypiciu przywraca wzrok niewidomym. Jak możesz sobie wyobrazić, niełatwo było ją zdobyć. Chcąc ukoić jej troskę, gotów jestem podarować miksturę Adkinowi. Oczywiście, jeśli ona się zgodzi.}{Tak. Zdobyłem magiczną miksturę, która po wypiciu przywraca wzrok niewidomym. Jak możesz sobie wyobrazić, niełatwo było ją zdobyć. Chcąc ukoić jej troskę, gotów jestem podarować miksturę Adkinowi. Oczywiście, jeśli ona się zgodzi.}{}{}{}{}
+{148}{Co rozumiesz przez "jeśli wyrazi zgodę"?}{}{5}{}{152}{}
+{150}{Co ty mówić że ona wyrazić zgoda?}{}{-4}{}{152}{}
+{152}{Proszę jedynie, by z własnej woli zgodziła się mnie poślubić. Wystarczy, że wróci do mnie gotowa zgodzić się na ślub, a dopilnuję, by Adkin odzyskał dawną sprawność. Co ty na to? Podejmiesz się zadania?}{Proszę jedynie, by z własnej woli zgodziła się mnie poślubić. Wystarczy, że wróci do mnie gotowa zgodzić się na ślub, a dopilnuję, by Adkin odzyskał dawną sprawność. Co ty na to? Podejmiesz się zadania?}{}{}{}{qu1114 1}
+{153}{Jest tylko jeden problem. Adkin Chambers nie żyje.}{}{5}{gf 2286 1}{208}{}
+{154}{Uch... On być nieżywy. Ty mieć na to lekarstwo?}{}{-4}{gf 2286 1}{208}{}
+{155}{Umowa stoi. Gdzie mogę ją znaleźć?}{}{5}{gf 2286 0}{175}{qu1114 2}
+{156}{Muszę się nad tym jeszcze zastanowić. Wrócę za jakiś czas.}{}{5}{}{0}{}
+{157}{Chcesz się z nią ożenić drogą szantażu? Nie przystaję na to!}{}{5}{}{163}{}
+{158}{Chcesz się ożenić z kimś, kogo siłą zmuszasz do ślubu? Niech ci będzie. Sprowadzę ją.}{}{5}{gf 2286 0}{175}{qu1114 2}
+{159}{Ja ją sprowadzić! Ty mi powiedzieć, gdzie ona być.}{}{-4}{gf 2286 0}{175}{qu1114 2}
+{160}{Ja nie wiedzieć. Ja myśleć. Ja przyjść później.}{}{-4}{}{0}{}
+{161}{Ty chcieć dziewczyna co cię nie chcieć? Ja ją sprowadzić!}{}{-4}{gf 2286 0}{175}{qu1114 2}
+{162}{Ty chcieć ja sprawić dziewczyna ciebie lubić?! Ja nie chcieć.}{}{-4}{}{163}{}
+{163}{Tak jak podejrzewałem. Jak na razie, nie nadajesz się jeszcze na mistrza.}{Tak jak podejrzewałem. Jak na razie, nie nadajesz się jeszcze na mistrzynię.}{}{}{}{}
+{164}{Co twoje życie uczuciowe ma wspólnego z moimi umiejętnościami walki wręcz?!}{}{5}{}{170}{}
+{165}{Pójdę i ją uratuję, a wtedy przekonamy się, kto ma jakie umiejętności!}{}{5}{}{175}{qu1114 2}
+{166}{Ty nie masz nawet dość umiejętności, by ocalić swą skórę! Giń, podła świnio!}{}{5}{}{}{co, fl 87}
+{167}{A co mieć dziewczyna do trening który ty mi dać?}{}{-4}{}{170}{}
+{168}{Me umiejętności odpowiednie! Ja ją sprowadzić! Ty się przekonać! Gdzie ona być?}{}{-4}{}{175}{qu1114 2}
+{169}{Ja cię zabić! Ty widzieć me dobre umiejętności!}{}{-4}{}{}{co, fl 87}
+{170}{Myślisz, że gyr-doloury nie będą dla ciebie wystarczającym wyzwaniem? Druella będzie dla mnie dodatkową nagrodą. Po prostu sprowadź ją do mnie, a wtedy cię wyszkolę...}{Myślisz, że gyr-doloury nie będą dla ciebie wystarczającym wyzwaniem? Druella będzie dla mnie dodatkową nagrodą. Po prostu sprowadź ją do mnie, a wtedy cię wyszkolę...}{}{}{}{}
+{171}{Nie, dziękuję. Nie lubię cię i nie mam wątpliwości, że ona też nigdy cię nie polubi.}{}{5}{}{0}{re -10}
+{172}{Podejmę się tego zadania. Gdzie jest ta dziewczyna?}{}{5}{}{175}{qu1114 2}
+{173}{Nie! Ja cię nie lubić. A ona ciebie BARDZO nie lubić na pewno. }{}{-4}{}{0}{re -10}
+{174}{Ja to zrobić. Gdzie ona być?}{}{-4}{}{175}{qu1114 2}
+{175}{Świetnie. Wskażę ci to miejsce na mapie. Teraz ruszaj i sprowadź ją do mnie. Już się nie mogę doczekać chwili, gdy w końcu będzie moja...}{Świetnie. Wskażę ci to miejsce na mapie. Teraz ruszaj i sprowadź ją do mnie. Już się nie mogę doczekać chwili, gdy w końcu będzie moja...}{}{}{}{MM 41}
+{176}{Postaram się wrócić z nią jak najszybciej.}{}{5}{}{0}{}
+{177}{Ja ją sprowadzić. Ty być wtedy gotowy mnie szkolić!}{}{-4}{}{0}{}
+{180}{Musi być moja! Pospiesz się, głupia istoto!}{Musi być moja! Pospiesz się, głupia istoto!}{}{}{}{}
+{181}{To nie jest takie proste. Ale spokojnie, przyprowadzę ją.}{}{5}{}{0}{}
+{182}{Dobra. Ja ją przyprowadzić!}{}{-4}{}{0}{}
+{183}{Już od początku wiedziałem, że jesteś jedną wielką pomyłką, ty nędzny robaku! Nie byłeś w stanie upilnować jednej słabowitej kobiety! Zejdź mi z oczu! I zapomnij o jakimkolwiek szkoleniu!}{Już od początku wiedziałem, że jesteś jedną wielką pomyłką, ty nędzna istoto! Nie byłaś w stanie upilnować jednej słabowitej kobiety! Zejdź mi z oczu! I zapomnij o jakimkolwiek szkoleniu!}{}{}{}{}
+{185}{Dość już mam twych inwektyw. Broń się, "mistrzu"!}{}{5}{}{}{co, fl 87}
+{186}{Ja cię nie lubić. Ja cię zabić.}{}{-4}{}{}{co, fl 87}
+{187}{E:}{}{1}{}{0}{}
+{188}{Zabiłeś ją! Ty draniu! Śmierć mordercy!}{Zabiłaś ją! Ty bestio! Śmierć morderczyni!}{}{}{}{}
+{189}{Śmiesz szargać jej honor! Zabiłeś ją! Czeka cię śmierć!}{Śmiesz szargać jej honor! Zabiłaś ją! Czeka cię śmierć!}{}{}{}{}
+{190}{Dobrze się spisałeś! Nie sądziłem, że podołasz temu zadaniu! Więc przyszła tu dobrowolnie? Zgadza się mnie poślubić w zamian za przywrócenie Adkinowi wzroku?}{Dobrze się spisałaś! Nie sądziłem, że podołasz temu zadaniu! Więc przyszła tu dobrowolnie? Zgadza się mnie poślubić w zamian za przywrócenie Adkinowi wzroku?}{}{}{}{}
+{191}{Tak. Zgadza się. [Lady Druella kiwa głową na znak zgody.]}{}{5}{qu1114 3}{195}{}
+{192}{No, niezbyt... Dobrowolnie tu nie przyszła.}{}{5}{qu1114 2}{239}{}
+{193}{Ona mówić tak. [Lady Druella kiwa głową na znak zgody.]}{}{-4}{qu1114 3}{195}{}
+{194}{Ona nie chcieć przyjść. Ja ją zmusić powiedzieć tak.}{}{-4}{qu1114 2}{239}{}
+{195}{Ach, pani, jakże zachwycająco wyglądasz... [Otrząsa się, przypominając sobie o twojej obecności.] Tak, przejdźmy do rzeczy. Oto mikstura, o której mówiłem [wręcza ci fiolkę] - dostarcz ją Adkinowi Chambersowi w Stillwater.}{Ach, pani, jakże zachwycająco wyglądasz... [Otrząsa się, przypominając sobie o twojej obecności.] Tak, przejdźmy do rzeczy. Oto mikstura, o której mówiłem [wręcza ci fiolkę] - dostarcz ją Adkinowi Chambersowi w Stillwater.}{}{}{}{qu1114 4, qu1115 1, in -3603}
+{196}{A ja to niby co? Twój lokaj? Co z moim szkoleniem?!}{}{5}{}{200}{}
+{197}{Chcę otrzymać moje szkolenie...}{}{5}{}{200}{}
+{198}{Co z moje szkolenie?}{}{-4}{}{200}{}
+{200}{Szkolenie? Ach, tak... [Rzuca ci wzgardliwe spojrzenie.] Wywiązałeś się z naszej umowy. Dobrze, udzielę ci szkolenia. Jesteś teraz mistrzem. Masz tytuł równy mojemu, ale wątpię, byś kiedykolwiek dorównał mi umiejętnościami. A teraz precz - czeka na mnie panna młoda i ciepłe łóżko!}{Szkolenie? Ach, tak... [Rzuca ci wzgardliwe spojrzenie.] Wywiązałaś się z naszej umowy. Dobrze, udzielę ci szkolenia. Jesteś teraz mistrzynią. Masz tytuł równy mojemu, ale wątpię, byś kiedykolwiek dorównała mi umiejętnościami. A teraz precz - czeka na mnie panna młoda i ciepłe łóżko!}{}{}{}{tr2 3, rq2164, rp1014}
+{201}{To wszystko? Dobrze. Pójdę już. Żegnaj.}{}{5}{}{-15}{}
+{202}{To wszystko? Ty draniu! Druella mówiła prawdę! Zasłużyłeś na śmierć!}{}{5}{}{}{co, fl 87}
+{203}{Cóż, sądzę, że nadszedł czas, byś zapłacił za podłości, jakich się dopuściłeś!}{}{5}{}{}{co, fl 87}
+{205}{To być wszystko? Doobra. Ja sobie już iść.}{}{-4}{}{-15}{}
+{206}{Ty głupi i niedobry! Lady mieć racja! Ty zginąć!}{}{-4}{}{}{co, fl 87}
+{208}{Co?! Chambers nie żyje?! Cholera! Po trzykroć cholera! Nigdy już nie zdobędę tej piękności, Lady Druelli! Wygląda na to, że bogowie sprzysięgli się przeciwko mnie, by mi przeszkodzić w mym podboju! Teraz już nigdy mi się nie uda jej posiąść!}{Co?! Chambers nie żyje?! Cholera! Po trzykroć cholera! Nigdy już nie zdobędę tej piękności, Lady Druelli! Wygląda na to, że bogowie sprzysięgli się przeciwko mnie, by mi przeszkodzić w mym podboju! Teraz już nigdy mi się nie uda jej posiąść!}{}{}{}{}
+{209}{Całkiem przyjemnie było go zabić.}{}{5}{}{}{co, fl 87}
+{210}{Zawsze mogę ją okłamać i zapewnić, że Chambers żyje.}{}{5}{ps 12}{222}{}
+{211}{Twój plan wymaga pewnych modyfikacji.}{}{5}{ps -11}{215}{}
+{212}{Ja zabić ten narwany gość w Stillwater. Cha cha. On nie żyć.}{}{-4}{}{}{co, fl 87}
+{213}{Ja móc kłamać! Ty wiedzieć ja móc powiedzieć Chambers żyć!}{}{-4}{ps 12}{222}{}
+{214}{Twój plan zły.}{}{-4}{ps -11}{215}{}
+{215}{[Zastanawia się przez chwilę.] Przykro mi z tego powodu... Z tym że Lady nie wie jeszcze, że Chambers nie żyje. Mój plan może jeszcze wypalić, gdyby udało się ją jakoś oszukać i nakłonić do powrotu do Dernholmu.}{[Zastanawia się przez chwilę.] Przykro mi z tego powodu... Z tym że Lady nie wie jeszcze, że Chambers nie żyje. Mój plan może jeszcze wypalić, gdyby udało się ją jakoś oszukać i nakłonić do powrotu do Dernholmu.}{}{}{}{}
+{216}{W Dernholmie byłaby przynajmniej bezpieczna.}{}{5}{}{222}{}
+{217}{Miła pani tu być... wtedy dobrze dla ciebie!}{}{-4}{}{222}{}
+{218}{Powiadają, że cel uświęca środki, czyż nie?}{}{5}{}{227}{}
+{219}{Nie zniżę się do tego, by ją oszukać.}{}{5}{}{235}{}
+{220}{Ja mówić nie. To być złe kłamać miła Lady.}{}{-4}{}{235}{}
+{221}{E:}{}{1}{}{0}{}
+{222}{Oszukać Lady Druellę? Powiedzieć jej, że Chambers żyje i że mam dla niego lekarstwo, a następnie przekonać ją do powrotu do Dernholmu, gdzie przynajmniej byłaby bezpieczna... Hmm... Sądzę, że twój plan ma pewne zalety.}{Oszukać Lady Druellę? Powiedzieć jej, że Chambers żyje i że mam dla niego lekarstwo, a następnie przekonać ją do powrotu do Dernholmu, gdzie przynajmniej byłaby bezpieczna... Hmm... Sądzę, że twój plan ma pewne zalety.}{}{}{}{}
+{223}{W Dernholmie byłaby przynajmniej bezpieczna.}{}{5}{}{227}{}
+{224}{Miła pani tu być... wtedy dobrze dla ciebie!}{}{-4}{}{227}{}
+{225}{Powiadają, że cel uświęca środki, czyż nie?}{}{5}{}{227}{}
+{226}{}{}{}{}{}{}
+{227}{[Na jego twarzy pojawia się uśmiech.] A kiedy już tu będzie... będę miał naturalną przewagę dzięki męskości i sprytowi, by znów zdobyć jej serce. Może kłamstwo da się usprawiedliwić. Kobiety to takie trudne istoty!}{[Na jego twarzy pojawia się uśmiech.] A kiedy już tu będzie... będę miał naturalną przewagę dzięki męskości i sprytowi, by znów zdobyć jej serce. Może kłamstwo da się usprawiedliwić. Kobiety to takie trudne istoty!}{}{}{}{}
+{228}{Odszukam ją i przyprowadzę do ciebie.}{}{5}{}{175}{qu1114 2, lf 7 1}
+{229}{Przykro mi, panie. Nie skłamię damie prosto w oczy. Tak się po prostu nie robi.}{}{5}{}{235}{}
+{230}{Twa podłość nie zna granic! Stawaj do walki!}{}{5}{}{0}{co, fl 87}
+{231}{Dobra! Ja iść po ładna Lady...}{}{-4}{}{175}{qu1114 2, lf 7 1}
+{232}{Ja nie kłamać. Źli ludzie kłamać.}{}{-4}{}{235}{}
+{233}{Ty zły człowiek. Ja ci rozbić głowa!}{}{-4}{}{0}{co, fl 87}
+{234}{Usuń się, obywatelu! Zwolnij miejsce dla Mistrza Walki Wręcz!}{Usuń się, obywatelko! Zwolnij miejsce dla Mistrza Walki Wręcz!}{}{}{}{}
+{235}{Widzę, że wyznajesz przestarzałą, tak zwaną "cnotę" uczciwości! Dla kogoś, kto myśli taktycznie, uczciwość nie ma znaczenia. Liczy się tylko korzyść i strata. Nie będę już tracił na to czasu. Twoja niekompetencja przekonała mnie też, że szkolenie cię do stopnia Mistrza Walki Wręcz byłoby stratą czasu. Muszę wracać do obowiązków.}{Widzę, że wyznajesz przestarzałą, tak zwaną "cnotę" uczciwości! Dla kogoś, kto myśli taktycznie, uczciwość nie ma znaczenia. Liczy się tylko korzyść i strata. Nie będę już tracił na to czasu. Twoja niekompetencja przekonała mnie też, że szkolenie cię do stopnia Mistrza Walki Wręcz byłoby stratą czasu. Muszę wracać do obowiązków.}{}{}{}{qu 1114 6 }
+{236}{Swą arogancję przypłacisz życiem!}{}{5}{}{0}{co, fl  87}
+{237}{Ja ci zaraz rozbić głowa! Ty umrzeć!}{}{-4}{}{0}{co, fl 87}
+{238}{E:}{}{1}{}{0}{lf 8 1, fl 234}
+{239}{Ach, Lady... Jak zawsze kwitnąca... Już wkrótce ukażę ci pełnię moich uczuć. [Drży z podniecenia.] Może kiedy już nieco odpoczniesz i jeszcze raz przemyślisz sprawę, dokonasz rozsądnego wyboru.}{Ach, Lady... Jak zawsze kwitnąca... Już wkrótce ukażę ci pełnię moich uczuć. [Drży z podniecenia.] Może kiedy już nieco odpoczniesz i jeszcze raz przemyślisz sprawę, dokonasz rozsądnego wyboru.}{}{}{}{qu1114 4}
+{240}{A ja to niby co? Twój lokaj? Co z moim szkoleniem?!}{}{5}{}{244}{}
+{241}{Chcę otrzymać moje szkolenie...}{}{5}{}{244}{}
+{243}{Ja chcieć szkolenie!}{}{-4}{}{244}{}
+{244}{Szkolenie? Ach, tak... [Rzuca ci wzgardliwe spojrzenie.] Wywiązałeś się z naszej umowy. Dobrze, udzielę ci szkolenia. Jesteś teraz mistrzem. Masz tytuł równy mojemu, ale wątpię, byś kiedykolwiek dorównał mi umiejętnościami. A teraz precz. Muszę przygotować się na przyjęcie pięknej damy! I na naszą... wzajemną... przyjemność!}{Szkolenie? Ach, tak... [Rzuca ci wzgardliwe spojrzenie.] Wywiązałaś się z naszej umowy. Dobrze, udzielę ci szkolenia. Jesteś teraz mistrzynią. Masz tytuł równy mojemu, ale wątpię, byś kiedykolwiek dorównała mi umiejętnościami. A teraz precz. Muszę przygotować się na przyjęcie pięknej damy! I na naszą... wzajemną... przyjemność!}{}{}{}{tr2 3, rq2164, rp1014}
+{245}{To wszystko? Dobrze. Pójdę już. Żegnaj.}{}{5}{}{0}{}
+{246}{Sądzę, że już najwyższy czas, byś zapłacił za swe czyny, psie!}{}{5}{}{}{al +100, co, fl 87}
+{248}{To wszystko? Dobra. Ja sobie już iść.}{}{-4}{}{0}{}
+{249}{Ja ci nie popuścić! Zły człowiek zginąć!!}{}{-4}{}{}{al +100, co, fl 87}
+{251}{}{}{}{}{}{}
+{252}{[Szyderczo] Hmm... Chambers? Brzmi znajomo. Aaa... TERAZ go sobie przypominam. Chodzi ci o tego tchórza, który się ukrywa w Stillwater? A cóż taki mięczak miałby mi do powiedzenia?}{[Szyderczo] Hmm... Chambers? Brzmi znajomo. Aaa... TERAZ go sobie przypominam. Chodzi ci o tego tchórza, który się ukrywa w Stillwater? A cóż taki mięczak miałby mi do powiedzenia?}{}{}{}{}
+{253}{Chce twej śmierci. I wiesz co? Doszliśmy w tej kwestii do porozumienia!}{}{5}{}{}{co, fl 87}
+{254}{Ślepy człowiek mówić ty umrzeć. Ja też tak mówić...}{}{-4}{}{}{co, fl 87}
+{255}{Uch... Zdaje się, że jakoś nie pamiętam, co chciał, żeby ci przekazać.}{}{5}{}{0}{fl 72}
+{256}{Ja nie pamiętać co on chcieć ci mówić.}{}{-4}{}{0}{fl 72}
+{257}{F:}{}{1}{}{0}{fl 72}
+{258}{}{}{}{}{}{}
+

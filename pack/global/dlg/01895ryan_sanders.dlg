@@ -1,0 +1,198 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, panie. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re 41}{33}{}
+{3}{To było bardzo niegrzeczne.}{}{5}{lf1 0, re -40}{46}{}
+{4}{Panie Ryanie, czy coś w moim zachowaniu uraziło pana?}{}{5}{lf1 1, lf2 0}{57}{}
+{5}{Witam ponownie, Ryanie. Czy mogę zająć ci jeszcze trochę czasu?}{}{5}{lf1 1, lf2 1, lf3 0, re 41}{62}{}
+{6}{Panie Ryanie, czy coś w moim zachowaniu uraziło pana?}{}{5}{lf1 1, lf2 1, lf3 0, re -40}{53}{}
+{8}{Witam ponownie, Ryanie. Czy mogę zająć ci jeszcze trochę czasu?}{}{5}{lf3 1, al 301}{171}{}
+{9}{Witaj, Ryanie. Moja decyzja się zmieniła. Co do tej roboty...}{}{5}{lf3 1, al-300}{107}{}
+{10}{Myślę, że mogę przygotować coś specjalnego dla twojego ojca...}{}{5}{QU1136 1}{113}{}
+{11}{Jeszcze nie udało mi się załatwić tej sprawy...}{}{5}{QU1136 2}{172}{}
+{12}{Udało mi się wykonać naszą umowę. Chcę otrzymać swoją zapłatę.}{}{5}{QU1136 3}{177}{al -100}
+{13}{Witaj, Ryanie. Czy znajdzie się jeszcze dla mnie jakaś robota?}{}{5}{QU1136 4}{156}{}
+{14}{Witaj, Ryanie...}{}{5}{QU1136 6}{200}{}
+{18}{Hej, pan. Jak ma na imię?}{}{-4}{lf1 0, re 41}{33}{}
+{19}{To nie być miłe...}{}{-4}{lf1 0, re -40}{46}{}
+{20}{Uch... Hej, Ryan. Ja coś spytać?}{}{-4}{lf1 1, lf2 0}{57}{}
+{21}{Uch... Hej, Ryan. Ja coś spytać?}{}{-4}{lf1 1, lf2 1, lf3 0}{62}{}
+{22}{Uch... Hej, Ryan. Ja coś spytać?}{}{-4}{lf3 1, al 301}{171}{}
+{23}{Uch... Hej, Ryan. Ja pomyśleć o to więcej... Ty nadal mieć robota?}{}{-4}{lf3 1, al-300}{107}{}
+{24}{Może ja zrobić coś twoja ojciec?}{}{-4}{QU1136 1}{113}{}
+{25}{Moja nie zrobić jeszcze robota...}{}{-4}{QU1136 2}{172}{}
+{26}{To być zrobić. Ja chcieć moneta.}{}{-4}{QU1136 3}{177}{al -100}
+{27}{Uch... Hej, Ryan. Mieć więcej robota?}{}{-4}{QU1136 4}{156}{}
+{28}{Uch... Hej, Ryan...}{}{-4}{QU1136 6}{200}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Jestem Ryan Sanders. A kimże jest pan?}{Jestem Ryan Sanders. A kimże jest pani?}{}{}{}{lf1 1}
+{34}{Jestem @pcname@.}{}{5}{}{62}{lf2 1}
+{35}{To nie twoja sprawa.}{}{5}{}{40}{}
+{36}{Jestem @pcname@, od niedawna w tej pięknej krainie.}{}{5}{}{62}{lf2 1}
+{37}{Ja być @pcname@.}{}{-4}{}{62}{lf2 1}
+{38}{Nie musieć wiedzieć...}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Czyż nie masz żadnych manier, lokaju?}{Czyż nie masz żadnych manier, sługo?}{}{}{}{}
+{41}{To było nieuprzejme. Przepraszam. Jestem @pcname@.}{}{5}{}{62}{lf2 1}
+{42}{Nie dla takiego śmiecia jak ty!}{}{5}{}{}{co, fl 52}
+{43}{Wybaczyć. Ja źle się zachować. Ja @pcname@.}{}{-4}{}{62}{lf2 1}
+{44}{Nie musieć... Ty zaraz umrzeć...}{}{-4}{}{}{co, fl 52}
+{45}{E:}{}{1}{}{0}{}
+{46}{To nic takiego... Skoro nie dajesz sobie rady z subtelnościami kulturalnego towarzystwa, w takim razie nie ma tu nic dla ciebie. A teraz wyjaśnij powód swojej obecności albo usuń się z moich oczu!}{To nic takiego... Skoro nie dajesz sobie rady z subtelnościami kulturalnego towarzystwa, w takim razie nie ma tu nic dla ciebie. A teraz wyjaśnij powód swojej obecności albo usuń się z moich oczu!}{}{}{}{}
+{47}{Dobrze. Czy mogę spytać o pańskie nazwisko?}{}{5}{}{33}{}
+{48}{Starczy tego! Dosyć obrażania! Broń się!}{}{5}{}{}{co, fl 52}
+{49}{Uch, dobra. Jak ty się zwać?}{}{-4}{}{33}{}
+{50}{Ty być niedobry! Musieć umrzeć!}{}{-4}{}{}{co, fl 52}
+{51}{E:}{}{1}{}{0}{}
+{52}{Ty żałosny żebraku... Zginiesz za swoje impertynencje!}{Ty żałosna żebraczko... Zginiesz za swoje impertynencje!}{}{}{}{}
+{53}{Tak łatwo tobą manipulować, @pcname@... Czegóż chcesz?}{Tak łatwo tobą manipulować, @pcname@... Czegóż chcesz?}{}{}{}{}
+{54}{Hmm... Mam pytanie.}{}{5}{}{62}{}
+{55}{Przybywam, by nauczyć cię manier, snobie!}{}{5}{}{}{co, fl 52}
+{56}{E:}{}{1}{}{0}{}
+{57}{Brakuje ci albo manier, albo intelektu. Tak czy inaczej, nie masz dla mnie żadnej wartości. Precz!}{Brakuje ci albo manier, albo intelektu. Tak czy inaczej, nie masz dla mnie żadnej wartości. Precz!}{}{}{}{}
+{58}{Och, ma pan rację. Proszę mi wybaczyć. Jestem @pcname@.}{}{5}{}{62}{lf2 1}
+{59}{Może trochę bólu pokaże ci moją prawdziwą wartość...}{}{5}{}{40}{}
+{60}{Ja przepraszać. Ja być @pcname@.}{}{-4}{}{62}{lf2 1}
+{61}{E:}{}{1}{}{0}{}
+{62}{Cóż, @pcname@, czego ci jeszcze potrzeba?}{Cóż, @pcname@, czego ci jeszcze potrzeba?}{}{}{}{}
+{63}{Szukam pracy... Czy masz jakieś problemy, które trzeba rozwiązać?}{}{5}{QU1136 0}{74}{}
+{64}{Szukam kolejnej pracy...}{}{5}{QA1136 3}{156}{}
+{65}{Ja chcieć robota... Ty mieć problem? Ja załatwić.}{}{-4}{QU1136 0}{74}{}
+{66}{Ja chcieć więcej robota...}{}{-4}{QA1136 3}{156}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{}
+{69}{Szukam pracy... Czy masz jakieś problemy, które trzeba rozwiązać?}{}{5}{QU1136 0}{74}{}
+{70}{Szukam kolejnej pracy...}{}{5}{QA1136 3}{156}{}
+{71}{Ja chcieć robota... Ty mieć problem? Ja załatwić.}{}{-4}{QU1136 0}{74}{}
+{72}{Ja chcieć więcej robota...}{}{-4}{QA1136 3}{156}{}
+{73}{E:}{}{1}{}{0}{}
+{74}{Problem? Ha! Jedyny "problem", jaki mam, to mój ojciec! Wątpię, czy możesz coś zrobić w tej sprawie!}{Problem? Ha! Jedyny "problem", jaki mam, to mój ojciec! Wątpię, czy możesz coś zrobić w tej sprawie!}{}{}{}{}
+{75}{Pański ojciec? Dlaczego on jest problemem?}{}{5}{}{78}{}
+{76}{Czemu on być problem?}{}{-4}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Mój ojciec to Jonathan Sanders... Jestem pewien, że słyszałeś o nim. [Czeka, aż wywrze to na tobie odpowiednie wrażenie.] Jest największym właścicielem ziemskim w całym Kaladonie. Nazwisko Sanders od pokoleń oznaczało władzę i wpływy.}{Mój ojciec to Jonathan Sanders... Jestem pewien, że słyszałaś o nim. [Czeka, aż wywrze to na tobie odpowiednie wrażenie.] Jest największym właścicielem ziemskim w całym Kaladonie. Nazwisko Sanders od pokoleń oznaczało władzę i wpływy.}{}{}{}{}
+{79}{I to jest problem?}{}{5}{}{82}{}
+{80}{To być złe?}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Kiedyś nim nie był. Ojciec zawsze był silnym, bezlitosnym człowiekiem interesu. Ludzie bali się go. Jego władza i wpływy były siłą, z którą należało się liczyć...}{Kiedyś nim nie był. Ojciec zawsze był silnym, bezlitosnym człowiekiem interesu. Ludzie bali się go. Jego władza i wpływy były siłą, z którą należało się liczyć...}{}{}{}{}
+{83}{Co się stało?}{}{5}{}{87}{}
+{84}{"Był?" Co się teraz zmieniło?}{}{5}{}{87}{}
+{85}{Co się stać?}{}{-4}{}{87}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Mniej więcej rok temu miał wypadek. Omal nie zginął. [Pod nosem] Wielka szkoda, że tak się nie stało... [Ponownie zwraca się do ciebie.] Od tego czasu stał się "odmienionym" człowiekiem.}{Mniej więcej rok temu miał wypadek. Omal nie zginął. [Pod nosem] Wielka szkoda, że tak się nie stało... [Ponownie zwraca się do ciebie.] Od tego czasu stał się "odmienionym" człowiekiem.}{}{}{}{}
+{88}{"Odmienionym"?}{}{5}{}{91}{}
+{89}{Eee?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{On chce być miły! To żałosne! Robi wszystko, by pomagać słabym, daruje długi, a nawet rozdaje nasze bogactwa! Powiedział mi wręcz, że historia naszej rodziny jest zawstydzająca! Obecnie ledwo znoszę jego widok...}{On chce być miły! To żałosne! Robi wszystko, by pomagać słabym, daruje długi, a nawet rozdaje nasze bogactwa! Powiedział mi wręcz, że historia naszej rodziny jest zawstydzająca! Obecnie ledwo znoszę jego widok...}{}{}{}{}
+{92}{To poważna zmiana. Musiał przeżyć silny wstrząs.}{}{5}{}{97}{}
+{93}{To cudowne! Tak się cieszę, że doświadczył oświecenia!}{}{5}{}{}{re-10, lf3 1, fl 155}
+{94}{O! To być duża zmiana...}{}{-4}{}{97}{}
+{95}{To być dobra rzecz. On być teraz dobry. Ja lubić.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{96}{E:}{}{1}{}{0}{}
+{97}{On trwoni fortunę, która słusznie należy się mnie! Nie ma prawa rozdawać tego, co powinno być moje! Żadnego!}{On trwoni fortunę, która słusznie należy się mnie! Nie ma prawa rozdawać tego, co powinno być moje! Żadnego!}{}{}{}{}
+{98}{Na pana miejscu należałoby go powstrzymać...}{}{5}{na 300}{107}{}
+{99}{Rozumiem, że jego działania mogą być denerwujące...}{}{5}{al-300}{107}{}
+{100}{Rozumiem, że jego działania mogą być denerwujące...}{}{5}{al 300, al-499}{138}{}
+{101}{Dobrze słyszeć o człowieku, który zmienił swoje życie.}{}{5}{al 500}{}{re-10, lf3 1, fl 155}
+{102}{Ja by nie pozwolić mój tata to robić... Ja zatrzymać!}{}{-4}{na 300}{107}{}
+{103}{Uch... ta. Ja wiedzieć, czemu ty się złościć...}{}{-4}{al-300}{107}{}
+{104}{Uch... ta. Ja wiedzieć, czemu ty się złościć...}{}{-4}{al 300, al-499}{138}{}
+{105}{To być dobra. Ja się cieszyć on chcieć być teraz dobra.}{}{-4}{al 500}{}{re-10, lf3 1, fl 155}
+{106}{E:}{}{1}{}{0}{}
+{107}{Hmm. [Spogląda na ciebie z namysłem, jakby oceniał twoje zdolności.] Być może znajdę jednak pracę dla ciebie...}{Hmm. [Spogląda na ciebie z namysłem, jakby oceniał twoje zdolności.] Być może znajdę jednak pracę dla ciebie...}{}{}{}{QU1136 1}
+{108}{Sądzę, że mogę przygotować coś specjalnego dla twojego ojca...}{}{5}{na 300}{113}{}
+{109}{Czy sugerujesz to, o czym myślę?}{}{5}{}{134}{}
+{110}{Może ja zrobić coś twoja ojciec?}{}{-4}{na 300}{113}{}
+{111}{Uch... mieć robota dla moja?}{}{-4}{}{134}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Tak... Myślę, że to mi się podoba...}{Tak... Myślę, że to mi się podoba...}{}{}{}{}
+{114}{Hmm. To będzie dla pana bardzo korzystne...}{}{5}{}{117}{}
+{115}{Hmm... to być dobra dla twoja...}{}{-4}{}{117}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Tak. Owszem... [Przez jego twarz przebiega złowrogi uśmiech.]}{Tak. Owszem... [Przez jego twarz przebiega złowrogi uśmiech.]}{}{}{}{}
+{118}{Oczekuję odpowiedniego wynagrodzenia.}{}{5}{}{121}{}
+{119}{Ja chcieć ty płacić.}{}{-4}{}{121}{}
+{120}{E:}{}{1}{}{}{}
+{121}{A co uważasz za "odpowiednie" w takich okolicznościach?}{A co uważasz za "odpowiednie" w takich okolicznościach?}{}{}{}{}
+{122}{Sądzę, że 1000 monet to pokryje.}{}{5}{}{125}{}
+{123}{Ja chcieć 1000.}{}{-4}{}{125}{}
+{124}{E:}{}{1}{}{}{}
+{125}{[Wygląda na wstrząśniętego] 1000! Nie uważasz, że to dość dużo?}{[Wygląda na wstrząśniętego] 1000! Nie uważasz, że to dość dużo?}{}{}{}{}
+{126}{Prosi pan o wielką przysługę... i może wiele zyskać...}{}{5}{}{129}{}
+{127}{Ja robić duża rzecz... Ty dostać mnóstwo...}{}{-4}{}{129}{}
+{128}{E:}{}{1}{}{}{}
+{129}{[Zastanawia się przez chwilę.] Tak. Wiem, co masz na myśli... Dobrze więc. 1000. Chcę jednak, by umowa została wykonana szybko! Wróć do mnie, gdy skończysz, a otrzymasz zapłatę za swoje usługi. Rozumiemy się?}{[Zastanawia się przez chwilę.] Tak. Wiem, co masz na myśli... Dobrze więc. 1000. Chcę jednak, by umowa została wykonana szybko! Wróć do mnie, gdy skończysz, a otrzymasz zapłatę za swoje usługi. Rozumiemy się?}{}{}{}{}
+{130}{Owszem. Wrócę niebawem. Do widzenia, panie Sanders.}{}{5}{}{0}{QU1136 2}
+{131}{Wie pan... to po prostu zbyt podłe dla mnie. Rezygnuję.}{}{5}{}{}{co, fl 170}
+{132}{Uch... tak. On być trup. Ja wrócić.}{}{-4}{}{0}{QU1136 2}
+{133}{Uch... Nie. To być mnóstwo za bardzo złe. Ja nie robić.}{}{-4}{}{}{co, fl 170}
+{134}{Jeżeli się domyślasz, że chciałbym, byś załatwił pewną drobną sprawę dla mojego ojca... masz rację.}{Jeżeli się domyślasz, że chciałbym, byś załatwiła pewną drobną sprawę dla mojego ojca... masz rację.}{}{}{}{}
+{135}{Hmm. To będzie dla pana bardzo korzystne...}{}{5}{}{117}{}
+{136}{Panie! To szokujące! Cóż z pana za człowiek?}{}{5}{}{}{co, fl 170}
+{137}{Uch... Co?}{}{-4}{}{146}{}
+{138}{Denerwujące! Nigdy nie słyszałem takiego niedomówienia! Jego wyczyny są przerażające! Roztrwania to, co zbudowaliśmy przez całe pokolenia! Jego czyny są niewybaczalne!}{Denerwujące! Nigdy nie słyszałem takiego niedomówienia! Jego wyczyny są przerażające! Roztrwania to, co zbudowaliśmy przez całe pokolenia! Jego czyny są niewybaczalne!}{}{}{}{}
+{139}{Tak... w pańskich oczach. Ja jednak rozumiem, co nim kieruje.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{140}{Może powinien pan porozmawiać z nim o tym, jak pan się czuje?}{}{5}{}{149}{}
+{141}{Może powinien pan coś z tym zrobić.}{}{5}{}{107}{}
+{142}{Uch... to ty tak czuć. Ja myśleć on robić dobra rzecz...}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{143}{Może ty coś zrobić...}{}{-4}{}{107}{}
+{144}{Może ty musieć gadać z twoja ojciec. Gadać ty się złościć.}{}{-4}{}{149}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{Zabij go, głupcze! Chcę, byś go zabił.}{Zabij go, głupia! Chcę, byś go zabiła.}{}{}{}{}
+{147}{Hmm... to być dobra dla twoja...}{}{-4}{}{117}{}
+{148}{Co?! To być zła rzecz. Ja nie robić zła rzecz!}{}{-4}{}{}{co, fl 170}
+{149}{Rozmawiać z nim? On nie słucha niczego, co mówię!}{Rozmawiać z nim? On nie słucha niczego, co mówię!}{}{}{}{}
+{150}{Może powinien pan spróbować jeszcze raz. Z pewnością ojciec pana kocha.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{151}{Na pewno są inne możliwości, jeśli to nic nie da.}{}{5}{}{107}{}
+{152}{Może ty gadać więcej. On twoja ojciec. On kochać twoja.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{153}{Może ty więc musieć robić coś innego...}{}{-4}{}{107}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Ty także jesteś współczującym głupcem. Nie rozmawiaj więcej ze mną.}{Ty także jesteś współczującą idiotką. Nie rozmawiaj więcej ze mną.}{}{}{}{}
+{156}{Już cię nie potrzebuję, @pcname@. Sądzę, że czas na ciebie...}{Już cię nie potrzebuję, @pcname@. Sądzę, że czas na ciebie...}{}{}{}{}
+{157}{Nie potrzebuje mnie pan! [Z niedowierzaniem] Po tym, co pan dostał ode mnie?}{}{5}{}{162}{}
+{158}{Dobrze. Do widzenia!}{}{5}{}{0}{}
+{159}{Co? [z niedowierzaniem] Po tym, co ty od moja dostać?}{}{-4}{}{162}{}
+{160}{Uch... To co ty chcieć? Dobrze! Pa!}{}{-4}{}{0}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{Co dostałem od ciebie? Wprost przeciwnie. W moich kufrach widnieje raczej zauważalna pustka z twojego powodu. A teraz usuń się z moich oczu, albo pokażę ci, jak wielce potężny się stałem...}{Co dostałem od ciebie? Wprost przeciwnie. W moich kufrach widnieje raczej zauważalna pustka z twojego powodu. A teraz usuń się z moich oczu, albo pokażę ci, jak wielce potężny się stałem...}{}{}{}{}
+{163}{Ty niewdzięczny, mały... [Opanowując się] Dobrze. Do widzenia!}{}{5}{}{0}{}
+{164}{Lepiej miej się na baczności. Do widzenia, Ryanie.}{}{5}{}{0}{}
+{165}{Myślę, że to ja urządzę pokaz... niewdzięczny szczeniaku!}{}{5}{}{}{co, fl 199}
+{166}{Ty uważać... ty nie wiedzieć, co czasem się zdarzać... Pa-pa Ryan.}{}{-4}{}{0}{}
+{167}{O ty! Uch... ty... [Opanowując się] Dobrze!}{}{-4}{}{0}{}
+{168}{Ja pokazać twoja! }{}{-4}{}{}{co, fl 199}
+{169}{E:}{}{1}{}{0}{}
+{170}{Zdaje się, że źle cię oceniłem, ty sentymentalny głupcze! Teraz wiesz zbyt dużo! Zaugg, pozbądźmy się tego śmiecia...}{Zdaje się, że źle cię oceniłem, ty sentymentalna idiotko! Teraz wiesz zbyt dużo! Zaugg, pozbądźmy się tego śmiecia...}{}{}{}{}
+{171}{Czyż nie powiedziałem, żebyś ze mną nie rozmawiał? Nie mam ci nic więcej do powiedzenia, lokaju!}{Czyż nie powiedziałem, żebyś ze mną nie rozmawiała? Nie mam ci nic więcej do powiedzenia, sługo!}{}{}{}{}
+{172}{Proszę, zrób to szybko. Zaczynam tracić do ciebie cierpliwość...}{Proszę, zrób to szybko. Zaczynam tracić do ciebie cierpliwość...}{}{}{}{}
+{173}{Zajmę się tym szybko.}{}{5}{}{0}{}
+{174}{Zmieniam zdanie. Nie chcę tej roboty.}{}{5}{}{}{co, fl 170}
+{175}{Ja robić. Do widzenia.}{}{-4}{}{0}{}
+{176}{Ja już nie chcieć to robić.}{}{-4}{}{}{co, fl 170}
+{177}{Ach... @pcname@... Dobrze zasłużyłeś na swoją zapłatę. Bardzo dobrze! Uczyniłeś mnie potężnym człowiekiem. Dziękuję ci. Oto twoja zapłata.}{Ach... @pcname@... Dobrze zasłużyłaś na swoją zapłatę. Bardzo dobrze! Uczyniłaś mnie potężnym człowiekiem. Dziękuję ci. Oto twoja zapłata.}{}{}{}{}
+{178}{Dziękuję. Przyjemnie było prowadzić z panem interesy. Do widzenia.}{}{5}{}{0}{$$1000, qu1136 4}
+{179}{Chwileczkę. Robota była trudna. Podwajam swoją stawkę...}{}{5}{}{182}{}
+{180}{Dzięki. Pa-pa.}{}{-4}{}{0}{$$1000, qu1136 4}
+{181}{Nie. To być trudna robota. Ja chcieć 2000...}{}{-4}{}{182}{}
+{182}{[Plując ze wściekłości] Podwajasz stawkę?! To niedorzeczne! Zawarliśmy umowę!}{[Plując ze wściekłości] Podwajasz stawkę?! To niedorzeczne! Zawarliśmy umowę!}{}{}{}{}
+{183}{Z pewnością pan wie najlepiej ze wszystkich, że umowy się zmieniają...}{}{5}{}{185}{}
+{184}{To być moja cena!}{}{-4}{}{185}{}
+{185}{Nie zapłacę tego!}{Nie zapłacę tego!}{}{}{}{}
+{186}{Nie chce pan, żeby nasza umowa się wydała, nieprawdaż?}{}{5}{}{188}{}
+{187}{Ty chcieć ja rozgadać?}{}{-4}{}{188}{}
+{188}{Grozisz mi? MI? [Groźnie.] Nie robiłbym tego na twoim miejscu...}{Grozisz mi? MI? [Groźnie.] Nie robiłbym tego na twoim miejscu...}{}{}{}{}
+{189}{Powiedzmy, że mam małe ubezpieczenie na swoje zdrowie...}{}{5}{}{191}{}
+{190}{Ja mieć coś co zapewnić ja być bezpiecznie...}{}{-4}{}{191}{}
+{191}{[Wygląda na zaniepokojonego.] Słuchaj... Jestem tu ważnym człowiekiem. Nie mogę dopuścić, by wygadywano o mnie takie rzeczy. To by mnie zrujnowało...}{[Wygląda na zaniepokojonego.] Słuchaj... Jestem tu ważnym człowiekiem. Nie mogę dopuścić, by wygadywano o mnie takie rzeczy. To by mnie zrujnowało...}{}{}{}{}
+{192}{W takim razie sugeruję, by przystał pan na moje warunki...}{}{5}{}{194}{}
+{193}{No to ty dać mi piniondz!}{}{-4}{}{194}{}
+{194}{Dobrze! Bierz. @pcname@, pożałujesz, że mnie w ogóle zobaczyłeś...}{Dobrze! Bierz. @pcname@, pożałujesz, że mnie w ogóle zobaczyłaś...}{}{}{}{$$2000, qu1136 4}
+{195}{Już żałuję... Dzięki za pieniądze, frajerze!}{}{5}{}{}{co, fl 199}
+{196}{Nie groź mi, szczeniaku!}{}{5}{}{}{co, fl 199}
+{197}{Ja już być żałować... Dzięki za moneta, Ryan!}{}{-4}{}{}{co, fl 199}
+{198}{E:}{}{1}{}{}{co, fl 199}
+{199}{Zaugg! Leach! Dopilnujcie, by @pcname@ dostał za swoje...}{Zaugg! Leach! Dopilnujcie, by @pcname@ dostała za swoje...}{}{}{}{}
+{200}{Zdrajco! Jak śmiesz odzywać się do mnie!}{Zdrajczyni! Jak śmiesz odzywać się do mnie!}{}{}{}{}
+{201}{E:}{}{1}{}{}{co, fl 199}
+{202}{}{}{}{}{}{}
+{203}{}{}{}{}{}{}
+{204}{}{}{}{}{}{}
+

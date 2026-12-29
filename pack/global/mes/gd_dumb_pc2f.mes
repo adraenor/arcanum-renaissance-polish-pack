@@ -1,0 +1,112 @@
+// These are the general messages said by a PC to a female NPC
+
+// Yes messages go between 1 and 99
+{1}{Taa.}
+{2}{Dobra.}
+
+// No messages go between 100 and 199
+{100}{Nie.}
+{101}{Nie.}
+
+// Sorry messages go between 200 and 299
+{200}{Mi być przykro.}
+{201}{Ja teraz czuć się źle. Mi być przykro.}
+
+// Barter messages go between 300 and 399
+{300}{My handlować rzeczami.}
+
+// Exit messages go between 400 and 499
+{400}{Pa-pa.}
+{401}{Uch... pa!}
+
+
+// Ask for training messages go between 500 and 599
+{500}{Ja potrzebować szkolenie.}
+
+// Continue messages goes between 600 and 699
+{600}{[dalej]}
+
+// Ask for healing messages go between 700 and 799
+{700}{Ja potrzebować leczenie.}
+{701}{Ja mieć rany.}
+
+// Forget it messages go between 800 and 899
+{800}{Nieważne.}
+
+// Use skill messages go between 900 and 999
+{900}{Ja chcieć twoja umiejętność %s.}
+
+// Use spell messages go between 1000 and 1099
+{1000}{Ty zrobić zaklęcie %s.}
+
+// Asking to heal wounds messages go between 1100 and 1199
+{1100}{Ty zrobić magiczne coś i ból zniknąć?}
+
+// Asking to heal poison messages go between 1200 and 1299
+{1200}{Ty zatrzymać zła trucizna!}
+
+// Asking for directions messages go between 1300 and 1399
+{1300}{Ja się zgubić.}
+
+// Asking for map-marking messages go between 1400 and 1499
+{1400}{Ja się zgubić. Ty pokazać na mapa, proszę.}
+
+// Asking for more questions go between 1500 and 1599
+
+{1500}{Ja móc jeszcze zapytać?}
+
+// Bartering with follower messages go between 1600 and 1699
+
+{1600}{Ja popatrzeć na twoje rzeczy?}
+
+// Story state messages go between 1700 and 1799
+
+{1700}{Ty coś wiedzieć o ten pierścień? [Opisz pierścień.]}
+{1701}{Kto być Pe Szuler?}
+{1702}{Kto być Gilbert Bejts?}
+{1703}{Co ty wiedzieć o Gilbert Bejts?}
+{1704}{Co ty wiedzieć o Klan Czarnej Góry?}
+{1705}{Gdzie być Wyspa Rospaczy?}
+{1706}{Co ty wiedzieć o Wyspa Rospaczy?}
+{1707}{Co ty wiedzieć o Klan Koła?}
+{1708}{Gdzie być elfowe miasto?}
+{1709}{Co ty wiedzieć o elfowe miasto?}
+{1710}{Kto być Renfort Aaa Turwyleger?}
+{1711}{Gdzie ja znaleźć "Groza śród Mroczne Elfy"?}
+{1712}{Co ty wiedzieć o Kaladan?}
+{1713}{Co ty wiedzieć o Wiktor Misk?}
+{1714}{Co ty wiedzieć o Mroczne Elfy?}
+{1715}{Co ty wiedzieć o Anoraks?}
+{1716}{Co ty wiedzieć o Nasrodin?}
+{1717}{Co ty wiedzieć o Wyspa Tantos?}
+{1718}{Co ty wiedzieć o ru-i-ny Wendigrot?}
+{1719}{Co ty wiedzieć o Pierścień Brudgara?}
+{1720}{Gdzie być Anoraks?}
+{1721}{Co ty wiedzieć o O-ty-chłani?}
+{1722}{Co ty wiedzieć o książka zmory Kiergana?}
+{1723}{Co ty wiedzieć o Kiergan?}
+{1724}{Hej! Ja potrzebować zadanie!}
+
+// Who are you? messages go between 1800 and 1899
+
+{1800}{Kto ty?}
+{1801}{Kto ty być?}
+
+// asking for a newspaper messages go between 1900 and 1999
+{1900}{Ja chcieć gazeta.}
+{1901}{Ty mieć gazety?}
+
+// asking for the headline of today's newspaper go between 2000 and 2099
+{2000}{Co gazeta mówić dzisiaj?}
+{2001}{Ty mi powiedzieć, co gazeta mówić dzisiaj.}
+
+// asking for older newspapers go between 2100 and 2199
+{2100}{Ja chcieć stare gazety.}
+{2101}{Ty mieć stara gazeta?}
+
+// asking to buy todays newspaper go between 2200 and 2299
+{2200}{Ja chcieć kupić gazeta z dzisiaj.}
+{2201}{Dać mi gazeta z dzisiaj.}
+
+// wants to start the WorldMap
+{2300}{[uruchomić Mapę Świata]}

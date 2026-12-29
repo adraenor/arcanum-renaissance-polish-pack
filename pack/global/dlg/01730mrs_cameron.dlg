@@ -1,0 +1,171 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam ponownie, pani Cameron. Czy mogę zadać pani kilka pytań?}{}{5}{lf1 1, re 41}{24}{}
+{3}{Przepraszam za obrazę. Proszę, wybacz mi. Mogę zapytać o twoje imię?}{}{5}{lf1 0, re -40}{19}{}
+{4}{Cieszę się, że mogę cię poznać, dobra kobieto. Czy wolno zapytać o twoje imię?}{}{5}{lf1 0, re 41}{19}{}
+{5}{Przepraszam za obrazę, pani Cameron. Mam kilka pytań...}{}{5}{lf1 1, re -40}{35}{}
+{6}{Pani Cameron, spróbuję znaleźć twojego syna.}{}{5}{qu1119 1}{85}{}
+{7}{Pani Cameron, jeszcze nie udało mi się znaleźć Liama.}{}{5}{qu1119 2}{93}{}
+{8}{Pani Cameron, mam wieści o Liamie.}{}{5}{qu1119 3}{97}{}
+{9}{Udało mi się zniszczyć portal.}{}{5}{qu1119 4, qu1120 4, lf5 0}{169}{}
+{10}{Ja witać pani Cameron. Ja spytać o coś?}{}{-4}{lf1 1, re 41}{24}{}
+{11}{Ja przykro ty mnie nie lubić... Ty powiedzieć mi imię?}{}{-4}{lf1 0, re -40}{19}{}
+{12}{Ja witać. Jak ty na imię?}{}{-4}{lf1 0, re 41}{19}{}
+{13}{Ja przykro, że zdenerwować. Ja zapytać o coś?}{}{-4}{lf1 1, re -40}{35}{}
+{14}{Ja poszukać Liam.}{}{-4}{qu1119 1}{85}{}
+{15}{Ja jeszcze nie znaleźć Liam, pani Cameron.}{}{-4}{qu1119 2}{93}{}
+{16}{Ja porozmawiać o Liam?}{}{-4}{qu1119 3}{97}{}
+{17}{Udało mi się zniszczyć portal.}{}{-4}{qu1119 4, qu1120 4, lf5 0}{169}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Jestem pani Cameron, wędrowcze. Wyglądasz na prawdziwego obieżyświata. Powiedz... Czy nie widziałeś mojego syna?}{Jestem pani Cameron, podróżniczko. Wyglądasz na kogoś, kto widział kawał świata. Powiedz... Czy nie widziałaś mojego syna?}{}{}{}{lf1 1}
+{20}{Twojego syna? Kim jest twój syn?}{}{5}{}{60}{}
+{21}{Twój syn? Ja nie wiedzieć kto być twój syn...}{}{-4}{}{60}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Pomocy! Straż! Pomocy! Pomocy!}{Pomocy! Straż! Pomocy! Pomocy!}{}{}{}{}
+{24}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{25}{Opowiedz mi o swoim synu...}{}{5}{qu1119 0}{60}{}
+{26}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawie?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{27}{Jak to się stało, że tak dobrze umiesz naprawiać różne rzeczy?}{}{5}{qu1119 1, lf2 0}{56}{}
+{28}{Ja chcieć wiedzieć coś o twój syn...}{}{-4}{qu1119 0}{60}{}
+{29}{Ty wytrenować ja na ekspert naprawa?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{30}{Jak ty nauczyć się dobrze reperować?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{31}{Czy mogłabyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{32}{Ty naprawić mi coś?}{}{-4}{}{0}{ri}
+{33}{C:}{}{1}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Oczywiście. W czym jeszcze mogę ci pomóc?}{Oczywiście. W czym jeszcze mogę ci pomóc?}{}{}{}{}
+{36}{Opowiedz mi o synu...}{}{5}{qu1119 0}{60}{}
+{37}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawie?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{38}{Jak to się stało, że tak dobrze umiesz naprawiać różne rzeczy?}{}{5}{qu1119 1, lf2 0}{56}{}
+{39}{Ja chcieć wiedzieć coś o twój syn...}{}{-4}{qu1119 0}{60}{}
+{40}{Ty wytrenować ja na ekspert naprawa?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{41}{Jak ty nauczyć się dobrze reperować?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{42}{Czy mogłabyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{43}{Ty naprawić mi coś?}{}{-4}{}{0}{ri}
+{44}{C:}{}{1}{}{35}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Tak, mogę. Zapłata wynosi 500 monet.}{Tak, mogę. Zapłata wynosi 500 monet.}{}{}{}{}
+{47}{Proszę.}{}{5}{$$ 500}{52}{$$ -500}
+{48}{To nieco więcej, niż mogę zapłacić. Wrócę później.}{}{5}{$$ -500}{35}{}
+{49}{Proszę. Oto pieniądze.}{}{-4}{$$ 500}{52}{$$ -500}
+{50}{O! To być dużo monet. Ja zdobyć więcej i wrócić.}{}{-4}{$$ -500}{35}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Dziękuję, panie. Teraz jesteś ekspertem w naprawie. Jeśli będziesz kiedyś chciał zostać mistrzem, będziesz musiał skontaktować się z Hieronimem Maximem. Mieszka w Kaladonie. Jego fabryka jest tuż przy bramie, poza miastem.}{Dziękuję, panienko. Teraz jesteś ekspertką w naprawie. Jeśli będziesz kiedyś chciała zostać mistrzynią, będziesz musiała skontaktować się z Hieronimem Maximem. Mieszka w Kaladonie. Jego fabryka jest tuż przy bramie, poza miastem.}{}{}{}{tr12 2, ru 2171}
+{53}{Dziękuję, pani Cameron. Czy mogę cię jeszcze o coś zapytać?}{}{5}{}{35}{}
+{54}{Dzięki, pani Cameron. Ja zapytać o coś jeszcze?}{}{-4}{}{35}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{Mój zmarły mąż, niech spoczywa w pokoju, wciąż coś naprawiał. Był właścicielem małego zakładu naprawczego, a po jego śmierci prowadziłam go jeszcze przez pewien czas. Zdaje się, że wiele się nauczyłam, obserwując go przez te wszystkie lata.}{Mój zmarły mąż, niech spoczywa w pokoju, wciąż coś naprawiał. Był właścicielem małego zakładu naprawczego, a po jego śmierci prowadziłam go jeszcze przez pewien czas. Zdaje się, że wiele się nauczyłam, obserwując go przez te wszystkie lata.}{}{}{}{lf2 1}
+{57}{Tak. Wiesz dużo o naprawie. Jeszcze jedno pytanie?}{}{5}{}{35}{}
+{58}{Taa. Ty wiedzieć dużo o naprawa. Ja zapytać o coś jeszcze?}{}{-4}{}{35}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Liam. Moim synem jest Liam Cameron, wynalazca. Nie widziałam go już od prawie 2 miesięcy. To takie do niego niepodobne... Zastanawiałam się, czy może nie przechodziłeś po drodze obok jego zakładu?}{Liam. Moim synem jest Liam Cameron, wynalazca. Nie widziałam go już od prawie 2 miesięcy. To takie do niego niepodobne... Zastanawiałam się, czy może nie przechodziłaś po drodze obok jego zakładu?}{}{}{}{}
+{61}{Jego zakładu? Obawiam się, że moja trasa nie przebiegała tamtędy.}{}{5}{ni5240}{68}{}
+{62}{Ach! Więc jesteś matką Liama... Mam jego dziennik...}{}{5}{in5240, gf2316 0}{155}{qu1119 1}
+{63}{Ach! Przykro mi z powodu twojej straty... Mam jego dziennik...}{}{5}{in5240, gf2316 1}{159}{qu1119 1}
+{64}{Za-kład? Nie. Ja nie mijać warsztat.}{}{-4}{ni5240}{68}{}
+{65}{Ach! Ty jego mama. Ja mieć jego książka gdzie on pisać...}{}{-4}{in5240, gf2316 0}{155}{qu1119 1}
+{66}{Ach! Przykro. Ty być teraz smutna. Ja mieć jego książka...}{}{-4}{in5240, gf2316 1}{159}{qu1119 1}
+{67}{E:}{}{1}{}{0}{}
+{68}{Jest mechanikiem, jak przedtem jego ojciec. Ciągle wymyśla jakieś nowe urządzenia. Zbudował sobie warsztat około trzech dni drogi w głąb lasu, żeby nikt mu nie przeszkadzał.}{Jest mechanikiem, jak przedtem jego ojciec. Ciągle wymyśla jakieś nowe urządzenia. Zbudował sobie warsztat około trzech dni drogi w głąb lasu, żeby nikt mu nie przeszkadzał.}{}{}{}{}
+{69}{I zaginął?}{}{5}{}{73}{}
+{70}{I długo go nie widziałaś?}{}{5}{}{73}{}
+{71}{Dlaczego go szukać?}{}{-4}{}{73}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Miał zwyczaj przybywać tutaj regularnie co miesiąc, żeby mnie odwiedzić i zrobić zapasy. Teraz minęły już prawie dwa miesiące, a on nie dał znaku życia. Biorąc pod uwagę, jak dziwne rzeczy dzieją się w lesie, zaczynam się mocno niepokoić.}{Miał zwyczaj przybywać tutaj regularnie co miesiąc, żeby mnie odwiedzić i zrobić zapasy. Teraz minęły już prawie dwa miesiące, a on nie dał znaku życia. Biorąc pod uwagę, jak dziwne rzeczy dzieją się w lesie, zaczynam się mocno niepokoić.}{}{}{}{}
+{74}{Dziwne rzeczy?}{}{5}{}{79}{}
+{75}{Zaczynam rozumieć, dlaczego się martwisz. Czy mam go odnaleźć?}{}{5}{}{85}{qu1119 1}
+{76}{Dziwne rzeczy?}{}{-4}{}{79}{}
+{77}{Ja rozumieć dlaczego ty denerwować. Ja go znaleźć?}{}{-4}{}{85}{qu1119 1}
+{78}{E:}{}{1}{}{0}{}
+{79}{O tak! W całym lesie widziano dziwne bestie. Najrozmaitsze gatunki, i to nie są odosobnione przypadki. Kilku mieszkańców miasta naprawdę zginęło. To bardzo niepokojące. Taką miałam nadzieję, że przyniesiesz wieści o Liamie!}{O tak! W całym lesie widziano dziwne bestie. Najrozmaitsze gatunki, i to nie są odosobnione przypadki. Kilku mieszkańców miasta naprawdę zginęło. To bardzo niepokojące. Taką miałam nadzieję, że przyniesiesz wieści o Liamie!}{}{}{}{qu1119 1}
+{80}{Czy poszukać go dla ciebie?}{}{5}{}{85}{}
+{81}{Nie. Przykro mi. Nie udało mi się go zobaczyć. Mogę cię o coś spytać?}{}{5}{}{35}{}
+{82}{Ja go znaleźć?}{}{-4}{}{85}{}
+{83}{Nie. Ja go nie znaleźć. Przykro. Ja zapytać o coś?}{}{-4}{}{35}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Zrobiłbyś to!?! Byłabym taka wdzięczna! Rolą matki jest martwić się o syna, tak już jest. Ale to do niego takie niepodobne. Byłabym wdzięczna za każdą próbę odnalezienia go.}{Zrobiłabyś to!?! Byłabym taka wdzięczna! Rolą matki jest martwić się o syna, tak już jest. Ale to do niego takie niepodobne. Byłabym wdzięczna za każdą próbę odnalezienia go.}{}{}{}{}
+{86}{Dobrze, pokaż mi na mapie, gdzie jest jego zakład.}{}{5}{}{89}{}
+{87}{To moja mapa. Ty mi pokazać, gdzie jego warsztat?}{}{-4}{}{89}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{O, tutaj. Dokładnie tu. [Pokazuje miejsce na mapie.]}{O, tutaj. Dokładnie tu. [Pokazuje miejsce na mapie.]}{}{}{}{MM 42, qu1119 2}
+{90}{Przyniosę ci o nim wieści.}{}{5}{}{0}{}
+{91}{Dowiedzieć, co z nim stać...}{}{-4}{}{0}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Och, tak bardzo się martwię! @pcname@, proszę, znajdź go. Modlę się, żeby wszystko z nim było w porządku.}{Och, tak bardzo się martwię! @pcname@, proszę, znajdź go. Modlę się, żeby wszystko z nim było w porządku.}{}{}{}{}
+{94}{Będę szukać dalej.}{}{5}{}{0}{}
+{95}{Ja szukać jeszcze.}{}{-4}{}{0}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Jakie wieści? Gdzie on jest?}{Jakie wieści? Gdzie on jest?}{}{}{}{}
+{98}{Przykro mi. Został zabity przez jedną z bestii przemierzających las.}{}{5}{gf 2316 1}{103}{qu1119 4}
+{99}{Wciąż nie ma po nim śladu. Udało mi się znaleźć ten dziennik. Nie wygląda to dobrze...}{}{5}{gf 2316 0}{145}{}
+{100}{Przykro. Liam martwy. Jedna z dziwne bestie go zabić.}{}{-4}{gf 2316 1}{103}{qu1119 4}
+{101}{Ja go nie znaleźć. Ale ja znaleźć książka. Ja nie myśleć on żywy...}{}{-4}{gf 2316 0}{145}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{NIE!!! [Wydaje długi, przenikliwy krzyk] Moje dziecko! Moje biedne maleństwo! [Szlocha z twarzą wtuloną w fartuch] ...Zostałam zupełnie sama. Nie mam już nikogo... Nikogo...}{NIE!!! [Wydaje długi, przenikliwy krzyk] Moje dziecko! Moje biedne maleństwo! [Szlocha z twarzą wtuloną w fartuch] ...Zostałam zupełnie sama. Nie mam już nikogo... Nikogo...}{}{}{}{}
+{104}{Zginął, próbując powstrzymać te istoty. Był bohaterem.}{}{5}{gf2316 1}{109}{}
+{105}{Wiem, że nie wygląda to dobrze... Ale może wciąż żyje...}{}{5}{gf2316 0}{149}{}
+{106}{On zginąć w walka z potwory. On bohater.}{}{-4}{gf2316 1}{109}{}
+{107}{Ja wiedzieć ty smutna... Ale może on być żywy... może...}{}{-4}{gf2316 0}{149}{}
+{108}{E:}{}{1}{}{0}{}
+{109}{Ale one go zabiły i wciąż grasują! [Łka] Jego śmierć poszła na marne...}{Ale one go zabiły i wciąż grasują! [Łka] Jego śmierć poszła na marne...}{}{}{}{}
+{110}{Nie. Nie na próżno. To jego wynalazek pomógł mi powstrzymać bestie.}{}{5}{qu1120 4}{115}{}
+{111}{Nie. Nie na próżno... On mieć coś, co pomóc mi powstrzymać potwory na zawsze.}{}{-4}{qu1120 4}{115}{}
+{112}{Umarł bohaterską śmiercią. Próbował powstrzymać bestie.}{}{5}{qa1120 1, qb1120 2}{163}{}
+{113}{On umarł bohater... on próbować zwyciężyć złe bestie.}{}{-4}{qa1120 1, qb1120 2}{163}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Naprawdę? [Łka] ...Nie umarł na próżno?}{Naprawdę? [Łka] ...Nie umarł na próżno?}{}{}{}{re +15}
+{116}{Gdyby nie twój syn, miasto opanowałyby potwory!}{}{5}{in 5240}{123}{}
+{117}{Gdyby nie twój syn, miasto opanowałyby potwory!}{}{5}{ni 5240, ta-1}{137}{}
+{118}{Gdyby nie twój syn, miasto opanowałyby potwory!}{}{5}{ni 5240, ta 2}{141}{}
+{119}{Potwory opanować miasto, gdyby nie on!}{}{-4}{ni 5240, ta-1}{137}{}
+{120}{Potwory opanować miasto, gdyby nie on!}{}{-4}{ni 5240, ta 2}{141}{}
+{121}{Potwory opanować miasto, gdyby nie on!}{}{-4}{in 5240}{123}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Tak bardzo będzie mi go brakowało. Przynajmniej jego śmierć nie poszła na marne.}{Tak bardzo będzie mi go brakowało. Przynajmniej jego śmierć nie poszła na marne.}{}{}{}{}
+{124}{Proszę. Udało mi się znaleźć jego dziennik w warsztacie. Chciał, żebyś go dostała.}{}{5}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{125}{Proszę. Udało mi się znaleźć jego dziennik w warsztacie. Chciał, żebyś go dostała.}{}{5}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{126}{Ja znaleźć ta książka w jego warsztat. Tam pisać, on chcieć ty ją dostać.}{}{-4}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{127}{Ja znaleźć ta książka w jego warsztat. Tam pisać, on chcieć ty ją dostać.}{}{-4}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{128}{E:}{}{1}{}{0}{}
+{129}{[Przyciska go mocno do siebie] Dziękuję. Dziękuję, że podjąłeś takie ryzyko, by mi go przynieść. Proszę. Weź ten sztylet, mały dowód mojej wdzięczności.}{[Przyciska go mocno do siebie] Dziękuję. Dziękuję, że podjęłaś takie ryzyko, by mi go przynieść. Proszę. Weź ten sztylet, mały dowód mojej wdzięczności.}{}{}{}{in -2023}
+{130}{Dziękuję. Przykro mi z powodu twojej straty. Do widzenia.}{}{5}{}{0}{}
+{131}{Dzięki. Przykro, że on umrzeć. Pa pa.}{}{-4}{}{0}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{[Przyciska go mocno do siebie] Dziękuję. Dziękuję, że podjąłeś takie ryzyko, by mi go przynieść. Proszę. Weź ten kapelusz, mały dowód mojej wdzięczności. To był jeden z pierwszych wynalazków Liama.}{[Przyciska go mocno do siebie] Dziękuję. Dziękuję, że podjęłaś takie ryzyko, by mi go przynieść. Proszę. Weź ten kapelusz, mały dowód mojej wdzięczności. To był jeden z pierwszych wynalazków Liama.}{}{}{}{in -2856}
+{134}{Dziękuję. Przykro mi z powodu twojej straty. Do widzenia.}{}{5}{}{0}{}
+{135}{Dzięki. Przykro, że on umrzeć. Pa pa.}{}{-4}{}{0}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Dziękuję. Dziękuję, że podjąłeś takie ryzyko, szukając mojego syna. Proszę. Weź ten sztylet, mały dowód mojej wdzięczności.}{Dziękuję. Dziękuję, że podjęłaś takie ryzyko, szukając mojego syna. Proszę. Weź ten sztylet, mały dowód mojej wdzięczności.}{}{}{}{in -2023}
+{138}{Dziękuję. Przykro mi z powodu twojej straty. Do widzenia.}{}{5}{}{0}{}
+{139}{Dzięki. Przykro że on umrzeć. Pa pa.}{}{-4}{}{0}{}
+{140}{E:}{}{1}{}{0}{}
+{141}{Dziękuję. Dziękuję, że podjąłeś takie ryzyko, szukając mojego syna. Proszę. Weź ten kapelusz, mały dowód mojej wdzięczności. To był jeden z pierwszych wynalazków Liama.}{Dziękuję. Dziękuję, że podjęłaś takie ryzyko, szukając mojego syna. Proszę. Weź ten kapelusz, mały dowód mojej wdzięczności. To był jeden z pierwszych wynalazków Liama.}{}{}{}{in -2856}
+{142}{Dziękuję. Przykro mi z powodu twojej straty. Do widzenia.}{}{5}{}{0}{}
+{143}{Dzięki. Przykro że on umrzeć. Pa pa.}{}{-4}{}{0}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{NIE!!! Nie może być martwy... Nie może! Daj mi ten dziennik! [Bierze go i pospiesznie kartkuje] ...Och! Moje biedne maleństwo! Cóżeś ty uczynił!?! Zawsze próbowałeś ratować świat! [Patrzy na ciebie] Nie było po nim żadnego śladu?}{NIE!!! Nie może być martwy... Nie może! Daj mi ten dziennik! [Bierze go i pospiesznie kartkuje] ...Och! Moje biedne maleństwo! Cóżeś ty uczynił!?! Zawsze próbowałeś ratować świat! [Patrzy na ciebie] Nie było po nim żadnego śladu?}{}{}{}{}
+{146}{Nie. Nie udało mi się go zobaczyć. Ale wszędzie roi się od niebezpiecznych bestii...}{}{5}{}{149}{}
+{147}{Ja go nie znaleźć. Ale widzieć dużo złe bestie...}{}{-4}{}{149}{}
+{148}{E:}{}{1}{}{0}{}
+{149}{Muszę mieć nadzieję, że on nadal żyje. Czy będziesz szukać dalej? W jego dzienniku jest wzmianka o portalu... Czy zechciałbyś poszukać go tam i spróbować zniszczyć portal?}{Muszę mieć nadzieję, że on nadal żyje. Czy będziesz szukać dalej? W jego dzienniku jest wzmianka o portalu... Czy zechciałabyś poszukać go tam i spróbować zniszczyć portal?}{}{}{}{}
+{150}{Tak. Będę szukać dalej. Wrócę.}{}{5}{}{0}{qu1120 2}
+{151}{Nie czuję się na siłach wykonać takie zadanie. Przykro mi. Żegnaj.}{}{5}{}{0}{}
+{152}{Taa. Ja szukać jeszcze. Ja wrócić.}{}{-4}{}{0}{qu1120 2}
+{153}{Ja nie gotowy na to. Przykro. Pa pa.}{}{-4}{}{0}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Jego dziennik? Więc byłeś w jego warsztacie. Niechże spojrzę... [Bierze książkę, kartkuje ją. Jej twarz bieleje, kiedy dochodzi do ostatniego wpisu.] O nie! Moje biedne maleństwo! Cóżeś ty uczynił?! [Patrzy na ciebie.] Nie było po nim żadnego śladu?}{Jego dziennik? Więc byłaś w jego warsztacie. Niechże spojrzę... [Bierze książkę, kartkuje ją. Jej twarz bieleje, kiedy dochodzi do ostatniego wpisu.] O nie! Moje biedne maleństwo! Cóżeś ty uczynił?! [Patrzy na ciebie] Nie było po nim żadnego śladu?}{}{}{}{in 5240, qu1119 4}
+{156}{Nie. Przykro mi. Warsztat wyglądał, jakby opuszczono go dawno temu.}{}{5}{}{149}{}
+{157}{Nie. Ja przykro. Jego warsztat pusty długi czas...}{}{-4}{}{149}{}
+{158}{E:}{}{1}{}{0}{}
+{159}{O nie! Co się stało?! Niechże obejrzę jego dziennik... [Bierze książkę, kartkuje ją. Jej twarz bieleje, kiedy dochodzi do ostatniego wpisu.] O nie! Moje biedne maleństwo! Cóżeś ty uczynił?! [Patrzy na ciebie] Nie było po nim żadnego śladu?}{O nie! Co się stało?! Niechże obejrzę jego dziennik... [Bierze książkę, kartkuje ją. Jej twarz bieleje, kiedy dochodzi do ostatniego wpisu.] O nie! Moje biedne maleństwo! Cóżeś ty uczynił?! [Patrzy na ciebie] Nie było po nim żadnego śladu?}{}{}{}{in 5240, qu1119 4}
+{160}{Przykro mi to mówić, ale udało mi się znaleźć jego ciało... Leżało w pobliżu portalu.}{}{5}{}{103}{}
+{161}{Przykro. Ja widział go martwy. On martwy przy portalu.}{}{-4}{}{103}{}
+{162}{E:}{}{1}{}{0}{}
+{163}{Ale bestie nie zniknęły z lasu? I co my teraz zrobimy? [Łka] Moje dziecko odeszło... Był naszą największą nadzieją przeciwko temu dziwnemu wrogowi. Kto nas teraz uratuje? Kto teraz zamknie portal i powstrzyma bestie?}{Ale bestie nie zniknęły z lasu? I co my teraz zrobimy? [Łka] Moje dziecko odeszło... Był naszą największą nadzieją przeciwko temu dziwnemu wrogowi. Kto nas teraz uratuje? Kto teraz zamknie portal i powstrzyma bestie?}{}{}{}{}
+{164}{Ja to zrobię. Zamknę portal i wkrótce powrócę.}{}{5}{}{0}{qu1120 2}
+{165}{Oby udało ci się wkrótce kogoś znaleźć. Bestie stają się coraz silniejsze.}{}{5}{}{0}{}
+{166}{Ja zrobić! Ja iść zamknąć... Ja uratować cię!}{}{-4}{}{0}{qu1120 2}
+{167}{Ja mieć nadzieja ty kogoś znaleźć. Te bestie rosnąć większe!}{}{-4}{}{0}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Dziękuję, @pcname@. Będę ci wdzięczna na wieki.}{Dziękuję, @pcname@. Będę ci wdzięczna na wieki.}{}{re -80}{}{re +5, lf5 1}
+{170}{E:}{}{1}{}{0}{}
+

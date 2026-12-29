@@ -1,0 +1,71 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę spytać, kim pani jest?}{}{5}{re 41, me 0}{44}{}
+{3}{Proszę pani! Dlaczego mówi pani do mnie w ten sposób?}{}{5}{re -40, me 0}{17}{}
+{6}{Witam, pani Molly Williamson. Ma pani chwilkę?}{}{5}{re 41, me 1}{51}{}
+{7}{Pani Williamson! Za co mnie pani tak traktuje?}{}{5}{re -40, me 1}{17}{}
+{8}{Cześć! Ja nie bardzo mądrala! Kto ty?}{}{-4}{me 0}{44}{}
+{9}{Cześć, Molly! Ja ci zadać kilka pytań?}{}{-4}{me 1}{51}{}
+{10}{E:}{}{1}{me 1}{0}{}
+{17}{Przykro mi, ale niezbyt lubię obcych, a pana nawet jeszcze mniej...}{Przykro mi, ale niezbyt lubię obcych, a panią nawet jeszcze mniej...}{}{}{}{}
+{18}{Proszę pani, czy jest pani CAŁKOWICIE pewna tej opinii?}{}{5}{ch 16}{23}{re +15}
+{19}{Nie mam zamiaru sprawiać kłopotów, proszę pani...}{}{5}{}{27}{re +10}
+{20}{Nie radzę ci tak do mnie mówić, dziewko...}{}{5}{}{35}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{23}{[Spogląda na ciebie przenikliwie, po czym lekko się uśmiecha.] Może ma pan rację. Proszę mi wybaczyć... czasem porywczość przeszkadza mi w trzeźwej ocenie. Widać, że z pana porządny człowiek...}{[Spogląda na ciebie przenikliwie, po czym lekko się uśmiecha.] Może ma pani rację. Proszę mi wybaczyć... czasem porywczość przeszkadza mi w trzeźwej ocenie. Widać, że z pani dobra dziewczyna...}{}{}{}{}
+{24}{Zapomnijmy o tym, proszę pani. Czy mogę zapytać, kim pani jest?}{}{5}{me 0}{44}{}
+{25}{Zapomnijmy o tym, Molly. Masz chwilę?}{}{5}{me 1}{51}{}
+{27}{[Kobieta trochę się rozluźnia.] Przepraszam pana. Życie nas tu nie rozpieszcza. Proszę mi wybaczyć mój gniew...}{[Kobieta trochę się rozluźnia.] Przepraszam panią. Życie nas tu nie rozpieszcza. Proszę mi wybaczyć mój gniew...}{}{}{}{}
+{28}{Zapomnijmy o tym, proszę pani. Czy mogę zapytać, kim pani jest?}{}{5}{me 0}{44}{}
+{29}{Zapomnijmy o tym, Molly. Masz chwilę?}{}{5}{me 1}{51}{}
+{35}{[Spluwa na ziemię.] Będziesz mi groził, chłopcze? Nie przestraszysz mnie! Życie nie rozpieszczało nas, Williamsonów, a ja sama stłukłam wystarczająco dużo wygadanych obcych, którzy się pchali na moją ziemię. Pogadaj jeszcze trochę, a zobaczysz!}{[Spluwa na ziemię.] Będziesz mi groziła, dziewczynko? Nie przestraszysz mnie! Życie nie rozpieszczało nas, Williamsonów, a ja sama stłukłam wystarczająco dużo wygadanych obcych, którzy się pchali na moją ziemię. Pogadaj jeszcze trochę, a zobaczysz!}{}{}{}{}
+{36}{To chyba nie będzie konieczne. Proszę o przyjęcie moich przeprosin...}{}{5}{}{27}{re +10}
+{37}{Pani życie stanie się zaraz JESZCZE trudniejsze...}{}{5}{}{}{co, fl 40}
+{38}{E:}{}{5}{}{0}{}
+{40}{Cholerny intruz! Ja ci pokażę!}{Cholerna intruzka! Ja ci pokażę!}{}{}{}{}
+{44}{Nazywam się Molly Williamson, proszę pana...}{Nazywam się Molly Williamson, proszę pani...}{}{}{}{}
+{45}{Miło mi cię poznać, Molly. Masz chwilę na rozmowę?}{}{5}{}{51}{}
+{48}{Ja @PCNAME@! Ja ci zadać kilka pytań?}{}{-4}{}{51}{}
+{51}{Pewnie. Czego chcesz się dowiedzieć?}{Pewnie. Czego chcesz się dowiedzieć?}{}{}{}{}
+{52}{Co tu robisz, Molly?}{}{5}{lf2 0}{65}{}
+{53}{Wciąż szukam skarbu i sprzączek...}{}{5}{lf2 1, ni 5624, ni 5625}{101}{}
+{54}{Wciąż szukam skarbu i sprzączek...}{}{5}{lf2 1, in 5624, ni 5625}{101}{}
+{55}{Wciąż szukam skarbu i sprzączek...}{}{5}{lf2 1, ni 5624, in 5625}{101}{}
+{56}{Mam dla ciebie skarb i sprzączki...}{}{5}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{57}{Co ty tu robić, Mopy?}{}{-4}{lf2 0}{65}{}
+{58}{Ja wciąż szukać skarb i szprzączki!}{}{-4}{lf2 1, ni 5624, ni 5625}{101}{}
+{59}{Ja wciąż szukać skarb i szprzączki!}{}{-4}{lf2 1, in 5624, ni 5625}{101}{}
+{60}{Ja wciąż szukać skarb i szprzączki!}{}{-4}{lf2 1, ni 5624, in 5625}{101}{}
+{61}{Ja ci przynieść skarb i szprzączki...!}{}{-4}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{62}{E:}{}{1}{}{0}{}
+{65}{No cóż, proszę pana... tanio się tu mieszka, na tym pustkowiu. Jemy to, co wyłowimy z oceanu, sami szyjemy wszystkie ubrania, a poza tym niewiele nam potrzeba. Klan Williamsonów nigdy nie miał za dużo pieniędzy. W każdym razie nie od czasu historii z moim pradziadkiem Jonasem Williamsonem...}{No cóż, proszę pani... tanio się tu mieszka, na tym pustkowiu. Jemy to, co wyłowimy z oceanu, sami szyjemy wszystkie ubrania, a poza tym niewiele nam potrzeba. Klan Williamsonów nigdy nie miał za dużo pieniędzy. W każdym razie nie od czasu historii z moim pradziadkiem Jonasem Williamsonem...}{}{}{}{lf1 1}
+{66}{Właśnie dlatego tu jestem...}{}{5}{qa1054 1}{83}{}
+{67}{Nie rozumiem... co się stało?}{}{5}{qu1054 0}{74}{}
+{68}{Właśnie dlatego ja tu przyjść!}{}{-4}{qa1054 1}{83}{}
+{69}{Eee... co się stać?}{}{-4}{qu1054 0}{74}{}
+{72}{E:}{}{1}{}{0}{}
+{74}{Williamsonowie nie byli może wtedy bogaci, ale zamożni to już byliśmy... mieliśmy ziemię i ładny dom. Ale pewnego dnia stary pirat Żylasty Pete zawędrował do miasta i na środku ulicy zabił mojego dziadka Jonasa. Legenda głosi, że stary Pete śmiał się, kiedy to robił, nawet gdy kradł srebrne sprzączki z butów mojego pradziadka!}{Williamsonowie nie byli może wtedy bogaci, ale zamożni to już byliśmy... mieliśmy ziemię i ładny dom. Ale pewnego dnia stary pirat Żylasty Pete zawędrował do miasta i na środku ulicy zabił mojego dziadka Jonasa. Legenda głosi, że stary Pete śmiał się, kiedy to robił, nawet gdy kradł srebrne sprzączki z butów mojego pradziadka!}{}{}{}{}
+{75}{Rozumiem. Dość tragiczna opowieść...}{}{5}{}{78}{}
+{76}{To bardzo smutne...}{}{-4}{}{78}{}
+{78}{Taa... Zdecydowanie nie jest to bajka na dobranoc, proszę pana. Williamsonowie... wpadliśmy wtedy w tarapaty. Nie było mężczyzny, który by pracował w gospodarstwie, więc straciliśmy dom i ziemię. Moja rodzina mieszka w tej chacie od 100 lat. Nie ma dnia, żebym nie przeklinała tego cholernego Żylastego Pete'a! [Spluwa na ziemię.]}{Taa... Zdecydowanie nie jest to bajka na dobranoc, panienko. Williamsonowie... wpadliśmy wtedy w tarapaty. Nie było mężczyzny, który by pracował w gospodarstwie, więc straciliśmy dom i ziemię. Moja rodzina mieszka w tej chacie od 100 lat. Nie ma dnia, żebym nie przeklinała tego cholernego Żylastego Pete'a! [Spluwa na ziemię.]}{}{}{}{}
+{79}{K:}{}{1}{}{51}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{O czym ty mówisz?}{O czym ty mówisz?}{}{}{}{}
+{84}{Wiem, że zabrzmi to dziwnie, ale... [Opowiedz jej.]}{}{5}{}{87}{}
+{85}{Eee... [Opowiedz jej.]}{}{-4}{}{87}{}
+{87}{Coś takiego. [Kobieta kręci głową.] Słyszałam już dziwne opowieści, ale i naprawdę dziwne. Pana opowieść przebija je wszystkie. Pomyśleć, że duch tego starego pirata chce naprawić krzywdy wyrządzone prawie 200 lat temu...}{Coś takiego. [Kobieta kręci głową.] Słyszałam już dziwne opowieści, ale i naprawdę dziwne. Pani opowieść przebija je wszystkie. Pomyśleć, że duch tego starego pirata chce naprawić krzywdy wyrządzone prawie 200 lat temu...}{}{}{}{}
+{88}{Tak, dość trudno w to uwierzyć...}{}{5}{}{91}{}
+{89}{Tak... zabawne, co?}{}{-4}{}{91}{}
+{91}{Więc... przyniosłeś mi ten stary skarb i sprzączki?}{Więc... przyniosłaś mi ten stary skarb i sprzączki?}{}{}{}{}
+{92}{Tak. [Daj jej.]}{}{5}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{93}{Taaa! [Daj jej.]}{}{-4}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{94}{Eee... jeszcze nie. Wkrótce to zrobię...}{}{5}{}{101}{lf2 1}
+{95}{Eee... ja jeszcze nie mieć. Ale mieć będę!}{}{-4}{}{101}{lf2 1}
+{96}{Właściwie to chyba cię zabiję i zatrzymam skarb...}{}{5}{}{}{co, fl 99}
+{97}{Ja myśleć, że zamiast tego ja cię zabić! Zatrzymać skarb dla mnie!}{}{-4}{}{}{co, fl 99}
+{99}{Popełniasz duży błąd! Nie tak łatwo się pozbyć nas, Williamsonów!}{Popełniasz duży błąd! Nie tak łatwo się pozbyć nas, Williamsonów!}{}{}{}{}
+{101}{Hmm. Gdyby udało ci się go kiedyś znaleźć, to chyba przydałoby się nam trochę...}{Hmm. Gdyby udało ci się go kiedyś znaleźć, to chyba przydałoby się nam trochę...}{}{}{}{}
+{102}{E:}{}{1}{}{0}{}
+{104}{Dziękuję. Chyba stary Żylasty Pete nie jest w końcu takim złym draniem. Do widzenia, proszę pana...}{Dziękuję. Chyba stary Żylasty Pete nie jest w końcu takim złym draniem. Do widzenia, proszę pani...}{}{}{}{lf3 1, gf2748 1}
+{105}{E:}{}{1}{}{0}{}
+{107}{Dziękuję panu bardzo. Williamsonom bardzo się przyda ten skarb...}{Dziękuję pani bardzo. Williamsonom bardzo się przyda ten skarb...}{}{}{}{}
+

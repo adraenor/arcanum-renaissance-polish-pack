@@ -1,0 +1,59 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam. Czy mogę spytać, kim pan jest?}{}{5}{me 0}{10}{}
+{3}{Cześć. Masz chwilę?}{}{5}{me 1}{81}{}
+{5}{Ja nie bardzo mądrala! Kto ty?}{}{-4}{me 0}{10}{}
+{6}{Cześć! Mam pytania!}{}{-4}{me 1}{20}{}
+{7}{E:}{}{1}{}{0}{}
+{10}{[Mężczyzna przed tobą odziany jest w ciemne szaty. Rozgląda się ukradkiem, po czym patrzy ci w oczy twardym, niemrugającym wzrokiem.] Lepiej nie zadawaj takich pytań, przyjacielu. Facet taki jak ty może się przez nie wpędzić w poważne kłopoty. Nie chcę cię urazić... tak się po prostu mają tutaj sprawy...}{[Mężczyzna przed tobą odziany jest w ciemne szaty. Rozgląda się ukradkiem, po czym patrzy ci w oczy twardym, niemrugającym wzrokiem.] Lepiej nie zadawaj takich pytań. Dziewczyna taka jak ty może się przez nie wpędzić w poważne kłopoty.}{}{}{}{}
+{11}{Dziękuję za wskazówkę, przyjacielu.}{}{5}{}{20}{re +5 }
+{12}{Czyżby? Może zechcesz mi to udowodnić...}{}{5}{}{55}{re -5}
+{14}{Eee... Dobra!}{}{-4}{}{20}{re +5 }
+{15}{Ty mówić niegrzeczne rzeczy... może ja ci roztrzaskać łeb...}{}{-4}{}{55}{re -5}
+{16}{E:}{}{1}{}{0}{}
+{20}{[Mężczyzna przygląda ci się z wyrachowaniem... chyba podejmuje decyzję.] Szukasz pracy, przyjacielu? Umiesz trzymać język za zębami... chcesz zarobić garść złota?}{[Mężczyzna przygląda ci się z wyrachowaniem... chyba podejmuje decyzję.] Szukasz pracy, przyjaciółko? Umiesz trzymać język za zębami... chcesz zarobić garść złota?}{}{}{}{}
+{21}{Praca by się przydała... Jestem tu od niedawna...}{}{5}{}{30}{re +5}
+{22}{Chyba nie, ale dzięki za propozycję. Do widzenia...}{}{5}{}{0}{}
+{23}{Ta-ak, na pewno będę pracować dla takiego cholernego degenerata jak ty...}{}{5}{lf4 0}{55}{re -5, lf4 1}
+{24}{Eee... pewnie! Potrzebować piniondz!}{}{-4}{}{27}{}
+{25}{E:}{}{-4}{}{0}{}
+{27}{[Podchodzi bliżej, a jego twarz tężeje.] To nie zwykła wyprawa kieszonkowców, przyjacielu. Nie wydajesz się zbyt bystry, ale nie myśl, że nie podetnę ci gardła, jeśli to spartaczysz. Nie znoszę porażek...}{[Podchodzi bliżej, a jego twarz tężeje.] To nie zwykła wyprawa kieszonkowców, przyjaciółko. Nie wydajesz się zbyt bystra, ale nie myśl, że nie podetnę ci gardła, jeśli to spartaczysz. Nie znoszę porażek...}{}{}{}{}
+{28}{Ja rozumieć! Co ja robić?}{}{-4}{}{40}{}
+{29}{Eee... Nie chcieć. Lepiej iść...}{}{-4}{}{35}{lf1 1}
+{30}{[Podchodzi bliżej, a jego twarz tężeje.] To nie zwykła wyprawa kieszonkowców, przyjacielu. Robota nie jest trudna, ale za porażkę zapłacisz śmiercią. Rozumiemy się?}{[Podchodzi bliżej, a jego twarz tężeje.] To nie zwykła wyprawa kieszonkowców, przyjaciółko. Robota nie jest trudna, ale za porażkę zapłacisz śmiercią. Rozumiemy się?}{}{}{}{}
+{31}{Oczywiście... co muszę zrobić?}{}{5}{}{40}{}
+{32}{Chyba nie jestem do tego właściwą osobą...}{}{5}{}{35}{lf1 1}
+{35}{[Mężczyzna uśmiecha się nieznacznie.] Może i lepiej, nieznajomy. Tej roboty nie można lekceważyć. Jeśli jednak zmienisz zdanie, będę w okolicy...}{[Mężczyzna uśmiecha się nieznacznie.] Może i lepiej, nieznajoma. Tej roboty nie można lekceważyć. Jeśli jednak zmienisz zdanie, będę w okolicy...}{}{}{}{}
+{36}{E:}{}{1}{}{0}{}
+{40}{Słuchaj, przyjacielu. Mam w dłoni zapieczętowaną wiadomość. Masz ją zanieść stąd prosto pod adres, który ci podam. Nie wolno ci zaglądać do wiadomości. Dowiemy się, jeśli to zrobisz, a wtedy źle się to dla ciebie skończy. Za fatygę dostaniesz 100 sztuk złota. Żadnych pytań.}{Słuchaj, przyjaciółko. Mam w dłoni zapieczętowaną wiadomość. Masz ją zanieść stąd prosto pod adres, który ci podam. Nie wolno ci zaglądać do wiadomości. Dowiemy się, jeśli to zrobisz, a wtedy źle się to dla ciebie skończy. Za fatygę dostaniesz 100 sztuk złota. Żadnych pytań.}{}{}{}{qu1061 1}
+{41}{Trafiłeś na właściwego człowieka.}{1}{5}{}{48}{qu1061 2}
+{42}{Trafiłeś na właściwą kobietę.}{0}{5}{}{48}{qu1061 2}
+{43}{Wolę się w to nie mieszać. Miłego dnia...}{}{5}{}{35}{lf1 1}
+{44}{Się robi!}{}{-4}{}{48}{qu1061 2}
+{45}{Eee... ja tego nie zrobić...}{}{-4}{}{35}{lf1 1}
+{48}{Dobrze. [Wręcza ci wiadomość.] Tak jak mówiłem, nie wolno ci jej otworzyć. Dostarcz ją na ul. Low Dervish 36 i odbierz zapłatę. Życzę miłego dnia.}{Dobrze. [Wręcza ci wiadomość.] Tak jak mówiłem, nie wolno ci jej otworzyć. Dostarcz ją na ul. Low Dervish 36 i odbierz zapłatę. Życzę miłego dnia.}{}{}{}{in -5219}
+{49}{Miłego dnia.}{}{5}{}{0}{lf2 1}
+{50}{Cześć.}{}{-4}{}{0}{lf2 1}
+{55}{[Mężczyzna staje w pozycji bojowej.] Nie wiesz, co robisz, chłopcze. Sugeruję, żebyś sobie stąd poszedł.}{[Mężczyzna staje w pozycji bojowej.] Nie wiesz, co robisz, dziewczyno. Sugeruję, żebyś sobie stąd poszła.}{}{}{}{}
+{56}{A ja radzę TOBIE przyjąć gardę, tchórzu!}{}{5}{}{}{co, fl 61}
+{57}{Najwyraźniej nie dorastasz mi do pięt. Żegnam.}{}{5}{}{0}{lf3 1}
+{58}{Eee... ty mówić gupio. Ja sobie iść.}{}{-4}{}{}{co, fl 61}
+{59}{Ja cię teraz zabić!}{}{-4}{}{0}{lf3 1}
+{61}{Zadarłeś z niewłaściwym człowiekiem, chłopcze.}{Zadarłaś z niewłaściwym człowiekiem, kobieto.}{}{}{}{}
+{63}{Ach... głupiec z niewyparzonym językiem. Nauczyłeś się już trzymać go na wodzy, chłopcze?}{Ach... głupia dziewka z niewyparzonym językiem. Nauczyłaś się już trzymać go na wodzy, kobieto?}{}{}{}{}
+{64}{Posłuchaj... może niezbyt dobrze zaczęliśmy naszą znajomość...}{}{5}{}{69}{re +5}
+{65}{Nie... Wracam, aby cię wykończyć.}{}{5}{}{}{co, fl 61}
+{66}{Przepraszać za wtedy... my przyjaciele?}{}{-4}{}{69}{re +5}
+{67}{Eee... Nie, wracać, żeby ciebie zabić.}{}{-4}{}{}{co, fl 61}
+{69}{Rozumiem. Owszem, chyba możemy kontynuować naszą rozmowę...}{Rozumiem. Owszem, chyba możemy kontynuować naszą rozmowę...}{}{}{}{}
+{70}{Świetnie...}{}{5}{}{20}{lf3 0}
+{71}{Tak!}{}{-4}{}{20}{lf3 0}
+{73}{Wróciłeś? Zmieniłeś zdanie co do tej roboty?}{Wróciłaś? Zmieniłaś zdanie co do tej roboty?}{}{}{}{}
+{74}{Chyba tak. Omówmy szczegóły.}{}{5}{}{40}{}
+{76}{Eee... Co to za robota?}{}{-4}{}{40}{}
+{77}{E:}{}{1}{}{0}{}
+{79}{Nie mamy już sobie nic do powiedzenia. Pamiętaj, nigdy się nie spotkaliśmy.}{Nie mamy już sobie nic do powiedzenia. Pamiętaj, nigdy się nie spotkaliśmy.}{}{}{}{}
+{81}{Tak?}{Tak?}{}{}{}{}
+{82}{Może dałoby się wrócić do naszej poprzedniej rozmowy?}{}{5}{}{20}{}
+{84}{Eee... może my znowu mówić?}{}{-4}{}{20}{}
+{85}{E:}{}{-4}{}{0}{}
+

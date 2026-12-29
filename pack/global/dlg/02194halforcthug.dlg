@@ -1,0 +1,85 @@
+{1}{Ej, co jest? Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, spiczastouchy spryciarzu!}{Ej, co jest? Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, spiczastoucha spryciaro!}{}{}{}{}
+{2}{A jeśli nie, to co?}{}{5}{}{130}{re-10}
+{3}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{4}{Ale ja nie chcieć oddawać moje monety.}{}{-4}{}{130}{re-10}
+{5}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{9}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1, gf2486 1}
+{10}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{11}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{}
+{12}{Ja tera sobie iść.}{}{-4}{}{145}{}
+{13}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{14}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{20}{Ej, co jest? Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, ty mała tłusta łasico!}{Ej, co jest? Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, ty mała tłusta łasico!}{}{}{}{}
+{21}{A jeśli nie, to co?}{}{5}{}{130}{re-10}
+{22}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{23}{Ale ja nie chcieć oddawać moje monety.}{}{-4}{}{130}{re-10}
+{24}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{28}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{29}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{30}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{}
+{31}{Ja tera sobie iść.}{}{-4}{}{145}{}
+{32}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{33}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{40}{Ooo, proszę. Mamy tu kogoś z klasy rządzącej! Żałosnego, małego, paskudnego gnoma! Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, kościsty kurduplu!}{Ooo, proszę. Mamy tu kogoś z klasy rządzącej! Żałosnego, małego, paskudnego gnoma! Myślisz, że możesz sobie swobodnie paradować przez naszą część miasta bez płacenia? Wyskakuj z 25 blaszek, koścista karlico!}{}{}{}{}
+{41}{A jeśli nie, to co?}{}{5}{}{130}{re-10}
+{42}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{43}{Ale ja nie chcieć oddawać moje monety.}{}{-4}{}{130}{re-10}
+{44}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{48}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{49}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{50}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{}
+{51}{Ja tera sobie iść.}{}{-4}{}{145}{}
+{52}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{53}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{60}{Ej, co jest? To ludzki wieprz z bladym ryjem, który myśli, że może sobie swobodnie paradować przez naszą część miasta bez płacenia. Wyskakuj z 25 blaszek, nudny draniu!}{Ej, co jest? To ludzka dziwka z bladym ryjem, która myśli, że może sobie swobodnie paradować przez naszą część miasta bez płacenia. Wyskakuj z 25 blaszek, nudna zołzo!}{}{}{}{}
+{61}{A jeśli nie, to co?}{}{5}{}{130}{re-10}
+{62}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{63}{Ale ja nie chcieć oddawać moje monety.}{}{-4}{}{130}{re-10}
+{64}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{68}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{69}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{70}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{}
+{71}{Ja tera sobie iść.}{}{-4}{}{145}{}
+{72}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{73}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{80}{Ej, co jest? To obleśny, babrzący się w ziemi krasnolud, który myśli, że może sobie swobodnie paradować przez naszą część miasta bez płacenia. Wyskakuj z 25 blaszek, brodaty psie!}{Ej, co jest? To obleśna, babrząca się w ziemi krasnoludka, która myśli, że może sobie swobodnie paradować przez naszą część miasta bez płacenia. Wyskakuj z 25 blaszek, brodata suko!}{}{}{}{}
+{81}{A jeśli nie, to co?}{}{5}{}{130}{re-10}
+{82}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{83}{Ale ja nie chcieć oddawać moje monety.}{}{-4}{}{130}{re-10}
+{84}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{88}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{89}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{90}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{}
+{91}{Ja tera sobie iść.}{}{-4}{}{145}{}
+{92}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{93}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{100}{Ej, co jest? Myślisz, że możesz sobie paradować przez naszą część miasta bez płacenia... [Milknie i przygląda ci się uważniej]. Och, przepraszam, bracie. Nie zauważyłem, że jesteś jednym z nas. Ściągam haracz z miejscowych, rozumiesz... Cóż, miłego wieczoru.}{Ej, co jest? Myślisz, że możesz sobie paradować przez naszą część miasta bez płacenia... [Milknie i przygląda ci się uważniej]. Och, przepraszam, siostro. Nie zauważyłem, że jesteś jedną z nas. Ściągam haracz z miejscowych, rozumiesz... Cóż, miłego wieczoru.}{}{}{}{, gf2483 1}
+{101}{Zatrzymaj się... nie podoba mi się to! Wyrabiasz nam wszystkim złą reputację!}{}{5}{}{110}{re-10}
+{102}{Do widzenia.}{}{5}{}{0}{}
+{103}{Dobra.}{}{-4}{}{0}{}
+{110}{Ach, rozumiem, jesteś jednym z "nich". Zmiataj stąd, lizusie, zanim pokażę ci, co znaczy mieć w żyłach krew orka!}{Ach, rozumiem, jesteś jedną z "nich". Zmiataj stąd, lizusko, zanim pokażę ci, co znaczy mieć w żyłach krew orka!}{}{}{}{}
+{111}{To ty będziesz lizał moje buty, zanim z tobą skończę, wieprzu!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{112}{W takim razie żegnam.}{}{5}{}{0}{}
+{119}{Brać tego kundla, chłopcy!}{Nauczmy tę dziwkę dobrych manier, chłopcy!}{}{}{}{}
+{120}{[Orczy rzezimieszek odwraca się do kompanów i szepcze.] Tego zostawcie w spokoju, chłopcy. To półogr. Nie chcemy oberwać w ten sposób...}{[Orczy rzezimieszek odwraca się do kompanów i szepcze.] Tę zostawcie w spokoju, chłopcy. To półogrzyca. Nie chcemy oberwać w ten sposób...}{}{}{}{}
+{130}{[Podchodzi bliżej, grożąc ci.] To posmakujesz mojego ostrza, psie!}{[Podchodzi bliżej, grożąc ci.] To posmakujesz mojego ostrza, szmato!}{}{}{}{}
+{131}{To przekonujący argument. Proszę. [Daj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{132}{Niestety trochę mi właśnie brakuje...}{}{5}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{133}{Dobra.}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{134}{Ja nie mieć moneta.}{}{-4}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{135}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{136}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{139}{No to masz pecha, głupku. Będziesz musiał zapłacić krwią!}{No to masz pecha, idiotko. Będziesz musiała zapłacić krwią!}{}{}{}{}
+{140}{[Uśmiecha się jawnie fałszywie i obraźliwie.] Wielce panu dziękuję. Gdybym miał kapelusz, uchyliłbym go przed panem! Ha, ha. Życzymy panu przyjemnego wieczoru...}{[Uśmiecha się jawnie fałszywie i obraźliwie.] Wielce pani dziękuję. Gdybym miał kapelusz, uchyliłbym go przed panią! Ha, ha. Życzymy pani przyjemnego wieczoru...}{}{}{}{}
+{145}{Nie, nie, to zupełnie nie tak. Widzisz, ty dajesz nam pieniądze, albo my podrzynamy ci gardło. Proste, co?}{Nie, nie, to zupełnie nie tak. Widzisz, ty dajesz nam pieniądze, albo my podrzynamy ci gardło. Proste, co?}{}{}{}{}
+{146}{No dobrze, masz. [Podaj mu pieniądze.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{147}{Dobra, dobra. [Podaj mu pieniądze.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{148}{Nie mam 25 monet, drogi panie.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{149}{Ja nie mieć 25 moneta.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{150}{Wolę patrzeć, jak życie uchodzi z twojego paskudnego cielska razem z krwią!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{151}{Ja cię tera ubić. Dobra?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{160}{[Ten brutalny półork spogląda na ciebie i chrząka.] Hurgh.}{[Ten brutalny półork spogląda na ciebie i chrząka.] Hurgh.}{}{}{}{}
+{161}{Hę? Kto tu jest? Pokaż się!}{Hę? Kto tu jest? Pokaż się!}{}{}{}{}
+{162}{Jeszcze cię dorwiemy, psie!}{Jeszcze cię dorwiemy, szmato!}{}{}{}{}
+{163}{[Orczy rzezimieszek wydaje się przestraszony.] To ogr, chłopcy! Odsuńcie się, nie chcemy kłopotów...}{[Orczy rzezimieszek wydaje się przestraszony.] To ogr, chłopcy! Odsuńcie się, nie chcemy kłopotów...}{}{}{}{}
+{164}{Dobrego wieczoru, bracie.}{Dobrego wieczoru, siostro.}{}{}{}{}

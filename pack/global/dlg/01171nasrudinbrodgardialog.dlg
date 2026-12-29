@@ -1,0 +1,32 @@
+{1}{Czy jesteś gotów zmierzyć się z Arronaksem?}{Czy jesteś gotowa zmierzyć się z Arronaksem?}{}{1}{}{ }
+{2}{Tak.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{3}{Taaa. Ja już móc iść!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{4}{Tak.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{5}{Taaa. Ja już móc iść!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{6}{Tak.}{}{5}{gf2463 0}{40}{ }
+{7}{Taaa. Ja już móc iść!}{}{-4}{gf2463 0}{40}{ }
+{8}{Jeszcze nie.}{}{5}{}{30}{ }
+{9}{Ja jeszcze nie móc iść!}{}{-4}{}{30}{ }
+{10}{Chwileczkę, co się tu stało? [Wskaż ciało K'an Hua.]}{}{5}{lf1 0, gf2035 1}{50}{lf1 1 }
+{11}{Co siem tu stało? [Wskaż ciało K'an Hua.]}{}{-4}{lf1 0, gf2035 1}{50}{lf1 1 }
+{19}{}{}{}{}{}{ }
+{20}{Wygląda na to, że brakuje księżniczki Raven. Będziesz jej potrzebował w nadchodzącej walce. Znajdź ją i wróć do mnie...}{Wygląda na to, że brakuje księżniczki Raven. Będziesz jej potrzebowała w nadchodzącej walce. Znajdź ją i wróć do mnie...}{}{2}{}{ }
+{21}{E:}{}{1}{}{0}{ }
+{30}{Na co czekasz? Nie ma czasu do stracenia!}{Na co czekasz? Nie ma czasu do stracenia!}{}{3}{}{ }
+{31}{Masz rację. Mogę zatem udać się na wygnanie.}{}{5}{}{40}{ }
+{32}{Dobra. Ja teraz iść!}{}{-4}{}{40}{ }
+{33}{Mam swoje powody. Powrócę.}{}{5}{}{0}{ }
+{34}{Ja nie chcieć teraz iść! Ja iść stąd!}{}{-4}{}{0}{ }
+{40}{A więc już czas. Oby twoi bogowie towarzyszyli ci po drugiej stronie i pomogli powstrzymać Arronaksa.}{A więc już czas. Oby twoi bogowie towarzyszyli ci po drugiej stronie i pomogli powstrzymać Arronaksa.}{}{4}{}{qu1111 2, qu1051 4, ss20 }
+{41}{Hę?}{}{-4}{}{-2}{ }
+{42}{Lepiej, żeby tak było, bo inaczej wszyscy będziemy mieli niezłe kłopoty.}{}{5}{}{-2}{ }
+{50}{Ach, to. Naprawdę dziwna sprawa... zaczął wrzeszczeć "to niemożliwe, że jeszcze żyjesz" i mnie zaatakował. Musiałem go zabić, przeklętego głupca. Chyba przybył tu, żeby nie dopuścić do twego wygnania, choć nie mam pojęcia, skąd wiedział, co miało się tutaj wydarzyć. Ale mamy ważniejsze sprawy... Gotów?}{Ach, to. Naprawdę dziwna sprawa... zaczął wrzeszczeć "to niemożliwe, że jeszcze żyjesz" i mnie zaatakował. Musiałem go zabić, przeklętego głupca. Chyba przybył tu, żeby nie dopuścić do twego wygnania, choć nie mam pojęcia, skąd wiedział, co miało się tutaj wydarzyć. Ale mamy ważniejsze sprawy... Gotowa?}{}{5}{}{ }
+{51}{Tak.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{52}{Taaa. Ja już móc iść!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{53}{Tak.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{54}{Taaa. Ja już móc iść!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{55}{Tak.}{}{5}{gf2463 0}{40}{ }
+{56}{Taaa. Ja już móc iść!}{}{-4}{gf2463 0}{40}{ }
+{59}{Jeszcze nie.}{}{5}{}{30}{ }
+{60}{Ja jeszcze nie móc iść!}{}{-4}{}{30}{ }
+

@@ -1,0 +1,50 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Proszę pana, czy mogę zadać pytanie?}{}{5}{re-40}{10}{}
+{3}{Czy mogę pana o coś zapytać?}{}{5}{re41}{31}{}
+{4}{Uch... ja o coś zapytać... proooszę?}{}{-4}{re-40}{10}{}
+{5}{Eee... ja o coś zapytać?}{}{-4}{re41}{31}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Nie chcę tu żadnych kłopotów, nieznajomy. Pamiętaj, że mam cię na oku... A teraz, czego chcesz?}{Nie chcę tu żadnych kłopotów, nieznajoma. Pamiętaj, że mam cię na oku... A teraz, czego chcesz?}{}{}{}{}
+{11}{R:$0,1070-1080}{}{1}{}{46}{}
+{12}{C:}{}{1}{}{46}{}
+{13}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{14}{Chcę wpłacić kaucję za Guida.}{}{5}{gf2679 1}{52}{}
+{15}{Chcę wpłacić kaucję za pana Aymesa.}{}{5}{gf2680 1}{62}{}
+{16}{Uch... ja dać moneta za Geedo?}{}{-4}{gf2679 1}{52}{}
+{17}{Uch... ja dać moneta za pan Ayms?}{}{-4}{gf2680 1}{62}{}
+{18}{F:}{}{1}{}{0}{}
+{31}{Tak? Co mogę dla pana zrobić? }{Tak? Co mogę dla pani zrobić?}{}{}{}{}
+{32}{R:$0,1070-1080}{}{1}{}{46}{}
+{33}{C:}{}{1}{}{46}{}
+{34}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{36}{Chcę wpłacić kaucję za Guida.}{}{5}{gf2678 0, gf2679 1}{52}{}
+{37}{Chcę wpłacić kaucję za pana Aymesa.}{}{5}{gf2677 0, gf2680 1}{62}{}
+{38}{Uch... ja dać moneta za Geedo?}{}{-4}{gf2678 0, gf2679 1}{52}{}
+{39}{Uch... ja dać moneta za pan Ayms?}{}{-4}{gf2677 0, gf2680 1}{62}{}
+{40}{F:}{}{1}{}{0}{}
+{46}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{47}{R:$0,1070-1080}{}{1}{}{46}{}
+{48}{C:}{}{1}{}{46}{}
+{49}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{51}{Nie, dziękuję. Do widzenia.}{}{1}{}{0}{}
+{52}{Ten złodziej? Siedzi za drobną kradzież... ustalono za niego kaucję w wysokości 500 monet. Na pewno chcesz ją wpłacić?}{Ten złodziej? Siedzi za drobną kradzież... ustalono za niego kaucję w wysokości 500 monet. Na pewno chcesz ją wpłacić?}{}{}{}{}
+{53}{Tak, chcę.}{}{5}{$$500}{57}{}
+{54}{Cóż, może lepiej się nad tym zastanowię.}{}{5}{$$-499}{0}{}
+{55}{Uch... taak.}{}{-4}{$$500}{57}{}
+{56}{Uch... Ja się zastanowić.}{}{-4}{$$-499}{0}{}
+{57}{Cóż, chyba pieniądze nie mają dla ciebie znaczenia. Nie wiem, co ci powiedział, ale "nigdy" nie zwróci ci pieniędzy, kolego.}{Cóż, chyba pieniądze nie mają dla ciebie znaczenia. Nie wiem, co ci powiedział, ale "nigdy" ci ich nie odda, paniusiu.}{}{}{}{}
+{58}{Oto pieniądze.}{}{5}{}{-2}{$$-500, gf2678 1}
+{59}{Masz moneta}{}{-4}{}{-2}{$$-500, gf2678 1}
+{60}{F:}{}{1}{}{0}{}
+{61}{[Krzyczy w kierunku celi Guida.] Hej, Guido... Nie wiem, co kombinujesz, ale ten koleś właśnie wpłacił za ciebie kaucję! Jesteś wolny! Lepiej, żebym cię tu więcej nie widział!}{[Krzyczy w kierunku celi Guida.] Hej, Guido... Nie wiem, co kombinujesz, ale ta pani właśnie wpłaciła za ciebie kaucję! Jesteś wolny! Lepiej, żebym cię tu więcej nie widział!}{}{}{}{}
+{62}{Ten awanturnik? Siedzi za napaść na jednego z marynarzy w barze... kaucja wynosi 500 monet. Na pewno chcesz ją wpłacić?}{Ten awanturnik? Siedzi za napaść na jednego z marynarzy w barze... kaucja wynosi 500 monet. Na pewno chcesz ją wpłacić?}{}{}{}{}
+{63}{Tak, chcę.}{}{5}{$$500}{67}{}
+{64}{Cóż, może lepiej się nad tym zastanowię.}{}{5}{$$-499}{0}{}
+{65}{Uch... taak.}{}{-4}{$$500}{67}{}
+{66}{Uch... ja się zastanowić.}{}{-4}{$$-499}{0}{}
+{67}{Cóż, chyba pieniądze nie mają dla ciebie znaczenia. Nie wiem, co ci powiedział, ale "nigdy" nie zwróci ci pieniędzy, kolego.}{Cóż, chyba pieniądze nie mają dla ciebie znaczenia. Nie wiem, co ci powiedział, ale "nigdy" ci ich nie odda, paniusiu.}{}{}{}{}
+{68}{Oto pieniądze.}{}{5}{}{-7}{$$-500, gf2677 1}
+{69}{Masz moneta}{}{-4}{}{-7}{$$-500, gf2677 1}
+{70}{F:}{}{1}{}{0}{}
+{71}{[Krzyczy w kierunku celi Jerrolda.] Hej, Jerrold... Nie wiem, co kombinujesz, ale ten koleś właśnie wpłacił za ciebie kaucję! Jesteś wolny! Lepiej, żebym cię tu więcej nie widział!}{[Krzyczy w kierunku celi Jerrolda.] Hej, Jerrold... Nie wiem, co kombinujesz, ale ta pani właśnie wpłaciła za ciebie kaucję! Jesteś wolny! Lepiej, żebym cię tu więcej nie widział!}{}{}{}{}
+

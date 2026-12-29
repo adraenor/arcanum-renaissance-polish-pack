@@ -1,0 +1,147 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Powiedziano mi, że mam porozmawiać z Ogdinem.}{}{5}{me 0,gf1058 1,gf1061 0}{23}{}
+{3}{Czy mógłbyś mi pomóc?}{}{5}{me 0,gf1058 0,lf2 0,gf1061 0}{20}{}
+{4}{Wiesz gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{lf2 0,me 0,gf1061 0}{26}{lf 2 1}
+{5}{Oto książka, którą chciałeś przeczytać. Mam ją dla ciebie.}{}{5}{qu1044 2,in 5251,gf1061 0}{113}{}
+{6}{Ta książka była na łodzi, czy nie miałbyś ochoty ją przeczytać?}{}{5}{qu1044 1,in 5251,gf1061 0}{113}{}
+{7}{Cześć. Moja szukać małych, brodatych ludzików.}{}{-4}{gf1060 0,gf1061 0}{122}{}
+{8}{Cześć, Og.}{}{-4}{gf1060 1,gf1061 0}{139}{}
+{9}{Udało mi się zwyciężyć w Dole. Czy teraz mogę wejść?}{}{5}{gf1038 1,gf1036 0,gf1061 0}{145}{re 39}
+{10}{Udało mi się zwyciężyć w Dole. Czy teraz mogę wejść?}{}{5}{gf1059 1,gf1036 0,gf1061 0}{18}{}
+{11}{Witaj, Ogdinie. Czy mogę zadać ci parę innych pytań?}{}{5}{me 1,gf1061 0}{105}{}
+{12}{Czy mogę zadać ci parę pytań?}{}{5}{gf1061 1}{13}{}
+{13}{To ty, czyż nie? Sądzisz chyba, że zrobiłeś ze mnie głupca tymi sztuczkami ze skradaniem, hę?}{To ty, czyż nie? Sądzisz chyba, że zrobiłaś ze mnie głupca tymi sztuczkami ze skradaniem, hę?}{}{}{}{re 30}
+{14}{Nie było innego wyjścia. Rozmowa z Thorvaldem była konieczna.}{}{5}{}{15}{}
+{15}{Lepiej uważaj w mojej obecności, łotrze.}{Lepiej uważaj w mojej obecności, łotrzyco.}{}{}{}{}
+{16}{Zaraz lekko nadepnę ci na twarz butem, głupcze!}{}{5}{}{0}{co}
+{17}{E:}{}{5}{}{0}{}
+{18}{Twoje umiejętności robią wrażenie. Nikt jeszcze nie pokonał Boraga.}{Twoje umiejętności robią wrażenie. Nikt jeszcze nie pokonał Boraga.}{}{}{}{re +5}
+{19}{Dziękuję. Czy teraz mogę zobaczyć Thorvalda?}{}{5}{}{145}{}
+{20}{Jasne, co mogę dziś dla ciebie zrobić?}{Jasne, co mogę dla ciebie zrobić?}{}{}{}{}
+{21}{Wiesz gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{}{26}{}
+{22}{Szukam krasnoludów, czy możesz mi pomóc?}{}{5}{}{33}{}
+{23}{Ja jestem Ogdin. O czym chcesz ze mną rozmawiać?}{Ja jestem Ogdin. O czym chcesz ze mną rozmawiać?}{}{}{}{}
+{24}{Muszę porozmawiać z krasnoludem o imieniu Thorvald. To bardzo ważne.}{}{5}{}{40}{}
+{25}{Wiesz gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{lf2 0}{26}{}
+{26}{To Krasnoludzki Klan, czyż nie?}{To klan krasnoludów, prawda?}{}{}{}{}
+{27}{Tak.}{}{5}{}{28}{}
+{28}{Tu ich nie znajdziesz, mości panie. Lepiej ich szukać w górach na kontynencie.}{Tu ich nie znajdziesz, o pani. Lepiej ich szukać w górach na kontynencie.}{}{}{}{}
+{29}{Nie widziałeś żadnych krasnoludów?}{}{5}{}{33}{}
+{30}{Tam ich nie ma. Powiedziano mi, że ich tu znajdę.}{}{5}{}{31}{}
+{31}{Nic mi nie wiadomo o żadnych krasnoludach poza Thorvaldem.}{Nic mi nie wiadomo o żadnych krasnoludach poza Thorvaldem.}{}{}{}{gf1058 1}
+{32}{Co mi możesz powiedzieć o Thorvaldzie?}{}{5}{}{35}{}
+{33}{Jest tylko jeden krasnolud, który zamieszkuje to okropne miejsce. Thorvald. Niektórzy mówią, że jest przywódcą tych biednych duszyczek z tej wyspy.}{Jest tylko jeden krasnolud, który zamieszkuje to okropne miejsce. Thorvald. Niektórzy mówią, że jest przywódcą tych biednych duszyczek z tej wyspy.}{}{}{}{ru2025, lf5 1}
+{34}{Opowiedz mi więcej o tym gościu.}{}{5}{}{35}{}
+{35}{Thorvald? Jest tu od dawna, dłużej niż ktokolwiek z nas. On może udzielić ci odpowiedzi, których szukasz.}{Thorvald? Jest tu od dawna, dłużej niż ktokolwiek z nas. On może udzielić ci odpowiedzi, których szukasz.}{}{}{}{}
+{36}{Gdzie go mogę znaleźć?}{}{5}{}{40}{}
+{37}{Czemu mówisz, że "niektórzy" mówią, że jest przywódcą?}{}{5}{lf5 1}{38}{}
+{38}{Nie mamy żadnej prawdziwej formy rządów ani tytułów. Thorvald jest po prostu kimś, do kogo wielu tutejszych mieszkańców zwraca się po radę. Choć nie wszyscy.}{Nie mamy żadnej prawdziwej formy rządów ani tytułów. Thorvald jest po prostu kimś, do kogo wielu tutejszych mieszkańców zwraca się po radę. Choć nie wszyscy.}{}{}{}{}
+{39}{Gdzie mogę go znaleźć?}{}{5}{}{40}{}
+{40}{Thorvald mieszka za tymi drzwiami. Tylko wybrana garstka może liczyć na audiencję. Moim zadaniem jest odsyłać tych, którzy nie zasługują na ten zaszczyt.}{Thorvald mieszka za tymi drzwiami. Tylko wybrana garstka może liczyć na audiencję. Moim zadaniem jest odsyłać tych, którzy nie zasługują na ten zaszczyt.}{}{}{}{}
+{41}{On może mi pomóc. Muszę z nim pomówić.}{}{5}{}{66}{}
+{42}{Nie obraź się, ale jak na ogra wydajesz się bardzo elokwentny.}{}{5}{lf3 0}{43}{}
+{43}{Nie czuję się obrażony, mój panie. Właściwie jestem jedynie półogrem. Nigdy nie miałem kontaktu z żadnym z moich rodziców i nie posiadam informacji dotyczących natury mojego rodu.}{Nie czuję się obrażony, pani. Właściwie jestem jedynie półogrem. Nigdy nie miałem kontaktu z żadnym z moich rodziców i nie posiadam informacji dotyczących natury mojego rodu.}{}{}{}{}
+{44}{Nigdy nie znałeś swoich rodziców?}{}{5}{}{45}{}
+{45}{Nie. Niewyraźnie pamiętam sierociniec, lecz jest coś osobliwego w tych wspomnieniach. }{Nie. Niewyraźnie pamiętam sierociniec, lecz jest coś osobliwego w tych wspomnieniach. }{}{}{}{}
+{46}{Co takiego?}{}{5}{}{47}{}
+{47}{To rzecz wielce dziwna. Jak pamiętam, wszystkie pozostałe dzieci tak jak ja były półogrami.}{To rzecz wielce dziwna. Jak pamiętam, wszystkie pozostałe dzieci tak jak ja były półogrami.}{}{}{}{}
+{48}{Co jest w tym dziwnego?}{}{5}{}{49}{}
+{49}{Rzadko się zdarza, by człowiek i ogr mieli potomstwo, a większość z nich jest spowodowana przemocą. Uważam, że jeśli nastąpiłaby znacząca liczba gwałtów popełnionych przez ogry, gazety byłyby przepełnione nawoływaniami do ich wyeliminowania.}{Rzadko się zdarza, by człowiek i ogr mieli potomstwo, a większość z nich jest spowodowana przemocą. Uważam, że jeśli nastąpiłaby znacząca liczba gwałtów popełnionych przez ogry, gazety byłyby przepełnione nawoływaniami do ich wyeliminowania.}{}{}{}{}
+{50}{Czy kiedykolwiek trafiłeś do domu opieki?}{}{5}{}{54}{}
+{51}{Widać, że wiele gnomów z miast zatrudnia półogrów jako służbę.}{}{5}{}{52}{}
+{52}{Teraz, gdy o tym wspominasz, rzeczywiście wydaje się to dziwne. Sam przez pewien czas służyłem gnomowi z wysokich sfer.}{Teraz, gdy o tym wspominasz, rzeczywiście wydaje się to dziwne. Sam przez pewien czas służyłem gnomowi z wysokich sfer.}{}{}{}{}
+{53}{Czy pracowałeś dla gnomów przez całe życie, zanim tu trafiłeś?}{}{5}{}{54}{}
+{54}{Nie. Pamiętam, że od lat mojej młodości pracowałem od świtu do zmierzchu w drukarni. Potem udawałem się do magazynu, gdzie mogłem odpocząć przez kilka godzin. Następnego dnia wstawałem przed świtem i znów pracowałem.}{Nie. Pamiętam, że od lat mojej młodości pracowałem od świtu do zmierzchu w drukarni. Potem udawałem się do magazynu, gdzie mogłem odpocząć przez kilka godzin. Następnego dnia wstawałem przed świtem i znów pracowałem.}{}{}{}{}
+{55}{To brzmi bardzo smutno. Jak długo tam pracowałeś?}{}{5}{}{56}{}
+{56}{Nie jestem w stanie ocenić, ile czasu spędziłem w tej nędznej drukarni. W końcu "uratował" mnie zamożny gnom, robiąc wielkie przedstawienie z zapłaty drukarzowi pewnej sumy za "niedogodności". Teraz rozumiem, że to przyjęty sposób kupowania i sprzedawania istot rozumnych. Pracowałem dla pana Chaplaine'a, dopóki mnie tu nie zesłano.}{Nie jestem w stanie ocenić, ile czasu spędziłem w tej nędznej drukarni. W końcu "uratował" mnie zamożny gnom, robiąc wielkie przedstawienie z zapłaty drukarzowi pewnej sumy za "niedogodności". Teraz rozumiem, że to przyjęty sposób kupowania i sprzedawania istot rozumnych. Pracowałem dla pana Chaplaine'a, dopóki mnie tu nie zesłano.}{}{}{}{}
+{57}{Czemu tu zostałeś zesłany?}{}{5}{}{58}{}
+{58}{Pan Chaplaine nie chciał, by "dzikus" usługiwał jego gościom, więc zatrudnił dla mnie nauczycielkę. Miała na imię Miriam. Dopiero gdy ją poznałem, zrozumiałem, że ludzie mogą być życzliwi - wcześniej nawet nie wiedziałem, co znaczy "życzliwość". Uczyła mnie przez trzy lata, aż zacząłem zadawać zbyt wiele pytań.}{Pan Chaplaine nie chciał, by "dzikus" usługiwał jego gościom, więc zatrudnił dla mnie nauczycielkę. Miała na imię Miriam. Dopiero gdy ją poznałem, zrozumiałem, że ludzie mogą być życzliwi - wcześniej nawet nie wiedziałem, co znaczy "życzliwość". Uczyła mnie przez trzy lata, aż zacząłem zadawać zbyt wiele pytań.}{}{}{}{}
+{59}{Co się stało potem?}{}{5}{}{60}{}
+{60}{Im więcej pytałem, tym bardziej pan Chaplaine się irytował. Pewnego ranka przyszedł konstabl i zabrał mnie z domu. Nawet nie zobaczyłem pana Chaplaine'a. Dopiero na statku płynącym tutaj dowiedziałem się, jaki spotka mnie los.}{Im więcej pytałem, tym bardziej pan Chaplaine się irytował. Pewnego wczesnego ranka przyszedł posterunkowy i zabrał mnie z domu. Nawet nie zobaczyłem pana Chaplaine'a. Dopiero na statku płynącym tutaj dowiedziałem się, jaki spotka mnie los.}{}{}{}{lf3 1}
+{61}{Czemu cię tu zesłali?}{}{5}{}{62}{}
+{62}{Ludzie nie lubią, gdy ich własność zadaje zbyt wiele trudnych pytań. Jako wpływowemu gnomowi łatwo mu było mnie tu zesłać. Zapewne uznano mnie za potencjalnego "agitatora robotników".}{Ludzie nie lubią, gdy ich własność zadaje zbyt wiele trudnych pytań. Jako wpływowemu gnomowi łatwo mu było mnie tu zesłać. Zapewne uznano mnie za potencjalnego "agitatora robotników".}{}{}{}{}
+{63}{Tak mi ciebie żal. Czy pozwolisz mi zobaczyć się z Thorvaldem?}{}{5}{lf1 0,gf1036 0}{66}{}
+{64}{A więc Dół to jedyny sposób zdobycia audiencji u Thorvalda?}{}{9}{lf1 1,gf1036 0}{92}{lf4 1}
+{65}{Czy mogę zadać ci inne pytanie?}{}{5}{gf1036 1}{105}{}
+{66}{Przysiągłem przestrzegać specyficznej zasady. Nikt nie wchodzi dopóki nie udowodni swojej wartości na polu walki, że tak to wyrażę.}{Przysiągłem przestrzegać specyficznej zasady. Nikt nie wchodzi dopóki nie udowodni swojej wartości na polu walki, że tak to wyrażę.}{}{}{}{}
+{67}{"Pole walki"?}{}{5}{}{68}{}
+{68}{W tym przypadku polem walki jest "Dół". Barbarzyńskie, ale efektywne w odsiewie niepożądanego elementu.}{W tym przypadku polem walki jest "Dół". Barbarzyńskie, ale efektywne w odsiewie niepożądanego elementu.}{}{}{}{gf1060 1, lf4 1}
+{69}{Dół?}{}{5}{}{70}{}
+{70}{Na wyspie nie ma zbyt wiele rozrywki, więc ludzie wymyślili sobie własną, barbarzyńską formę rozrywki, walkę w dole.}{Na wyspie nie ma zbyt wiele rozrywki, więc ludzie wymyślili sobie własną, barbarzyńską formę rozrywki, walkę w dole.}{}{}{}{lf1 1}
+{71}{Muszę udowodnić swoją wartość w Dole? Wygrać walkę?}{}{5}{}{89}{}
+{72}{Wygląda na to, że niezbyt popierasz walki w Dole. }{}{5}{}{73}{}
+{73}{Nie przeszkadzają mi, a ułatwiają mi pracę. To po prostu nie mój sposób rozrywki. Wolałbym spędzić czas nad dobrą książką.}{Nie przeszkadzają mi, a ułatwiają mi pracę. To po prostu nie mój sposób rozrywki. Wolałbym spędzić czas nad dobrą książką.}{}{}{}{}
+{74}{Z kim mam porozmawiać o walkach?}{}{5}{}{86}{}
+{75}{Nie obraź się, ale jak na ogra wydajesz się bardzo elokwentny.}{}{5}{lf3 0}{43}{}
+{76}{Doceniasz dobrą książkę, czyż nie?}{}{5}{qu1044 0}{77}{}
+{77}{Niestety tak.}{Niestety tak.}{}{}{}{}
+{78}{Czemu niestety?}{}{5}{}{79}{}
+{79}{Na tej wyspie nie ma zbyt wielu książek. Czym jest miłość do książek, jeśli nie ma się żadnej?}{Na tej wyspie nie ma zbyt wielu książek. Czym jest miłość do książek, jeśli nie ma się żadnej?}{}{}{}{qu1044 1}
+{80}{Niedawno wpadła mi w oko książka Fredericka Von Hapsgooda. Czy by cię zainteresowała?}{}{5}{gf1062 1}{83}{}
+{81}{Mam tu książkę, "Ręka". Chcesz?}{}{5}{in 5251}{113}{}
+{82}{Szkoda. Czy walka w dole jest jedynym sposobem na audiencję z Thorvaldem?}{}{5}{}{92}{}
+{83}{Ależ tak! To byłoby wspaniałe. Byłbym wdzięczny jeśli byłbyś w stanie ją dla mnie uzyskać.}{Ależ tak! To byłoby wspaniałe. Byłbym wdzięczny jeśli byłabyś w stanie ją dla mnie uzyskać.}{}{}{}{}
+{84}{To byłaby dla mnie przyjemność.}{}{5}{}{0}{qu1044 2}
+{85}{Nie mam czasu. Muszę rozmawiać z Thorvaldem.}{}{5}{}{86}{}
+{86}{Idź porozmawiać z Gorrinem, panem dołu. On zaaranżuje dla ciebie walkę, jeśli tego chcesz.}{Idź porozmawiać z Gorrinem, panem dołu. On zaaranżuje dla ciebie walkę, jeśli tego chcesz.}{}{}{}{gf1060 1, ru2024}
+{87}{Tak zrobię. Miłego dnia.}{}{5}{}{0}{}
+{88}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{}{105}{}
+{89}{Tak. Jeśli jesteś zainteresowany, to idź porozmawiać z Gorrinem, panem dołu. On zaaranżuje dla ciebie walkę, jeśli tego chcesz.}{Tak. Jeśli jesteś zainteresowana, to idź porozmawiać z Gorrinem, panem dołu. On zaaranżuje dla ciebie walkę, jeśli tego chcesz.}{}{}{}{ru2024}
+{90}{Wygranie walki w dole jest jedynym sposobem na audiencję z Thorvaldem?}{}{5}{}{92}{}
+{91}{Znajdę inny sposób. Miłego dnia.}{}{5}{}{0}{}
+{92}{Obawiam się, że tak.}{Obawiam się, że tak.}{}{}{}{}
+{93}{Jesteś wykształcony, powinieneś dostrzec, że nie należę do pospólstwa.}{}{8}{lf4 1,ps 8}{97}{lf 4 0}
+{94}{Z kim mam porozmawiać o walkach?}{}{5}{}{86}{lf 4 0}
+{95}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{lf4 0}{105}{}
+{96}{E:}{}{5}{}{0}{lf4 0}
+{97}{Tak, miło było z tobą rozmawiać. To miła odmiana.}{Tak, miło było z tobą rozmawiać. To miła odmiana.}{}{}{}{}
+{98}{Czy muszę zawracać sobie głowę tą barbarzyńską walką? To bezcelowa przemoc.}{}{5}{}{100}{}
+{99}{Dobrze. Będę walczyć. Do kogo mam się udać?}{}{5}{}{86}{}
+{100}{Wyglądasz mi na porządną osobę i nie wykrywam żadnych podstępów z twojej strony. Thorvald nie będzie ze mnie zadowolony, ale wchodź. [Wręcza ci klucz.]}{Wyglądasz mi na porządną osobę i nie wykrywam żadnych podstępów z twojej strony. Thorvald nie będzie ze mnie zadowolony, ale wchodź. [Wręcza ci klucz.]}{}{}{}{gf1036 1,gf1037 1, in -4419}
+{101}{A:}{}{5}{}{102}{}
+{102}{Cała przyjemność po mojej stronie.}{Przyjemność po mojej stronie, droga damo.}{}{}{}{}
+{103}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{}{105}{}
+{104}{E:}{}{5}{}{0}{}
+{105}{Oczywiście. Co chcesz wiedzieć?}{Oczywiście. Co chcesz wiedzieć?}{}{}{}{}
+{106}{Muszę porozmawiać z krasnoludem o imieniu Thorvald. To bardzo ważne.}{}{5}{lf1 0,gf1036 0}{40}{}
+{107}{Nie obraź się, ale jak na ogra wydajesz się bardzo elokwentny.}{}{5}{lf3 0}{43}{}
+{108}{Czy widziałeś na tej wyspie jakieś krasnoludy poza Thorvaldem?}{}{5}{lf1 1,lf2 0}{111}{}
+{109}{Do kogo muszę się udać, by załatwić walkę w dole?}{}{5}{lf1 1,gf1036 0}{86}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{Nie, nie widziałem.}{Nie, nie widziałem.}{}{}{}{}
+{112}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{}{105}{}
+{113}{Dziękuję ci bardzo...}{Dziękuję ci bardzo...}{}{}{}{re 80,qu1044 4,in 5251}
+{114}{Czy w zamian mogę prosić cię o przysługę?}{}{5}{lf1 1,gf1036 0}{116}{}
+{115}{Nie ma za co. Czy mogę zadać ci parę pytań?}{}{5}{}{105}{}
+{116}{Powiedz, o co prosisz, a spełnię twoją prośbę.}{Powiedz tylko, czego chcesz, a będzie twoje.}{}{}{}{}
+{117}{Czy pozwolisz mi zobaczyć się z Thorvaldem?}{}{5}{ps 4}{100}{}
+{118}{Czy pozwolisz mi zobaczyć się z Thorvaldem?}{}{5}{ps -4}{119}{}
+{119}{Cóż... Powinienem powiedzieć, że wszystko, poza tym.}{Wszystko, tylko nie to, powiedziałbym.}{}{}{}{}
+{120}{K:}{}{5}{}{105}{}
+{121}{Dzięki za nic. Miłego dnia.}{}{5}{}{0}{re -5}
+{122}{Co? O czym ty mówisz?}{Co? O czym ty mówisz?}{}{}{}{}
+{123}{Małe kopiące ludziki.}{}{-4}{}{124}{}
+{124}{Ach. Szukasz krasnoludów?}{Ach. Szukasz krasnoludów?}{}{}{}{}
+{125}{Tak! Tak!}{}{-4}{}{126}{}
+{126}{Jedynym krasnoludem jakiego znam, jest Thorvald, mój szef.}{Jedynym krasnoludem jakiego znam, jest Thorvald, mój szef.}{}{}{}{ru2025}
+{128}{Moja chcieć zobaczyć Thorvaldmójszef.}{}{-4}{}{129}{}
+{129}{Nie każdy może zobaczyć się z szefem. Najpierw musisz przejść test.}{Nie każdy może zobaczyć się z szefem. Najpierw musisz przejść test.}{}{}{}{}
+{130}{Testy złe.}{}{-4}{}{131}{}
+{131}{Ten może ci pasować.}{Ten może ci pasować.}{}{}{}{}
+{132}{Yyy-eee?}{}{-4}{}{133}{}
+{133}{Idź, porozmawiaj z Gorrinem przy dole, on ustawi ci walkę. Jeśli wygrasz, możesz zobaczyć się z Thorvaldem.}{Idź porozmawiać z Gorrinem przy arenie. To on załatwi ci walkę; jeśli wygrasz, będziesz mogła zobaczyć Thorvalda.}{}{}{}{gf1060 1, ru2024}
+{134}{Dobra.}{}{-4}{}{0}{}
+{135}{Thorvald JUŻ!!!}{}{-4}{}{136}{}
+{136}{Krzykiem niczego nie zdziałasz. Teraz już idź.}{Krzykiem niczego nie zdziałasz. Teraz już idź.}{}{}{}{}
+{137}{Dobra.}{}{-4}{}{0}{}
+{138}{NIE!!! NIE!!! THORVALD JUŻ!!!}{}{-4}{}{0}{co}
+{139}{Witaj, mój mało rozgarnięty przyjacielu.}{Witaj, moja mało rozgarnięta przyjaciółko.}{}{}{}{}
+{140}{Czy móc już zobaczyć Thor?}{}{-4}{gf1038 1,gf1036 0}{145}{}
+{141}{Czy móc już zobaczyć Thor?}{}{-4}{gf1059 1,gf1036 0,gf1038 1}{145}{}
+{142}{Czy móc już zobaczyć Thor?}{}{-4}{gf1038 0,gf1036 0}{147}{}
+{143}{Czy móc już zobaczyć Thor?}{}{-4}{gf1059 0,gf1036 0, gf1038 0}{147}{}
+{144}{Witaj... uch, nie... uch czekaj, naczy się pa.}{}{-4}{,gf1036 1}{0}{re -5}
+{145}{Wchodź. [Wręcza ci klucz.]}{Wchodź. [Wręcza ci klucz.]}{}{}{}{gf1036 1, in -4419}
+{146}{Dobra.}{}{-4}{}{0}{}
+{147}{Najpierw musisz wygrać walkę w dole.}{Najpierw musisz wygrać walkę w dole.}{}{}{}{}
+{148}{Dobra.}{}{-4}{}{0}{}

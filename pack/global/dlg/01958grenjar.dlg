@@ -1,0 +1,61 @@
+{1}{Przyszedł ktoś z drugiej strony!}{Przyszedł ktoś z drugiej strony!}{}{}{}{ }
+{2}{Kimże jesteś?}{}{5}{}{10}{ }
+{3}{Kto ty być?}{}{-4}{}{10}{ }
+{8}{Ja pójść.}{}{-4}{}{0}{ }
+{9}{Wrócę później.}{}{5}{}{0}{ }
+{10}{Nazywam się Grenjar Srebrny Młot. Powiedz mi, czy dotarł do ciebie Stennar?}{Nazywam się Grenjar Srebrny Młot. Powiedz mi, czy dotarł do ciebie Stennar?}{}{}{}{ }
+{11}{Tak, ale umarł, zanim zdążył mi powiedzieć, co się działo.}{}{5}{}{20}{ }
+{12}{On martwy.}{}{-4}{}{20}{ }
+{20}{Stennar... [Na chwilę zwiesza głowę.] W jaki sposób zginął?}{Stennar... [Na chwilę zwiesza głowę.] W jaki sposób zginął?}{}{}{}{ }
+{21}{Zginął w straszliwej katastrofie sterowca.}{}{5}{}{30}{ }
+{22}{Zrobić 'Uuuuuuch'. A potem przestać oddychać. }{}{-4}{}{130}{ }
+{30}{Sterowiec? Co to takiego?}{Sterowiec? Co to takiego?}{}{}{}{ }
+{31}{To statek powietrzny. Łódź, która lata, podwieszona pod wielkim balonem.}{}{5}{}{40}{ }
+{40}{Co? Nigdy nie słyszałem o czymś takim! Jak to jest możliwe?}{Co? Nigdy nie słyszałem o czymś takim! Jak to jest możliwe?}{}{}{}{ }
+{41}{Świat bardzo się zmienił, odkąd ostatnio tam byłeś.}{}{5}{}{50}{ }
+{50}{Bez wątpliwości jest to zasługa geniuszu krasnoludów i szybkiego postępu technicznego!}{Bez wątpliwości jest to zasługa geniuszu krasnoludów i szybkiego postępu technicznego!}{}{}{}{ }
+{51}{Po tym jak Bates wynalazł swój silnik, ludzie zaczęli opracowywać różne machiny.}{}{5}{}{60}{ }
+{52}{Uch... tak, masz rację.}{}{5}{}{140}{ }
+{60}{Tak więc znów prześladuje nas własna głupota. Gdybyśmy tylko wykorzystali pomysły tego chłopaka, kto wie, co by było... cóż, teraz nie ma to znaczenia. Gdybyśmy nie popełnili błędu, który mroczne elfy mogły wykorzystać, popełniłby go inny klan.}{Tak więc znów prześladuje nas własna głupota. Gdybyśmy tylko wykorzystali pomysły tego chłopaka, kto wie, co by było... cóż, teraz nie ma to znaczenia. Gdybyśmy nie popełnili błędu, który mroczne elfy mogły wykorzystać, popełniłby go inny klan.}{}{}{}{ }
+{61}{Czy możesz mi powiedzieć coś więcej o tym, co się stało?}{}{5}{}{70}{ }
+{69}{Zanim wysłucham twojej opowieści, muszę coś jeszcze zrobić...}{}{5}{}{0}{lf1 1 }
+{70}{Mroczne elfy czaiły się, szukając metody przywleczenia tu paru krasnoludów. Wiedziały, że technologia osłabi pieczęcie aż do punktu, w którym pękną. Ale one zdecydowały się jeszcze przyśpieszyć ten proces. Potrzebowały maszyny, która ponownie otworzyłaby szczelinę, zniekształcając i tak już osłabione pieczęcie. Elf nie zdołałby zbudować maszyny, choćby od tego zależało jego życie...}{Mroczne elfy czaiły się, szukając metody przywleczenia tu paru krasnoludów. Wiedziały, że technologia osłabi pieczęcie aż do punktu, w którym pękną. Ale one zdecydowały się jeszcze przyśpieszyć ten proces. Potrzebowały maszyny, która ponownie otworzyłaby szczelinę, zniekształcając i tak już osłabione pieczęcie. Elf nie zdołałby zbudować maszyny, choćby od tego zależało jego życie...}{}{}{}{ }
+{71}{I wtedy Bates wynalazł swoją maszynę parową.}{}{5}{pa-6557}{80}{ }
+{72}{He. Bates zrobić maszyna i wy być wygonić.}{}{-4}{pa-6557}{80}{ }
+{73}{I wtedy Bates wynalazł swoją maszynę parową.}{}{5}{pa6557}{170}{ }
+{74}{He. Bates zrobić maszyna i wy być wygonić.}{}{-4}{pa6557}{170}{ }
+{80}{Dokładnie. W jakiś sposób przekonały Króla Loghaire'a, aby skazał nas na banicję. Byliśmy wstrząśnięci, delikatnie mówiąc... ale nasz król wydał wyrok. Powiedziano nam, że miejsce naszego wygnania to Wyspa Rozpaczy, jednak gdzie skończyliśmy - sam widzisz. Możemy tylko przypuszczać, iż król nic nie wiedział o ich prawdziwych zamiarach.}{Dokładnie. W jakiś sposób przekonały Króla Loghaire'a, aby skazał nas na banicję. Byliśmy wstrząśnięci, delikatnie mówiąc ... ale nasz król wydał wyrok. Powiedziano nam, że miejsce naszego wygnania to Wyspa Rozpaczy, jednak gdzie skończyliśmy - sama widzisz. Możemy tylko przypuszczać, iż król nic nie wiedział o ich prawdziwych zamiarach.}{}{}{}{ }
+{82}{Nie sądzę, aby faktycznie coś podejrzewał.}{}{5}{}{90}{ }
+{89}{Yyy.}{}{-4}{}{90}{ }
+{90}{Zaraz po naszym przybyciu tutaj zostaliśmy bezlitośnie pobici i zakuci w łańcuchy. Wraz z tym, jak posuwała się nasza praca przy bramie, Stennar opracował pewien plan. Gdy tylko brama zaczęłaby działać, choćby w najmniejszym stopniu, Stennar miał przez nią przejść i spróbować ostrzec drugą stronę. Wiedzieliśmy, że jego nieobecność zostanie zauważona i spróbują go powstrzymać.}{Zaraz po naszym przybyciu tutaj zostaliśmy bezlitośnie pobici i zakuci w łańcuchy. Wraz z tym, jak posuwała się nasza praca przy bramie, Stennar opracował pewien plan. Gdy tylko brama zaczęłaby działać, choćby w najmniejszym stopniu, Stennar miał przez nią przejść i spróbować ostrzec drugą stronę. Wiedzieliśmy, że jego nieobecność zostanie zauważona i spróbują go powstrzymać.}{}{}{}{ }
+{91}{Proszę, mów dalej.}{}{5}{}{100}{ }
+{92}{[Mamrotanie.]}{}{-4}{}{100}{ }
+{100}{Stennar rozpoczął przygotowania, aby móc wyglądać jak gnom. Głodził się aż do choroby, a kiedy brama była niemal gotowa, to on... on ogolił swoją brodę. Uważał, że cała odpowiedzialność za to, co na nas spadło, spoczywała na jego barkach... Był gotów zrobić wszystko, co uważał za słuszne, aby przywrócić wszystko do normalnego porządku. Nawet to.}{Stennar rozpoczął przygotowania, aby móc wyglądać jak gnom. Głodził się aż do choroby, a kiedy brama była niemal gotowa, to on... on ogolił swoją brodę. Uważał, że cała odpowiedzialność za to, co na nas spadło, spoczywała na jego barkach... Był gotów zrobić wszystko, co uważał za słuszne, aby przywrócić wszystko do normalnego porządku. Nawet to.}{}{}{}{ }
+{101}{Co się stało po tym, jak przeszedł przez bramę?}{}{5}{}{110}{ }
+{102}{No. On zgolić brodę.}{}{-4}{}{110}{ }
+{110}{Torturowali niektórych członków klanu, by zmusić nas do wyjawienia jego planów, lecz nie złamaliśmy się. Wiedzieliśmy, że potrzebują nas do ukończenia bramy i, hi hi, od miesięcy na różne sposoby sabotowaliśmy jej działanie. Według nich mieliśmy przed sobą jeszcze miesiące pracy, choć mogliśmy ją ukończyć już wiele miesięcy wcześniej.}{Torturowali niektórych członków klanu, by zmusić nas do wyjawienia jego planów, lecz nie złamaliśmy się. Wiedzieliśmy, że potrzebują nas do ukończenia bramy i, hi hi, od miesięcy na różne sposoby sabotowaliśmy jej działanie. Według nich mieliśmy przed sobą jeszcze miesiące pracy, choć mogliśmy ją ukończyć już wiele miesięcy wcześniej.}{}{}{}{ }
+{111}{A wtedy?}{}{5}{}{120}{ }
+{112}{Hi hi. To ci zabawa.}{}{-4}{}{120}{ }
+{120}{A wtedy zabili połowę naszego klanu. To była ich ostatnia próba, aby zmusić nas do mówienia. Jednakże my byliśmy niezłomni. Teraz jesteśmy wszystkim, co zostało z naszego niegdyś świetnego klanu.}{A wtedy zabili połowę naszego klanu. To była ich ostatnia próba, aby zmusić nas do mówienia. Jednakże my byliśmy niezłomni. Teraz jesteśmy wszystkim, co zostało z naszego niegdyś świetnego klanu.}{}{}{}{lf2 1, lf1 0 }
+{121}{Wrócę was uwolnić, kiedy zabiję tych, którzy za to odpowiadają.}{}{5}{}{0}{ }
+{122}{Dobrze ci tak, arogancki krasnoludzie! Mam nadzieję, że tu zgnijesz.}{}{5}{ra-2}{0}{re-15, lf3 1 }
+{129}{Eee, ja teraz iść zabijać ludzi.}{}{-4}{}{0}{lf1 1 }
+{130}{Na bogów! Doprawdy jesteś głupcem! Jak udało ci się przeżyć?}{Na bogów! Doprawdy jesteś głupia! Jak udało ci się przeżyć?}{}{}{}{ }
+{131}{Nie wiem. A co wam się stać?}{}{-4}{}{70}{ }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Gdybyśmy tylko tam byli, aby móc to zobaczyć na własne oczy. Ale widać przeznaczenie inny nam los pisało...}{Gdybyśmy tylko tam byli, aby móc to zobaczyć na własne oczy. Ale widać przeznaczenie inny nam los pisało...}{}{}{}{ }
+{141}{Czy możesz mi powiedzieć coś więcej o tym, co się stało?}{}{5}{}{70}{ }
+{149}{Zanim wysłucham twojej opowieści, muszę coś jeszcze zrobić...}{}{5}{}{0}{lf1 1 }
+{150}{Wróciłeś.}{Wróciłaś.}{}{}{}{ }
+{151}{Tak, mogę już wysłuchać twojej historii.}{}{5}{lf1 1}{70}{ }
+{152}{Czy możesz jeszcze raz opowiedzieć mi, co się stało?}{}{5}{lf2 1}{70}{ }
+{153}{Ty mówić opowieść.}{}{-4}{lf1 1}{70}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{Zostaw nas, psie!}{Zostaw nas, suko!}{}{}{}{ }
+{170}{Dokładnie. Król Loghaire powinien być w stanie opowiedzieć ci o reszcie. [Jego głos jest przepełniony goryczą.] To jego przekonali, aby skazał nas na banicję! Byliśmy wstrząśnięci, delikatnie mówiąc... ale nasz król wydał wyrok. [Pochyla głowę.] Powiedziano nam, że miejsce naszego wygnania to Wyspa Rozpaczy, jednak gdzie skończyliśmy - sam widzisz.}{Dokładnie. Król Loghaire powinien być w stanie opowiedzieć ci o reszcie. [Jego głos jest przepełniony goryczą.] To jego przekonali, aby skazał nas na banicję! Byliśmy wstrząśnięci, delikatnie mówiąc... ale nasz król wydał wyrok. [Pochyla głowę.] Powiedziano nam, że miejsce naszego wygnania to Wyspa Rozpaczy, jednak gdzie skończyliśmy - sama widzisz.}{}{}{}{ }
+{171}{Mogę cię zapewnić, iż Król Loghaire nie miał pojęcia o ich prawdziwych zamiarach.}{}{5}{}{180}{ }
+{172}{Logher nie wiedzieć, co oni wam robić!}{}{-4}{}{180}{ }
+{180}{[Zastanawia się chwilę przed odpowiedzią.] Oczywiście, masz rację. Nasz król nigdy by nas świadomie nie zdradził. [Loghaire ponuro i bez słowa kiwa głową.]}{[Zastanawia się chwilę przed odpowiedzią.] Oczywiście, masz rację. Nasz król nigdy by nas świadomie nie zdradził. [Loghaire ponuro i bez słowa kiwa głową.]}{}{}{}{ }
+{181}{Opowiadaj dalej, proszę.}{}{5}{}{90}{ }
+{182}{Ty mówić więcej!}{}{-4}{}{90}{ }
+

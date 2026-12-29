@@ -1,0 +1,125 @@
+{1}{Proszę... pomóż mi...}{Proszę... pomóż mi...}{}{}{}{ }
+{2}{[Duch ten zdaje się cierpieć wielkie bóle.] Proszę... błagam cię... ból...}{[Duch ten zdaje się cierpieć wielkie bóle.] Proszę... błagam cię... ból...}{}{}{}{gf2642 1 }
+{3}{Co ci się stało?}{}{5}{lf1 0}{22}{lf1 1 }
+{4}{Co tobie się dziać?}{}{-4}{lf1 0}{22}{lf1 1 }
+{5}{Po rozmowie z Arbalahem już wiem... jesteś kłamcą, przyjacielu!}{}{5}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{142}{ }
+{6}{Ja, ehm, muszę porozmawiać z tym "przyjacielem", który cię zabił.}{}{5}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{190}{ }
+{7}{Zrobione. Arbalah jest martwy.}{}{5}{gf2643 1, qa1158 1, qb1158 3, lf1 1}{112}{qu1158 4 }
+{8}{Jeśli mi pomożesz, przekonam Arbalaha, aby cię uwolnił. [Kłamstwo.]}{}{5}{lf3 1, gf2647 0}{182}{ }
+{9}{Decyzja podjęta: zabiję dla ciebie Arbalaha.}{}{5}{qu1158 1, lf1 1}{0}{qu1158 2, fl 71}
+{10}{Jak mogę ci pomóc?}{}{5}{qu1158 0, lf2 1, lf1 1}{32}{ }
+{11}{Ja gadać z tym Arbolo. On mówić, że ty wredny kłamca!}{}{-4}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{142}{ }
+{12}{Ja, uch, musieć rozmawiać z tyn przyjaciel, co cię zabić!}{}{-4}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{190}{ }
+{13}{Ja zabić tego wrednego Arbola!}{}{-4}{gf2643 1, qa1158 1, qb1158 3, lf1 1}{112}{qu1158 4 }
+{14}{Ja, uch... powiedzieć Arbuloh, żeby cię wypuścić! [Kłamstwo.]}{}{-4}{lf3 1, gf2647 0}{182}{ }
+{15}{Ja zabić tego Arboloh dla ciebie!}{}{-4}{qu1158 1, lf1 1}{0}{qu1158 2, fl 71}
+{16}{Jak ja móc ci pomóc?}{}{-4}{qu1158 0, lf2 1, lf1 1}{32}{ }
+{17}{Co mi dasz, jeśli zabiję Arbalaha?}{}{5}{qu1158 1, lf1 1}{42}{ }
+{18}{Co ty mi dać, jeśli ja zabić złego klechę?}{}{-4}{qu1158 1, lf1 1}{42}{ }
+{19}{Chcę, żebyś wiedział, że święty artefakt Arbalaha wrócił dzięki mnie do właściciela.}{}{5}{qu1159 4}{200}{ }
+{20}{Ja oddać Abdaloo rzecz z powrotem!}{}{-4}{qu1159 4}{200}{ }
+{21}{E:}{}{1}{}{0}{ }
+{22}{Ja zostałem... przeklęty... przez złego... kapłana. Niegdyś... nazywałem się... Charles Brehgo... mój przyjaciel i ja... poprosiliśmy tylko... o coś do pożywienia się... jakiś posiłek... byliśmy biednymi wędrowcami... a on nas przeklął... na mojego przyjaciela... zesłał szaleństwo... takie, że on mnie zaatakował... zabił... ból... z powodu klątwy nie mogę... odejść z tego świata... jestem tutaj trzymany... proszę... potrzebuję twojej pomocy...}{Ja zostałem... przeklęty... przez złego... kapłana. Niegdyś... nazywałem się... Charles Brehgo... mój przyjaciel i ja... poprosiliśmy tylko... o coś do pożywienia się... jakiś posiłek... byliśmy biednymi wędrowcami... a on nas przeklął... na mojego przyjaciela... zesłał szaleństwo... takie, że on mnie zaatakował... zabił... ból... z powodu klątwy nie mogę... odejść z tego świata... jestem tutaj trzymany... proszę... potrzebuję twojej pomocy...}{}{}{}{ }
+{23}{Cóż takiego mam dla ciebie uczynić?}{}{5}{}{32}{ }
+{24}{Pomóc ci? Gdybyś żył, plułbyś na mnie.}{}{5}{ra7}{92}{ }
+{25}{Ludzie to barbarzyńcy. Zapewne w jakiś sposób na to zasługujesz.}{}{5}{ra3}{102}{ }
+{26}{Nie wiem... czemu mam to zrobić?}{}{5}{}{72}{ }
+{27}{Dobra. Co ja musieć zrobić?}{}{-4}{}{32}{ }
+{28}{Ja nie wiedzieć, czy ja chcieć...}{}{-4}{}{72}{ }
+{32}{Trzeba zabić kapłana... Arbalaha... mieszka tutaj [wskazuje na twoją mapę]. Tylko jego... śmierć mnie uwolni...}{Trzeba zabić kapłana... Arbalaha... mieszka tutaj [wskazuje na twoją mapę]. Tylko jego... śmierć mnie uwolni...}{}{}{}{mm67, qu1158 1 }
+{33}{Nie wiem... co mi dasz, jeśli to zrobię?}{}{5}{}{42}{ }
+{34}{Ja coś chcieć za zabicie faceta!}{}{-4}{}{42}{ }
+{35}{Oczywiście... sprawiedliwość musi zwyciężać!}{}{5}{}{0}{qu1158 2, fl 71}
+{36}{Nie ma sprawa!}{}{-4}{}{0}{qu1158 2, fl 71}
+{40}{Ja iść. Ty być straszny.}{}{-4}{}{0}{ }
+{41}{Nie sądzę. Żegnaj.}{}{5}{}{0}{ }
+{42}{Wiem... wiem o skarbie... przed laty zakopanym...}{Wiem... wiem o skarbie... przed laty zakopanym...}{}{}{}{lf2 1 }
+{43}{Skoro wiesz o tym skarbie, dlaczego byłeś biedny?}{}{7}{}{62}{ }
+{44}{Dobra! Gdzie on być?}{}{-4}{}{52}{ }
+{45}{Stoi. Wrócę, kiedy zakończę to zadanie.}{}{5}{}{0}{qu1158 2, fl 71}
+{51}{Ja to musieć obmyśleć zanim ja powiedzieć tak lub nie.}{}{-4}{}{0}{ }
+{52}{Ukończ... zadanie... a wtedy ci powiem...}{Ukończ... zadanie... a wtedy ci powiem...}{}{}{}{ }
+{53}{Dobra!}{}{-4}{}{0}{qu1158 2, fl 71}
+{62}{Złożyliśmy przysięgę... ubóstwa... byliśmy... zakonnikami...}{Złożyliśmy przysięgę... ubóstwa... byliśmy... zakonnikami...}{}{}{}{ }
+{63}{Rozumiem... w takim razie pomszczę twoją śmierć!}{}{5}{}{0}{qu1158 2, fl 71}
+{64}{Nie do końca mnie przekonałeś, nie wiem czy mogę ci wierzyć. Tym niemniej zrobię to dla ciebie.}{}{5}{}{0}{qu1158 2, fl 71}
+{65}{Nie wierzę ci i nie obchodzi mnie ta bezsensowna wyprawa.}{}{5}{}{0}{lf2 1 }
+{71}{Proszę, pośpiesz się... uwolnij mnie od tego... bólu...}{Proszę, pośpiesz się... uwolnij mnie od tego... bólu...}{}{}{}{ }
+{72}{Mogę ci powiedzieć... coś o wielkiej... wartości...}{Mogę ci powiedzieć... coś o wielkiej... wartości...}{}{}{}{ }
+{73}{Słucham.}{}{5}{}{82}{ }
+{74}{Ty mówić! Ty mówić!}{}{-4}{}{82}{ }
+{82}{Najpierw... trzeba zabić kapłana... Arbalaha... mieszka tutaj [wskazuje na twoją mapę]. Tylko jego... śmierć mnie uwolni...}{Najpierw... trzeba zabić kapłana... Arbalaha... mieszka tutaj [wskazuje na twoją mapę]. Tylko jego... śmierć mnie uwolni...}{}{}{}{mm67, qu1158 1 }
+{83}{Jakież to wartościowe informacje przekażesz mi jako zapłatę?}{}{5}{}{42}{ }
+{84}{Ty co mi wtedy dać?}{}{-4}{}{42}{ }
+{90}{Nie jestem mordercą. Żegnaj.}{}{5}{}{0}{ }
+{91}{Ja nie chcieć zabijać człowieki! Ja pójść.}{}{-4}{}{0}{ }
+{92}{Nigdy... Ja... zawsze sprzeciwiałem się... takiemu traktowaniu... orków i półorków... jak jeszcze żyłem... byłem człowiekiem... pokoju... i pełnym szacunku... wobec innych...}{Nigdy... Ja... zawsze sprzeciwiałem się... takiemu traktowaniu... orków i półorków... jak jeszcze żyłem... byłem człowiekiem... pokoju... i pełnym szacunku... wobec innych...}{}{}{}{ }
+{93}{Ciągle nie mam pewności, dlaczego mam ci pomóc.}{}{5}{}{72}{ }
+{94}{Dobra, co w takim razie mogę dla ciebie zrobić?}{}{5}{}{32}{ }
+{101}{Nie wierzę ci i nie obchodzi mnie ta bezsensowna wyprawa.}{}{5}{}{0}{ }
+{102}{Przyznałbym ci rację, mądry elfie... moja rasa jest gorsza... dlatego wybrałem życie w czci dla bogów... w duchowości...}{Przyznałbym ci rację, mądra elfko... moja rasa jest gorsza... dlatego wybrałem życie w czci dla bogów... w duchowości...}{}{}{}{ }
+{103}{Ciągle nie mam pewności, dlaczego mam ci pomóc.}{}{5}{}{72}{ }
+{104}{Dobra, co w takim razie mogę dla ciebie zrobić?}{}{5}{}{32}{ }
+{111}{Nie wierzę ci i nie obchodzi mnie ta bezsensowna wyprawa.}{}{5}{}{0}{lf2 1 }
+{112}{[Zaczyna się szaleńczo śmiać.] Hi, hihi, chachachacha...}{[Zaczyna się szaleńczo śmiać.] Hi, hihi, chachachacha...}{}{}{}{ }
+{113}{Co takiego? Co cię tak rozbawiło?}{}{5}{}{122}{ }
+{114}{Co cię tak rozbawiło? Powiedz mi, gdzie znajduje się skarb!}{}{5}{lf2 1}{132}{ }
+{115}{Co być śmieszne?}{}{-4}{}{122}{ }
+{116}{Co śmieszne? Gdzie mój skarb?}{}{-4}{lf2 1}{132}{ }
+{122}{Głupcze... uwolniłeś mnie... i dopełniłeś mojej zemsty zza grobu... chcę... żebyś wiedział... śmiałem się, patrosząc rodzinę Arbalaha... błagali o litość... teraz jesteś współwinny... rzezi niewinnych... żegnaj, nieświadomy psie...}{Głupia... uwolniłaś mnie... i dopełniłaś mojej zemsty zza grobu... chcę... żebyś wiedziała... śmiałem się, patrosząc rodzinę Arbalaha... błagali o litość... teraz jesteś współwinna... rzezi niewinnych... żegnaj, nieświadoma ladacznico...}{}{}{}{gf2645 1 }
+{123}{Bękarcie! Znajdę sposób, żeby cię dręczyć, psie!}{}{5}{}{-11}{ }
+{124}{Ty być wredny głupi facet. Ja cię nie lubić.}{}{-4}{}{-11}{ }
+{125}{Wręcz przeciwnie, zabijanie niewinnych to dla mnie przyjemność.}{}{5}{}{-11}{al-100 }
+{126}{Co ty mówić? Zabijanie fajne! Ja nie dbać, kogo!}{}{-4}{}{-11}{al-100 }
+{132}{Nie ma skarbu, głupcze... uwolniłeś mnie... i dopełniłeś mojej zemsty zza grobu... chcę... żebyś wiedział... śmiałem się, patrosząc rodzinę Arbalaha... błagali o litość... teraz jesteś współwinny... rzezi niewinnych... żegnaj, nieświadomy psie...}{Nie ma skarbu, głupia... uwolniłaś mnie... i dopełniłaś mojej zemsty zza grobu... chcę... żebyś wiedziała... śmiałem się, patrosząc rodzinę Arbalaha... błagali o litość... teraz jesteś współwinna... rzezi niewinnych... żegnaj, nieświadomy psie...}{}{}{}{gf2645 1 }
+{133}{Bękarcie! Znajdę sposób, żeby cię dręczyć, psie!}{}{5}{}{-11}{ }
+{134}{Ty być wredny głupi facet. Ja cię nie lubić.}{}{-4}{}{-11}{ }
+{135}{Wręcz przeciwnie, zabijanie niewinnych to dla mnie przyjemność.}{}{5}{}{-11}{al-100 }
+{136}{Co ty mówić? Zabijanie fajne! Ja nie dbać, kogo!}{}{-4}{}{-11}{al-100 }
+{142}{Hahaha!... Ale... omal nie udało mi się skłonić cię do zabicia go za mnie... hahahaaaach... ból...}{Hahaha!... Ale... omal nie udało mi się skłonić cię do zabicia go za mnie... hahahaaaach... ból...}{}{}{}{ }
+{143}{Powiedz mi, gdzie jest Fahrkus!}{}{5}{}{152}{ }
+{144}{Ja chcieć wiedzieć, gdzie Farkhimus być!}{}{-4}{}{152}{ }
+{152}{Dlaczego... powinienem... ci o tym mówić?... I tak zostanę tu... na zawsze...}{Dlaczego... powinienem... ci o tym mówić?... I tak zostanę tu... na zawsze...}{}{}{}{ }
+{162}{Nie chcesz zemsty na swoim mordercy?}{}{5}{}{172}{ }
+{163}{Ja go dla ciebie zabić! Ja się zemścić!}{}{-4}{}{172}{ }
+{164}{Arbalah już się zgodził cię uwolnić, jeśli mi pomożesz. [Kłamstwo.]}{}{5}{}{182}{ }
+{166}{Ja, uch... powiedzieć Arbuloh, żeby cię wypuścić! [Kłamstwo.]}{}{-4}{}{182}{ }
+{172}{Czemu... miałoby mnie to obchodzić... zrobiłbym mu... to samo... gdyby nie był szybszy... tak czy inaczej... wciąż tu pozostanę...}{Czemu... miałoby mnie to obchodzić... zrobiłbym mu... to samo... gdyby nie był szybszy... tak czy inaczej... wciąż tu pozostanę...}{}{}{}{ }
+{173}{Jeśli mi pomożesz, przekonam Arbalaha, aby cię uwolnił. [Kłamstwo.]}{}{5}{}{182}{ }
+{174}{Ja, uch... powiedzieć Arbuloh, żeby cię wypuścić! [Kłamstwo.]}{}{-4}{}{182}{ }
+{180}{E:}{}{-4}{}{0}{lf3 1 }
+{181}{Więc możesz tu gnić na wieki.}{}{5}{}{0}{lf3 1 }
+{182}{Zrobiłbyś to, prawda?... Jeśli coś cechuje... takich szlachetnych... typów jak ty... to to, że czynią, co należy... nawet... jeśli kosztuje ich to życie... dobrze więc... wszystko, by uwolnić się od tego... bólu... [wskazuje miejsce na twojej mapie]... Fahrkus jest... tutaj...}{Zrobiłabyś to, prawda?... Jeśli coś cechuje... takich szlachetnych... typów jak ty... to to, że czynią, co należy... nawet... jeśli kosztuje ich to życie... dobrze więc... wszystko, by uwolnić się od tego... bólu... [wskazuje miejsce na twojej mapie]... Fahrkus jest... tutaj...}{}{}{}{mm66, gf2647 1 }
+{183}{Dziękuję ci za informacje.}{}{5}{}{0}{fl 71}
+{184}{Dzięki!}{}{-4}{}{0}{fl 71}
+{185}{Dziękuję. A tak przy okazji, to było kłamstwo... i tak będziesz tu gnić na wieki!}{}{5}{}{0}{qu1158 6, lf5 1, fl 189}
+{186}{Aha! Ty guuupi! Ja kłamać! Ty być tu na zawsze!}{}{-4}{}{0}{qu1158 6, lf5 1, fl 189}
+{189}{Aaaaaach! Nie... to niemożliwe! ...Ból! ...Proszę... będę cię nawiedzał... przeklnę... twoich bliskich... proszę... uwolnij mnie...}{Aaaaaach! Nie... to niemożliwe! ...Ból! ...Proszę... będę cię nawiedzał... przeklnę... twoich bliskich... proszę... uwolnij mnie...}{}{}{}{ }
+{190}{Hahahaaaach... ból... [Opanowuje się.] Więc rozmawiałeś z Arbalahem... zamiast... go zabić... brawo... przyjacielu. Biję ci brawo...}{Hahahaaaach... ból... [Opanowuje się.] Więc rozmawiałaś z Arbalahem... zamiast... go zabić... brawo... przyjaciółko. Biję ci brawo...}{}{}{}{ }
+{191}{Powiedz mi, gdzie jest Fahrkus!}{}{5}{}{152}{ }
+{192}{Ja chcieć wiedzieć, gdzie Farkhimus być!}{}{-4}{}{152}{ }
+{200}{A więc... będę jednak uwolniony...?}{A więc... będę jednak uwolniony...?}{}{}{}{ }
+{201}{Nie, tak w zasadzie, to było kłamstwo. Będziesz tu gnić już zawsze!}{}{5}{}{0}{qu1158 6, lf5 1, fl 189}
+{202}{Cha, cha, cha! Ty guuupi! Ja kłamać! Ty być tu na zawsze!}{}{-4}{}{0}{qu1158 6, lf5 1, fl 189}
+{210}{Och nie... ból... wróciłem... Kto mnie tu sprowadził, bym znów odczuwał ten straszny ból...}{Och nie... ból... wróciłem... Kto mnie tu sprowadził, bym znów odczuwał ten straszny ból...}{}{}{}{ }
+{211}{To ja, ty psie!}{}{5}{}{220}{ }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Czego... cz... czego chcesz... proszę... ból... proszę...}{Czego... cz... czego chcesz... proszę... ból... proszę...}{}{}{}{ }
+{221}{Widzę, że teraz się nie śmiejesz, głupcze!}{}{5}{}{230}{ }
+{229}{Rozumiem. Uwalniam cię.}{}{5}{}{0}{ }
+{230}{Proszę... czego chcesz?}{Proszę... czego chcesz?}{}{}{}{ }
+{231}{Po prostu chcę popatrzeć, jak cierpisz.}{}{5}{}{0}{fl 240}
+{232}{Chcę tylko, abyś wiedział, iż mogę cię w każdej chwili przywrócić...}{}{5}{}{0}{fl 240}
+{239}{Nic. Uwalniam cię.}{}{5}{}{0}{ }
+{240}{Nieeeeeeee! Proszę... ten ból... ból...}{Nieeeeeeee! Proszę... ten ból... ból...}{}{}{}{ }
+{245}{Jesteś głupcem, że przywróciłeś mnie do tego życia! Okażę ci moje podziękowania, zabijając cię tak, abyś cierpiał jak najdłużej!}{Doprawdy głupia jesteś, że przywróciłaś mnie do tego życia! Okażę ci moje podziękowania, zabijając cię tak, abyś cierpiała jak najdłużej!}{}{}{}{ }
+{250}{Czy wróciłeś... żeby dalej... ze mnie szydzić...?}{Czy wróciłaś... żeby dalej... ze mnie szydzić...?}{}{}{}{ }
+{251}{Tak, sprawia mi przyjemność wiedza, że ciągle tu jesteś i zwijasz się z bólu.}{}{5}{}{0}{fl 240}
+{252}{Tak! Ty śmieszny!}{}{-4}{}{0}{fl 240}
+{253}{W zasadzie przychodzę tu, aby cię uwolnić. Arbalah jest martwy.}{}{5}{gf2643 1}{260}{qu1158 4, al-50 }
+{254}{Nie! Ty być wolny! Aboolah nie żyć!}{}{-4}{gf2643 1}{260}{qu1158 4, al-50 }
+{255}{Chcę się upewnić, iż ciągle tu jesteś i spłacasz dług za swoje zbrodnie...}{}{5}{}{0}{fl 240}
+{260}{Taaaaaaaaak! Jestem wolny! Wolny od tego bólu!!! Haaaa! Tak więc, oczekujesz podziękowań, głupcze?! Ode mnie ich nie uzyskasz! Ha-haaa!}{Taaaaaaaaak! Jestem wolny! Wolny od tego bólu!!! Haaaa! Tak więc, oczekujesz podziękowań, głupia?! Ode mnie ich nie uzyskasz! Ha-haaa!}{}{}{}{gf2645 1 }
+{261}{Nudzisz mnie. Idę sobie.}{}{5}{}{-11}{ }
+{262}{Ty być bardzo głupi. Ja pójść.}{}{-4}{}{-11}{ }
+

@@ -1,0 +1,139 @@
+{1}{G:}{}{}{}{}{}
+{2}{Dzień dobry, proszę pana. Jak się pan nazywa?}{}{5}{lf1 0, re 41}{26}{}
+{3}{Hmm... Czy mogę spytać o pańskie imię?}{}{5}{lf1 0, re-40}{26}{}
+{10}{Witaj, Trevorze.}{}{5}{lf1 1, re 41}{32}{}
+{11}{Eee... Witaj, Trevorze.}{}{5}{lf1 1, re-40}{32}{}
+{12}{Zrobię to zdjęcie, jeśli nadal sobie tego życzysz. Proszę tylko o instrukcje, co mam robić.}{}{5}{qu1135 1}{115}{}
+{13}{Ciągle próbuję zrobić to zdjęcie.}{}{5}{qu1135 2}{119}{}
+{14}{Mam je! Mam je!}{}{5}{qu1135 3, in5669}{123}{}
+{15}{Aparat... popsuł się.}{}{5}{qu1135 6}{134}{}
+{16}{Eee... Cześć. Jak się nazywać?}{}{-4}{lf1 0, re 41}{26}{}
+{17}{Eee... To niemiło. Jak się nazywać?}{}{-4}{lf1 0, re-40}{26}{}
+{18}{Eee... Cześć, Trevor.}{}{-4}{lf1 1, re 41}{32}{}
+{19}{Eee... Hmm... Cześć, Trevor.}{}{-4}{lf1 1, re-40}{32}{}
+{20}{Ja zrobić fotka, jak ty chcieć. Mówić mi co robić.}{}{-4}{qu1135 1}{115}{}
+{21}{Ja jeszcze nie zrobić fotka.}{}{-4}{qu1135 2}{119}{}
+{22}{Ja zrobić fotka!}{}{-4}{qu1135 3, in5669}{123}{}
+{23}{Ee... to od fotek... to popsute.}{}{-4}{qu1135 6}{134}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{}{}{}{}{}{}
+{26}{Nazywam się Trevor. Trevor Lynwood. Pracuję jako dziennikarz w redakcji "Kuriera Taranckiego".}{Nazywam się Trevor. Trevor Lynwood. Pracuję jako dziennikarz w redakcji "Kuriera Taranckiego".}{}{}{}{lf1 1}
+{27}{Dość daleko od domu, prawda?}{}{5}{}{42}{}
+{28}{"Kurier Tarancki"! Co tutaj robisz?}{}{5}{}{42}{}
+{29}{Czemu pan tu?}{}{-4}{}{42}{}
+{30}{Ta gazeta? Czemu pan gazeciarz tu?}{}{-4}{}{42}{}
+{31}{E:}{}{1}{}{0}{}
+{32}{O! Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{O! Witaj ponownie, @pcname@. Co mogę dla ciebie zrobić?}{}{}{}{}
+{33}{C:}{}{1}{}{37}{}
+{34}{Co ty tutaj robisz? To kawał drogi z Tarantu...}{}{5}{qu1135 0}{42}{}
+{35}{T:4, 6, 1, 0}{}{1}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{}
+{38}{C:}{}{1}{}{37}{}
+{39}{Co ty tutaj robisz? To kawał drogi z Tarantu...}{}{5}{qu1135 0}{42}{}
+{40}{T:4, 6, 1, 0}{}{1}{}{37}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{Tak... Jestem tutaj służbowo. Aczkolwiek nie idzie mi zbyt dobrze...}{Tak... Jestem tutaj służbowo. Aczkolwiek nie idzie mi zbyt dobrze...}{}{}{}{}
+{43}{O co chodzi?}{}{5}{}{47}{}
+{44}{Służbowo? Czemu nie idzie dobrze?}{}{5}{}{47}{}
+{45}{Czemu niedobre?}{}{-4}{}{47}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Cóż... Miało pójść gładko. Zrobić zdjęcie i wrócić do Tarantu najszybciej, jak tylko możliwe. [Sarkastycznie] Bułka z masłem, nie? }{Cóż... Miało pójść gładko. Zrobić zdjęcie i wrócić do Tarantu najszybciej, jak tylko możliwe. [Sarkastycznie] Bułka z masłem, nie? }{}{}{}{}
+{48}{Zdjęcie? Co miałeś sfotografować?}{}{5}{}{53}{}
+{49}{Brzmi łatwo... Zdjęcie czego?}{}{5}{}{53}{}
+{50}{Zdjęcie? Co ty chcieć zdjąć?}{}{-4}{}{53}{}
+{51}{Czego robić fotkę?}{}{-4}{}{53}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Nieuchwytnej letawiwerny... Słyszałeś kiedyś o niej?}{Nieuchwytnej letawiwerny... Słyszałaś kiedyś o niej?}{}{}{}{}
+{54}{Nie... Co to jest?}{}{5}{}{57}{}
+{55}{Eee... nie.}{}{-4}{}{57}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Cóż, legenda opisuje ją jako olbrzymiego dwunożnego smoka... Skrzydła, szpony i te sprawy. Letawiwernę, z tego, co czytałem, wyróżnia jej atak.}{Cóż, legenda opisuje ją jako olbrzymiego smoka... Skrzydła, szpony i te sprawy. Letawiwernę, z tego, co czytałem, wyróżnia jej atak.}{}{}{}{}
+{58}{To znaczy? Co ona robi?}{}{5}{}{63}{}
+{59}{Smok? Tutaj? Co jest takiego specjalnego w jej ataku?}{}{5}{}{63}{}
+{60}{Co to robić?}{}{-4}{}{63}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{}{}{}{}{}{}
+{63}{Najwyraźniej po każdym ataku niszczy część pamięci ofiary... Jakiś jad czy coś. Po dostatecznie wielu atakach ofiara nie pamięta nawet, jak uciekać, stając się dla letawiwerny łatwym kąskiem.}{Najwyraźniej po każdym ataku niszczy część pamięci ofiary... Jakiś jad czy coś. Po dostatecznie wielu atakach ofiara nie pamięta nawet, jak uciekać, stając się dla letawiwerny łatwym kąskiem.}{}{}{}{}
+{64}{Ta kreatura wydaje się całkiem groźna.}{}{5}{}{67}{}
+{65}{To brzmieć źleee...}{}{-4}{}{67}{}
+{66}{}{}{}{}{}{}
+{67}{Taaak. Z moich badań wynika, że tylko nielicznym stworzeniom udaje się przeżyć spotkanie z letawiwerną. A te nieliczne, którym się uda, zwykle nie pamiętają dokładnie, przed kim lub przed czym uciekały.}{Taaak. Z moich badań wynika, że tylko nielicznym stworzeniom udaje się przeżyć spotkanie z letawiwerną. A te nieliczne, którym się uda, zwykle nie pamiętają dokładnie, przed kim lub przed czym uciekały.}{}{}{}{}
+{68}{Nie widzę niczego "prostego" w tym zleceniu.}{}{5}{}{72}{}
+{69}{Wierzysz w istnienie tego czegoś?}{}{5}{}{72}{}
+{70}{To brzmieć jak ciężka robota...}{}{-4}{}{72}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Cóż... Właściwie w to nie wierzyłem. Myślałem, że to mistyfikacja. Przyjechałem tu dlatego, że mój redaktor, pan Wright, chciał mieć "gorący" materiał. Pomyślał, że gdybyśmy zdobyli zdjęcie letawiwerny, to sprzedaż gwałtownie by wzrosła.}{Cóż... Właściwie w to nie wierzyłem. Myślałem, że to mistyfikacja. Przyjechałem tu dlatego, że mój redaktor, pan Wright, chciał mieć "gorący" materiał. Pomyślał, że gdybyśmy zdobyli zdjęcie letawiwerny, to sprzedaż gwałtownie by wzrosła.}{}{}{}{}
+{73}{Widzę, czemu cię tu posłał. Nie znalazłeś jeszcze wiwerny, co?}{}{5}{}{78}{}
+{74}{Okazało się, że to przekręt, co?}{}{5}{}{78}{}
+{75}{Ona nie tu?}{}{-4}{}{78}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{}{}{}{}{}{}
+{78}{[Jest wyraźnie blady.] Nie... właśnie o to chodzi. Ja ją widziałem! Prawdziwie przerażająca bestia! Widziałem ją tylko przez moment, ale zupełnie mi to wystarczyło! Była olbrzymia! Stanęło mi serce... przeszły mnie ciarki... Przysiągłbym, że nawet zapomniałem, którędy uciekać...}{[Jest wyraźnie blady.] Nie... właśnie o to chodzi. Ja ją widziałem! Prawdziwie przerażająca bestia! Widziałem ją tylko przez moment, ale zupełnie mi to wystarczyło! Była olbrzymia! Stanęło mi serce... przeszły mnie ciarki... Przysiągłbym, że nawet zapomniałem, którędy uciekać...}{}{}{}{}
+{79}{Brzmi strasznie... Nie udało ci się zrobić zdjęcia?}{}{5}{}{83}{}
+{80}{Musiałeś być przerażony...}{}{5}{}{83}{}
+{81}{Uuu! Straszne...}{}{-4}{}{83}{}
+{82}{Ty zrobić fotka?}{}{-4}{}{83}{}
+{83}{Nie mogłem pstryknąć nawet jednego zdjęcia! Byłem taki przerażony! I już tam nie wracam... Za żadne skarby tam nie wrócę! Co ja teraz zrobię? Pan Wright na pewno mnie zwolni!}{Nie mogłem pstryknąć nawet jednego zdjęcia! Byłem taki przerażony! I już tam nie wracam... Za żadne skarby tam nie wrócę! Co ja teraz zrobię? Pan Wright na pewno mnie zwolni!}{}{}{}{QU1135 1}
+{84}{Potrzebne ci tylko zdjęcie? Nie trzeba stawać z nią oko w oko?}{}{5}{}{88}{}
+{85}{Bardzo mi przykro. Życzę ci szczęścia w nowym zawodzie. Do widzenia.}{}{5}{}{0}{}
+{86}{Nie bić? Tylko pstryknąć?}{}{-4}{}{88}{}
+{87}{Przykro, że ty być bez pracy. Ja iść. Papa.}{}{-4}{}{0}{}
+{88}{Tak. Zgadza się. Potrzebne mi tylko jedno zdjęcie. [Wyraźnie przerażony] Ale nie dam rady. Mówię ci, nie dam rady!}{Tak. Zgadza się. Potrzebne mi tylko jedno zdjęcie. [Wyraźnie przerażony] Ale nie dam rady. Mówię ci, nie dam rady!}{}{}{}{}
+{89}{Nie, nie ty. Ja. Co, jeśli zrobię za ciebie to zdjęcie? }{}{5}{}{94}{}
+{90}{A co, jeśli to ja zrobię zdjęcie?}{}{5}{}{94}{}
+{91}{Nie... nie ty. Ja.}{}{-4}{}{94}{}
+{92}{Ja pstryknąć fotka?}{}{-4}{}{94}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{Ty? Czemu chciałbyś narażać się na niebezpieczeństwo, by sfotografować tę bestię? Czemu miałbyś to robić?}{Ty? Czemu chciałabyś narażać się na niebezpieczeństwo, by sfotografować tę bestię? Czemu miałabyś to robić?}{}{}{}{}
+{95}{Cóż... Po pierwsze - dla przygody. Po drugie - dostanę wynagrodzenie, prawda?}{}{5}{}{100}{}
+{96}{Dostanę zapłatę, prawda?}{}{5}{}{100}{}
+{97}{Ja chcieć to zobaczyć! Może nawet dostać piniondz?}{}{-4}{}{100}{}
+{98}{Ja zrobić, dostać piniondz?}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Eee... ależ oczywiście. Dostanę za to zdjęcie 500 monet. Jednakże wydałem część tych pieniędzy na zaopatrzenie. Mógłbym ci zapłacić najwyżej 300...}{Eee... ależ oczywiście. Dostanę za to zdjęcie 500 monet. Jednakże wydałem część tych pieniędzy na zaopatrzenie. Mógłbym ci zapłacić najwyżej 300...}{}{}{}{}
+{101}{300 monet? Za narażenie mojego umysłu? Myślę, że to warte więcej.}{}{5}{ps-11}{105}{}
+{102}{300 monet? Za narażenie mojego umysłu? Myślę, że to warte więcej.}{}{5}{ps12}{110}{}
+{103}{Eee... 300? Za to? Nie... chcieć więcej monet.}{}{-4}{ps-11}{105}{}
+{104}{Eee... 300? Za to? Nie... chcieć więcej monet.}{}{-4}{ps12}{110}{}
+{105}{Bardzo mi przykro. Tylko tyle mi zostało. I tak zadanie było zbyt niebezpieczne. Myślę, że lepiej będzie poszukać innego zajęcia...}{Bardzo mi przykro. Tylko tyle mi zostało. I tak zadanie było zbyt niebezpieczne. Myślę, że lepiej będzie poszukać innego zajęcia...}{}{}{}{lf2 1}
+{106}{Bardzo mi przykro. Życzę ci szczęścia w nowej pracy. Do widzenia.}{}{5}{}{0}{}
+{107}{Cóż... Myślę, że mogę to zrobić za 300... Bardzo pragnę zobaczyć tę bestię...}{}{5}{}{115}{}
+{108}{Eee... Nie, dzięki. Ja nie chcieć robić. Pa-pa.}{}{-4}{}{0}{}
+{109}{Eee... Dobra. Ja zrobić. 300 monet.}{}{-4}{}{115}{}
+{110}{Tak. Stanowczo się zgadzam, że to warte znacznie więcej. Hmm... Wiesz, mógłbyś tym uratować moją karierę. Mógłbym z tego powodu dorzucić trochę własnych monet. Jeśli się zgodzisz... Zapłacę ci całe 500. Co o tym myślisz?}{Tak. Stanowczo się zgadzam, że to warte znacznie więcej. Hmm... Wiesz, mogłabyś tym uratować moją karierę. Mógłbym z tego powodu dorzucić trochę własnych monet. Jeśli się zgodzisz... Zapłacę ci całe 500. Co o tym myślisz?}{}{}{}{lf3 1}
+{111}{Umowa stoi. Co dokładnie mam zrobić?}{}{5}{}{115}{}
+{112}{Po namyśle... to chyba zbyt niebezpieczne. Życzę ci szczęścia!}{}{5}{}{0}{}
+{113}{Dobra! Ja to zrobić! Co ja robić, żeby fotka?}{}{-4}{}{115}{}
+{114}{Eee... Nie, dzięki. Ja nie chcieć robić. Pa-pa.}{}{-4}{}{0}{}
+{115}{Proszę. Weź mój aparat. Wystarczy, że letawiwerna będzie w zasięgu twojego wzroku, wtedy użyj na niej aparatu. Potem uciekaj co sił w nogach! Proszę, zaznaczę miejsce na twojej mapie. Jeszcze jedno... Słyszałem pogłoski o starym moście w pobliżu tego miejsca. Nie miałem okazji go poszukać, ale może cię to zainteresować, skoro tak jak ja szukasz przygód.}{Proszę. Weź mój aparat. Wystarczy, że letawiwerna będzie w zasięgu twojego wzroku, wtedy użyj na niej aparatu. Potem uciekaj co sił w nogach! Proszę, zaznaczę miejsce na twojej mapie. Jeszcze jedno... Słyszałem pogłoski o starym moście w pobliżu tego miejsca. Nie miałem okazji go poszukać, ale może cię to zainteresować, skoro tak jak ja szukasz przygód.}{}{}{}{qu1135 2, MM 49, IN-5669}
+{116}{Dzięki, Trevorze. Przyniosę ci to zdjęcie w mgnieniu oka!}{}{5}{}{0}{}
+{117}{Dzięki, Trevor. Ja pstryknąć fotkę. Wrócić szybko!}{}{-4}{}{0}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{Ech... Pan Wright wkrótce straci do mnie cierpliwość. To zajmuje za dużo czasu... Może lepiej odpuścić sobie tę sprawę...}{Ech... Pan Wright wkrótce straci do mnie cierpliwość. To zajmuje za dużo czasu... Może lepiej odpuścić sobie tę sprawę...}{}{}{}{}
+{120}{Nie, nie... Daj mi jeszcze kilka dni... Zrobię to zdjęcie.}{}{5}{}{0}{}
+{121}{Nie. Ja zrobić. Tylko poczekać.}{}{-4}{}{0}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Zrobiłeś je! Ojej! Jestem taki podekscytowany! Twoja pomoc była bezcenna! Proszę... pokaż mi aparat. [Bierze go od ciebie.] Pan Wright będzie pod wrażeniem!}{Zrobiłaś je! Ojej! Jestem taki podekscytowany! Twoja pomoc była bezcenna! Proszę... pokaż mi aparat. [Bierze go od ciebie.] Pan Wright będzie pod wrażeniem!}{}{}{}{in5669, qu1135 4}
+{124}{Miło było pomóc. Teraz, co do mojej zapłaty...}{}{5}{lf2 1}{128}{}
+{125}{Miło było pomóc. Teraz, co do mojej zapłaty...}{}{5}{lf3 1}{131}{}
+{126}{Dobrze, że ty zadowolniony. Teraz dostać moneta?}{}{-4}{lf2 1}{128}{}
+{127}{Dobrze, że ty zadowolniony. Teraz dostać moneta?}{}{-4}{lf3 1}{131}{}
+{128}{Ach tak. Proszę... 300 monet, zgodnie z umową. Dziękuję, @pcname@. Nie wyobrażasz sobie mojego szczęścia! Do zobaczenia.}{Ach tak. Proszę... 300 monet, zgodnie z umową. Dziękuję, @pcname@. Nie wyobrażasz sobie mojego szczęścia! Do zobaczenia.}{}{}{}{$$300}
+{129}{Dziękuję, Trevorze.}{}{5}{}{138}{}
+{130}{Dzięki...}{}{-4}{}{138}{}
+{131}{Ach tak. Proszę... 500 monet, zgodnie z umową. Dziękuję, @pcname@. Nie wyobrażasz sobie mojego szczęścia! Do zobaczenia.}{Ach tak. Proszę... 500 monet, zgodnie z umową. Dziękuję, @pcname@. Nie wyobrażasz sobie mojego szczęścia! Do zobaczenia.}{}{}{}{$$500}
+{132}{Dziękuję, Trevorze.}{}{5}{}{138}{}
+{133}{Dzięki...}{}{-4}{}{138}{}
+{134}{O nie! To był mój jedyny aparat! [Wzdycha głośno.] Wiem, że próbowałeś mi pomóc. Dziękuję za samą próbę. Nadszedł czas na powrót do Tarantu. Do widzenia, @pcname@.}{O nie! To był mój jedyny aparat! [Wzdycha głośno.] Wiem, że próbowałaś mi pomóc. Dziękuję za samą próbę. Nadszedł czas na powrót do Tarantu. Do widzenia, @pcname@.}{}{}{}{}
+{135}{Do widzenia, Trevorze.}{}{5}{}{0}{}
+{136}{Pa-pa.}{}{-4}{}{0}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{A co z mostem? Widziałeś jakieś jego ślady?}{A co z mostem? Widziałaś jakieś jego ślady?}{}{}{}{}
+{139}{Nie. Trzeba było uciekać stamtąd najszybciej, jak to możliwe.}{}{5}{}{}{fl 143}
+{140}{Owszem. Dziękuję. Na pewno zaoszczędził mi sporo czasu.}{}{5}{}{}{fl 144}
+{141}{Ee... Nie. Ja odejść najszybciej, jak umieć.}{}{-4}{}{}{fl 143}
+{142}{Ee... no. Tam most! Jest dobry! Ja teraz iść szybko!}{}{-4}{}{}{fl 144}
+{143}{W pełni rozumiem. Cóż, lepiej zaniosę to do Tarantu. Dziękuję ponownie, @pcname@. Do zobaczenia.}{W pełni rozumiem. Cóż, lepiej zaniosę to do Tarantu. Dziękuję ponownie, @pcname@. Do zobaczenia.}{}{}{}{}
+{144}{To świetna nowina! Jestem pewien, że od lat zapomniano o istnieniu tego mostu! Na pewno przyśpieszy podróż. Cóż, lepiej zabiorę aparat z powrotem do Tarantu. Dziękuję ponownie, @pcname@. Do zobaczenia.}{To świetna nowina! Jestem pewien, że od lat zapomniano o istnieniu tego mostu! Na pewno przyśpieszy podróż. Cóż, lepiej zabiorę aparat z powrotem do Tarantu. Dziękuję ponownie, @pcname@. Do zobaczenia.}{}{}{}{}
+

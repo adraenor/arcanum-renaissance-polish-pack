@@ -1,0 +1,218 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam panią. Czy mogę spytać, kim pani jest?}{}{5}{me 0, re 41}{34}{}
+{3}{Witam cię, Jayno. Czy mogę ci zadać kilka pytań?}{}{5}{me 1, re 41}{38}{}
+{4}{Ależ, proszę pani! Czy dobrze słyszę? Co z mojej strony panią uraziło?}{}{5}{me 0, re -40}{10}{}
+{5}{Jayno! Czy coś z mojej strony cię uraziło?}{}{5}{me 1, re -40}{10}{}
+{6}{Uch... cześć! Ty kto?}{}{-4}{me 0}{34}{}
+{7}{Hej, Jayna! Ja z tobą porozmawiać...?}{}{-4}{me 1}{38}{}
+{8}{E:}{}{1}{}{0}{}
+{10}{Nie chcę być niegrzeczna, ale po prostu pana nie lubię. Proszę, niech mnie pan zostawi w spokoju...}{Nie chcę być niegrzeczna, ale po prostu pani nie lubię. Proszę, niech mnie pani zostawi w spokoju...}{}{}{}{}
+{11}{Jesteś tego CAŁKOWICIE pewna, pani?}{}{5}{ch 11}{29}{}
+{12}{Pani! Proszę! Czy nie możemy porozmawiać spokojniej...?}{}{5}{me 0}{24}{re +15}
+{13}{Jayno! Zdawało mi się, że zostawiliśmy nasze nieporozumienia za sobą...}{}{5}{me 1}{24}{re +15}
+{14}{Mówiąc tak do mnie prosisz się o kłopoty, dziwko...}{}{5}{}{17}{re -5}
+{15}{E:}{}{1}{}{0}{}
+{17}{Nie będą mi grozić tobie podobne typki! Jeśli to konieczne, to będę się bronić!}{Nie będą mi grozić tobie podobne typki! Jeśli to konieczne, to będę się bronić!}{}{}{}{}
+{18}{Nie musimy pogarszać tej już niewesołej sytuacji. Proszę, przyjmij moje najgorętsze przeprosiny.}{}{5}{}{24}{re +15}
+{19}{Obawiam się, iż będziesz do tego zmuszona. Przypieczętowałaś swój los...}{}{5}{}{}{co, fl 22}
+{20}{E:}{}{1}{}{0}{}
+{22}{Dobrze! Skoro muszę, to będę z tobą walczyć!}{Dobrze! Skoro muszę, to będę z tobą walczyć!}{}{}{}{}
+{24}{[Kobieta ta wydaje się nieco zawstydzona swoimi słowami.] Przepraszam. Czasami mówię szybciej niż myślę. Być może moglibyśmy wszystko zacząć raz jeszcze?}{[Kobieta ta wydaje się nieco zawstydzona swoimi słowami.] Przepraszam. Czasami mówię szybciej niż myślę. Być może moglibyśmy wszystko zacząć raz jeszcze?}{}{}{}{}
+{25}{Podoba mi się to. Czy mogę się spytać, kim jesteś?}{}{5}{me 0}{34}{re +5}
+{26}{Jak dla mnie, Jayno, brzmi to w porządku. Czy mogę ci zadać pytanie? Albo i dwa?}{}{5}{me 1}{38}{}
+{27}{E:}{}{1}{}{0}{}
+{29}{[Otwiera nieco szerzej oczy. Potem uśmiecha się ciepło.] Jestem zdumiona, proszę pana! To znaczy, gdybym wiedziała, że jest pan tak, cóż... kulturalny!... Nigdy bym się tak nie odezwała...}{[Otwiera nieco szerzej oczy. Potem uśmiecha się ciepło.] Jestem zdumiona, proszę pani! To znaczy, gdybym wiedziała, że jest pani tak, cóż... kulturalna!... Nigdy bym się tak nie odezwała...}{}{}{}{}
+{30}{Też tak uważam. Czy mogę spytać, jak się pani nazywa?}{}{5}{me 0}{34}{}
+{31}{Oczywiście, Jayno. Masz chwilkę czasu?}{}{5}{me 1}{38}{}
+{32}{E:}{}{1}{}{0}{}
+{34}{Nazywam się Jayna... Jayna Stiles.}{Nazywam się Jayna... Jayna Stiles.}{}{}{}{}
+{35}{Witam panią. Ma pani chwilę?}{}{5}{}{38}{}
+{36}{Cześć, Jayna! Ja cię coś spytać?}{}{-4}{}{38}{}
+{38}{Jak mogę ci pomóc?}{Jak mogę ci pomóc?}{}{}{}{}
+{39}{Jayno, czym się zajmujesz w Dernholmie?}{}{5}{lf1 0}{55}{lf1 1}
+{40}{Jakiego rodzaju lecznictwem się zajmujesz?}{}{5}{lf1 1}{65}{}
+{41}{Opowiedz mi coś o Dernholmie...}{}{5}{}{170}{}
+{42}{Czy na pewno nie chciałabyś wyruszyć ze mną, Jayno?}{}{5}{lf3 1, ta 10}{155}{jo 0 160}
+{43}{Czy na pewno nie chciałabyś wyruszyć ze mną, Jayno?}{}{5}{lf3 1, ta -9}{165}{}
+{44}{Co ty robić w Dern-cham, Jayno?}{}{-4}{lf1 0}{55}{}
+{45}{Jakiego rodzaju ty leczyć?}{}{-4}{lf1 1}{65}{lf1 1}
+{46}{Ja chcieć wiedzieć o Dern-cham!}{}{-4}{}{170}{}
+{47}{Ty chcieć iść ze mną, Jayno?}{}{-4}{lf3 1, ta 10}{155}{jo 0 160}
+{48}{Ty chcieć iść ze mną, Jayno?}{}{-4}{lf3 1, ta -9}{165}{}
+{49}{H:}{}{1}{}{38}{}
+{50}{E:}{}{1}{}{0}{}
+{55}{Czym się tu zajmuję? Cóż, a czym właściwie ktokolwiek zajmuje się w Dernholmie? Niewiele tu do roboty... z opowieści moich rodziców wiem, że kiedyś było inaczej. [Wzdycha, trochę zasmucona.] Chyba można powiedzieć, że jestem uzdrowicielką, jeśli w ogóle kimkolwiek jestem...}{Czym się tu zajmuję? Cóż, a czym właściwie ktokolwiek zajmuje się w Dernholmie? Niewiele tu do roboty... z opowieści moich rodziców wiem, że kiedyś było inaczej. [Wzdycha, trochę zasmucona.] Chyba można powiedzieć, że jestem uzdrowicielką, jeśli w ogóle kimkolwiek jestem...}{}{}{}{lf1 1}
+{56}{Jakiego rodzaju lecznictwem się zajmujesz?}{}{5}{}{65}{}
+{57}{Gdzie są twoi rodzice? Czy także tutaj mieszkają?}{}{5}{}{75}{}
+{58}{Co się stało z tym miejscem?}{}{5}{}{170}{}
+{59}{Jakiego rodzaju ty leczyć?}{}{-4}{}{65}{}
+{60}{Gdzie tatuś i mama? Oni mieszkać w Dern-cham?}{}{-4}{}{75}{}
+{61}{Uch... co się stać Dern-cham?}{}{-4}{}{170}{}
+{62}{K:}{}{1}{}{38}{}
+{63}{E:}{}{1}{}{0}{}
+{65}{Cóż... właściwie niczego nie robię zbyt dobrze. Od dawna nie było tu porządnego lekarza, a nasza najlepsza położna zmarła niedawno. Naprawdę chcę się uczyć, ale właściwie nie ma od kogo. [W jej oczach pojawia się determinacja.] Mimo to nadal próbuję! Widzisz, bardzo mi zależy na tym, by zostać wybitną uzdrowicielką...}{Cóż... właściwie niczego nie robię zbyt dobrze. Od dawna nie było tu porządnego lekarza, a nasza najlepsza położna zmarła niedawno. Naprawdę chcę się uczyć, ale właściwie nie ma od kogo. [W jej oczach pojawia się determinacja.] Mimo to nadal próbuję! Widzisz, bardzo mi zależy na tym, by zostać wybitną uzdrowicielką...}{}{}{}{}
+{66}{Dlaczego, Jayno?}{}{5}{}{75}{lf2 1}
+{67}{Dlaczego, Jayno?}{}{-4}{}{75}{lf2 1}
+{68}{I jak idą twoje nauki?}{}{5}{}{95}{}
+{69}{Ty się dużo uczyć?}{}{-4}{}{95}{}
+{70}{E:}{}{1}{}{0}{}
+{75}{Cóż... [Spogląda w ziemię. Widać, że trudno jej o tym mówić.]... kilka lat temu do Dernholmu dotarła zaraza. Jak już mówiłam, od dawna nie ma tutaj lekarza. Nie mieliśmy żadnych lekarstw, a dostawy z Tarantu są bardzo rzadkie...}{Cóż... [Spogląda w ziemię. Widzisz, że trudno jej o tym mówić.]... kilka lat temu Dernholm nawiedziła choroba. Jak mówiłam, od dawna nie było tu lekarza. Nie mieliśmy żadnych lekarstw, a dostawy z Tarantu są niezwykle rzadkie...}{}{}{}{}
+{76}{I?}{}{5}{}{80}{}
+{77}{Uch... tak?}{}{-4}{}{80}{}
+{80}{Cóż, moi rodzice zachorowali... [W jej oczach zbierają się łzy.] Byli tacy dzielni, aż do samego końca... ale zmarli. Wielu innych tutaj także zmarło. Nikt w okolicy nie wiedział, jak radzić sobie z taką chorobą, więc mogliśmy tylko siedzieć i patrzeć, jak odchodzą nasi bliscy. [Ociera łzy.] I właśnie wtedy postanowiłam...}{Cóż, moi rodzice zachorowali... [W jej oczach zbierają się łzy.] Byli tacy dzielni, aż do samego końca... ale zmarli. Wielu innych tutaj także zmarło. Nikt w okolicy nie wiedział, jak radzić sobie z taką chorobą, więc mogliśmy tylko siedzieć i patrzeć, jak odchodzą nasi bliscy. [Ociera łzy.] I właśnie wtedy postanowiłam...}{}{}{}{}
+{81}{Co zdecydowałaś?}{}{5}{}{85}{}
+{82}{Co ty postanowić?}{}{-4}{}{85}{}
+{85}{Postanowiłam, że nigdy więcej nie chcę patrzeć, jak ludzie w ten sposób umierają. Postanowiłam zostać wybitną uzdrowicielką... by oszczędzić innym bólu, jaki odczuwałam, patrząc, jak umierali moi rodzice. I właśnie do tego odtąd dążę...}{Postanowiłam, że nigdy więcej nie chcę patrzeć, jak ludzie w ten sposób umierają. Postanowiłam zostać wybitną uzdrowicielką... by oszczędzić innym bólu, jaki odczuwałam, patrząc, jak umierali moi rodzice. I właśnie do tego odtąd dążę...}{}{}{}{}
+{86}{Jak postępuje twoja nauka?}{}{5}{}{95}{}
+{87}{Dlaczego nie ma tu doktora? Co się stało w Dernholmie?}{}{5}{}{170}{}
+{88}{Ty się dużo uczyć?}{}{-4}{}{95}{}
+{89}{Dlaczego tu nie być dok-tor? Uch... co się stać Dern-cham?}{}{-4}{}{170}{}
+{90}{K:}{}{1}{}{38}{}
+{91}{E:}{}{1}{}{0}{}
+{95}{Niestety niezbyt dobrze. Jak już mówiłam, nie ma tu nikogo, od kogo mogłabym się uczyć. Mam pewne umiejętności leczenia, ale zupełnie nie radzę sobie z magią. [Przycisza głos i pochyla się ku tobie.] Właściwie bardzo interesują mnie niektóre nowsze metody technologiczne...}{Niestety niezbyt dobrze. Jak już mówiłam, nie ma tu nikogo, od kogo mogłabym się uczyć. Mam pewne umiejętności leczenia, ale zupełnie nie radzę sobie z magią. [Przycisza głos i pochyla się ku tobie.] Właściwie bardzo interesują mnie niektóre nowsze metody technologiczne...}{}{}{}{}
+{96}{Naprawdę? Uważasz, iż technika jest lepsza?}{}{5}{}{100}{}
+{97}{Eee? Ty bardziej lubić tech-nologię?}{}{-4}{}{100}{}
+{100}{Ćśś! Nie mów tego tak głośno! O niczym nie wiesz? W tym miejscu nie możesz nawet o takich rzeczach rozmawiać... takie jest prawo! Król Pretor dość dawno temu ubzdurał sobie, że technika jest paskudna i nie pozwoli na to, aby ktokolwiek nawet o niej myślał. [Rozgląda się.] Widzisz, dokąd nas TO doprowadziło...}{Ćśś! Nie mów tego tak głośno! O niczym nie wiesz? W tym miejscu nie możesz nawet o takich rzeczach rozmawiać... takie jest prawo! Król Pretor dość dawno temu ubzdurał sobie, że technika jest paskudna i nie pozwoli na to, aby ktokolwiek nawet o niej myślał. [Rozgląda się.] Widzisz, dokąd nas TO doprowadziło...}{}{}{}{}
+{101}{Czy wiesz wiele o... hm... TYM rodzaju leczenia?}{}{5}{}{110}{}
+{102}{Czy właśnie to stało się w Dernholmie?}{}{5}{}{170}{}
+{103}{Co ty wiedzieć o tech-nicznym leczeniu?}{}{-4}{}{110}{}
+{104}{To dlatego tak źle Dern-cham?}{}{-4}{}{170}{}
+{105}{K:}{}{1}{}{38}{}
+{106}{E:}{}{1}{}{0}{}
+{110}{Niewiele. Przeczytałam parę podręczników... muszę je dobrze ukrywać, rozumiesz... ale naprawdę trudno się tu czegokolwiek nauczyć...}{Niewiele. Przeczytałam parę podręczników... muszę je dobrze ukrywać, rozumiesz... ale naprawdę trudno się tu czegokolwiek nauczyć...}{}{}{}{}
+{111}{Cóż, dlaczego nie opuścisz tego miejsca? Możesz iść choćby do Tarantu.}{}{5}{}{120}{}
+{112}{Więc dlaczego tu siedzieć?}{}{-4}{}{120}{}
+{113}{K:}{}{1}{}{38}{}
+{114}{E:}{}{1}{}{0}{}
+{120}{[Wzdycha.] Nie bardzo mnie na to stać. Moi rodzice nie byli zamożni, a ja niewiele zarabiam w Dernholmie. Poza tym samotne podróżowanie nie jest dla kobiety zbyt bezpieczne. Obawiam się, że na razie tu utknęłam...}{[Wzdycha.] Nie bardzo mnie na to stać. Moi rodzice nie byli zamożni, a ja niewiele zarabiam w Dernholmie. Poza tym samotne podróżowanie nie jest dla kobiety zbyt bezpieczne. Obawiam się, że na razie tu utknęłam...}{}{}{}{}
+{121}{Hmm. Może chciałabyś wyruszyć ze mną...?}{}{5}{ta 10}{130}{re +5}
+{122}{Hmm. Może chciałabyś wyruszyć ze mną...?}{}{5}{ta -9}{165}{}
+{123}{Naprawdę szkoda. Jeszcze kilka pytań...?}{}{5}{}{38}{}
+{124}{Uch... ty móc iść ze mną!}{}{-4}{ta 10}{130}{re +5}
+{125}{Uch... ty móc iść ze mną!}{}{-4}{ta -9}{165}{}
+{126}{Uch... to źle. Ja więcej pytania...?}{}{-4}{}{38}{}
+{127}{E:}{}{1}{}{0}{}
+{130}{[Widzisz w jej oczach promyk nadziei.] Co? Co masz na myśli?}{[Widzisz w jej oczach promyk nadziei.] Co? Co masz na myśli?}{}{}{}{}
+{131}{Cóż, ja... eee... podróżuję. Przydałby mi się ktoś, kto leczy przy użyciu nauki...}{}{5}{}{140}{re +5}
+{132}{Ja... eee... podróżować. Może potrzebować tech-no-lo-giczny uzdrowiciel...}{}{-4}{}{140}{re +5}
+{133}{Nic. Zapomnij o tym. Mam jeszcze kilka pytań...}{}{5}{}{38}{re -5}
+{134}{Nic. Ja więcej pytania...?}{}{-4}{}{38}{re -5}
+{135}{E:}{}{1}{}{0}{}
+{140}{Naprawdę? To znaczy... niewiele wiem... nie wiem, na ile mogłabym się przydać...}{Naprawdę? To znaczy... niewiele wiem... nie wiem, na ile mogłabym się przydać...}{}{}{}{}
+{141}{Być może moglibyśmy się razem czegoś nauczyć...?}{}{5}{}{150}{re +5}
+{142}{Uch... my móc się uczyć razem!}{}{-4}{}{150}{re +5}
+{143}{Może masz rację. Nie było tematu. Jeszcze jedna czy dwie sprawy...}{}{5}{}{38}{re -5}
+{144}{Uch... tak, masz rację! Ja cię nie potrzebować! Ja więcej pytania...?}{}{-4}{}{38}{re -5}
+{145}{E:}{}{1}{}{0}{}
+{150}{[Śmieje się głośno, klaszcząc w dłonie.] Och, tak! To brzmi wspaniale! To znaczy... zrobię wszystko, by się uczyć podczas naszych podróży... może pan na mnie liczyć! Nie zawiodę pana...}{[Śmieje się głośno, klaszcząc w dłonie.] Och, tak! To brzmi wspaniale! To znaczy... zrobię wszystko, by się uczyć podczas naszych podróży... może pani na mnie liczyć! Nie zawiodę pani...}{}{}{}{lf3 1}
+{151}{Więc... dołączasz do mnie, tak?}{}{5}{}{155}{jo 0 160}
+{152}{Ty chcieć iść?}{}{-4}{}{155}{jo 0 160}
+{155}{Czy jest jeszcze coś?}{Czy jest jeszcze coś?}{}{}{}{}
+{156}{K:}{}{1}{}{38}{}
+{157}{E:}{}{1}{}{0}{}
+{160}{Tak! O niczym innym w tej chwili tak nie marzę! Jestem gotowa iść już teraz!}{Tak! O niczym innym w tej chwili tak nie marzę! Jestem gotowa iść już teraz!}{}{}{}{re +5}
+{161}{W takim razie ruszajmy...}{}{5}{}{0}{}
+{162}{Dobra! Chodźmy!}{}{-4}{}{0}{}
+{165}{[Przygląda ci się z namysłem.] Nie... chyba nie masz zbyt dużych uzdolnień technicznych. Chcę uczyć się techniki... nie tworzylibyśmy zbyt dobrej pary...}{[Przygląda ci się z namysłem.] Nie... chyba nie masz zbyt dużych uzdolnień technicznych. Chcę uczyć się techniki... nie tworzyłybyśmy zbyt dobrej pary...}{}{}{}{}
+{166}{K:}{}{1}{}{38}{}
+{167}{E:}{}{1}{}{0}{}
+{170}{Cóż, to długa historia. Dernholm był niegdyś potężnym królestwem... niewiele wiem o historii, ale wiem, że kiedyś dorównywał potęgą Tarantowi czy Kaladonowi...}{Cóż, to długa historia. Dernholm był niegdyś potężnym królestwem... niewiele wiem o historii, ale wiem, że kiedyś dorównywał potęgą Tarantowi czy Kaladonowi...}{}{}{}{}
+{171}{Naprawdę? Więc co się stało?}{}{5}{}{175}{}
+{172}{Co się mu stać?}{}{-4}{}{175}{}
+{173}{E:}{}{1}{}{0}{}
+{175}{Cóż... król Pretor dawno temu postanowił, że nie będzie tolerował żadnej technologii w swoim królestwie. Znajdował się, cóż... pod wpływem magów, swoich "doradców". Król Pretor objął tron w bardzo młodym wieku i łatwo ulegał wpływom...}{Cóż... król Pretor dawno temu postanowił, że nie będzie tolerował żadnej technologii w swoim królestwie. Znajdował się, cóż... pod wpływem magów, swoich "doradców". Król Pretor objął tron w bardzo młodym wieku i łatwo ulegał wpływom...}{}{}{}{}
+{176}{Proszę, mów dalej...}{}{5}{}{180}{}
+{177}{Ja chcieć wiedzieć więcej!}{}{-4}{}{180}{}
+{178}{K:}{}{1}{}{38}{}
+{179}{E:}{}{1}{}{0}{}
+{180}{Cóż, w końcu wybuchła wojna między Tarantem a Kambrią, którą wygrał Tarant. Smoczy Rycerze... elitarna straż króla Pretora... niemal wszyscy polegli w ostatniej bitwie. Dernholm podupadł, stoczył się do stanu, który widzisz dzisiaj...}{Cóż, w końcu wybuchła wojna między Tarantem a Kambrią, którą wygrał Tarant. Smoczy Rycerze... elitarna straż króla Pretora... niemal wszyscy polegli w ostatniej bitwie. Dernholm podupadł, stoczył się do stanu, który widzisz dzisiaj...}{}{}{}{}
+{181}{Opowiedz mi o Smoczych Rycerzach...}{}{5}{}{190}{}
+{182}{Ja chcieć wiedzieć o Smoczy Rycerze!}{}{-4}{}{190}{}
+{183}{K:}{}{1}{}{38}{}
+{184}{E:}{}{1}{}{0}{}
+{190}{Niezbyt wiele o nich wiem... jeśli chcesz się czegoś dowiedzieć, to porozmawiaj z Lianną Pel Dar. Wie o nich dużo więcej. Mieszka sama... w północnej części miasta...}{Niezbyt wiele o nich wiem... jeśli chcesz się czegoś dowiedzieć, to porozmawiaj z Lianną Pel Dar. Wie o nich dużo więcej. Mieszka sama... w północnej części miasta...}{}{}{}{}
+{191}{K:}{}{1}{}{38}{}
+{192}{E:}{}{1}{}{0}{}
+{210}{Co mogę dla ciebie uczynić?}{Co mogę dla ciebie uczynić?}{}{}{}{}
+{211}{B:}{}{1}{wa 0}{}{}
+{212}{K:}{}{1}{wa 0}{225}{}
+{213}{Chcę, żebyś coś dla mnie zrobiła, Jayno...}{}{5}{wa 0}{267}{}
+{214}{Ty coś zrobić. Jayna!}{}{-4}{wa 0}{267}{}
+{215}{Jakie rzeczy potrafisz wytwarzać, Jayno?}{}{5}{wa 0}{}{su}
+{216}{Co ty robić, Jayno?}{}{-4}{wa 0}{}{su}
+{217}{Jayno, możesz już przestać czekać.}{}{5}{wa 1}{295}{uw 0 280}
+{218}{Koniec czekania, Jayna!}{}{-4}{wa 1}{295}{uw 0 280}
+{219}{E:}{}{1}{}{0}{}
+{225}{Czego potrzebujesz się dowiedzieć?}{Czego potrzebujesz się dowiedzieć?}{}{}{}{}
+{226}{Jayno, chcę dowiedzieć się kilku rzeczy o tobie...}{}{5}{}{}{ce}
+{228}{Co wiesz o tym miejscu?}{}{5}{ia 21}{316}{}
+{229}{Co wiesz o tym miejscu?}{}{5}{ia 3}{321}{}
+{230}{Co wiesz o tym miejscu?}{}{5}{ia -5, ia -21, ia -3}{326}{}
+{231}{Zdajesz się być na mnie zła, Jayno! Czy jest coś, co mogę dla ciebie zrobić?}{}{5}{re -20}{239}{}
+{232}{Ja chcieć coś o tobie wiedzieć, Jayno!}{}{-4}{}{}{ce}
+{234}{Co ty wiedzieć o to miejsce, Jayno?}{}{-4}{ia 21}{316}{}
+{235}{Co ty wiedzieć o to miejsce, Jayno?}{}{-4}{ia 3}{321}{}
+{236}{Co ty wiedzieć o to miejsce, Jayno?}{}{-4}{ia -5, ia -21, ia -3}{326}{}
+{237}{Jayno, ty być na mnie wściekła! Ja móc coś dla ciebie zrobić?}{}{-4}{re -20}{239}{}
+{238}{E:}{}{1}{}{0}{}
+{239}{Cóż... doceniam, że zaprosiłeś mnie do drużyny, ale nie jestem zbyt zadowolona z twojego zachowania. Oczywiście zawsze miałam słabość do słodkich ciasteczek... gdybyś jakieś miał, może wszystko wyglądałoby trochę lepiej...}{Cóż... doceniam, że zaprosiłaś mnie do drużyny, ale nie jestem zbyt zadowolona z twojego zachowania. Oczywiście zawsze miałam słabość do słodkich ciasteczek... gdybyś jakieś miała, może wszystko wyglądałoby trochę lepiej...}{}{}{}{}
+{240}{No już, Jayno... czy to naprawdę konieczne?}{}{5}{ch 20}{249}{re +20}
+{241}{Bogom dzięki, że mam akurat kilka przy sobie!}{}{5}{in 3618, ch -19}{-11}{re +20}
+{242}{Poszukam jakichś, Jayno...}{}{5}{ni 3618, ch -19}{257}{}
+{243}{Och, te głupstwa, o których ciągle marzymy! Chodźmy już, dobra?}{}{5}{}{}{re -5, fl 259}
+{246}{Dobra! Ja mieć tu kilka!}{}{-4}{in 3618, ch -19}{-11}{re +20}
+{247}{Niedługo ja znaleźć dla ciebie, Jayna!}{}{-4}{ni 3618, ch -19}{257}{}
+{248}{Źle! Ty nic nie dostać!}{}{-4}{}{}{re -5, fl 259}
+{249}{[Jayna zdaje się być rozdarta, ale nie może się oprzeć twemu urokowi.] Ach, przepraszam... To na pewno był mój błąd. Możemy iść dalej?}{[Jayna zdaje się być rozdarta, ale nie może się oprzeć twemu urokowi.] Ach, przepraszam... To na pewno był mój błąd. Możemy iść dalej?}{}{}{}{}
+{250}{E:}{}{5}{}{0}{}
+{251}{[Bierze je od ciebie i zjada jednym kęsem.] Ach. Ruszajmy, dobrze?}{[Bierze je od ciebie i zjada jednym kęsem.] Ach. Ruszajmy, dobrze?}{}{}{}{}
+{252}{Więc przyłączysz się do mnie ponownie, Jayno?}{}{5}{}{295}{jo 0 298}
+{253}{E:}{}{5}{}{0}{}
+{257}{Dobrze! Nie mogę się doczekać!}{Dobrze! Nie mogę się doczekać!}{}{}{}{}
+{258}{E:}{}{5}{}{0}{}
+{259}{No! Ja nigdy...! Nie będę tego dłużej tolerować, uprzedzam!}{No! Ja nigdy...! Nie będę tego dłużej tolerować, uprzedzam!}{}{}{}{}
+{267}{Co muszę zrobić?}{Co muszę zrobić?}{}{}{}{}
+{268}{Odsuń się trochę, Jayno.}{}{5}{}{0}{so}
+{269}{Przysuń się do mnie, Jayno.}{}{5}{}{0}{sc}
+{270}{Poczekaj chwilę...}{}{5}{wa 0}{283}{wa}
+{271}{Możesz już przestać czekać, Jayno.}{}{5}{wa 1}{295}{uw 0 280}
+{272}{Myślę, że najlepiej będzie, jeśli opuścisz drużynę.}{}{5}{}{286}{lv}
+{273}{Odsuń się trochę, Jayno.}{}{-4}{}{0}{so}
+{274}{Chodź tutaj, Jayna!}{}{-4}{}{0}{sc}
+{275}{Ty tu czekać...}{}{-4}{}{283}{wa}
+{276}{Koniec czekania, Jayna!}{}{-4}{}{295}{uw 0 280}
+{277}{Ja nie chcieć cię więcej widzieć w grupa...}{}{-4}{}{286}{lv}
+{278}{[Wróć]}{}{1}{}{210}{}
+{280}{Nie ma sprawy! Chodźmy...}{Nie ma sprawy! Chodźmy...}{}{}{}{}
+{281}{E:}{}{1}{}{0}{}
+{283}{Dobrze. Ale niezbyt długo, proszę?}{Dobrze. Ale niezbyt długo, proszę?}{}{}{}{}
+{284}{E:}{}{1}{}{0}{}
+{286}{Och. [Wygląda na bardzo smutną i nieco przestraszoną.] Cóż... na pewno znajdę sobie coś do roboty w okolicy. Żegnaj...}{Och. [Wygląda na bardzo smutną i nieco przestraszoną.] Cóż... na pewno znajdę sobie coś do roboty w okolicy. Żegnaj...}{}{}{}{lf31 1}
+{287}{E:}{}{1}{}{0}{}
+{289}{Witaj ponownie! Jak to dobrze móc cię znowu ujrzeć!}{Witaj ponownie! Jak to dobrze móc cię znowu ujrzeć!}{}{}{}{}
+{290}{Przyłączysz się do mnie ponownie, Jayno?}{}{5}{}{295}{jo 0 298}
+{291}{Zdajesz się być na mnie zła, Jayno! Czy jest coś, co mogę dla ciebie zrobić?}{}{5}{re -20}{239}{}
+{292}{Chcesz być ze mną?}{}{-4}{}{295}{jo 0 298}
+{293}{Jayno, ty być na mnie wściekła! Ja móc coś dla ciebie zrobić?}{}{-4}{re -20}{239}{}
+{294}{E:}{}{1}{}{0}{}
+{295}{Czy jest jeszcze coś?}{Czy jest jeszcze coś?}{}{}{}{}
+{296}{E:}{}{1}{}{0}{}
+{298}{Tak, to wygląda na świetny pomysł! Chodźmy...}{Tak, to wygląda na świetny pomysł! Chodźmy...}{}{}{}{lf31 0}
+{299}{E:}{}{1}{}{0}{}
+{301}{Hmm. Kazałeś mi czekać na siebie dość długo, prawda?}{Hmm. Kazałaś mi czekać na siebie dość długo, prawda?}{}{}{}{}
+{302}{Przepraszam, Jayno. Przyłączysz się do mnie ponownie?}{}{5}{}{295}{jo 0 298}
+{303}{Jayno, zdajesz się być na mnie zła! Czy jest coś, co mogę dla ciebie zrobić?}{}{5}{re -20}{239}{}
+{312}{Ja nie chcieć tak! Ty chcieć dołączyć, Jayno?}{}{-4}{}{295}{jo 0 298}
+{313}{Jayno, ty być na mnie wściekła! Ja móc coś dla ciebie zrobić?}{}{-4}{re -20}{239}{}
+{314}{K:}{}{1}{}{225}{}
+{315}{E:}{}{1}{}{0}{}
+{316}{To Tarant! Ależ się cieszę! Jeśli gdzieś można się nauczyć techniki, to właśnie tutaj! Chyba mieszka tu Gilbert Bates, wynalazca maszyny parowej! A do tego Uniwersytet Tarancki, stocznie, fabryki... w życiu nie widziałam piękniejszego miejsca!}{To Tarant! Ależ się cieszę! Jeśli gdzieś można się nauczyć techniki, to właśnie tutaj! Chyba mieszka tu Gilbert Bates, wynalazca maszyny parowej! A do tego Uniwersytet Tarancki, stocznie, fabryki... w życiu nie widziałam piękniejszego miejsca!}{}{}{}{}
+{317}{K:}{}{1}{}{225}{}
+{318}{E:}{}{1}{}{0}{}
+{321}{Och... to jest Czarnokorzeń. To małe miasteczko rybackie, ale od jakiegoś czasu jest o nim głośno. Plotka głosi, iż chce się ono odłączyć od Kambrii i wstąpić do Zjednoczonego Królestwa! Królowi Pretorowi zupełnie się to nie podoba...}{Och... to jest Czarnokorzeń. To małe miasteczko rybackie, ale od jakiegoś czasu jest o nim głośno. Plotka głosi, iż chce się ono odłączyć od Kambrii i wstąpić do Zjednoczonego Królestwa! Królowi Pretorowi zupełnie się to nie podoba...}{}{}{}{}
+{322}{K:}{}{1}{}{225}{}
+{323}{E:}{}{1}{}{0}{}
+{326}{[Rozgląda się, kręcąc głową.] Trudno mi powiedzieć. Niewiele świata widziałam, przyjacielu. Ale będę mieć oczy szeroko otwarte...}{[Rozgląda się, kręcąc głową.] Trudno mi powiedzieć. Niewiele świata widziałam, przyjaciółko. Ale będę mieć oczy szeroko otwarte...}{}{}{}{}
+{327}{K:}{}{1}{}{225}{}
+{328}{E:}{}{1}{}{0}{}
+

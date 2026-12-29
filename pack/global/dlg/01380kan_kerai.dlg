@@ -1,0 +1,262 @@
+{1}{[Stworzenie stojące przed tobą pokryte jest łuskami, ma dużą paszczę pełną ostrych zębów i lodowato srebrne oczy. Rozmaite tatuaże pokrywają sporą powierzchnię jego ciała.] Ciepłokrwisty zdrajco. Morderco potomstwa. Co ciebie tutaj sprowadza? Jaką śmierć niesiesz? Jakie kłamstwa opowiesz? Przed tobą stoi Kan Kerai. Moja siła jest większa od twojej...}{[Stworzenie stojące przed tobą pokryte jest łuskami, ma dużą paszczę pełną ostrych zębów i lodowato srebrne oczy. Rozmaite tatuaże pokrywają sporą powierzchnię jego ciała.] Ciepłokrwista zdrajczyni. Morderczyni potomstwa. Co ciebie tutaj sprowadza? Jaką śmierć niesiesz? Jakie kłamstwa opowiesz? Przed tobą stoi Kan Kerai. Moja siła jest większa od twojej...}{}{}{}{ru2130}
+{2}{Słucham? Czy my się znamy? Pierwszy raz widzę kogoś takiego jak ty...}{}{5}{}{9}{}
+{3}{Nie wiem, kim lub czym jesteś, ale nie podoba mi się twój ton...}{}{5}{}{82}{re -5, lc1 1}
+{9}{Znam ciebie, zdrajco. Znam WSZYSTKIE wasze twarze, ciepłokrwisty. Wszystkie są takie same. Twarze morderców i kłamców. Niosących śmierć...}{Znam ciebie, zdrajczyni. Znam WSZYSTKIE wasze twarze, ciepłokrwista. Wszystkie są takie same. Twarze morderców i kłamców. Niosących śmierć...}{}{}{}{}
+{10}{Posłuchaj... może powinieneś mi powiedzieć, co się tu dzieje...}{}{5}{}{20}{}
+{11}{Co masz na myśli mówiąc, że znasz WSZYSTKIE nasze twarze...?}{}{5}{}{26}{}
+{12}{Nie wiesz, kim jestem. To zarozumiałość twierdzić, że mnie znasz...}{}{5}{}{90}{re -5, lc1 2}
+{13}{Jesteś tylko dzikusem, więc potraktuję cię jak dzikusa...}{}{5}{}{}{co, fl 80}
+{14}{Męczy mnie to. Pójdę już sobie...}{}{5}{}{0}{lf4 1, lc2 1, re -3}
+{20}{Wiesz dobrze co, ciepłokrwisty. Doły wypełnione rzędami metalowych zębów, sieci, w które wpadają kobiety, wasza broń błysku i bólu. Nie oszczędzacie dzieci ani starców, lecz Kan Kerai nie będzie łatwą ofiarą. Staw czoła MNIE, ciepłokrwisty...}{Wiesz dobrze co, ciepłokrwista. Doły wypełnione rzędami metalowych zębów, sieci, w które wpadają kobiety, wasza broń błysku i bólu. Nie oszczędzacie dzieci ani starców, lecz Kan Kerai nie będzie łatwą ofiarą. Staw czoła MNIE, ciepłokrwista...}{}{}{}{}
+{21}{Doły z zębami... sieci... czy ktoś poluje na twój lud?}{}{5}{}{44}{}
+{22}{Jak to wszystko ma się do tego elfa, którego tu przetrzymujecie?}{}{5}{}{49}{}
+{23}{Rozumiem, że jesteś zdenerwowany, ale nie musisz być od razu tak wrogo nastawiony...}{}{5}{}{90}{re -5, lc1 3}
+{24}{E:}{}{5}{}{0}{lf4 1, lc2 2, re -3}
+{26}{Wasze dwie twarze. Wasze słowa. Wasze kłamstwa. Bedokaanie mieszkają tu, na Mrocznych Bagnach, od czasów, gdy księżyc był młody, a wody śpiewały nam pieśni. Jesteśmy starym ludem. Nie mówimy waszym językiem. Nie znacie naszych zwyczajów, drogi zimnej krwi...}{Wasze dwie twarze. Wasze słowa. Wasze kłamstwa. Bedokaanie mieszkają tu, na Mrocznych Bagnach, od czasów, gdy księżyc był młody, a wody śpiewały nam pieśni. Jesteśmy starym ludem. Nie mówimy waszym językiem. Nie znacie naszych zwyczajów, drogi zimnej krwi...}{}{}{}{}
+{27}{Tak, lecz nie wszyscy "ciepłokrwiści" są tacy sami...}{}{5}{}{60}{}
+{28}{Co to jest "droga zimnej krwi"? O czym ty mówisz?}{}{5}{}{32}{}
+{29}{Twoje słowa nic nie znaczą. Nie mam innego wyboru, jak tylko się ciebie pozbyć...}{}{5}{}{}{co, fl 80}
+{30}{E:}{}{5}{}{0}{lf4 1, lc2 3, re -3}
+{32}{Nie zrozumiałbyś drogi zimnej krwi... Śnić stary sen, doznawać chłodnych wizji, żyć według zasad Wężowych Ojców. Łowy, gadzie namiętności, chłodne wody i spieczone słońcem błotniste brzegi, które nazywamy domem...}{Nie zrozumiałabyś drogi zimnej krwi... Śnić stary sen, doznawać chłodnych wizji, żyć według zasad Wężowych Ojców. Łowy, gadzie namiętności, chłodne wody i spieczone słońcem błotniste brzegi, które nazywamy domem...}{}{}{}{}
+{33}{Wasze ścieżki są mi obce, lecz pragnę się ich nauczyć...}{}{5}{}{38}{}
+{34}{Skupmy się na tym, co ważne... uwięzionym elfie...}{}{5}{}{49}{re -5}
+{35}{Masz rację, nie rozumiem ich i nie zamierzam zrozumieć...}{}{5}{}{82}{re -5, lc1 5}
+{36}{E:}{}{5}{}{0}{lf4 1, lc2 4, re -3}
+{38}{Na co ci znajomość naszych zwyczajów? Chciałbyś więcej o nas wiedzieć, by poznać nasze słabości? Aby nas zniszczyć, tak jak tobie podobni zniszczyli nasze domy i ziemie? Tylko to potraficie, ciepłokrwiści, a Kan Kerai już dłużej nie będzie tego znosił...}{Na co ci znajomość naszych zwyczajów? Chciałabyś więcej o nas wiedzieć, by poznać nasze słabości? Aby nas zniszczyć, tak jak tobie podobni zniszczyli nasze domy i ziemie? Tylko to potraficie, ciepłokrwiści, a Kan Kerai już dłużej nie będzie tego znosił...}{}{}{}{}
+{39}{Czy spotkała cię z mojej strony jakaś krzywda? Nie wszyscy ciepłokrwiści są tacy sami...}{}{5}{}{60}{}
+{40}{Widzę, że nie zamierzasz rozmawiać rozsądnie...}{}{5}{}{90}{re -5, lc1 6}
+{41}{Mam nadzieję, że to nie groźba...}{}{5}{}{82}{re -5, lc1 7}
+{42}{E:}{}{5}{}{0}{lf4 1, lc2 5, re -3}
+{44}{Polują? Tak, na nasze kobiety i dzieci. Na starców. Teraz Kan Kerai zapoluje. Już schwytałem bladego ciepłokrwistego ze spiczastymi uszami. Zniewoliłem go swoją mocą. Ty będziesz następny. A później Kan Kerai pójdzie do nadrzewnej wioski ciepłej krwi i spali ją, zostaną tylko zgliszcza...}{Polują? Tak, na nasze kobiety i dzieci. Na starców. Teraz Kan Kerai zapoluje. Już schwytałem bladego ciepłokrwistego ze spiczastymi uszami. Zniewoliłem go swoją mocą. Ty będziesz następna. A później Kan Kerai pójdzie do nadrzewnej wioski ciepłej krwi i spali ją, zostaną tylko zgliszcza...}{}{}{}{}
+{45}{Sądzisz, że elf polował na twój lud?}{}{5}{}{49}{}
+{46}{Nie próbuj mi grozić, jaszczurko. Nie będę tolerować takiej mowy...}{}{5}{}{90}{re -5, lc1 8}
+{47}{E:}{}{5}{}{0}{lf4 1, lc2 6}
+{49}{Chodzi ci o tego ze spiczastymi uszami? Bladego ciepłokrwistego? Schwytaliśmy go, gdy wkradał się na nasze bagna, knując, jak siać jeszcze więcej śmierci swoją bronią i obcymi nam sposobami. Lecz Kan Kerai dopadł go, a moje sposoby okazały się skuteczniejsze od jego. Sprowadziłem go tutaj, związanego jak upolowaną zwierzynę...}{Chodzi ci o tego ze spiczastymi uszami? Bladego ciepłokrwistego? Schwytaliśmy go, gdy wkradał się na nasze bagna, knując, jak siać jeszcze więcej śmierci swoją bronią i obcymi nam sposobami. Lecz Kan Kerai dopadł go, a moje sposoby okazały się skuteczniejsze od jego. Sprowadziłem go tutaj, związanego jak upolowaną zwierzynę...}{}{}{}{}
+{50}{Ten o spiczastych uszach... czy on cię zaatakował?}{}{5}{}{55}{}
+{51}{Czy mieliście wcześniej JAKIEKOLWIEK problemy z bladymi ciepłokrwistymi?}{}{5}{}{67}{}
+{52}{Drogo zapłacisz za takie traktowanie tego elfa, gadzie...}{}{5}{}{82}{re -5, lc1 9}
+{53}{E:}{}{5}{}{0}{lf4 1, lc2 7, re -3}
+{55}{Nie... lecz przychodzą na Mroczne Bagna z bronią i potężnymi słowami. Po co tu przychodzą? Mają swoje drzewa i lasy... po co przychodzą na nasze bagna? Zawsze tak było z ciepłokrwistymi. Zawsze chcą więcej. Zawsze przynoszą zniszczenie...}{Nie... lecz przychodzą na Mroczne Bagna z bronią i potężnymi słowami. Po co tu przychodzą? Mają swoje drzewa i lasy... po co przychodzą na nasze bagna? Zawsze tak było z ciepłokrwistymi. Zawsze chcą więcej. Zawsze przynoszą zniszczenie...}{}{}{}{}
+{56}{Elfy? To one przyniosły zniszczenie? }{}{5}{}{67}{}
+{57}{Masz wąskie horyzonty, jaszczurko. Radzę, żebyś otworzył szerzej swe gadzie oczy...}{}{5}{}{90}{re -5, lc1 10}
+{58}{E:}{}{5}{}{0}{lf4 1, lc2 8, re -3}
+{60}{Nie? Wszyscy ciepłokrwiści lękają się Bedokaan. Żadna ciepła krew nie zna drogi zimnej krwi. Wszyscy ciepłokrwiści zabijają Bedokaan, kalają nasze bagna i plugawią nasze wody. Wszyscy jesteście przepojeni nienawiścią i niszczycie bez powodu...}{Nie? Wszyscy ciepłokrwiści lękają się Bedokaan. Żadna ciepła krew nie zna drogi zimnej krwi. Wszyscy ciepłokrwiści zabijają Bedokaan, kalają nasze bagna i plugawią nasze wody. Wszyscy jesteście przepojeni nienawiścią i niszczycie bez powodu...}{}{}{}{}
+{61}{Czy ja tak czynię? Czy ktoś z twego ludu zginął z mej ręki? }{}{5}{}{72}{re +5}
+{62}{Czy elfy... uch, ci ze spiczastymi uszami... zabijali już kogoś z twojego ludu?}{}{5}{}{67}{}
+{63}{Mówiłeś coś o "drodze zimnej krwi". Co miałeś na myśli?}{}{5}{}{32}{}
+{64}{I będę kontynuować tę tradycję, gadzie. Zaczynając od ciebie...}{}{5}{}{}{co, fl 80}
+{65}{E:}{}{5}{}{0}{lf4 1, lc2 9, re -3}
+{67}{[Milknie na chwilę, w zastanowieniu.] Nie, spiczaste uszy nie zabijały Bedokaan, ani nie niszczyły naszej ziemi. Lecz nie jesteśmy łatwymi ofiarami, ciepłokrwisty. Łowca w innej skórze nadal jest łowcą. A Kan Kerai nie podda się bez walki, on...}{[Milknie na chwilę, w zastanowieniu.] Nie, spiczaste uszy nie zabijały Bedokaan, ani nie niszczyły naszej ziemi. Lecz nie jesteśmy łatwymi ofiarami, ciepłokrwista. Łowca w innej skórze nadal jest łowcą. A Kan Kerai nie podda się bez walki, on...}{}{}{}{}
+{68}{Zaczekaj chwilę. Ani elfy, ani ja nie zrobiliśmy wam nic złego...}{}{5}{}{76}{}
+{69}{Dosyć już mam twojego bredzenia. Szykuj się na śmierć...}{}{5}{}{}{co, fl 80}
+{72}{Nie, nie zabijałeś nigdy Bedokaan. Lecz jesteś ciepłokrwisty, ty...}{Nie, nie zabijałaś nigdy Bedokaan. Lecz jesteś ciepłokrwista, ty...}{}{}{}{}
+{73}{Wstrzymaj się, proszę. A elfy? Czy one zabiły kiedyś kogoś z Bedokaan?}{}{5}{}{67}{}
+{76}{[Milknie.] Tak. Twoje słowa są prawdziwe, ciepłokrwisty. Lecz... [Przesuwa rękę ku mieczowi.] ...to nie znaczy, że tego nie zrobisz.}{[Milknie.] Tak. Twoje słowa są prawdziwe, ciepłokrwista. Lecz... [Przesuwa rękę ku mieczowi.] ...to nie znaczy, że tego nie zrobisz.}{}{}{}{}
+{77}{Zgoda. Nazywam się @PCNAME@.}{}{5}{}{100}{re +10}
+{78}{Masz rację. Lepiej to zapamiętaj i rób, co ci każę...}{}{5}{}{}{co, fl 80}
+{80}{Znam waszą naturę, ciepłokrwisty. Rozumiecie jedynie śmierć...}{Znam waszą naturę, ciepłokrwista. Rozumiecie jedynie śmierć...}{}{}{}{}
+{82}{Twoje słowa są mroczne, nieznajomy, tak jak twoje ciepłokrwiste serce. Chcesz wypróbować moją cierpliwość...?}{Twoje słowa są mroczne, nieznajoma, tak jak twoje ciepłokrwiste serce. Chcesz wypróbować moją cierpliwość...?}{}{}{}{}
+{83}{Nie. Ale nie rozumiem, dlaczego jesteś na mnie zły...}{}{5}{lc1 1}{9}{}
+{84}{Nie chcę walczyć. Porozmawiajmy o uwięzionym elfie...}{}{5}{lc1 5}{49}{}
+{85}{Nie! Lecz jaka jest moja przewina? Nie wszyscy jesteśmy tacy sami!}{}{5}{lc1 7}{60}{}
+{86}{Nie musimy się do tego uciekać. Czy elf was zaatakował?}{}{5}{lc1 9}{55}{}
+{87}{Dosyć już tego. Zasługujesz na śmierć, jaszczurze...}{}{5}{}{}{co, fl 80}
+{90}{Kan Kerai wyczuwa twój gniew. Może chcesz się ze mną zmierzyć, ciepłokrwisty?}{Kan Kerai wyczuwa twój gniew. Może chcesz się ze mną zmierzyć, ciepłokrwista?}{}{}{}{}
+{91}{Oczywiście, że nie. Może powinieneś mi powiedzieć, co się tu dzieje...}{}{5}{lc1 2}{20}{}
+{92}{To nie będzie konieczne. Mówiłeś, że ktoś poluje na twoje plemię...?}{}{5}{lc1 3}{44}{}
+{93}{Nie! Lecz jaka jest moja przewina? Nie wszyscy jesteśmy tacy sami!}{}{5}{lc1 6}{60}{}
+{94}{Proszę, zachowajmy się kulturalnie! Więc to elfy polowały na Bedokaan?}{}{5}{lc1 8}{49}{}
+{95}{W jaki sposób elfy przyniosły Bedokaanom ruinę?}{}{5}{lc1 10}{67}{}
+{96}{Zakończę twą czczą gadaninę, potworze...}{}{5}{}{}{co, fl 80}
+{100}{[Wykonuje sztywne skinienie głową.] A ja jestem Kan Kerai, wódz ludu Bedokaan. Co cię sprowadza do naszej wioski, ciepłokrwisty? Przybywasz tu w obronie tego... e-elfa?}{[Wykonuje sztywne skinienie głową.] A ja jestem Kan Kerai, wódz ludu Bedokaan. Co cię sprowadza do naszej wioski, ciepłokrwista? Przybywasz tu w obronie tego... e-elfa?}{}{}{}{}
+{101}{Tak. Sądzę, że niesłusznie go uwięziliście...}{}{5}{}{107}{re -10}
+{102}{Być może. Wpierw muszę się więcej dowiedzieć o tym, co zaszło...}{}{5}{}{111}{re +5}
+{103}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lf5 1, lc3 1, fl 105}
+{105}{Tak... chyba mamy wiele do omówienia.}{Tak... chyba mamy wiele do omówienia.}{}{}{}{}
+{107}{Co wiesz o ich zwyczajach? Przyjmujesz, że elfy są niewinne, a Bedokaanie źli. Znam to... wszyscy ciepłokrwiści myślą tak jak ty. Lękają się drogi zimnej krwi, widzą w nas bestie niezdolne kochać ani rozumować.}{Co wiesz o ich zwyczajach? Przyjmujesz, że elfy są niewinne, a Bedokaanie źli. Znam to... wszyscy ciepłokrwiści myślą tak jak ty. Lękają się drogi zimnej krwi, widzą w nas bestie niezdolne kochać ani rozumować.}{}{}{}{}
+{108}{Wybacz mi, proszę. Nie było moim zamiarem cię urazić. Co tu się stało?}{}{5}{}{111}{re +5}
+{109}{Mam tego dość. Będzie między nami wojna...}{}{5}{}{}{co, fl 80}
+{111}{Chcesz wysłuchać naszej historii? Proszę bardzo. Jak powiedziałem, Bedokaanie żyją na Mrocznych Bagnach, odkąd zmieniają się pory roku, i przez cały ten czas trzymaliśmy się na uboczu. Wiedzieliśmy o elfach, lecz one nam nie szkodziły, a my szanowaliśmy ich miejsce w przyrodzie...}{Chcesz wysłuchać naszej historii? Proszę bardzo. Jak powiedziałem, Bedokaanie żyją na Mrocznych Bagnach, odkąd zmieniają się pory roku, i przez cały ten czas trzymaliśmy się na uboczu. Wiedzieliśmy o elfach, lecz one nam nie szkodziły, a my szanowaliśmy ich miejsce w przyrodzie...}{}{}{}{}
+{112}{Lecz coś się stało? Mówiłeś, że polowano na twoje plemię...?}{}{5}{}{114}{}
+{114}{Tak. Cztery zimy temu, ciepłokrwiści przybyli na nasze bagna i zastawiali śmiertelne pułapki, strzelali do nas ze swej broni i zabierali ciała zabitych...}{Tak. Cztery zimy temu, ciepłokrwiści przybyli na nasze bagna i zastawiali śmiertelne pułapki, strzelali do nas ze swej broni i zabierali ciała zabitych...}{}{}{}{}
+{115}{Kim byli ci ciepłokrwiści? Mówiłeś, że nie były to elfy...}{}{5}{ra 1}{118}{}
+{116}{Kim byli ci ciepłokrwiści? Mówiłeś, że nie były to elfy...}{}{5}{ra -1}{123}{}
+{118}{Nie, nie elfy. [Przygląda ci się, potem obwąchuje powietrze przed tobą.] Wiem, że to nie byłeś ty, @PCNAME@, ale należeli do twojej rasy. Było ich wielu i jechali na dziwnych drewnianych stworach...}{Nie, nie elfy. [Przygląda ci się, potem obwąchuje powietrze przed tobą.] Wiem, że to nie byłaś ty, @PCNAME@, ale należeli do twojej rasy. Było ich wielu i jechali na dziwnych drewnianych stworach...}{}{}{}{}
+{119}{Rozumiem. Ludzie na wozach. Skąd przyjechali?}{}{5}{}{133}{}
+{120}{Mówiłeś, że robili coś z ciałami zabitych. Co?}{}{5}{}{128}{}
+{121}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lf5 1, lc3 2, fl 105}
+{123}{Byli podobni do elfów, ale trochę ciemniejsi i nie tak wysocy. Nie znali słów mocy, ale mieli dziwną broń i jechali na dziwnych, drewnianych potworach...}{Byli podobni do elfów, ale trochę ciemniejsi i nie tak wysocy. Nie znali słów mocy, ale mieli dziwną broń i jechali na dziwnych, drewnianych potworach...}{}{}{}{}
+{124}{Rozumiem. Ludzie na wozach. Skąd przyjechali?}{}{5}{}{133}{}
+{125}{Mówiłeś, że robili coś z ciałami zabitych. Co?}{}{5}{}{128}{}
+{126}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lf5 1, lc3 3, fl 105}
+{128}{[Kan Kerai milknie na chwilę. W jego srebrnych oczach widzisz wzbierający gniew.] Obdzierali ich ze skóry, @PCNAME@. Obdzierali ze skóry naszych starszych, dzieci i kobiety, a potem wrzucali ich szczątki w bagno. Bez żadnych obrzędów żałobnych, bez przewodnika do Wężowych Ojców...}{[Kan Kerai milknie na chwilę. W jego srebrnych oczach widzisz wzbierający gniew.] Obdzierali ich ze skóry, @PCNAME@. Obdzierali ze skóry naszych starszych, dzieci i kobiety, a potem wrzucali ich szczątki w bagno. Bez żadnych obrzędów żałobnych, bez przewodnika do Wężowych Ojców...}{}{}{}{ru 2131}
+{129}{O bogowie... Kłusownicy. Bardzo mi przykro, Kan Kerai...}{}{5}{}{155}{re +10}
+{130}{Tak. Ponoć ze skóry Bedokaan wyrabia się doskonałe waliz...}{}{5}{}{137}{re -10}
+{131}{Ale ten elf! On tutaj nic nie zawinił...}{}{5}{}{141}{}
+{133}{Z południa. Przybyli z południa, przez góry, na Mroczne Bagna. A ziemia krzyczy wszędzie, gdzie jej dotkną. Nie znają drogi tej ziemi ani drogi zimnej krwi. I nic ich to nie obchodzi...}{Z południa. Przybyli z południa, przez góry, na Mroczne Bagna. A ziemia krzyczy wszędzie, gdzie jej dotkną. Nie znają drogi tej ziemi ani drogi zimnej krwi. I nic ich to nie obchodzi...}{}{}{}{}
+{134}{Mówiłeś, że robili coś z ciałami zabitych. Co?}{}{5}{}{128}{}
+{135}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lf5 1, lc3 4, fl 105}
+{137}{Co? Twoje słowa bezczeszczą pamięć mojego ludu, święty gadzi sen. Wszyscy NAPRAWDĘ jesteście tacy sami, ciepłokrwisty! Zniszczę cię razem z tym elfem!}{Co? Twoje słowa bezczeszczą pamięć mojego ludu, święty gadzi sen. Wszyscy NAPRAWDĘ jesteście tacy sami, ciepłokrwista! Zniszczę cię razem z tym elfem!}{}{}{}{}
+{138}{Nie! To było tylko spostrzeżenie! Zaczekaj!}{}{5}{}{141}{}
+{139}{Tak jakbyś miał odwagę się ze mną zmierzyć, jaszczurze...}{}{5}{}{}{co, fl 80}
+{141}{Nie! Nie będę już dłużej słuchać! Wytoczę wojnę wszystkim ciepłokrwistym! Najpierw tym niecnym "ludziom", a potem elfom! Kan Kerai pomści swój lud...!}{Nie! Nie będę już dłużej słuchać! Wytoczę wojnę wszystkim ciepłokrwistym! Najpierw tym niecnym "ludziom", a potem elfom! Kan Kerai pomści swój lud...!}{}{}{}{}
+{142}{Zaczekaj! To nie jest konieczne! Tylko ci kłusownicy są źli!}{}{5}{}{145}{}
+{143}{Twoja wojna zakończy się na mnie, Kerai...}{}{5}{}{}{co, fl 80}
+{145}{Twoje słowa są puste, ciepłokrwisty. Chcesz udowodnić swoją niewinność? Niewinność tego elfa? Musisz więc zabić tych podłych ludzi. Musisz ich zabić i wrócić do mnie. Tylko wtedy elf pójdzie wolno...}{Twoje słowa są puste, ciepłokrwista. Chcesz udowodnić swoją niewinność? Niewinność tych elfów? Musisz więc zabić tych podłych ludzi. Musisz ich zabić i wrócić do mnie. Tylko wtedy te elfy pójdą wolno...}{}{}{}{qu1080 1}
+{146}{Niech więc tak będzie. Zrobię to.}{}{5}{}{152}{lf1 1, qu1080 2, gf2159 1}
+{147}{Nie ma mowy. Nie będę zabijać swoich, choćby byli najgorsi...}{}{5}{ra 1}{}{lf1 1, fl 150}
+{148}{Dla nikogo nie zostanę mordercą...}{}{5}{ra -1}{}{lf1 1, fl 150}
+{150}{Dobrze. Odejdź więc stąd. Będę prowadził wojnę, a ciepła krew będzie płynąć rzekami...}{Dobrze. Odejdź więc stąd. Będę prowadził wojnę, a ciepła krew będzie płynąć rzekami...}{}{}{}{}
+{152}{Naprawdę? [Bedokaanin wydaje się zdziwiony.] Dobrze. Oto gdzie ich ostatnio widziano. [Wskazuje miejsce na twojej mapie, niedaleko od tego, w którym się znajdujesz.] Zabij ich wszystkich i wróć do mnie...}{Naprawdę? [Bedokaanin wydaje się być zdziwiony.] Dobrze. Oto gdzie ich ostatnio widziano. [Wskazuje miejsce na twojej mapie, niedaleko od tego, w którym się znajdujesz.] Zabij ich wszystkich i wróć do mnie...}{}{}{}{mm 35}
+{153}{E:}{}{5}{}{0}{}
+{155}{Wierzę twoim słowom, @PCNAME@. Być może TY jesteś inny, może TY mógłbyś ujrzeć zimne wizje. Będę żałował, że muszę prowadzić wojnę przeciwko wszystkim ciepłokrwistym, jeśli jest wśród nich choć jeden taki jak ty. Lecz mimo to będę walczył...}{Wierzę twoim słowom, @PCNAME@. Być może TY jesteś inna, może TY mogłabyś ujrzeć zimne wizje. Będę żałował, że muszę prowadzić wojnę przeciwko wszystkim ciepłokrwistym, jeśli jest wśród nich choć jedna taka jak ty. Lecz mimo to będę walczył...}{}{}{}{}
+{156}{Wojna? Ale to tylko ci ludzie...!}{}{5}{}{160}{}
+{157}{Nie radzę, Kan Kerai. Przegrasz...}{}{5}{}{166}{}
+{160}{Wiem, lecz tylko rozlew ciepłej krwi może przynieść zadośćuczynienie. Ludzie będą ginąć, a potem całe ich potomstwo, dopóki żaden nie zostanie już żywy. Tylko to może uciszyć gniew Wężowych Ojców. Elfy także są ciepłokrwiste. One też muszą zginąć...}{Wiem, lecz tylko rozlew ciepłej krwi może przynieść zadośćuczynienie. Ludzie będą ginąć, a potem całe ich potomstwo, dopóki żaden nie zostanie już żywy. Tylko to może uciszyć gniew Wężowych Ojców. Elfy także są ciepłokrwiste. One też muszą zginąć...}{}{}{}{}
+{161}{Proszę! Musisz pozwolić mi cię przekonać...}{}{5}{ps 12}{182}{}
+{162}{Proszę! Musisz pozwolić mi cię przekonać...}{}{5}{ps -11}{173}{}
+{163}{Czy ta groźba dotyczy też mnie, Kan Kerai? Lepiej tego nie rób...}{}{5}{}{166}{re -5}
+{164}{Cóż, chyba musisz podążać własną ścieżką. Rób jak uważasz...}{}{5}{}{}{lf1 1, fl 150}
+{166}{[Robi pół kroku w twoją stronę, jego dłoń drży nad mieczem.] Myślę, że w swoim czasie do tego dojdzie, @PCNAME@. Czy może wolałbyś się ze mną zmierzyć już teraz? Będę z tobą walczył tutaj, honorowo, według zasad zimnej krwi...}{[Robi pół kroku w twoją stronę, jego dłoń drży nad mieczem.] Myślę, że w swoim czasie do tego dojdzie, @PCNAME@. Czy może wolałabyś się ze mną zmierzyć już teraz? Będę z tobą walczył tutaj, honorowo, według zasad zimnej krwi...}{}{}{}{}
+{167}{Nie! Musisz pozwolić mi przekonać cię, że wojna jest szaleństwem!}{}{5}{ps 12}{182}{}
+{168}{Nie! Musisz pozwolić mi przekonać cię, że wojna jest szaleństwem!}{}{5}{ps -11}{173}{}
+{169}{Tak. Teraz jest równie dobry moment jak każdy inny. Żegnaj, Kan Kerai...}{}{5}{}{}{co, fl 171}
+{171}{Dobrze. Masz zimnokrwiste serce, @PCNAME@. Życzę powodzenia, gdy spotkasz Wężowych Ojców...}{Dobrze. Masz zimnokrwiste serce, @PCNAME@. Życzę powodzenia, gdy spotkasz Wężowych Ojców...}{}{}{}{}
+{173}{Nie. Żadne słowa nie zawrócą mnie z drogi, którą obrałem. Muszę wytoczyć wojnę ciepłokrwistym. Chyba że... [Waha się.]}{Nie. Żadne słowa nie zawrócą mnie z drogi, którą obrałem. Muszę wytoczyć wojnę ciepłokrwistym. Chyba że... [Waha się.]}{}{}{}{}
+{174}{Chyba że co? Co można zrobić?}{}{5}{}{176}{}
+{175}{Rozumiem. Pozostawiam cię więc twemu losowi...}{}{5}{}{}{lf1 1, fl 150}
+{176}{Możesz zapłacić cenę, której żądają Wężowi Ojcowie, @PCNAME@. Jeżeli jeden z ciepłokrwistych zabiłby odpowiedzialnych, nie musiałbym wypowiadać wojny im wszystkim. Droga zimnej krwi dopuszcza takie zadośćuczynienie. Jeżeli zabijesz tych kłusowników, uwolnię elfa i zawrócę z wojennej ścieżki. Zrobisz to?}{Możesz zapłacić cenę, której żądają Wężowi Ojcowie, @PCNAME@. Jeżeli jeden z ciepłokrwistych zabiłby odpowiedzialnych, nie musiałbym wypowiadać wojny im wszystkim. Droga zimnej krwi dopuszcza takie zadośćuczynienie. Jeżeli zabijesz tych kłusowników, uwolnię elfa i zawrócę z wojennej ścieżki. Zrobisz to?}{}{}{}{}
+{177}{Już nie żyją. Zginęli z mojej ręki...}{}{5}{gf2150 1}{319}{}
+{178}{Tak, zrobię to...}{}{5}{gf2150 0}{152}{lf1 1, qu1080 2, gf2159 1}
+{179}{Zapomnij o tym. Nie będę zabijać swoich, choćby byli najgorsi...}{}{5}{ra 1, gf2150 0}{}{lf1 1, fl 150}
+{180}{Dla nikogo nie zostanę mordercą...}{}{5}{ra -1, gf2150 0}{}{lf1 1, fl 150}
+{182}{Jak, @PCNAME@? Szanuję twoje słowa i widzę w nich prawdę, lecz jak możesz zaprzeczyć temu, że to, co uczyniono mnie i mojemu ludowi, było złem? Czy nie zgadzasz się, że trzeba za to zapłacić?}{Jak, @PCNAME@? Szanuję twoje słowa i widzę w nich prawdę, lecz jak możesz zaprzeczyć temu, że to, co uczyniono mnie i mojemu ludowi, było złem? Czy nie zgadzasz się, że trzeba za to zapłacić?}{}{}{}{}
+{183}{Owszem, lecz nie wszyscy muszą zapłacić. Porozmawiajmy o elfach...}{}{5}{}{188}{lc1 0}
+{184}{Owszem, lecz jeśli wypowiesz wojnę ciepłokrwistym, zginiesz...}{}{5}{}{259}{}
+{185}{Owszem, chyba masz rację. Ale czy nie da się zrobić czegoś innego?}{}{5}{}{176}{}
+{186}{Jeżeli chcesz wojny, to możemy zacząć już teraz...}{}{5}{}{}{co, fl 171}
+{187}{E:}{}{5}{}{0}{}
+{188}{Tak, pomówmy o tym... Zarówno węże, jak i jaszczury pochodzą od Wężowych Ojców i żyją w gadzim śnie. Ludzie i elfy też są tacy sami, ciepłokrwiści, i w związku z tym żyją według tych samych zasad...}{Tak, pomówmy o tym... Zarówno węże, jak i jaszczury pochodzą od Wężowych Ojców i żyją w gadzim śnie. Ludzie i elfy też są tacy sami, ciepłokrwiści, i w związku z tym żyją według tych samych zasad...}{}{}{}{}
+{189}{Tylko zimnokrwisty może tak sądzić... posłuchaj mnie wreszcie...}{}{5}{}{265}{}
+{190}{Elfy mają własne zasady, inne niż zasady ludzi...}{}{5}{}{194}{                  }
+{191}{Zakładasz, że zasady zimnej krwi są dobre...}{}{5}{}{307}{}
+{192}{E:}{}{5}{}{0}{}
+{194}{O co ci chodzi? Czy nie mają gładkiej skóry jak ludzie, nie polują z bronią, nie noszą ubrań i nie używają wymyślnych słów? Wydają mi się tacy sami...}{O co ci chodzi? Czy nie mają gładkiej skóry jak ludzie, nie polują z bronią, nie noszą ubrań i nie używają wymyślnych słów? Wydają mi się tacy sami...}{}{}{}{}
+{195}{Elfy mieszkają na drzewach, zaś ludzie w domach z kamienia i drewna...}{}{5}{}{271}{}
+{196}{Cóż, na przykład mają inne uszy...}{}{5}{}{271}{}
+{197}{Nie... powiedziałeś, że elfy znają słowa mocy... większość ludzi ich nie zna...}{}{5}{}{200}{}
+{198}{E:}{}{5}{}{0}{}
+{200}{Tak... [Widzisz, że Kan Kerai jest trochę zmieszany.] My też znamy takie słowa, @PCNAME@. To stare moce związane z ziemią i wodą. Widzę, że elfy też mają te moce, choć są ciepłokrwiste...?}{Tak... [Widzisz, że Kan Kerai jest trochę zmieszany.] My też znamy takie słowa, @PCNAME@. To stare moce związane z ziemią i wodą. Widzę, że elfy też mają te moce, choć są ciepłokrwiste...?}{}{}{}{}
+{201}{Tak. Droga zimnej krwi nie jest jedyną...}{}{5}{}{277}{}
+{202}{Tak, ponieważ one też są związane ze swoją ziemią...}{}{5}{}{206}{}
+{203}{Być może zbyt szybko potępiłeś naturę ciepłej krwi...}{}{5}{}{277}{}
+{204}{E:}{}{5}{}{0}{}
+{206}{Rozumiem. [Kan Kerai nachyla do ciebie głowę.] W TWOICH słowach też kryje się moc, @PCNAME@. Być może masz rację co do tych elfów. Lecz co z ludźmi? Czemu Kan Kerai nie miałby z nimi walczyć...?}{Rozumiem. [Kan Kerai nachyla do ciebie głowę.] W TWOICH słowach też kryje się moc, @PCNAME@. Być może masz rację co do tych elfów. Lecz co z ludźmi? Czemu Kan Kerai nie miałby z nimi walczyć...?}{}{}{}{}
+{207}{Hmm. Powiedz mi o zimnej krwi, jaka ona jest...}{}{5}{}{212}{}
+{208}{Czy w gadzim śnie nie ma miejsca na litość...?}{}{5}{}{282}{}
+{209}{Może powinieneś być bardziej wyrozumiały dla ludzi. Nie są mądrzy...}{}{5}{}{282}{}
+{210}{E:}{}{5}{}{0}{}
+{212}{Bije w nas jedno serce, @PCNAME@. Dzielimy tę samą wiedzę, te same pragnienia. Spojrzeć w moje oczy znaczy tyle, co spojrzeć w oczy samych Wężowych Ojców. Czy rozumiesz? Jest nas wiele, lecz jesteśmy jednością.}{Bije w nas jedno serce, @PCNAME@. Dzielimy tę samą wiedzę, te same pragnienia. Spojrzeć w moje oczy znaczy tyle, co spojrzeć w oczy samych Wężowych Ojców. Czy rozumiesz? Jest nas wiele, lecz jesteśmy jednością.}{}{}{}{}
+{213}{Być może to TOBIE utrudnia zrozumienie nas...}{}{5}{}{287}{}
+{214}{Kan Kerai powinien poznać nową mądrość, NASZĄ mądrość...}{}{5}{}{287}{}
+{215}{Ludzie są różni, każdy ma inne serce. Niestety niektóre serca są mroczne...}{}{5}{}{218}{}
+{216}{E:}{}{5}{}{0}{}
+{218}{Ach. Mówisz, że ciepłokrwiste serce jest samotne i bije samotnie. Rozumiem, dlaczego elfy mogą być dobre, a ludzie źli. Ale jak niektórzy LUDZIE mogą być dobrzy, a inni źli? Czy krew płynąca w waszych żyłach nie jest tą samą krwią? Czy nie śnicie tego samego snu?}{Ach. Mówisz, że ciepłokrwiste serce jest samotne i bije samotnie. Rozumiem, dlaczego elfy mogą być dobre, a ludzie źli. Ale jak niektórzy LUDZIE mogą być dobrzy, a inni źli? Czy krew płynąca w waszych żyłach nie jest tą samą krwią? Czy nie śnicie tego samego snu?}{}{}{}{}
+{219}{To ważna różnica... to ludzkie serca TWORZĄ ich sny...}{}{5}{}{224}{}
+{224}{[Kan Kerai zastanawia się nad tym przez chwilę.] Ciekawe, @PCNAME@. Więc ci... kłusownicy... jak ich nazywasz, śnią zły sen. I dlatego zabijają mój lud. Lecz skąd mam wiedzieć, że większość ludzi nie jest taka jak oni, że jesteś SAM w swoim śnie?}{[Kan Kerai zastanawia się nad tym przez chwilę.] Ciekawe, @PCNAME@. Więc ci... kłusownicy... jak ich nazywasz, śnią zły sen. I dlatego zabijają mój lud. Lecz skąd mam wiedzieć, że większość ludzi nie jest taka jak oni, że jesteś SAMA w swoim śnie?}{}{}{}{}
+{225}{Musisz mi uwierzyć na słowo...}{}{5}{}{292}{}
+{226}{Gdyby tak było, czy pozwoliliby przeżyć komuś takiemu jak ja?}{}{5}{}{230}{}
+{227}{E:}{}{5}{}{0}{}
+{230}{Nie... natura jest twardym nauczycielem. Nawet pośród Bedokaan, jeśli ktoś nie słyszy Wężowych Ojców lub nie doświadcza zimnych wizji, to zostaje wygnany lub zabity. Sądzę, że tak samo jest pośród ciepłokrwistych...}{Nie... natura jest twardym nauczycielem. Nawet pośród Bedokaan, jeśli ktoś nie słyszy Wężowych Ojców lub nie doświadcza zimnych wizji, to zostaje wygnany lub zabity. Sądzę, że tak samo jest pośród ciepłokrwistych...}{}{}{}{}
+{231}{Sądzę, że to chyba częstsze wśród twojego ludu...}{}{5}{}{297}{}
+{232}{Jest tak. Są źli ludzie, lecz dobrych jest wiele więcej...}{}{5}{}{236}{}
+{233}{E:}{}{5}{}{0}{}
+{236}{Być może więc Kan Kerai musi wypowiedzieć wojnę jedynie tym kłusownikom. Jeżeli większość ludzi jest taka jak ty, @PCNAME@, to może droga ciepłej krwi jest dobrą drogą. Dziękuję, że mi to pokazałeś. Jestem ci bardzo wdzięczny.}{Być może więc Kan Kerai musi wypowiedzieć wojnę jedynie tym kłusownikom. Jeżeli większość ludzi jest taka jak ty, @PCNAME@, to może droga ciepłej krwi jest dobrą drogą. Dziękuję, że mi to pokazałaś. Jestem ci bardzo wdzięczny.}{}{}{}{}
+{237}{A elf? Czy może odejść stąd wolno?}{}{5}{}{242}{}
+{242}{Tak. Może wrócić do swego domu... nie zapomnij z nim porozmawiać, zanim odejdziesz, i przekaż mu, że jest wolny. Sam to naprawię i poślę elfom z lasu dary. @PCNAME@, dzięki tobie zawarliśmy pokój...}{Tak. Może wrócić do swego domu... nie zapomnij z nim porozmawiać, zanim odejdziesz, i przekaż mu, że jest wolny. Sam to naprawię i poślę elfom z lasu dary. @PCNAME@, dzięki tobie zawarliśmy pokój...}{}{}{}{gf2146 1, gf2692 1}
+{243}{Miło mi było pomóc...}{}{5}{}{248}{}
+{248}{Powiedz mi, @PCNAME@, co sprowadziło cię na te obce ziemie? Nie jesteś jednym z leśnych elfów, nie pochodzisz też z Mrocznych Bagien. Co cię tu do nas sprowadza?}{Powiedz mi, @PCNAME@, co sprowadziło cię na te obce ziemie? Nie jesteś jedną z leśnych elfów, nie pochodzisz też z Mrocznych Bagien. Co cię tu do nas sprowadza?}{}{}{}{}
+{249}{Przykro mi, Kan Kerai, ale to jest brzemię, które muszę dźwigać samotnie...}{}{5}{}{252}{}
+{250}{To długa historia... [Opowiedz mu wszystko, co się zdarzyło.]}{}{5}{}{255}{}
+{252}{Oczywiście. Każdy musi śnić własny sen. Szczęśliwej drogi, @PCNAME@. Niech szczęście ci sprzyja, gdziekolwiek się udasz...}{Oczywiście. Każdy musi śnić własny sen. Szczęśliwej drogi, @PCNAME@. Niech szczęście ci sprzyja, gdziekolwiek się udasz...}{}{}{}{}
+{253}{E:}{}{5}{}{0}{lf2 1}
+{255}{Nie wiem zbyt wiele o świecie poza Mrocznymi Bagnami, lecz Bedokaanie to wojownicy i kochamy tę ziemię jak żadną inną. Jeżeli zechcesz, ofiarowuję ci siłę mojego ludu. W wiosce znajdziesz niejakiego Waromona. Porozmawiaj z nim i jeśli się zgodzi, to możesz go zabrać ze sobą w swoją misję. Jest dzielny i zna słowa mocy...}{Nie wiem zbyt wiele o świecie poza Mrocznymi Bagnami, lecz Bedokaanie to wojownicy i kochamy tę ziemię jak żadną inną. Jeżeli zechcesz, ofiarowuję ci siłę mojego ludu. W wiosce znajdziesz niejakiego Waromona. Porozmawiaj z nim i jeśli się zgodzi, to możesz go zabrać ze sobą w swoją misję. Jest dzielny i zna słowa mocy...}{}{}{}{ru 2132, gf2154 1}
+{256}{Porozmawiam z nim. Do widzenia, Kan Kerai...}{}{5}{}{0}{lf2 1}
+{259}{Być może masz rację. Lecz tego właśnie spodziewałem się po twoich słowach. Ciepłokrwiści żyją w ciągłym strachu przed śmiercią, my nie. Żyjemy gadzim snem po obu stronach, @PCNAME@. Wojna jest chyba jedynym rozwiązaniem...}{Być może masz rację. Lecz tego właśnie spodziewałem się po twoich słowach. Ciepłokrwiści żyją w ciągłym strachu przed śmiercią, my nie. Żyjemy gadzim snem po obu stronach, @PCNAME@. Wojna jest chyba jedynym rozwiązaniem...}{}{}{}{}
+{260}{Nie! Nie wszyscy muszą płacić za to cenę! Porozmawiajmy najpierw o elfach...}{}{5}{}{188}{lc1 1}
+{261}{Chyba masz rację. Ale czy nie można zrobić czegoś innego?}{}{5}{}{176}{}
+{262}{Więc ty i ja powinniśmy od razu rozpocząć pierwszą bitwę...}{}{5}{}{}{co, fl 171}
+{263}{E:}{}{5}{}{0}{}
+{265}{Co wiesz o naturze zimnej krwi? Nie starasz się jej zrozumieć, @PCNAME@. Mówisz wciąż tylko puste słowa. Przykro mi, lecz myślę, że dojdzie do wojny... najpierw przeciw ludziom, potem przeciw elfom...}{Co wiesz o naturze zimnej krwi? Nie starasz się jej zrozumieć, @PCNAME@. Mówisz wciąż tylko puste słowa. Przykro mi, lecz myślę, że dojdzie do wojny... najpierw przeciw ludziom, potem przeciw elfom...}{}{}{}{}
+{266}{Zaczekaj! Elfy i ludzie się różnią... elfy mają własne zasady!}{}{5}{lc1 0}{194}{lc1 1}
+{267}{Zaczekaj! Elfy i ludzie się różnią... elfy mają własne zasady!}{}{5}{lc1 1}{307}{}
+{268}{Chyba masz rację. Ale czy nie można zrobić czegoś innego?}{}{5}{}{176}{}
+{269}{Jeżeli chcesz wojny, to wyzywam cię tu i teraz...}{}{5}{}{}{co, fl 171}
+{270}{E:}{}{5}{}{0}{}
+{271}{To wszystko detale, drobne różnice. Ja mówię o sercach i umysłach... snach ciepłej krwi. W tym elfy nie różnią się od ludzi, w swoich sercach i w swoich słowach...}{To wszystko detale, drobne różnice. Ja mówię o sercach i umysłach... snach ciepłej krwi. W tym elfy nie różnią się od ludzi, w swoich sercach i w swoich słowach...}{}{}{}{}
+{272}{Nie... powiedziałeś, że elfy znają słowa mocy... ludzie nie...}{}{5}{lc1 0}{200}{lc1 1}
+{273}{Nie... powiedziałeś, że elfy znają słowa mocy... ludzie nie...}{}{5}{lc1 1}{307}{}
+{274}{E:}{}{5}{}{}{}
+{277}{Czemu zakładasz, że nie słucham twoich słów? Czy masz mnie za bestię, bez rozumu, bez serca? Patrzysz ślepymi oczyma, @PCNAME@...}{Czemu zakładasz, że nie słucham twoich słów? Czy masz mnie za bestię, bez rozumu, bez serca? Patrzysz ślepymi oczyma, @PCNAME@...}{}{}{}{}
+{278}{Chodziło mi o to, że elfy też są związane ze swoją ziemią...}{}{5}{lc1 0}{206}{lc1 1}
+{279}{Chodziło mi o to, że elfy też są związane ze swoją ziemią...}{}{5}{lc1 1}{307}{}
+{280}{E:}{}{5}{}{0}{}
+{282}{Czemu Kan Kerai miałby okazywać ludziom litość lub im wybaczyć? Czy mordercy są tu i proszą nas o wybaczenie? Nie! Zrozumieją tylko śmierć... strach i śmierć...!}{Czemu Kan Kerai miałby okazywać ludziom litość lub im wybaczyć? Czy mordercy są tu i proszą nas o wybaczenie? Nie! Zrozumieją tylko śmierć... strach i śmierć...!}{}{}{}{}
+{283}{Pomóż mi zrozumieć gadzi sen...}{}{5}{lc1 0}{212}{lc1 1}
+{284}{Pomóż mi zrozumieć gadzi sen...}{}{5}{lc1 1}{307}{}
+{285}{E:}{}{5}{}{0}{}
+{287}{Ponownie zdaje się, że nie mówimy tym samym językiem. I może masz rację... nigdy nie będziemy śnić tych samych snów...}{Ponownie zdaje się, że nie mówimy tym samym językiem. I może masz rację... nigdy nie będziemy śnić tych samych snów...}{}{}{}{}
+{288}{Posłuchaj! Nie wszystkie ludzkie serca są takie same. Niestety niektóre są mroczne...}{}{5}{lc1 0}{218}{lc1 1}
+{289}{Posłuchaj! Nie wszystkie ludzkie serca są takie same. Niestety niektóre są mroczne...}{}{5}{lc1 1}{307}{}
+{290}{E:}{}{5}{}{0}{}
+{292}{Obawiam się, że to nie wystarczy. Choć twoje słowa są silne, nie są silniejsze niż wola Wężowych Ojców... musimy to ZOBACZYĆ...}{Obawiam się, że to nie wystarczy. Choć twoje słowa są silne, nie są silniejsze niż wola Wężowych Ojców... musimy to ZOBACZYĆ...}{}{}{}{}
+{293}{Gdyby wszyscy ludzie byli źli, czy pozwoliliby przeżyć komuś takiemu jak ja?}{}{5}{lc1 0}{230}{lc1 1}
+{294}{Gdyby wszyscy ludzie byli źli, czy pozwoliliby przeżyć komuś takiemu jak ja?}{}{5}{lc1 1}{307}{}
+{295}{E:}{}{5}{}{0}{}
+{297}{Dlaczego tak mówisz? Bo nie jesteśmy tacy jak ty? Jesteśmy dzicy? Twoje słowa zdradzają, co kryje się w twoim sercu, @PCNAME@...}{Dlaczego tak mówisz? Bo nie jesteśmy tacy jak ty? Jesteśmy dzicy? Twoje słowa zdradzają, co kryje się w twoim sercu, @PCNAME@...}{}{}{}{}
+{298}{Nie... chodziło mi o to, że niektórzy ludzie są źli, ale wielu jest dobrych...}{}{5}{lc1 0}{236}{lc1 1}
+{299}{Nie... chodziło mi o to, że niektórzy ludzie są źli, ale wielu jest dobrych...}{}{5}{lc1 1}{307}{}
+{300}{E:}{}{5}{}{0}{}
+{307}{Nie! Nie będę już dłużej słuchać! Musi być wojna! Chyba że... [Waha się, przyglądając ci się.]}{Nie! Nie będę już dłużej słuchać! Musi być wojna! Chyba że... [Waha się, przyglądając ci się.]}{}{}{}{lf6 1}
+{308}{Co?! Jest inne wyjście? Co jeszcze można zrobić?}{}{5}{}{176}{}
+{310}{O co chodzi, ciepłokrwisty? Czego ode mnie chcesz?}{O co chodzi, ciepłokrwista? Czego ode mnie chcesz?}{}{}{}{}
+{311}{Czy na pewno nie uda się ciebie przekonać, że wojna nie jest rozwiązaniem?}{}{5}{ps 12}{182}{}
+{312}{Czy na pewno nie uda się ciebie przekonać, że wojna nie jest rozwiązaniem?}{}{5}{ps -11}{173}{}
+{313}{Co muszę zrobić, aby uwolnić uwięzionego elfa?}{}{5}{qu1080 1, gf2150 0}{176}{}
+{314}{Muszę jeszcze zabić wszystkich kłusowników, Kan Kerai...}{}{5}{qu1080 2, gf2150 0}{317}{}
+{315}{Kłusownicy zginęli z mojej ręki, Kan Kerai...}{}{5}{gf2150 1}{319}{}
+{316}{E:}{}{5}{}{0}{}
+{317}{Więc zrób to i wróć do mnie...}{Więc zrób to i wróć do mnie...}{}{}{}{}
+{318}{E:}{}{5}{}{0}{}
+{319}{Tak? To dobrze... może twoje ciepłokrwiste serce jednak nie jest złe... może odróżnia dobro od zła. Twoje czyny uwolniły tego elfa i zapobiegły wojnie między ludzkością a Bedokaanami, ciepłokrwisty. Nie zapomnij porozmawiać z elfem, zanim odejdziesz i powiedz mu, że jest wolny...}{Tak? To dobrze... może twoje ciepłokrwiste serce jednak nie jest złe... może odróżnia dobro od zła. Twoje czyny uwolniły tego elfa i zapobiegły wojnie między ludzkością a Bedokaanami, ciepłokrwista. Nie zapomnij porozmawiać z elfem, zanim odejdziesz i powiedz mu, że jest wolny...}{}{}{}{gf2146 1, qu1080 4}
+{320}{To mnie cieszy, Kan Kerai. Ci, którzy zginęli z mojej ręki, zasłużyli na to...}{}{5}{}{323}{}
+{321}{Okoliczności wymusiły ten czyn, ale KAŻDE morderstwo jest złe...}{}{5}{}{326}{}
+{323}{Owszem. Być może pewnego dnia wyśnisz gadzi sen, @PCNAME@. Niech ci się wiedzie w podróży...}{Owszem. Być może pewnego dnia wyśnisz gadzi sen, @PCNAME@. Niech ci się wiedzie w podróży...}{}{}{}{lf3 1}
+{324}{E:}{}{5}{}{0}{}
+{326}{Więc nie rozumiesz drogi zimnej krwi. Może tak jest lepiej. Niech ci się wiedzie w podróży, @PCNAME@...}{Więc nie rozumiesz drogi zimnej krwi. Może tak jest lepiej. Niech ci się wiedzie w podróży, @PCNAME@...}{}{}{}{lf3 1}
+{327}{E:}{}{5}{}{0}{}
+{329}{Powodzenia, @PCNAME@. Niech poprowadzą ciebie Wężowi Ojcowie...}{Powodzenia, @PCNAME@. Niech poprowadzą ciebie Wężowi Ojcowie...}{}{}{}{}
+{331}{Życzę ci szczęścia, @PCNAME@. Naprawdę masz zimnokrwiste serce...}{Życzę ci szczęścia, @PCNAME@. Naprawdę masz zimnokrwiste serce...}{}{}{}{}
+{334}{Po co tu wróciłeś, ciepłokrwisty? Czego ode mnie chcesz?}{Po co tu wróciłaś, ciepłokrwista? Czego ode mnie chcesz?}{}{}{}{}
+{335}{Chcę kontynuować naszą rozmowę...}{}{5}{}{338}{}
+{336}{E:}{}{5}{}{0}{}
+{338}{A o czym mielibyśmy rozmawiać, ciepłokrwisty morderco?}{A o czym mielibyśmy rozmawiać, ciepłokrwista morderczyni?}{}{}{}{}
+{339}{Przecież ty nawet mnie nie znasz...}{}{5}{lc2 1}{9}{}
+{340}{Jaka jest moja przewina?}{}{5}{lc2 2}{20}{}
+{341}{Dlaczego tak mnie nazywasz...?}{}{5}{lc2 3}{26}{}
+{342}{Proszę... próbuję tylko zrozumieć wasze zwyczaje...}{}{5}{lc2 4}{32}{}
+{343}{Proszę, wyjaśnij mi wasze wierzenia...}{}{5}{lc2 5}{38}{}
+{344}{Mówiłeś, że ktoś poluje na twoje plemię?}{}{5}{lc2 6}{44}{}
+{345}{A co zrobiły wam elfy?}{}{5}{lc2 7}{49}{}
+{346}{Czy elfy was skrzywdziły? Zaatakowały?}{}{5}{lc2 8}{55}{}
+{347}{Chcę naprawić tę krzywdę! Nie jestem twoim wrogiem...}{}{5}{lc2 9}{60}{}
+{348}{Mam już dość twoich obelg. Zabiję cię, jaszczurko...}{}{5}{}{}{co, fl 80}
+{349}{E:}{}{5}{}{0}{}
+{351}{Witaj, @PCNAME@. Czy możemy znów porozmawiać o drodze ciepłej krwi?}{Witaj, @PCNAME@. Czy możemy znów porozmawiać o drodze ciepłej krwi?}{}{}{}{}
+{352}{Tak. Ten elf... sądzę, że niesłusznie go uwięziliście...}{}{5}{lc3 1}{107}{}
+{353}{Chcę porozmawiać o tym, co się tu stało, Kan Kerai...}{}{5}{lc3 1}{111}{}
+{354}{Ciepłokrwiści, którzy zabili twoich braci... to nie były elfy?}{}{5}{lc3 2}{118}{}
+{355}{Ciepłokrwiści, którzy zabili twoich braci... to nie były elfy?}{}{5}{lc3 3}{123}{}
+{356}{Ci ludzie, którzy zabili twoich pobratymców... skąd oni byli?}{}{5}{lc3 4}{133}{}
+{357}{E:}{}{5}{}{0}{}
+

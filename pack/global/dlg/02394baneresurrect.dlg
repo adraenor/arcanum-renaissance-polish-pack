@@ -1,0 +1,16 @@
+{1}{Masz szczęście, że mnie wskrzesiłeś. Nie chciałbyś, żeby mój duch cię nawiedzał, zaręczam.}{Masz szczęście, że mnie wskrzesiłaś. Nie chciałabyś, żeby mój duch cię nawiedzał, zaręczam.}{}{1}{}{}
+{2}{Nie musisz dziękować, naprawdę. Czy znów do mnie dołączysz?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Ty dołączyć.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Znów pójdę za tobą w bój.}{Znów pójdę za tobą w bój.}{}{2}{}{}
+{11}{Chodźmy więc.}{}{5}{}{-10}{}
+{12}{Dobra.}{}{-4}{}{-10}{}
+{15}{Zostaw mnie teraz w spokoju.}{Zostaw mnie teraz w spokoju.}{}{3}{}{}
+{16}{E:}{}{1}{}{0}{}
+{20}{Aaaaaaa! Co za ból! Ten ból... jest zbyt silny... proszę, uwolnij mnie...}{Aaaaaaa! Co za ból! Ten ból... jest zbyt silny... proszę, uwolnij mnie...}{}{4}{}{}
+{25}{Czego chcesz tym razem?}{Czego chcesz tym razem?}{}{5}{}{}
+{26}{Czy znów do mnie dołączysz?}{}{5}{}{15}{jo 0 10}
+{27}{Ty dołączyć.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{Masz szczęście, że mnie wskrzesiłeś. Nie chciałbyś, żeby mój duch cię nawiedzał, zaręczam.}{Masz szczęście, że mnie wskrzesiłaś. Nie chciałabyś, żeby mój duch cię nawiedzał, zaręczam.}{}{}{}{}
+

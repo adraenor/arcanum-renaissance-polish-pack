@@ -1,0 +1,149 @@
+{1}{Witam pana. Czym mogę służyć?}{Witam panią. Czym mogę służyć?}{}{}{}{}
+{2}{Co to za miejsce, jeśli wolno spytać?}{}{5}{lf14 0}{13}{lf14 1}
+{3}{K:}{}{5}{lf14 1}{48}{}
+{4}{Moja głooodna.}{}{-4}{qu1021 0}{0}{fl 115}
+{5}{Szukać człowiek co się nazywać T-e-r-w-i-l-l-i-g-e-r.}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{lf13 1}
+{6}{G:}{G:}{}{}{}{}
+{7}{Moja głooodna.}{}{-4}{qu1021 0}{0}{fl 115}
+{8}{Uch... Cześć.}{}{-4}{lf13 1}{0}{fl 115}
+{9}{Szukać człowiek co się nazywać T-e-r-w-i-l-l-i-g-e-r. Grzecznie prosić?}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{}
+{10}{K:}{}{5}{}{48}{}
+{11}{E:}{}{1}{}{0}{}
+{12}{Wybacz, panie, ale najlepiej będzie, jeśli poczekasz i przyjdziesz porozmawiać ze mną rano.}{Wybacz, pani, ale najlepiej będzie, jeśli poczekasz i przyjdziesz porozmawiać ze mną rano. }{}{}{}{}
+{13}{To wspaniałe miejsce zwie się Archiwum. Gromadzimy tu wszelką wiedzę. Znajdują się tu spisy ludności, a także tom za tomem archiwalnych dokumentów.}{To wspaniałe miejsce zwie się Archiwum. Gromadzimy tu wszelką wiedzę. Znajdują się tu spisy ludności, a także tom za tomem archiwalnych dokumentów.}{}{}{}{}
+{14}{Spis ludności? Co to jest?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{15}{Czy może mi pani powiedzieć, od ilu lat prowadzi się spis?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{16}{Jakie informacje zawarte są w archiwach?}{}{5}{lf3 0}{36}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{Spis ludności to po prostu spis osób zamieszkujących cywilizowany kontynent, a do celów podatkowych zapisana jest tam także wartość ich posiadłości.}{Spis ludności to po prostu spis osób zamieszkujących cywilizowany kontynent, a do celów podatkowych zapisana jest tam także wartość ich posiadłości.}{}{}{}{}
+{19}{Czy może mi pani powiedzieć, od ilu lat prowadzi się spis?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{20}{Jakie informacje zawarte są w archiwach?}{}{5}{lf3 0}{36}{}
+{21}{K:}{}{5}{}{48}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Tak się niestety niefortunnie złożyło, że dokładny spis cywilizowanego kontynentu mamy dopiero od 20 lat. Jakkolwiek trzeba dodać, że jeżeli chodzi o Tarant, to mamy dane sprzed nawet 200 lat.}{Tak się niestety niefortunnie złożyło, że dokładny spis cywilizowanego kontynentu mamy dopiero od 20 lat. Jakkolwiek trzeba dodać, że jeżeli chodzi o Tarant, to mamy dane sprzed nawet 200 lat.}{}{}{}{}
+{24}{Spis ludności? Co to jest?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{25}{Jakie informacje zawarte są w archiwach?}{}{5}{lf3 0}{36}{}
+{26}{Co pani rozumie przez "cywilizowany"?}{}{5}{ra -1}{30}{}
+{27}{Co pani rozumie przez "cywilizowany"?}{}{5}{ra 1}{33}{}
+{28}{K:}{}{5}{}{48}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Och! Proszę mi wybaczyć, proszę pana. Nie chciałam urazić. Pozwoli pan, że wyjaśnię. Spisy ludności prowadzi się wyłącznie w miastach i większych królestwach. Do dziś nie przeprowadzono spisu ludności pogranicza, obejmującego elfie wioski, hordy orków i odległe osady niziołków.}{Och! Proszę mi wybaczyć, proszę pani. Nie chciałam urazić. Pozwoli pani, że wyjaśnię. Spisy ludności prowadzi się wyłącznie w miastach i większych królestwach. Do dziś nie przeprowadzono spisu ludności pogranicza, obejmującego elfie wioski, hordy orków i odległe osady niziołków.}{}{}{}{}
+{31}{K:}{}{5}{}{48}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Spisy ludności prowadzi się wyłącznie w miastach i większych królestwach. Do dziś nie przeprowadzono spisu ludności pogranicza, obejmującego elfie wioski, hordy orków i odległe osady niziołków.}{Spisy ludności prowadzi się wyłącznie w miastach i większych królestwach. Do dziś nie przeprowadzono spisu ludności pogranicza, obejmującego elfie wioski, hordy orków i odległe osady niziołków.}{}{}{}{}
+{34}{K:}{}{5}{}{48}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{Archiwa zawierają ogromną ilość informacji. Większość z nich stanowią akty własności i inne dokumenty prawne, ale znajdziesz tam również gazety.}{Archiwa zawierają ogromną ilość informacji. Większość z nich stanowią akty własności i inne dokumenty prawne, ale znajdziesz tam również gazety.}{}{}{}{}
+{37}{Spis ludności? Co to jest?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{38}{Czy może mi pani powiedzieć, od ilu lat prowadzi się spis?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{39}{Gazety?}{}{5}{}{42}{}
+{40}{K:}{}{5}{}{48}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{Tak. To niezwykle ciekawy projekt, którego się podjęliśmy. Od 120 lat archiwizujemy każdą gazetę. Okazały się wyjątkowym źródłem do badań nad wieloma tematami, bo zawierają mnóstwo informacji. W naszych archiwach przechowujemy wszystko - od przyciągających uwagę nagłówków po nekrologi z ostatnich 120 lat.}{Tak. To niezwykle ciekawy projekt, którego się podjęliśmy. Od 120 lat archiwizujemy każdą gazetę. Okazały się wyjątkowym źródłem do badań nad wieloma tematami, bo zawierają mnóstwo informacji. W naszych archiwach przechowujemy wszystko - od przyciągających uwagę nagłówków po nekrologi z ostatnich 120 lat.}{}{}{}{lf3 1}
+{43}{Niesamowite. To musi wymagać ogromnej przestrzeni do przechowywania.}{}{5}{}{45}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{Nie aż tak, jak ktoś mógłby przypuszczać. Zanim przed 30 laty powstała zautomatyzowana prasa drukarska, gazety były wydawane raz na miesiąc czy dwa.}{Nie aż tak, jak ktoś mógłby przypuszczać. Zanim przed 30 laty powstała zautomatyzowana prasa drukarska, gazety były wydawane raz na miesiąc czy dwa.}{}{}{}{}
+{46}{K:}{}{5}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Ależ oczywiście, szanowny panie. Jestem do pańskiej dyspozycji.}{Ależ oczywiście, szanowna pani. Jestem do pani dyspozycji.}{}{}{}{}
+{49}{Co to za miejsce, jeśli wolno spytać?}{}{5}{lf14 0}{13}{lf14 1}
+{50}{Spis ludności? Co to jest?}{}{-9}{lf1 0,lf14 1}{18}{lf1 1,lf7 1}
+{51}{Czy może mi pani powiedzieć, od ilu lat prowadzi się spis?}{}{10}{lf2 0,lf14 1}{23}{lf2 1, lf7 1}
+{52}{Jakie informacje zawarte są w archiwach?}{}{5}{lf3 0,lf14 1}{36}{lf3 1}
+{53}{Czy mogłaby pani znaleźć dla mnie nekrolog?}{}{5}{lf12 0,gf1068 1,qa1021 1,lf3 1,lf14 1, ss10, ss-10}{58}{lf12 1}
+{54}{Czy może pani pomóc mi znaleźć konkretną osobę?}{}{5}{lf7 1}{68}{}
+{55}{Czy w waszych archiwach są jakieś książki?}{}{5}{qa1022 1,lf3 1,lf8 0,lf14 1}{63}{lf8 1}
+{56}{Czy może pani sprawdzić dla mnie pewien nekrolog?}{}{5}{lf9 1, qb1021 3}{58}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{To wchodzi w zakres moich obowiązków. Proszę podać imię i nazwisko zmarłej osoby oraz datę jej śmierci.}{To wchodzi w zakres moich obowiązków. Proszę podać imię i nazwisko zmarłej osoby oraz datę jej śmierci.}{}{}{}{}
+{59}{Śmierci?}{}{-9}{}{61}{}
+{60}{Renford A. Terwilliger, zmarły 5.11.1804.}{}{10}{}{93}{lf6 1}
+{61}{Kiedy umarła ta osoba?}{Kiedy umarła ta osoba?}{}{}{}{}
+{62}{Och. Renford A. Terwilliger. Zmarł 5.11.1804.}{}{5}{}{93}{lf6 1}
+{63}{Jeśli szuka pan książek, powinien pan zajrzeć do Biblioteki Tarantu. Ma ona obszerny księgozbiór.}{Jeśli szuka pani książek, to proszę sprawdzić w Bibliotece Taranckiej. Oni mają obszerny księgozbiór.}{}{}{}{}
+{64}{K:}{}{5}{}{48}{}
+{65}{E:}{}{5}{}{0}{}
+{66}{Spróbuję pomóc. W jakim mieście rezyduje ta osoba?}{Spróbuję pomóc. W jakim mieście rezyduje ta osoba?}{}{}{}{}
+{67}{W Tarancie.}{}{5}{}{68}{}
+{68}{Czy mogę prosić o imię i nazwisko tej osoby?}{Czy mogę prosić o imię i nazwisko tej osoby?}{}{}{}{}
+{69}{Renford A. Terwilliger.}{}{5}{qa1021 1, ss10, ss-10}{74}{lf4 1}
+{70}{Gilbert Bates.}{}{5}{lf10 0,ss2, ss-3}{99}{lf10 1}
+{71}{Cedric Appleby.}{}{5}{lf11 0, gf1069 1}{109}{lf11 1}
+{72}{[Więcej]}{}{5}{}{134}{}
+{73}{Nikt w szczególności. Może jeszcze kilka pytań...?}{}{5}{}{48}{}
+{74}{[Urzędniczka zaczyna przeglądać archiwa.]}{[Urzędniczka zaczyna przeglądać archiwa.]}{}{}{}{}
+{75}{[Czekaj]}{}{5}{lf6 0}{78}{}
+{76}{[Czekaj]}{}{5}{lf6 1}{91}{}
+{77}{[Odejdź]}{}{5}{}{0}{lf13 0. Lf9 1}
+{78}{Przykro mi, proszę pana, ale nikt o tym nazwisku nie mieszka w Tarancie.}{Przykro mi, proszę pani, ale nikt o tym nazwisku nie mieszka w Tarancie.}{}{}{}{}
+{79}{Czy można sprawdzić starsze akta?}{}{5}{lf4 1,lf2 1, lf5 0}{85}{}
+{80}{Powiedziano mi, że można go znaleźć w Tarancie.}{}{5}{lf4 1}{82}{}
+{81}{Czy może pani sprawdzić inne daty?}{}{5}{lf5 1}{85}{}
+{82}{Niestety spis nie jest w 100% dokładny. Może warto sprawdzić starsze dane.}{Niestety spis nie jest w 100% dokładny. Może warto sprawdzić starsze dane.}{}{}{}{}
+{83}{K:}{}{5}{}{48}{}
+{84}{Tak. Może powinniśmy.}{}{5}{}{85}{}
+{85}{Dobrze, proszę pana. Jak daleko w przeszłość chce pan szukać?}{Dobrze, proszę pani. Jak daleko w przeszłość chce pani szukać?}{}{}{}{lf5 1}
+{86}{5 lat temu.}{}{5}{}{74}{}
+{87}{Od 5 do 10 lat temu.}{}{5}{}{74}{}
+{88}{Od 10 do 50 lat temu.}{}{5}{}{74}{}
+{89}{Od 50 do 100 lat temu.}{}{5}{}{74}{lf 6 1}
+{90}{Od 100 do 200 lat temu.}{}{5}{}{74}{}
+{91}{Och! Dobra wiadomość, proszę pana! Renford A. Terwilliger, człowiek... Urodzenie: nieznane... Zmarł w 1804 roku... tutaj, w Tarancie. No proszę! To wyjaśnia, dlaczego nie znaleźliśmy go wśród żyjących mieszkańców Tarantu. Czy mam odszukać jego nekrolog?}{Och! Dobra wiadomość, proszę pani! Renford A. Terwilliger, człowiek... Urodzenie: nieznane... Zmarł w 1804 roku... tutaj, w Tarancie. No proszę! To wyjaśnia, dlaczego nie znaleźliśmy go wśród żyjących mieszkańców Tarantu. Czy mam odszukać jego nekrolog?}{}{}{}{}
+{92}{Tak, proszę.}{}{5}{}{93}{}
+{93}{[Urzędniczka zaczyna przeglądać archiwa.]}{[Urzędniczka zaczyna przeglądać archiwa.]}{}{}{}{}
+{94}{[Czekaj]}{}{5}{lf6 1}{96}{}
+{95}{[Odejdź]}{}{5}{}{0}{lf13 0. Lf9 1}
+{96}{Ach, tak... już mamy. Ahem... 5.11.1804 - Renford A. Terwilliger, autor książki "T'sen-Ang: Groza wśród Mrocznych Elfów", został dziś znaleziony martwy w swoim domu. Jego śmierć nastąpiła w tajemniczych okolicznościach. Władze wzywają do dalszego śledztwa... Ojej, cóż za straszny incydent.}{Ach, tak... już mamy. Ahem... 5.11.1804 - Renford A. Terwilliger, autor książki "T'sen-Ang: Groza wśród Mrocznych Elfów", został dziś znaleziony martwy w swoim domu. Jego śmierć nastąpiła w tajemniczych okolicznościach. Władze wzywają do dalszego śledztwa... Ojej, cóż za straszny incydent.}{}{}{}{qu1021 4,qu1022 2,lf9 1, ss11}
+{97}{K:}{}{5}{}{48}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{[Urzędniczka patrzy na ciebie, jakbyś był szalony.] Ależ, proszę pana... wszyscy wiedzą, kim jest Gilbert Bates.}{[Urzędniczka patrzy na ciebie, jakbyś była szalona.] Ależ, proszę pani... wszyscy wiedzą, kim jest Gilbert Bates.}{}{}{}{}
+{100}{Kim on jest?}{}{5}{}{103}{}
+{101}{Ja nie wiem.}{}{5}{}{103}{}
+{102}{Proszę tak na mnie nie patrzeć!}{}{5}{}{106}{}
+{103}{Pan Bates jest najbogatszym człowiekiem świata! On wynalazł maszynę parową!}{Pan Bates jest najbogatszym człowiekiem świata! On wynalazł maszynę parową!}{}{}{}{}
+{104}{K:}{}{5}{}{48}{}
+{105}{E:}{}{5}{}{0}{}
+{106}{Proszę przyjąć moje przeprosiny. Po prostu zaskoczył mnie pan. Czy naprawdę nie wie pan, kim jest Gilbert Bates?}{Proszę przyjąć moje przeprosiny. Po prostu zaskoczyła mnie pani. Czy naprawdę nie wie pani kim jest Gilbert Bates?}{}{}{}{}
+{107}{Nie.}{}{5}{}{103}{}
+{108}{Zapomnijmy o tym.}{}{5}{}{0}{}
+{109}{[Urzędniczka zaczyna przeglądać archiwa.]}{[Urzędniczka zaczyna przeglądać archiwa.]}{}{}{}{}
+{110}{[Czekaj]}{}{5}{}{112}{}
+{111}{[Odejdź]}{}{5}{}{0}{lf11 0}
+{112}{Och, tak. Oto one, proszę pana... Te dokumenty wskazują, że Cedric Appleby mieszka obecnie w Tarancie. Wygląda na to, że prowadzi niewielką firmę produkującą silniki parowe. Niestety, konkurencja Gilberta Batesa daje mu się we znaki. Ma spore zaległe długi i kiepskie relacje handlowe. Jaka szkoda.}{Och, tak. Oto one, proszę pani... Te dokumenty wskazują, że Cedric Appleby mieszka obecnie w Tarancie. Wygląda na to, że prowadzi niewielką firmę produkującą silniki parowe. Niestety, konkurencja Gilberta Batesa daje mu się we znaki. Ma spore zaległe długi i kiepskie relacje handlowe. Jaka szkoda.}{}{}{}{}
+{113}{K:}{}{5}{}{48}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Archiwum nie jest miejscem dla ciebie. Proszę iść dalej.}{Archiwum nie jest miejscem dla ciebie. Proszę iść dalej.}{}{}{}{}
+{116}{Terwilliger? Niestety, potrzebuję więcej informacji, żeby przeprowadzić dokładne poszukiwania.}{Terwilliger? Niestety, potrzebuję więcej informacji, żeby przeprowadzić dokładne poszukiwania.}{}{}{}{}
+{117}{On zakopany. W ziemi.}{}{-4}{}{118}{}
+{118}{Ach... A czy znasz, mniej więcej, datę jego śmierci?}{Ach... Znasz może przybliżoną datę jego śmierci?}{}{}{}{}
+{119}{Eee?}{}{-4}{}{120}{}
+{120}{[Zastanawia się przez chwilę.] Jakieś numery?}{[Zastanawia się przez chwilę.] Jakieś numery?}{}{}{}{}
+{121}{5-1-1-1-8-0-4}{}{-4}{}{122}{}
+{122}{5.11.1804? Spróbuję znaleźć informacje w nekrologach.}{5.11.1804? Spróbuję znaleźć informacje w nekrologach.}{}{}{}{}
+{123}{[Czekaj]}{}{-4}{}{96}{}
+{132}{[Odejdź]}{}{-4}{}{0}{lf13 0}
+{134}{Przepraszam, jak nazywała się ta osoba?}{Przepraszam, jak nazywała się ta osoba?}{}{}{}{}
+{135}{Rorry Limes.}{}{5}{gf2111 1, gf2268 1}{154}{}
+{136}{Rorry Limes.}{}{5}{gf2111 0, gf2268 1}{154}{}
+{137}{Rorry Limes.}{}{5}{gf2111 1, gf2268 0}{154}{}
+{138}{Lawrence Brummond.}{}{5}{gf2318 1, lf15 0}{158}{lf15 1}
+{139}{Elmer Burbottom.}{}{5}{gf2520 1}{161}{}
+{140}{[Więcej]}{}{5}{}{146}{}
+{144}{Nikogo konkretnego. Mam jeszcze kilka pytań...}{}{5}{}{48}{}
+{146}{Proszę pana? Czy chciał pan kogoś znaleźć, czy nie?}{Proszę pani? Czy chciała pani kogoś znaleźć, czy nie?}{}{}{}{}
+{147}{Wendell Wellington.}{}{5}{gf2649 1}{164}{}
+{148}{Nikogo konkretnego. Mam jeszcze kilka pytań...}{}{5}{}{48}{}
+{149}{E:}{}{5}{}{0}{}
+{154}{Hmm. Popatrzmy... tak, jest ktoś o tym nazwisku. Brak obecnego adresu zamieszkania... ALE! Wygląda na to, że posiada budynek w dzielnicy magazynów. Ulica Mulligan Bone 57. Czy jest jeszcze coś?}{Hmm. Popatrzmy... tak, jest ktoś o tym nazwisku. Brak obecnego adresu zamieszkania... ALE! Wygląda na to, że posiada budynek w dzielnicy magazynów. Ulica Mulligan Bone 57. Czy jest jeszcze coś?}{}{}{}{ru 2148}
+{155}{Tak. Mam jeszcze parę pytań, jeśli nie ma pani nic przeciwko...}{}{5}{}{48}{}
+{156}{E:}{}{5}{}{0}{}
+{158}{Proszę chwilę zaczekać. [Przegląda dokumenty.] Tak, mam tu informacje o Lawrence'ie Brummondzie, choć nie jest mieszkańcem Tarantu. To artykuł w gazecie... Oto jego kopia dla pana...}{Proszę chwilę zaczekać. [Przegląda dokumenty.] Tak, mam tu informacje o Lawrence'ie Brummondzie, choć nie jest mieszkańcem Tarantu. To artykuł w gazecie... Oto jego kopia dla pani...}{}{}{}{in -5250}
+{159}{Dziękuję pani. Mam jeszcze kilka pytań...}{}{5}{}{48}{}
+{160}{E:}{}{5}{}{0}{}
+{161}{Burbottom? Hmm. Popatrzmy. [Przegląda swoje archiwa.] Mam adres pana Burbottoma, ale mieszka on w Ashbury, na ulicy Trellis 14.}{Burbottom? Hmm. Popatrzmy. [Przegląda swoje archiwa.] Mam adres pana Burbottoma, ale mieszka on w Ashbury, na ulicy Trellis 14...}{}{}{}{ru 2193}
+{162}{Dziękuję pani. Mam jeszcze kilka pytań...}{}{5}{}{48}{}
+{163}{E:}{}{5}{}{0}{}
+{164}{[Przegląda swoje archiwa.] Hmm. Wendell Wellington... Wellington... Ach! Jest! Pan Wellington mieszka tu, w Tarancie. Ulica Vermillion 42.}{[Przegląda swoje archiwa.] Hmm. Wendell Wellington... Wellington... Ach! Jest! Pan Wellington mieszka tu, w Tarancie. Ulica Vermillion 42.}{}{}{}{ru 2213}
+{165}{Dziękuję pani. Mam jeszcze kilka pytań...}{}{5}{}{48}{}
+{174}{E:}{}{5}{}{0}{}
+

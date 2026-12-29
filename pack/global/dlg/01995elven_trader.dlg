@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:10, 6}{}{1}{}{25}{}
+{4}{Co tu sprzedajesz?}{}{5}{}{30}{}
+{5}{Eee... Co ty tu mieć?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ach... naprawdę potężny czarodziej! Z przyjemnością panu pomogę!}{Ach... naprawdę potężna czarodziejka! Z przyjemnością pani pomogę!}{}{}{}{}
+{9}{T:10, 6}{}{1}{}{25}{}
+{10}{Co tu sprzedajesz?}{}{5}{}{30}{}
+{11}{Eee... Co ty tu mieć?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Miło pana znów widzieć, @pcname@. Czym mogę służyć?}{Miło panią znów widzieć, @pcname@. Czym mogę służyć?}{}{}{}{}
+{15}{T:10, 6}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Chyba już rozumiem... Jest pan adeptem technologii! Przykro mi, ale nie będę mógł panu pomóc, gdyż nie chcę narażać na szwank moich magicznych towarów.}{Chyba już rozumiem... Jest pani adeptką technologii! Przykro mi, ale nie będę mógł pani pomóc, gdyż nie chcę narażać na szwank moich magicznych towarów.}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{Czy mogę coś jeszcze dla pana zrobić?}{Czy mogę coś jeszcze dla pani zrobić?}{}{}{}{}
+{26}{T:10, 6}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Dysponuję różnymi towarami... Zbroje magiczne, zaklęte uzbrojenie, wspaniałe elfie łuki, zaczarowana biżuteria i wszelkie możliwe rodzaje magicznych zwojów... Jestem pewien, że zadowoli pana ich jakość i moc.}{Dysponuję różnymi towarami... Zbroje magiczne, zaklęte uzbrojenie, wspaniałe elfie łuki, zaczarowana biżuteria i wszelkie możliwe rodzaje magicznych zwojów... Jestem pewien, że zadowoli panią ich jakość i moc.}{}{}{}{}
+{31}{T:10, 6}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Czego chcesz, @pcname@?}{Czego chcesz, @pcname@?}{}{}{}{}
+{36}{T:10, 6}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Zaraz, poznaję znawcę techniki, gdy go widzę! Pańska aura technologiczna jest zbyt silna dla moich towarów! Proszę odejść!}{Zaraz, poznaję znawczynię techniki, gdy ją widzę! Pani aura technologiczna jest zbyt silna dla moich towarów! Proszę odejść!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Co? Jesteś znawcą techniki! Próbujesz zniszczyć moje towary? Wynoś się stąd!}{Co? Jesteś znawczynią techniki! Próbujesz zniszczyć moje towary? Wynoś się stąd!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

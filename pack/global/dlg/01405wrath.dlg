@@ -1,0 +1,47 @@
+{1}{Wynoś się z mojego domu, durniu.}{Wynoś się z mojego domu, tępoto.}{}{}{}{}
+{2}{Masz jakiś problem, w którym mogę pomóc?}{}{5}{re41}{10}{re35}
+{3}{Masz jakiś problem, w którym mogę pomóc?}{}{5}{re-40}{10}{re-5}
+{9}{No dobrze, już sobie idę.}{}{5}{}{0}{}
+{10}{Och, jesteś jednym z nich, co? Wrath nie potrzebuje, żeby jakiś kretyński "poszukiwacz przygód" babrał się w jego prywatnych sprawach! Zostaw mnie w spokoju, zanim będę zmuszony ci przyłożyć, durniu!}{Och, jesteś jedną z nich, co? Wrath nie potrzebuje, żeby jakaś kretyńska "poszukiwaczka przygód" babrała się w jego prywatnych sprawach! Zostaw mnie w spokoju, zanim będę zmuszony ci przyłożyć, durna!}{}{}{}{gf2160 1}
+{11}{Nazywasz się Wrath? Jakoś do ciebie pasuje.}{}{5}{ra-2}{20}{}
+{12}{Nazywasz się Wrath? Jakoś do ciebie pasuje.}{}{5}{ra2}{30}{}
+{17}{Jeżeli nie zaczniesz się pilnować, to zaraz "pobabrzę" w twoim mózgu.}{}{5}{}{40}{re-15}
+{18}{"Przyłożyć mi"? Chyba żartujesz.}{}{5}{}{40}{re-10}
+{19}{Do widzenia, i krzyżyk na drogę.}{}{5}{}{0}{}
+{20}{Ile razy mam ci powtarzać, żebyś się ode mnie odczepił?}{Ile razy mam ci powtarzać, żebyś się ode mnie odczepiła?}{}{}{}{}
+{21}{Powinieneś się opanować, drogi panie.}{}{5}{}{40}{re-10}
+{28}{Cztery.}{}{5}{}{40}{re-15}
+{29}{Już sobie idę.}{}{5}{}{0}{}
+{30}{Słuchaj, krasnoludzie, jesteś jakimś kolegą Jormunda? Powinien był cię przestrzec przed nachodzeniem mnie. Za karę będę musiał zwiększyć jego obowiązki.}{Słuchaj, krasnoludko, jesteś jakąś koleżanką Jormunda? Powinien był cię przestrzec przed nachodzeniem mnie. Za karę będę musiał zwiększyć jego obowiązki.}{}{}{}{}
+{31}{Nie znam Jormunda. Nie karz go z mojego powodu.}{}{5}{}{50}{}
+{32}{Powiedział mi, żeby ci dokuczyć. Każ mu pracować dwa razy ciężej, jeśli chcesz znać moją radę.}{}{5}{}{60}{al-10}
+{39}{Już sobie idę.}{}{5}{}{0}{}
+{40}{[Jego twarz robi się czerwona.] WYNOŚ SIĘ Z MOJEGO DOMU! NATYCHMIAST!}{[Jego twarz robi się czerwona.] WYNOŚ SIĘ Z MOJEGO DOMU! NATYCHMIAST!}{}{}{}{}
+{41}{No dobrze, już sobie idę.}{}{5}{}{-4}{}
+{42}{Nie.}{}{5}{}{0}{fl 71 ,co}
+{50}{Ukarzę go, jeżeli będę tak chciał! To nie twój interes, psie! WON Z MOJEGO DOMU! NATYCHMIAST!}{Ukarzę go, jeżeli będę tak chciał! To nie twój interes, suko! WON Z MOJEGO DOMU! NATYCHMIAST!}{}{}{}{}
+{51}{No dobrze, już sobie idę.}{}{5}{}{-4}{}
+{52}{Nie.}{}{5}{}{0}{fl 71 ,co}
+{60}{Nie mów mi, co mam robić, psie! WON Z MOJEGO DOMU! NATYCHMIAST!}{Nie mów mi, co mam robić, psie! WON Z MOJEGO DOMU! NATYCHMIAST!}{}{}{}{}
+{61}{No dobrze, już sobie idę.}{}{5}{}{-4}{}
+{62}{Nie.}{}{5}{}{0}{fl 71 ,co}
+{70}{KAZAŁEM CI SIĘ WYNOSIĆ! JEŻELI ZA PIĘĆ SEKUND NADAL TU BĘDZIESZ, ZABIJĘ CIĘ!}{KAZAŁEM CI SIĘ WYNOSIĆ! JEŻELI ZA PIĘĆ SEKUND NADAL TU BĘDZIESZ, ZABIJĘ CIĘ!}{}{}{}{}
+{71}{Z przyjemnością obedrę cię z mięsa aż do kości!}{Z przyjemnością obedrę cię z mięsa aż do kości!}{}{}{}{}
+{80}{Aaauuu! To boli bardziej, niż byłbym w stanie sobie wyobrazić! Proszę, uwolnij mnie...}{Aaauuu! To boli bardziej, niż byłbym w stanie sobie wyobrazić! Proszę, uwolnij mnie...}{}{}{}{}
+{81}{Najpierw odpowiesz na moje pytania.}{}{5}{}{90}{}
+{82}{Dobrze. Uwolnię cię.}{}{5}{}{0}{}
+{90}{Cokolwiek! Jeżeli tylko mnie wypuścisz!}{Cokolwiek! Jeżeli tylko mnie wypuścisz!}{}{}{}{}
+{91}{Kto cię zabił?}{}{5}{gf2166 0}{100}{}
+{92}{Chcę ci powiedzieć, że wiem, że sam się zabiłeś.}{}{5}{gf2166 1}{120}{}
+{99}{Nudzi mnie twój ból. Idę stąd.}{}{5}{}{0}{}
+{100}{Nie wiem. Zostałem otruty. Ktoś musiał wśliznąć się do mojego domu i zatruć moje wino.}{Nie wiem. Zostałem otruty. Ktoś musiał wśliznąć się do mojego domu i zatruć moje wino.}{}{}{}{gf2161 1, ru2133}
+{101}{Czy miałeś jakichś wrogów?}{}{5}{}{110}{}
+{108}{Nudzi mnie twój ból. Idę stąd.}{}{5}{gf2160 0}{0}{}
+{109}{Nikogo milszego nie mogło to spotkać. Do widzenia.}{}{5}{gf2160 1}{0}{}
+{110}{Ktoś w moim wieku ma wielu wrogów... zarówno w Qintarze, jak i poza nią.}{Ktoś w moim wieku ma wielu wrogów... zarówno w Qintarze, jak i poza nią.}{}{}{}{gf2162 1}
+{119}{W takim razie już sobie pójdę. Życzę miłego dnia.}{}{5}{}{0}{}
+{120}{AAAAAA! Nie! To nieprawda! To sprawka Sharpe'a! Musi za to zapłacić!}{AAAAAA! Nie! To nieprawda! To sprawka Sharpe'a! Musi za to zapłacić!}{}{}{}{}
+{121}{Będziesz mógł rozmyślać nad swoim zhańbionym imieniem przez całą wieczność.}{}{5}{}{0}{fl 130}
+{122}{Spoczywaj w pokoju, Wrath.}{}{5}{}{0}{}
+{130}{NIEEEEEE! NIE MOŻESZ MI TEGO ZROBIĆ!!!!!}{NIEEEEEE! NIE MOŻESZ MI TEGO ZROBIĆ!!!!!}{}{}{}{}
+

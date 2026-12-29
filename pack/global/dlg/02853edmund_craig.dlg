@@ -1,0 +1,42 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{}{13}{}
+{3}{Uch... Witaj, panie.}{}{5}{}{13}{}
+{7}{Eee... To nie być miłe.}{}{-4}{}{13}{}
+{8}{Eee... Cześć.}{}{-4}{}{13}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{[Twoja obecność wyraźnie go denerwuje.] Czego chcesz, przybyszu?}{[Twoja obecność wyraźnie go denerwuje.] Czego chcesz, przybyszko?}{}{}{}{}
+{14}{Chcę zadać ci jedynie kilka pytań.}{}{5}{tr4 -2, sk4 -17}{}{fl 21}
+{15}{Doktorze Craig, chcę, żebyś wyszkolił mnie do poziomu mistrzowskiego w ataku z zaskoczenia...}{}{5}{tr4 2, tr4 -2, sk4 18}{22}{}
+{17}{Yyy... Ja zadać kilka pytań?}{}{-4}{tr4 -2, sk4 -17}{}{fl 21}
+{18}{Uch... Ja chcieć nauka na mistrz atak z zaskoczenie, Dokturze Krejg...}{}{-4}{tr4 2, tr4 -2, sk4 18}{22}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{[Rozgląda się w zamyśleniu, po czym zwraca się do ciebie, a każde słowo ocieka sarkazmem.] Czy to wygląda na tawernę? Może napijesz się czegoś, gdy będziemy prowadzić długą rozmowę? [Jego zachowanie nagle staje się groźne.] Nie mam ci "nic" do powiedzenia! Wynoś się z mojego domu! Nie zmuszaj mnie do przemocy...}{[Rozgląda się w zamyśleniu, po czym zwraca się do ciebie, a każde słowo ocieka sarkazmem.] Czy to wygląda na tawernę? Może napijesz się czegoś, gdy będziemy prowadzić długą rozmowę? [Jego zachowanie nagle staje się groźne.] Nie mam ci "nic" do powiedzenia! Wynoś się z mojego domu! Nie zmuszaj mnie do przemocy...}{}{}{}{}
+{22}{[Na jego twarzy maluje się zaskoczenie, po czym wraca podejrzliwość.] Kto ci powiedział, gdzie jestem?}{[Na jego twarzy maluje się zaskoczenie, po czym wraca podejrzliwość.] Kto ci powiedział, gdzie jestem?}{}{}{}{}
+{23}{Nikt. Było cię bardzo trudno odnaleźć.}{}{5}{}{30}{}
+{26}{Uch... Nikt nie mówić... Ja szukać daleko... ciężko znaleźć Doktor...}{}{-4}{}{30}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Co masz zamiar zrobić po tym, jak już mnie odnalazłeś?}{Co masz zamiar zrobić po tym, jak już mnie odnalazłaś?}{}{}{}{}
+{31}{Chcę jedynie szkolenia. To, co TY robisz, jest twoją sprawą.}{}{5}{}{38}{}
+{34}{Uch... być nauka? Ja chcieć być mistrz atak zaskoczenie! Ty uczyć?}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Podejrzewam, że za informację o moim położeniu wyznaczona jest wielka nagroda.}{Podejrzewam, że za informację o moim położeniu wyznaczona jest wielka nagroda.}{}{}{}{}
+{39}{Nie interesuje mnie to. Po prostu chcę się wyszkolić.}{}{5}{}{46}{}
+{42}{Uch... ja nie chcieć monety! Ja chcieć, ty mnie uczyć!}{}{-4}{}{46}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Jeśli zgodzę się cię wyszkolić... obiecasz, że stąd odejdziesz i zapomnisz, że mnie kiedykolwiek widziałeś?}{Jeśli zgodzę się cię wyszkolić... obiecasz, że stąd odejdziesz i zapomnisz, że mnie kiedykolwiek widziałaś?}{}{}{}{}
+{47}{Obiecuję. Nie mam pojęcia, gdzie przebywasz.}{}{5}{}{54}{}
+{50}{Uch... dobra.}{}{-4}{}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{[Zgadza się niechętnie, choć ciągle jest bardzo ostrożny.] Doskonale. Chodź, nauczę cię. [Przez kilka następnych godzin objaśnia ci anatomię i wskazuje miejsca, w które wbita broń może spowodować natychmiastowy zgon.] Doskonale, @pcname@. Zakończyłeś swój trening. A teraz opuść to miejsce i nigdy nie wymawiaj ponownie mojego imienia.}{[Zgadza się niechętnie, choć ciągle jest bardzo ostrożny.] Doskonale. Chodź, nauczę cię. [Przez kilka następnych godzin objaśnia ci anatomię i wskazuje miejsca, w które wbita broń może spowodować natychmiastowy zgon.] Doskonale, @pcname@. Zakończyłaś swój trening. A teraz opuść to miejsce i nigdy nie wymawiaj ponownie mojego imienia.}{}{}{}{tr4 3, rq2166}
+{55}{Dziękuję.}{}{5}{}{62}{}
+{58}{Uch... dobra.}{}{-4}{}{62}{}
+{62}{Masz nie mówić, gdzie przebywam, rozumiesz?! [Jego zdenerwowanie narasta.]}{Masz nie mówić, gdzie przebywam. Rozumiesz, kobieto?! [Jego zdenerwowanie narasta.]}{}{}{}{}
+{63}{Nie mam zamiaru cię zdradzić, doktorze Craig.}{}{5}{}{70}{}
+{66}{Uch... dobra.}{}{-4}{}{70}{}
+{70}{Skąd mam mieć pewność? [Zdaje się toczyć wewnętrzną walkę, po czym nabiera stanowczości.] Dobrze. Zaufam ci. Chyba czas, żebyś stąd wyszedł. Żegnaj, @pcname@.}{Skąd mam mieć pewność? [Zdaje się toczyć wewnętrzną walkę, po czym nabiera stanowczości.] Dobrze. Zaufam ci. Chyba czas, żebyś stąd wyszła. Żegnaj, @pcname@.}{}{}{}{}
+{71}{Żegnaj, Doktorze.}{}{5}{}{74}{}
+{72}{Odejdę. Możesz mi zaufać... Żegnaj, doktorze Craig.}{}{5}{}{74}{}
+{73}{Uch... Pa-pa.}{}{-4}{}{74}{}
+{74}{[Kiedy odwracasz się, nagle wyciąga sztylet i precyzyjnie wbija ci go w plecy. Próbujesz się bronić, gdy potworny ból zaćmiewa twój wzrok.]}{[Kiedy odwracasz się, nagle wyciąga sztylet i precyzyjnie wbija ci go w plecy. Próbujesz się bronić, gdy potworny ból zaćmiewa twój wzrok.]}{}{}{}{}
+{75}{[Broń się.]}{}{1}{}{-3}{}
+

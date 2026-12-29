@@ -1,0 +1,507 @@
+// This message file contains text to be used in game-supplied newspapers
+// Only the message line numbers 1000 or higher are valid
+// Each new newspaper begins on a multiple of 10, and can use up to 10
+// lines, which must be consecutive. The first line is always the main 
+// headline, while the 9 remaining lines go into 4 columns of the paper.
+// Format: each line begins with a font number and justification letter,
+// followed by the text for that line.
+
+// Some font numbers to use:
+//	490 Extra Large Headline
+//	486 Large Headline
+//	492 Normal Headline
+//	483 Story Body
+//	488 Clip Art 0-6
+
+// Justification letters (you must use one)
+//	l = left
+//	c = center
+
+// NOTE: The first blocks, 0 thru 999, are reserved for UI use
+
+// tarantian paper
+{0}{EKSTRA!}
+{1}{[ KURIER TARANCKI ]}
+{2}{Cena 2 monety}
+{3}{Najlepsze źródło informacji w Arcanum}
+
+// vendigrothian paper
+{4}{[ DZIENNIK VENDIGROTH ]}
+{5}{Wszystkie wiadomości warte druku}
+
+// filler articles
+{10}{492c _ POGODA _}
+{11}{483l Biuro Służby Meteorologicznej Tarantu przewiduje słoneczną pogodę przez następne dwa do trzech dni, z rosnącą szansą opadów przed upływem dwóch tygodni.}
+{12}{492c _ WZROST PODATKÓW _}
+{13}{483l Parlament ponownie rozważa podniesienie podatku od dochodów o dodatkowe 2 monety od każdych 100 zarobionych monet.  Przewodniczący Parlamentu odrzucił publiczną krytykę podwyżki, powołując się na wagę bieżących projektów publicznych.}
+{14}{492c _ KOMUNIKAT PUBLICZNY _}
+{15}{483l W najbliższy piątek o godzinie 19:00 rozpocznie się otwarte dla publiczności zebranie Rady Miejskiej.}
+{16}{492c _ PRZYPOMNIENIE OD REDAKCJI _}
+{17}{483l "Kurier Tarancki" chciałby skorzystać z okazji, by przypomnieć Szanownemu Czytelnikowi, że listy do redakcji niekoniecznie odzwierciedlają poglądy gazety lub jej właściciela, sir Williama Willaby'ego.}
+{18}{492c _ PROHIBICJA _}
+{19}{483l Znów pojawiło się widmo prohibicji, gdyż parlament rozważa ustawę zakazującą sprzedaży mocnych alkoholi w granicach samego miasta. Zwolennicy ustawy przywołują wzrost przestępczości i absencji w pracy jako główne uzasadnienie projektu, natomiast przeciwnicy wskazują podobne statystyki z czasów ostatniej prohibicji, ponad 30 lat temu.}
+{20}{492c _ CYKL UNIWERSYTECKICH SPOTKAŃ NAUKOWYCH _}
+{21}{483l Wydział Inżynierii Uniwersytetu Taranckiego organizuje w tym semestrze cykl wykładów wybitnych prelegentów. Zainteresowani mogą uzyskać dalsze informacje w sekretariacie uczelni.}
+{22}{492c _ BAL CHARYTATYWNY _}
+{23}{483l Stowarzyszenie Kobiet Tarantu ponownie organizuje w tę sobotę bal charytatywny, z którego dochód będzie przeznaczony dla sierot i ocalałych z zagranicznych wojen. Bal rozpocznie się o godzinie 20:00. Wymagane są stroje wieczorowe.}
+{24}{492c _ INFORMACJE O PŁYWACH _}
+{25}{483l Wysoka fala jest przewidziana na dziś pomiędzy 6:15 a 7:30; niski stan jest przewidziany pomiędzy 13:05 a 0:25. Pełne informacje znajdziecie Państwo na stronie 8.}
+
+//Game Related Newspapers
+//Use lines 1000-4990
+//Generic Newspapers Start at line 5000
+
+{1000}{490c PRZYKŁADOWY NAGŁÓWEK!}
+{1001}{492c _ Tu umieść podtytuł _}
+{1002}{483l A oto treść artykułu. Jest naprawdę ekscytujący!}
+
+{1020}{490c SKRADZIONO OBRAZ
+U GARRINGSBURGÓW!}
+{1021}{492c _ ZŁODZIEJE WCIĄŻ NA WOLNOŚCI _}
+{1022}{483l We wtorek późnym wieczorem włamano się do rezydencji państwa Jamesa i Evelyn Garringsburg, położonej przy ulicy Devonshire 37. Jak donoszą źródła bliskie rodzinie, dom został doszczętnie splądrowany. Pośród wielu ukradzionych przedmiotów znajduje się słynny obraz Pizarra "Kerghan i Persefona". Zakupiony w zeszłym roku na aukcji u Renauda za cenę 50 tysięcy sztuk złota, obraz był chlubą galerii Garringsburgów. 
+Pan Garringsburg, długoletni członek Wellingtonowskiego Klubu Dżentelmenów, powiedział: "Zapewniam wszystkich, że sprawcy tego barbarzyńskiego napadu zostaną postawieni przed sądem i wynagrodzą wyrządzone szkody." Pani Garringsburg nie była dostępna, by udzielić komentarza.
+Małżeństwo ogłosiło nagrodę w wysokości 300 sztuk złota. Warto zaznaczyć, że kradzież ta jest kolejną, w której skradziono cenne dzieło sztuki; ofiarą kradzieży padła również słynna statuetka "Odpoczywający Lorek" oraz Waza Blendom.}
+
+{1030}{490c ODKRYTO ELFIE GROBOWCE!}
+{1031}{492c _ ODKRYCIE GROBOWCÓW NA RÓWNINACH MORBIHANU PRZEZ UCZONEGO PROFESORA R.I. JAMESA BUDZI WIELKIE PORUSZENIE _}
+{1032}{483l Profesor William G. Harriman ma wyruszyć na wyprawę na Równiny Morbihanu, gdzie niedawno odkopano nową grupę starożytnych grobowców elfów, w tym ten znakomity przykład prehistorycznej elfiej sztuki sepulkralnej.}
+{1033}{488c 6}
+{1034}{483l Według uczonego profesora R.I. Jamesa z Uniwersytetu Taranckiego, który jest obecnie na miejscu: "Te grobowce są niezbitym dowodem na to, że prehistoryczne społeczeństwo elfów grzebało swoich zmarłych w ziemi, dokładnie zgodnie z moją teorią." Profesor James odkrył groby podczas przeszukiwania tego rejonu w poszukiwaniu kolejnych skamielin, które tak zachwyciły zwiedzających Aulę Historii Naturalnej Politechniki. Bezprecedensowa współpraca pomiędzy panami Jamesem i Harrimanem jest niezwykłym wydarzeniem w dziejach obu instytucji, w których pracują, i być może zwiastuje nową erę ich współdziałania. W każdym razie wikary okazał się najbardziej wylewny w wychwalaniu życzliwości i właściwego osądu prof. Jamesa, który wezwał go natychmiast po odkryciu natury znaleziska.}
+
+{1040}{490c GILBERT BATES ZAMORDOWANY!}
+{1041}{492c _ ZNANY PRZEMYSŁOWIEC ZGINĄŁ Z RĄK NIEZNANYCH SPRAWCÓW _}
+{1042}{483l 	Pana Gilbert Batesa, zwanego często "Ojcem Przemysłu", znaleziono dziś martwego w jego rezydencji.  Najwyraźniej padł ofiarą okrutnego przestępstwa. Jego zabójca wciąż pozostaje na wolności.}
+{1043}{483l		Pan Bates zdobył ogólnokrajową sławę w młodości, kiedy to wynalazł pierwszą na świecie maszynę parową. Powściągliwy i skromny pan Bates często próbował bagatelizować swoje osiągnięcia, mówiąc, że tak naprawdę nie wynalazł maszyny parowej, ale raczej "połączył pomysły, które krążyły przez stulecia" i często wyrażał zdumienie, że to on zrobił to pierwszy.
+Za możliwego podejrzanego uważa się aktualnie Cedrica Appleby'ego, znanego rywala i krytyka szacownego pana Batesa. "Jego publiczne potępianie Batesa i związki z niższymi, zdegenerowanymi warstwami społecznymi stawiają go na czele naszej listy", powiedział nam szef policji.}
+{1044}{483l 	W przyszłym tygodniu odbędzie się publiczna uroczystość pogrzebowa. Czas i miejsce zostaną podane później.}
+
+{1050}{490c GILBERT BATES ZDEMASKOWANY JAKO OSZUST!}
+{1051}{492c _ DZIENNIK BATESA SPRZEDANO PRASIE: DOWÓD KRASNOLUDZKIEGO POCHODZENIA MASZYNY PAROWEJ _}
+{1052}{483l 	Wydarzenie, które wstrząsnęło całym Zjednoczonym Królestwem: dziennik Gilberta Batesa ujawnił prawdziwe miejsce pochodzenia maszyny parowej - głęboko w pieczarach Klanu Czarnej Góry!
+	"Od lat powtarzam, że to oszust, a teraz mam dowód!" - krzyknął pan Appleby, wymachując dziennikiem Batesa, by wszyscy mogli go zobaczyć. "Bogom niech będą dzięki, że ten szalbierz został wreszcie zdemaskowany!"} 
+{1053}{483l		Nie udało się uzyskać komentarza pana Batesa, gdyż opuścił swą wspaniałą posiadłość w Tarancie i udał się w nieznane. Dotąd nie ujawniono żadnych szczegółów o celu jego podróży. Mimo to opinia publiczna nadal, jak się zdaje, stoi po stronie Gilberta Batesa, ku wielkiej konsternacji pana Appleby'ego.
+	W publicznym zdemaskowaniu pana Batesa uczestniczyła także tajemnicza postać, swego rodzaju poszukiwacz przygód, o której niewiele wiadomo (patrz portret według wyobrażenia artysty, str. 2).}
+
+{1060}{490c CEDRIC APPLEBY NIE ŻYJE!}
+{1061}{492c _ MIEJSCOWY ŁOTR OFIARĄ PRZESTĘPSTWA _}
+{1062}{483l Wczoraj, późnym wieczorem znaleziono martwego w jego fabryce "Wynalazcę" Cedrica Appleby. Najwyraźniej stał się ofiarą swoich własnych knowań. 
+	"Dla wszystkich dosyć oczywiste jest, że pan Appleby dostał to, na co zasługiwał", jak zaopiniował sytuację obecny na miejscu zbrodni posterunkowy. "Skoro ciągle publicznie łajał pana Batesa, musiało się to prędzej czy później wydarzyć."
+	Oto, co miał do powiedzenia na temat swojego rywala jak zawsze serdeczny pan Bates: "Strasznie mi przykro, że Appleby tak skończył. Być może rozczarowany klient zakończył jego życie." W tym momencie prasa i pan Bates serdecznie się z całej sprawy roześmiali.}
+{1063}{483l		Mnie jako reporterowi będzie brakować starego Cedrica, bo jego eskapady zawsze stanowiły dobry prasowy materiał.
+	Appleby'ego, znienawidzonego za niedbałe imitacje silników Batesa, powiązano również z ostatnimi próbami sabotażu najnowszego prototypu silnika Batesa.}
+
+
+{1070}{490c WRAK NA STACJI
+VERMILLION!}
+{1071}{492c _ KATASTROFA PROWADZI DO KILKU ARESZTOWAŃ _}
+{1072}{483l W piątek wieczorem magiczne wpływy spowodowały wykolejenie pociągu linii Brackenton, raniąc wielu pasażerów i gapiów. Wypadek nastąpił po ataku miejscowych bandytów na członka rady, Edwarda Willoughsby'ego i maga z Tulii, Perrimana Smythe'a. Odwet Smythe'a doprowadził do katastrofy kolejowej. 
+Później tego samego wieczoru, w rezydencji Willoughsby'ego, on sam i Smythe zostali ponownie napadnięci. Dzięki interwencji Smythe'a oraz niezidentyfikowanego dżentelmena doszło do aresztowania kilku osób, wśród których znajdował się potężny mag. W odniesieniu do tej sprawy Willoughsby wyjątkowo nie był rozmowny.
+"To była sprawa osobista i tak została potraktowana."  Smythe powiedział, że mógłby spędzić w mieście więcej czasu, ale zamierza ominąć Stację Vermillion. "Okropna historia. Najchętniej zapomniałbym o tym wszystkim." }
+
+{1080}{490c MORDERCA Z WHYTECHURCH ATAKUJE!}
+{1081}{492c _ ZAKŁOPOTANA POLICJA PROSI OBYWATELI O POMOC _}
+{1082}{483l 	Wcześniej dziś naczelny inspektor Henderson powiedział naszym reporterom: "Będziemy wdzięczni za każdą informację dostarczoną przez mieszkańców Kaladonu. Użyjemy wszelkich środków, aby schwytać tego odrażającego zabójcę."
+To drugie takie zabójstwo i policja zaczyna się obawiać, że o ile szaleniec nie zostanie szybko oddany w ręce sprawiedliwości, dojdzie do całej serii morderstw. 
+	Policja ujawniła niewiele szczegółów sprawy, ale jesteśmy przekonani, że morderca preferuje córy Koryntu. "To nie znaczy, że społeczność może spać spokojnie" kontynuuje Naczelny Inspektor Henderson, "kto wie, kiedy mordercy znudzi się łatwy łup i zacznie polować na nasze żony i córki."}
+{1083}{483l 	Każdy obywatel posiadający informację dotyczącą tej sprawy powinien się natychmiast skontaktować z Inspektorem Hendersonem na 5-tej Alei. }	
+
+{1090}{490c RADNY WZYWA DO WOJNY Z KALADONEM!}
+{1091}{492c _ ZATRZYMAĆ KALADON, ZANIM ZNISZCZĄ NASZ STYL ŻYCIA _}
+{1092}{483l 	W pełnej pasji i czasami gwałtownej przemowie podczas obrad Rady Przemysłowej radny Braithe nawoływał do bezwarunkowego poddania się Kaladonu, chociaż nie wydano formalnej deklaracji wojny.
+	"Gdyby ludzie parający się magią w Tarancie próbowali przejąć władzę, jak podczas krwawych rozruchów magów przed 10 laty, Kaladon udzieliłby im pełnego poparcia" grzmiał radny. "Nie można wierzyć monarchii, a już na pewno nie takiej, która łączy magię z technologią! Mówię wam, przyłączmy Kaladon!"}
+{1093}{483l 	Piszący te słowa całkowicie zgadza się z opinią radnego Braithe'a. Najwyższy czas, aby dać Kaladończykom to, na co zasłużyli! My w "Tarantianie" mamy nadzieję, że przyłączysz się do odwołania przewodniczącego Willoughsby'ego i wyboru Braithe'a na jego miejsce.}
+
+{1100}{490c KRÓL KALADONU
+ZGINĄŁ W ZAMACHU!}
+{1101}{492c _ WYPADEK ZAGRAŻA ZBLIŻAJĄCYM SIĘ NEGOCJACJOM _}
+{1102}{483l	W komnatach królewskich znaleziono martwego władcę Kaladonu, Farada. Monarcha padł ofiarą strasznego ataku dokonanego przez jednego lub kilku sprawców. Zamachu dokonano w przeddzień negocjacji pomiędzy Zjednoczonym Królestwem a Kaladonem i w poważny sposób zagraża on członkostwu Kaladonu w Królestwie. "Jeszcze nie mamy dowodu na powiązanie tej zbrodni z negocjacjami, ale nadal prowadzimy śledztwo. Pomszczę mojego ojca" - powiedział książę Auguste Farad.
+	Garret Blye, kapitan Kaladońskiej Straży Królewskiej, tak skomentował sytuację: "Fakt, że morderstwa dokonano w komnacie króla, tuż pod naszym nosem, wskazuje na niecne działania. Duża część służby jest poddawana wyczerpującemu, ekhem, przepytywaniu."
+	Nie udało nam się uzyskać komentarza od Edwarda Willoughsby'ego, przewodniczącego Przemysłowej Rady Tarantu i głównego zwolennika zbliżającego się członkostwa Kaladonu.}
+
+{1110}{490c KALADOŃCZYK
+BRUTALNIE ZAMORDOWANY!}
+{1111}{492c _ "Porządny obywatel" pozostawił tylko brata _}
+{1112}{483l	Wczoraj wieczór znaleziono we własnym mieszkaniu nieżywego miejscowego dżentelmena, Lawrence'a Brummonda, który padł ofiarą brutalnego pobicia przez jednego lub kilku sprawców. Jak na razie, policja nikogo nie podejrzewa.
+	"To doprawdy zagadkowe" powiedział detektyw William Prescott. "Z mieszkania nic nie zginęło, chociaż było co kraść. Z informacji, które udało nam się zebrać, wynika, że pan Brummond był porządnym obywatelem, z szanowanej rodziny, tutaj w Kaladonie. Ktoś go nie lubił, a my zamierzamy się dowiedzieć, kto i dlaczego."
+	Policja sprawdza pogłoski, czy morderca był w jakimś stopniu powiązany z Kaladońską Siatką Przestępczą, której siedziba ma się podobno znajdować w tawernie "Płacząca Cebula", ale nie znaleziono jeszcze konkretnych dowodów.
+	Przeżył tylko brat pana Brummonda - Virgil, z którym policja wciąż usiłuje się skontaktować. "Myślimy, że on coś wie o tej sprawie. Mamy sporo kłopotu ze znalezieniem go."}
+
+{1120}{490c PRZYBYSZ ODNAJDUJE
+SKRADZIONY OBRAZ!}
+{1121}{492c _ Bohater odebrał łup miejscowym złodziejom _}
+{1122}{483l	Miejscowa bywalczyni salonów Evelyn Garringsburg ogłosiła, że nieznany dżentelmen odznaczający się znaczną zaradnością i odwagą zwrócił jej słynny obraz "Kerghan i Persefona". Odnaleziony przy ul. Mulligan Bone obraz zaginął w ubiegłym tygodniu, kiedy to państwo Garringsburg zawiadomili o jego kradzieży.
+	Okoliczności zwrotu obrazu nie są jasne, lecz pani Garringsburg wyraziła pełne zaufanie do charakteru dżentelmena, który go oddał.
+	"Och, to prawdziwy skarb! Oczywiście zapłaciłam mu za pomoc, lecz kierowały nim niezwykle rycerskie pobudki! Gdybyż tylko wszyscy mężczyźni w tym okropnym mieście byli tacy sami". Nie udało nam się uzyskać komentarza pana Garringsburga.
+	A przed nieznajomym, który odnalazł obraz, piszący te słowa chyli czoła! Dzięki panu Tarant stał się lepszym miejscem.}
+
+{1130}{490c PRZYBYSZKA ODNAJDUJE
+SKRADZIONY OBRAZ!}
+{1131}{492c _ Bohaterka odebrała łup miejscowym złodziejom _}
+{1132}{483l	Miejscowa bywalczyni salonów Evelyn Garringsburg ogłosiła, że nieznana dama odznaczająca się znaczną zaradnością i odwagą zwróciła jej słynny obraz "Kerghan i Persefona". Odnaleziony przy ul. Mulligan Bone obraz zaginął w ubiegłym tygodniu, kiedy to państwo Garringsburg zawiadomili o jego kradzieży.
+	Okoliczności zwrotu obrazu nie są jasne, lecz pani Garringsburg wyraziła pełne zaufanie do charakteru damy, która go oddała.
+	"Och, to prawdziwy anioł! Oczywiście zapłaciłam jej za pomoc, lecz kierowały nią zupełnie bezinteresowne pobudki! Gdybyż tylko wszystkie kobiety w tym okropnym mieście były takie same". Nie udało nam się uzyskać komentarza pana Garringsburga.
+	A przed nieznajomą, która odnalazła obraz, piszący te słowa chyli czoła! Dzięki pani Tarant stał się lepszym miejscem.}
+
+{1140}{490c TO JEST POMYŁKA!}
+{1141}{492c _ Chad zapomniał, co to była za historia! _}
+{1142}{483l	Jeśli to zobaczysz, daj znać Chadowi!}
+
+{1150}{490c CUD I.F.S. "ZEFIR"!
+OCALONY OPOWIADA!}
+{1151}{492c _ Mężczyzna Unika Śmierci w Płomieniach! _}
+{1152}{483l	Pozdrowienia, Tarantczycy!  To ja, Victor Wright, wasz wierny i czujny redaktor naczelny, i opowiem wam tę wyjątkową historię, którą tylko gazeta o takim zasięgu i jakości może wam przekazać!
+	Jeszcze wczoraj naszą skromną redakcję odwiedził człowiek, który jako jedyny wyszedł cało z tragedii sterowca I.F.S. "Zefir" (patrz zdjęcie str. 2). Ten szczęśliwiec raczył się ze mną podzielić przeżyciami ostatnich minut tej brzemiennej w skutki wyprawy, a ja się nimi podzielę z Wami! Uwaga! Ta historia nie jest dla ludzi o słabym sercu! To opowieść tak prawdziwa i przerażająca, że polecam ją tylko ludziom o nerwach ze stali!
+	Zapytany o to wydarzenie nasz bohater opowiedział nam o tym wstrząsającym doświadczeniu: "Potężna eksplozja...Zatrzęsło całym statkiem...Nie było nic widać, ale słyszałem huk broni palnej... Słyszałem też silniki... Myślę, że były dwa różne." Chociaż zabrzmi to nieprawdopodobnie, wydaje mi się, że Zefira zaatakowały jakieś inne pojazdy latające.  Po lądowaniu mężczyzna powiedział tak: "Obok naszego sterowca były też jakieś inne szczątki... Jakiś dziwny pojazd..." Co to był za obiekt, tego nie potrafił określić.
+	Los Zefira został przypieczętowany w kilka chwil po ataku.  "Ciężko mi to mówić, ale nikt inny nie przeżył tej katastrofy", powiedział mężczyzna.  Wciąż wydawał się być wstrząśnięty tym wydarzeniem, więc wkrótce przestałem go wypytywać.
+	Drodzy przyjaciele!  Co mamy z tym począć?  Co to za dziwne pojazdy?  Dlaczego zaatakowały tak wspaniały sterowiec jak Zefir?  Latający bandyci?  A może coś bardziej mrocznego i podstępnego?  Czy nasze czyste niebo jest nadal bezpieczne?  "Kurier Tarancki" dołoży wszelkich starań, aby prawda ujrzała światło dzienne i ja, Victor Wright, nie spocznę, póki tak się nie stanie!}
+
+{1160}{490c CUD I.F.S. "ZEFIR"!
+OCALONA OPOWIADA!}
+{1161}{492c _ Kobieta Unika Śmierci w Płomieniach! _}
+{1162}{483l	Pozdrowienia, Tarantczycy!  To ja, Victor Wright, wasz wierny i czujny redaktor naczelny, i opowiem wam tę wyjątkową historię, którą tylko gazeta o takim zasięgu i jakości może wam przekazać! 
+	Jeszcze wczoraj naszą skromną redakcję odwiedziła dama, która jako jedyna wyszła cało z tragedii sterowca I.F.S. "Zefir" (patrz zdjęcie str. 2). Nasza bohaterka raczyła się ze mną podzielić przeżyciami ostatnich minut tej brzemiennej w skutki wyprawy, a ja podzielę się nimi z Wami! Uwaga! Ta historia nie jest dla ludzi o słabym sercu! To opowieść tak prawdziwa i przerażająca, że polecam ją tylko ludziom o nerwach ze stali!
+	Zapytana o to wydarzenie dzielna dama opowiedziała nam o tym wstrząsającym doświadczeniu: "Potężna eksplozja...Zatrzęsło całym statkiem...Nie było nic widać, ale słyszałam huk broni palnej...Słyszałam też silniki...Myślę, że były dwa różne." Chociaż zabrzmi to nieprawdopodobnie, wydaje mi się, że Zefira zaatakowały jakieś inne pojazdy latające.  Po lądowaniu kobieta powiedziała tak: "Obok naszego sterowca były też jakieś inne szczątki...Jakiś dziwny pojazd..." Co to był za obiekt, tego nie potrafiła określić.
+	Los Zefira został przypieczętowany w kilka chwil po ataku.  "Ciężko mi to mówić, ale nikt inny nie przeżył tej katastrofy", powiedziała.  Wciąż wydawała się być wstrząśnięta tym wydarzeniem, więc wkrótce przestałem ją wypytywać.
+	Drodzy przyjaciele!  Co mamy z tym począć?  Co to za dziwne pojazdy?  Dlaczego zaatakowały tak wspaniały sterowiec jak Zefir?  Latający bandyci?  A może coś bardziej mrocznego i podstępnego?  Czy nasze czyste niebo jest nadal bezpieczne?  "Kurier Tarancki" dołoży wszelkich starań, aby prawda ujrzała światło dzienne i ja, Victor Wright, nie spocznę, póki tak się nie stanie!}
+
+{1170}{490c CUD I.F.S. "ZEFIR"!
+OCALONY OPOWIADA!}
+{1171}{492c _ Mężczyzna Unika Śmierci w Płomieniach! _}
+{1172}{483l	Pozdrowienia, Tarantczycy!  To ja, Victor Wright, wasz wierny i czujny redaktor naczelny, i opowiem wam tę wyjątkową historię, którą tylko gazeta o takim zasięgu i jakości może wam przekazać!  
+	Jeszcze wczoraj naszą skromną redakcję odwiedził człowiek, który jako jedyny wyszedł cało z tragedii sterowca I.F.S. "Zefir" (patrz zdjęcie str. 2). Ten szczęśliwiec raczył się ze mną podzielić przeżyciami ostatnich minut tej brzemiennej w skutki wyprawy, a ja podzielę się nimi z Wami! Uwaga! Ta historia nie jest dla ludzi o słabym sercu! To opowieść tak prawdziwa i przerażająca, że polecam ją tylko ludziom o nerwach ze stali!
+	Zapytany o to wydarzenie nasz prosty bohater opowiedział nam o tym wstrząsającym doświadczeniu: "Wielkie bum! Cały statek trząść się... Ja nic nie widzieć, ale słyszeć strzały... Słyszeć też silniki. Ja myśleć, dwa różne." Chociaż zabrzmi to nieprawdopodobnie, wydaje mi się, że Zefira zaatakowały jakieś inne pojazdy latające.  Po lądowaniu mężczyzna powiedział tak: "Ja widzieć też szczątki. Blisko sterowca. Jakieś inne latające coś!". Co to był za obiekt, tego nie potrafił określić.
+	Los Zefira został przypieczętowany w kilka chwil po ataku. "Żaden inny człowiek nie żyć, kiedy spaść", powiedział mężczyzna.  Chociaż niezbyt inteligentny, wciąż wydawał się być wstrząśnięty tym wydarzeniem, więc wkrótce przestałem go wypytywać.
+	Drodzy przyjaciele!  Co mamy z tym począć?  Co to za dziwne pojazdy?  Dlaczego zaatakowały tak wspaniały sterowiec jak Zefir?  Latający bandyci?  A może coś bardziej mrocznego i podstępnego?  Czy nasze czyste niebo jest nadal bezpieczne?  "Kurier Tarancki" dołoży wszelkich starań, aby prawda ujrzała światło dzienne i ja, Victor Wright, nie spocznę, póki tak się nie stanie!}
+
+{1180}{490c CUD I.F.S. "ZEFIR"!
+OCALONA OPOWIADA!}
+{1181}{492c _ Kobieta Unika Śmierci w Płomieniach! _}
+{1182}{483l	Pozdrowienia, Tarantczycy!  To ja, Victor Wright, wasz wierny i czujny redaktor naczelny, i opowiem wam tę wyjątkową historię, którą tylko gazeta o takim zasięgu i jakości może wam przekazać!
+	Jeszcze wczoraj naszą skromną redakcję odwiedziła dama, która jako jedyna wyszła cało z tragedii sterowca I.F.S. "Zefir" (patrz zdjęcie str. 2). Nasza bohaterka raczyła się ze mną podzielić przeżyciami ostatnich minut tej brzemiennej w skutki wyprawy, a ja podzielę się nimi z Wami! Uwaga! Ta historia nie jest dla ludzi o słabym sercu! To opowieść tak prawdziwa i przerażająca, że polecam ją tylko ludziom o nerwach ze stali!
+	Zapytana o to wydarzenie ta dzielna, prosta dama opowiedziała nam o tym wstrząsającym doświadczeniu: "Wielkie bum! Cały statek trząść się... Ja nic nie widzieć, ale słyszeć strzały... Słyszeć też silniki. Ja myśleć, dwa różne." Chociaż zabrzmi to nieprawdopodobnie, wydaje mi się, że Zefira zaatakowały jakieś inne pojazdy latające. Po lądowaniu kobieta powiedziała tak: "Ja widzieć też szczątki. Blisko sterowca. Jakieś inne latające coś!". Co to był za obiekt, tego nie potrafiła określić.
+	Los Zefira został przypieczętowany w kilka chwil po ataku.  "Nikt inny nie żyć, kiedy upaść", powiedziała.  Chociaż niezbyt bystra, wciąż wydawała się być wstrząśnięta tym wydarzeniem, więc wkrótce przestałem ją wypytywać.
+	Drodzy przyjaciele!  Co mamy z tym począć?  Co to za dziwne pojazdy?  Dlaczego zaatakowały tak wspaniały sterowiec jak Zefir?  Latający bandyci?  A może coś bardziej mrocznego i podstępnego?  Czy nasze czyste niebo jest nadal bezpieczne?  "Kurier Tarancki" dołoży wszelkich starań, aby prawda ujrzała światło dzienne i ja, Victor Wright, nie spocznę, póki tak się nie stanie!}
+
+{1190}{490c ZAGINĄŁ I.F.S. "ZEFIR"!}
+{1191}{492c _ Los Wielkiego Statku Powietrznego Pozostaje Nieznany! _}
+{1192}{483l	Dziewicza wyprawa I.F.S. "Zefira", pierwszego w Arcanum "lżejszego niż powietrze" pojazdu latającego dobiegła niepewnego i tajemniczego końca. Pierwsze doniesienia ze stacji Vermillion są niejasne i ogólnikowe. Zdaje się, że statek widziano po raz ostatni nad Szarymi Górami, blisko niewielkiej, kopalnianej osady Zamglone Wzgórza.
+Nie mogliśmy się skontaktować z wioską za pomocą telegrafu, ale niepojawienie się "Zefira" tutaj w Tarancie jest złym omenem. "Sterowiec zaprojektowano do lądowania tylko w określonym rejonie i nie miał wystarczająco dużo węgla do tak długiego przebywania w powietrzu", powiedział Naczelnik Stacji Vermillion. "Obawiam się, że jest tylko jedno logiczne wytłumaczenie."
+	Edward Willoughsby, Przewodniczący Izby Przemysłowej, a także znaczący inwestor Stacji Vermillion, powiedział nam: "Nie chciałbym, aby ktokolwiek zakładał najgorsze. Kapitan Zefira był utalentowanym pilotem. Któż może stwierdzić, czy nie wylądował gdzieś indziej? Ja sam spodziewam się najlepszego, serdecznie myślę o pasażerach, którzy byli na pokładzie."
+	Te doniesienia pojawiają się niedługo po katastrofie pociągu na Stacji Vermillion. Miejmy nadzieję, że IFS Zefir miał więcej szczęścia niż pociąg linii Brackenton.}
+
+{1200}{490c PAYNE ZABIJA DEMONA!}
+{1201}{492c _ Znany Awanturnik Payne Kończy Serię Morderstw w Whytechurch! _}
+{1202}{483l		Zgadza się, drodzy czytelnicy, nasze miasto jest znów bezpieczne, a to dzięki odwadze światowej sławy "łowcy grubej zwierzyny" Franklina Payne'a!
+	Zapytany, czy trudno było zabić kreaturę, Payne zażartował: "Upolowanie demona to zawsze wspaniały początek poranka! Ha! Było przy tym trochę zabawy, ale nic szczególnie trudnego, że tak powiem."}
+{1203}{483l		Jak zazwyczaj, nasz "szanowny" Naczelny Inspektor nie miał nam nic do powiedzenia na temat bezsilności policji wobec tej kreatury. Bez odpowiedzi pozostało także pytanie, dlaczego nie był w stanie określić demonicznej natury zabójcy.}
+{1204}{483l		Według Profesora Eakinsa z Uniwersytetu Taranckiego, demona wywołał ktoś w Tarancie jakieś 500 lat temu i od tamtego czasu czaił się on w naszych starych kanałach. Niedawno został ożywiony podczas budowy nowego systemu kanalizacyjnego. 
+	Jeszcze raz głupota Tarantu stała się problemem Kaladonu. Nadszedł czas, abyśmy zerwali wszystkie więzy z Tarantem, zanim kompletnie nas zrujnuje!}
+
+{1210}{490c RENFORD A. TERWILLIGER NIE ŻYJE!}
+{1211}{492c _ ZNANY PISARZ ZMARŁ W NIEWYJAŚNIONYCH OKOLICZNOŚCIACH _}
+{1212}{483l 	Pan Renford A. Terwilliger, pisarz o złej reputacji, został dziś znaleziony martwy w swoim domu w bardzo podejrzanych okolicznościach.}
+{1213}{483l	Pan Terwilliger zdobył złą sławę dzięki opublikowaniu swojej kontrowersyjnej powieści "Groza wśród mrocznych elfów" i dokładał wszelkich starań, by potwierdzić, że historia ta oparta jest na faktach. Jednak, ku konsternacji Terwilligera, wyrobieni czytelnicy uznali całą treść książki za fikcję. Rzecznik Terwilligera oznajmił, że nękany urojeniami autor poddał się ostatnio kuracji, by pozbyć się uporczywych urojeń, że ktoś próbuje go zabić za publikację jego pracy.
+		Władze kontynuują śledztwo w celu wyjaśnienia jego przedwczesnego zgonu.}
+{1214}{483l 	Prywatna uroczystość pogrzebowa dla bliskich krewnych i znajomych odbędzie się w przyszłym tygodniu.}
+
+{1220}{490c SZACOWNA MATRONA ZAMORDOWANA!}
+{1221}{492c _ PETTIBONE ZAMORDOWANA CEREMONIALNYM SZTYLETEM _}
+{1222}{483l		Pokojówka znalazła dziś rano panią Cassandrę Pettibone martwą z ostrzem wbitym w pierś. Mordercza broń wydaje się być pradawnym sztyletem ceremonialnym, być może pochodzącym od elfów.}
+{1223}{483l		Kapitan Wheeler ze Straży Tarantu powiedział nam: "Jeszcze nie mamy tropu, ale podejrzewamy, że ma to coś wspólnego z modą na elfie relikty wśród wyższych sfer." 
+	"Plotka głosi, że niektóre nabytki naszych prominentów trafiły do nich w wątpliwy sposób. Możecie być państwo spokojni, ponieważ starannie badamy wszystkie te oskarżenia."}
+
+{1230}{490c DONN THROGG NADAL NA WOLNOŚCI!}
+{1231}{492c _ TCHÓRZLIWY PÓŁORK WCIĄŻ W UKRYCIU _}
+{1232}{483l		Pół-ork Donn Throgg, niesławny agitator robotniczy, zaginął odkąd kpt. Wheeler ze Straży Tarantu zmuszony był zademonstrować skuteczność nowej zmechanizowanej broni Straży na niesfornych anarchistach protestujących w Kensington Park. Sądzi się, że Throgg zorganizował nielegalne zgromadzenie orków i półorków, by wzniecić dalszy niepokój w mieście.
+	"Ten Throgg tylko przynosi kłopoty", powiedział Kapitan Wheeler. "Powinien być uznany za jednostkę wyjątkowo niebezpieczną. Jeśli którykolwiek z naszych praworządnych obywateli spotka go, to w żadnym wypadku nie powinien z nim rozmawiać, ani w żaden inny sposób nawiązywać kontaktu. Jeśli ktokolwiek zobaczy Throgga, proszę o niezwłocznie skontaktować się ze Strażą. To jest sprawa Straży i będzie traktowana w sposób odpowiedni."}
+{1233}{483l		Rada Przemysłowa rozważa przyznanie kapitanowi Wheelerowi wyróżnienia za jego niedawne bohaterskie czyny. Sprzeciwiają się temu jedynie radni Willoughsby, Babcock i McGeehan.}
+
+{1240}{490c ANARCHISTYCZNI ROBOTNICY PRZEJMUJĄ FABRYKĘ!}
+{1241}{492c _ TO BEZPRAWNE ZGROMADZENIE - OGŁASZA KPT. WHEELER _}
+{1242}{483l		Donn Throgg poprowadził bandę opryskliwych Orków do przejęcia ich miejsca pracy, fabryki przy alei Ten Hands 15, na granicy dzielnicy magazynów. Jest tam teraz kapitan Wheeler razem z jego elitarną Strażą Tarantu.
+	"Throgg tym razem nie ucieknie. Możecie być tego pewni. Jest zagrożeniem dla naszej społeczności i całego naszego sposobu życia."}
+{1243}{483l		Był tam także radny Babcock, który miał zupełnie odmienny pogląd na zajścia: " Nie wolno nam traktować orków i półorków jak zwierząt. Trzeba coś zrobić z prawem, które dyskryminuje pewne rasy."
+	Nasz reporter uważa, że pan Babcock powinien się zajmować swoimi sprawami, a problem nieokiełznanych, niskich ras zostawić osobom wykwalifikowanym, takim jak kpt. Wheeler.}
+
+{1250}{490c THROGG NIE ŻYJE!}
+{1251}{492c _ "TERAZ MIASTO MOŻE ODETCHNĄĆ" MÓWI WHEELER _}
+{1252}{483l		Wczoraj nasi dzielni żołnierze ze Straży Tarantu gradem kul obalili notorycznego agitatora robotników, Donna Throgga. Throgg, który był powiązany z kilkoma wybuchami przemocy pomiędzy protestującymi a Strażą, został uznany przez Miejską Radę Przemysłową za publicznego wroga numer jeden.
+	"Najwyższy czas, aby ta kreatura dostała to, na co zasługuje" powiedział kpt. Wheeler, odpowiedzialny za oddział, który zakończył nędzny żywot Throgga.}
+{1253}{483l		Jak zwykle radny Babcock potępił konieczność użycia przemocy wobec takich chuliganów. "To, czego tu byliśmy świadkami, to śmierć potwora stworzonego przez dziennikarzy! Tak naprawdę próbował tylko zdobyć dla swoich ludzi to, czego pragniemy my wszyscy - szacunku i praw". Pan Babcock kontynuował w tym tonie jeszcze przez jakiś czas, ale reporter odmawia przedstawiania naszym czytelnikom tych bzdur.}
+
+{1260}{490c THROGG NIE ŻYJE!}
+{1261}{492c _ "TERAZ MIASTO MOŻE ODETCHNĄĆ" MÓWI WHEELER _}
+{1262}{483l		Nieznany bohater w końcu zabił niesławnego Donna Throgga, po latach zakłócania spokoju publicznego nielegalnymi protestami i nawoływaniami do równości. Throgg, który był powiązany z kilkoma wybuchami przemocy pomiędzy protestującymi a Strażą, został uznany przez Miejską Radę Przemysłową za publicznego wroga numer jeden.
+	"Najwyższy czas, aby ta kreatura dostała to, na co zasługuje" powiedział kpt. Wheeler, odpowiedzialny za oddział, który uwięził Throgga wewnątrz magazynu, gdzie nieznany zabójca go zabił.}
+{1263}{483l		Jak zwykle radny Babcock potępił konieczność użycia przemocy wobec takich chuliganów. "To, czego tu byliśmy świadkami, to śmierć potwora stworzonego przez dziennikarzy! Tak naprawdę próbował tylko zdobyć dla swoich ludzi to, czego pragniemy my wszyscy - szacunku i praw". Pan Babcock kontynuował w tym tonie jeszcze przez jakiś czas, ale wasz reporter odmawia przedstawiania naszym czytelnikom tych bzdur.}
+
+{1270}{490c THROGG UCIEKA!!}
+{1271}{492c _ WHEELER OBWINIA BABCOCKA I NIEZNANEGO PRZYBYSZA O INGERENCJĘ _}
+{1272}{483l		Po starannie zaplanowanej operacji, w której Donn Throgg, niesławny podżegacz robotników, był o krok od pojmania, radny Babcock i nieznajomy, którego imienia nie podano, uknuli plan jego ucieczki. 
+	"Nie mogę uwierzyć, że "szanowny" Babcock miał czelność wtrącać się w sprawy Straży! Postawię go w stan oskarżenia!" - wrzał gniewem kpt. Wheeler ze Straży Tarantu. "Ten dzień miał być końcem zagrożenia ze strony Donna Throgga, ale ingerencja Babcocka znów naraziła Tarant na to zagrożenie!"
+ 	Babcock wyparł się znajomości z nieznajomym, uznanym przez Wheelera za jego wspólnika. Babcock odmówił skomentowania całej sytuacji, z wyjątkiem tej krótkiej wypowiedzi: "Myślę, że nadszedł najwyższy czas, abyśmy zaczęli równo traktować wszystkie rasy i zakończyli ten haniebny rasizm praktykowany przez Wheelera i jemu podobnych."}
+
+{1280}{490c MAG GROZI VENDIGROTH!}
+{1281}{492c _ SZALONY CZARODZIEJ OSTRZEGA PRZED TECHNOLOGIĄ _}
+{1282}{483l		Nieproszony mag wtargnął wczoraj do biura gubernatora i ostrzegł go przed poważnymi konsekwencjami, jeśli Vendigroth nie zaprzestanie rozwijania technologii. Mag przedstawił się jako "Arronax", podawał się za członka "Rady Elfów" i zażądał, byśmy przestrzegali decyzji tejże rady.
+	Gubernator Nikolai poinformował Arronaxa, że Vendigroth jest całkowicie niezależnym krajem. Nigdy nie prosiliśmy Rady Elfów o pomoc ani jej nie przyjęliśmy i nie uznajemy jej władzy. Arronax rozpoczął długi wykład o prawie elfów do sprawowania rządów, po czym gubernator poprosił go o wyjście. Przed opuszczeniem gabinetu Arronax oznajmił, że dobrze zrobimy, jeśli posłuchamy jego ostrzeżeń.
+	My, redakcja "Dziennika Vendigroth", chcielibyśmy pochwalić działania gubernatora, którego w przeszłości krytykowaliśmy, i wezwać obywateli do przygotowania się na możliwy konflikt z tym szalonym magiem.}
+{1283}{492c _ NAUKOWCY ROZPOCZYNAJĄ PRACE OBRONNE _}
+{1284}{483l		Miejscowi naukowcy rozpoczęli prace nad urządzeniem, które, miejmy nadzieję, sprawi, że każdy mag dwa razy pomyśli, zanim nas zaatakuje. Po wczorajszym spotkaniu z Arronaxem, Gubernator znalazł w budżecie środki konieczne do sfinansowania urządzenia, o które naukowcy ubiegali się od miesięcy.
+	My, redaktorzy "Vendigroth Times" uzyskaliśmy informacje o sposobie działania urządzenia, choć szczegóły jego działania są tajemnicą rządową. Ten mechanizm ma w jakiś sposób wysysać energię życiową z maga! Taka rzecz jest możliwa tylko dzięki cudom nauki!}
+{1285}{492c _ GUBERNATOR ZWOŁUJE NADZWYCZAJNE POSIEDZENIE RZĄDU _}
+{1286}{483l		Gubernator Nikolai zwołał dziś nadzwyczajne posiedzenie rządu, aby opracować nowe strategie obronne.}
+
+{1290}{490c MAG NISZCZY FABRYKĘ SCANLANA!}
+{1291}{492c _ "TEGO NIE TOLERUJĘ" PRZYRZEKA GUBERNATOR _}
+{1292}{483l		Mag, który groził naszemu szanownemu Gubernatorowi dwa tygodnie temu, powrócił, ale tym razem przyniósł ze sobą śmierć. Po bezdusznym zniszczeniu Fabryki Scanlana (i spowodowaniu tam niezliczonych zgonów) miał czelność ponownie zagrozić Gubernatorowi tymi oto słowy: "to tylko początek, jeśli nadal będziecie podążać ścieżką, którą wybraliście".
+	Gubernator, co mu się chwali, odmówił przystania na warunki "Arronaxa" i kazał mu się wynosić z jego biura. Nie uzyskaliśmy od Gubernatora komentarza w kwestii dalszego przebiegu spotkania, gdyż przebywa on w szpitalu w stanie krytycznym. Jego obowiązki przejął zastępca gubernatora.
+}
+{1293}{492c _ URZĄDZENIE FREUHOFFA UKOŃCZONE! _}
+{1294}{483l		"Nasza pierwsza linia obrony jest już kompletna", chwalił się nam dr Samuel Freuhoff, prezentując to, co prasa zaczęła nazywać "Urządzeniem Freuhoffa". "Każdy mag poważnie się zastanowi przed przypuszczeniem ataku na cywilizację, która potrafi wyciągnąć energię życiową z jego ciała, bez nadziei na magiczne wskrzeszenie".
+	Planuje się rozpoczęcie produkcji większej liczby tego rodzaju urządzeń, a także kilku innych rodzajów maszyn przeciw magom.
+
+}
+{1295}{492c _ KOMUNIKAT PUBLICZNY _}
+{1296}{483l W ten piątek odbędzie się otwarte spotkanie kryzysowe. Rozpocznie się dokładnie o godz. 19:00 i będzie próbą odpowiedzi na pytanie, co zrobimy w przypadku dalszych ataków maga.}
+{1297}{492c _ PRZYPOMNIENIE OD REDAKCJI _}
+{1298}{483l "Dziennik Vendigroth" chciałby skorzystać z okazji, by przypomnieć Szanownemu Czytelnikowi, że listy do redakcji niekoniecznie odzwierciedlają poglądy gazety lub jej właściciela.}
+
+{1300}{490c PROFESOR HUNLEY PRZETESTUJE POJAZD PODWODNY}
+{1301}{492c_ LIGA NAUKOWCÓW KWESTIONUJE JEGO TEORIE _}
+{1302}{483l		Profesor Aldous Hunley zamierza jutro w południe zwodować swój w pełni zanurzalny pojazd wodny, lecz jego koledzy z Ligi Naukowców twierdzą, że jego teorie są błędne i że naraża się na wielkie, śmiertelne niebezpieczeństwo.
+	"Jego teorie dotyczące pływalności i obiegu powietrza opierają się na solidnych zasadach, ale wnioski co do możliwości kontrolowania tych istotnych czynników są w najlepszym razie wątpliwe" - stwierdził jego kolega, profesor Jonathan Frink. Następnie dodał: "Obawiam się, że jego plan odzyskania pływalności za pomocą sprężonego powietrza jest skazany na niepowodzenie. Gdy to monstrum się zanurzy, może już nigdy nie wypłynąć. Błagałem go o więcej prób przed badaniami w terenie, ale on jest zdecydowany dowieść słuszności swoich teorii za wszelką cenę".
+	Pojazd profesora Hunleya, który przypomina wielkie stworzenie morskie, można obejrzeć przy przystani Dixona w Porcie Południowym przed jego jutrzejszym dziewiczym rejsem.
+}
+{1303}{492c _ BAL CHARYTATYWNY _}
+{1304}{483l Stowarzyszenie Kobiet Vendigroth ponownie przygotowało Bal Charytatywny, który odbędzie się w sobotni wieczór. Dzięki temu wydarzeniu wsparcie otrzymają sieroty i ocaleni z zagranicznych wojen. Uroczystości rozpoczną się o 20.00. Obowiązuje ścisły kodeks ubioru.}
+{1305}{492c _ OBNIŻKA PODATKU _}
+{1306}{483l Gubernator rozważa obniżenie podatku dochodowego w Vendigroth o 2 monety na każde 50 zarobionych. Gubernator odparł wszelką publiczną krytykę tej obniżki ze strony swego gabinetu.}
+{1307}{492c _ PŁYWY _}
+{1308}{483l Dziś przypływy nastąpią o 6:15 i 19:30, a odpływy około 13:05 i 0:25. Szczegółowe wykresy pływów znajdziecie Państwo na stronie 8.}
+
+{1310}{490c PROFESOR HUNLEY ZAGINĄŁ, PRAWDOPODOBNIE NIE ŻYJE!}
+{1311}{492c _ EKSPERYMENTALNA ŁÓDŹ PODWODNA NIE POWRÓCIŁA _}
+{1312}{483l		Profesor Aldous Hunley z Ligi Naukowców został uznany za zaginionego i prawdopodobnie zmarłego, gdy jego eksperymentalny pojazd nie wrócił do portu w przewidzianym terminie.
+	"To smutny dzień dla całej nauki" - skomentował jego niegdysiejszy przeciwnik w radzie, profesor Jonathan Frink. "Być może różniliśmy się w wielu sprawach, ale wzajemnie szanowaliśmy swoje poglądy. Będzie nam go brakowało".
+	Profesor Hunley zwodował swą eksperymentalną łódź podwodną jakieś siedem dni temu, a miał wrócić przed dwoma dniami. Profesor Frink przewidywał taki wynik i bezskutecznie próbował odwieść Hunleya od przeprowadzenia próby. "Wyobrażam sobie, że mój kolega spoczywa teraz gdzieś na dnie oceanu" - słyszano, jak mówił, odchodząc z konferencji prasowej, na której podano do publicznej wiadomości zaginięcie Hunleya.
+}
+{1313}{492c _ UNIWERSYTET SZUKA NASTĘPCY _}
+{1314}{483l 	Wydział Inżynierii Uniwersytetu Vendigroth szuka następcy profesora Hunleya, który prawdopodobnie nie żyje. Wszystkich kandydatów o odpowiednich kwalifikacjach prosi się o osobiste zgłoszenie.
+} 
+{1315}{492c _ PROHIBICJA _}
+{1316}{483l 	Znów pojawiło się widmo prohibicji, gdyż gubernator rozważa ustawę zakazującą sprzedaży mocnych alkoholi w granicach samego miasta. Zwolennicy ustawy przywołują wzrost przestępczości i absencji w pracy jako główne uzasadnienie projektu, natomiast przeciwnicy wskazują podobne statystyki z czasów ostatniej prohibicji, ponad 30 lat temu.}
+{1317}{492c _ POGODA _}
+{1318}{483l 	Ministerstwo Pogody Vendigroth przewiduje rosnące prawdopodobieństwo opadów w ciągu najbliższych dwóch tygodni, a wkrótce potem przejaśnienia.}
+
+
+
+
+	
+
+	
+
+
+//Generic Newspapers
+
+{5000}{490c MANIFESTACJA
+POCHŁANIA 3 OFIARY}
+{5001}{492c _ NADMIERNE UŻYCIE SIŁY? _}
+{5002}{483l 	Wczoraj Straż Tarantu została wezwana, by opanować wzburzony tłum demonstrujący na schodach ratusza. Organizująca protest Grupa Przyjaciół Magii zebrała się tam rano, wznosząc obsceniczne okrzyki i rzucając rozmaitymi przedmiotami technicznymi.
+W odpowiedzi na skargi dotyczące protestu, uzbrojona w pistolety i pałki Straż pojawiła się na scenie wydarzeń po około godzinie. Parę minut później wybuchł chaos, z agitatorami po obu stronach. Gdy zamieszanie uspokoiło się, okazało się, że trzech protestujących nie żyje.
+Demonstracja była odpowiedzią na rosnącą liczbę fabryk w Tarancie i ich szkodliwy wpływ na stan powietrza. "Nie możemy tego dłużej tolerować," oświadczył Josiah Hummel, rzecznik Przyjaciół Magii, "to jest również nasze miasto".
+Ze strony kapitana Straży usłyszeliśmy: "Jesteśmy tu, by pilnować porządku i chronić miasto, niezależnie od stanu powietrza. Każdy kolejny nadwrażliwy obrońca pokrzywdzonych może się spodziewać podobnego traktowania."}
+
+
+{5010}{490c ZDŁAWIONO POGŁOSKI O MASZYNACH LATAJĄCYCH}
+{5011}{492c _ UCZONY MAG ZABIERA GŁOS _}
+{5012}{483l	Ostatnio krąży wiele pogłosek o dostrzeżeniu, a nawet o samym istnieniu tego, co zaczęto nazywać "statkami cięższymi od powietrza". Liczne relacje opisują maszyny o "ptasim kształcie", czyniące wielki hałas. Ponieważ do redakcji "Kuriera Taranckiego" dotarło tak wiele listów w sprawie tych "obserwacji" czy zjawisk, postanowiliśmy zasięgnąć opinii eksperta, mistrza magii Krolusa Brajercliffa.
+	Jest on mistrzem zarówno w szkole Powietrza, jak i Przenoszenia. Zapytany o tajemnicze maszyny mistrz Brajercliff stwierdził, że takie urządzenie jest po prostu niemożliwe, i podał nam następujące wyjaśnienie: "Nawet prosty człowiek wie, że ptasie kości są puste i wypełnione powietrzem. Czyż mimo to ptak nie musi bardzo się wysilać? Nawet najlepszy z tych przeklętych nowych "silników" nie miałby dziesiątej części potrzebnej mocy. Nie, obawiam się, że zwykły człowiek może wznieść się w powietrze tylko za pomocą jednego z tych niezwykle niebezpiecznych i niewygodnych statków lżejszych od powietrza albo na drodze żmudnych studiów nad magią".
+	Redakcja "Kuriera Taranckiego" dziękuje mistrzowi Brajercliffowi za podzielenie się przemyśleniami i spostrzeżeniami na ten temat.}
+
+{5020}{490c RADA UCHWALA PRZEPISY
+W SPRAWIE GRYZONI}
+{5021}{492c _ CZY NA ULICACH BĘDZIE BEZPIECZNIEJ? _}
+{5022}{483l Dyżurny Reporter
+
+	Rada już prawie rok debatowała nad tym kontrowersyjnym aktem legislacyjnym. Żadna ze stron nie chciała przyznać racji drugiej. W końcu rada zdecydowała się na głosowanie, aby - niezależnie od wyniku - rozwiązać ten spór. Zarządzenie zostało przegłosowane niewielką przewagą głosów. Opozycja natychmiast zażądała ponownego ich przeliczenia. Spełniono tę prośbę i potwierdzono wcześniejszy wynik. 
+	Debata rozpoczęła się z powodu wzrastającej liczby olbrzymich szczurów na ulicach Tarantu. To gryzonie z gatunku zwykle spotykanego w rozległej sieci kanalizacyjnej pod miastem. Ostatnio stały się tak śmiałe, że za dnia wychodzą na nasze ulice. Urzędnicy miejscy obawiają się, że wzrost aktywności szczurów może zwiększyć liczbę zachorowań.
+	Nowe zarządzenie ogranicza dokarmianie małych zwierząt, takich jak wiewiórki i króliki, do wyznaczonych obszarów i wyłącznie do niedziel między południem a godz. 18.00. Ta postępowa uchwała została przyjęta wkrótce po decyzji Charlesa Dunstona o odcięciu dostępu do większych odcinków kanałów. Pan Dunston, kierownik zakładu wodno-energetycznego podjął swoją decyzję po serii śmiertelnych ataków, które przypisywano gryzoniom zamieszkującym kanały.}
+
+{5030}{490c DZIWY
+W ASHBURY}
+{5031}{492c _ ZAUWAŻONO MIESZKAŃCÓW ELFICH LASÓW _}
+{5032}{483l Dyżurny Reporter
+
+	Niektórzy mieszkańcy Ashbury donoszą o dostrzeżeniu si'im tala, czyli "światełek miłości", jak zwie się je w języku potocznym. Te osobliwe wieści zaczęły docierać do nas, w Tarancie, około tygodnia temu. Wysłaliśmy więc koleją do Ashbury dziennikarza, aby zbadał tę sprawę.
+	Rozmawiał z wieloma osobami, które zgłaszały, że widziały te dziwne i wspaniałe stworzenia. Zdaje się, że pojawiają się one wieczorami, w niewielkiej liczbie, w ogrodach kwiatowych niektórych mieszkańców. Nikt nie wie na pewno, jak trafiły do Ashbury, tak daleko od Migotliwego Lasu, gdzie zwykle można je spotkać.
+	Zasięgnęliśmy opinii ekspertów z Ateneum Tarantu. Stwierdzili, że znają te doniesienia, lecz jedyne wyjaśnienie, jakie potrafili podać dla pojawienia się stworzeń tak daleko od ich naturalnego środowiska, to schwytanie ich i przewiezienie tutaj przez nieznaną osobę lub osoby. Zapytani, dlaczego ktoś mógłby chcieć to zrobić, eksperci nie potrafili udzielić odpowiedzi.
+	Niezależnie od przyczyny mieszkańcy Ashbury są zachwyceni nowymi gośćmi i mają nadzieję, że osiądą tu na stałe. Czytelnikom zainteresowanym dalszymi
+	informacjami o zwyczajach i zachowaniu si'im tala redakcja poleca "Zakazane miasta Północy" Gregora Seamusa Dartona. Ten pierwszorzędny tom można kupić u większości bardziej wymagających księgarzy Tarantu.}
+
+{5040}{490c POSTĘP
+KRYMINALISTYKI}
+{5041}{492c _ PROFESOR DOKONUJE NIEZWYKŁEGO ODKRYCIA _}
+{5042}{483l Dyżurny Reporter
+
+	Uniwersytet Tarancki przyznał honorowy doktorat profesorowi Benjaminowi Gershwinowi za jego pionierską pracę w dziedzinie kryminalistyki sądowej. Profesor Gershwin, znany frenolog, naucza w tej prestiżowej szkole już od prawie 20 lat. 
+	Teoria prof. Gershwina, na którą wpadł przypadkiem, dotyczy interesującej techniki łapania przestępców, zwanej "odciskami palców". W wywiadzie poprosiliśmy uczonego o wytłumaczenie nam jego teorii oraz tego, jak ją wymyślił. 
+	"Pewnego wieczoru siedziałem w domu i guwernantka moich dzieci dawała im burę za zostawianie odcisków palców na świeżo naoliwionym stole w jadalni. Wtedy pomysł strzelił we mnie jak piorun. Zanim guwernantka wezwała pomoc domową do wytarcia stołu, pobiegłem do jadalni i zacząłem badać ślady, które moje dzieci zostawiły na stole. Znalazłem bardzo wysuszony pergamin w swoim biurku i zacząłem go przyciskać do śladów, tak, aby przenieść je na papier. Mogłem je później łatwo zbadać w powiększeniu."
+	"Po porównaniu tych z innymi, zebranymi od dzieci wcześniej, wyszło na jaw, że chyba zgadłem. Wszystkie miały indywidualny charakter i można je było łatwo porównać z tymi, które zostawiły na stole.
+	I wtedy zacząłem rozmyślać, czy policja nie mogłaby "zdejmować" lub wykonywać odbitek podobnych odcisków palców i wykorzystywać to w dochodzeniach. Mogliby w jakiś sposób dopasowywać je do odcisków podejrzanych i prowadzić potrzebną ewidencję do uzyskania wyroku skazującego."
+	Profesor, wraz z kolegami i członkami policji, pracuje teraz nad udoskonaleniem nowej techniki.}
+
+{5050}{490c TAJEMNICA NAD
+RZEKĄ HADRIANA}
+{5051}{492c _ ZAOBSERWOWANO MAGA PODCZAS DZIWNEGO RYTUAŁU _}
+{5052}{483l Dyżurny Reporter
+	
+	Policja odnotowała zadziwiające wydarzenie, które miało miejsce nad brzegiem rzeki Hadriana, która przepływa przez Tarant. Miejscowy konstabl zauważył mężczyznę, który zachowywał się "w dość osobliwy sposób".
+	Policjant stwierdził: "Obserwowałem tego osobnika przez kilka minut z mojego punktu obserwacyjnego, który znajdował się niedaleko od miejsca, gdzie stał podejrzany. W jednej ręce trzymał on torbę lub jakiś worek, a drugą wyciągał z niego pióra. Rękę z piórem wyciągał przed siebie, na wysokość twarzy i wydawał się w jakiś sposób rzucać na nie zaklęcie. Po chwili pióra wybuchały niebieskim fajerwerkiem, po czym znikały. Obejrzałem ten dziwny rytuał kilka razy zanim zdecydowałem się na strzał ostrzegawczy nad jego głową. Niestety, broń nie zadziałała."
+	Konstabl pospieszył z wytłumaczeniem, że mężczyzna uciekł, ale w pośpiechu upuścił tornister, z którego wcześniej wyciągał pióra. Plecak zawierał różne pierze. Badania profesora Tristana Fenwicka z Taranckiego Stowarzyszenia Zoologicznego wykazały, że pióra faktycznie pochodziły od różnych ptaków, w tym nawet od nieznanych gatunków.
+	Ta informacja w połączeniu ze sprawozdaniem funkcjonariusza o nieskuteczności jego broni (znanym efektem ubocznym obecności Magii w pobliżu) skłoniła Fenwicka do przypuszczenia, że człowiek i jego dziwny rytuał mogą mieć związek z ostatnimi anomaliami migracyjnymi, które zdarzały się w ptasiej wylęgarni nad rzeką Hadriana. Użytkownicy magii przypisywali je tak zwanemu "zatruwaniu" rzeki przez miejscowe fabryki. Policja będzie kontynuować śledztwo.}
+
+{5060}{490c ROZBITKOWIE URATOWANI
+Z WYSPY!}
+{5061}{492c _ W KOŃCU ZNALEZIONO ZAGINIONĄ RODZINĘ _}
+{5062}{483l Dyżurny Reporter
+
+	Niemal 6 lat temu pechowy statek "Duma Hadriana" wypłynął z Kaladonu z pasażerami i ładunkiem na pokładzie, zmierzając ku Tarantowi. Nie było mu dane dotrzeć do celu i tylko dzięki boskiej opatrzności znamy dziś jego los.
+	Zrządzeniem losu szacowny kapitan Edward Teach ze statku handlowego "Cygański Cień" z Ashbury płynął niemal tym samym kursem co "Duma Hadriana", gdy potężny sztorm zepchnął go daleko na południe od planowanej trasy. Kapitan i załoga, jako pierwszorzędni marynarze, nie stracili orientacji podczas burzy.
+	Kiedy sztorm ustał, dostrzegli wyspę, której nie było na żadnej z ich map. Postanowili zejść na ląd w poszukiwaniu źródła słodkiej wody, ponieważ podczas sztormu woda morska zanieczyściła niektóre z ich beczek. Gdy zbliżyli się do wyspy, dostrzegli ruch na plaży, na której zamierzali wylądować.
+	Ku ich wielkiemu zaskoczeniu tym, co, a raczej kogo odnaleźli, był John Borlindas z rodziną, dawniej zamieszkałą w Ashbury. Szczegółowo opowiedzieli kapitanowi "Cygańskiego Cienia" o tym, jak wracali do domu na pokładzie "Dumy Hadriana" i zamierzali wysiąść w Tarancie, by dalej pojechać pociągiem do domu w Ashbury. Pan Borlindas opowiedział współczującemu kapitanowi o sztormie, który zagnał ich na wyspę, i o licznych przygodach, jakie przeżyli od chwili, gdy musieli zamieszkać w swym nowym domu.
+	Kapitan Teach, z natury wspaniałomyślny, zaoferował panu Borlindasowi i jego rodzinie podróż statkiem do Tarantu. Pan Borlindas przyjął ofertę z wdzięcznością i rozbitkowie w zeszły wtorek z radością dotarli do Ashbury.}
+
+{5070}{490c PIRACKI STATEK
+ZNÓW ATAKUJE!}
+{5071}{492c _ RADA ROZWAŻA DZIAŁANIA _}
+{5072}{483l Dyżurny Reporter
+	
+	Kolejny statek handlowy, Jasna Gwiazda z Tarantu stał się ofiarą wzrastającej aktywności piratów, co wpływa na handel na Morzu Taranckim.
+	Statek dryfował o dzień żeglugi od Tarantu, z ponacinanym kadłubem i śladami bitwy na pokładzie. Właściciele stwierdzili zniknięcie całego ładunku; nie znaleziono też nikogo z załogi.
+	W odpowiedzi na ten najświeższy incydent niektórzy z magnatów floty handlowej Tarantu poprosili o zwołanie nadzwyczajnego spotkania Rady Przemysłowej. Podczas spotkania zaproponowali "budowę szybkiego, obitego żelazem i ciężko uzbrojonego statku wojennego przy użyciu najnowszej technologii parowej". Mógłby on być użyty do patrolowania szlaków handlowych i nareszcie zakończyć ten koszmar.
+	W świetle tej propozycji, główne pytanie to skąd wziąć na to fundusze. Miejscowi obawiają się podniesienia podatku, a pamiętając o przyjętej przez Radę polityce, ich obawy są uzasadnione. "Coś trzeba zrobić i to szybko", powiedział Edward Willoughsby, prezes Rady.
+	Nieznane są personalia piratów, chociaż Three Tooth McCoy, miejscowy rybak, wysunął ciekawą teorię. "To nie być nikt inny a duch Żylastego Pete'a. On nie lubił zbyt wielu statków na swoim terenie i krew się lać póki Pete się nie zmęczyć." Tym, którzy nie znają tej legendy powiemy w największym skrócie: prawie 200 lat temu Pete był piratem terroryzującym morza Arcanum. Piszący te słowa ma nadzieję, że Pete cieszy się wypoczynkiem po tak barwnej karierze.}
+
+{5080}{490c ZNANY KOWAL MIECZY
+WYGŁASZA WYKŁAD}
+{5081}{492c _ KONTROWERSYJNE TEORIE WYWOŁUJĄ DEBATĘ _}
+{5082}{483l Sir Alex Livingston
+
+	Richard Leeks, mistrz wyrobu mieczy, wygłosił w Stillwater wykład o podobieństwach między dyscyplinami naukowymi a studiowaniem i praktykowaniem magii. Leeks przekonywał, że tradycje zaklinania przedmiotów i wytwarzania artefaktów niewiele różnią się od nowoczesnych, postępowych metod naukowych.
+	"Przywiązanie do szczegółów, dokładność doboru składników, kształt i wielkość są drugą naturą kowala-zaklinacza, podobnie jak zwykłego kowala" - stwierdził Leeks. "Mag ocenia artefakt tak samo, jak mechanik ocenia swoje narzędzia. W obu szkołach cel jest ten sam: zmieniać świat za pomocą starannej, systematycznej metody".
+	Pomimo gniewnych syknięć ze strony publiczności, złożonej w większości z elfów, Leeks zachował spokój i opanowanie przez cały wykład. Słynie z Ostrzy ze Stillwater, które sam wykuwa, a następnie zleca ich zaklęcie miejscowemu czarodziejowi. "Nie ma powodu, by technolog i mag byli zwaśnieni. Stosujemy podobne metody i powinniśmy przynajmniej szanować wzajemnie swoje rzemiosło".}
+
+
+
+{5090}{490c PROFESOR SPRÓBUJE
+DOKONAĆ NIEMOŻLIWEGO!}
+{5091}{492c _ CZY MOŻNA POŁĄCZYĆ TECHNOLOGIĘ I MAGIĘ? _}
+{5092}{483l Sir David Moody
+	
+	Profesor Jules Vorvinstern połączył dziś dzieła inżyniera i maga, by wzbudzić wzajemne zrozumienie między nimi. Swoje dzieło zatytułował "magiczna broń palna". "To urządzenie wykorzystuje zagadki technologii i sztuki tajemnej, co daje pierwszą na świecie tego typu broń" - powiedział profesor Vorvinstern. 
+	Profesor Vorvinstern studiował przez siedemnaście lat pod okiem Maga Donovana Pride'a, zanim podjął się pracy z technologią. "Jules był głupcem i pozostał nim. Magia nie zniesie jego nieudolnych eksperymentów" - powiedział mag Pride. Herbie Bumber, inżynier, który uczestniczył w konferencji, skomentował to tak: "Jeśli to zadziała - to rewelacja, ale nie zadziała".
+	Niezrażony krytyką swoich kolegów profesor Vorvinstern przedstawił metodę tworzenia urządzenia. "Zabezpieczę muszkiet gładkolufowy, a następnie zastosuję magiczne przyrządy do przywiązania do niego demona, dzięki któremu zwiększy się celność." Zarówno mag Pride, jak i inżynier Bumber zgodzili się (rzadka sytuacja), że takie połączenie jest nienaturalne i nie powinno się tego próbować. Rzekł Pride: "Ma kłopoty z zapięciem rozporka, a chce okiełznać demona?" "Jeszcze sobie odstrzeli tę cholerną stopę" - mamrotał Bumber.
+	Profesor zapowiedział wystawienie swojego dzieła, jak tylko będzie skończone i sprawne.}
+
+{5100}{490c ZNANY PROFESOR
+GINIE TRAGICZNIE}
+{5101}{492c _ NIESPRAWDZONE TEORIE PROWADZĄ DO STRASZLIWEGO KOŃCA _}
+{5102}{483l Sir David Moody
+
+	Całe Arcanum lamentuje po zmarłym profesorze Julesie Vorvinsternie, pomysłodawcy "magicznej broni palnej". Podczas ostatniej próby tej broni na Skwerze Kensington wydarzenia przybrały nieszczęśliwy i raczej przerażający obrót. Według Maga Pride, mentora prof. Vorvinsterna w sprawach magicznych, "siły magii i technologii negują się nawzajem, co skończyło się tym niespodziewanym zajściem. "Mówiłem mu, że nie będzie działało! Przeklęci magicy...Moje urządzenia mają więcej sensu!", wykrzykiwał inżynier Bumber.
+	Według obserwatorów, Profesor Vorvenstern mruczał coś o heksagramach, szczurzej krwi i wskaźnikach inwersji w momencie, kiedy odpalał broń. Teraz, kiedy jego akta zostały już otwarte i oddane do analizy, możemy ustalić, że chciał, aby jego demon sam się zmieniał, aby w ten sposób nabyć pokrewieństwo technologiczne. Demon, znudzony miesiącami służby i nie zainteresowany zmianami, zamordował profesora ostrym ołówkiem znalezionym w pobliżu. Zanim zniknął w chmurze dymu demon powiedział nam: "Broń magiczna? Kto by chciał tę przeklętą rzecz?"
+	Pomimo prób, nie usłyszeliśmy komentarza od muszkietu.}
+
+{5110}{490c MIEJSCOWA KOBIETA
+MA RĘKĘ DO ROŚLIN}
+{5111}{492c _ TULIAŃSKIE KWIECIE PODBIJA WYSTAWĘ _}
+{5112}{483l Dyżurny Reporter
+
+	Nadzwyczajny okaz kwiatowy wziął udział w ostatnim Pokazie Kwiatów Tarantu i Wystawie Ogrodnictwa i wywołał mnóstwo komentarzy wśród zwiedzających.
+	Kwiat, nazwany "Tuliańskim Kwieciem Pelojiana", przypomina orchideę. Ma karmazynowe płatki, które na końcach stają się jasnożółte. Dziwny ten kwiat wydziela podobno uderzający i przenikliwy aromat, który wzbudził w zwiedzających wspomnienia o ich szalonej młodości. Ci, na których zapach wpłynął najmocniej, zarzekali się, że takie działanie można przypisać wyłącznie sztukom magicznym.
+	Roślina jest debiutem pani Florence Willoughsby, żony prezesa Rady Tarantu.
+	Widzowie twierdzą, że pani Willoughsby zamiast zaprzeczyć spekulacjom o możliwym wpływie magii na właściwości kwiecia, wydawała się je podsycać. Po tym, jak liczne odwiedzające panie wychodziły w upojeniu i w towarzystwie po wąchaniu Tuliańskiego Kwiecia, sędziny z Komitetu Ogrodów Pań Tarantu nieformalnie zażądały, aby pani Willoughsby opuściła wystawę. Kobieta od razu uległa prośbie i opuściła hol, ale podobno nie bez osób towarzyszących. 
+	Pani Willoughsby skandal nie jest obcy. Dobrych kilkanaście lat temu wywołała zamieszanie w naszej spokojnej społeczności, otwarcie przechwalając się dalekim pokrewieństwem z elfami. W późniejszej publikacji szanowny pan Willoughsby wycofał w imieniu żony  to stwierdzenie, powołując się na przypadkowe zatrucie żony importowanymi ziołami. Pani Willoughsby wkrótce wyruszyła w Wielką Podróż po zdrowie i dopiero niedawno powróciła do społeczności.}
+
+{5120}{490c DROBNE KRADZIEŻE
+TRWAJĄ!}
+{5121}{492c _ MIEJSCOWY KONSTABL NA SŁUŻBIE _}
+{5122}{483l Sir Kevin McDonald
+
+ 	Miejscowa policja jest ostatnio bezradna wobec częstego znikania drobnych urządzeń mechanicznych z różnych miejsc w mieście. Choć głównymi podejrzanymi są użytkownicy magii, konstabl Larik Greenshaw zaznacza, że odpowiedzialne może być wiele różnych osób.  
+	Według relacji konstabl powiedział: "Najprawdopodobniej szukamy zbuntowanej grupy czarowników, którzy chcą pozbyć się współczesnych technologii, nie możemy jednak wykluczyć udziału innych ugrupowań, na przykład orków, fascynujących się wszystkim, co mechaniczne. Mogą oni zabierać zaginione przedmioty z czystej ciekawości. Rzecz jasna, przestępcy ci zostaną ujęci i postawieni przed sądem."}
+{5123}{492c _ KALADONKA ZAMORDOWANA _}
+{5124}{483l
+	W dystrykcie Whytechurchw Kaladonie znaleziono ciało zamordowanego człowieka, co podnosi liczbę zabitych w tym miesiącu do trzech. Kaladończycy są poruszeni tymi wydarzeniami; coś takiego i tak często nigdy się tu nie wydarzyło. Naczelny Inspektor Henderson martwi się, że: "Ludzie w naszym mieście boją się wychodzić z domów. Nigdy wcześniej morderstwa nas nie dotyczyły. Zajmujemy się tą sprawą, ale obawiam się, że może się ona okazać groźniejsza, niż sądzi większość. Do czasu jej rozwiązania, z powodu tego szaleńca cierpieć będą nasi obywatele i ich interesy." Władze lokalne zalecają, aby mieć się na baczności podczas samotnych spacerów i w nocy, przypominając, że ofiary były same w momencie ataku.}
+
+{5130}{490c RUSZA NOWA
+HUTA STALI}
+{5131}{492c _ GARRINGSBURG OTWIERA NOWOCZESNĄ FABRYKĘ _}
+{5132}{483l Sir Kevin McDonald
+	Przewodniczący Edward Willoughsby przeciął dziś wstęgę w najnowszym taranckim zakładzie produkcyjnym o wielkiej wydajności. Właścicielem jest miejscowy magnat stalowy James Garringsburg, a nowa fabryka będzie wytwarzać więcej stali niż jakikolwiek dotychczas istniejący zakład. Garringsburg powiedział: "W obliczu stale rosnącego zapotrzebowania na materiały budowlane zakłady stalowe Garringsburga z dumą dostarczają Arcanum stal najwyższej jakości po możliwie najniższej cenie."
+	Jak ostatnio zwykle bywa, kontrowersje budzi zatrudnienie orków w zakładzie oraz warunki, w jakich będzie pracować wewnątrz fabryki. Nie udało się uzyskać w tej sprawie komentarza Garringsburga.}
+{5133}{492c _ OBFITE ZBIORY W ASHBURY _}
+{5134}{483l
+	To był kolejny rok dobrych zbiorów w Ashbury. Miejscowi obawiali się najgorszego, kiedy długotrwałe mrozy zeszłej zimy zapowiadały zagładę wiosennych plonów. Ku ich uldze tegoroczne zbiory zapowiadają się lepiej niż kiedykolwiek. Szczególnie obficie obrodziło u miejscowego gospodarza Meegosha Nelrama: "Nie wiem, jak moje plony przeżyły tą ostatnią zimę. Mróz był okropny, myślałem, że wszyściutko przepadło. Pewnikiem to ludek wróżek odprawiał swe czary nad moimi plonami, niech mu będzie dobrze. Tyle w tym roku zarobię, że poślę siostrzeńca na uniwersytet, gdzie jego kumple studiują." Wszyscy nasi czytelnicy będą mogli kupić zboża i owoce z Ashbury, gdy w przyszłym tygodniu dotrze pierwsza dostawa.}
+
+{5140}{490c WZROST
+ZANIECZYSZCZEŃ}
+{5141}{492c _ MIEJSCOWA "BIZNESWOMAN" ZABIERA GŁOS _}
+{5142}{483l
+	Grupa miejscowych reprezentująca wschodnią część miasta spotkała się z radą miasta, aby przedyskutować rozszerzające się zanieczyszczenie, które obwiniają o niszczenie ich sąsiedztwa. Wielu z nich mieszka w dziesięciu blokach, na terenie pomiędzy ul. Low Dervish a ul. Lion's Head, wzdłuż dzielnicy przemysłowej. 
+	"Nasze ulice są pełne pyłu, który osadza się z wózków przewożących wyroby z fabryki. Nasze budynki pokryte są sadzą z kopalni.", mówi Madam Lil, właścicielka kontrowersyjnego domu o złej reputacji. "Musimy znosić nie tylko zanieczyszczenia, ale i orków, którzy całymi godzinami nagabują moje dziewczęta!"
+	Rada Tarantu nie skomentowała tej sytuacji, wyjąwszy zapewnienie, że "zajmie się sprawą."}
+{5143}{492c _ UHONOROWANO MIEJSCOWEGO ARTYSTĘ _}
+{5144}{483l Panna Guinevere A. Sykes
+
+	Dziś uhonorowano taranckiego artystę z East Endu, którego prace jako pierwsze dzieła człowieka od 153 lat wystawiono w Wielkiej Galerii Lorda Brandocha. Ta słynna galeria od wielu, wielu lat prezentowała przede wszystkim dzieła elfich artystów. Percy Smelt dołączył teraz do grona tak sławnych ludzkich artystów, jak Bertolo i Remmer Młodszy. Szkice pana Smelta przedstawiające orków pracujących w fabrykach włókienniczych Tarantu zamieszczono w zeszłorocznym "Studium Warunków Pracy" Moranta i Fletchera. Popularność tej książki w licznych społecznościach elfów przyczyniła się do niedawnego rozgłosu dzieł pana Smelta.
+	Niektórzy członkowie taranckiego środowiska kupieckiego byli zaniepokojeni popularnością jego prac, co doprowadziło do tego, że opuścił swój dom w Tarancie i zamieszkał gdzie indziej. Miło widzieć, jak wielki sukces odniósł na wygnaniu.}
+
+{5150}{490c NAGRODZONO FRANKLINA PAYNE'A}
+{5151}{492c _ ORDER TARANTU ZA ŻYCIOWE OSIĄGNIĘCIA _}
+{5152}{483l Franklin Payne otrzymał wczoraj wieczorem Order Tarantu podczas dorocznego bankietu z okazji wręczenia miejskich wyróżnień. Po przyjęciu prestiżowej nagrody pan Payne uraczył zgromadzonych jedną ze swych zwykle szokujących opowieści o śmiałych wyczynach.}
+{5153}{492c _ LIST DO REDAKCJI _}
+{5154}{483l	Szanowni Państwo,
+	Artykuł w zeszłotygodniowej gazecie zatytułowany "Uhonorowano miejscowego artystę" można opisać tylko jednym słowem: nikczemny. W ostatnich miesiącach w ogóle spadła jakość waszego wydawnictwa. Ta bzdura to idealny przykład obniżenia waszego poziomu. Panna Sykez wykazała brak dojrzałości; w młodych latach można dać się ponieść retoryce. Zalecałabym jej rodzicom posłanie tej dzierlatki do jednej ze szkół dobrych manier; chociażby w naszym mieście. Tam dowie się, ze najważniejszym celem każdej dobrze wychowanej młodej damy jest małżeństwo.
+	To wstyd dla waszych redaktorów. Pozwoliliście sobie na zbyt dużą pobłażliwość wobec tej pannicy. Publikując te śmieci wykazaliście się brakiem odpowiedzialności. Więcej niż twórcze dzieła sztuki pana Smelta były najgorszą częścią publikacji tej podłej anty-przemysłowej propagandy. Bez tych straszliwych gryzmołów nie byłoby niepokojów wśród niepiśmiennej klasy pracującej. Jeśli to prawda, że te elfy postanowiły w jakiś sposób wyróżnić tego człowieka, to należy to przypisać raczej ich niezrównanej wyrozumiałości niż artystycznym osiągnięciom pana Smelta.
+	Poddaję w wątpliwość zarówno prawdziwość waszych informacji, jak i konieczność rozpowszechniania takiej bzdury wśród społeczności artystycznej.  Jestem prawdziwie rozczarowana waszym czasopismem.
+Pani Celeste Knight-Phillips.}
+
+
+{5160}{490c LEKARZ BRUTALNIE ZAMORDOWANY!}
+{5161}{492c _ WSPÓLNIK POSZUKIWANY W CELU PRZESŁUCHANIA _}
+{5162}{483l Doktor Theo. Wilford, jeden z najbardziej szacownych taranckich lekarzy został wczoraj znaleziony martwy w swoim gabinecie; najprawdopodobniej padł ofiarą brutalnego morderstwa. Władze poinformowały nas, że pani Wilford  została zabita w makabryczny sposób, a jej mąż otrzymał ciosy w plecy zadane piórem. 
+	Odpowiedzialni za śledztwo mają przeczucie, że morderca dobrze zna ludzką anatomię, ponieważ narzędzie mordu było użyte niezwykle precyzyjnie. Jak wie większość naszych czytelników, pan Wilford przyjął ostatnio do swej praktyki partnera, Doktora Edmunda Craiga.
+	Ostatnie skandaliczne odkrycie, o pochodzeniu doktora Craiga z rasy orków, poruszyło miasto, a teraz władze nie mogą go znaleźć. Policja chce go przesłuchać i dlatego każdy, kto posiada jakiekolwiek informacje o jego miejscu pobytu proszony jest o natychmiastowy kontakt z policją. Niech nikt nie próbuje sam ująć doktora, ponieważ został uznany za osobę szczególnie niebezpieczną.}
+{5163}{492c _ "TANIEC AKTORZYNY" ZACHWYCA I INTRYGUJE _}
+{5164}{483l	Panna Guinevere A. Sykes
+
+Wczorajsze nowe wystawienie "Tańca aktorzyny" przez trupę Richold w Teatrze przy Starym Rynku było prawdziwą ucztą dla oczu. Po nudnym powtarzaniu wszystkich dawnych teatralnych schematów, które cechowało bezbarwne próby poprzedniego sezonu, nowa interpretacja tego klasycznego dzieła przez pomysłową trupę wniosła powiew emocji. Współczesne kostiumy i dialogi w języku naszych czasów uczyniły z tej klasycznej opowieści nowoczesny romans.
+	W tych z nas, którzy wyrośli na dziełach T. Bremmera i Matthiasa Leeksa, spektakl ten na nowo rozbudzi miłość do dawnych mistrzów. Tym, którzy nie znają tradycyjnych opowieści pradawnych sag, pozwoli poczuć potrzebną bliskość historii, które nie zawsze zdają się pasować do zgiełku współczesnego świata.}
+
+
+{5170}{490c RADNY BABCOCK ZABIERA GŁOS}
+{5171}{492c _ NASILA SIĘ SPÓR O SŁUŻEBNOŚĆ PUBLICZNĄ _}
+{5172}{483l 
+
+	Trwający spór o tereny między władzami Kolei Taranckiej a Trybunałem Magów ponownie trafia na pierwsze strony gazet, gdy obie strony umacniają swe stanowiska. Przypomnijmy: od kilku miesięcy władze Kolei Taranckiej zwracają się do Rady o przyznanie dodatkowych terenów w drodze ustanowienia służebności publicznej. Chodzi o nic innego jak tarancką dzielnicę magii.
+	Władze kolei twierdzą, że teren jest niezbędny do budowy zaplecza kolejowego, którego bardzo potrzeba, gdzie można by budować i przechowywać dodatkowe lokomotywy i wagony. Wielu kwestionuje motywy tej petycji, oskarżając władze Kolei Taranckiej o próbę osłabienia Trybunału Magów. Twierdzą, że kolej obawia się Mocy otaczającej dzielnicę, w przekonaniu, że z czasem zakłóci ona jej działanie.
+	W wywiadzie udzielonym naszej gazecie radny Babcock nieoczekiwanie skomentował sprawę: "Obawiam się, że po zapoznaniu się z informacjami przekazanymi przez władze Kolei Taranckiej muszę uznać, iż w najlepszym interesie Tarantu byłoby przeniesienie dzielnicy magii do innej części miasta". Poproszony o dalszy komentarz, odpowiedział: "Naszą najwyższą troską powinno być bezpieczeństwo mieszkańców. Jeśli istnieje choćby odległe ryzyko, że położenie dzielnicy magii mogłoby zagrozić kolei, należy ją przenieść przy najbliższej sposobności".}
+
+{5180}{490c WYDANIE SPECJALNE}
+{5181}{492c _ LIST DO REDAKCJI _}
+{5182}{483l	Szanowni Państwo,
+	Zostałam ponownie zmuszona do napisania do was w proteście przeciwko ostatniej kolumnie Artystycznej rekomendującej niesławny "Taniec Aktorzyny" w Teatrze przy Starym Rynku. Panna Sykes jeszcze raz opacznie zrozumiała i w efekcie wychwaliła to co złe i straszne w dzisiejszym środowisku artystycznym. To skandal, żeby wziąć tradycyjną przypowieść i tak ją zniszczyć. Panna Sykes uważa to coś za "rozkosz dla zbolałych oczu". Przyznaję, że moje oczy były obolałe od płaczu, kiedy widziałam jak tradycyjne kostiumy i maski zastąpiono przyziemnymi strojami z naszych czasów. Panna Sykes zachwala też "uaktualnienie dialogów". Przerobienie słów największego znanego nam poety na obrzydliwy żargon klasy pracującej uważam za czysty wandalizm.
+	Aby dolać oliwy do ognia, dodam, że wydaje mi się, że jeden z aktorów "Dobrotliwego Chłopa" był półkrwi orkiem. Czy wasza gazeta naprawdę uważa za słuszne popieranie takich praktyk? Zapewniam Państwa, że zamierzam poprosić mojego męża, który jest w służbie u lorda Beaumonta, aby użył całego swojego wpływu, żeby coś z tym zrobić. Jeszcze o mnie usłyszycie.
+
+Pani Celeste Knight-Phillips
+
+}
+{5183}{492c _ KOMUNIKAT SPECJALNY _}
+
+{5184}{483l		Z przyjemnością zapowiadamy początek serii korespondencji z zagranicy naszej nowej podróżującej obserwatorki, panny Guinevere A. Sykes. Panna Sykes wybiera się w dłuższą podróż po wielu sąsiednich krainach, a redakcja powierzyła jej opisy fascynujących ludzi i miejsc, które ujrzy. Zachęcamy naszych wiernych czytelników, by przygotowali się na zdumiewające opowieści panny Sykes i wypatrywali kolejnych odsłon tej pasjonującej serii.}
+
+
+
+

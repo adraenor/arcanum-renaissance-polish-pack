@@ -1,0 +1,71 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{re41, lf1 0}{15}{}
+{3}{Bardzo przepraszam, to było do mnie?}{}{5}{re-40, ch10}{55}{re41}
+{4}{Proszę wybaczyć mi zuchwałość w zwracaniu się do kogoś wyższego rangą, panie.}{}{5}{re-40, ch-9}{50}{re+10}
+{5}{Zdarzyło mi się już zabijać za zwracanie się do mnie w ten sposób, świnio!}{}{5}{lf1 0, re-40, sk2 -3}{40}{re-10}
+{6}{Zdarzyło mi się już zabijać za zwracanie się do mnie w ten sposób, świnio!}{}{5}{lf1 0, re-40, sk2 4}{90}{re41}
+{9}{W:}{}{-4}{qu1131 0}{65}{}
+{10}{Ja zabić szczury.}{}{-4}{gv1039 20}{80}{qu1131 4, re+15}
+{11}{Pański magazyn jest wolny od szczurów.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
+{12}{Decyzja podjęta: pomogę ci z tymi szczurami.}{}{5}{qu1131 1}{30}{qu1131 2}
+{13}{Ja ci pomóc ze szczurami.}{}{-4}{qu1131 1}{30}{qu1131 2}
+{14}{E:}{}{1}{}{0}{}
+{15}{Och, proszę pana, proszę wybaczyć mi moje nieokrzesanie. Nazywam się Simon Plough. Jestem trochę rozkojarzony, bo znalazłem się w kłopotach.}{Och, proszę pani, proszę wybaczyć mi moje nieokrzesanie. Nazywam się Simon Plough. Jestem trochę rozkojarzony, bo znalazłem się w kłopotach.}{}{}{}{lf1 1}
+{16}{Na czym polega pański problem?}{}{5}{}{20}{}
+{20}{Niedawno odziedziczyłem te tutaj magazyny i muszę je sprzedać, żeby spłacić swoje długi. Ale mam problem ze szczurami. DUŻY problem. Nikt ich ode mnie nie kupi, dopóki roi się w nich od szczurów.}{Niedawno odziedziczyłem te tutaj magazyny i muszę je sprzedać, żeby spłacić swoje długi. Ale mam problem ze szczurami. DUŻY problem. Nikt ich ode mnie nie kupi, dopóki roi się w nich od szczurów.}{}{}{}{qu1131 1}
+{21}{Ile mi zapłacisz, jeśli podejmę się zrobić porządek z tymi szczurami?}{}{5}{}{25}{}
+{22}{Och, udało mi się już zabić wszystkie twoje szczury.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
+{24}{E:}{}{1}{}{0}{}
+{25}{W tym właśnie problem, proszę pana. Nie mam pieniędzy, a rozpaczliwie potrzebuję tych ze sprzedaży budynków. W ramach zapłaty może pan zabrać wszystko, co znajdzie pan podczas ich oczyszczania, jeśli ma pan ochotę. Powinno być tam przynajmniej kilka cennych przedmiotów technicznych.}{W tym właśnie problem, proszę pani. Nie mam pieniędzy, a rozpaczliwie potrzebuję tych ze sprzedaży budynków. W ramach zapłaty może pani zabrać wszystko, co znajdzie pani podczas ich oczyszczania, jeśli ma pani ochotę. Powinno być tam przynajmniej kilka cennych przedmiotów technicznych.}{}{}{}{}
+{26}{Nie ma problemu, proszę pana. Zajmę się tym.}{}{5}{}{30}{al+25, qu1131 2}
+{27}{Przykro mi, ale mój czas jest trochę droższy.}{}{5}{}{35}{}
+{28}{Nie interesują mnie przedmioty techniczne, proszę pana.}{}{5}{ma30}{95}{re-10}
+{29}{E:}{}{5}{}{0}{}
+{30}{Dziękuję. Proszę, daj mi znać, kiedy już wszystkie szczury będą martwe.}{Dziękuję. Proszę, daj mi znać, kiedy już wszystkie szczury będą martwe.}{}{}{}{}
+{31}{E:}{}{1}{}{0}{}
+{35}{Więc nie marnuj więcej mojego czasu.}{Więc nie marnuj więcej mojego czasu.}{}{}{}{}
+{36}{Całe twoje życie to jedna wielka strata czasu, głupcze.}{}{5}{}{40}{re-10}
+{37}{E:}{}{5}{}{0}{}
+{40}{Coś takiego! Cofnij to, albo będę zmuszony... będę musiał... skrzywdzić cię!}{Coś takiego! Cofnij to, albo będę zmuszony... będę musiał... skrzywdzić cię!}{}{}{}{}
+{41}{W porządku, przepraszam.}{}{5}{}{45}{re+5}
+{42}{Pokażę ci, świnio, jak najskuteczniej krzywdzić innych.}{}{5}{}{0}{fl 110 ,co}
+{44}{Nie potrzebuję tego. Do widzenia.}{}{5}{}{0}{}
+{45}{Chyba cię nie lubię. Obraziłeś moje delikatne uczucia.}{Chyba cię nie lubię. Obraziłaś moje delikatne uczucia.}{}{}{}{}
+{46}{Proszę pana, to był tylko żart.}{}{5}{}{50}{re+5}
+{47}{Mam nadzieję, że widok twoich własnych flaków cię nie obraża.}{}{5}{}{90}{re41}
+{49}{E:}{}{5}{}{0}{}
+{50}{Skoro zdajesz się znać swoje miejsce, chyba mogę z tobą porozmawiać. Prawdę mówiąc, mam mały problem.}{Skoro zdajesz się znać swoje miejsce, chyba mogę z tobą porozmawiać. Prawdę mówiąc, mam mały problem.}{}{}{}{}
+{51}{Na czym polega pański problem?}{}{5}{}{20}{}
+{52}{Zatańczę na twoim grobie, głupcze!}{}{5}{}{0}{fl 110 ,co}
+{54}{E:}{}{5}{}{0}{}
+{55}{Proszę, wybacz mi moje niewybaczalne grubiaństwo. Jestem dziś w fatalnym stanie.}{Proszę, wybacz mi moje niewybaczalne grubiaństwo. Jestem dziś w fatalnym stanie.}{}{}{}{}
+{56}{Na czym polega pański problem?}{}{5}{}{15}{}
+{57}{Twoje grubiaństwo jest niewybaczalne. Żądam satysfakcji, świnio!}{}{5}{}{90}{re41}
+{59}{E:}{}{5}{}{0}{}
+{65}{O, głupek. NAZYWAM SIĘ PAN PLOUGH. CHCESZ ZABIJAĆ SZCZURY?}{Och, to idiotka. NAZYWAM SIĘ PAN PLOUGH. CHCESZ ZABIJAĆ SZCZURY?}{}{}{}{}
+{66}{Dobra!}{}{-4}{}{70}{}
+{67}{Jak ty na imię?}{}{-4}{}{100}{}
+{69}{Nie. Ja iść stąd.}{}{-4}{}{0}{}
+{70}{ZABIJ WSZYSTKIE SZCZURY W MOICH MAGAZYNACH, A POZWOLĘ CI ZABRAĆ, COKOLWIEK TAM ZNAJDZIESZ.}{ZABIJ WSZYSTKIE SZCZURY W MOICH MAGAZYNACH, A POZWOLĘ CI ZABRAĆ, COKOLWIEK TAM ZNAJDZIESZ.}{}{}{}{qu1131 1}
+{71}{JA IŚĆ ZABIJAĆ TERA SZCZURY.}{}{1}{}{0}{qu1131 2}
+{74}{E:}{}{-4}{}{0}{}
+{80}{Ogromnie dziękuję. Pomogłeś mi bardziej, niż przypuszczasz. Przykro mi, że nie mogę ci dać nic więcej oprócz wyrazów najgłębszej wdzięczności.}{Ogromnie dziękuję. Pomogłaś mi bardziej, niż przypuszczasz. Przykro mi, że nie mogę ci dać nic więcej oprócz wyrazów najgłębszej wdzięczności.}{}{}{}{}
+{81}{W porządku. Miłego dnia.}{}{5}{}{-5}{}
+{82}{To jest dla mnie bezwartościowe. Wytrząsnę z ciebie zapłatę.}{}{5}{}{0}{fl 110 ,co}
+{83}{E:}{}{-4}{}{-5}{}
+{90}{Aaaa! Proszę, nie zmuszaj mnie do bójki na pięści! To takie prostackie! Przykro mi, dobry panie, jeśli poczułeś się dotknięty...}{Aaaa! Proszę, nie zmuszaj mnie do bójki na pięści! To takie prostackie! Przykro mi, dobra kobieto, jeśli poczułaś się dotknięta...}{}{}{}{}
+{91}{W porządku. Jak ci na imię?}{}{5}{lf1 0}{15}{}
+{93}{W porządku, zabicie cię od razu poprawi mi humor.}{}{5}{}{}{fl 110 ,co}
+{94}{E:}{}{1}{}{0}{}
+{95}{Och... jesteś jednym z tych. Cóż, jestem pewien, że cokolwiek znajdziesz, będziesz mógł sprzedać po dobrej cenie, jeśli sam nie będziesz tego potrzebował.}{Och... jesteś jedną z tych. Cóż, jestem pewien, że cokolwiek znajdziesz, będziesz mogła sprzedać po dobrej cenie, jeśli sama nie będziesz tego potrzebowała.}{}{}{}{}
+{96}{W porządku. Zrobię to.}{}{5}{}{30}{al+25, qu1131 2}
+{97}{Przykro mi. Nie interesuje mnie ta oferta. Miłego dnia.}{}{5}{}{0}{}
+{100}{POWTARZAM, ŻE NAZYWAM SIĘ PAN PLOUGH! CHCESZ ZABIJAĆ SZCZURY?}{POWTARZAM, ŻE NAZYWAM SIĘ PAN PLOUGH! CHCESZ ZABIJAĆ SZCZURY?}{}{}{}{}
+{101}{Dobra!}{}{-4}{}{70}{}
+{104}{Nie. Ja iść stąd.}{}{-4}{}{0}{}
+{110}{Ty bezczelna świnio! Zapłacisz za to!}{Ty bezczelna świnio! Zapłacisz za to!}{}{}{}{}
+{120}{Czy już oczyściłeś moje magazyny ze szczurów?}{Czy już oczyściłaś moje magazyny ze szczurów?}{}{}{}{}
+{121}{Nie, jeszcze nie.}{}{5}{}{0}{fl 130}
+{122}{Eem...nie.}{}{-4}{}{0}{fl 130}
+{130}{Proszę pana, niech się pan pospieszy. Muszę się pozbyć tego okropnego miejsca.}{Proszę pani, niech się pani pospieszy. Muszę się pozbyć tego okropnego miejsca.}{}{}{}{}
+

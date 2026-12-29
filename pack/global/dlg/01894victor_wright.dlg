@@ -1,0 +1,184 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, panie. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re 41}{25}{}
+{3}{To było bardzo niegrzeczne. Pragnę tylko poznać twoje imię.}{}{5}{lf1 0, re -40}{25}{}
+{4}{Panie Wright, czy w jakiś sposób poczuł się pan urażony?}{}{5}{lf1 1, lf2 0}{43}{}
+{5}{Witam ponownie, panie Wright. Czy mogę zająć panu jeszcze trochę czasu?}{}{5}{lf1 1, lf2 1,re 41}{49}{}
+{6}{Panie Wright, czy w jakiś sposób poczuł się pan urażony?}{}{5}{lf1 1, lf2 1, re -40}{39}{}
+{7}{Myślę, że dostarczę tę notatkę dla pana.}{}{5}{qu1134 1}{157}{}
+{8}{Jeszcze nie udało mi się dostarczyć notatki...}{}{5}{qu1134 2}{160}{}
+{9}{Udało mi się dostarczyć notatkę pani Halster.}{}{5}{qu1134 3}{163}{re +5}
+{10}{Sprzedam panu moją historię, jeśli nadal jest pan zainteresowany...}{}{5}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{11}{Być może mam dla pana sensacyjną historię.}{}{5}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{12}{Hej, pan. Jak ty się nazywać?}{}{-4}{lf1 0, re 41}{25}{}
+{13}{To nie być miłe... Ja chcieć tylko twoja imię...}{}{-4}{lf1 0, re -40}{25}{}
+{14}{Hej, panie Rajt. Ja coś spytać?}{}{-4}{lf1 1, lf2 0}{43}{}
+{15}{Hej, panie Rajt. Ja coś spytać?}{}{-4}{lf1 1, lf2 1,re 41}{49}{}
+{16}{Uch... to być niemiłe, panie Rajt... Ja cię zezłościć?}{}{-4}{lf1 1, lf2 1, re -40}{39}{}
+{17}{Ja myśleć, ja zanieść notka dla pan.}{}{-4}{qu1134 1}{157}{}
+{18}{Ja jeszcze nie brać notka...}{}{-4}{qu1134 2}{160}{}
+{19}{Ja zanieść notka do pani Halster.}{}{-4}{qu1134 3}{163}{re +5}
+{20}{Ja sprzedać historia sterowiec, jeśli ty chcieć...}{}{-4}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{21}{Może ja mieć historia dla pan.}{}{-4}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{22}{Mam dowody na istnienie spisku, które mogą pana zainteresować.}{}{5}{lf1 1, in5247, gf2408 0, lf10 0}{180}{}
+{23}{Chcę porozmawiać z panem o Samie Longwellu!}{}{5}{Gf2408 1, lf10 1}{210}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Nazywam się Wright. Jestem redaktorem Kuriera Taranckiego, najlepszej gazety w całej krainie. Kim jesteś?}{Nazywam się Wright. Jestem redaktorem Kuriera Taranckiego, najlepszej gazety w całej krainie. Kim jesteś?}{}{}{}{lf1 1}
+{26}{Jestem @pcname@.}{}{5}{}{49}{lf2 1}
+{27}{To nie twoja sprawa.}{}{5}{}{30}{re-5}
+{28}{Ja być @pcname@.}{}{-4}{}{49}{lf2 1}
+{29}{Ty nie musieć wiedzieć...}{}{-4}{}{30}{re-5}
+{30}{W takim razie wynoś się z mojego biura!}{W takim razie wynoś się z mojego biura!}{}{}{}{}
+{31}{Przepraszam za moją nieuprzejmość. To był ciężki dzień... Jestem @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{32}{Wybaczyć. Ja źle się zachować. To być zły dzień... Ja @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{33}{I:}{}{1}{}{0}{re-3}
+{34}{Ach... Rozumiem. Sam miewam takie od czasu do czasu. @pcname@, co mogę dla ciebie zrobić?}{Ach... Rozumiem. Sam miewam takie od czasu do czasu. @pcname@, co mogę dla ciebie zrobić?}{}{}{}{}
+{35}{Mam pytanie...}{}{5}{}{49}{}
+{36}{Ja coś spytać?}{}{-4}{}{49}{}
+{37}{E:}{}{1}{}{0}{0}
+{38}{Straże! Straże!}{Straże! Straże!}{}{}{}{}
+{39}{Nie... Nie. Przepraszam. @pcname@, w pierwszej chwili nie rozpoznałem cię.}{Nie... Nie. Przepraszam. @pcname@, w pierwszej chwili nie rozpoznałem cię.}{}{}{}{}
+{40}{Przeprosiny przyjęte. Mam pytanie...}{}{5}{}{49}{}
+{41}{Uch... Dobra. Ja spytać o coś...}{}{-4}{}{49}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Nie chcesz podać mi swojego imienia... Nie przypominam sobie, byśmy się wcześniej widzieli... a ja nie lubię rozmawiać z nieznajomymi.}{Nie chcesz podać mi swojego imienia... Nie przypominam sobie, byśmy się wcześniej widzieli... a ja nie lubię rozmawiać z nieznajomymi.}{}{}{}{}
+{44}{Przepraszam za moją nieuprzejmość. To był ciężki dzień... Jestem @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{45}{A lubisz być przez nich zabijany?}{}{5}{}{0}{co, fl 38}
+{46}{Wybaczyć. Ja źle się zachować. To być zły dzień... Ja @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{47}{Może ty lubić nieznajomy zabić ty?}{}{-4}{}{0}{co, fl 38}
+{48}{E:}{}{1}{}{0}{}
+{49}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{50}{Czy ma pan pracę, którą mógłby mi pan zlecić?}{}{5}{qu1134 0}{81}{}
+{51}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{52}{R:$0, 1040-1049}{}{5}{ss 7, ss -13}{63}{}
+{53}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{54}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{55}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{56}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{57}{Czy jest jeszcze jakaś praca?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{58}{Czy jest jeszcze jakaś praca?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{59}{Ty mieć jakaś robota dla moja?}{}{-4}{qu1134 0}{81}{}
+{60}{Więcej robota dla moja?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{61}{Więcej robota dla moja?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{@pcname@, czego jeszcze ci potrzeba?}{@pcname@, czego jeszcze ci potrzeba?}{}{}{}{}
+{64}{Czy ma pan dla mnie jakąś pracę?}{}{5}{qu1134 0}{81}{}
+{65}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{66}{R:$0, 1040-1049}{}{5}{ss 7 , ss -13}{63}{}
+{67}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{68}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{69}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{70}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{71}{Czy jest jeszcze jakaś praca?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{72}{Czy jest jeszcze jakaś praca?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{73}{Ty mieć jakaś robota dla moja?}{}{-4}{qu1134 0}{81}{}
+{74}{Więcej robota dla moja?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{75}{Więcej robota dla moja?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Cóż, to jest Kurier Tarancki. Wieści to nasz interes. Płacimy nieźle za dobrą historię. Co takiego masz?}{Cóż, to jest Kurier Tarancki. Wieści to nasz interes. Płacimy nieźle za dobrą historię. Co takiego masz?}{}{}{}{lf3 1}
+{78}{Cóż, jestem jedyną ocalałą osobą z IFS Zefira. Czy to się nadaje?}{}{5}{lf 8 0}{87}{}
+{79}{Tylko ja przeżyć katastrofa sterowiec. To być dobra historia?}{}{-4}{lf 8 0}{87}{}
+{80}{F:}{}{1}{}{0}{}
+{81}{Cóż, to jest Kurier Tarancki. Wieści to nasz interes. Pierwszą rzeczą, jaka przychodzi mi do głowy, gdy wspominasz o pracy, są wiadomości. Czy znasz jakieś sensacyjne opowieści? Płacimy całkiem dobrze.}{Cóż, to jest Kurier Tarancki. Wieści to nasz interes. Pierwszą rzeczą, jaka przychodzi mi do głowy, gdy wspominasz o pracy, są wiadomości. Czy znasz jakieś sensacyjne opowieści? Płacimy całkiem dobrze.}{}{}{}{lf3 1}
+{82}{Cóż, jestem jedyną ocalałą osobą z IFS Zefira. Czy to się nadaje?}{}{5}{lf 8 0}{87}{}
+{83}{Uch, nie... Właściwie, to szukam jakiejś pracy fizycznej.}{}{5}{qb1134 1}{152}{}
+{84}{Tylko ja przeżyć katastrofa sterowiec. To być dobra historia?}{}{-4}{lf 8 0}{87}{}
+{85}{Uch... nie. Ja tylko szukać robota.}{}{-4}{qb1134 1}{152}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Nie! Poważnie? Tylko tobie udało się ocaleć z tragedii IFS Zefira? Cóż za dar niebios! Muszę mieć twoją opowieść! Zapłacę 500 monet, na miejscu, jeśli odpowiesz na moje pytania.}{Nie! Poważnie? Tylko tobie udało się ocaleć z tragedii IFS Zefira? Cóż za dar niebios! Muszę mieć twoją opowieść! Zapłacę 500 monet, na miejscu, jeśli odpowiesz na moje pytania.}{}{}{}{}
+{88}{500! Ma pan tę historię, panie Wright! Proszę pytać!}{}{5}{lf 8 0}{103}{lf 4 1}
+{89}{Uch, nie, dziękuję panu. Nie pragnę takiego rozgłosu...}{}{5}{lf 8 0}{93}{}
+{90}{500! To być mnóstwo moneta! Ja teraz powiedzieć historia!}{}{-4}{lf 8 0}{103}{lf 4 1}
+{91}{Uch... nie. Ja nie chcieć być w gazeta. Ja przepraszać.}{}{-4}{lf 8 0}{93}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Och... Chciwy typ, co? Cóż, sądzę, że to da się przyjąć, skoro jesteś "jedyną" ocalałą osobą i tak dalej... Mogę podwyższyć stawkę do 800, ale to moje ostatnie słowo. Nikt nie da ci więcej... Nikt!}{Och... Chciwy typ, co? Cóż, sądzę, że to da się przyjąć, skoro jesteś "jedyną" ocalałą osobą i tak dalej... Mogę podwyższyć stawkę do 800, ale to moje ostatnie słowo. Nikt nie da ci więcej... Nikt!}{}{}{}{}
+{94}{Cóż, za 800 ma pan tę opowieść!}{}{5}{lf 8 0}{103}{lf 5 1}
+{95}{Naprawdę nie. To mnie nie interesuje. Szukam prawdziwej pracy...}{}{5}{qb1134 1}{152}{}
+{96}{Dobra! Ty mieć moja historia za 800! O!}{}{-4}{lf 8 0}{103}{lf 5 1}
+{97}{Uch... nie. Wybaczy. Ja tylko chcieć robota. Ja nie być w gazeta.}{}{-4}{qb1134 1}{152}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{O tak, @pcname@! Kurier Tarancki jest wielce zainteresowany twoją opowieścią. Czy jesteś gotowy odpowiedzieć na kilka pytań?}{O tak, @pcname@! Kurier Tarancki jest wielce zainteresowany twoją opowieścią. Czy jesteś gotowa odpowiedzieć na kilka pytań?}{}{}{}{lf 8 1}
+{100}{Tak, proszę je zadać.}{}{5}{}{103}{}
+{101}{Uch... dobra.}{}{-4}{}{103}{}
+{102}{E:}{}{1}{}{0}{lf 8 0}
+{103}{Przede wszystkim zdaję sobie sprawę, że to było bardzo bolesne przeżycie. Nie spiesz się. Jeśli musisz przerwać na kilka chwil, rozumiem to w pełni. Czy jesteś gotów?}{Przede wszystkim zdaję sobie sprawę, że to było bardzo bolesne przeżycie. Nie spiesz się. Jeśli musisz przerwać na kilka chwil, rozumiem to w pełni. Czy jesteś gotowa?}{}{}{}{lf 8 1}
+{104}{Tak. Dziękuję za zrozumienie. Możemy zaczynać.}{}{5}{}{107}{}
+{105}{Uch... Dzięki. Ta. Ja móc zaczynać.}{}{-4}{}{107}{}
+{106}{E:}{}{1}{}{0}{lf 8 0}
+{107}{A zatem, panie @pcname@, tylko tobie udało się przeżyć straszliwą katastrofę IFS Zefira?}{A zatem, @pcname@, tylko tobie udało się przeżyć straszliwą katastrofę IFS Zefira?}{}{}{}{}
+{108}{Tak. Przykro mi to mówić, ale nikt inny nie przeżył upadku sterowca.}{}{5}{}{111}{}
+{109}{Ta. Nikt inny nie żyć, kiedy łupnąć w ziemia.}{}{-4}{}{111}{}
+{110}{E:}{}{1}{}{0}{lf 8 0}
+{111}{Czy masz jakieś pojęcie, co sprawiło, że wielki statek powietrzny runął na ziemię?}{Czy masz jakieś pojęcie, co sprawiło, że wielki statek powietrzny runął na ziemię?}{}{}{}{}
+{112}{Nastąpiła straszliwa eksplozja... Wstrząsnęła całym pojazdem...}{}{5}{}{115}{}
+{113}{Być wielkie bum! Zatrząść cały sterowiec...}{}{-4}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf 8 0}
+{115}{Tak...}{Tak...}{}{}{}{}
+{116}{W powietrzu nic nie udało mi się dostrzec, ale do moich uszu dotarły odgłosy strzelaniny...}{}{5}{}{119}{}
+{117}{Ja nic nie widzieć, ale ja słyszeć wielkie działa...}{}{-4}{}{119}{}
+{118}{E:}{}{1}{}{0}{lf 8 0}
+{119}{Strzelanina? Na tej wysokości? Jak to możliwe?}{Strzelanina? Na tej wysokości? Jak to możliwe?}{}{}{}{}
+{120}{Słychać było także silniki... Myślę, że to były dwie różne maszyny.}{}{5}{}{123}{}
+{121}{Ja słyszeć też silniki. Ja myśleć one być dwa.}{}{-4}{}{123}{}
+{122}{E:}{}{1}{}{0}{lf 8 0}
+{123}{Silniki? Zefir był jedyny w swoim rodzaju. Cóż innego mogło być tam z wami?}{Silniki? Zefir był jedyny w swoim rodzaju. Cóż innego mogło być tam z wami?}{}{}{}{}
+{124}{W pobliżu sterowca znajdował się też wrak. Jakiś dziwny pojazd...}{}{5}{}{-2}{}
+{125}{Ja widzieć też wrak. Obok sterowiec. Jakaś inna latająca rzecz...}{}{-4}{}{-2}{}
+{126}{E:}{}{1}{}{0}{lf 8 0}
+{127}{Inny pojazd latający? Niewiarygodne! [Gorączkowo robi notatki] A zatem uważasz, że to nie był wypadek... ani sabotaż? Powiadasz, że IFS Zefir został celowo zestrzelony z nieba? Przez jakiś rodzaj tajnego pojazdu powietrznego?}{Inny pojazd latający? Niewiarygodne! [Gorączkowo robi notatki] A zatem uważasz, że to nie był wypadek... ani sabotaż? Powiadasz, że IFS Zefir został celowo zestrzelony z nieba? Przez jakiś rodzaj tajnego pojazdu powietrznego?}{}{}{}{gf2030 1, rp1051}
+{128}{Tak. Mniej więcej tyle udało mi się wywnioskować.}{1}{5}{lf4 1, lf5 0}{136}{np 1150 1}
+{129}{Ta. To być co ja widzieć.}{1}{-4}{lf4 1, lf5 0}{136}{np 1170 1}
+{130}{Tak. Mniej więcej tyle udało mi się wywnioskować.}{0}{5}{lf4 1, lf5 0}{136}{np 1160 1}
+{131}{Ta. To być co ja widzieć.}{0}{-4}{lf4 1, lf5 0}{136}{np 1180 1}
+{132}{Tak. Mniej więcej tyle udało mi się wywnioskować.}{1}{5}{lf5 1}{144}{np 1150 1}
+{133}{Ta. To być co ja widzieć.}{1}{-4}{lf5 1}{144}{np 1170 1}
+{134}{Tak. Mniej więcej tyle udało mi się wywnioskować.}{0}{5}{lf5 1}{144}{np 1160 1}
+{135}{Ta. To być co ja widzieć.}{0}{-4}{lf5 1}{144}{np 1180 1}
+{136}{[Wygląda dziwnie - jakby w stanie szoku połączonego z uniesieniem]  @pcname@! Właśnie dałeś mi historię mojego życia! Dziękuję ci bardzo! Proszę... Oto obiecane monety. Dobrze sobie na nie zasłużyłeś. Muszę natychmiast wysłać to do druku! Do widzenia!}{[Wygląda dziwnie - jakby w stanie szoku połączonego z uniesieniem]  @pcname@! Właśnie dałaś mi historię mojego życia! Dziękuję ci bardzo! Proszę... Oto obiecane monety. Dobrze sobie na nie zasłużyłaś. Muszę natychmiast wysłać to do druku! Do widzenia!}{}{}{}{$$500, np }
+{137}{Do widzenia.}{}{5}{}{0}{}
+{138}{Proszę zaczekać! Wiem, że pan się spieszy... ale czy jest coś jeszcze, co mogę zrobić?}{}{5}{qu1134 0}{152}{}
+{139}{Proszę zaczekać! Wiem, że pan się spieszy... ale czy jest coś jeszcze, co mogę zrobić?}{}{5}{qa1134 1}{170}{}
+{140}{Pa pa.}{}{-4}{}{0}{}
+{141}{Czeka! Ja wiedzieć, że ty musieć iść... ale ja chcieć więcej robota...}{}{-4}{qu1134 0}{152}{}
+{142}{Czeka! Ja wiedzieć, że ty musieć iść... ale ja chcieć więcej robota...}{}{-4}{qa1134 1}{170}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{[Wygląda dziwnie - jakby w stanie szoku połączonego z uniesieniem]  @pcname@! Właśnie dałeś mi historię mojego życia! Dziękuję ci bardzo! Proszę... Oto obiecane monety. Dobrze sobie na nie zasłużyłeś. Muszę natychmiast wysłać to do druku! Do widzenia!}{[Wygląda dziwnie - jakby w stanie szoku połączonego z uniesieniem]  @pcname@! Właśnie dałaś mi historię mojego życia! Dziękuję ci bardzo! Proszę... Oto obiecane monety. Dobrze sobie na nie zasłużyłaś. Muszę natychmiast wysłać to do druku! Do widzenia!}{}{}{}{$$800}
+{145}{Do widzenia.}{}{5}{}{0}{}
+{146}{Proszę zaczekać! Wiem, że pan się spieszy... ale czy jest coś jeszcze, co mogę zrobić?}{}{5}{qu1134 0}{152}{}
+{147}{Proszę zaczekać! Wiem, że pan się spieszy... ale czy jest coś jeszcze, co mogę zrobić?}{}{5}{qa1134 1}{170}{}
+{148}{Pa pa.}{}{-4}{}{0}{}
+{149}{Czeka! Ja wiedzieć, że ty musieć iść... ale ja chcieć więcej robota...}{}{-4}{qu1134 0}{152}{}
+{150}{Czeka! Ja wiedzieć, że ty musieć iść... ale ja chcieć więcej robota...}{}{-4}{qa1134 1}{170}{}
+{151}{E:}{}{1}{}{0}{}
+{152}{No cóż... W tej chwili nie mamy żadnej wolnej posady. [myśli przez chwilę]  Jest niewielka robótka, którą możesz wykonać. Zapłacę za to tylko 75 monet. Czy to cię interesuje?}{No cóż... W tej chwili nie mamy żadnej wolnej posady. [myśli przez chwilę]  Jest niewielka robótka, którą możesz wykonać. Zapłacę za to tylko 75 monet. Czy to cię interesuje?}{}{}{}{}
+{153}{Tak. Jak najbardziej.}{}{5}{}{157}{}
+{154}{Uch... nie, dziękuję panu. Do widzenia.}{}{5}{}{0}{}
+{155}{Ta. Ja chcieć.}{}{-4}{}{157}{}
+{156}{Uch... nie. Pa pa.}{}{-4}{}{0}{}
+{157}{W porządku. Proszę. Weź ten rachunek. Trzeba to dostarczyć pani Halster. Jej dom znajduje się na rogu Devonshire i Vermillion. Wróć do mnie po wykonaniu zadania, a dam ci 75 monet.}{W porządku. Proszę. Weź ten rachunek. Trzeba to dostarczyć pani Halster. Jej dom znajduje się na rogu Devonshire i Vermillion. Wróć do mnie po wykonaniu zadania, a dam ci 75 monet.}{}{}{}{QU1134 2, in-5243}
+{158}{W porządku. Zaraz wrócę.}{}{5}{}{0}{}
+{159}{Uch... dobra. Ja iść.}{}{-4}{}{0}{}
+{160}{Proszę, dostarcz to szybko. Ta płatność jest zaległa... to jedyny powód, dla którego pozwalam ci go dostarczyć, @pcname@.}{Proszę, dostarcz to szybko. Ta płatność jest zaległa... to jedyny powód, dla którego pozwalam ci go dostarczyć, @pcname@.}{}{}{}{}
+{161}{W porządku. Zaraz wrócę.}{}{5}{}{0}{}
+{162}{Uch... dobra. Ja iść.}{}{-4}{}{0}{}
+{163}{Dobra robota. Dziękuję ci, @pcname@. Oto 75 monet, które obiecałem.}{Dobra robota. Dziękuję ci, @pcname@. Oto 75 monet, które obiecałem.}{}{}{}{$$75, qu1134 4}
+{164}{Dziękuję panu, panie Wright. Do widzenia.}{}{5}{}{0}{}
+{165}{Dziękuję panu, panie Wright. Czy jest jeszcze jakaś praca?}{}{5}{gf2030 1}{170}{}
+{166}{Dziękuję panu, panie Wright. Czy jest jeszcze jakaś praca?}{}{5}{gf2030 0}{81}{}
+{167}{Dzięki pan Rajt. Pa pa.}{}{-4}{}{0}{}
+{168}{Dzięki pan Rajt. Więcej robota?}{}{-4}{gf2030 1}{170}{}
+{169}{Dzięki pan Rajt. Więcej robota?}{}{-4}{gf2030 0}{81}{}
+{170}{Nie. Przykro mi, @pcname@. To wszystko, co miałem.}{Nie. Przykro mi, @pcname@. To wszystko, co miałem.}{}{}{}{}
+{171}{W porządku. Dziękuję. Do widzenia.}{}{5}{}{0}{}
+{172}{Uch... Dobra. Pa pa.}{}{-4}{}{0}{}
+{180}{[Na jego twarzy pojawia się podejrzliwość.] Co masz na myśli, mówiąc "spisek"? Czy to jakiś żart?}{[Na jego twarzy pojawia się podejrzliwość.] Co masz na myśli, mówiąc "spisek"? Czy to jakiś żart?}{}{}{}{}
+{181}{Rada Przemysłowa nielegalnie hodowała półogry!}{}{5}{}{190}{}
+{190}{Ha! Domyślam się, że masz na to dowód?}{Ha! Domyślam się, że masz na to dowód?}{}{}{}{}
+{191}{Owszem, mam. [Pokaż mu dziennik.]}{}{5}{}{200}{}
+{200}{Na bogów! Szybko, schowaj to. [Oddaje ci to.] To jest niebezpieczne, słyszysz mnie? Nie mogę tego wziąć tutaj... przynieś to do biura w Kaladonie. Sam Longwell pomoże ci to załatwić. Jest w Alei Świętych 7. Pospiesz się! I nie mów o tym nikomu innemu...}{Na bogów! Szybko, schowaj to. [Oddaje ci to.] To jest niebezpieczne, słyszysz mnie? Nie mogę tego wziąć tutaj... przynieś to do biura w Kaladonie. Sam Longwell pomoże ci to załatwić. Jest w Alei Świętych 7. Pospiesz się! I nie mów o tym nikomu innemu...}{}{}{}{lf10 1}
+{201}{Ruszam zatem w drogę.}{}{5}{}{0}{}
+{210}{Kto taki? Obawiam się, że nie znam nikogo o takim nazwisku.}{Kto taki? Obawiam się, że nie znam nikogo o takim nazwisku.}{}{}{}{}
+{211}{To pan kazał mi oddać mu dziennik!}{}{5}{}{220}{}
+{220}{Musisz mieć przywidzenia. Nic takiego nie powiedziałem.}{Musisz mieć przywidzenia. Nic takiego nie powiedziałem.}{}{}{}{}
+{221}{Och, teraz rozumiem, o co chodzi. Miłego dnia, panie!}{}{5}{}{0}{}
+{222}{Ty bękarcie! Oduczę cię mnie zdradzać!!!}{}{5}{}{0}{co}
+

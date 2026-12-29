@@ -1,0 +1,110 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam cię, panie. Kim jesteś?}{}{5}{me 0, re 41}{27}{}
+{3}{Cześć Erick. Masz chwilkę czasu?}{}{5}{me 1, re 41}{104}{}
+{4}{Wybacz mi, panie! Co takiego mam na sumieniu, że tak mnie traktujesz?}{}{5}{me 0, re -40}{11}{}
+{5}{Erick! Dlaczego mnie tak obrażasz?}{}{5}{me 1, re -40}{11}{}
+{7}{Cześć! Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Siema, Erick! Ty rozmawiać ze mną...?}{}{-4}{me 1}{104}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Krasnolud przed tobą nie okazuje żadnych emocji, a jednak jego słowa są mroczne, złowieszcze. Ma niemalże czarne oczy.] Lepiej idź sobie, przyjacielu. Nie mam ochoty rozmawiać z takimi jak ty.}{[Krasnolud przed tobą nie okazuje żadnych emocji, a jednak jego słowa są mroczne, złowieszcze. Ma niemalże czarne oczy.] Lepiej idź sobie, przyjaciółko. Nie mam ochoty rozmawiać z takimi jak ty.}{}{}{}{}
+{12}{Zawsze wydawało mi się, że krasnoludy są cierpliwe i mądre... Czyżby to była pomyłka?}{}{5}{me 0}{23}{re +10}
+{13}{Ericku... co mamy zrobić, żebyśmy się dogadali?}{}{5}{me 1}{23}{re +10}
+{14}{Rozmową nie będziesz musiał się martwić. Martwe krasnoludy nie mówią...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Jego twarz pozostaje spokojna.] Nie jestem wojownikiem żądnym walki, ale jeżeli chcesz się ze mną zmierzyć, z przyjemnością ci to umożliwię...}{[Jego twarz pozostaje spokojna.] Nie jestem wojownikiem żądnym walki, ale jeżeli chcesz się ze mną zmierzyć, z przyjemnością ci to umożliwię...}{}{}{}{}
+{17}{Nie rozmawiajmy o takich rzeczach. Przyjmij proszę moje przeprosiny...}{}{5}{}{23}{re +10}
+{18}{Pożałujesz tego dnia, krasnoludzie. Szykuj się na śmierć...}{}{5}{ra -2}{}{co, fl 21}
+{19}{Wstydzę się, że jesteśmy z tej samej rasy. Szykuj się na śmierć...}{}{5}{ra 2}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{Szkoda, że tak to się skończy. Śmierć czeka wszystkich...}{Szkoda, że tak to się skończy. Śmierć czeka wszystkich...}{}{}{}{}
+{23}{[Ponownie, żadnych emocji. Ale jego ciemne oczy wydają się iskrzyć.] Nie... ty przyjmij moje. Jesteś tu gościem. Porozmawiajmy...}{[Ponownie, żadnych emocji. Ale jego ciemne oczy wydają się iskrzyć.] Nie... ty przyjmij moje. Jesteś tu gościem. Porozmawiajmy...}{}{}{}{}
+{24}{Z przyjemnością. Mogę spytać kim jesteś?}{}{5}{me 0}{27}{re +5}
+{25}{Brzmi wspaniale, Ericku. Czy mogę zająć ci jeszcze chwilę...?}{}{5}{me 1}{104}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Nazywam się Erick Obsydianowy... miło cię poznać...}{Nazywam się Erick Obsydianowy... miło cię poznać...}{}{}{}{}
+{28}{Mi też, Ericku. Mam parę pytań, jeśli nie masz nic przeciwko...}{}{5}{}{104}{}
+{30}{Siema, Erick! Ja ci pytać pytania?}{}{-4}{}{104}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Ja? Jestem historykiem... Badam naszą krasnoludzką przeszłość, rozważam drogi, które obraliśmy, i zbieram przedmioty o znaczeniu i wartości historycznej. [Prawie dostrzegasz jego uśmiech.] Kiedy mogę, staram się opowiadać naszą historię zgodnie z prawdą... Mam tylko nadzieję, że zdołam być zwierciadłem krasnoludzkiej duszy...}{Ja? Jestem historykiem... Badam naszą krasnoludzką przeszłość, rozważam drogi, które obraliśmy, i zbieram przedmioty o znaczeniu i wartości historycznej. [Prawie dostrzegasz jego uśmiech.] Kiedy mogę, staram się opowiadać naszą historię zgodnie z prawdą... Mam tylko nadzieję, że zdołam być zwierciadłem krasnoludzkiej duszy...}{}{}{}{}
+{34}{Co obecnie badasz, Ericku?}{}{5}{}{40}{}
+{37}{Uch... Dobra! Badać co teraz?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Obecnie studiuję krasnoludzkie legendy i mity. Ostatnio natrafiłem na coś interesującego... nawet bardzo interesującego... [Wydaje się pogrążony w myślach.]}{Obecnie studiuję krasnoludzkie legendy i mity. Ostatnio natrafiłem na coś interesującego... nawet bardzo interesującego... [Wydaje się pogrążony w myślach.]}{}{}{}{}
+{41}{Co takiego, Ericku? Co znalazłeś?}{}{5}{}{46}{}
+{43}{Co, Erick? Co to znaleźć?}{}{-4}{}{46}{}
+{44}{E:}{}{1}{}{0}{}
+{46}{[Potrząsa głową.] Przepraszam za to... te możliwości są tak ekscytujące... może powinienem mówić nieco otwarciej. Krasnoludzka mitologia opowiada o starożytnej rasie krasnoludów, której cywilizacja była pełna cudów, jakich świat nie znał ani wcześniej, ani później. Znani byli jako Klan Żelaza...}{[Potrząsa głową.] Przepraszam za to... te możliwości są tak ekscytujące... może powinienem mówić nieco otwarciej. Krasnoludzka mitologia opowiada o starożytnej rasie krasnoludów, której cywilizacja była pełna cudów, jakich świat nie znał ani wcześniej, ani później. Znani byli jako Klan Żelaza...}{}{}{}{lf1 1}
+{47}{Klan Żelaza? Istnieli naprawdę? Co się z nimi stało?}{}{5}{}{54}{}
+{49}{Uch... gdzie Klan Żelazo?}{}{-4}{}{54}{}
+{50}{E:}{}{1}{}{0}{}
+{54}{Cóż, nikt tak naprawdę nie wie czy istnieli naprawdę i co się z nimi w takim razie stało, ponieważ nie znaleziono dotąd żadnego dowodu ich istnienia. ALE! Parę tygodni temu jeden z naszych górników wykopał stary krasnoludzki topór... jego rękojeść była wydrążona, a w środku znajdowało się to... [Pokazuje ci coś, co wygląda na stary schemat.]}{Cóż, nikt tak naprawdę nie wie czy istnieli naprawdę i co się z nimi w takim razie stało, ponieważ nie znaleziono dotąd żadnego dowodu ich istnienia. ALE! Parę tygodni temu jeden z naszych górników wykopał stary krasnoludzki topór... jego rękojeść była wydrążona, a w środku znajdowało się to... [Pokazuje ci coś, co wygląda na stary schemat.]}{}{}{}{}
+{55}{Co to takiego Ericku?}{}{5}{}{60}{}
+{57}{Uch... co to być?}{}{-4}{}{60}{}
+{58}{E:}{}{1}{}{0}{}
+{60}{To wygląda na schemat jakiegoś klucza. Jest tu też tekst, który najprawdopodobniej mówi, że jest to pierwszy z wielu kluczy, kluczy otwierających "Miejsce Żelaza, gdzie leży Kamień"... wiesz, co to może znaczyć?}{To wygląda na schemat jakiegoś klucza. Jest tu też tekst, który najprawdopodobniej mówi, że jest to pierwszy z wielu kluczy, kluczy otwierających "Miejsce Żelaza, gdzie leży Kamień"... wiesz, co to może znaczyć?}{}{}{}{}
+{61}{Nie... co? Co to znaczy?}{}{5}{}{64}{}
+{62}{Uch... co ty mówić o?}{}{-4}{}{64}{}
+{64}{"Kamień", o którym tu mowa, to może być słynny Kamień Durina, na którym podobno wyryto krasnoludzką filozofię Kształtu i Kamienia! Odzyskanie takiego przedmiotu byłoby bezcenne dla rasy krasnoludów - niezrównane odkrycie odzwierciedlające naszą kulturę i historię...}{"Kamień", o którym tu mowa, to może być słynny Kamień Durina, na którym podobno wyryto krasnoludzką filozofię Kształtu i Kamienia! Odzyskanie takiego przedmiotu byłoby bezcenne dla rasy krasnoludów - niezrównane odkrycie odzwierciedlające naszą kulturę i historię...}{}{}{}{lf3 1}
+{65}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra 2}{72}{}
+{66}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra -2}{78}{}
+{67}{Dlaczego nie wyruszyłeś ich szukać?}{}{5}{}{84}{}
+{69}{Uch... czemu ty nie szukać Klan Żelazo?}{}{-4}{}{84}{}
+{70}{E:}{}{1}{}{0}{}
+{72}{Jesteś krasnoludem i nie wiesz? [Patrzy na ciebie dziwnie.] Nie ja powinienem opowiadać ci o takich rzeczach. Kształt i Kamień to dla krasnoluda istota życia... może któregoś dnia się o tym dowiesz.}{Jesteś krasnoludką i nie wiesz? [Patrzy na ciebie dziwnie.] Nie ja powinienem opowiadać ci o takich rzeczach. Kształt i Kamień to dla krasnoluda istota życia... może któregoś dnia się o nich dowiesz.}{}{}{}{}
+{73}{Rozumiem. Dlaczego nie wyruszyłeś szukać Klanu Żelaza?}{}{5}{qb1093 1}{84}{}
+{74}{K:}{}{5}{lf3 1}{104}{}
+{75}{E:}{}{5}{}{0}{}
+{78}{Przykro mi, przyjacielu, ale Kształt i Kamień są przeznaczone dla krasnoludzkiej duszy. Nie ja powinienem ci o nich opowiadać...}{Przykro mi, przyjaciółko, ale Kształt i Kamień są przeznaczone dla krasnoludzkiej duszy. Nie ja powinienem ci o nich opowiadać...}{}{}{}{}
+{79}{Rozumiem. Dlaczego nie wyruszyłeś szukać Klanu Żelaza?}{}{5}{qb1093 1}{84}{}
+{80}{K:}{}{5}{lf3 1}{104}{}
+{81}{E:}{}{5}{}{0}{}
+{84}{[Przez chwilę Erick wydaje się niemalże smutny.] Nie mam czasu, przyjacielu. Jest tyle rzeczywistych i znanych spraw, że nie mogę ścigać duchów po całym Arcanum. Może któregoś dnia znajdę dość czasu, by zrobić ten klucz i zobaczyć, dokąd mnie to doprowadzi..}{[Przez chwilę Erick wydaje się niemalże smutny.] Nie mam czasu, przyjaciółko. Jest tyle rzeczywistych i znanych spraw, że nie mogę ścigać duchów po całym Arcanum. Może któregoś dnia znajdę dość czasu, by zrobić ten klucz i zobaczyć, dokąd mnie to doprowadzi..}{}{}{}{lf4 1}
+{85}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra 2}{72}{}
+{86}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra -2}{78}{}
+{87}{Może ja spróbuję ich dla ciebie znaleźć...}{}{5}{}{94}{}
+{90}{Morze ja znaleźć Klan Żelazo!}{}{-4}{}{94}{}
+{92}{E:}{}{1}{}{0}{}
+{94}{Tak... to chyba nie może niczemu zaszkodzić. Mam kopię tych schematów, więc jeżeli tobie nie uda się znaleźć "Miejsca Żelaza", zawsze mogę sam poszukać. A jeżeli go znajdziesz i będzie tam Kamień Durina, przynieś go do mnie... dla kogoś spoza rasy krasnoludów byłby bezwartościowy, a dla mnie niezwykle cenny. Niestety nie mogę zaofiarować ci w zamian nic oprócz wdzięczności... obawiam się, że historycy nie są zbyt zamożni...}{Tak... to chyba nie może niczemu zaszkodzić. Mam kopię tych schematów, więc jeżeli tobie nie uda się znaleźć "Miejsca Żelaza", zawsze mogę sam poszukać. A jeżeli go znajdziesz i będzie tam Kamień Durina, przynieś go do mnie... dla kogoś spoza rasy krasnoludów byłby bezwartościowy, a dla mnie niezwykle cenny. Niestety nie mogę zaofiarować ci w zamian nic oprócz wdzięczności... obawiam się, że historycy nie są zbyt zamożni...}{}{}{}{qu1093 1}
+{95}{To będzie dla mnie zaszczyt wyruszyć w tę podróż, bez względu na zapłatę...}{}{5}{}{100}{qu1093 2}
+{96}{Zastanowię się nad tym. Do widzenia...}{}{5}{}{0}{}
+{97}{Jasne! Ja to zrobić za darmo!}{}{-4}{}{100}{qu1093 2}
+{98}{Uch... my pogadać potem...}{}{-4}{}{0}{}
+{100}{Wspaniale. [Uśmiecha się odrobinę.] Oto schemat... życzę ci powodzenia.}{Wspaniale. [Uśmiecha się odrobinę.] Oto schemat... życzę ci powodzenia.}{}{}{}{in -5225}
+{101}{E:}{}{1}{}{0}{}
+{104}{W czym mogę ci pomóc...?}{W czym mogę ci pomóc...?}{}{}{}{}
+{105}{Ericku, czym się zajmujesz tu, w Klanie Koła...?}{}{5}{qu1093 0, ni 5649}{33}{}
+{106}{Opowiedz mi o Klanie Żelaza...}{}{5}{ni 5649, lf1 1, qb1032 1}{132}{}
+{107}{Czym jest Kamień Durina?}{}{5}{ni 5649, lf3 1}{144}{}
+{108}{Może ja mogę poszukać dowodu istnienia Klanu Żelaza?}{}{5}{qu1093 1, ni 5649}{94}{}
+{109}{Nadal szukam Klanu Żelaza i Kamienia Durina...}{}{5}{qu1093 2, ni 5649}{120}{}
+{110}{Udało mi się znaleźć Klan Żelaza... oto Kamień Durina...}{}{5}{qu1093 2, in 5649}{125}{in 5649}
+{112}{Co ty tu robić, Ericku...?}{}{-4}{qu1093 0, ni 5649}{33}{}
+{113}{Ty opowiedzieć o Klan Żelazo...}{}{-4}{ni 5649, lf1 1}{132}{}
+{114}{Uch... co być K-k-kameń D-d-durnina?}{}{-4}{ni 5649, lf3 1}{144}{}
+{115}{Morze ja znaleźć Klan Żelazo!}{}{-4}{qu1093 1, ni 5649}{94}{}
+{116}{Uch... ja jeszcze nie znaleść Klan Żelazo i K-k-kameń D-d-durnina...}{}{-4}{qu1093 2, ni 5649}{120}{}
+{117}{Ja znaleść Klan Żelazo...tu K-k-kameń D-d-durnina...}{}{-4}{qu1093 2, in 5649}{125}{in 5649}
+{118}{E:}{}{1}{}{0}{}
+{120}{Wróć jak najszybciej, jeśli kiedykolwiek ich znajdziesz... Bardzo chciałbym usłyszeć, co będziesz mieć do opowiedzenia...}{Wróć jak najszybciej, jeśli kiedykolwiek ich znajdziesz... Bardzo chciałbym usłyszeć, co będziesz mieć do opowiedzenia...}{}{}{}{}
+{121}{K:}{}{1}{}{104}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{Udało ci się! Mój boże! Nigdy bym nie przypuszczał, że naprawdę istnieli... Kamień... jest piękny. [Milknie na długo, obracając kamień w dłoniach.] A co z Klanem Żelaza? Co widziałeś?}{Udało ci się! Mój boże! Nigdy bym nie przypuszczał, że naprawdę istnieli... Kamień... jest piękny. [Milknie na długo, obracając kamień w dłoniach.] A co z Klanem Żelaza? Co widziałaś?}{}{}{}{qu1093 4}
+{126}{[Opowiadasz mu.]}{}{1}{}{128}{}
+{128}{To więcej niż moje najśmielsze marzenia. Wydaje się, że byli naprawdę zaawansowani, bardziej niż ktokolwiek mógł przypuszczać. Nie mogę się doczekać podróży do grot Klanu Żelaza i zdobycia wiedzy o nich. Dziękuję ci bardzo, przyjacielu. Nawet nie zdajesz sobie sprawy, jak wielką przysługę nam oddałeś...}{To więcej niż moje najśmielsze marzenia. Wydaje się, że byli naprawdę zaawansowani, bardziej niż ktokolwiek mógł przypuszczać. Nie mogę się doczekać podróży do grot Klanu Żelaza i zdobycia wiedzy o nich. Dziękuję ci bardzo, przyjaciółko. Nawet nie zdajesz sobie sprawy, jak wielką przysługę nam oddałaś...}{}{}{}{}
+{129}{E:}{}{1}{}{0}{lf5 1}
+{132}{Klan Żelaza? To rasa krasnoludów, która żyła tysiące lat temu - niektórzy z krasnoludów uważają ją jedynie za mit. Podobno ich cywilizacja była bardzo zaawansowana: tworzyli przedmioty o niezwykłej mocy i pięknie. Niestety, nie mamy dowodów na ich istnienie, więc wszelkie informacje na ich temat to tylko spekulacje...}{Klan Żelaza? To rasa krasnoludów, która żyła tysiące lat temu - niektórzy z krasnoludów uważają ją jedynie za mit. Podobno ich cywilizacja była bardzo zaawansowana: tworzyli przedmioty o niezwykłej mocy i pięknie. Niestety, nie mamy dowodów na ich istnienie, więc wszelkie informacje na ich temat to tylko spekulacje...}{}{}{}{}
+{133}{Czy istnieli naprawdę? Mówiłeś, że coś znalazłeś...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
+{134}{Dlaczego nie wyruszyłeś ich szukać?}{}{5}{lf3 1, lf4 0, qb1093 1}{84}{}
+{135}{Rozumiem. Może mogę ci pomóc w odnalezieniu Klanu Żelaza...?}{}{5}{lf4 1, qb1093 1}{94}{}
+{138}{Gdzie Klan Żelazo? Ty mówić coś znaleść..?}{}{-4}{lf1 1, lf3 0, qb1093 1}{54}{}
+{139}{Eee... czemu ty nie szukać Klan Żelazo?}{}{-4}{lf3 1, lf4 0, qb1093 1}{84}{}
+{140}{Morze ja pomóc ci znaleźć Klan Żelazo...?}{}{-4}{lf4 1, qb1093 1}{94}{}
+{141}{K:}{}{1}{}{104}{}
+{142}{E:}{}{1}{}{0}{}
+{144}{Kamień Durina? To starożytny artefakt, na którym wyryta jest krasnoludzka filozofia Kształtu i Kamienia. Według schematu, który znalazłem, Kamień Durina znajduje się w "Miejscu Żelaza", być może miejscu pochówku Klanu Żelaza...}{Kamień Durina? To starożytny artefakt, na którym wyryta jest krasnoludzka filozofia Kształtu i Kamienia. Według schematu, który znalazłem, Kamień Durina znajduje się w "Miejscu Żelaza", być może miejscu pochówku Klanu Żelaza...}{}{}{}{}
+{145}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra 2}{72}{}
+{146}{Co masz na myśli mówiąc "Kształt i Kamień"?}{}{5}{ra -2}{78}{}
+{147}{K:}{}{1}{}{104}{}
+{148}{E:}{}{1}{}{0}{}
+{152}{Jeszcze raz ci dziękuję, przyjacielu. Na zawsze pozostaniemy twoimi dłużnikami...}{Jeszcze raz ci dziękuję, przyjaciółko. Na zawsze pozostaniemy twoimi dłużnikami...}{}{}{}{}
+

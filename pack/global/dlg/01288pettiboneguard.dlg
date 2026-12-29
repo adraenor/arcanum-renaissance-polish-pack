@@ -1,0 +1,67 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Poproszę tylko o pomoc i zaraz sobie idę.}{}{5}{re-40}{10}{}
+{3}{Jestem w tym mieście od niedawna. Może mi pan pomóc?}{}{5}{re41}{65}{}
+{4}{Ja nie być zła gość. Ja się chcieć coś dowiedzieć.}{}{-4}{re-40}{10}{}
+{5}{Ja się chcieć coś pytać.}{}{-4}{re41}{65}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Tylko nie rób żadnych problemów. Czego potrzebujesz?}{Tylko nie rób żadnych problemów. Czego potrzebujesz?}{}{}{}{}
+{11}{Gdzie znajdę firmę P. Schuyler i Synowie?}{}{5}{ss1}{30}{}
+{12}{Gdzie Peszuler i Syny?}{}{-4}{ss1}{30}{}
+{13}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{45}{}
+{14}{Gubert Tejts?}{}{-4}{ss2}{45}{}
+{15}{Gdzie tu w okolicy można znaleźć pracę?}{}{5}{lf1 0}{60}{lf1 1}
+{16}{Ja chcieć praca za pieniądze.}{}{-4}{}{60}{}
+{17}{T:1,2,3,7}{}{1}{}{120}{}
+{19}{F:}{}{1}{}{0}{}
+{30}{Rzeczywiście, trochę trudno je znaleźć. Tył sklepu wychodzi na ul. Grimson, ale wejście znajduje się w zaułku odchodzącym od ul. Devonshire.}{Rzeczywiście, trochę trudno je znaleźć. Tył sklepu wychodzi na ul. Grimson, ale wejście znajduje się w zaułku odchodzącym od ul. Devonshire.}{}{}{}{}
+{31}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{45}{}
+{32}{Gubert Tejts?}{}{-4}{ss2}{45}{}
+{33}{Gdzie tu w okolicy można znaleźć pracę?}{}{5}{lf1 0}{60}{lf1 1}
+{34}{Ja chcieć praca za pieniądze.}{}{-4}{}{60}{}
+{40}{E:}{}{1}{}{0}{}
+{45}{To proste. To ten wspaniały dom na końcu ul. Kensington. Oficjalny adres to al. East End 50. Nie można tam nie trafić. Coś jeszcze?}{To proste. To ten wspaniały dom na końcu ul. Kensington. Oficjalny adres to al. East End 50. Nie można tam nie trafić. Coś jeszcze?}{}{}{}{ru2199}
+{46}{Gdzie znajdę firmę P. Schuyler i Synowie?}{}{5}{ss1}{30}{}
+{47}{Gdzie Peszuler i Syny?}{}{-4}{ss1}{30}{}
+{52}{Gdzie tu w okolicy można znaleźć pracę?}{}{5}{lf1 0}{60}{lf1 1}
+{53}{Ja chcieć praca za pieniądze.}{}{-4}{}{60}{}
+{54}{Co może mi pan o nim powiedzieć?}{}{5}{}{80}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Sam będziesz musiał popytać w okolicy o możliwości zatrudnienia. Ja sam o niczym nie wiem.}{Sama będziesz musiała popytać w okolicy o możliwości zatrudnienia. Ja sam o niczym nie wiem.}{}{}{}{gf2113 1}
+{61}{Dziękuję za pomoc.}{}{5}{}{0}{}
+{62}{Dzięki.}{}{-4}{}{0}{}
+{65}{Oczywiście, proszę pana. W czym mogę pomóc?}{Oczywiście, proszę pani. W czym mogę pomóc?}{}{}{}{}
+{66}{Gdzie znajdę firmę P. Schuyler i Synowie?}{}{5}{ss1}{30}{}
+{67}{Gdzie Peszuler i Syny?}{}{-4}{ss1}{30}{}
+{68}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{45}{}
+{69}{Gubert Tejts?}{}{-4}{ss2}{45}{}
+{70}{Gdzie tu w okolicy można znaleźć pracę?}{}{5}{lf1 0}{60}{lf1 1}
+{71}{Ja chcieć praca za pieniądze.}{}{-4}{}{60}{}
+{72}{T:1,2,3,7}{}{1}{}{120}{}
+{74}{F:}{}{1}{}{0}{}
+{80}{Gilbert Bates? Trochę z niego odludek, z nikim nie chce rozmawiać. Wynalazł silnik parowy. Jego bogactwo jest legendarne... Jeśli chcesz się pośmiać, to pomów o nim z Cedrikiem Applebym.}{Gilbert Bates? Trochę z niego odludek, z nikim nie chce rozmawiać. Wynalazł silnik parowy. Jego bogactwo jest legendarne... Jeśli chcesz się pośmiać, to pomów o nim z Cedrikiem Applebym.}{}{}{}{}
+{81}{Cedric Appleby? Co w tym śmiesznego?}{}{5}{}{90}{}
+{82}{Gdzie mieszka ten Appleby?}{}{5}{}{110}{}
+{83}{K:}{}{1}{}{65}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Cha, cha. Na samą myśl o facecie chce mi się śmiać. Nienawidzi starego Gilberta. Zupełnie wariuje, gdy ktoś przy nim wspomni o Batesie.}{Cha, cha. Na samą myśl o facecie chce mi się śmiać. Nienawidzi starego Gilberta. Zupełnie wariuje, gdy ktoś przy nim wspomni o Batesie.}{}{}{}{}
+{91}{Gdzie mieszka ten Appleby?}{}{5}{}{110}{}
+{92}{Dlaczego?}{}{5}{}{100}{}
+{93}{K:}{}{1}{}{65}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Zazdrość. Bates jest geniuszem, a Appleby nie potrafiłby skonstruować porządnego silnika parowego, choćby zależało od tego jego życie. Zawsze próbuje zdyskredytować Batesa w ten czy inny sposób.}{Zazdrość. Bates jest geniuszem, a Appleby nie potrafiłby skonstruować porządnego silnika parowego, choćby zależało od tego jego życie. Zawsze próbuje zdyskredytować Batesa w ten czy inny sposób.}{}{}{}{}
+{101}{Gdzie mieszka ten Appleby?}{}{5}{}{110}{}
+{102}{K:}{}{5}{}{65}{}
+{109}{E:}{}{1}{}{0}{}
+{110}{Przy ul. Low Dervish 29, na rogu Dervish i Lion's Head.}{Przy ul. Low Dervish 29, na rogu Dervish i Lion's Head.}{}{}{}{ru2198}
+{111}{K:}{}{5}{}{65}{}
+{119}{Dziękuję za pomoc. Do widzenia.}{}{5}{}{0}{}
+{120}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{121}{Gdzie znajdę firmę P. Schuyler i Synowie?}{}{5}{ss1}{30}{}
+{122}{Gdzie Peszuler i Syny?}{}{-4}{ss1}{30}{}
+{123}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{45}{}
+{124}{Gubert Tejts?}{}{-4}{ss2}{45}{}
+{125}{Gdzie tu w okolicy można znaleźć pracę?}{}{5}{lf1 0}{60}{lf1 1}
+{126}{Ja chcieć praca za pieniądze.}{}{-4}{}{60}{}
+{127}{T:1,2,3,7}{}{1}{}{120}{}
+{129}{E:}{}{1}{}{0}{}
+

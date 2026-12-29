@@ -1,0 +1,395 @@
+{1}{[Ta kobieta najwyraźniej wychodzi z transu.] Co? Kim jesteś ty... i te istoty! Co się dzieje?}{[Ta kobieta najwyraźniej wychodzi z transu.] Co? Kim jesteś ty... i te istoty! Co się dzieje?}{}{}{}{lf 7 1}
+{2}{Jesteś wolna, pani! Te istoty zostały zniszczone.}{}{5}{qu1114 0, qu1105 0 , lf 1 0}{14}{lf 1 1}
+{3}{Przepraszam, lady Druello...}{}{5}{qu1114 0, qu1105 0 , lf 1 1}{232}{lf 1 1}
+{4}{Lady Druello, jesteś wolna! Jestem tu, aby cię uratować!}{}{5}{qa 1114 1}{36}{lf 1 1}
+{5}{Jesteś wolna! Mam dla ciebie, pani, wspaniałe wieści!}{}{5}{qa 1105 2, qa 1114 2}{14}{lf 1 1}
+{6}{Ja ciebie ratować! Ty teraz już bezpieczna.}{}{-4}{qu1114 0, qu1105 0 , lf 1 0}{14}{lf 1 1}
+{7}{Eee?}{}{-4}{qu1114 0, qu1105 0 , lf 1 1}{232}{lf 1 1}
+{8}{Pani. Ty chodź ze mną. Ty uratowana ze złego miejsca.}{}{-4}{qa 1114 1}{36}{lf 1 1}
+{9}{Pani, musieć porozmawiać. Mieć dla ciebie wieści.}{}{-4}{qa 1105 2, qa 1114 2}{14}{lf 1 1}
+{10}{E:}{}{1}{}{0}{lf 7 0}
+{14}{Dlaczego?! Dlaczego przerywasz moją żałobę? Nie znam cię. Nie mam ci nic do powiedzenia! Zostaw mnie samą z moim cierpieniem!}{Dlaczego?! Dlaczego przerywasz moją żałobę? Nie znam cię. Nie mam ci nic do powiedzenia! Zostaw mnie samą z moim cierpieniem!}{}{}{}{}
+{15}{Dlaczego? Bo inaczej zginęłabyś. A tak w ogóle, to kim jesteś?}{}{5}{qu1114 0, qu1105 0}{22}{}
+{16}{I co tu robisz? Kto ty?}{}{5}{qu1114 0, qu1105 0}{22}{}
+{17}{To tak mi dziękujesz? Może trzeba było pozwolić ci umrzeć...}{}{5}{}{31}{re -5}
+{19}{Hę? Ty teraz bezpieczna. Już dobrze. Jak ty na imię?}{}{-4}{}{22}{}
+{20}{Może ja lepiej zostawić cię na śmierć...}{}{-4}{}{31}{re -5}
+{21}{E:}{}{1}{}{0}{lf 7 0}
+{22}{Jestem Lady Druella, skoro koniecznie chcesz wiedzieć. A teraz proszę, odejdź stąd. Nie chcę towarzystwa.}{Jestem Lady Druella, skoro koniecznie chcesz wiedzieć. A teraz proszę, odejdź stąd. Nie chcę towarzystwa.}{}{}{}{}
+{23}{Ale przecież dopiero co udało mi się ciebie ocalić! Nie mogę cię tak po prostu zostawić...}{}{5}{}{36}{}
+{24}{Ale Sir Garrick kazał mi cię uratować...}{}{5}{qu1114 2}{90}{}
+{25}{Aaa, to ty jesteś panną, o której wspominał Sir Garrick...}{}{5}{qu1114 1}{90}{}
+{26}{Dobra. Jeśli właśnie tego chcesz, to odejdę.}{}{5}{}{0}{lf 7 0}
+{27}{Dobra! Mnie kazali pomóc. Ty teraz bezpieczna!}{}{-4}{}{36}{}
+{28}{Ja przychodzić od Garrik...}{}{-4}{qu1114 2}{90}{}
+{29}{O! Garrik mówić o tobie!}{}{-4}{qu1114 1}{90}{}
+{30}{Dobra. Ja myśleć ty szalona, pani. Żegnam!}{}{-4}{}{0}{lf 7 0}
+{31}{Tak, może rzeczywiście należało mnie tak zostawić! A teraz zostaw mnie w mojej niedoli!}{Tak, może rzeczywiście należało mnie tak zostawić! A teraz zostaw mnie w mojej niedoli!}{}{}{}{}
+{32}{Widzę, żeś ogromnie zrozpaczona, pani. Kim jesteś?}{}{5}{}{22}{}
+{33}{Pani, jesteś ocalona! A ja przynoszę dobre wieści!}{}{5}{qa 1105 1, qa 1114 1}{413}{}
+{34}{Ty smutna. Jak ty na imię?}{}{-4}{}{22}{}
+{35}{Pani ocalona. Pani już dobrze!}{}{-4}{qa 1105 1, qa 1114 1}{413}{}
+{36}{Nikt nie może wydobyć mnie z otchłani rozpaczy. Mój ukochany nie żyje. Był dzielnym, dobrym i przystojnym mężczyzną; zwał się Adkin Chambers, a teraz nie żyje! Ach, gdybym mogła do niego dołączyć!}{Nikt nie może wydobyć mnie z otchłani rozpaczy. Mój ukochany nie żyje. Był dzielnym, dobrym i przystojnym mężczyzną; zwał się Adkin Chambers, a teraz nie żyje! Ach, gdybym mogła do niego dołączyć!}{}{}{}{}
+{37}{Jeśli nie rani cię to zbyt boleśnie, proszę, opowiedz mi swoją historię.}{}{5}{}{43}{}
+{38}{Myślisz, że Adkin Chambers nie żyje? Zapewniam cię, że tak nie jest.}{}{5}{gf 2286 0 , lf 10 0}{104}{lf 10 1}
+{39}{[Skłam.] Myślisz, że Adkin Chambers nie żyje? Zapewniam cię, że tak nie jest.}{}{5}{gf 2286 1, lf 10 0}{104}{lf 10 1}
+{40}{On nieżywy? Kto zabić?}{}{-4}{}{43}{}
+{41}{Nieprawda! Adkin Chambers wcale nie nieżywy!}{}{-4}{gf 2286 0 , lf 10 0}{104}{lf 10 1}
+{42}{[Skłam.] Adkin nie martwy. Wcale nie martwy. Ani trochę.}{}{-4}{gf 2286 1, lf 10 0}{104}{lf 10 1}
+{43}{To wszystko przez tę bestię, Garricka Stouta!}{To wszystko przez tę bestię, Garricka Stouta!}{}{}{}{}
+{44}{Proszę, mów dalej...}{}{5}{}{49}{}
+{46}{Co było dalej?}{}{-4}{}{49}{}
+{47}{}{}{}{}{}{}
+{48}{Nie! Proszę! Niech mi ktoś pomoże!}{Nie! Proszę! Niech mi ktoś pomoże!}{}{}{}{}
+{49}{Ci dwaj mężczyźni rywalizowali o moją rękę. Wybrałam Adkina i wkrótce byliśmy zaręczeni. Kiedy Sir Garrick się o tym dowiedział, zazdrość zaślepiła go i wyzwał Adkina na pojedynek. Błagałam Adkina, żeby nie przyjmował wyzwania, ale jemu honor nakazywał inaczej.}{Ci dwaj mężczyźni rywalizowali o moją rękę. Wybrałam Adkina i wkrótce byliśmy zaręczeni. Kiedy Sir Garrick się o tym dowiedział, zazdrość zaślepiła go i wyzwał Adkina na pojedynek. Błagałam Adkina, żeby nie przyjmował wyzwania, ale jemu honor nakazywał inaczej.}{}{}{}{lf 8 1}
+{50}{Co było dalej?}{}{5}{}{56}{}
+{52}{I co?}{}{-4}{}{56}{}
+{56}{Adkin przez jakiś czas dawał sobie radę, ale szybko okazało się, że Sir Garrick jest lepszym wojownikiem. Adkin poddał się, a Sir Garrick zbliżył się do niego, jakby w geście pokoju. W ostatniej chwili to zwierzę wyciągnęło miecz i cięło Adkina w twarz!}{Adkin przez jakiś czas dawał sobie radę, ale szybko okazało się, że Sir Garrick jest lepszym wojownikiem. Adkin poddał się, a Sir Garrick zbliżył się do niego, jakby w geście pokoju. W ostatniej chwili to zwierzę wyciągnęło miecz i cięło Adkina w twarz!}{}{}{}{}
+{57}{Ten "Sir Garrick" nie wydaje mi się zbyt honorowy.}{}{5}{}{63}{re +5}
+{58}{I co dalej?}{}{5}{}{63}{}
+{59}{Garrick zły człowiek!}{}{-4}{}{63}{re +5}
+{60}{I co?}{}{-4}{}{63}{}
+{63}{Krew była wszędzie. Krzyczałam z przerażenia, kiedy Adkin upadł na ziemię, a życie powoli wypływało z jego ciała. Sir Garrick stał dumny i wydał z siebie okrzyk triumfu. Uciekłam z tego miejsca, bojąc się być świadkiem krzywdy, którą ta bestia wyrządziła mojemu ukochanemu.}{Krew była wszędzie. Krzyczałam z przerażenia, kiedy Adkin upadł na ziemię, a życie powoli wypływało z jego ciała. Sir Garrick stał dumny i wydał z siebie okrzyk triumfu. Uciekłam z tego miejsca, bojąc się być świadkiem krzywdy, którą ta bestia wyrządziła mojemu ukochanemu.}{}{}{}{}
+{64}{Tak, rozumiem, dlaczego uciekłaś.}{}{5}{}{70}{}
+{65}{Przykro mi z twojego powodu, Lady Druello.}{}{5}{}{70}{}
+{66}{Sir Garrick chce ci jakoś zrekompensować stratę, jeśli tylko pozwolisz...}{}{5}{qa 1114 1}{136}{}
+{67}{Sir Garrick nie chcieć, ty smutna. On mieć coś, co tobie pomóc...}{}{-4}{qa 1114 1}{136}{}
+{68}{To musiało być dla ciebie okropne.}{}{-4}{}{70}{}
+{69}{Ty dobrze robić, że się bać i uciekać.}{}{-4}{}{70}{}
+{70}{Wędrowałam bez celu przez wiele dni. Zagubiona w cierpieniu, nie troszczyłam się o swój los. Znalazłam to miejsce wędrując po lesie. Poczułam, że powinnam zostać tutaj z Gyr-Dolourami. Zajęli się mną i przez jakiś czas miałam spokój.}{Wędrowałam bez celu przez wiele dni. Zagubiona w cierpieniu, nie troszczyłam się o swój los. Znalazłam to miejsce wędrując po lesie. Poczułam, że powinnam zostać tutaj z Gyr-Dolourami. Zajęli się mną i przez jakiś czas miałam spokój.}{}{}{}{}
+{71}{Tak, założę się, że ci Gyr-Dolourowie sprawili, iż poczułaś się jak w domu.}{}{5}{}{73}{}
+{72}{Ale oni cię zjeść!}{}{-4}{}{73}{}
+{73}{Nie byłam w niebezpieczeństwie i wcale nie prosiłam o twoją pomoc! Odpowiedziałam na twoje pytania... teraz pozostaw mnie z moim cierpieniem!}{Nie byłam w niebezpieczeństwie i wcale nie prosiłam o twoją pomoc! Odpowiedziałam na twoje pytania... teraz pozostaw mnie z moim cierpieniem!}{}{}{}{}
+{74}{Znam już twoją historię. Stout chce się z tobą pojednać.}{}{5}{qa 1114 1}{90}{}
+{75}{Znam już twoją historię. Ale Adkin Chambers żyje!}{}{5}{qa 1105 1, gf2286 0, lf 10 0}{104}{re +15, lf 10 1}
+{76}{[Skłam.] Adkin Chambers żyje!}{}{5}{qa 1105 1, gf2286 1, lf 10 0}{104}{re +15, lf 10 1}
+{77}{Ja mieć wiadomość. Pan Stout... On chcieć się z tobą ożenić.}{}{-4}{qa 1114 1}{90}{}
+{78}{Ja dobrze słuchać. Ja mówić, że Adkin nie martwy, on żywy.}{}{-4}{qa 1105 1, gf2286 0, lf 10 0}{104}{re +15, lf 10 1}
+{79}{[Skłam.] Ja dobrze słuchać. Ja mówić, że Adkin nie martwy, on żywy.}{}{-4}{qa 1105 1, gf2286 1, lf 10 0}{104}{re +15, lf 10 1}
+{80}{A:}{}{1}{lf 10 1}{413}{}
+{90}{Sir Garrick?! Przybyłeś do mnie od Sir Garricka?! Jak śmiesz!}{Sir Garrick?! Przybyłaś do mnie od Sir Garricka?! Jak śmiesz!}{}{}{}{}
+{92}{S:}{}{1}{lf 10 1}{125}{}
+{94}{S:}{}{1}{lf 10 0}{97}{}
+{97}{Co? To bydlę! Czy jego żal zwróci mi Adkina? Czy może mi go zwrócić?!}{Co? To bydlę! Czy jego żal zwróci mi Adkina? Czy może mi go zwrócić?!}{}{}{}{}
+{98}{Przywróci? Ależ pani, Adkin żyje.}{}{5}{gf2280 0, gf 2286 0}{104}{}
+{99}{Adkin nie umarł. Udało mi się go zobaczyć na własne oczy - naprawdę żyje.}{}{5}{gf2280 1, gf 2286 0}{104}{}
+{100}{[Kłamstwo] Adkin nie jest martwy. Udało mi się go zobaczyć na własne oczy i ma się świetnie.}{}{5}{gf2286 1}{104}{}
+{101}{Przywrócić? Adkin nie martwy!}{}{-4}{gf2280 0, gf 2286 0}{104}{}
+{102}{Adkin nie martwy! Ja widzieć go. On żywy.}{}{-4}{gf2280 1, gf 2286 0}{104}{}
+{103}{Adkin nie martwy! Ja widzieć go. On żywy.}{}{-4}{gf2286 1}{104}{}
+{104}{Żywy? Żywy! Adkin żyje! Ale jak to możliwe? Widziałam, jak otrzymał ranę... upadł na ziemię. Krew była wszędzie...}{Żywy? Żywy? Adkin żyje! Ale jak to możliwe? Widziałam, jak otrzymał ranę... upadł na ziemię. Krew była wszędzie...}{}{}{}{}
+{105}{Rana nie była śmiertelna, droga pani.}{}{5}{}{111}{}
+{106}{Był ranny, ale przeżył bitwę.}{}{5}{}{111}{}
+{107}{On nie martwy od rany.}{}{-4}{}{111}{}
+{108}{Miał rana, ale żywy.}{}{-4}{}{111}{}
+{111}{I co dalej? Co się z nim stało? Powiedz mi!}{I co dalej? Co się z nim stało? Powiedz mi!}{}{}{}{}
+{112}{Sir Garrick mówi, że podczas bitwy oślepiono Adkina.}{}{5}{}{118}{}
+{113}{Jego wzrok poniósł szwank podczas bitwy. Obawiam się, że jest niewidomy.}{}{5}{}{118}{}
+{114}{Po tym, jak Adkin się poddał, Sir Garrick oślepił go w szale zazdrości.}{}{5}{}{118}{}
+{115}{Sir Garrick mówi, że on ślepy po walce.}{}{-4}{}{118}{}
+{116}{Krzywda w oko jak walczyli. Przykro, że on ślepy.}{}{-4}{}{118}{}
+{117}{Jak Adkin nie chcieć się bić, to Sir Garrik zrobić go ślepy, żeby on ciebie nie widzieć.}{}{-4}{}{118}{}
+{118}{Ta wstrętna, ohydna bestia! Wiedziałam, że Sir Garrick nie ma za grosz honoru. Jakże się cieszę na wieść, że Adkin żyje... jednakże moje serce krwawi z powodu jego utraty wzroku. Czy wiesz, jak to na niego wpłynęło?}{Ta wstrętna, ohydna bestia! Wiedziałam, że Sir Garrick nie ma za grosz honoru. Jakże się cieszę na wieść, że Adkin żyje... jednakże moje serce krwawi z powodu jego utraty wzroku. Czy wiesz, jak to na niego wpłynęło?}{}{}{}{}
+{119}{Podobno jest zgorzkniały i szalony, żyje w odosobnieniu.}{}{5}{gf2280 0, gf 2286 0}{125}{}
+{120}{Stał się zgorzkniałym człowiekiem, żyjącym tylko nadzieją zemsty.}{}{5}{gf2280 1, gf 2286 0}{125}{}
+{121}{[Skłam.] Żyje w Stillwater. Jest zgorzkniały i szalony, żyje w odosobnieniu.}{}{5}{gf2286 1}{125}{}
+{122}{Ja słyszeć, że on szalony człowiek. On wściekły na wszystkich i żyć sam.}{}{-4}{gf2280 0, gf 2286 0}{125}{}
+{123}{On szalony człowiek. Chcieć zemsta na Garrick za swoje oczy.}{}{-4}{gf2280 1, gf 2286 0}{125}{}
+{124}{[Skłam.] On zrobić chatka w góry. Chyba w Stilwater.}{}{-4}{gf2286 1}{125}{}
+{125}{Och! [Zaczyna łkać.] Adkin z pewnością wini również mnie! Co ja zrobiłam... co ja zrobiłam...}{Och! [Zaczyna łkać.] Adkin z pewnością wini również mnie! Co ja zrobiłam... co ja zrobiłam...}{}{}{}{}
+{126}{Sir Garrick chciałby ci to wynagrodzić.}{}{5}{qa1114 1}{136}{}
+{127}{Wydajesz się zdenerwowana. Powiedz mi, co zrobił ci Sir Garrick...}{}{5}{lf 8 0}{49}{lf 8 1}
+{128}{Nieprawda! Adkin prosił mnie o odnalezienie ciebie!}{}{5}{qa1105 1}{241}{lf5 1}
+{129}{Adkin nie nosi urazy do ciebie, o pani. Jego nienawiść skierowana jest wyłącznie do Stouta.}{}{5}{qa1105 1}{241}{lf5 1}
+{130}{Sir Garrick chce cię na nowo uczynić szczęśliwą...}{}{-4}{qa1114 1}{136}{}
+{131}{Sir Garrick nie chce ty smutna. Chce tobie pomóc...}{}{-4}{qa1114 1}{136}{}
+{132}{Ślepiec... on nie zły na ciebie. On chcieć, ja cię znaleźć.}{}{-4}{qa1105 1}{241}{lf5 1}
+{133}{Ty nie płakać. Nie nie. Jaki problem?}{}{-4}{lf 8 0}{49}{lf 8 1}
+{136}{Co?! Co mógłby zaoferować ten drań, co miałoby dla mnie jakąkolwiek wartość?}{Co?! Co mógłby zaoferować ten drań, co miałoby dla mnie jakąkolwiek wartość?}{}{}{}{}
+{137}{Sir Garrick może uleczyć Adkina.}{}{5}{}{141}{}
+{138}{On mówić, że móc oddać widzenie ślepemu!}{}{-4}{}{141}{}
+{141}{Uleczyć go? Całkowicie? Przywrócić wzrok odebrany ostrzem miecza? To potężna magia! To cudowne wieści... ale nie wiem, co o tym myśleć. Czy zazdrość Sir Garricka ostygła? Czy chce zadośćuczynić swemu ohydnemu czynowi poprzez uleczenie Adkina?}{Uleczyć go? Całkowicie? Przywrócić wzrok odebrany ostrzem miecza? To potężna magia! To cudowne wieści... ale nie wiem, co o tym myśleć. Czy zazdrość Sir Garricka ostygła? Czy chce zadośćuczynić swemu ohydnemu czynowi poprzez uleczenie Adkina?}{}{}{}{}
+{142}{Chce uzdrowić Adkina ze względu na ciebie. Ale jest cena, którą trzeba będzie zapłacić...}{}{5}{gf 2286 0}{146}{}
+{143}{[Skłam.] Chce uzdrowić Adkina ze względu na ciebie. Ale jest cena, którą trzeba będzie zapłacić...}{}{5}{gf 2286 1}{146}{}
+{144}{On uzdrowić Adkina, żeby ty być szczęśliwa. Ale ty musieć coś zrobić w zamian.}{}{-4}{gf 2286 0}{146}{}
+{145}{[KŁAMSTWO] On uzdrowić Adkina, żeby ty być szczęśliwa. Ale ty musieć coś zrobić w zamian.}{}{-4}{gf 2286 1}{146}{}
+{146}{Cena? Cóż mógłby chcieć w zamian za... O nie! Nie! On wciąż mnie pożąda? Czy to jest jego cena?}{Cena? Cóż mógłby chcieć w zamian za... O nie! Nie! On wciąż mnie pożąda? Czy to jest jego cena?}{}{}{}{}
+{147}{Chce, żebyś dobrowolnie podała mu rękę i wyszła za niego.}{}{5}{}{153}{}
+{148}{Niestety tak, moja pani. Chce, byś dobrowolnie podała mu rękę i za niego wyszła.}{}{5}{}{153}{}
+{149}{Taaa! On chcieć, ty z własna wola za niego wyjść!}{}{-4}{}{153}{}
+{153}{[Wzdryga się z odrazą.] Dobrowolnie! Ha! To by dopiero było, gdybym z własnej woli uległa temu nadgorliwemu barbarzyńcy! Ten samozwańczy "sir" to tylko lubieżny prostak niskiego urodzenia!}{[Wzdryga się z odrazą.] Dobrowolnie! Ha! To by dopiero było, gdybym z własnej woli uległa temu nadgorliwemu barbarzyńcy! Ten samozwańczy "sir" to tylko lubieżny prostak niskiego urodzenia!}{}{}{}{lf3 1}
+{154}{Więc pozostawisz Adkina jego żałosnemu losowi?}{}{5}{}{160}{}
+{155}{Jeśli naprawdę kochasz Adkina, czyż nie uczynisz wszystkiego, aby go uzdrowić?}{}{5}{}{160}{}
+{156}{Więc ty nie chcieć, żeby Adkin znów widzieć?}{}{-4}{}{160}{}
+{160}{Nie mogę uwierzyć, że szantażuje mnie, żebym wyszła za niego za mąż! Myliłam się myśląc, że nie da się mieć większej pogardy dla tego człowieka!}{Nie mogę uwierzyć, że szantażuje mnie, żebym wyszła za niego za mąż! Myliłam się myśląc, że nie da się mieć większej pogardy dla tego człowieka!}{}{}{}{}
+{161}{Takie są jego warunki. Jaka jest twoja odpowiedź?}{}{5}{}{167}{}
+{162}{Przykro mi, że zmusza cię do małżeństwa.}{}{5}{}{167}{}
+{163}{Tak mówi. Ty to zrobić?}{}{-4}{}{167}{}
+{164}{Przykro. To niedobre zmuszać cię zrobić to.}{}{-4}{}{167}{}
+{167}{A co ty na tym zyskasz, jeśli możesz mi łaskawie powiedzieć?}{A co ty na tym zyskasz, jeśli możesz mi łaskawie powiedzieć?}{}{}{}{}
+{169}{Zgodził się doprowadzić moją sztukę walki do mistrzostwa.}{}{5}{}{174}{}
+{171}{On mnie zrobić wojownik, taki jak on! Jeśli ty wrócić.}{}{-4}{}{174}{}
+{172}{}{}{}{}{}{}
+{173}{}{}{}{}{}{}
+{174}{Proszę, powiedz mi, czy dobrze cię zrozumiałam. Jeśli przyprowadzisz mnie do Sir Garricka, a ja zgodzę się wziąć z nim ślub, on wytrenuje cię na wojownika. Wtedy będziecie sobie równi w walce?}{Proszę, powiedz mi, czy dobrze cię zrozumiałam. Jeśli przyprowadzisz mnie do Sir Garricka, a ja zgodzę się wziąć z nim ślub, on wytrenuje cię na wojownika. Wtedy będziecie sobie równi w walce?}{}{}{}{}
+{175}{Tak, taka jest umowa.}{}{5}{}{179}{}
+{176}{Tak!}{}{-4}{}{179}{}
+{179}{Powiedz mi, panie, czy dochowujesz wierności Sir Garrickowi?}{Powiedz mi, pani, czy dochowujesz wierności Sir Garrickowi?}{}{}{}{}
+{180}{Człowiek o jego zdolnościach budzi respekt.}{}{5}{}{447}{}
+{181}{Umówiliśmy się, że pomszczę Adkina Chambersa.}{}{5}{qa 1105 1}{193}{}
+{182}{Między mną a nim nie ma ani lojalności, ani wrogości.}{}{5}{}{186}{}
+{183}{On wielki wojownik! Ja chcieć on mój przyjaciel!}{}{-4}{}{447}{}
+{184}{Ja zabić Stout. Mieć umowa ze ślepcem.}{}{-4}{qa 1105 1}{193}{}
+{185}{Moja lojalność tylko dla mnie. Dla nikogo więcej!}{}{-4}{}{186}{}
+{186}{Raczej nie. Tacy jak on raczej rzadko mają nadmiar lojalnych przyjaciół. Więc może ty i ja moglibyśmy zawrzeć umowę?}{Raczej nie. Tacy jak on raczej rzadko mają nadmiar lojalnych przyjaciół. Więc może ty i ja moglibyśmy zawrzeć umowę?}{}{}{}{}
+{188}{Co dla ciebie zrobić?}{}{5}{}{193}{}
+{190}{Co ja zrobić dla ty?}{}{-4}{}{193}{}
+{193}{Jeśli zgodzę się powrócić do Sir Garricka i poślubić go, on przywróci Adkinowi zdrowie. Wtedy wytrenuje cię na mistrza w walce i będziecie sobie równi. Czy po treningu byłbyś chętny zabić dla mnie tego potwora?}{Jeśli zgodzę się powrócić do Sir Garricka i poślubić go, on przywróci Adkinowi zdrowie. Wtedy wytrenuje cię na mistrza w walce i będziecie sobie równi. Czy po treningu byłabyś chętna zabić dla mnie tego potwora?}{}{}{}{}
+{194}{Co z tego będę mieć?}{}{5}{}{201}{}
+{195}{W jakim celu mam niby robić coś takiego?}{}{5}{}{201}{}
+{196}{To nie byłoby honorowe. Nie wezmę w tym udziału!}{}{5}{}{212}{}
+{197}{Co ty mi dać za to?}{}{-4}{}{201}{}
+{198}{To bez honoru. Ja nie zrobić to!}{}{-4}{}{212}{}
+{201}{Myślałam, że twoje poczucie przyzwoitości wystarczy! Nie mam nic wartościowego, co mogłabym ci zaoferować...}{Myślałam, że twoje poczucie przyzwoitości wystarczy! Nie mam nic wartościowego, co mogłabym ci zaoferować...}{}{}{}{lf4 1}
+{202}{Zabiję go. Człowiek tak niegodny zasługuje na śmierć.}{}{5}{}{226}{}
+{203}{I tak zginąłby z mojej ręki.}{}{5}{}{226}{}
+{204}{Nie. Nie zabiję go.}{}{5}{}{212}{}
+{205}{Ja zabić go. On bardzo zły. Nie chcieć on robić więcej złe.}{}{-4}{}{226}{}
+{206}{Ja i tak chcieć go zabić. Ja zrobić to i dla ciebie.}{}{-4}{}{226}{}
+{207}{Nie. Ja go nie zabić.}{}{-4}{}{212}{}
+{208}{}{}{}{}{}{}
+{209}{}{}{}{}{}{}
+{212}{Więc ja pozostanę tutaj. Nie poślubię tego potwora tylko po to, żeby przywrócić wzrok Adkinowi. Wiedza o tym, co zrobiłam, zabiłaby Adkina.}{Więc ja pozostanę tutaj. Nie poślubię tego potwora tylko po to, żeby przywrócić wzrok Adkinowi. Wiedza o tym, co zrobiłam, zabiłaby Adkina.}{}{}{}{}
+{213}{Nie mogę uwierzyć, że chcesz, by Adkin dalej cierpiał!}{}{5}{}{219}{}
+{214}{Uparta kobieto! Oferuję ci szansę pomocy swojemu ukochanemu!}{}{5}{}{219}{}
+{215}{Przykro mi, ale nie masz wyboru. Nalegam, byś poszła ze mną.}{}{5}{}{453}{}
+{216}{Ja nie rozumieć ty chcieć Adkin zostać ślepy!}{}{-4}{}{219}{}
+{217}{Ty pójść ze mną albo ja się zdenerwować.}{}{-4}{}{453}{}
+{219}{Cierpienie Adkina byłoby jeszcze większe, gdyby wiedział, że poślubiłam jego największego wroga! Odejdź ode mnie! Idź do swojego pana!}{Cierpienie Adkina byłoby jeszcze większe, gdyby wiedział, że poślubiłam jego największego wroga! Odejdź ode mnie! Idź do swojego pana!}{}{}{}{}
+{220}{Bzdura! A teraz pójdziesz ze mną. Jeśli to będzie konieczne, zmuszę cię siłą.}{}{5}{}{453}{lf 8 1, lf 6 1, al -200}
+{221}{Myślę, że trzeba ci wbić trochę rozumu do głowy...}{}{5}{}{}{re -10,  co,  fl 48}
+{223}{Ty pójść ze mną albo ja się zdenerwować.}{}{-4}{}{453}{lf 8 1, lf 6 1, al -200}
+{224}{Może jak ja zrobić ci krzywda, ty zmądrzeć.}{}{-4}{}{}{re -10,  co,  fl 48}
+{225}{E:}{}{1}{}{0}{qu1115 6}
+{226}{A więc zgoda. Chodźmy więc, chcę jak najszybciej ukrócić cierpienia Adkina!}{A więc zgoda. Chodźmy więc, chcę jak najszybciej ukrócić cierpienia Adkina!}{}{}{}{qu1114 3, lf 6 1, lf 14 1, rp 1074}
+{227}{Podążaj za mną. Zabiorę cię do Sir Garricka.}{}{5}{}{-10}{}
+{228}{Chodź ze mną. Pójdziemy do Sir Garricka i położymy temu kres.}{}{5}{}{-10}{}
+{230}{Chodź. Ja zabrać cię do Sir Garrick.}{}{-4}{}{-10}{}
+{231}{E:}{}{1}{}{-10}{}
+{232}{O! To ty. Czemu wciąż mnie nachodzisz? Czy nie rozumiesz, jak ci mówię, że życzę sobie, aby mnie pozostawiono samą?}{O! To ty. Czemu wciąż mnie nachodzisz? Czy nie rozumiesz, jak ci mówię, że życzę sobie, aby mnie pozostawiono samą?}{}{}{}{}
+{233}{Muszę z tobą porozmawiać. Mam wiadomość od Sir Garricka.}{}{5}{qa1114 1, qb1114 2}{90}{}
+{234}{Mam wiadomości, które cię ucieszą. Adkin nie jest martwy.}{}{5}{qa1114 1, qb1114 2}{104}{}
+{235}{Ceną za twoją niewdzięczność jest twoje życie, dziwko!}{}{5}{}{}{co, fl 48}
+{236}{Przykro mi, że ci przeszkadzam. Żegnaj.}{}{5}{}{0}{}
+{237}{Ja musieć rozmawiać z ty. Mieć wiadomość od Garrick.}{}{-4}{qa1114 1, qb1114 2}{90}{}
+{238}{Ty nie być smutna. Adkin nie martwy!}{}{-4}{qa1114 1, qb1114 2}{104}{}
+{239}{Ty być niewdzięczna. To mnie złościć. Ty tera umrzeć!}{}{-4}{}{}{co, fl 48}
+{240}{Przykro. Idę teraz.}{}{-4}{}{0}{}
+{241}{Widziałeś go? Naprawdę rozmawiałeś z Adkinem?}{Widziałaś go? Naprawdę rozmawiałaś z Adkinem?}{}{}{}{}
+{243}{Tak.}{}{5}{}{247}{}
+{245}{Tak. Ja mówić z nim.}{}{-4}{}{247}{}
+{247}{I co się z nim dzieje... po tym, co się stało?}{I co się z nim dzieje... po tym, co się stało?}{}{}{}{}
+{248}{Jest bardzo zgorzkniały. Zemsta jest jedynym celem jego życia.}{}{5}{}{251}{}
+{249}{Odwet jest jego jedynym i nieodłącznym towarzyszem. To żałosna egzystencja.}{}{5}{}{251}{}
+{250}{On śmieszny. Przez zemsta on szalony.}{}{-4}{}{251}{}
+{251}{To dlatego cię tu przysłał? Chce się zemścić na mnie?}{To dlatego cię tu przysłał? Chce się zemścić na mnie?}{}{}{}{}
+{252}{Nie. Polecił mi zabić Sir Garricka. I dowiedzieć się czegoś o tobie...}{}{5}{}{258}{}
+{253}{Nie chce cię skrzywdzić. Moim zadaniem jest zabić Garricka.}{}{5}{}{258}{}
+{255}{Nie. Mam zabić Sir Garricka. On chce wiedzieć jak ty czujesz...}{}{-4}{}{258}{}
+{256}{On nie skrzywdzić ty. Ja zabić Sir Garrick.}{}{-4}{}{258}{}
+{257}{E:}{}{-4}{}{0}{}
+{258}{Czemu tego nie zrobiłeś? Czemu marnujesz czas na rozmowę ze mną? Idź pozbyć się tej bestii jak najszybciej! Zgadzam się z Adkinem, on nie zasługuje na to, by żyć!}{Czemu tego nie zrobiłaś? Czemu marnujesz czas na rozmowę ze mną? Idź pozbyć się tej bestii jak najszybciej! Zgadzam się z Adkinem, on nie zasługuje na to, by żyć!}{}{}{}{}
+{259}{Jest coś, co muszę zdobyć od Sir Garricka, zanim go zabiję.}{}{5}{}{264}{}
+{260}{Nie mogę zabić Garricka, dopóki nie dostanę od niego tego, czego potrzebuję.}{}{5}{}{264}{}
+{262}{Ja potrzebować coś od niego. Potem ja go zabić dla Adkin.}{}{-4}{}{264}{}
+{263}{E:}{}{-4}{}{0}{}
+{264}{Czegóż to możesz od niego chcieć?}{Czegóż to możesz od niego chcieć?}{}{}{}{}
+{265}{Szkolenia. Chcę dorównać mu w walce. Ale potrzebuję twojej pomocy...}{}{5}{}{269}{}
+{266}{Chcę uzyskać mistrzostwo w walce, tak jak on. Potrzebuję twojej pomocy...}{}{5}{}{269}{}
+{267}{Ja chcieć trening. Ja być wielki wojownik jak Garrick. Potrzebować twoja pomoc...}{}{-4}{}{269}{}
+{268}{Chcieć być mistrz walka. Potrzebuję twoja pomoc...}{}{-4}{}{269}{}
+{269}{A co to ma wspólnego ze mną?}{A co to ma wspólnego ze mną?}{}{}{}{}
+{270}{Ceną za moje szkolenie jest twoja dobrowolna zgoda na ślub z nim.}{}{5}{}{274}{}
+{272}{On mnie nie szkolić, jeśli ty nie chcieć za niego wyjść. Z własna wola!}{}{-4}{}{274}{}
+{273}{E:}{}{-4}{}{0}{}
+{274}{[Wzdryga się z odrazą.] Dobrowolnie! Ha! To by dopiero było, gdybym z własnej woli uległa temu nadgorliwemu barbarzyńcy! Ten samozwańczy "sir" to tylko lubieżny prostak niskiego urodzenia!}{[Wzdryga się z odrazą.] Dobrowolnie! Ha! To by dopiero było, gdybym z własnej woli uległa temu nadgorliwemu barbarzyńcy! Ten samozwańczy "sir" to tylko lubieżny prostak niskiego urodzenia!}{}{}{}{}
+{275}{Ma dla ciebie kuszącą propozycję.}{}{5}{}{282}{}
+{276}{Ma w swym posiadaniu miksturę, która przywróci Adkinowi wzrok.}{}{5}{}{285}{}
+{277}{Ma coś, co może nakłonić cię do zmiany decyzji.}{}{5}{}{282}{}
+{279}{On ma mikstur do leczenia oczy Adkina.}{}{-4}{}{285}{}
+{280}{On ma coś co ty naprawdę chcieć.}{}{-4}{}{282}{}
+{281}{E:}{}{1}{}{0}{}
+{282}{Nie może mi zaoferować nic, czym pozyskałby sobie moją rękę!}{Nie może mi zaoferować nic, czym pozyskałby sobie moją rękę!}{}{}{}{}
+{283}{Ma w swym posiadaniu miksturę, która przywróci Adkinowi wzrok.}{}{5}{}{285}{}
+{284}{On mieć magowiczny mikstur, który przywrócić Adkin wzrok. Przywrócić wzrok!}{}{-4}{}{285}{}
+{285}{Całkowicie? Przywrócić wzrok odebrany ostrzem miecza? To jest potężna magia! [Wygląda na zaszokowaną] Szantaż! Wymyślił plan, żeby szantażem zmusić mnie do małżeństwa! Czy zbrodniom tej bestii rzeczywiście nie będzie końca?}{Całkowicie? Przywrócić wzrok odebrany ostrzem miecza? To jest potężna magia! [Wygląda na zaszokowaną] Szantaż! Wymyślił plan, żeby szantażem zmusić mnie do małżeństwa! Czy zbrodniom tej bestii rzeczywiście nie będzie końca?}{}{}{}{}
+{286}{Powściągnij swój gniew, o pani. Mam jeszcze inną propozycję...}{}{5}{}{290}{}
+{288}{Ty nie być zła. Ja mieć plan.}{}{-4}{}{290}{}
+{289}{E:}{}{1}{}{0}{}
+{290}{Co proponujesz?}{Co proponujesz?}{}{}{}{}
+{291}{Teraz słuchaj uważnie. Jeśli zgodzisz się na małżeństwo z Garrickiem...}{}{5}{}{295}{}
+{293}{Ty zgodzić się na małżeństwo...}{}{-4}{}{295}{}
+{295}{Nie podoba mi się kierunek, w którym zmierza twój plan. No cóż, mów dalej...}{Nie podoba mi się kierunek, w którym zmierza twój plan. No cóż, mów dalej...}{}{}{}{}
+{296}{Ja zdobędę leczniczą miksturę dla Adkina...}{}{5}{}{298}{}
+{297}{Ja zdobyć mikstura lecząca Adkina...}{}{-4}{}{298}{}
+{298}{Tak...}{Tak...}{}{}{}{}
+{299}{A wtedy Sir Garrick wyszkoli mnie tak, by moje umiejętności dorównały jego własnym.}{}{5}{}{301}{}
+{300}{Potem Garrick trenować mnie. Być silny jak Sir Garrick.}{}{-4}{}{301}{}
+{301}{Tak. A co zrobisz potem?}{Tak. A co zrobisz potem?}{}{}{}{}
+{302}{Wtedy... Zabiję Sir Garricka!}{}{5}{}{304}{}
+{303}{Wtedy ja go zabić!}{}{-4}{}{304}{}
+{304}{[Nagle zaczyna wszystko rozumieć.] Ależ to jest wspaniały plan! Adkin odzyska wzrok, a my pozbędziemy się Sir Garricka raz na zawsze! Ale czemu miałbyś to robić? Jesteś obcą osobą.}{[Nagle zaczyna wszystko rozumieć.] Ależ to jest wspaniały plan! Adkin odzyska wzrok, a my pozbędziemy się Sir Garricka raz na zawsze! Ale czemu miałabyś to robić? Jesteś obcą osobą.}{}{}{}{}
+{305}{Powiedzmy, że mam swoje powody.}{}{5}{}{307}{}
+{306}{Ja chcieć go zabić.}{}{-4}{}{307}{}
+{307}{Więc twoje powody są samolubne.}{Więc twoje powody są samolubne.}{}{}{}{}
+{308}{Tak, to prawda. Czy zawieramy umowę?}{}{5}{}{226}{}
+{309}{Lubię, gdy sprawiedliwości staje się zadość. Umowa?}{}{5}{}{226}{re +5}
+{310}{Tak. Ja samolub. Ty chcieć? Ty się zgadzać?}{}{-4}{}{226}{}
+{311}{Ja też chcieć, żeby zły człowiek umrzeć. Zgoda?}{}{-4}{}{226}{re +5}
+{312}{Zgoda. Więc ruszajmy się, chcę zakończyć męki Adkina jak najszybciej... i zesłać je na Sir Garricka!}{Zgoda. Więc ruszajmy się, chcę zakończyć męki Adkina jak najszybciej... i zesłać je na Sir Garricka!}{}{}{}{qu1114 3, lf 6 1}
+{314}{Chodź ze mną. Pójdziemy do Sir Garricka i położymy temu kres.}{}{5}{}{0}{}
+{316}{Idziemy do Sir Garricka!}{}{-4}{}{0}{}
+{317}{E:}{}{-4}{}{0}{}
+{318}{Tak? Czy mogę w czymś pomóc, @pcname@?}{Tak? Czy mogę w czymś pomóc, @pcname@?}{}{}{}{}
+{319}{H:}{}{5}{}{318}{}
+{320}{B:}{}{5}{}{}{}
+{321}{E:}{}{5}{}{0}{}
+{322}{H:}{}{-4}{}{318}{}
+{323}{B:}{}{-4}{}{}{}
+{324}{E:}{}{-4}{}{0}{}
+{325}{Czemu nie zabrałeś mnie zgodnie z umową do Sir Garricka?}{Czemu nie zabrałaś mnie zgodnie z umową do Sir Garricka?}{}{}{}{}
+{326}{Była jeszcze jedna sprawa do załatwienia.}{}{5}{lc 0 0}{338}{re -5, lc 0 1}
+{327}{Naprawdę przykro mi z powodu tego opóźnienia, Lady Druello. Już niedługo.}{}{5}{lc 0 0}{338}{re -5, lc 0 1}
+{328}{Ja coś przedtem musieć zrobić.}{}{-4}{lc 0 0}{338}{re -5, lc 0 1}
+{329}{Przykro, że nie idziemy jeszcze. Ale niedługo, dobra?}{}{-4}{lc 0 0}{338}{re -5, lc 0 1}
+{330}{Eee... Trzeba było załatwić jeszcze kilka spraw...}{}{5}{lc 0 1}{338}{re -5, lc 0 2}
+{331}{Przepraszam za to opóźnienie. Już niedługo. Teraz mówię poważnie.}{}{5}{lc 0 1}{338}{re -5, lc 0 2}
+{332}{Ja coś przedtem musieć zrobić.}{}{-4}{lc 0 1}{338}{re -5, lc 0 2}
+{333}{Przykro, że nie idziemy jeszcze. Ale niedługo, dobra?}{}{-4}{lc 0 1}{338}{re -5, lc 0 2}
+{334}{Była jeszcze jedna bardzo BARDZO ważna sprawa do załatwienia.}{}{5}{lc 0 2}{0}{re 20, lv, lf 6 1, qu 1114 6, rp -1074, fl  344}
+{335}{He he... Ale potem wyruszamy prosto do Dernholmu. Naprawdę obiecuję, że tym razem tak będzie.}{}{5}{lc 0 2}{0}{re 20, lv, lf 6 1, qu 1114 6, rp -1074, fl  344}
+{336}{Ja coś przedtem musieć zrobić.}{}{-4}{lc 0 2}{0}{re 20, lv, lf 6 1, qu 1114 6, rp -1074, fl  344}
+{337}{Przykro, że nie idziemy jeszcze. Ale niedługo, dobra?}{}{-4}{lc 0 2}{0}{re 20, lv, lf 6 1, qu 1114 6, rp -1074, fl  344}
+{338}{Musimy się spieszyć. Chcę, żeby Adkin został uzdrowiony najszybciej, jak się da. Jeśli nie zabierzesz mnie teraz do Sir Garricka, będę zmuszona zerwać naszą umowę i pójść w swoją stronę.}{Musimy się spieszyć. Chcę, żeby Adkin został uzdrowiony najszybciej, jak się da. Jeśli nie zabierzesz mnie teraz do Sir Garricka, będę zmuszona zerwać naszą umowę i pójść w swoją stronę.}{}{}{}{}
+{339}{Przepraszam. Niezwłocznie zabiorę cię do Sir Garricka.}{}{5}{}{0}{}
+{340}{Przykro. Idziemy do Sir Garrick!}{}{-4}{}{0}{}
+{341}{Już raz cię ostrzegałam. Jeśli nie zabierzesz mnie w tej chwili do Sir Garricka, żeby zrealizować naszą umowę... Odejdę!}{Już raz cię ostrzegałam. Jeśli nie zabierzesz mnie w tej chwili do Sir Garricka, żeby zrealizować naszą umowę... Odejdę!}{}{}{}{re -5}
+{342}{Ponownie przepraszam cię. Wyruszamy w tej chwili.}{}{5}{}{0}{}
+{343}{Przykro znowu. Idziemy do Sir Garrick! Obiecuję...}{}{-4}{}{0}{}
+{344}{Dość tego! Raz za razem mnie zwodziłeś i nie zabrałeś do Sir Garricka, choć obiecałeś! Jesteś kłamcą i nie można ci ufać! Żegnaj!}{Dość tego! Raz za razem mnie zwodziłaś i nie zabrałaś do Sir Garricka, choć obiecałaś! Jesteś kłamczynią i nie można ci ufać! Żegnaj!}{}{}{}{re -5}
+{345}{Jesteśmy w Stillwater! Zabierasz mnie do Adkina... Nie zniosę na razie jego widoku. Idę do Dernholmu! Żegnam!}{Jesteśmy w Stillwater! Zabierasz mnie do Adkina... Nie zniosę na razie jego widoku. Idę do Dernholmu! Żegnam!}{}{}{}{re 20, lv, lf 6 1, qu 1114 6, rp -1074}
+{346}{Poczekaj! Nie odchodź.}{}{5}{}{0}{fl 344}
+{347}{Dość już, kobieto, sprawiłaś kłopotów! Teraz za to zapłacisz...}{}{5}{}{}{co, fl 48}
+{348}{Nie zostawiaj. Ty zostać proszę.}{}{-4}{}{0}{fl 344}
+{349}{Dość ciebie. Teraz dać ci nauczka!}{}{-4}{}{}{co, fl 48}
+{350}{Nie chcę go widzieć, dopóki nie będzie zdrowy, zarówno na ciele jak i na duchu. Albo w tej chwili idziemy do Kambrii do Sir Garricka, albo odchodzę. Chodźmy stąd lepiej, bo już ci nie ufam - nie dam ci następnej szansy.}{Nie chcę go widzieć, dopóki nie będzie zdrowy, zarówno na ciele jak i na duchu. Albo w tej chwili idziemy do Kambrii do Sir Garricka, albo odchodzę. Chodźmy stąd lepiej, bo już ci nie ufam - nie dam ci następnej szansy.}{}{}{}{}
+{351}{Ależ tak, oczywiście! Już ruszamy!}{}{5}{}{0}{}
+{353}{Dobra. Idziemy zobaczyć Sir Garrick.}{}{-4}{}{0}{}
+{355}{Chwileczkę! Błagam cię, nie rób tego!}{Chwileczkę! Błagam cię, nie rób tego!}{}{}{}{}
+{356}{Przepraszam. Nasza umowa była oszustwem. Żegnaj.}{}{5}{lf 14 1}{365}{}
+{357}{Niestety, nie mogę zostać na pani ślubie. Żegnaj.}{}{5}{}{365}{}
+{358}{Nie wiem o czym mówisz. Żegnaj.}{}{5}{}{365}{}
+{359}{Sir Garricku... Uważaj na nią. Jest zdradliwa.}{}{5}{lf 15 1}{365}{}
+{360}{Cierpliwości, moja pani... Sir Garricku! Czas, abyś zapłacił za swoje zbrodnie!}{}{5}{}{-27}{}
+{361}{Przykro. Ja kłamać przedtem. Pa pa.}{}{-4}{lf 14 1}{365}{}
+{362}{Hi hi. Ja iść sobie. Pa-pa!}{}{-4}{}{365}{}
+{363}{Przykro panienko. Ja musieć iść, nie zostać na wesele. Pa-pa.}{}{-4}{}{365}{}
+{364}{Ty nie być smutna... Ja pamiętać! Ja zabić Sir Garrick teraz!}{}{-4}{}{-27}{}
+{365}{Kłamca! Łgarz! Zniszcz go w tej chwili! Czy nie masz honoru?!?}{Kłamczucho! Oszustko! Zniszcz go natychmiast! Czy naprawdę nie masz honoru?!}{}{}{}{}
+{366}{Nie wiem, o czym mówisz. Żegnaj.}{}{5}{}{0}{fl 372}
+{367}{Sir Garricku... może powinieneś zapanować nad swoją narzeczoną?}{}{5}{}{0}{fl 372}
+{368}{Żegnaj, pani. Niech twoje małżeństwo będzie pełne szczęścia.}{}{5}{}{0}{fl 372}
+{369}{Tak, zasługuje na śmierć. Sir Garricku! Broń się!}{}{5}{}{-27}{}
+{370}{Pa-pa! Ty dobrze się bawić po ślubie!}{}{-4}{}{0}{fl 372}
+{371}{Ty nie martwić. Ja pamiętać! Sir Garrick teraz umrzeć!}{}{-4}{}{-27}{}
+{372}{[Zaczyna rozpaczliwie krzyczeć i szlochać.] Nie możesz mnie tu zostawić! Nie możesz! Nie pozwolę ci!}{[Zaczyna rozpaczliwie krzyczeć i szlochać.] Nie możesz mnie tu zostawić! Nie możesz! Nie pozwolę ci!}{}{}{}{re -5}
+{373}{Och, wspaniale! Nawet nie wiesz, jak bardzo jestem szczęśliwa, że Sir Garrick wreszcie dostał to, na co zasługiwał. Jesteś doskonałym wojownikiem i wątpię, czy ktokolwiek wśród żywych mógłby ci dorównać swoimi zdolnościami. Dziękuję ci.}{Och, wspaniale! Nawet nie wiesz, jak bardzo jestem szczęśliwa, że Sir Garrick wreszcie dostał to, na co zasługiwał. Jesteś doskonałą wojowniczką i wątpię, czy ktokolwiek wśród żywych mógłby ci dorównać swoimi zdolnościami. Dziękuję ci.}{}{}{}{}
+{374}{Jesteś, pani, bardzo miła. Czy teraz pójdziemy do Adkina?}{}{5}{}{381}{}
+{375}{Dziękuję. Czy jesteś już gotowa pójść do Adkina?}{}{5}{qu1114 4, qu1116 0}{381}{}
+{376}{Tak. Jestem nie do pokonania, prawda? A teraz zobaczymy, jak szybko umrzesz.}{}{5}{}{}{co, fl 48}
+{377}{Dziękuję. Czy jesteś już gotowa pójść do Adkina?}{}{5}{qu1114 4, qa1116 1}{386}{}
+{378}{Dzięki. Ty gotowa zobaczyć Adkin?}{}{-4}{qu1114 4, qa1116 1}{386}{}
+{379}{Dzięki. Ty gotowa zobaczyć Adkin?}{}{-4}{qu1114 4, qu1116 0}{381}{}
+{380}{Tak. Ja dobrze walczyć. Teraz ty umrzeć...}{}{-4}{}{}{co, fl 48}
+{381}{Proszę, zabierz miksturę leczniczą dla Adkina. Chyba mieszka w Stillwater. Ja pozostanę tutaj.}{Proszę, zabierz miksturę leczniczą dla Adkina. Chyba mieszka w Stillwater. Ja pozostanę tutaj.}{}{}{}{qu 1115 1}
+{382}{Nie pójdziesz ze mną?}{}{5}{}{386}{}
+{383}{Weź miksturę, nie mam ochoty dalej ci pomagać.}{}{5}{in 3603}{-38}{qu 1115 5, in 3603}
+{384}{Zostajesz tu? }{}{-4}{}{386}{}
+{385}{Ty weź butelka, ja nie pomóc, ja sobie pójść.}{}{-4}{in 3603}{-38}{qu 1115 5, in 3603}
+{386}{Tak bardzo go kocham... lecz nie jestem pewna jego uczuć do mnie po tym, co zaszło. Proszę, powiedz mu, że tu jestem. Może się do mnie przyłączyć, jeśli tego pragnie.}{Tak bardzo go kocham... lecz nie jestem pewna, co do mnie czuje, po tym, co się stało. Proszę, powiedz mu, że tu jestem. Gdy odzyska zdrowie, może do mnie dołączyć, jeśli zechce.}{}{}{}{}
+{387}{Zrobię, jak sobie życzysz. Żegnaj, lady Druello.}{}{5}{}{-38}{qu 1115 2}
+{388}{Ja iść do niego. Żegnaj, pani.}{}{-4}{}{-38}{qu 1115 2}
+{389}{Niech ci bogowie błogosławią, @pcname@! Nie potrafię ci nawet powiedzieć, jak szczęśliwi jesteśmy z Adkinem. Dziękujemy ci za to z całego serca, jesteś naprawdę wspaniałym mężczyzną. Dziękuję.}{Niech ci bogowie błogosławią, @pcname@! Nie potrafię ci nawet powiedzieć, jak szczęśliwi jesteśmy z Adkinem. Dziękujemy ci za to z całego serca, jesteś naprawdę wspaniałą kobietą. Dziękuję.}{}{}{}{}
+{390}{Nie ma za co. Żyjcie długo i szczęśliwie.}{}{5}{}{0}{}
+{391}{Cała przyjemność po mojej stronie. Żegnaj.}{}{5}{}{0}{}
+{392}{Nie ma problem. Dla mnie przyjemność że pomóc!}{}{-4}{}{0}{}
+{393}{Ja cieszyć, że wy szczęśliwi razem. To pa-pa.}{}{-4}{}{0}{}
+{394}{Czy wiesz coś o Adkinie, @pcname@?}{Czy wiesz coś o Adkinie, @pcname@?}{}{}{}{}
+{395}{Nie. Obawiam się, że nie udało mi się go odnaleźć.}{}{5}{}{401}{}
+{396}{Obawiam się, że był wypadek. Nie przeżył.}{}{5}{}{404}{fl 404}
+{397}{Zginął z mojej ręki. Ciebie też to czeka.}{}{5}{}{}{co, fl 48}
+{398}{Nie. Ja go nie znaleźć.}{}{-4}{}{401}{}
+{399}{Przykro. Być wypadek. On martwy.}{}{-4}{}{404}{fl 404}
+{400}{Ja zabić go. Ja zabić też ciebie...}{}{-4}{}{}{co, fl 48}
+{401}{Proszę, nie przestawaj go szukać. Nie mogę się doczekać wieści o nim.}{Proszę, nie przestawaj go szukać. Nie mogę się doczekać wieści o nim.}{}{}{}{}
+{402}{Będę szukać dalej.}{}{5}{}{0}{}
+{403}{Ja iść go znaleźć.}{}{-4}{}{0}{}
+{404}{Nie! [Szlocha.] Mój ukochany! Dlaczego? Dlaczego zginął? Nie zniosę tej straty po raz drugi! [Wyciąga sztylet i wbija go sobie w serce.] Żegnaj...}{Nie! [Szlocha.] Mój ukochany! Dlaczego? Dlaczego zginął? Nie zniosę tej straty po raz drugi! [Wyciąga sztylet i wbija go sobie w serce.] Żegnaj...}{}{}{}{nk, gf2290 1}
+{408}{Nie chcę mieć z tobą więcej nic wspólnego! Do widzenia.}{Nie chcę mieć z tobą więcej nic wspólnego! Do widzenia.}{}{}{}{}
+{409}{E:}{}{1}{}{0}{}
+{413}{Jakie wieści możesz przynieść? Moje życie legło w gruzach. Garrick Stout, najniebezpieczniejszy człowiek w Arcanum, zamordował moją prawdziwą miłość na moich oczach! A teraz chce mnie zdobyć jak trofeum, jako łup swojego zwycięstwa. [Wzdryga się.] To obrzydliwe i haniebne. To ponure miejsce było moją jedyną ostoją.}{Jakie wieści możesz przynieść? Moje życie legło w gruzach. Garrick Stout, najniebezpieczniejszy człowiek w Arcanum, zamordował moją prawdziwą miłość na moich oczach! A teraz chce mnie zdobyć jak trofeum, jako łup swojego zwycięstwa. [Wzdryga się.] To obrzydliwe i haniebne. To ponure miejsce było moją jedyną ostoją.}{}{}{}{}
+{414}{Muszę znać twoją historię, ale uwierz mi, jesteś uratowana!}{}{5}{lf 11 0}{36}{lf 11 1}
+{415}{Adkin Chambers żyje!}{}{5}{lf 10 0}{104}{lf 10 1}
+{416}{Masz słuszność, jeśli chodzi o Stouta. Zaryzykujesz małżeństwo z nim?}{}{5}{}{90}{}
+{417}{Ty mi teraz opowiedzieć swoja historia!}{}{-4}{lf 11 0}{36}{lf 11 1}
+{418}{Chambers żywy! Z nim w porządku, śliczna pani.}{}{-4}{lf 10 0}{104}{lf 10 1}
+{419}{Stout być mocny i być dobry dla pani.}{}{-4}{}{90}{}
+{420}{Czego ode mnie chcesz?}{Czego ode mnie chcesz?}{}{}{}{}
+{421}{[Przedstaw instrukcje.]}{}{1}{}{459}{}
+{422}{Chcę się o tobie dowiedzieć paru rzeczy.}{}{5}{}{427}{ce}
+{423}{Ja chcieć wiedzieć o tobie więcej, śliczna pani.}{}{-4}{}{427}{ce}
+{424}{B:}{}{1}{}{427}{}
+{425}{E:}{}{1}{}{0}{}
+{426}{}{}{}{}{}{}
+{427}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{428}{[Przedstaw instrukcje.]}{}{1}{}{459}{}
+{429}{Chcę się o tobie dowiedzieć paru rzeczy.}{}{5}{}{427}{ce}
+{430}{Ja chcieć wiedzieć o tobie więcej, śliczna pani.}{}{-4}{}{427}{ce}
+{431}{B:}{}{1}{}{427}{}
+{432}{E:}{}{1}{}{0}{}
+{433}{}{}{}{}{}{}
+{434}{Nie będę tu długo czekać, @pcname@. Obiecałeś mnie zabrać do Dernholmu. Zaczynam tracić cierpliwość.}{Nie będę tu długo czekać, @pcname@. Obiecałaś mnie zabrać do Dernholmu. Zaczynam tracić cierpliwość.}{}{}{}{}
+{435}{Nie będę tu długo czekać, @pcname@. Obiecałeś mnie zabrać do Stillwater. Zaczynam tracić cierpliwość.}{Nie będę tu długo czekać, @pcname@. Obiecałaś mnie zabrać do Stillwater. Zaczynam tracić cierpliwość.}{}{}{}{}
+{436}{Protestuję przeciwko takiemu traktowaniu! Pożałujesz tego!}{Protestuję przeciwko takiemu traktowaniu! Pożałujesz tego!}{}{}{}{}
+{437}{Zdradziłeś mnie, to prawda. Mimo to wciąż mam nadzieję, że postąpisz tak, jak wiesz, że należy. Jeśli zabijesz Sir Garricka, może znów będziemy mogli porozmawiać.}{Zdradziłaś mnie, to prawda. Mimo to wciąż mam nadzieję, że zrobisz to, co sama wiesz, że należy zrobić.}{}{}{}{}
+{438}{E:}{}{1}{}{}{}
+{440}{Wróciłeś! Proszę, powiedz, że zdecydowałeś się pomóc mi pomścić ukochanego.}{Wróciłaś! Proszę, powiedz, że zdecydowałaś się pomóc mi pomścić ukochanego.}{}{}{}{}
+{441}{Decyzja podjęta. Sir Garrick musi umrzeć!}{}{5}{re 25}{226}{}
+{442}{Zastanówmy się nad tym jeszcze raz.}{}{5}{re 25}{282}{}
+{443}{E:}{}{5}{}{0}{fl  437}
+{444}{Ja mówić, że zły człowiek musieć umrzeć!}{}{-4}{re 25}{226}{}
+{445}{Ja nie wiedzieć co robić. Ja znowu o tym z tobą mówić.}{}{-4}{re 25}{282}{}
+{446}{E:}{}{-4}{}{0}{fl 437}
+{447}{[Jest wyraźnie rozczarowana.] To tylko jeden mężczyzna, a jego arogancja przysporzyła mu wielu wrogów. Proponuję tylko to, czego wielu już pewnie pragnie.}{[Jest wyraźnie rozczarowana.] To tylko jeden mężczyzna, a jego arogancja przysporzyła mu wielu wrogów. Proponuję tylko to, czego wielu już pewnie pragnie.}{}{}{}{}
+{448}{Nie masz racji. Zabieram cię do Dernholmu! Chodźmy.}{}{5}{}{453}{}
+{449}{Co sugerujesz? Mów jasno, pani!}{}{5}{}{193}{}
+{450}{Ja schować cię do worka. Ja mówić my teraz iść.}{}{-4}{}{453}{}
+{451}{Ja nie rozumieć. Ja chcieć pani. Ja chcieć pomóc panu.}{}{-4}{}{193}{}
+{453}{[Zaczyna krzyczeć.] Czy to znaczy, że zamierzasz zawlec mnie siłą do Dernholmu? Z powrotem do Garricka Stouta? Czy nie mam żadnego wyboru?}{[Zaczyna krzyczeć.] Czy to znaczy, że zamierzasz zawlec mnie siłą do Dernholmu? Z powrotem do Garricka Stouta? Czy nie mam żadnego wyboru?}{}{}{}{lf 15 1}
+{454}{Dokładnie tak, a teraz cicho, kobieto! I nie sprawiaj więcej problemów.}{1}{5}{}{-10}{al -300, rp 1074}
+{455}{Tak, dokładnie. }{}{5}{}{-10}{al -300, rp 1074}
+{456}{To dla twojego własnego dobra. Wynośmy się z tego okropnego miejsca.}{}{5}{}{-10}{al -300, rp 1074}
+{457}{Ty być cicho i teraz iść ze mną!}{}{-4}{}{-10}{al -300, rp 1074}
+{458}{}{}{}{}{}{}
+{459}{Co mam zrobić?}{Co mam zrobić?}{}{}{}{}
+{460}{Odejdź.}{}{1}{}{427}{so}
+{461}{Podejdź.}{}{1}{}{427}{sc}
+{462}{Zaczekaj tu.}{}{1}{wa 0}{427}{wa }
+{463}{Już możesz przestać czekać.}{}{1}{wa 1}{427}{uw 1 427}
+{464}{E:}{}{1}{}{0}{}
+{465}{}{}{}{}{}{}
+{466}{}{}{}{}{}{}
+{467}{}{}{}{}{}{}
+{468}{}{}{}{}{}{}
+{469}{}{}{}{}{}{}
+

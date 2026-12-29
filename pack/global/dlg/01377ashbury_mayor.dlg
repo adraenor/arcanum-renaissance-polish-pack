@@ -1,0 +1,79 @@
+{1}{Tak... jeślibyś mógł poprzemawiać do tłumu, wiesz, rozruszać ich trochę, podczas gdy ja będę robił notatki... Jako osoba z zewnątrz mógłbyś zasugerować rozwiązania, na które ja nigdy bym się nie ośmielił. Jeżeli wszystko pójdzie gładko i uda ci się sprawić, żeby się na coś zgodzili, wówczas, cóż, jestem Burmistrzem, a ty pracujesz dla mnie. Jeśli się nie powiedzie, to zawsze mogę powiedzieć, że byłeś źle poinformowany.}{Tak... jeślibyś mogła poprzemawiać do tłumu, wiesz, rozruszać ich trochę, podczas gdy ja będę robił notatki... Jako osoba z zewnątrz mogłabyś zasugerować rozwiązania, na które ja nigdy bym się nie ośmielił. Jeżeli wszystko pójdzie gładko i uda ci się sprawić, żeby się na coś zgodzili, wówczas, cóż, jestem Burmistrzem, a ty pracujesz dla mnie. Jeżeli się nie powiedzie, to zawsze mogę powiedzieć, że byłaś źle poinformowana.}{}{}{}{qu 1076 1 }
+{2}{Wygląda mi to na całkiem ciekawą propozycję. Zgadzam się!}{}{1}{}{20}{qu 1076 2}
+{9}{Przemawianie do publiczności nie jest moją najmocniejszą stroną, mój drogi. Chyba muszę odmówić.}{}{1}{}{96}{}
+{10}{Wiesz, rozmowa z tobą podsunęła mi właśnie pewien pomysł.}{Wiesz, rozmowa z tobą podsunęła mi właśnie pewien pomysł.}{}{}{}{}
+{11}{Pomysł?}{}{1}{}{1}{}
+{14}{Doceniam twoje chęci, naprawdę doceniam, ale to jest coś, czym jako burmistrz muszę zająć się sam.}{Doceniam twoje chęci, naprawdę doceniam, ale to jest coś, czym jako burmistrz muszę zająć się sam.}{}{}{}{}
+{15}{Proszę, naprawdę chcę pomóc, jeżeli tylko pozwolisz mi spróbować.}{}{5}{}{35}{}
+{19}{Zatem powodzenia.}{}{1}{}{-14}{}
+{20}{Doskonale! Chodź ze mną do ratusza. Jak już tam dojdziemy, po prostu wejdź na podium i zacznij odpowiadać na pytania widowni. Kiedy spotkanie dobiegnie końca, porozmawiamy ponownie.}{Doskonale! Chodź ze mną do ratusza. Jak już tam dojdziemy, po prostu wejdź na podium i zacznij odpowiadać na pytania widowni. Kiedy spotkanie dobiegnie końca, porozmawiamy ponownie.}{}{}{}{}
+{21}{Wszystko gotowe. Ruszajmy na spotkanie.}{}{1}{}{-47}{}
+{25}{Zrobiłeś z tego niezły bałagan, teraz już nigdy nie zbudują tego pomnika. A ja zostałem pośmiewiskiem własnego miasta! Nigdy nie uda mi się zmyć tej plamy! Żegnaj, mój panie!}{Zrobiłaś z tego niezły bałagan, teraz już nigdy nie zbudują tego pomnika. A ja zostałem pośmiewiskiem własnego miasta! Nigdy nie uda mi się zmyć tej plamy! Żegnam panią!}{}{}{}{re -10, lf0 1, qu 1076 6, rq 1071}
+{26}{E:}{}{1}{}{0}{}
+{29}{Mości panie, muszę podziękować ci za twoje wysiłki! Wątpię, bym sam był w stanie zrobić to wiele lepiej. Twoje starania doskonale ujawniły stanowiska moich przeciwników! Wciąż jednak jest jeszcze sporo do zrobienia, więc muszę cię opuścić. Miłego dnia życzę, mój panie.}{Droga pani, muszę podziękować ci za twoje wysiłki! Wątpię, bym sam był w stanie zrobić to wiele lepiej. Twoje starania doskonale ujawniły stanowiska moich przeciwników! Wciąż jednak jest jeszcze sporo do zrobienia, więc muszę cię opuścić. Życzę miłego dnia, moja pani!}{}{}{}{ re +20 , lf0 1, qu 1076 4, rq 1071, rp1056}
+{30}{E:}{}{1}{}{0}{}
+{32}{Gratulacje, mój drogi, przerosłeś moje najśmielsze oczekiwania! Nigdy jeszcze nie spotkałem nikogo z takim darem krasomówstwa. Dzięki twojemu godnemu pochwały wystąpieniu dobrzy mieszkańcy Ashbury całym sercem popierają budowę pomnika. Wciąż jednak jest jeszcze sporo do zrobienia, więc niestety muszę cię już opuścić. Do widzenia, panie!}{Gratulacje, moja droga, przerosłaś moje najśmielsze oczekiwania! Nigdy jeszcze nie spotkałem nikogo z takim darem krasomówstwa. Dzięki twojemu godnemu pochwały wystąpieniu dobrzy mieszkańcy Ashbury całym sercem popierają budowę pomnika. Wciąż jednak jest jeszcze sporo do zrobienia, więc niestety muszę cię już opuścić. Do widzenia, pani!}{}{}{}{re +40 , lf0 1 , xp 1, qu 1076 4, rq 1071, rp1056}
+{33}{To była drobnostka, szanowny panie. Cieszę się, że udało mi się pomóc.}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{Przykro mi, mój panie, lecz tu chodzi o moją reputację. Muszę już iść.}{Przykro mi, moja pani, lecz tu chodzi o moją reputację. Muszę już iść.}{}{}{}{}
+{36}{E:}{}{1}{}{-14}{}
+{40}{Musisz być tutaj nowy - nie przypominam sobie, byśmy zostali sobie przedstawieni?}{Musisz być tutaj nowa - nie przypominam sobie, byśmy zostali sobie przedstawieni?}{}{}{}{gf2191 1}
+{41}{Witam, jestem @pcname@ . Miło mi pana poznać.}{}{5}{}{48}{}
+{42}{Ja być @pcname@! Ja mówić cześć!}{}{-4}{}{52}{}
+{43}{Masz rację, nie zostaliśmy sobie przedstawieni...}{}{5}{}{56}{re -5}
+{47}{E:}{}{1}{}{-14}{gv1015  12}
+{48}{[Na chwilę przed odpowiedzią wydaje się zbierać rozbiegane myśli.] Cała przyjemność po mojej stronie, @pcname@! Jestem Chester Miller, burmistrz Ashbury.}{[Na chwilę przed odpowiedzią wydaje się zbierać rozbiegane myśli.] Cała przyjemność po mojej stronie, @pcname@! Jestem Chester Miller, burmistrz Ashbury.}{}{}{}{}
+{49}{Co ciekawego dzieje się ostatnio w mieście?}{}{5}{}{76}{}
+{50}{Wydajesz się być strapiony, panie. Czy mogę zapytać, co cię gnębi?}{}{5}{ps 4}{63}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Przepraszam, ale nic nie rozumiem z tego, co mówisz... bardzo mi przykro. [Zaczyna się od ciebie oddalać, po czym staje i zwraca się ku tobie.] Ach, jeszcze jedna sprawa - nie tolerujemy tutaj wałęsania się, a szczególnie gdy robią to tacy jak ty. Do widzenia.}{Przepraszam, ale nic nie rozumiem z tego, co mówisz... bardzo mi przykro. [Zaczyna się od ciebie oddalać, po czym staje i zwraca się ku tobie.] Ach, jeszcze jedna sprawa - nie tolerujemy tutaj wałęsania się, a szczególnie gdy robią to tacy jak ty. Do widzenia.}{}{}{}{}
+{53}{E:}{}{1}{}{-14}{gv1015  12}
+{56}{Eeee... uch...  nie jesteś zbyt gadatliwy, jak widzę. Czy mogę cię dokądś skierować... czy jesteś tylko przejazdem?}{Eeee... uch...  nie jesteś zbyt gadatliwa, jak widzę. Czy mogę cię dokądś skierować... czy jesteś tylko przejazdem?}{}{}{}{}
+{57}{Kim jestem i dokąd zmierzam, to nie twój interes.}{}{1}{}{96}{re -10}
+{58}{Nazywam się @pcname@ i odzywam się, gdy mam coś do powiedzenia.}{}{1}{}{76}{re 5}
+{59}{E:}{}{1}{}{-14}{gv1015  12}
+{63}{W ratuszu odbywa się spotkanie organizacyjne w sprawie budowy pomnika Lorda Bettingtona, największego człowieka pochodzącego z Ashbury. Jesteśmy tutaj bardzo skrupulatni. Jeżeli już się za coś weźmiemy, staramy się to zrobić jak najlepiej.}{W ratuszu odbywa się spotkanie organizacyjne w sprawie budowy pomnika Lorda Bettingtona, największego człowieka pochodzącego z Ashbury. Jesteśmy tutaj bardzo skrupulatni. Jeżeli już się za coś weźmiemy, staramy się to zrobić jak najlepiej.}{}{}{}{}
+{64}{Proszę, powiedz mi coś więcej.}{}{1}{}{67}{}
+{65}{Nie mam na to czasu. Do widzenia.}{}{1}{}{-14}{gv1015  12}
+{66}{}{}{}{}{}{}
+{67}{Problem leży w tym, że wszyscy się kłócą ze sobą nawzajem o to, co należałoby zrobić. A ja, jako Burmistrz, mam znaleźć rozwiązanie, które zadowoli wszystkich. [Potrząsa głową.] To niemożliwe!}{Problem leży w tym, że wszyscy się kłócą ze sobą nawzajem o to, co należałoby zrobić. A ja, jako Burmistrz, mam znaleźć rozwiązanie, które zadowoli wszystkich. [Potrząsa głową.] To niemożliwe!}{}{}{}{}
+{68}{Kontynuuj, proszę, zawsze interesowała mnie lokalna polityka.}{}{1}{}{71}{}
+{69}{Nie pozostaje mi nic, jak tylko życzyć ci powodzenia. Do widzenia.}{}{1}{}{-14}{gv1015  12}
+{71}{Niektórzy chcą, by pomnik stanął w środku miasta, inni widzieliby go przy bramie, nikt zaś nie wie, jak mielibyśmy za niego zapłacić! Ponadto, lokalni rzemieślnicy nie są dostatecznie wykwalifikowani, by podjąć się tego zadania, nawet jeżeli byłoby nas na to stać!}{Niektórzy chcą, by pomnik stanął w środku miasta, inni widzieliby go przy bramie, nikt zaś nie wie, jak mielibyśmy za niego zapłacić! Ponadto, lokalni rzemieślnicy nie są dostatecznie wykwalifikowani, by podjąć się tego zadania, nawet jeżeli byłoby nas na to stać!}{}{}{}{}
+{72}{Czy mogę jakoś wam pomóc? }{}{1}{ps4}{10}{}
+{73}{Czy mogę jakoś wam pomóc? }{}{1}{ps-3}{14}{}
+{75}{Życzę powodzenia, drogi panie.}{}{1}{}{-14}{gv1015  12}
+{76}{Z chęcią bym z tobą pogawędził, naprawdę, mój panie, lecz spieszę na oficjalne miejskie spotkanie. W końcu jestem burmistrzem.}{Z chęcią bym z tobą pogawędził, naprawdę, moja pani, lecz spieszę na oficjalne miejskie spotkanie. W końcu jestem burmistrzem.}{}{}{}{}
+{77}{Co to za spotkanie, na które się wybierasz?}{}{1}{}{63}{}
+{78}{Dziękuję, że poświęciłeś mi swój czas.}{}{1}{}{-14}{gv1015  12}
+{96}{Zechciej mi wybaczyć, szlachetny panie, lecz jestem już naprawdę spóźniony.}{Zechciej mi wybaczyć, szlachetna pani, lecz jestem już naprawdę spóźniony.}{}{}{}{}
+{97}{E:}{}{1}{}{-14}{gv1015  12}
+{100}{G:}{G:}{}{}{}{}
+{101}{R:($0, 1070-1075)}{}{5}{re41}{100}{}
+{102}{Wydaje mi się, panie, że się przesłyszałem.}{}{5}{re-40, ch10}{130}{re50}
+{103}{Proszę, nie chcę cię obrazić, panie.}{}{5}{re-40, ch-9}{140}{re41}
+{104}{Cześć! Ja lubić spotykać ludzie!}{}{-4}{}{150}{re50}
+{109}{E:}{}{1}{}{0}{}
+{110}{Nie wierzę, że masz czelność jeszcze się do mnie odzywać. Wynoś się!}{Nie wierzę, że masz czelność jeszcze się do mnie odzywać. Wynoś się!}{}{}{}{re -5}
+{119}{Proszę, wejdź na podium... tłum się niecierpliwi!}{Proszę, wejdź na podium... tłum się niecierpliwi!}{}{}{}{}
+{120}{Dziękuję... Dziękuję... Proszę... Uciszcie się, proszę... musimy się wszyscy uciszyć, aby móc się nawzajem słyszeć... Wiem, że pomnik Bettingtona zaprząta myśli wszystkich zebranych, więc jak tylko nieco ochłoniecie, będziemy mogli rozpocząć spotkanie...}{Dziękuję... Dziękuję... Proszę... Uciszcie się, proszę... musimy się wszyscy uciszyć, aby móc się nawzajem słyszeć... Wiem, że pomnik Bettingtona zaprząta myśli wszystkich zebranych, więc jak tylko nieco ochłoniecie, będziemy mogli rozpocząć spotkanie...}{}{}{}{}
+{121}{Jak zwykle nasz harmonogram jest bardzo napięty, więc przepraszam, że jestem dziś wieczór odrobinę spóźniony, i sugeruję, byśmy wzięli się do roboty tak szybko, jak to możliwe. Zacznijmy więc od pytań. Kto z państwa chciałby zacząć? Tak, pani Fiddlemarsh? Proszę mówić głośniej.}{Jak zwykle nasz harmonogram jest bardzo napięty, więc przepraszam, że jestem dziś wieczór odrobinę spóźniony, i sugeruję, byśmy wzięli się do roboty tak szybko, jak to możliwe. Zacznijmy więc od pytań. Kto z państwa chciałby zacząć? Tak, pani Fiddlemarsh? Proszę mówić głośniej.}{}{}{}{}
+{122}{To słuszne i godne, by Ashbury oddało cześć swym bohaterom.}{To słuszne i godne, by Ashbury oddało cześć swym bohaterom.}{}{}{}{}
+{123}{Rozpiszcie konkurs na projekt i wybierzcie najlepszy z nich w głosowaniu.}{Rozpiszcie konkurs na projekt i wybierzcie najlepszy z nich w głosowaniu.}{}{}{}{}
+{124}{Z pewnością można znaleźć w Ashbury majętnego sponsora.}{Z pewnością można znaleźć w Ashbury majętnego sponsora.}{}{}{}{}
+{125}{Jeżeli miałoby to zależeć ode mnie, to oczywiście powinniśmy powierzyć zadanie najlepszym mistrzom z Tarantu!}{Jeżeli miałoby to zależeć ode mnie, to oczywiście powinniśmy powierzyć zadanie najlepszym mistrzom z Tarantu!}{}{}{}{}
+{126}{Trwały pomnik z brązu, zabezpieczony przed wpływem pogody, na granitowym cokole.}{Trwały pomnik z brązu, zabezpieczony przed wpływem pogody, na granitowym cokole.}{}{}{}{}
+{127}{"Gdy ktoś daje ci palec, chwyć całą rękę."}{"Gdy ktoś daje ci palec, chwyć całą rękę."}{}{}{}{}
+{128}{W ten sposób doszliśmy do końca naszego spotkania. Dziękuję państwu za przybycie.}{W ten sposób doszliśmy do końca naszego spotkania. Dziękuję państwu za przybycie.}{}{}{}{lf 0 1}
+{130}{Och, zechciej mi wybaczyć, dobry panie. Nie chciałem ciebie obrazić, musiałem omyłkowo wziąć cię za kogoś z... niższych sfer. Czym mogę ci służyć?}{Och, zechciej mi wybaczyć, droga pani. Nie chciałem ciebie obrazić, musiałem omyłkowo wziąć cię za kogoś z... niższych sfer. Czym mogę ci służyć?}{}{}{}{}
+{131}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Cóż, chyba mogę poświęcić chwilę nawet komuś takiemu jak ty. Czym mogę ci służyć?}{Cóż, chyba mogę poświęcić chwilę nawet komuś takiemu jak ty. Czym mogę ci służyć?}{}{}{}{}
+{141}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{O, proszę, debilek! W czym mogę ci pomóc, biedny chłopcze?}{O, proszę, kretynka! W czym mogę ci pomóc, biedna dziewczynko?}{}{}{}{}
+{151}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{159}{E:}{}{1}{}{0}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}
+

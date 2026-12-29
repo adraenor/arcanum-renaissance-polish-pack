@@ -1,0 +1,67 @@
+{1}{Witaj, bracie.}{Witaj, siostro.}{}{}{}{ }
+{2}{Bracie?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{3}{Siostro?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{4}{Ja nie twój brat!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{5}{Ja nie twoja siostra!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{6}{Witaj. Czy mogę się spytać o twe imię?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{7}{Ty kto?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 158}
+{8}{Gotowe. Frederik został przeze mnie wydany straży, tak jak chciałeś.}{}{5}{gf2638 1}{100}{qu1157 4 }
+{9}{Jeszcze nie udało mi się wykonać twojego zadania.}{}{5}{gf2638 0, qu1157 2}{0}{lf1 1, fl 159}
+{10}{Co mam podrzucić twojemu "przyjacielowi"?}{}{5}{qu1157 1, gf2638 0}{90}{qu1157 2 }
+{11}{Powiedzmy, że w zadaniu, które mi zleciłeś, nastąpiły pewne "komplikacje".}{}{5}{qu1157 6}{140}{ }
+{12}{Kiedy ostatnio rozmawialiśmy, zdawałeś się być czymś zaniepokojony. Czy coś jest nie tak?}{}{5}{lf2 1, qu1157 0}{40}{ }
+{13}{Czy mogę ci pomóc wyrównać rachunki z tym typkiem, który cię zdradził?}{}{5}{lf3 1, qu1157 0}{70}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Oczywiście! Wszyscy należymy do Gildii Złodziei! A jak twoje podróże, przyjacielu?}{Oczywiście! Wszyscy należymy do Gildii Złodziei! A jak twoje podróże, przyjaciółko?}{}{}{}{ }
+{21}{Są pełne przygód, mówiąc delikatnie. A twoje?}{}{5}{}{30}{ }
+{30}{Niestety, niezbyt dobrze. Nasze sprawy przybrały zły obrót. [Rozkłada ręce.] To przez ten świat. Obawiam się, że już go nie rozumiem. Kiedyś wśród złodziei liczył się honor i można było używać przyrodzonych talentów w służbie dobra... już nie, jak się zdaje. W oczach świata złodzieje nie różnią się dziś od pospolitych bandytów.}{Niestety, niezbyt dobrze. Nasze sprawy przybrały zły obrót. [Rozkłada ręce.] To przez ten świat. Obawiam się, że już go nie rozumiem. Kiedyś wśród złodziei liczył się honor i można było używać przyrodzonych talentów w służbie dobra... już nie, jak się zdaje. W oczach świata złodzieje nie różnią się dziś od pospolitych bandytów.}{}{}{}{ }
+{31}{Zdajesz się być strapiony. O co chodzi?}{}{5}{}{40}{ }
+{39}{To przykre. Niestety, muszę już iść. Żegnam.}{}{5}{}{0}{lf2 1 }
+{40}{Jak mówiłem, pamiętam czasy, gdy wśród złodziei liczył się honor... zdradzono nas, mój drogi bracie. Wykonywaliśmy robotę dla kogoś, komu ufaliśmy... nie tylko okłamano nas co do tego, co robimy, ale gdy strażnicy zwęszyli sprawę, wydano nas, by ratować nędzną skórę naszego "przyjaciela"!}{Jak mówiłem, pamiętam czasy, gdy wśród złodziei liczył się honor... zdradzono nas, moja droga siostro. Wykonywaliśmy robotę dla kogoś, komu ufaliśmy... nie tylko okłamano nas co do tego, co robimy, ale gdy strażnicy zwęszyli sprawę, wydano nas, by ratować nędzną skórę naszego "przyjaciela"!}{}{}{}{ }
+{41}{Proszę, mów dalej.}{}{5}{}{50}{ }
+{50}{Powiedziano nam, że mamy odzyskać dla muzeum skarby skradzione wcześniej przez jakiegoś męta z Tarantu. Ukradliśmy je z jego pokoju w gospodzie w Roseburgu. Bułka z masłem. Tyle że nie była to międzynarodowa intryga, lecz zwykła, drobna kradzież na szkodę bogatych turystów.}{Powiedziano nam, że mamy odzyskać dla muzeum skarby skradzione wcześniej przez jakiegoś męta z Tarantu. Ukradliśmy je z jego pokoju w gospodzie w Roseburgu. Bułka z masłem. Tyle że nie była to międzynarodowa intryga, lecz zwykła, drobna kradzież na szkodę bogatych turystów.}{}{}{}{ }
+{51}{A twój "przyjaciel"?}{}{5}{}{60}{ }
+{60}{Jak na ironię, to on nas pierwotnie zatrudnił. Mieszka jednak w Roseburgu i przypuszczam, że kapitan straży zna go jako "niepożądanego", jak prawo zaczęło nazywać takich jak my. Gdy zgłoszono kradzież, jego pierwszego przesłuchano. Wydał nas bez chwili namysłu. On więc chodzi wolno, a my ukrywamy się w tej jaskini.}{Jak na ironię, to on nas pierwotnie zatrudnił. Mieszka jednak w Roseburgu i przypuszczam, że kapitan straży zna go jako "niepożądanego", jak prawo zaczęło nazywać takich jak my. Gdy zgłoszono kradzież, jego pierwszego przesłuchano. Wydał nas bez chwili namysłu. On więc chodzi wolno, a my ukrywamy się w tej jaskini.}{}{}{}{ }
+{61}{Czy mogę w jakiś sposób pomóc w wyrównaniu rachunków?}{}{5}{}{70}{ }
+{69}{To fascynujące. Będę się jednak już zbierać. Żegnam.}{}{5}{}{0}{lf3 1 }
+{70}{Bardzo byśmy to docenili, przyjacielu. [Zastanawia się przez chwilę.] Jest jeden sposób... gdybyś mógł mu coś podrzucić i donieść na niego kapitanowi straży w Roseburgu, oczyściłoby to nasze imię. Nie mówiąc już o tym, że dostałby to, na co zasłużył. Zapłacę ci 500 monet za fatygę.}{Bardzo byśmy to docenili, przyjaciółko. [Zastanawia się przez chwilę.] Jest jeden sposób... gdybyś mogła mu coś podrzucić i donieść na niego kapitanowi straży w Roseburgu, oczyściłoby to nasze imię. Nie mówiąc już o tym, że dostałby to, na co zasłużył. Zapłacę ci 500 monet za fatygę.}{}{}{}{qu1157 1 }
+{71}{Dobrze, zrobię to. Co mam mu podrzucić?}{}{5}{}{90}{qu1157 2 }
+{72}{Złodziejstwo nigdy nie było moją mocną stroną. Nie mogę go po prostu zabić?}{}{5}{}{80}{ }
+{79}{Chwilowo mnie to nie interesuje. Przemyślę to. Żegnam.}{}{5}{}{0}{ }
+{80}{Nie, nie, to zupełnie odpada. Byłoby to wielce niehonorowe, nawet jeśli on sam za nic ma honor.}{Nie, nie, to zupełnie odpada. Byłoby to wielce niehonorowe, nawet jeśli on sam za nic ma honor.}{}{}{}{ }
+{81}{Dobrze, zrobię to. Co mam mu podrzucić?}{}{5}{}{90}{qu1157 2 }
+{89}{Cóż, w takim razie moje umiejętności zmarnowałyby się. Żegnam.}{}{5}{}{0}{ }
+{90}{Masz. [Pokazuje ci starą statuetkę.] To nie tylko załatwi sprawę, ale będzie też sprawiedliwą odpłatą. Frederik nie tylko nas wydał, zdołał również zagarnąć większość kosztowności z rabunku. Ta statuetka to stara pamiątka rodzinna turystów, których okradliśmy. Jest niemal bezwartościowa, ale wystarczy, by przekonać miejscową straż, że Frederik brał w tym udział. [Wręcza ci ją.]}{Masz. [Pokazuje ci starą statuetkę.] To nie tylko załatwi sprawę, ale będzie też sprawiedliwą odpłatą. Frederik nie tylko nas wydał, zdołał również zagarnąć większość kosztowności z rabunku. Ta statuetka to stara pamiątka rodzinna turystów, których okradliśmy. Jest niemal bezwartościowa, ale wystarczy, by przekonać miejscową straż, że Frederik brał w tym udział. [Wręcza ci ją.]}{}{}{}{in-5696 }
+{91}{Gdzie znajdę tego Frederika?}{}{5}{gf2636 0}{0}{fl 95}
+{92}{Frederik? Z Roseburga? Eee... zginął z mojej ręki.}{}{5}{gf2636 1}{110}{ }
+{93}{Gdzie znajdę tego Frederika?}{}{5}{gf2636 1}{0}{qu1157 6, fl 95}
+{95}{Mieszka w Roseburgu. Najczęściej znajdziesz go przy barze w gospodzie, gdzie popija.}{Mieszka w Roseburgu. Najczęściej znajdziesz go przy barze w gospodzie, gdzie popija.}{}{}{}{ }
+{100}{Wspaniale! To go nauczy, czym grozi niehonorowe traktowanie wspólników! Oto obiecana zapłata.}{Wspaniale! To go nauczy, czym grozi niehonorowe traktowanie wspólników! Oto obiecana zapłata.}{}{}{}{$$500 }
+{101}{A:}{}{5}{}{0}{ }
+{110}{Och, to bardzo niemiła informacja. Jak to się stało?}{Och, to bardzo niemiła informacja. Jak to się stało?}{}{}{}{ }
+{111}{To był nieszczęśliwy wypadek. Nie pozostawił mi żadnego wyboru.}{}{5}{}{120}{ }
+{112}{Nie był mi sympatyczny, więc zginął z mojej ręki dla samej przyjemności.}{}{5}{}{0}{lf5 1, re-20, qu1157 6, fl 130}
+{120}{Cóż, chyba dostał to, na co zasłużył. Mimo wszystko oto kilka monet za to, że zaoferowałeś nam pomoc.}{Cóż, chyba dostał to, na co zasłużył. Mimo wszystko oto kilka monet za to, że zaoferowałaś nam pomoc.}{}{}{}{$$300, qu1157 6, lf6 1 }
+{121}{A:}{}{5}{}{0}{ }
+{130}{Ty psie! W niczym nie jesteś lepszy od niego! Nie mam ci nic więcej do powiedzenia!}{Ty suko! W niczym nie jesteś lepsza od niego! Nie mam ci nic więcej do powiedzenia!}{}{}{}{ }
+{140}{Komplikacje? Co masz na myśli?}{Komplikacje? Co masz na myśli?}{}{}{}{ }
+{141}{Frederik, eee... zginął z mojej ręki.}{}{5}{gf2636 1}{110}{ }
+{142}{Doszło, ee... do czyjejś śmierci... wolę o tym nie mówić.}{}{5}{}{150}{ }
+{150}{Rozumiem. Cóż, dziękuję przynajmniej za próbę pomocy. Oto kilka monet za fatygę.}{Rozumiem. Cóż, dziękuję przynajmniej za próbę pomocy. Oto kilka monet za fatygę.}{}{}{}{$$150, lf6 1 }
+{151}{A:}{}{5}{}{0}{ }
+{158}{Och, jakie to przykre. Głuptas. Idź już sobie, nie ma tu nic dla ciebie.}{Och, jakie to przykre. Głuptaska. Idź już sobie, nie ma tu nic dla ciebie.}{}{}{}{ }
+{159}{Cóż, daj mi znać, kiedy to zrobisz.}{Cóż, daj mi znać, kiedy to zrobisz.}{}{}{}{ }
+{160}{Znają mnie pod imieniem Renzo. A ciebie?}{Znają mnie pod imieniem Renzo. A ciebie?}{}{}{}{ }
+{161}{@pcname@, tak mnie nazywają.}{}{5}{}{170}{ }
+{170}{I jak twoje podróże, przyjacielu?}{I jak twoje podróże, przyjaciółko?}{}{}{}{ }
+{171}{Są pełne przygód, mówiąc delikatnie. A twoje?}{}{5}{}{30}{ }
+{178}{Mam nadzieję, że wszystko u ciebie w porządku, przyjacielu.}{Mam nadzieję, że wszystko u ciebie w porządku, przyjaciółko.}{}{}{}{ }
+{180}{[Witając cię, niziołek wybucha śmiechem.] Witaj, mój skarlały bracie.}{[Witając cię, niziołek wybucha śmiechem.] Witaj, moja skarlała siostro.}{}{}{}{ }
+{181}{Bracie?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{182}{Siostro?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{183}{Ja nie twój brat!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{184}{Ja nie twoja siostra!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{185}{Witaj. Czy mogę cię spytać o twe imię?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{186}{Ty kto?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 337}
+{189}{E:}{}{1}{}{0}{ }
+

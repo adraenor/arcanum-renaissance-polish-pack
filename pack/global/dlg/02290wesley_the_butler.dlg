@@ -1,0 +1,55 @@
+{1}{Witam pana. Czy mogę w czymś pomóc?}{Witam panią. Czy mogę w czymś pomóc?}{}{}{}{}
+{2}{Tak. Czy mogę zapytać, kim pan jest?}{}{5}{me 0}{8}{}
+{3}{Cześć, Wesley. Masz chwilę?}{}{5}{me 1}{16}{}
+{4}{Eee... cześć! Kto ty? }{}{-4}{me 0}{8}{}
+{5}{Cześć Wesli!}{}{-4}{me 1}{13}{}
+{6}{E:}{}{1}{me 1}{}{}
+{8}{Oczywiście, proszę pana. Nazywam się Wesley Carrington i jestem kamerdynerem w domu państwa Misków.}{Oczywiście, proszę pani. Nazywam się Wesley Carrington i jestem kamerdynerem w domu państwa Misków.}{}{}{}{}
+{9}{Rozumiem. Czy mogę ci zadać kilka pytań, Wesley?}{}{5}{}{16}{}
+{10}{Cześć! Ja ci zadać pytania, Westy?}{}{-4}{}{13}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Zadziera nos, wyraźnie zniesmaczony twoją niską inteligencją.] Przykro mi, proszę pana. Obowiązki mnie wzywają. Żegnam.}{[Zadziera nos, wyraźnie zniesmaczony twoją niską inteligencją.] Przykro mi, proszę pani. Obowiązki mnie wzywają. Żegnam.}{}{}{}{}
+{14}{E:}{}{1}{}{0}{}
+{16}{Oczywiście, proszę pana...}{Oczywiście, proszę pani...}{}{}{}{}
+{17}{Gdzie znajdę pana Victora Miska?}{}{5}{gf2521 0, lf1 0}{30}{lf1 1}
+{18}{Mam kilka pytań dotyczących książki pana Walesa...}{}{5}{gf2521 1, qa1052 1}{35}{}
+{19}{Nie mam teraz pytań, Wesley. Życzę miłego dnia... }{}{5}{}{0}{}
+{30}{[Blednie.] To pan nie słyszał? Rozumiem. Może powinien pan pomówić z panią Misk. Znajdzie ją pan w salonie...}{[Blednie.] To pani nie słyszała? Rozumiem. Może powinna pani pomówić z panią Misk. Znajdzie ją pani w salonie...}{}{}{}{}
+{31}{Tak zrobię. Dziękuję ci, Wesley...}{}{5}{}{0}{}
+{35}{[Oczy mu się nieco rozszerzają.] Ma pan na myśli "Klątwę T'sen-Ang"? Te bzdury? Dziwię się, że ma pan czelność wymieniać ten tytuł w tym domu. Zwłaszcza wiedząc, co ta książka uczyniła panu Miskowi...}{[Oczy mu się nieco rozszerzają.] Ma pani na myśli "Klątwę T'sen-Ang"? Te bzdury? Dziwię się, że ma pani czelność wymieniać ten tytuł w tym domu. Zwłaszcza wiedząc, co ta książka uczyniła panu Miskowi...}{}{}{}{}
+{36}{Wybacz mi, ale badam tę sprawę z polecenia pani Misk...}{}{5}{}{40}{}
+{40}{[Mruży powieki.] Insynuuje pan, że mogę mieć z tym coś do czynienia...?}{[Mruży powieki.] Insynuuje pani, że mogę mieć z tym coś do czynienia...?}{}{}{}{lf5 1}
+{41}{Nie o tym mówię, Wesley. Może będziesz mi w stanie pomóc...}{}{5}{gf2520 0}{45}{re +5}
+{42}{Bardzo się, Wesley, denerwujesz tą całą sytuacją...}{}{5}{gf2520 0}{55}{re -10}
+{43}{Wesley, co możesz mi powiedzieć o Elmerze Burbottomie?}{}{5}{gf2520 1}{69}{}
+{44}{Oczywiście, że nie. Już się z panem pożegnam...}{}{5}{gf2520 0}{0}{}
+{45}{[Wygląda na uspokojonego.] Dobrze, dobrze. Od wielu lat lojalnie służę rodzinie Misk. Nie chciałbym myśleć, że pani Misk już mi nie ufa...}{[Wygląda na uspokojonego.] Dobrze, dobrze. Od wielu lat lojalnie służę rodzinie Misk. Nie chciałbym myśleć, że pani Misk już mi nie ufa...}{}{}{}{}
+{46}{Hmm. Wiesz może coś, co może mi pomóc?}{}{5}{}{49}{}
+{49}{[Rozgląda się, zniżając głos.] Nie mam zwyczaju źle mówić o ludziach, ale jeśli szuka pan punktu wyjścia, zacząłbym od pokojówki Brindy. Może na to nie wygląda, ale jest... [Prawie szepce.]... PÓŁORCZYCĄ. Nigdy nic nie wiadomo...}{[Rozgląda się, zniżając głos.] Nie mam zwyczaju źle mówić o ludziach, ale jeśli szuka pani punktu wyjścia, zacząłbym od pokojówki Brindy. Może na to nie wygląda, ale jest... [Prawie szepce.]... PÓŁORCZYCĄ. Nigdy nic nie wiadomo...}{}{}{}{}
+{50}{Ciekawa teoria, Wesley. Możesz mi powiedzieć coś jeszcze?}{}{5}{}{52}{}
+{52}{Nie. Po prostu do furii doprowadza mnie myśl, że ktoś mógł zdradzić pana Miska. Mam nadzieję, że odkryje pan, kto za to odpowiada...}{Nie. Po prostu do furii doprowadza mnie myśl, że ktoś mógł zdradzić pana Miska. Mam nadzieję, że odkryje pani, kto za to odpowiada...}{}{}{}{lf3 1}
+{53}{Postaram się, Wesley. Życzę miłego dnia... }{}{5}{}{0}{}
+{55}{Jak pan ŚMIE! Od wielu lat lojalnie służę rodzinie Misk! Nigdy bym ich nie zdradził! Nigdy!}{Jak pani ŚMIE! Od wielu lat lojalnie służę rodzinie Misk! Nigdy bym ich nie zdradził! Nigdy!}{}{}{}{}
+{56}{Wybacz, Wesley. Moim zamiarem nie było oskarżanie cię...}{}{5}{}{58}{}
+{57}{Pieniądze mogą człowiekowi pomóc zapomnieć o wielu rzeczach, Wesley...}{}{5}{}{60}{}
+{58}{[Rozluźnia się nieco.] Musi pan zrozumieć moje zdenerwowanie. Tak bardzo kochałem pana Miska... Był bardzo wyrozumiałym i uczciwym pracodawcą. Będzie mi go bardzo brakowało...}{[Rozluźnia się nieco.] Musi pani zrozumieć moje zdenerwowanie. Tak bardzo kochałem pana Miska... Był bardzo wyrozumiałym i uczciwym pracodawcą. Będzie mi go bardzo brakowało...}{}{}{}{}
+{59}{Z pewnością. Wiesz może coś, co może mi pomóc?}{}{5}{}{49}{}
+{60}{[W jego oczach widzisz głęboką nienawiść.] Sugeruję, aby natychmiast pan stąd wyszedł. W innym wypadku nie odpowiadam za siebie. Nie będę tolerował takich słów u nikogo... Jestem i zawsze byłem lojalnym sługą Misków. Proszę wyjść...}{[W jego oczach widzisz głęboką nienawiść.] Sugeruję, aby natychmiast pani stąd wyszła. W innym wypadku nie odpowiadam za siebie. Nie będę tolerował takich słów u nikogo... Jestem i zawsze byłem lojalnym sługą Misków. Proszę wyjść...}{}{}{}{lf2 1}
+{61}{Dobrze, Wesley. Zajmę się tą sprawą. Życzę miłego dnia... }{}{5}{}{0}{}
+{62}{Mam szczerą nadzieję, że dusza Victora była warta ceny twojej zdrady...}{}{5}{}{}{co, fl 65}
+{63}{Proszę pana, proszę opuścić ten dom...}{Proszę pani, proszę opuścić ten dom...}{}{}{}{}
+{64}{Życzę powodzenia w pańskich poszukiwaniach...}{Życzę powodzenia w pani poszukiwaniach...}{}{}{}{}
+{65}{Pięści w górę, kretynie! Dam ci nauczkę, której prędko nie zapomnisz!}{Pięści w górę, kretynko! Dam ci nauczkę, której prędko nie zapomnisz!}{}{}{}{}
+{66}{Tak? W czym mogę panu pomóc?}{Tak? W czym mogę pani pomóc?}{}{}{}{}
+{67}{Co możesz mi powiedzieć o Elmerze Burbottomie, Wesley?}{}{5}{}{69}{}
+{69}{[Natychmiast się niepokoi.] C-co? Skąd pan...? [Jego twarz przybiera surowy wyraz.] Przeglądał pan moje rzeczy osobiste? Czy będę zmuszony zawiadomić władze?}{[Natychmiast się niepokoi.] C-co? Skąd pani...? [Jego twarz przybiera surowy wyraz.] Przeglądała pani moje rzeczy osobiste? Czy będę zmuszony zawiadomić władze?}{}{}{}{}
+{70}{Odpowiedz tylko na pytanie, Wesley. Kto to?}{}{5}{}{74}{re -5}
+{71}{Pytam ludzi tu i tam. Masz jakiś powód do niepokoju?}{}{5}{}{77}{re -5}
+{72}{Może to już z mojej strony za wiele. Żegnam cię, Wesley...}{}{5}{}{80}{}
+{74}{Nie, proszę pana. Jeśli jeszcze raz dowiem się, że przeglądał pan moje rzeczy, wezwę Straż Królewską i każę pana przebić mieczem na miejscu. Nie mam panu nic więcej do powiedzenia. Proszę wyjść. NATYCHMIAST.}{Nie, proszę pani. Jeśli jeszcze raz dowiem się, że przeglądała pani moje rzeczy, wezwę Straż Królewską i każę panią przebić mieczem na miejscu. Nie mam pani nic więcej do powiedzenia. Proszę wyjść. NATYCHMIAST.}{}{}{}{lf4 1}
+{75}{Jeszcze się zobaczymy, Wesley... Życzę miłego dnia... }{}{5}{}{0}{}
+{77}{Eee... nic. Zupełnie nic. I nie podobają mi się pańskie zarzuty. Ani wtrącanie się w moje osobiste sprawy. Sugeruję, aby nie robił pan już tego. Nie mamy już o czym mówić. Proszę opuścić ten dom. NATYCHMIAST.}{Eee... nic. Zupełnie nic. I nie podobają mi się pani zarzuty. Ani wtrącanie się w moje osobiste sprawy. Sugeruję, aby nie robiła pani już tego. Nie mamy już o czym mówić. Proszę opuścić ten dom. NATYCHMIAST.}{}{}{}{lf4 1}
+{78}{Jeszcze się zobaczymy, Wesley... Życzę miłego dnia... }{}{5}{}{0}{}
+{80}{Z całą pewnością przekroczył pan granice. Proszę opuścić ten dom. NATYCHMIAST.}{Z całą pewnością przekroczyła pani granice. Proszę opuścić ten dom. NATYCHMIAST.}{}{}{}{lf4 1}
+{81}{E:}{}{5}{}{0}{}
+

@@ -1,0 +1,187 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, niziołku. Czy wolno zapytać o twoje imię?}{}{5}{lf1 0, re 41}{32}{}
+{3}{To było bardzo niegrzeczne.}{}{5}{lf1 0, re -40}{45}{}
+{4}{Czy masz do mnie jakiś żal, Theo?}{}{5}{lf1 1, lf2 0}{56}{}
+{5}{Witaj ponownie, Theo. Czy mogę zająć ci jeszcze trochę czasu?}{}{5}{lf1 1, lf2 1, lf5 0, re 41}{62}{}
+{6}{Czy masz do mnie jakiś żal, Theo?}{}{5}{lf1 1, lf2 1, re -40}{52}{}
+{7}{Zajmę się dla ciebie tymi świniami. Jaka jest płaca?}{}{5}{qu1117 1}{97}{}
+{8}{Jeszcze nie udało mi się zająć świniami.}{}{5}{qu1117 2}{113}{}
+{9}{Ze świniami załatwione, tak jak kazałeś.}{}{5}{lf3 0, qu1117 3}{116}{re +10}
+{10}{Ze świniami załatwione, tak jak kazałeś.}{}{5}{lf3 1, qu1117 3}{121}{re +10}
+{11}{Może zajmę się tymi głazami. Ile mi zapłacisz?}{}{5}{qu1118 1}{135}{}
+{12}{Mam mały kłopot z tymi głazami...}{}{5}{qu1118 2, gf2321 0}{143}{}
+{13}{Głazy usunięte.}{}{5}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
+{14}{Głazy usunięte.}{}{5}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
+{15}{Wiem, że kazałeś mi iść... ale mam jeszcze jedno pytanie...}{}{5}{lf5 1}{}{co, fl 51}
+{16}{Głazy usunięte.}{}{5}{lf5 0, qu1118 6}{169}{re -15}
+{17}{Hej, panie. Jak ty mieć na imię?}{}{-4}{lf1 0, re 41}{32}{}
+{18}{To nie być miłe...}{}{-4}{lf1 0, re -40}{45}{}
+{19}{Cześć, Theo. Ja zapytać o coś?}{}{-4}{lf1 1, lf2 0}{56}{}
+{20}{Cześć, Theo. Ja zapytać o coś?}{}{-4}{lf1 1, lf2 1, lf5 0}{62}{}
+{21}{Ja zająć świniami dla twoja. Ile zapłacić?}{}{-4}{qu1117 1}{97}{}
+{22}{Nie zająć jeszcze świniami...}{}{-4}{qu1117 2}{113}{}
+{23}{Ja zająć świniami... Ja zająć świniami!}{}{-4}{lf3 0, qu1117 3}{116}{re +10}
+{24}{Ja zająć świniami... Ja zająć świniami!}{}{-4}{lf3 1, qu1117 3}{121}{re +10}
+{25}{Może ja usunąć głazy. Ile zapłacić?}{}{-4}{qu1118 1}{135}{}
+{26}{Te głazy trudno przesunąć...}{}{-4}{qu1118 2, gf2321 0}{143}{}
+{27}{Ja usunąć głazy!}{}{-4}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
+{28}{Ja usunąć głazy!}{}{-4}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
+{29}{Ja wiedzieć twoja mówić ja pójść... ale jeszcze chcieć zapytać...}{}{-4}{lf5 1}{}{co, fl 51}
+{30}{Ja usunąć głazy!}{}{-4}{lf5 0, qu1118 6}{169}{re -15}
+{31}{E:}{}{1}{}{0}{}
+{32}{Mam na imię Theo Brightstart. Kim jesteś?}{Mam na imię Theo Brightstart. Kim jesteś?}{}{}{}{lf1 1}
+{33}{Nazywam się @pcname@.}{}{5}{}{62}{lf2 1}
+{34}{To nie twoja sprawa.}{}{5}{}{39}{re-10}
+{35}{Nie bardzo lubię rozmawiać z niższymi rasami...}{}{5}{ra-6}{39}{re-15}
+{36}{Ja nazywać @pcname@.}{}{-4}{}{62}{lf2 1}
+{37}{Nie.}{}{-4}{ra-4}{39}{re-10}
+{38}{Ja nie lubić cię, mały człowieczek.}{}{-4}{ra 4}{39}{re-15}
+{39}{W takim razie... Nie chcę z tobą rozmawiać!}{W takim razie... Nie chcę z tobą rozmawiać!}{}{}{}{}
+{40}{To było grubiańskie. Przepraszam. Nazywam się @pcname@.}{}{5}{}{62}{re+5, lf2 1}
+{41}{Nie ma o czym rozmawiać... skoro i tak za moment będziesz martwy!}{}{5}{}{}{co, fl 51}
+{42}{Przykro mi. Ja źle robić. Ja nazywać @pcname@.}{}{-4}{}{62}{re+5, lf2 1}
+{43}{Nie ma co rozmawiać... Ty i tak zaraz zginąć...}{}{-4}{}{}{co, fl 51}
+{44}{E:}{}{1}{}{0}{}
+{45}{I:}{I:}{}{}{}{}
+{46}{W porządku... Przynajmniej z mojej strony będzie kulturalnie. Czy wolno zapytać o twoje imię, panie?}{}{5}{}{32}{}
+{47}{Dosyć! Dość tego znieważania! Broń się!}{}{5}{}{}{co, fl 51}
+{48}{Ee, dobra. Hę... Jak ty na imię?}{}{-4}{}{32}{}
+{49}{Ty niedobry... bardzo zły! Ty musieć umrzeć!}{}{-4}{}{}{co, fl 51}
+{50}{E:}{}{1}{}{0}{}
+{51}{Au! Dorwę cię!}{Au! Dorwę cię!}{}{}{}{}
+{52}{Zdecydowanie łatwo wpadasz w gniew.}{Zdecydowanie łatwo wpadasz w gniew. Jak każda kobieta...}{}{}{}{}
+{53}{Eee... Mam pytanie...}{}{5}{}{62}{}
+{54}{Widzę, że wciąż trzeba cię uczyć manier. Mam pytanie.}{}{5}{}{62}{}
+{55}{E:}{}{5}{}{0}{}
+{56}{Nie chcesz podać mi swojego imienia... Nie lubię rozmawiać z obcymi...}{Nie chcesz podać mi swojego imienia... Nie lubię rozmawiać z obcymi...}{}{}{}{}
+{57}{Och, wybacz mi, proszę. Jestem @pcname@.}{}{5}{}{62}{lf2 1}
+{58}{A czy lubisz być rozpruwany przez nieznajomych?}{}{5}{}{}{co, fl 51}
+{59}{Przykro. Ja nazywać @pcname@.}{}{-4}{}{62}{lf2 1}
+{60}{Może ty lubić nieznajomi uśmiercać cię?}{}{-4}{}{}{co, fl 51}
+{61}{E:}{}{1}{}{0}{}
+{62}{Cóż... Czego chcesz, @pcname@?}{Cóż... Czego chcesz, @pcname@?}{}{}{}{}
+{63}{C:}{}{1}{}{72}{}
+{64}{T:6, 3}{}{1}{}{72}{}
+{65}{Czy możesz mnie wyszkolić, by osiągnąć poziom ekspercki w rzucaniu?}{}{5}{tr3 -1}{72}{et3 177}
+{66}{Ja chcieć zdobyć rangę Ekspert w rzucaniu.}{}{-4}{tr3 -1}{72}{et3 177}
+{67}{Masz dla mnie jakąś pracę?}{}{5}{qu1117 0}{82}{}
+{68}{Ty chcieć ja zrobić jakaś praca?}{}{-4}{qu1117 0}{82}{}
+{69}{Czy można ci jakoś pomóc?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{70}{Praca dla mnie?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Czego jeszcze potrzebujesz, @pcname@?}{Czego jeszcze potrzebujesz, @pcname@?}{}{}{}{}
+{73}{C:}{}{1}{}{72}{}
+{74}{T:6, 3}{}{1}{}{72}{}
+{75}{Czy możesz mnie wyszkolić, by osiągnąć poziom ekspercki w rzucaniu?}{}{5}{tr3 -1}{72}{et3 177}
+{76}{Ja chcieć zdobyć rangę Ekspert w rzucaniu.}{}{-4}{tr3 -1}{72}{et3 177}
+{77}{Masz dla mnie jakąś pracę?}{}{5}{qu1117 0}{82}{}
+{78}{Ty chcieć moja zrobić jakaś praca?}{}{-4}{qu1117 0}{82}{}
+{79}{Czy można ci jeszcze jakoś pomóc?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{80}{Więcej pracy dla mnie?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Mam pewien mały problem. Nie mogę sobie z nim poradzić. Może tobie się uda?}{Mam pewien mały problem. Nie mogę sobie z nim poradzić. Może tobie się uda?}{}{}{}{}
+{83}{Czego potrzebujesz?}{}{5}{}{86}{}
+{84}{Co ja zrobić dla ty?}{}{-4}{}{86}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Spędzam tu całe dnie orząc, sadząc, zbierając... pracując na ukochanej ziemi. Jakiś czas temu w okolicy pojawiły się dzikie świnie. Nieważne, co robię, nie mogę się ich pozbyć, a te zwierzaki zaczynają naprawdę niszczyć moje uprawy. Są dla mnie po prostu za sprytne! Myślisz, że możesz pozbyć się paru z nich? Zapłacę ci!}{Spędzam tu całe dnie orząc, sadząc, zbierając... pracując na ukochanej ziemi. Jakiś czas temu w okolicy pojawiły się dzikie świnie. Nieważne, co robię, nie mogę się ich pozbyć, a te zwierzaki zaczynają naprawdę niszczyć moje uprawy. Są dla mnie po prostu za sprytne! Myślisz, że możesz pozbyć się paru z nich? Zapłacę ci!}{}{}{}{qu1117 1}
+{87}{Na pewno sobie poradzę. Jaka jest płaca?}{}{5}{}{97}{}
+{88}{Nie wiem. Nie lubię nieuzasadnionej przemocy...}{}{5}{}{92}{}
+{89}{Eee... no nie wiem. To znaczyć ja musieć im zrobić kuku?}{}{-4}{}{92}{}
+{90}{Taa! Ja zabić świnie! To proste! Ile ty płacić?}{}{-4}{}{97}{}
+{91}{E:}{}{1}{}{0}{}
+{92}{Cóż... Nie wiedziałem, że z ciebie taka delikatna istotka. A więc będę musiał zająć się nimi sam.}{Cóż... Nie wiedziałem, że z ciebie taka delikatna istotka. A więc będę musiał zająć się nimi sam.}{}{}{}{}
+{93}{Tak, może tak trzeba. Ja tego nie zrobię.}{}{5}{}{72}{}
+{94}{Po namyśle... Zrobię to. Jaka jest płaca?}{}{5}{}{97}{}
+{95}{Aha...}{}{-4}{}{72}{}
+{96}{Hmm... Ja zająć świniami! Ile ty płacić?}{}{-4}{}{97}{}
+{97}{To nie jest wielka robota. Nie jest warta więcej niż 50 monet. Co ty na to?}{To nie jest wielka robota. Nie jest warta więcej niż 50 monet. Co ty na to?}{}{}{}{}
+{98}{Brzmi uczciwie. Wrócę niebawem.}{}{5}{}{0}{qu1117 2}
+{99}{Uważam, że mój czas jest wart 75 monet. Umowa stoi?}{}{5}{ch -7}{105}{re -5}
+{100}{Uważam, że mój czas jest wart 75 monet. Umowa stoi?}{}{5}{ch 8}{109}{re +5}
+{101}{Dobra. Ja zająć się świniami! Niedługo wrócić.}{}{-4}{}{0}{qu1117 2}
+{102}{Ja mieć siłę. Ja chcieć 75 monet. Dobra?}{}{-4}{ch -7}{105}{re -5}
+{103}{Ja mieć siłę. Ja chcieć 75 monet. Dobra?}{}{-4}{ch 8}{109}{re +5}
+{104}{E:}{}{1}{}{0}{}
+{105}{Ha! Co ty sobie myślisz? Że jestem jakimś królem? 50 to moje ostatnie słowo... zgódź się albo nie.}{Ha! Co ty sobie myślisz? Że jestem jakimś królem? 50 to moje ostatnie słowo... zgódź się albo nie.}{}{}{}{}
+{106}{Zgoda. Wrócę niedługo.}{}{5}{}{0}{qu1117 2}
+{107}{Dobra. Ja zająć się świniami! Niedługo wrócić.}{}{-4}{}{0}{qu1117 2}
+{108}{E:}{}{1}{}{0}{}
+{109}{Umiesz się targować. Niech będzie 75. Umowa stoi?}{Umiesz się targować. Niech będzie 75. Umowa stoi?}{}{}{}{lf3 1}
+{110}{Zgoda. Wrócę niedługo.}{}{5}{}{0}{qu1117 2}
+{111}{Dobra. Ja zająć się świniami! Niedługo wrócić.}{}{-4}{}{0}{qu1117 2}
+{112}{E:}{}{1}{}{0}{}
+{113}{Proszę, zajmij się nimi jak najszybciej! Żyję z moich zbiorów. Nie mogę pozwolić, żeby wszystkie zostały pożarte przez dzikie bestie!}{Proszę, zajmij się nimi jak najszybciej! Żyję z moich zbiorów. Nie mogę pozwolić, żeby wszystkie zostały pożarte przez dzikie bestie!}{}{}{}{}
+{114}{K:}{}{1}{}{72}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Znakomita robota! Oto umówione 50 monet. Dziękuję za pomoc.}{Znakomita robota! Oto umówione 50 monet. Dziękuję za pomoc.}{}{}{}{$$ 50,  qu1117 4}
+{117}{Dziękuję, Theo. Żegnaj.}{}{5}{}{0}{}
+{118}{Dziękuję, Theo. Mogę cię o coś spytać?}{}{5}{}{72}{}
+{119}{Dzięki, Theo. Pa pa.}{}{-4}{}{0}{}
+{120}{Dzięki, Theo. Ja zapytać o coś jeszcze?}{}{-4}{}{72}{}
+{121}{Znakomita robota! Oto umówione 75 monet. Dziękuję za pomoc.}{Znakomita robota! Oto umówione 75 monet. Dziękuję za pomoc.}{}{}{}{$$ 75, qu1117 4}
+{122}{Dziękuję, Theo. Żegnam.}{}{5}{}{0}{}
+{123}{Dziękuję, Theo. Mogę cię o coś spytać?}{}{5}{}{72}{}
+{124}{Dzięki, Theo. Pa pa.}{}{-4}{}{0}{}
+{125}{Dzięki, Theo. Ja zapytać o coś jeszcze?}{}{-4}{}{72}{}
+{126}{Widać, że aż się palisz do roboty, co, kolego? Jest coś jeszcze... Widzisz te wielkie głazy dookoła mojego pola? Utrudniają orkę... trzeba je omijać. Myślisz, że jesteś wystarczająco silny, żeby załadować je na tamtą furmankę?}{Widać, że aż się palisz do roboty, co, koleżanko? Jest coś jeszcze... Widzisz te wielkie głazy dookoła mojego pola? Utrudniają orkę. Myślisz, że jesteś wystarczająco silna, żeby załadować je na tamtą furmankę?}{}{}{}{qu1118 1}
+{127}{Myślę, że sobie poradzę. Jaka jest zapłata?}{}{5}{}{135}{}
+{128}{Nie wiem. Wyglądają na ciężkie...}{}{5}{}{143}{}
+{129}{Nigdy nie zdołam ich udźwignąć!}{}{5}{}{143}{}
+{130}{A co jeśli rozsadzę je na małe kawałki?}{}{5}{}{147}{}
+{131}{Ja mieć siłę! Ja to zrobić! Ile zapłacić?}{}{-4}{}{135}{}
+{132}{Nie wiedzieć. Wyglądać na ciężkie...}{}{-4}{}{143}{}
+{133}{Ja nie udźwignąć! Za ciężkie.}{}{-4}{}{143}{}
+{134}{One wyglądać za ciężkie... A co jak rozwalić na kawałki?}{}{-4}{}{147}{}
+{135}{Przeszkadzają mi już od dawna. I mogę cię zapewnić, że sam nigdy ich nie udźwignę... Co powiesz na 50 monet?}{Przeszkadzają mi już od dawna. I mogę cię zapewnić, że sam nigdy ich nie udźwignę... Co powiesz na 50 monet?}{}{}{}{}
+{136}{Zgoda. Usunę je za 50 monet. Zaraz ich nie będzie.}{}{5}{}{0}{qu1118 2}
+{137}{50?! Za usunięcie tych wielgachnych głazów? Zrobię to za 100 i ani monety mniej!}{}{5}{ch -7}{154}{re -5}
+{138}{50?! Za usunięcie tych wielgachnych głazów? Zrobię to za 100 i ani monety mniej!}{}{5}{ch 8}{151}{}
+{139}{Dobra. Ja zrobić. Ja wrócić.}{}{-4}{}{0}{qu1118 2}
+{140}{50?! One wielkie! Ja zrobić za 100, nie mniej!}{}{-4}{ch -7}{154}{re -5}
+{141}{50?! One wielkie! Ja zrobić za 100, nie mniej!}{}{-4}{ch 8}{151}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{Taa. Tak myślałem, że to może przekraczać twoje możliwości. Cóż, dziękuję za dobre chęci. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{Taa. Tak myślałem, że to może przekraczać twoje możliwości. Cóż, dziękuję za dobre chęci. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{}{}{}{}
+{144}{Czekaj! Spróbuję je usunąć. Ile mi zapłacisz?}{}{5}{}{135}{}
+{145}{Czekaj! Ja spróbować poruszyć. Ile zapłacić?}{}{-4}{}{135}{}
+{146}{E:}{}{1}{}{0}{}
+{147}{Nie! Nie rób tego! Rozrzucisz gruz po całym moim polu! Jeśli nie jesteś w stanie ich poruszyć, to zapomnijmy o całej sprawie. Nie mam już dla ciebie żadnej propozycji.}{Nie! Nie rób tego! Rozrzucisz gruz po całym moim polu! Jeśli nie jesteś w stanie ich poruszyć, to zapomnijmy o całej sprawie. Nie mam już dla ciebie żadnej propozycji.}{}{}{}{}
+{148}{Czekaj! Spróbuję je usunąć. Ile mi zapłacisz?}{}{5}{}{135}{}
+{149}{Czekaj! Ja spróbować poruszyć. Ile zapłacić?}{}{-4}{}{135}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Taa. Dobra. Wiem o co chodzi. Na pewno jesteś tego wart. Umowa stoi.}{Taa. Dobra. Wiem o co chodzi. Na pewno jesteś tego warta. Umowa stoi.}{}{}{}{lf4 1}
+{152}{Zaraz ich nie będzie!}{}{5}{}{0}{qu1118 2}
+{153}{Dobra. Ja zrobić. Ja wrócić.}{}{-4}{}{0}{qu1118 2}
+{154}{Na pewno nie zapłacę 100 monet za usunięcie paru skał! Albo przyjmujesz 50, albo nie ma umowy.}{Na pewno nie zapłacę 100 monet za usunięcie paru skał! Albo przyjmujesz 50, albo nie ma umowy.}{}{}{}{}
+{155}{Dobrze. Usunę je za 50. Niedługo skończę.}{}{5}{}{0}{qu1118 2}
+{156}{W takim razie zapomnij o tym. Do widzenia.}{}{5}{}{0}{}
+{157}{Dobra. Ja usunąć za 50. Ja wrócić.}{}{-4}{}{0}{qu1118 2}
+{158}{Nie-e-e. Pa pa.}{}{-4}{}{0}{}
+{159}{Dobra robota. Oto obiecane 50 monet. Dziękuję. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{Dobra robota. Oto obiecane 50 monet. Dziękuję. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{}{}{}{$$ 50, qu1118 4}
+{160}{Dziękuję, Theo. Do widzenia.}{}{5}{}{0}{}
+{161}{Dziękuję, Theo. Mogę cię o coś spytać?}{}{5}{}{72}{}
+{162}{Dzięki, Theo. Pa pa.}{}{-4}{}{0}{}
+{163}{Dzięki, Theo. Ja zapytać o coś jeszcze?}{}{-4}{}{72}{}
+{164}{Dobra robota. Oto obiecane 100 monet. Dziękuję. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{Dobra robota. Oto obiecane 100 monet. Dziękuję. Lepiej wrócę do pracy przy uprawach. Do widzenia.}{}{}{}{$$ 100, qu1118 4}
+{165}{Dziękuję, Theo. Do widzenia.}{}{5}{}{0}{}
+{166}{Dziękuję, Theo. Mogę cię o coś spytać?}{}{5}{}{72}{}
+{167}{Dzięki, Theo. Pa pa.}{}{-4}{}{0}{}
+{168}{Dzięki, Theo. Ja zapytać o coś jeszcze?}{}{-4}{}{72}{}
+{169}{Nie mogę uwierzyć, że to zrobiłeś! Zobacz, jak zaśmieciłeś moje pole! Usunięcie tego gruzu zajmie mi całą wieczność... Chyba już czas, żebyś sobie poszedł! I nie wchodź więcej na moją własność!}{Nie mogę uwierzyć, że to zrobiłaś! Zobacz, jak zaśmieciłaś moje pole! Usunięcie tego gruzu zajmie mi całą wieczność... Chyba już czas, żebyś sobie poszła! I nie wchodź więcej na moją własność!}{}{}{}{lf5 1}
+{170}{Och! Przykro mi, Theo. To był błąd...}{}{5}{}{173}{}
+{171}{Przykro. Nie chcieć zrobić bałagan....}{}{-4}{}{173}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Powiedziałem: wynocha! Wynoś się z mojej posesji!}{Powiedziałem: wynocha! Wynoś się z mojej posesji!}{}{}{}{lf5 1}
+{174}{Przecież mówię, że to był wypadek! Zostaję tu!}{}{5}{}{}{co, fl 51}
+{175}{Ja przeprasza! Ja nie iść nigdzie!}{}{-4}{}{}{co, fl 51}
+{176}{E:}{}{1}{}{0}{}
+{177}{Taa. Jestem całkiem niezły w rzucaniu przedmiotami. Mam dużo praktyki w ciskaniu kamieniami we wrony. Ale trening kosztuje 500 monet. Przecież nie oddam swych sekretów za darmo, co?}{Taa. Jestem całkiem niezły w rzucaniu przedmiotami. Mam dużo praktyki w ciskaniu kamieniami we wrony. Ale trening kosztuje 500 monet. Przecież nie oddam swych sekretów za darmo, co?}{}{}{}{}
+{178}{Mogę tyle zapłacić. Proszę.}{}{5}{$$500}{183}{}
+{179}{Muszę trochę zarobić, wrócę później.}{}{5}{$$-499}{0}{}
+{180}{Taa. Ja mieć pieniądze. Masz.}{}{-4}{$$500}{183}{}
+{181}{Hę... Ja iść. Przynieść więcej pieniędzy.}{}{-4}{$$-499}{0}{}
+{182}{F:}{}{1}{}{0}{}
+{183}{Pięknie dziękuję, @pcname@. [Tłumaczy ci tajniki celowania i obliczania odległości, ustawiając cię i komentując twoje próby, kiedy demonstrujesz mu własne umiejętności w rzucaniu.] I to już wszystko. Teraz jesteś Ekspertem w rzucaniu. Jeśli chcesz zostać Mistrzem, znajdź Clarissę Shalmo. Z tego, co wiem, obecnie przebywa w Czarnokorzeniu.}{Pięknie dziękuję, @pcname@. [Tłumaczy ci tajniki celowania i obliczania odległości, ustawiając cię i komentując twoje próby, kiedy demonstrujesz mu własne umiejętności w rzucaniu.] I to już wszystko. Teraz jesteś Ekspertką w rzucaniu. Jeśli chcesz zostać Mistrzynią, znajdź Clarissę Shalmo. Z tego, co wiem, obecnie przebywa w Czarnokorzeniu.}{}{}{}{$$-500, rq2180, tr3 2, ru2165}
+{184}{Dzięki. Do widzenia.}{}{5}{}{0}{}
+{185}{Dzięki. Pa pa.}{}{-4}{}{0}{}
+{186}{K:}{}{1}{}{72}{}
+

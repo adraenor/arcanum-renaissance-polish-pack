@@ -1,0 +1,22 @@
+{1}{[Szeptem.] Proszę! Pomóż mi!}{[Szeptem.] Proszę! Pomóż mi!}{}{}{}{}
+{2}{Przysłały mnie elfy... co się tutaj dzieje? }{}{5}{}{4}{}
+{4}{Te jaszczuroludy schwytały mnie i uwięziły tutaj! Nie wiem, co planują ze mną zrobić, ale chyba nie chcę się o tym przekonać...}{Te jaszczuroludy schwytały mnie i uwięziły tutaj! Nie wiem, co planują ze mną zrobić, ale chyba nie chcę się o tym przekonać...}{}{}{}{}
+{5}{Czy doszło do walki? Czy w jakiś sposób sprowokowałeś te stworzenia?}{}{5}{}{7}{}
+{7}{Nie... zwyczajnie polowałem, gdy się na nas rzuciły. Wyzywały mnie od morderców i zdrajców... próbowałem przemówić im do rozsądku, lecz nie chciały mnie słuchać! Związały mnie i przyprowadziły tutaj... proszę! Wydobądź mnie z tej dziury!}{Nie... zwyczajnie polowałem, gdy się na nas rzuciły. Wyzywały mnie od morderców i zdrajców... próbowałem przemówić im do rozsądku, lecz nie chciały mnie słuchać! Związały mnie i przyprowadziły tutaj... proszę! Wydobądź mnie z tej dziury!}{}{}{}{}
+{8}{Uspokój się. Wystawili strażników... co proponujesz?}{}{5}{}{10}{}
+{10}{Jeżeli jesteś magiem, to może masz jakieś czary, które mogłyby mnie uwolnić. Jeżeli nie, mógłbyś zdobyć jakąś linę, po której mógłbym się stąd wydostać, lecz będziesz musiał wpierw coś zrobić ze strażnikami...}{Jeżeli jesteś czarodziejką, to może masz jakieś czary, które mogłyby mnie uwolnić. Jeżeli nie, mogłabyś zdobyć jakąś linę, po której mógłbym się stąd wydostać, lecz będziesz musiała wpierw coś zrobić ze strażnikami...}{}{}{}{}
+{11}{Może porozmawiam z ich przywódcą, spróbuję to jakoś załatwić...}{}{5}{}{13}{}
+{12}{Na szczęście akurat mam przy sobie kawałek liny...}{}{5}{in 5640}{-6}{}
+{13}{Nie wiem... wydają się być dość wrogo nastawieni wobec tych, których nazywają "ciepłokrwistymi"... wszystkich, którzy nie są jaszczurami, jak oni. Uważaj i postępuj ostrożnie...}{Nie wiem... wydają się być dość wrogo nastawieni wobec tych, których nazywają "ciepłokrwistymi"... wszystkich, którzy nie są jaszczurami, jak oni. Uważaj i postępuj ostrożnie...}{}{}{}{}
+{14}{Dobrze. Trzymaj się... jeszcze cię stąd wydobędę...}{}{5}{}{0}{lf1 1}
+{16}{Wróciłeś... czy przyniosłeś mi kawałek liny? }{Wróciłaś... czy przyniosłaś mi kawałek liny? }{}{}{}{}
+{17}{Nie... nie mam żadnej...}{}{5}{ni 5640}{}{fl 21}
+{18}{Tak... udało mi się nieco znaleźć...}{}{5}{in 5640}{-6}{}
+{21}{Proszę, śpiesz się! Te dzikusy zamierzają mnie zabić! Po prostu to wiem!}{Proszę, śpiesz się! Te dzikusy zamierzają mnie zabić! Po prostu to wiem!}{}{}{}{}
+{23}{Dziękuję ci, lecz strażnicy wciąż jeszcze tu są... pozbądź się ich jakoś, a potem wróć i pomóż mi się stąd wydostać...! }{Dziękuję ci, lecz strażnicy wciąż jeszcze tu są... pozbądź się ich jakoś, a potem wróć i pomóż mi się stąd wydostać...! }{}{}{}{}
+{24}{Dobrze, tak zrobię...}{}{5}{}{0}{}
+{40}{Bardzo ci dziękuję! I zająłeś się także strażnikami! Czy możesz podać mi linę...?}{Bardzo ci dziękuję! I zajęłaś się także strażnikami! Czy możesz podać mi linę...?}{}{}{}{}
+{41}{Proszę bardzo...}{}{5}{}{-16}{}
+{43}{Dziękuję ci, nieznajomy. Wracam do Qintarry... tobie radzę zrobić to samo...}{Dziękuję ci, nieznajoma. Wracam do Qintarry... tobie radzę zrobić to samo...}{}{}{}{}
+{44}{Może właśnie tak zrobię. Miłego dnia życzę...}{}{5}{}{-21}{}
+

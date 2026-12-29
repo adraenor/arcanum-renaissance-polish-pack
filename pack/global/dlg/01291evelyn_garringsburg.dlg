@@ -1,0 +1,140 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Dzień dobry. Chyba się jeszcze nie znamy...}{}{5}{lf1 0, re 35}{18}{}
+{3}{Dzień dobry, pani Garringsburg. Ma pani chwilę?}{}{5}{lf1 1, re 35}{83}{}
+{4}{Słucham, proszę pani? Czy musimy uciekać się do takich nieprzyjemności?}{}{5}{lf1 0, re -34}{13}{re +10}
+{5}{Ależ pani Garringsburg! Czy nie możemy rozmawiać uprzejmie?}{}{5}{lf1 1, re -34}{13}{re +10}
+{6}{Eee... cześć, pani! Kto ty?}{}{-4}{lf1 0, ni 5627}{23}{}
+{7}{Cześć, Ewlin! My mówić?}{}{-4}{lf1 1}{83}{}
+{8}{Dzień dobry, pani Garringsburg. Mam pani obraz.}{}{5}{lf1 0, in 5627}{117}{}
+{9}{Cześć! Ja przynieść obraz z powrotem!}{}{-4}{lf1 0, in 5627}{117}{}
+{10}{E:}{}{1}{}{0}{}
+{13}{[Wygląda na zdziwioną.] Proszę mi wybaczyć... Najwyraźniej niewłaściwie pana oceniłam... Proszę o wybaczenie mojego wybuchu...}{[Wygląda na zdziwioną.] Proszę mi wybaczyć... Najwyraźniej niewłaściwie panią oceniłam... Proszę o wybaczenie mojego wybuchu...}{}{}{}{}
+{14}{Oczywiście. Kim pani jest?}{}{5}{lf1 0}{18}{}
+{15}{Oczywiście, pani Garringsburg. Ma pani chwilę?}{lf1 1}{5}{}{83}{}
+{18}{[Wygląda na zdekoncentrowaną i trochę zmartwioną.] Tak... Gdzie moje maniery? Nazywam się Evelyn Garringsburg. Proszę się rozgościć. Przepraszam... jak się pan nazywa?}{[Wygląda na zdekoncentrowaną i trochę zmartwioną.] Tak... Gdzie moje maniery? Nazywam się Evelyn Garringsburg. Proszę się rozgościć. Przepraszam... jak się pani nazywa?}{}{}{}{lf1 1}
+{19}{Moje imię jeszcze nie padło, proszę pani.}{}{5}{}{27}{re -5}
+{20}{Nazywam się @PCNAME@. Miło mi panią poznać.}{}{5}{}{33}{re +5}
+{23}{[Wygląda na zdekoncentrowaną i trochę zmartwioną.] Rety! Wydajesz się mieć galaretę zamiast mózgu! Ale moje maniery nakazują dobre zachowanie w stosunku do wszystkich. Nazywasz się jakoś?}{[Wygląda na zdekoncentrowaną i trochę zmartwioną.] Rety! Wydajesz się mieć galaretę zamiast mózgu! Ale moje maniery nakazują dobre zachowanie w stosunku do wszystkich. Nazywasz się jakoś?}{}{}{}{lf1 1}
+{24}{Eee... ja nie mówić każdy moje imię...}{}{-4}{}{27}{re -5}
+{25}{Eee... Taa! Ja @PCNAME@! Miło cię poznać!}{}{-4}{}{33}{re +5}
+{27}{Naprawdę? Obawiam się, że tak się nie da. Mężczyzna, który nie chce podać imienia, zwykle ma coś do ukrycia. Lepiej, żebyś wyszedł...}{Naprawdę? Obawiam się, że tak się nie da. Kobieta, która nie chce podać imienia, zwykle ma coś do ukrycia. Lepiej, żebyś wyszła...}{}{}{}{}
+{28}{Nie mam nic do ukrycia... nazywam się @PCNAME@.}{}{5}{}{33}{re +5}
+{29}{Przykro mi, ale obawiam się, że mam inną filozofię życiową...}{}{5}{}{111}{re -5}
+{30}{Eee... Dobra! Ja się nazywać @PCNAME@!}{}{-4}{}{33}{re +5}
+{31}{To, co ty mówić, jest gupie! Mi się to nie podobać!}{}{-4}{}{111}{re -5}
+{33}{Świetnie! Tak miło jest spotkać dobrze wychowaną osobę! Nie chcę być niegrzeczna, ale doprawdy muszę już przeprosić i odejść. Tyle mam spraw na głowie po tym włamaniu...}{Świetnie! Tak miło jest spotkać dobrze wychowaną osobę! Nie chcę być niegrzeczna, ale doprawdy muszę już przeprosić i odejść. Tyle mam spraw na głowie po tym włamaniu...}{}{}{}{}
+{34}{Włamanie! Proszę pani! Czy mogę w czymś pomóc?}{}{5}{}{39}{}
+{35}{Oczywiście. Żegnam...}{}{5}{}{0}{}
+{36}{Eee... wła-a-a-manie? Może ja pomóc!}{}{-4}{}{39}{}
+{37}{E:}{}{-4}{}{0}{}
+{39}{Obawiam się, że niewiele da się już zrobić. Dwie noce temu ktoś włamał się do tej posiadłości... Obudziliśmy się rano, by zobaczyć, że niektóre z najcenniejszych przedmiotów będących w naszym posiadaniu zostały skradzione, między innymi nasz ukochany "Kerghan i Persefona"... Oryginalny obraz Pizarra...}{Obawiam się, że niewiele da się już zrobić. Dwie noce temu ktoś włamał się do tej posiadłości... Obudziliśmy się rano, by zobaczyć, że niektóre z najcenniejszych przedmiotów będących w naszym posiadaniu zostały skradzione, między innymi nasz ukochany "Kerghan i Persefona"... Oryginalny obraz Pizarra...}{}{}{}{}
+{40}{Bardzo mi przykro. Czy policja jest na tropie?}{}{5}{}{45}{}
+{41}{Brzmi jak prawdziwa tragedia. Pójdę już sobie...}{}{5}{}{0}{}
+{42}{Eee... niedobrze. Kto ukraść?}{}{-4}{}{45}{}
+{43}{E:}{}{-4}{}{0}{}
+{45}{Policja nie zdołała jak na razie schwytać złodziei... Wygląda na to, że dobrze zatarli po sobie ślady. Gdzieś tu powinna leżeć miejscowa gazeta z opisem tego wydarzenia. Przejrzyj ją, jeśli chcesz. [Wskazuje ją leniwie.] A tak kochałam ten obraz...}{Policja nie zdołała jak na razie schwytać złodziei... Wygląda na to, że dobrze zatarli po sobie ślady. Gdzieś tu powinna leżeć miejscowa gazeta z opisem tego wydarzenia. Przejrzyj ją, jeśli chcesz. [Wskazuje ją leniwie.] A tak kochałam ten obraz...}{}{}{}{}
+{46}{Czy mogę zaoferować moje usługi w znalezieniu obrazu?}{}{5}{}{52}{}
+{47}{Czy mogę zadać kilka pytań dotyczących przestępstwa?}{}{5}{}{63}{}
+{49}{E:}{}{5}{}{0}{}
+{50}{Może ja móc znaleźć obraz, pani!}{}{-4}{}{52}{}
+{51}{E:}{}{-4}{}{0}{}
+{52}{Tak! Byłabym ogromnie wdzięczna! Naprawdę zrobiłbyś to? Mogę ci zaoferować jakieś 300 sztuk złota, jeśli zwrócisz obraz!}{Tak! Byłabym ogromnie wdzięczna! Naprawdę zrobiłabyś to? Mogę ci zaoferować jakieś 300 sztuk złota, jeśli zwrócisz obraz!}{}{}{}{qu1063 1}
+{53}{Oczywiście, proszę pani. To dla mnie zaszczyt podjąć się tego zadania!}{}{5}{}{58}{qu1063 2}
+{54}{Przemyślę to i wrócę.}{}{5}{}{0}{}
+{55}{Taa, Ewlin! Ja znaleźć obraz!}{}{-4}{}{58}{qu1063 2}
+{56}{Eee... może. Ja wrócić później...}{}{-4}{}{0}{}
+{58}{Wspaniale! Tak bardzo dziękuję! Będę oczekiwała na twój powrót...}{Wspaniale! Tak bardzo dziękuję! Będę oczekiwała na twój powrót...}{}{}{}{}
+{59}{Czy mogę zadać kilka pytań dotyczących przestępstwa?}{}{5}{}{63}{}
+{60}{E:}{}{5}{}{0}{}
+{61}{E:}{}{-4}{}{0}{}
+{63}{Oczywiście. Co chcesz wiedzieć?}{Oczywiście. Co chcesz wiedzieć?}{}{}{}{}
+{64}{Jak włamano się do domu?}{}{5}{}{71}{}
+{65}{Czy jeszcze ktoś dysponuje kluczem do domu?}{}{5}{}{75}{}
+{66}{Kto wiedział, że w domu znajduje się obraz?}{}{5}{}{79}{}
+{67}{Jeszcze kilka ogólnych pytań...}{}{5}{qa1063 2}{83}{}
+{68}{Czy mogę zaoferować moje usługi w znalezieniu obrazu?}{}{5}{qb1063 1}{52}{}
+{69}{E:}{}{5}{}{0}{}
+{71}{Przez drzwi frontowe... to robota profesjonalisty, z naszej sypialni nic nie słyszeliśmy. Nasz lokaj, Polgram... [wskazuje służącego półogra] ...był na zewnątrz, na nocnym patrolu. Złodziej musiał wejść i wyjść w ciągu paru minut...}{Przez drzwi frontowe... to robota profesjonalisty, z naszej sypialni nic nie słyszeliśmy. Nasz lokaj, Polgram... [wskazuje służącego półogra] ...był na zewnątrz, na nocnym patrolu. Złodziej musiał wejść i wyjść w ciągu paru minut...}{}{}{}{}
+{72}{Rozumiem. Jeszcze kilka pytań dotyczących przestępstwa...}{}{5}{}{63}{}
+{73}{Przemyślę to i wrócę później...}{}{5}{}{0}{}
+{75}{Nie... Tylko mój mąż i ja mamy klucze do posiadłości. Nawet Polgram nie ma klucza...}{Nie... Tylko mój mąż i ja mamy klucze do posiadłości. Nawet Polgram nie ma klucza...}{}{}{}{}
+{76}{Rozumiem. Jeszcze kilka pytań dotyczących przestępstwa...}{}{5}{}{63}{}
+{77}{Przemyślę to i wrócę później...}{}{5}{}{0}{}
+{79}{Nikt oprócz najbliższych znajomych. Oczywiście mój mąż ma zwyczaj wypić co nieco z kompanami od czasu do czasu... Czy w ogóle są mężczyźni, którzy nie lubią czasem kieliszka brandy?... Przypuszczam, że mógł wyjawić tę informację publicznie w jednej z chwil... słabości...}{Nikt oprócz najbliższych znajomych. Oczywiście mój mąż ma zwyczaj wypić co nieco z kompanami od czasu do czasu... Czy w ogóle są mężczyźni, którzy nie lubią czasem kieliszka brandy?... Przypuszczam, że mógł wyjawić tę informację publicznie w jednej z chwil... słabości...}{}{}{}{}
+{80}{Rozumiem. Jeszcze kilka pytań dotyczących przestępstwa...}{}{5}{}{63}{}
+{81}{Przemyślę to i wrócę później...}{}{5}{}{0}{}
+{83}{W czym mogę pomóc?}{W czym mogę pomóc?}{}{}{}{}
+{84}{Chcę jeszcze pomówić o kradzieży...}{}{5}{qu1063 0}{39}{}
+{85}{Czy mogę zadać jeszcze kilka pytań dotyczących przestępstwa?}{}{5}{qa1063 1}{63}{}
+{86}{Zastanawiam się nad pomocą w rozwikłaniu pani problemu...}{}{5}{qu1063 1, ni 5627}{52}{}
+{87}{Wciąż szukam obrazu...}{}{5}{qu1063 2, ni 5627}{96}{}
+{88}{Zwracam pani obraz... oto on...}{}{5}{in 5627, qu1063 2}{102}{in 5627}
+{90}{Znów mówić o wła-a-a-maniu...?}{}{-4}{qu1063 0}{39}{}
+{91}{Może ja znaleźć dla ciebie obraz...?}{}{-4}{qu1063 1, ni 5627}{52}{}
+{92}{Wciąż szukać obraz!}{}{-4}{qu1063 2, ni 5627}{96}{}
+{93}{Ja znaleźć obraz! Oto on!}{}{-4}{in 5627, qu1063 2}{102}{in 5627}
+{94}{E:}{}{1}{}{0}{}
+{96}{Mam nadzieję, że wkrótce go znajdziesz... coś jeszcze?}{Mam nadzieję, że wkrótce go znajdziesz... coś jeszcze?}{}{}{}{}
+{97}{Jeszcze kilka ogólnych pytań...}{}{5}{}{83}{}
+{98}{E:}{}{5}{}{0}{}
+{99}{Eee... więcej pytań!}{}{-4}{}{83}{}
+{100}{E:}{}{-4}{}{0}{}
+{102}{To wspaniale, @PCNAME@! Tak się cieszę! Wiedziałam, że jesteś porządnym człowiekiem! Oto twoja nagroda...}{To wspaniale, @PCNAME@! Tak się cieszę! Wiedziałam, że jesteś porządną kobietą! Oto twoja nagroda...}{}{}{}{$$300, qu1063 4}
+{103}{Dziękuję pani. Miło mi było pomóc...}{}{5}{}{106}{}
+{104}{Pewnie, Ewlin! Ja lubić pomóc...}{}{-4}{}{106}{}
+{106}{Zaraz skontaktuję się z gazetą! Rano całe miasto będzie wiedziało, że jesteś facetem, który umie załatwić sprawę!}{Zaraz skontaktuję się z gazetą! Rano całe miasto będzie wiedziało, że jesteś kobietą, która umie załatwić sprawę!}{}{}{}{}
+{107}{Dziękuję za te słowa. Życzę miłego dnia...}{1}{5}{}{0}{lf2 1, np 1120 0}
+{108}{Dziękuję za te słowa. Życzę miłego dnia...}{0}{5}{}{0}{lf2 1, np 1130 0}
+{109}{Dziękuję! Cześć!}{1}{-4}{}{0}{lf2 1, np 1120 0}
+{110}{Dziękuję! Cześć!}{0}{-4}{}{0}{lf2 1, np 1130 0}
+{111}{Co? Jesteś niegrzeczny. Polgram! [Daje znak służącemu półogrowi.] Polgram, jeśli ten młody człowiek nie zmieni swego nagannego zachowania, będziemy go musieli stąd usunąć...}{Co? Jesteś niegrzeczna. Polgram! [Daje znak służącemu półogrowi.] Polgram, jeśli ta młoda dama nie zmieni swego nagannego zachowania, będziemy ją musieli stąd usunąć...}{}{}{}{}
+{112}{Proszę o przyjęcie moich najszczerszych przeprosin. Nazywam się @PCNAME@.}{}{5}{}{33}{re +10}
+{113}{Droga kobieto, nie chcę wyrządzić krzywdy tobie ani twojemu pupilowi...}{}{5}{}{-8}{}
+{114}{Eee... my zostać przyjaciele! Ja się nazywać @PCNAME@!}{}{-4}{}{33}{}
+{115}{Ja zbić cię I gupiego ogra...}{}{-4}{}{-8}{}
+{117}{Co? Mój obraz! Kim jesteś? Jak... [Wygląda na zaskoczoną. Potem mówi oschle...] Pewnie będziesz teraz chciał za to nagrody...}{Co? Mój obraz! Kim jesteś? Jak... [Patrzy na ciebie surowo, a w oczach wzbiera jej gniew.] Cóż za zbieg okoliczności! Pewnie będziesz teraz chciała za to nagrody...}{}{}{}{}
+{118}{Oczywiście. W gazecie napisano, że wyznaczyła ją pani...}{}{5}{gf2110 1}{125}{re -5}
+{119}{Nagroda? Proponuje ją pani? Przydałoby się...}{}{5}{gf2110 0}{125}{re -5}
+{120}{Oczywiście, że nie. Po prostu zwracam pani własność...}{}{5}{}{153}{}
+{121}{Taaa! Piniondz! Piniondz!}{}{-4}{}{125}{}
+{122}{E:}{}{-4}{}{0}{}
+{125}{Ha! Cóż za zbieg okoliczności! Ktoś nam kradnie obraz, a potem nieznajomy, którego nigdy wcześniej nie widziałam, zjawia się w progu i proponuje zwrot w zamian za nagrodę! Powiedziałabym, że to TY go ukradłeś!}{Ha! Cóż za zbieg okoliczności! Ktoś nam kradnie obraz, a potem nieznajoma, której nigdy wcześniej nie widziałam, zjawia się w progu i proponuje zwrot w zamian za nagrodę! Powiedziałabym, że to TY go ukradłaś!}{}{}{}{}
+{126}{Mam wiele za sobą. Wezmę nagrodę i pójdę sobie...}{}{5}{}{137}{re -5}
+{127}{Musi mi pani uwierzyć... [Opowiedz, co się stało.]}{}{5}{ch 12}{160}{}
+{128}{Musi mi pani uwierzyć... [Opowiedz, co się stało.]}{}{5}{ch -11}{145}{re -5}
+{129}{Słuchaj. To już niewarte zachodu. Po prostu go weź...}{}{5}{}{156}{in 5627, re +10}
+{130}{Może znajdę kogoś, kto będzie mnie potrafił bardziej docenić. Do widzenia.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{131}{Eee... ja nie kraść! Ja go mieć przez przypadek...}{}{-4}{}{145}{re -5}
+{132}{Ja mieć dość. Ty brać gupia obraz i ja sobie iść...}{}{-4}{}{156}{in 5627, re +10}
+{133}{Dobra... Ja wziąć obraz gdzie indziej... cześć!}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{135}{Tak! Zrób tak! Natychmiast zawiadamiam władze! Złodziej! Złodziej! Och... słabo mi... [Mdleje.]}{Tak! Zrób tak! Natychmiast zawiadamiam władze! Złodziejka! Złodziejka! Och... słabo mi... [Mdleje.]}{}{}{}{}
+{137}{Nic ode mnie nie wyciągniesz, złodzieju! Przejrzałam twój plan, kretynie! Natychmiast zawiadomię o tobie władze!}{Nic ode mnie nie wyciągniesz, złodziejko! Przejrzałam twój plan, kretynko! Natychmiast zawiadomię o tobie władze!}{}{}{}{}
+{138}{Nie podoba mi się twój ton, kobieto...}{}{5}{}{163}{re -5}
+{139}{Żadna nagroda nie jest tego warta. Po prostu weź ode mnie tę cholerną rzecz.}{}{5}{}{156}{in 5627, re +10}
+{140}{Może znajdę innego kupca... żegnam.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{141}{Mi się nie podobać, jak ty mnie nazywać. Może ja cię uciszyć...}{}{-4}{}{163}{}
+{142}{Eee... ty przestać płakać! Brać obraz i być cicho!}{}{-4}{}{156}{in 5627, re +10}
+{143}{Ja teraz iść... znaleźć kto inny, kto chcieć obraz...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{145}{Ha! A to ci dopiero historia! I ja mam uwierzyć w ten stek kłamstw! Sądzę, że jesteś złodziejem, który próbuje ode mnie wyciągnąć pieniądze!}{Ha! A to ci dopiero historia! I ja mam uwierzyć w ten stek kłamstw! Sądzę, że jesteś złodziejką, która próbuje ode mnie wyciągnąć pieniądze!}{}{}{}{}
+{146}{Nie podoba mi się twój ton, kobieto...}{}{5}{}{163}{re -5}
+{147}{Żadna nagroda nie jest tego warta. Po prostu weź ode mnie tę cholerną rzecz.}{}{5}{}{156}{in 5627, re +10}
+{148}{Może znajdę innego kupca... żegnam.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
+{149}{Mi się nie podobać, jak ty mnie nazywać. Może ja cię uciszyć...}{}{-4}{}{163}{}
+{150}{Eee... ty przestać płakać! Brać obraz i być cicho!}{}{-4}{}{156}{in 5627, re +10}
+{151}{Ja teraz iść... znaleźć kto inny, kto chcieć obraz...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
+{153}{[Jest zdziwiona.] Dziękuję! Muszę przyznać... Myślałam, że to ty byłeś złodziejem i chciałeś ode mnie wyciągnąć nagrodę. Zawstydzasz mnie swoją hojnością, nieznajomy. Proszę, weź to... [Wręcza ci pieniądze.] To dwukrotność ogłoszonej nagrody...}{[Jest zdziwiona.] Dziękuję! Muszę przyznać... Myślałam, że to ty byłaś złodziejką i chciałaś ode mnie wyciągnąć nagrodę. Zawstydzasz mnie swoją hojnością, nieznajoma. Proszę, weź to... [Wręcza ci pieniądze.] To dwukrotność ogłoszonej nagrody...}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{154}{Dziękuję pani. Do widzenia.}{}{5}{}{106}{}
+{156}{[Bierze obraz, nie mogąc w to wszystko uwierzyć. Opuszcza wzrok.] Bardzo pana przepraszam. Nie ma usprawiedliwienia dla mojego wybuchu. Zawstydził mnie pan swoją odwagą, cierpliwością i hojnością. Dziękuję panu. [Otwiera małą sakiewkę.] Oto dwukrotność ogłoszonej nagrody... proszę o wybaczenie.}{[Bierze obraz, nie mogąc w to wszystko uwierzyć. Opuszcza wzrok.] Bardzo panią przepraszam. Nie ma usprawiedliwienia dla mojego wybuchu. Zawstydziła mnie pani swoją odwagą, cierpliwością i hojnością. Dziękuję pani. [Otwiera małą sakiewkę.] Oto dwukrotność ogłoszonej nagrody... proszę o wybaczenie.}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{157}{Oczywiście. Dziękuję i miłego dnia.}{}{5}{}{106}{}
+{158}{Dobra! Cześć!}{}{-4}{}{106}{}
+{160}{[Słucha z zainteresowaniem.] Niesamowite. Cóż za wspaniała przygoda! I jakaż odwaga, drogi panie! Proszę mi wybaczyć mój wcześniejszy wybuch... dość łatwo się denerwuję. Proszę przyjąć me najszczersze przeprosiny i ten wyraz wdzięczności. [Daje ci kilka monet.]}{[Słucha z zainteresowaniem.] Niesamowite. Cóż za wspaniała przygoda! I jakaż odwaga, droga pani! Proszę mi wybaczyć mój wcześniejszy wybuch... dość łatwo się denerwuję. Proszę przyjąć me najszczersze przeprosiny i ten wyraz wdzięczności. [Daje ci kilka monet.]}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{161}{Dziękuję pani.}{}{5}{}{106}{}
+{163}{Co? Grozisz mi w moim własnym domu? Polgram! Pomocy! Ten złodziej mi grozi!}{Co? Grozisz mi w moim własnym domu? Polgram! Pomocy! Ta złodziejka mi grozi!}{}{}{}{}
+{164}{Dobrze więc... teraz zginiecie oboje.}{}{5}{}{-8}{}
+{165}{Mam dość twojej paplaniny, kobieto. Wychodzę.}{}{5}{}{}{re -5, lf3 1, fl 135}
+{166}{Ja zabić was oboje!}{}{-4}{}{-8}{}
+{167}{Twoje gupie dźwięki mnie męczyć. Ja sobie iść...}{}{-4}{}{}{re -5, lf3 1, fl 135}
+{169}{Jeszcze raz dziękuję za pomoc w tej sprawie. Prawdziwy z pana dżentelmen...}{Jeszcze raz dziękuję za pomoc w tej sprawie. Jest pani damą godną najwyższego szacunku...}{}{}{}{}
+{171}{Złodziej! Złodziej! Polgram... pomóż mi! ...Mdleję... [Znów mdleje.]}{Złodziejka! Złodziejka! Polgram... pomóż mi! ...Mdleję... [Znów mdleje.]}{}{}{}{}
+{172}{Jaka szkoda. Polgram... pozbądź się tego degenerata...}{Jaka szkoda. Polgram... pozbądź się tej degeneratki...}{}{}{}{}
+

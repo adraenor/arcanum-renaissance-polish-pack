@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana. Kim pan jest?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Cześć Matthew. Masz chwilę?}{}{5}{lf1 1, re 41}{53}{}
+{4}{Proszę pana! Cóż to za powitanie? Dopiero co się poznaliśmy!}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{Matthew! Na czym polega problem?}{}{5}{lf1 1, re -40}{11}{}
+{7}{Cześć! Kto ty?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Cześć Matthew! ty mówić ze mną...?}{}{-4}{lf1 1}{53}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Bardzo mi przykro, ale twoja obecność mnie denerwuje. Zwykle nie zadaję się z ludźmi... twojego pokroju...}{Bardzo mi przykro, ale twoja obecność mnie denerwuje. Zwykle nie zadaję się z ludźmi... twojego pokroju...}{}{}{}{}
+{12}{Ależ proszę pana. Z pewnością możemy pominąć te sprawy...}{}{5}{}{23}{re +10}
+{13}{Nie podoba mi się to, co pan insynuuje...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{Ani trochę mnie nie obchodzi, co ci się podoba, a co nie, nieznajomy. Radzę ci się stąd wynieść...}{Ani trochę mnie nie obchodzi, co ci się podoba, a co nie, nieznajoma. Radzę ci się stąd wynieść...}{}{}{}{}
+{17}{Posłuchaj, możemy się pogodzić, jeśli i pan tego chce...}{}{5}{}{23}{re +10}
+{18}{Zaraz to zrobię... Zaraz po tym, jak cię nauczę właściwych manier...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Zadarłeś z niewłaściwym gościem, nieznajomy. No już, stawaj!}{Zadarłaś z niewłaściwym gościem, nieznajoma. No już, stawaj!}{}{}{}{}
+{23}{Hmm. Może i ma pan rację. Proszę mi wybaczyć moją małostkowość. Nazywam się Matthew Jameson. Miło mi pana poznać...}{Hmm. Może i ma pani rację. Proszę mi wybaczyć moją małostkowość. Nazywam się Matthew Jameson. Miło mi panią poznać...}{}{}{}{}
+{24}{Mnie również, proszę pana. Co pan robi tu, na ulicy?}{}{5}{}{33}{re +5}
+{25}{E:}{}{5}{}{0}{}
+{27}{[Mężczyzna spogląda przed siebie, na kratkę kanału.] Tak, oczywiście. Nazywam się Matthew Jameson. Miło mi pana poznać...}{[Mężczyzna spogląda przed siebie, na kratkę kanału.] Tak, oczywiście. Nazywam się Matthew Jameson. Miło mi panią poznać...}{}{}{}{}
+{28}{Cała przyjemność po mojej stronie. Co pan robi tu, na ulicy?}{}{5}{}{33}{}
+{30}{Eee... Czemu ty tu na ulica?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{A niech to szlag! Wstałem dziś rano, wiesz... poszedłem do ubikacji. Myję więc ręce, a tu spada mi obrączka! Prosto do odpływu i już jej nie ma!}{A niech to szlag! Wstałem dziś rano, wiesz... poszedłem do ubikacji. Myję więc ręce, a tu spada mi obrączka! Prosto do odpływu i już jej nie ma!}{}{}{}{}
+{34}{Szkoda...}{}{5}{}{37}{}
+{35}{Kiepsko!}{}{-4}{}{37}{}
+{37}{A wczoraj wieczorem wyszedłem z kumplami... Wypiliśmy o kilka kufli za dużo i wróciłem dopiero późną nocą. WIĘC! Wiesz, co sobie pomyśli moja żona. Myślałem, żeby zejść do kanałów i poszukać obrączki, ale słyszałem o nich straszne rzeczy...}{A wczoraj wieczorem wyszedłem z kumplami... Wypiliśmy o kilka kufli za dużo i wróciłem dopiero późną nocą. WIĘC! Wiesz, co sobie pomyśli moja żona. Myślałem, żeby zejść do kanałów i poszukać obrączki, ale słyszałem o nich straszne rzeczy...}{}{}{}{}
+{38}{Może mogę w czymś pomóc?}{}{5}{}{43}{re +5}
+{39}{Naprawdę kiepsko, stary... Życzę miłego dnia...}{}{5}{}{0}{re -5}
+{40}{Może ja pomóc, Matthew!}{}{-4}{}{43}{re +5}
+{41}{Hmm. Szkoda, że ja nie móc pomóc. Cześć!}{}{-4}{}{0}{re -5}
+{43}{Zrobiłbyś to? Byłbym ci bardzo wdzięczny... Wcale mi się nie uśmiecha łażenie w ściekach i brudzenie sobie butów... Jeśli tam zejdziesz i znajdziesz tę obrączkę, to dam ci 150 sztuk złota!}{Zrobiłabyś to? Byłbym ci bardzo wdzięczny... Wcale mi się nie uśmiecha łażenie w ściekach i brudzenie sobie butów... Jeśli tam zejdziesz i znajdziesz tę obrączkę, to dam ci 150 sztuk złota!}{}{}{}{qu1068 1}
+{44}{Zgoda.}{}{5}{}{49}{qu1068 2}
+{45}{Przemyślę to. Życzę miłego dnia...}{}{5}{}{0}{}
+{46}{Eee... Dobra!  Ja to zrobić!}{}{-4}{}{49}{qu1068 2}
+{47}{Może. Ja wrócić później...}{}{-4}{}{0}{}
+{49}{Wspaniale! Będę oczekiwał twojego powrotu...}{Wspaniale! Będę oczekiwał twojego powrotu...}{}{}{}{}
+{50}{E:}{}{1}{}{0}{}
+{53}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{54}{Zastanawia mnie, dlaczego stoisz tu na ulicy...}{}{5}{qu1068 0, ni 2809}{33}{}
+{55}{Myślę, że mogę ci pomóc w odzyskaniu obrączki...}{}{5}{qu1068 1, ni 2809}{43}{}
+{56}{Wciąż szukam twojej obrączki...}{}{5}{qu1068 2, ni 2809}{65}{}
+{57}{Mam twoją obrączkę... [Dajesz mu ją.]}{}{5}{qa1068 1, in 2809}{69}{in 2809}
+{58}{Mam twoją obrączkę! Niestety sądzę, że ją zatrzymam...}{}{5}{qu1068 2, in 2809}{75}{al -25, re -10}
+{59}{Dlaczego ty na ulicy?}{}{-4}{qu1068 0, ni 2809}{33}{}
+{60}{Może ja ci pomóc znaleźć obrączka?}{}{-4}{qu1068 1, ni 2809}{43}{}
+{61}{Wciąż szukać obrączka!}{}{-4}{qu1068 2, ni 2809}{65}{}
+{62}{Ja znaleźć obrączka! Ja znaleźć obrączka! Masz... [Dajesz mu ją.]}{}{-4}{qa1068 1, in 2809}{69}{in 2809}
+{63}{Ja znaleźć obrączka! Ja znaleźć obrączka! Ale ja ci nie oddać!}{}{-4}{qu1068 2, in 2809}{75}{al -25, re -10}
+{64}{E:}{}{1}{}{0}{}
+{65}{Mam nadzieję, że wkrótce ją znajdziesz! Żona dziwnie dziś na mnie patrzy.}{Mam nadzieję, że wkrótce ją znajdziesz! Żona dziwnie dziś na mnie patrzy.}{}{}{}{}
+{66}{E:}{}{1}{}{0}{}
+{69}{Wspaniale! Oto twoja zapłata. Naprawdę wyrządziłeś mi wielką przysługę... Wygląda na to, że jednak nie będę spał na werandzie...}{Wspaniale! Oto twoja zapłata. Naprawdę wyrządziłaś mi wielką przysługę... Wygląda na to, że jednak nie będę spał na werandzie...}{}{}{}{$$150, qu1068 4}
+{70}{E:}{}{1}{}{-5}{lf2 1}
+{73}{Równy z ciebie gość... Jeszcze raz dziękuję ci za pomoc...}{Niezła z ciebie dziewoja... Jeszcze raz dziękuję ci za pomoc...}{}{}{}{}
+{74}{}{}{}{}{}{}
+{75}{Co? Dała mi ją moja żona! Należy do mnie, proszę pana! Zrobię wszystko, co konieczne, aby ją od ciebie odzyskać! [Zaciska pięści.]}{Co? Dała mi ją moja żona! Należy do mnie, proszę pani! Zrobię wszystko, co konieczne, aby ją od ciebie odzyskać! [Zaciska pięści.]}{}{}{}{}
+{76}{Tylko żartuję, stary! Oto obrączka! [Daj mu ją.]}{}{5}{}{80}{al +15, re +5, in 2809}
+{77}{Nigdy się bardziej nie pomyliłeś, Matthew...}{}{5}{}{}{co, fl 21}
+{78}{Dobra! Ja tylko żartować! Masz obrączka! [Daj mu ją.]}{}{-4}{}{80}{al +15, re +5, in 2809}
+{79}{HA! Ty mnie nie przestraszyć! Ja cię zabić!}{}{-4}{}{}{co, fl 21}
+{80}{[Patrzy na ciebie nieufnie.] Taa, pewnie. Oto twoja zapłata. Życzę miłego dnia...}{[Patrzy na ciebie nieufnie.] Taa, pewnie. Oto twoja zapłata. Życzę miłego dnia...}{}{}{}{$$150, qu1068 4}
+{81}{E:}{}{1}{}{-5}{lf2 1}
+

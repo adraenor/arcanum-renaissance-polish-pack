@@ -1,0 +1,13 @@
+{1}{[Widzisz przed sobą rannego gnoma, całego poskręcanego i poparzonego. Wyciąga do ciebie rękę - między palcami trzyma srebrny pierścień.] Proszę... Nie zostało mi wiele czasu [kaszle]... Musisz go znaleźć, oddać to... [Daje ci pierścień.]}{[Widzisz przed sobą rannego gnoma, całego poskręcanego i poparzonego. Wyciąga do ciebie rękę - między palcami trzyma srebrny pierścień.] Proszę... Nie zostało mi wiele czasu [kaszle]... Musisz go znaleźć, oddać to... [Daje ci pierścień.]}{}{}{}{in -2804, re85 }
+{2}{Zanieść? Gdzie? O czym ty mówisz?}{}{5}{}{4}{ }
+{3}{Co gupi niski gość mi mówi?}{}{-4}{}{4}{ }
+{4}{Żadnych pytań... tylko słuchaj... Już prawie skończyli, a wtedy... [Podnosi rękę do ust, gdy jego ciałem wstrząsa seria gwałtownych kaszlnięć - odsuwa rękę pokrytą krwią.] Proszę... znajdź chłopca i daj mu pierścień... Będzie wiedział, co robić...}{Żadnych pytań... tylko słuchaj... Już prawie skończyli, a wtedy... [Podnosi rękę do ust, gdy jego ciałem wstrząsa seria gwałtownych kaszlnięć - odsuwa rękę pokrytą krwią.] Proszę... znajdź chłopca i daj mu pierścień... Będzie wiedział, co robić...}{}{}{}{ }
+{5}{Jakiego chłopca? Gdzie go znajdę?}{}{5}{}{7}{ }
+{6}{Jaki chłopiec?}{}{-4}{}{7}{ }
+{7}{[Jego oczy zachodzą mgłą, są czerwone i nieobecne.] Powiedz mu, że ja... ja uciekłem... wróciłem, aby... ostrzec. Zło... o boże... nie jesteś sobie go w stanie wyobrazić... on... on wraca, żeby wszystko zniszczyć... ty... teraz to zależy od ciebie... [Charczy, próbując wstać, ale nie udaje mu się, upada i zamyka oczy. Bierze ostatni oddech i umiera.]}{[Jego oczy zachodzą mgłą, są czerwone i nieobecne.] Powiedz mu, że ja... ja uciekłem... wróciłem, aby... ostrzec. Zło... o boże... nie jesteś sobie go w stanie wyobrazić... on... on wraca, żeby wszystko zniszczyć... ty... teraz to zależy od ciebie... [Charczy, próbując wstać, ale nie udaje mu się, upada i zamyka oczy. Bierze ostatni oddech i umiera.]}{}{}{}{gf2129 1, qu1010 2, ru2013 }
+{8}{Spoczywaj w pokoju, gnomi przyjacielu.}{}{5}{ra -5}{-1}{al +25, nk }
+{9}{Spoczywaj w pokoju, bracie.}{}{5}{ra 5}{-1}{al +25, nk }
+{10}{Gupi gość trup.}{}{-4}{}{-1}{nk }
+{11}{Krzyżyk na drogę, bezwartościowy gnomie.}{}{5}{ra -5}{-1}{al -25, nk }
+{12}{[Wyjście]}{}{5}{}{-1}{nk }
+

@@ -1,0 +1,35 @@
+{1}{Witaj, młodzieńcze. Chcesz ze mną zagrać?}{Witaj, młódko. Chcesz ze mną zagrać?}{}{}{}{}
+{2}{Dobrze!}{}{5}{}{22}{}
+{3}{W jaką grę, niziołku? }{}{5}{}{7}{}
+{4}{E:}{}{5}{}{0}{}
+{7}{Och, stara to gra. I zabawna, jeśliś z odpowiedniej gliny. Masz odwagę spróbować, co?}{Och, stara to gra. I zabawna, jeśliś z odpowiedniej gliny. Masz odwagę spróbować, co?}{}{}{}{}
+{8}{Jasne.}{}{5}{}{22}{}
+{9}{Jakie są zasady gry?}{}{5}{}{11}{}
+{11}{Zasady? Zasady? Cóż, jeśli musisz wiedzieć... będę ci zadawał pytania, a jeśli odpowiesz poprawnie, gra będzie trwać dalej. Jeśli nie - gra skończona. Zgoda?}{Zasady? Zasady? Cóż, jeśli musisz wiedzieć... będę ci zadawał pytania, a jeśli odpowiesz poprawnie, gra będzie trwać dalej. Jeśli nie - gra skończona. Zgoda?}{}{}{}{}
+{12}{Co to znaczy: 'gra będzie trwać dalej'?}{}{5}{}{16}{}
+{13}{Brzmi nieźle. Zaczynajmy.}{}{5}{}{22}{}
+{14}{E:}{}{5}{}{0}{}
+{16}{Hmm. Nie lubisz ryzykować, co? Powiedzmy więc, że jeśliś bystry chłopak, będziesz mógł dalej wystawiać swój rozum na próbę... Więcej nie powiem, z szacunku dla dawnych obyczajów....}{Hmm. Nie lubisz ryzykować, co? Powiedzmy więc, że jeśliś bystra dziewczyna, będziesz mogła dalej wystawiać swój rozum na próbę... Więcej nie powiem, z szacunku dla dawnych obyczajów....}{}{}{}{}
+{17}{Dobrze. Wchodzę w to.}{}{5}{}{22}{}
+{18}{Nic z tego. Nie mieszam się do obyczajów niziołków.}{}{5}{}{0}{}
+{22}{Ha! Dobrze więc, zaczynamy.  Pytanie jedno zadam, odpowiedź jedna będzie. Mędrzec spostrzeże, co głupiec przegapi.}{Ha! Dobrze więc, zaczynamy.  Pytanie jedno zadam, odpowiedź jedna będzie. Mędrzec spostrzeże, co głupiec przegapi.}{}{}{}{qu 1009 1}
+{23}{Pytaj.}{}{5}{}{26}{}
+{24}{E:}{}{5}{}{0}{}
+{26}{Twarz malowana, ręce bez kości, najstarszy brat mój z kamienia w całości. Czym jestem?}{Twarz malowana, ręce bez kości, najstarszy brat mój z kamienia w całości. Czym jestem?}{}{}{}{}
+{27}{Malowidło.}{}{5}{}{}{qu 1009 6, fl 33}
+{28}{Zegar.}{}{5}{}{35}{qu 1009 2}
+{29}{Strach na wróble.}{}{5}{}{}{qu 1009 6, fl 33}
+{30}{Przynęta na ryby.}{}{5}{}{}{qu 1009 6, fl 33}
+{31}{E:}{}{5}{}{0}{}
+{33}{Źle. Lecz nic się nie stało! Żadnej ujmy!  Ruszaj w drogę, nic nie tracisz! Do widzenia.}{Źle. Lecz nic się nie stało! Żadnej ujmy! Ruszaj w drogę, nic nie tracisz! Do widzenia.}{}{}{}{}
+{35}{Zgadza się! Każdy zegar ma wskazówki pozbawione kości, a wszyscy wiemy, że pierwsze zegary słoneczne były z kamienia. Zdajesz się osobą zaradną... chcesz kontynuować?}{Zgadza się! Każdy zegar ma wskazówki pozbawione kości, a wszyscy wiemy, że pierwsze zegary słoneczne były z kamienia. Zdajesz się osobą zaradną... chcesz kontynuować?}{}{}{}{}
+{36}{Oczywiście.}{}{5}{}{39}{}
+{37}{Trochę niepokoi mnie ta sprawa. Do widzenia.}{}{5}{}{0}{}
+{39}{Zuch z ciebie! Ruszaj tedy na zachód, tuż za obozowiskiem bandytów, a znajdziesz pradawne skupisko drzew, zwane przez niektórych Wyschniętym Gajem. Tam czeka jeden z naszych. Powodzenia...}{Zuch z ciebie! Ruszaj tedy na zachód, tuż za obozowiskiem bandytów, a znajdziesz pradawne skupisko drzew, zwane przez niektórych Wyschniętym Gajem. Tam czeka jeden z naszych. Powodzenia...}{}{}{}{}
+{40}{Dziękuję. Czas już na mnie.}{}{5}{}{0}{}
+{42}{Nie mam nic do dodania... idź na zachód, do Wyschniętego Gaju.}{Nie mam nic do dodania... idź na zachód, do Wyschniętego Gaju.}{}{}{}{}
+{43}{Jak na kogoś tak bystrego, zachowujesz się dość tępo. Przejdź przez Wyschnięty Gaj aż do kamienistego terenu.}{Jak na kogoś tak bystrego, zachowujesz się dość tępo. Przejdź przez Wyschnięty Gaj aż do kamienistego terenu.}{}{}{}{}
+{44}{Pięknie się spisałeś. Zawsze będziemy cię pamiętać.}{Pięknie się spisałaś. Zawsze będziemy cię pamiętać.}{}{}{}{}
+{45}{Przykro mi. Gra już się skończyła...}{Przykro mi. Gra już się skończyła...}{}{}{}{}
+{46}{Myślisz, że unikniesz kary za zbrodnie? Giń!}{Myślisz, że unikniesz kary za zbrodnie? Giń!}{}{}{}{}
+

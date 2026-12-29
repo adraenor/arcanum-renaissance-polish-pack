@@ -1,0 +1,476 @@
+// These are class-based PC messages, said to female NPC's based on their
+// class.
+
+// Appreciation (thanks) messages start at 1000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{1000}{Dziękuję pani.}
+{1001}{Dziękuję.}
+{1002}{Bardzo to doceniam.}
+{1003}{Była pani dla mnie niezwykle łaskawa.}
+{1004}{Jesteś wyjątkowo łaskawa.}
+{1005}{Była pani dla mnie niezwykle uprzejma.}
+{1006}{Serdecznie pani dziękuję.}
+{1007}{Proszę pani, dziękuję z całego serca.}
+{1008}{Dziękuję ci z całego serca.}
+{1009}{Stokrotnie dziękuję pani.}
+{1010}{Stokrotnie dziękuję.}
+{1011}{Dziękuję pani z całego serca.}
+{1012}{Czuję wdzięczność.}
+{1013}{Dziękuję pani.}
+{1014}{Uprzejmie pani dziękuję.}
+{1015}{To bardzo miło z pani strony.}
+{1016}{Dziękuję.}
+{1017}{Bardzo ci dziękuję.}
+{1018}{Dziękuję.}
+
+// priest
+{1050}{Dziękuję.}
+{1051}{Dziękuję.}
+{1052}{Bardzo to doceniam.}
+{1053}{Byłaś dla mnie bardzo łaskawa.}
+{1054}{Jesteś wyjątkowo łaskawa.}
+{1055}{Stokrotne dzięki.}
+{1056}{Jesteś wyjątkowo uprzejmą osobą.}
+{1057}{Dziękuję.}
+{1058}{Mam u ciebie dług.}
+{1059}{Dziękuję pani.}
+{1060}{Dziękuję.}
+{1061}{Bardzo ci dziękuję.}
+{1062}{Dziękuję pani.}
+
+// wizard
+{1100}{Dziękuję pani.}
+{1101}{Dziękuję.}
+{1102}{Bardzo to doceniam, proszę pani.}
+{1103}{Była pani dla mnie niezwykle łaskawa.}
+{1104}{Jesteś wyjątkowo łaskawa.}
+{1105}{Dziękuję pani.}
+{1106}{Dziękuję pani.}
+{1107}{Dziękuję pani.}
+
+// technologist
+{1150}{Dziękuję pani.}
+{1151}{Bardzo to doceniam.}
+{1152}{Bardzo to doceniam, proszę pani.}
+{1153}{Serdecznie dziękuję.}
+{1154}{Dziękuję ci z całego serca.}
+{1156}{Proszę pani, dziękuję z całego serca.}
+{1157}{Stokrotnie dziękuję.}
+{1158}{Stokrotnie dziękuję pani.}
+{1159}{Czuję wdzięczność.}
+{1160}{Dziękuję pani z całego serca.}
+{1161}{Doceniam to.}
+{1162}{Doceniam to, proszę pani.}
+{1163}{Doprawdy, dziękuję pani.}
+{1164}{Dziękuję. Czuję wielką wdzięczność.}
+{1165}{Stokrotnie dziękuję za poświęcony mi czas.}
+{1166}{Dziękuję za poświęcony mi cenny czas.}
+{1167}{Dziękuję za poświęcony mi czas, proszę pani.}
+
+
+
+// shopkeeper
+{1200}{Dziękuję.}
+{1201}{Dziękuję pani.}
+{1202}{Bardzo to doceniam.}
+{1203}{Serdecznie dziękuję.}
+{1204}{Dziękuję ci z całego serca.}
+{1205}{Proszę pani, dziękuję z całego serca.}
+{1206}{Stokrotne dzięki.}
+{1207}{Stokrotnie dziękuję pani.}
+{1208}{Doceniam to, proszę pani.}
+{1209}{Dziękuję pani.}
+{1210}{Dziękuję za poświęcony mi czas, proszę pani.}
+{1211}{Dziękuję. Daj znać, jeśli kiedykolwiek będę w stanie ci pomóc.}
+{1212}{Dziękuję. Czuję wielką wdzięczność.}
+{1213}{Doceniam twoją uprzejmość.}
+{1214}{Niezmiernie dziękuję.}
+{1215}{To bardzo miło z twojej strony.}
+{1216}{Dziękuję.}
+{1217}{Bardzo ci dziękuję.}
+
+
+// guard
+{1250}{Dziękuję.}
+{1251}{Dziękuję.}
+{1252}{Dziękuję. Oby nic nie zakłócało spokoju podczas twoich wart.}
+{1253}{Serdecznie dziękuję.}
+{1254}{Dziękuję ci z całego serca.}
+{1255}{Dziękuję ci z całego serca.}
+{1256}{Stokrotnie dziękuję.}
+{1257}{Stokrotnie dziękuję.}
+{1258}{Doprawdy, bardzo ci dziękuję.}
+{1259}{Bardzo to doceniam.}
+{1260}{Dziękuję za poświęcony mi czas.}
+{1261}{Dziękuję za poświęcony mi czas.}
+{1262}{Dziękuję. Czuję wielką wdzięczność.}
+{1263}{Wielkie dzięki.}
+{1264}{Moje podziękowania.}
+{1265}{Dziękuję.}
+{1266}{Dziękuję.}
+{1267}{Dziękuję.}
+{1268}{Dziękuję.}
+{1269}{To bardzo miło z twojej strony.}
+{1270}{Niezmiernie dziękuję.}
+{1271}{Dziękuję.}
+{1272}{Bardzo ci dziękuję.}
+
+
+// city_dweller
+{1300}{Dziękuję pani.}
+{1301}{Wielkie dzięki. Wy, mieszkańcy miast, jesteście bardzo uprzejmi.}
+{1302}{Dziękuję, miła pani.}
+{1303}{Dziękuję. Czuję wielką wdzięczność.}
+{1304}{Bardzo to doceniam, proszę pani.}
+{1305}{Byłaś dla mnie bardzo łaskawa.}
+{1306}{Jest pani wyjątkowo łaskawa.}
+{1307}{Byłaś wobec mnie bardzo uprzejma.}
+{1308}{Jest pani wyjątkowo uprzejma.}
+{1309}{Byłaś mi bardzo pomocna.}
+{1310}{Jest pani niezwykle pomocna.}
+{1311}{Byłaś niezwykle hojna.}
+{1312}{Jest pani niezwykle hojna.}
+{1313}{Serdecznie pani dziękuję.}
+{1314}{Dziękuję ci z całego serca.}
+{1315}{Proszę pani, dziękuję z całego serca.}
+{1316}{Stokrotnie dziękuję.}
+{1317}{Stokrotnie dziękuję pani.}
+{1318}{Czuję wdzięczność.}
+{1319}{Dziękuję pani z całego serca.}
+{1320}{Doceniam to.}
+{1321}{Doceniam to, proszę pani.}
+{1322}{Dziękuję za poświęcony mi czas, proszę pani.}
+{1323}{Dziękuję za poświęcony mi czas, miła pani.}
+{1324}{Dziękuję za poświęcony mi czas, droga pani.}
+{1325}{Niezmiernie dziękuję.}
+{1326}{Niezmiernie dziękuję.}
+{1327}{Dziękuję.}
+{1328}{Dziękuję.}
+
+
+// villager
+{1350}{Dziękuję pani.}
+{1351}{Dziękuję.}
+{1352}{Dziękuję.}
+{1353}{Dziękuję. Czuję wielką wdzięczność.}
+{1354}{Bardzo to doceniam, proszę pani.}
+{1355}{Byłaś dla mnie bardzo łaskawa.}
+{1356}{Jest pani wyjątkowo łaskawa.}
+{1357}{Byłaś wobec mnie bardzo uprzejma.}
+{1358}{Jest pani wyjątkowo uprzejma.}
+{1359}{Byłaś mi bardzo pomocna.}
+{1360}{Jest pani niezwykle pomocna.}
+{1361}{Byłaś niezwykle hojna.}
+{1362}{Jest pani niezwykle hojna.}
+{1363}{Serdecznie pani dziękuję.}
+{1364}{Dziękuję ci z całego serca.}
+{1365}{Proszę pani, dziękuję z całego serca.}
+{1366}{Stokrotnie dziękuję.}
+{1367}{Stokrotnie dziękuję pani.}
+{1368}{Czuję wdzięczność.}
+{1369}{Dziękuję pani z całego serca.}
+{1370}{Doceniam to.}
+{1371}{Doceniam to, proszę pani.}
+{1372}{Dziękuję za poświęcony mi czas.}
+{1373}{Stokrotnie dziękuję, miła pani.}
+{1374}{Dziękuję, panienko.}
+{1375}{Dziękuję, panienko.}
+{1376}{Dziękuję, matko.}
+{1377}{Dziękuję, matko.}
+
+// beggar
+{1400}{Dzięki, moja droga.}
+{1401}{Dzięki i powodzenia.}
+{1402}{Dziękuję pani.}
+{1403}{Stokrotnie dziękuję pani.}
+{1404}{Dziękuję pani z całego serca.}
+{1405}{Doceniam to, proszę pani.}
+{1406}{Dziękuję za poświęcony mi czas.}
+{1407}{Dziękuję, droga pani. Mam nadzieję, że szczęście będzie ci bardziej sprzyjać.}
+{1408}{Dziękuję pani. Mam nadzieję, że szczęście będzie pani bardziej sprzyjać.}
+{1409}{Należą ci się moje podziękowania.}
+{1410}{Mam u ciebie dług.}
+{1411}{Doceniam twoją uprzejmość.}
+{1412}{Niezmiernie dziękuję.}
+{1413}{To bardzo miło z twojej strony.}
+{1414}{Bardzo ci dziękuję.}
+{1415}{Dziękuję.}
+
+// thief
+{1450}{Dziękuję.}
+{1451}{Dziękuję.}
+{1452}{Dziękuję.}
+{1453}{Dziękuję. Czuję wielką wdzięczność.}
+{1454}{Bardzo to doceniam, proszę pani.}
+{1455}{Byłaś dla mnie bardzo łaskawa.}
+{1456}{Dziękuję ci z całego serca.}
+{1457}{Proszę pani, dziękuję z całego serca.}
+{1458}{Stokrotne dzięki.}
+{1459}{Dziękuję pani z całego serca.}
+{1460}{Doprawdy, bardzo ci dziękuję.}
+{1461}{Dziękuję za poświęcony mi czas.}
+{1462}{To bardzo miło z twojej strony.}
+{1463}{Dziękuję i życzę powodzenia.}
+{1464}{Bardzo ci dziękuję.}
+{1465}{Dziękuję.}
+
+// bandit
+{1500}{Dzięki.}
+{1501}{Dziękuję pani.}
+{1502}{Dzięki. Daj znać, jeśli kiedykolwiek mogę ci pomóc.}
+{1503}{Dziękuję. Czuję wielką wdzięczność.}
+{1504}{Dziękuję i życzę powodzenia.}
+{1505}{Byłaś dla mnie bardzo miła.}
+{1506}{Jest pani wyjątkowo miła.}
+{1507}{Byłaś mi bardzo pomocna.}
+{1508}{Byłaś bardzo hojna.}
+{1509}{Serdecznie ci dziękuję, dziewczyno.}
+{1510}{Dziękuję ci z całego serca.}
+{1511}{Stokrotne dzięki.}
+{1512}{Stokrotnie dziękuję pani.}
+
+
+// Asking for rumors messages start at 2000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{2000}{Czy słyszała pani jakieś ciekawe wieści?}
+{2001}{Co tam słychać ciekawego w wyższych sferach?}
+{2002}{Szukam informacji, proszę pani.}
+{2003}{Czy słyszała pani coś ciekawego?}
+{2004}{Jakie skandale krążą w tym miesiącu, proszę pani?}
+{2005}{Sądzę, że wiesz o wszystkim, o czym warto tu wiedzieć.}
+{2006}{Czy ma pani jakieś wieści z wyższych sfer?}
+{2007}{Czy ostatnio wydarzyło się coś niezwykle ciekawego, proszę pani?}
+{2008}{Czy ostatnio wydarzyło się tu coś niezwykle ciekawego?}
+{2009}{Czy wydarzyło się coś ważnego, o czym warto wiedzieć, proszę pani?}
+{2010}{Czy jest coś istotnego, o czym warto mi powiedzieć, proszę pani?}
+{2011}{Czy przypadkiem znasz najnowsze wieści i plotki?}
+
+// priest
+{2050}{Szukam informacji.}
+{2051}{Czy doszły do ciebie jakieś pogłoski?}
+{2052}{Czy słyszała pani coś ciekawego?}
+{2053}{Czy słyszała pani jakieś ciekawe historie?}
+{2054}{Jakie są nowiny?}
+{2055}{Wie pani więcej niż większość ludzi. Jakie są nowiny?}
+{2056}{Czy dzieje się coś, o czym warto wiedzieć, proszę pani?}
+
+// wizard
+{2100}{Czy udało ci się wywróżyć jakieś godne uwagi informacje?}
+{2101}{Czy słyszałaś w podróżach coś ciekawego?}
+{2102}{Jakieś wieści z magicznych kręgów?}
+{2103}{Masz ucho do wyławiania ważnych wieści. Co słychać?}
+{2104}{Czy dzieje się coś niepokojącego, o czym warto wiedzieć, proszę pani?}
+{2105}{Jakie są dziś nowiny, proszę pani?}
+{2106}{Czy ma pani jakieś interesujące wieści?}
+
+// technologist
+{2150}{Jakieś wieści lub plotki, proszę pani?}
+{2151}{Słyszałaś może coś ciekawego?}
+{2152}{Czy krążą ostatnio jakieś interesujące pogłoski?}
+{2153}{Czy słyszała pani ostatnio jakieś wieści?}
+{2154}{Czy jest coś przydatnego, o czym warto wiedzieć?}
+{2155}{Co słychać u mistrzów przemysłu?}
+{2156}{Jakimi wieściami może się pani podzielić?}
+{2157}{Jakie są dziś nowiny, proszę pani?}
+{2158}{Doszły do ciebie ostatnio jakieś ciekawe wieści?}
+
+// shopkeeper
+{2200}{Jakieś ciekawe wieści?}
+{2201}{O czym się tu mówi ostatnio?}
+{2202}{Czy słyszałaś ostatnio coś ciekawego?}
+{2203}{Doszły do ciebie ostatnio jakieś wieści?}
+{2204}{Krążą ostatnio jakieś ciekawe plotki?}
+{2205}{Jakieś pogłoski ze szlaków handlowych?}
+{2206}{Co się tutaj dzieje?}
+{2207}{Co się tutaj dzieje?}
+{2208}{Jakie pogłoski tutaj krążą?}
+{2209}{O czym się teraz plotkuje, proszę pani?}
+{2210}{Może podzieli się pani miejskimi plotkami, miła pani?}
+{2211}{Czy jest coś wartościowego, o czym warto wiedzieć?}
+
+// guard
+{2250}{Doszły cię może jakieś słuchy, gdy stałaś na straży?}
+{2251}{Czy dzieje się coś ciekawego?}
+{2252}{Słyszałaś może coś ciekawego?}
+{2253}{Co się tutaj dzieje?}
+{2254}{Co się tutaj dzieje?}
+{2255}{Jakież to wieści obiegają ulice?}
+{2256}{Czy jest coś, o czym warto wiedzieć?}
+{2257}{Czy jest tu coś, na co trzeba uważać?}
+{2258}{Czy jest coś istotnego, o czym warto wiedzieć?}
+{2259}{Czy są jakieś istotne wieści, o których warto wiedzieć?}
+
+// city_dweller
+{2300}{Co słychać w mieście?}
+{2301}{Słyszałaś może coś ciekawego?}
+{2302}{Co się tutaj dzieje?}
+{2303}{Jakieś wieści?}
+{2304}{Czy jest coś szczególnego, o czym warto wiedzieć?}
+
+// villager
+{2350}{Czy dzieje się tu coś godnego wzmianki?}
+{2351}{Dzieje się coś ostatnio?}
+{2352}{Czy słyszała pani jakieś pogłoski?}
+{2353}{Słyszałaś może coś ciekawego?}
+{2354}{Czy wydarzyło się coś w okolicy?}
+{2355}{Co się tutaj dzieje, miła pani?}
+{2356}{Czy ostatnio dotarły tu jakieś wieści?}
+{2357}{Ma pani dla mnie jakieś plotki?}
+{2358}{Niewiele tu się dzieje, nieprawdaż?}
+{2359}{Jak sądzisz? Dzieje się ostatnio coś niezwykłego?}
+{2360}{Jaka plotka krąży ostatnio?}
+{2361}{Czy wydarzyło się coś niezwykłego, o czym warto wiedzieć, proszę pani?}
+
+// beggar
+{2400}{Słyszysz pewnie wiele różnych plotek.}
+{2401}{Czy słyszysz wiele plotek?}
+{2402}{Słyszałaś może coś ciekawego?}
+{2403}{Doszło do twych uszu coś, co byłoby warte uwagi?}
+{2404}{Czy doszły do pani jakieś pogłoski?}
+{2405}{Co się tutaj dzieje?}
+{2406}{O czym ostatnio plotkują w zaułkach?}
+{2407}{Dzieje się coś niezwykłego?}
+{2408}{Jakie masz dziś dla mnie plotki?}
+{2409}{Czy wydarzyło się coś, o czym warto wiedzieć?}
+
+// thief
+{2450}{O czym się ostatnio gada po ulicach?}
+{2451}{Dzieje się tu coś w ogóle?}
+{2452}{Czy słyszała pani jakieś pogłoski?}
+{2453}{Słyszałaś może coś ciekawego?}
+{2454}{Czy wydarzyło się coś w okolicy?}
+{2455}{Co się tutaj dzieje, miła pani?}
+{2456}{Czy ostatnio dotarły tu jakieś wieści?}
+{2457}{Ma pani dla mnie jakieś plotki?}
+{2458}{Niewiele tu się dzieje, nieprawdaż?}
+{2459}{Jak sądzisz? Dzieje się tu ostatnio coś niezwykłego?}
+{2460}{Jaka plotka krąży ostatnio?}
+{2461}{Czy wydarzyło się coś niezwykłego, o czym warto wiedzieć, proszę pani?}
+
+
+// bandit
+{2500}{Doszły cię jakieś nowe pogłoski?}
+{2501}{Szukam informacji, proszę pani.}
+{2502}{Czy słyszałaś ostatnio coś dobrego?}
+{2503}{Co się ostatnio dzieje w okolicy?}
+{2504}{Dowiedziałaś się może czegoś ciekawego?}
+{2505}{Doszły do ciebie jakieś pogłoski?}
+{2506}{Czy są tu jakieś kłopoty, o których warto wiedzieć?}
+
+
+
+// Insult messages start at 3000. Each class gets 50 messages starting
+// on multiples of 50
+
+// noble
+{3000}{W twoim przypadku chów wsobny jest aż nazbyt oczywisty.}
+{3001}{Jeśli niewiedza jest źródłem rozkoszy, musisz być najszczęśliwszą osobą na świecie.}
+{3002}{Twój intelekt mógłby konkurować z narzędziami ogrodniczymi.}
+{3003}{Jesteś oślizgłym, skamlącym, wijącym się na brzuchu bezkręgowcem!}
+{3004}{Jest pani drżącą, tchórzliwą arystokratką.}
+{3005}{Przez ciebie jakaś wioska nie ma swojego głupka.}
+{3006}{Jesteś klasycznym przypadkiem inwersji czaszkowo-odbytniczej.}
+{3007}{Łaskawy los sprawił, że obce są ci cierpienia, które niesie inteligencja.}
+{3008}{Masz poważne urojenia na temat własnych kompetencji.}
+{3009}{Jesteś urocza jak zdechła mysz w bochenku chleba.}
+
+// priest
+{3050}{Zajrzyj w głąb duszy. Może jakąś znajdziesz.}
+{3051}{Mózg masz z piór, a serce z ołowiu.}
+{3052}{Wygląda na to, że sama doszłaś do wszystkiego, a teraz oddajesz cześć własnej stwórczyni.}
+{3053}{Zamiast serca nosisz guz zgniłych zasad.}
+{3054}{Nie ma w tobie niczego, czego nie naprawiłaby reinkarnacja.}
+{3055}{Czy twoją pracą jest rozsiewanie niewiedzy?}
+{3056}{Masz miękkie serce... i równie miękką głowę.}
+
+// wizard
+{3100}{Magia musi jednak wypaczać umysły, skoro jesteś aż tak tępa.}
+{3101}{Nic nie wieje przez wiatraki twojego umysłu.}
+{3102}{Jesteś tylko kratownicą dla żylaków.}
+{3103}{Zdarzało mi się widzieć ludzi takich jak ty, ale trzeba było zapłacić za wstęp.}
+{3104}{Myśli zdają się odbijać echem między twoimi uszami.}
+{3105}{Twój rozum udał się na bezterminowy urlop.}
+{3106}{Widzę, że głowę masz tylko po to, żeby ci do szyi nie napadało.}
+{3107}{Jesteś legendą we własnym mniemaniu.}
+{3108}{Masz tak wspaniały umysł, że żadna myśl nie śmie go splamić.}
+{3109}{Słuchanie ciebie przypomina brodzenie w kleju.}
+{3110}{Dużo gadania, żadnej myśli.}
+{3111}{Nikt nie zrobi z ciebie idiotki. Sama to zrobiłaś.}
+
+// technologist
+{3150}{Chyba przeskoczył ci trybik w mózgu.}
+{3151}{Czy ktoś cię uderzył w głowę kluczem francuskim czy czymś podobnym?}
+{3152}{Mam więcej rozumu, niż ty zdajesz się mieć.}
+{3153}{Zdarły się nam zęby w trybiku mózgownicy, co?}
+{3154}{Zapomniałaś dziś rano naoliwić mózgownicę, co?}
+{3155}{Brakuje ci paru woltów do progu zadziałania.}
+{3156}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+{3157}{Masz tak otwarty umysł, że myśli gładko przez niego przelatują.}
+{3158}{Masz biegunkę słów i zatwardzenie myśli.}
+{3159}{Jesteś bystra jak przednia krawędź kulki łożyskowej.}
+{3160}{Twoja wyobraźnia przypomina skrzydła strusia.}
+
+// shopkeeper
+{3200}{Ależ z ciebie głupia kobieta.}
+{3201}{Twoje towary są najwyraźniej przeznaczone dla pijanych głupców.}
+{3202}{Kiedyś byłaś młoda i głupia. Teraz nie jesteś już młoda.}
+{3203}{Nie mogę się zdecydować. Jesteś głuptaską czy półgłówkiem?}
+{3204}{Widzę, że fakty łatwo wprawiają cię w zakłopotanie.}
+{3205}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+
+// guard
+{3250}{Nazwanie cię głupią byłoby obrazą dla głupich ludzi.}
+{3251}{Kłapiesz tak szybko gębą, że twój mózg już nie nadąża.}
+{3252}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+{3253}{Widzę, że masz coś nie tak z plecami - brak ci kręgosłupa.}
+{3254}{Jeśli to, czego nie wiesz, nie może cię zranić, jesteś niezwyciężona.}
+{3255}{Nie mam wątpliwości, że nie jesteś tak głupia, jak wyglądasz. Nikt nie mógłby być aż tak głupi.}
+
+
+// city_dweller
+{3300}{Twój umysł tryska świeżością. I nic dziwnego, w końcu go nie używasz.}
+{3301}{Twój umysł ma urlop, za to twoja gęba pracuje w nadgodzinach.}
+{3302}{Nie dostałabyś nawet pracy jako cel dla plutonu egzekucyjnego.}
+{3303}{Nie mam wątpliwości, że nie jesteś tak głupia, jak wyglądasz. Nikt nie mógłby być aż tak głupi.}
+{3304}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+{3305}{Jesteś głupia jak słup.}
+
+// villager
+{3350}{Widzę, że fakty łatwo wprawiają cię w zakłopotanie.}
+{3351}{Jesteś bystra jak worek pełen mokrych myszy.}
+{3352}{Kiedy idziesz do czytającego w myślach, dostajesz zniżkę o połowę?}
+{3353}{Masz inteligencję muszki.}
+{3354}{Jesteś głupia jak bydło.}
+{3355}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+
+
+// beggar
+{3400}{Widzę, że fakty łatwo wprawiają cię w zakłopotanie.}
+{3401}{Jeśli niewiedza jest rozkoszą, musisz przeżywać ciągły orgazm.}
+{3402}{Myślenie nie jest twoją mocną stroną, prawda?}
+{3403}{Jesteś żywym dowodem, że obornikowi mogą wyrosnąć nogi i że może chodzić.}
+{3404}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+
+
+// thief
+{3450}{Widzę, że fakty łatwo wprawiają cię w zakłopotanie.} 
+{3451}{Założę się, że masz czyste sumienie. Nigdy go nie używasz.}
+{3452}{Masz wszystkie cechy psa, oprócz lojalności.}
+{3453}{Gdyby mózg był smalcem, nie starczyłoby ci go do natłuszczenia patelni.}
+{3454}{Niesamowite! Nie przyszłoby mi do głowy, że człowiek może żyć bez mózgu.}
+{3455}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+
+// bandit
+{3500}{Chyba oberwałaś w głowę o jeden raz za dużo.}
+{3501}{Dopadło cię trochę wodogłowia, co?}
+{3502}{Do diabła! Jesteś zwykłą pożeraczką rzepy!}
+{3503}{Dopiero co wylazłaś spod kamienia, co?}
+{3504}{Ty żałosna, fałszywa gnido!}
+{3505}{Pani to kanalia o plugawym języku!}
+{3506}{Ty przeklęta kanalio!}
+{3507}{Jesteś dobrym przykładem tego, dlaczego niektóre zwierzęta zjadają własne młode.}
+

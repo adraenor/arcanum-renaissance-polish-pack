@@ -1,0 +1,40 @@
+{1}{Stać! Co ty tu robisz o tej porze?}{Stać! Co ty tu robisz o tej porze?}{}{}{}{}
+{2}{Wybacz, że ci przeszkadzam. Jakoś ciężko mi było zasnąć. Gdzie jestem?}{}{5}{}{7}{}
+{3}{Tak tylko tędy przechodzę. Wybacz, że ci przeszkadzam.}{}{5}{gf2225 1}{36}{}
+{4}{E:}{}{5}{}{0}{}
+{5}{Ja przepraszać. Ja tylko chodzić, ja nie móc spać. Co być to miejsce?}{}{-4}{}{7}{}
+{6}{E:}{}{-4}{}{0}{}
+{7}{To najpilniej strzeżone więzienie Kaladonu. To właśnie tu siedzą nasi najsłynniejsi i najgroźniejsi przestępcy. A teraz opuść ten teren. Nie zmuszaj mnie do użycia siły.}{To najpilniej strzeżone więzienie Kaladonu. To właśnie tu siedzą nasi najsłynniejsi i najgroźniejsi przestępcy. A teraz opuść ten teren. Nie zmuszaj mnie do użycia siły.}{}{}{}{re -5}
+{8}{Doszły mnie słuchy, że trzymacie tu JT Morgana.}{}{5}{tr14 1}{11}{}
+{9}{E:}{}{5}{}{0}{}
+{10}{E:}{}{-4}{}{0}{}
+{11}{Tak, zaiste. Niesławny pan Morgan odsiaduje wyrok za tymi drzwiami.}{Tak, zaiste. Niesławny pan Morgan odsiaduje wyrok za tymi drzwiami.}{}{}{}{}
+{12}{Założę się, że masz z nim sporo kłopotów... Te jego ślusarskie umiejętności i inne takie... }{}{5}{}{15}{}
+{13}{Mogę wejść do środka i rzucić na niego okiem? Nigdy wcześniej nie zdarzyło mi się zobaczyć prawdziwego kryminalisty.}{}{5}{}{22}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{Niekoniecznie. Odkąd postanowił włamać się do królewskiego pałacu, zaostrzono środki bezpieczeństwa, by zapewnić mu długi pobyt. Poza tym nie może być aż tak dobry, jak głoszą plotki. W końcu go złapano, prawda?}{Niekoniecznie. Odkąd postanowił włamać się do królewskiego pałacu, zaostrzono środki bezpieczeństwa, by zapewnić mu długi pobyt. Poza tym nie może być aż tak dobry, jak głoszą plotki. W końcu go złapano, prawda?}{}{}{}{}
+{16}{Nie boicie się więc, że może uciec?}{}{5}{}{19}{}
+{17}{E:}{}{5}{}{0}{}
+{18}{Wróg Kaladonu! Wróg Kaladonu! Śmierć zdrajcy!}{Wróg Kaladonu! Wróg Kaladonu! Śmierć zdrajczyni!}{}{}{}{re-15}
+{19}{Wcale nie. Jak już mówiłem, to najpilniej strzeżone więzienie Kaladonu. Jest pod stałą strażą. Co więcej, zamek w jego celi ma najmocniejszy i najbardziej skomplikowany mechanizm, jaki kiedykolwiek widziałem. Nadworny wynalazca skonstruował go specjalnie dla pana Morgana.}{Wcale nie. Jak już mówiłem, to najpilniej strzeżone więzienie Kaladonu. Jest pod stałą strażą. Co więcej, zamek w jego celi ma najmocniejszy i najbardziej skomplikowany mechanizm, jaki kiedykolwiek widziałem. Nadworny wynalazca skonstruował go specjalnie dla pana Morgana.}{}{}{}{}
+{20}{Jak można się z nim zobaczyć?}{}{5}{}{22}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{22}{Zgodnie z rozkazem Króla, pan Morgan nie może przyjmować żadnych gości.}{Zgodnie z rozkazem Króla, pan Morgan nie może przyjmować żadnych gości.}{}{}{}{}
+{23}{Żadnych, ale to żadnych gości? Przecież to go wykończy psychicznie.}{}{5}{}{25}{re -5}
+{24}{E:}{}{5}{}{0}{}
+{25}{Może go odwiedzać tylko jedna osoba. Jego matka, pani Morgan, może regularnie odwiedzać syna, by upewnić się, że wszystko z nim w porządku.}{Może go odwiedzać tylko jedna osoba. Jego matka, pani Morgan, może regularnie odwiedzać syna, by upewnić się, że wszystko z nim w porządku.}{}{}{}{}
+{26}{Aha. Mieszka gdzieś tu w pobliżu?}{}{5}{}{28}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{Niedaleko. Mieszka w swej rezydencji, w Roseburgu.}{Niedaleko. Mieszka w swej rezydencji, w Roseburgu.}{}{}{}{gf2225 1}
+{29}{No cóż. Sądzę, że przyjdzie mi z nią porozmawiać...}{}{5}{}{32}{re -10}
+{30}{To doprawdy interesująca opowieść. Dziękuję za poświęcony mi czas. Do widzenia.}{}{5}{}{0}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{A niby w jakiej sprawie? Czyżbyś sympatyzował z wrogiem Kaladonu!?!}{A niby w jakiej sprawie? Czyżbyś sympatyzowała z wrogiem Kaladonu!?!}{}{}{}{}
+{33}{Uch... Nie! Skądże! Nie o to chodzi. Muszę już iść... Do widzenia.}{}{5}{}{36}{}
+{34}{A co cię to obchodzi, z kim chcę rozmawiać?}{}{5}{}{}{co, fl 18}
+{35}{E:}{}{5}{}{0}{}
+{36}{Lepiej dla ciebie, żebyś stąd odszedł, nieznajomy. Żebym cię tu więcej nie złapał...}{Lepiej dla ciebie, żebyś stąd odeszła, nieznajoma. Żebym cię tu więcej nie złapał...}{}{}{}{re -5}
+{37}{E:}{}{5}{}{0}{}
+{38}{}{}{}{}{}{}
+{39}{}{}{}{}{}{}
+

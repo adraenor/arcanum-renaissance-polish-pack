@@ -1,0 +1,171 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Moje uszanowanie, dobra kobieto. Mogę zapytać, jak ci na imię?}{}{5}{lf1 0, re 41}{46}{}
+{3}{Pani! To nie było zbyt miłe!}{}{5}{lf1 0, re -40}{27}{}
+{4}{Moje uszanowanie, pani Morgan. Jesteś matką J.T. Morgana, czyż nie?}{}{5}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{5}{Moje uszanowanie, pani Morgan.}{}{5}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{6}{Ach... Pani Morgan. Znów się spotykamy...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{7}{Ach... Pani Morgan. Znów się spotykamy...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{8}{Ach... Pani Morgan. Znów się spotykamy...}{}{5}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{9}{Moja umiejętność jest już na wyższym poziomie, pani Morgan...}{}{5}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{10}{Moja umiejętność jest już na wyższym poziomie, pani Morgan...}{}{5}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{11}{Pomogę J.T.}{}{5}{qu1112 1}{114}{}
+{12}{Jeszcze nie udało mi się dostarczyć J.T. jego narzędzi.}{}{5}{qu1112 2}{138}{}
+{13}{Mam dla pani pakunek, pani Morgan.}{}{5}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{14}{Ja mieć paczka dla ciebie, paniusia Morgan.}{}{-4}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{15}{Hej, paniusia! Jak ty się nazywać?}{}{-4}{re 41}{27}{}
+{16}{Hej, paniusia! To nie być miłe...}{}{-4}{re -40}{27}{}
+{17}{Paniusia Morgan? Ty być matka Jot Te, taa?}{}{-4}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{18}{Uch... Cześć, paniusia Morgan.}{}{-4}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{19}{Ja być z powrotem, paniusia Morgan.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{20}{Ja być z powrotem, paniusia Morgan.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{21}{Ja być z powrotem, paniusia Morgan.}{}{-4}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{22}{Ja mieć dobre umijękności teraz, paniusia Morgan.}{}{-4}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{23}{Ja mieć dobre umijękności teraz, paniusia Morgan.}{}{-4}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{24}{Chcieć pomóc Jot Te.}{}{-4}{qu1112 1}{114}{}
+{25}{Ja jeszcze nie dać Jot Te jego rzeczy.}{}{-4}{qu1112 2}{138}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{No, no, odważny jesteś! ...Wchodząc tak sobie do cudzego domu, bez pukania! Gdzie się podziały twoje maniery?!?}{No, no, odważna jesteś! ...Wchodząc tak sobie do cudzego domu, bez pukania! Gdzie się podziały twoje maniery?!?}{}{}{}{}
+{28}{Wybacz. Szukam pani Morgan.}{}{5}{gf 2225 1, lf1 0}{46}{re +10}
+{29}{Wybacz, pani. Jestem tu od niedawna. Czy mogę zapytać, jak ci na imię?}{}{5}{lf1 0, gf2225 0}{46}{re +5}
+{30}{To tak witasz gościa? ...Gdzie się podziały twoje maniery?!?}{}{5}{}{35}{re -10}
+{31}{Ma co? Ja nie mieć ma co? Uch...  Co?}{}{-4}{}{35}{re -10}
+{32}{Ja przepraszać. Ja szukać paniusia Murkan.}{}{-4}{gf 2225 1, lf1 0}{46}{re +10}
+{33}{Ja przepraszać. Być tu krótko. Kto ty być?}{}{-4}{lf1 0, gf2225 0}{46}{re +5}
+{34}{E:}{}{1}{}{0}{}
+{35}{Kretyn! Wynoś się stąd natychmiast, inaczej będę zmuszona wezwać straż!}{Kretynka! Wynoś się stąd natychmiast, inaczej będę zmuszona wezwać straż!}{}{}{}{}
+{36}{Proszę, chcę tylko spytać o twoje imię...}{}{5}{gf2225 1}{46}{}
+{37}{Proszę, chcę tylko spytać o twoje imię...}{}{5}{gf2225 0}{64}{}
+{38}{Widzę, że nie grzeszysz zbytnią mądrością... Giń, bezczelna kobieto!}{}{5}{}{}{re -20, co, fl 45}
+{39}{Szkoda mi czasu na słuchanie, jak mnie obrażasz! Żegnaj!}{}{5}{}{0}{re -10}
+{40}{Pchoosze... Chcieć znać twooje imię...}{}{-4}{gf2225 1}{46}{}
+{41}{Pchoosze... Chcieć znać twooje imię...}{}{-4}{gf2225 0}{64}{}
+{42}{Uch, och... Dobra. Ja iść sobie. Ja przepraszać.}{}{-4}{}{0}{re +10}
+{43}{Ty nie być miła. Ja cię skrzywdzić...}{}{-4}{}{}{re -20, co, fl 45}
+{44}{E:}{}{1}{}{0}{}
+{45}{Ratunku! Niech mi ktoś pomoże!}{Ratunku! Niech mi ktoś pomoże!}{}{}{}{}
+{46}{Och. Oczywiście. Jestem pani Morgan.}{Och. Oczywiście. Jestem pani Morgan.}{}{}{}{lf1 1}
+{47}{Och, bogom niech będą dzięki! Właśnie ciebie szukam.}{}{5}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{48}{Mogę ci zadać kilka pytań?}{}{5}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{49}{Zechcesz poświęcić mi chwilę czasu?}{}{5}{gf2225 0, gf2278 0}{54}{}
+{50}{Och, suuper! Ja cię szukać!}{}{-4}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{51}{Uch... Ja móc coś spytać?}{}{-4}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{52}{Uch... Ja móc coś spytać, pchooszę?}{}{-4}{gf2225 0, gf2278 0}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Borykam się właśnie z pewnym małym problemem. Obawiam się, że nie znajdę dla ciebie czasu. Wybacz, że tak źle cię przyjęłam. Do widzenia.}{Borykam się właśnie z pewnym małym problemem. Obawiam się, że nie znajdę dla ciebie czasu. Wybacz, że tak źle cię przyjęłam. Do widzenia.}{}{}{}{}
+{55}{Mogę ci jakoś pomóc?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{56}{Mogę ci jakoś pomóc?}{}{5}{tr14 2, sk 14 18}{161}{}
+{57}{Może ja pomóc?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{58}{Może ja pomóc?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Och, musiały cię zesłać niebiosa. Nawet nie wiesz, jak jestem ci wdzięczna za to, że wyrwałeś mojego J.T. z tego złego miejsca! Czekałam na ciebie. Proszę, przyjmij ode mnie ten prezent. To pierścień, który należał niegdyś do ojca J.T. Jeśli go włożysz na palec, będziesz mógł się poruszać jeszcze ciszej. Noś go z moim błogosławieństwem! I niech bogowie zerkają na ciebie przychylnym okiem! Jeszcze raz bardzo dziękuję. Wierz mi, nie masz nawet pojęcia, jak bardzo jestem szczęśliwa.}{Och, musiały cię zesłać niebiosa. Nawet nie wiesz, jak jestem ci wdzięczna za to, że wyrwałaś mojego J.T. z tego złego miejsca! Czekałam na ciebie. Proszę, przyjmij ode mnie ten prezent. To pierścień, który należał niegdyś do ojca J.T. Jeśli go włożysz na palec, będziesz się mogła poruszać jeszcze ciszej. Noś go z moim błogosławieństwem! I niech bogowie zerkają na ciebie przychylnym okiem! Jeszcze raz bardzo dziękuję. Wierz mi, nie masz nawet pojęcia, jak bardzo jestem szczęśliwa.}{}{}{}{in -2819}
+{61}{Dziękuję. Twój syn to prawdziwy Mistrz. Cieszy mnie, że udało się pomóc.}{}{5}{}{0}{}
+{62}{Dzięki. Twój syn dobry w otwieraniu zamków! Ja się cieszyć, ja pomóc. Pa, pa.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Wybacz, że cię tak chłodno przyjęłam, ale borykam się właśnie z pewnym małym problemem. Obawiam się, że nie znajdę dla ciebie czasu. Do widzenia.}{Wybacz, że cię tak chłodno przyjęłam, ale borykam się właśnie z pewnym małym problemem. Obawiam się, że nie znajdę dla ciebie czasu. Do widzenia.}{}{}{}{}
+{65}{Mogę ci jakoś pomóc?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{66}{Mogę ci jakoś pomóc?}{}{5}{tr14 2, sk 14 18}{161}{}
+{67}{Może ja pomóc?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{68}{Może ja pomóc?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{[Powoli lustruje cię wzrokiem.] Wygląda na to, że nie należysz do zbytnio doświadczonych osób. Obawiam się, że raczej mi się nie przydasz. Choć mimo wszystko dziękuję za szczere chęci. Do widzenia.}{[Powoli lustruje cię wzrokiem.] Wygląda na to, że nie należysz do zbytnio doświadczonych osób. Obawiam się, że raczej mi się nie przydasz. Choć mimo wszystko dziękuję za szczere chęci. Do widzenia.}{}{}{}{}
+{71}{E:}{}{5}{}{0}{}
+{72}{[Podejrzliwie] Szukasz mnie? A czemuż to mnie szukasz?}{[Podejrzliwie] Szukasz mnie? A czemuż to mnie szukasz?}{}{}{}{}
+{73}{Pilnujący J.T. strażnik wspomniał, że jesteś jedyną osobą, która może odwiedzać syna.}{}{5}{}{77}{}
+{74}{Powiedziano mi, że tylko ty możesz odwiedzać J.T.}{}{5}{}{77}{}
+{75}{Ten strażnik w Kalodon mówić, że tylko paniusia Murkan móc widzieć Jot Te. }{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Tak.}{Tak.}{}{}{}{}
+{78}{Naszła mnie myśl, czy nie mógłby mnie nieco podszkolić...}{}{5}{}{82}{}
+{79}{Nie wiesz, jak ci współczuję... tego, że twój syn stał się takim ścierwem!}{}{5}{}{}{co, fl 45}
+{80}{Ja chcieć być mistrz jak Jot Te. On mnie szkolić.}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{To chyba nie będzie zbyt proste, zwłaszcza jeśli weźmiemy pod uwagę kłopotliwe położenie w jakim się znalazł, nie sądzisz?}{To chyba nie będzie zbyt proste, zwłaszcza jeśli weźmiemy pod uwagę kłopotliwe położenie w jakim się znalazł, nie sądzisz?}{}{}{}{}
+{83}{Tak. Ale może mogę jakoś pomóc?}{}{5}{tr14 1, tr14 -1}{122}{}
+{84}{Masz rację. Mam jednak nadzieję, że może uda mi się na coś tobie przydać.}{}{5}{tr14 2, sk14 -17}{124}{}
+{85}{Masz rację. Mam jednak nadzieję, że może uda mi się na coś tobie przydać.}{}{5}{tr14 2, tr14 -2, sk14 18}{92}{}
+{86}{Tak. Może jednak jestem w stanie zrobić coś, by temu zaradzić...}{}{5}{tr14 2, tr14 -2, sk14 18}{96}{}
+{87}{Może ja pomóc?}{}{-4}{tr14 1, tr14 -1}{122}{}
+{88}{Taaa... Ale może ja pomóc Paniusia Murkan i Jot Te?}{}{-4}{tr14 2, sk14 -17}{124}{}
+{89}{Taaa... Ale może ja pomóc Paniusia Murkan i Jot Te?}{}{-4}{tr14 2, tr14 -2, sk14 18}{92}{}
+{90}{Może ja pomóc?}{}{-4}{tr14 2, tr14 -2, sk14 18}{96}{}
+{91}{E:}{}{1}{}{0}{}
+{92}{Przydać mi się? W jaki sposób?}{Przydać mi się? W jaki sposób?}{}{}{}{}
+{93}{Być może da się coś zrobić, by wybawić go z tej "kłopotliwej sytuacji".}{}{5}{}{96}{}
+{94}{Może ja pomóc?}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Rozumiem. Jeśli jednak jesteś w stanie mi pomóc... czego byś oczekiwał w zamian?}{Rozumiem. Jeśli jednak jesteś w stanie mi pomóc... czego byś oczekiwała w zamian?}{}{}{}{}
+{97}{Chcę jedynie, by J.T. wyszkolił mnie do stopnia mistrzowskiego.}{}{5}{}{100}{}
+{98}{Ja chcieć być mistrz jak Jot Te. On mnie szkolić.}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Hmm. Jest w stanie cię wyszkolić...}{Hmm. Jest w stanie cię wyszkolić...}{}{}{}{}
+{101}{Sądzę, że to niewielka prośba, zważywszy na ryzyko, które podejmuję...}{}{5}{}{104}{}
+{102}{Ja wiele nie prosić... A to być dużo niebezpieczeństw...}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Sądzę, że mógłbyś tu jakoś pomóc. Czekaj, daj mi choć chwilę pomyśleć... [Przerywa na chwilę, tonąc we własnych myślach, po czym z nagła jej postać zdaje się wyraźniejsza, jakby spłynęło na nią natchnienie.] Już wiem! A teraz słuchaj uważnie...}{Sądzę, że mogłabyś tu jakoś pomóc. Czekaj, daj mi choć chwilę pomyśleć... [Przerywa na chwilę, tonąc we własnych myślach, po czym z nagła jej postać zdaje się wyraźniejsza, jakby spłynęło na nią natchnienie.] Już wiem! A teraz słuchaj uważnie...}{}{}{}{}
+{105}{Tak?}{}{5}{}{108}{}
+{106}{Uch... taak?}{}{-4}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Mam zestaw narzędzi ślusarskich, którymi posługuje się J.T. Gdybyś mógł mu je dostarczyć, sądzę, że udałoby mu się wyrwać z tamtego miejsca. Podejmiesz się tego zadania?}{Mam zestaw narzędzi ślusarskich, którymi posługuje się J.T. Gdybyś mogła mu je dostarczyć, sądzę, że udałoby mu się wyrwać z tamtego miejsca. Podejmiesz się tego zadania?}{}{}{}{qu1112 1}
+{109}{Podołam temu. Ale czy możesz mi zagwarantować, że mnie wyszkoli?}{}{5}{}{114}{re +5}
+{110}{Nie wiem, czy podołam takiemu zadaniu. Jeszcze się nad tym zastanowię.}{}{5}{}{0}{}
+{111}{Uch... Taak. Ale on ja szkolić?}{}{-4}{}{114}{re +5}
+{112}{Uch... Moooże. Ja o tym pomyśleć.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Och, dziękuję! Jutro, jak tylko słonko wzejdzie, udam się do niego i powiem mu o naszej umowie. Daję ci moje słowo, jakem jego matka. Jeśli zaniesiesz mu te narzędzia, udzieli ci tego szkolenia.}{Och, dziękuję! Jutro, jak tylko słonko wzejdzie, udam się do niego i powiem mu o naszej umowie. Daję ci moje słowo, jakem jego matka. Jeśli zaniesiesz mu te narzędzia, udzieli ci tego szkolenia.}{}{}{}{}
+{115}{Umowa stoi. Ufam ci, pani.}{}{5}{}{118}{}
+{116}{Doobra. Ja ufać Jot Te i paniusia Murkan.}{}{-4}{}{118}{}
+{117}{E:}{}{1}{}{0}{}
+{118}{Jeszcze kilka rad na koniec. Będziesz musiał się jakoś przedostać przez kilka zamkniętych na klucz drzwi, a do tego ominąć straże. Musisz być ostrożny do granic możliwości i wycisnąć ze swych umiejętności wszystko. Ale wiedz też, że strażnik, który ma nocną zmianę, to dość prymitywny, leniwy osobnik. To coś, co być może uda ci się wykorzystać. A może i nie... Oto wspomniane wcześniej narzędzia. Proszę, wydostań mego syna z tego parszywego miejsca! Dziękuję.}{Jeszcze kilka rad na koniec. Będziesz musiała się jakoś przedostać przez kilka zamkniętych na klucz drzwi, a do tego ominąć straże. Musisz być ostrożna do granic możliwości i wycisnąć ze swych umiejętności wszystko. Ale wiedz też, że strażnik, który ma nocną zmianę, to dość prymitywny, leniwy osobnik. To coś, co być może uda ci się wykorzystać. A może i nie... Oto wspomniane wcześniej narzędzia. Proszę, wydostań mego syna z tego parszywego miejsca! Dziękuję.}{}{}{}{qu1112 2, in -5659}
+{119}{Dobrze, pójdę już. I obiecuję, że go uwolnię.}{}{5}{}{0}{}
+{120}{Ja iść! On być wolny szybko!}{}{-4}{}{0}{}
+{121}{E:}{}{1}{}{0}{}
+{122}{[Powoli lustruje cię wzrokiem.] Wygląda na to, że nie należysz do zbytnio doświadczonych osób. Kaladońskie więzienie, w którym trzymany jest J.T., to doskonale strzeżone miejsce. Obawiam się, iż póki nie rozwiniesz lepiej swych umiejętności, na zbyt wiele się nam nie przydasz. Wróć, gdy już będziesz w stanie podołać zadaniu.}{[Powoli lustruje cię wzrokiem.] Wygląda na to, że nie należysz do zbytnio doświadczonych osób. Kaladońskie więzienie, w którym trzymany jest J.T., to doskonale strzeżone miejsce. Obawiam się, iż póki nie rozwiniesz lepiej swych umiejętności, na zbyt wiele się nam nie przydasz. Wróć, gdy już będziesz w stanie podołać zadaniu.}{}{}{}{lf2 1}
+{123}{E:}{}{1}{}{0}{}
+{124}{[Powoli lustruje cię wzrokiem.] Na zbytnio doświadczonego to mi nie wyglądasz. Kaladońskie więzienie, w którym trzymany jest J.T., to doskonale strzeżone miejsce. Obawiam się, że twe obecne umiejętności mogłyby się okazać niewystarczające.}{[Powoli lustruje cię wzrokiem.] Na zbytnio doświadczoną to mi nie wyglądasz. Kaladońskie więzienie, w którym trzymany jest J.T., to doskonale strzeżone miejsce. Obawiam się, że twe obecne umiejętności mogłyby się okazać niewystarczające.}{}{}{}{lf2 1}
+{125}{Ależ pani! Jestem ekspertem w ślusarstwie!}{}{5}{}{128}{}
+{126}{Ja być ekspert!}{}{-4}{}{128}{}
+{127}{E:}{}{1}{}{0}{}
+{128}{Tak. Sądzę jednakże, że jak na razie dysponujesz zbyt niskimi umiejętnościami, by przejść trening mistrzowski. Może powinieneś jeszcze nieco poćwiczyć...?}{Tak. Sądzę jednakże, że jak na razie dysponujesz zbyt niskimi umiejętnościami, by przejść trening mistrzowski. Może powinnaś jeszcze nieco poćwiczyć...?}{}{}{}{}
+{129}{Też tak sądzę. Przydałoby mi się jeszcze nieco praktyki. Niedługo wrócę!}{}{5}{}{0}{}
+{130}{Jak śmiesz mnie tak obrażać?!}{}{5}{}{}{co, fl 45}
+{131}{Uch... Doobra. Ja iść więcej kwiczyć. Ja wrócić!}{}{-4}{}{0}{}
+{132}{Ty JA tak nie mówić!  Ja cię skrzywdzić...}{}{-4}{}{}{co, fl 45}
+{133}{E:}{}{1}{}{0}{}
+{134}{Rzeczywiście...}{Rzeczywiście...}{}{}{}{}
+{135}{Chcę jakoś wybawić twego syna z tych opresji.}{}{5}{}{96}{}
+{136}{Chcieć pomóc Jot Te.}{}{-4}{}{96}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Proszę, zanieś mu je tak szybko, jak to tylko możliwe. Nie mogę znieść myśli, że gnije on w takim okropnym miejscu!}{Proszę, zanieś mu je tak szybko, jak to tylko możliwe. Nie mogę znieść myśli, że gnije on w takim okropnym miejscu!}{}{}{}{}
+{139}{Domyślam się, co czujesz, pani. Pospieszę się.}{}{5}{}{0}{}
+{140}{Doobra. Ja iść!}{}{-4}{}{0}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Nawet nie wiesz, jak jestem ci wdzięczna za to, że pomogłeś memu synowi! Masz moją dozgonną wdzięczność...}{Nawet nie wiesz, jak jestem ci wdzięczna za to, że pomogłaś memu synowi! Masz moją dozgonną wdzięczność...}{}{}{}{}
+{143}{Cała przyjemność po mojej stronie, pani Morgan}{}{5}{}{0}{}
+{144}{No, miło. Dzięki, paniusia Murkan.}{}{-4}{}{0}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{Morderca! Jak śmiesz pokazywać się tu przede mną! Moje biedne dziecko! Zabiłeś go, tchórzu, gdy był bezbronny, zamknięty w celi!}{Morderczyni! Jak śmiesz pokazywać się tu przede mną! Moje biedne dziecko! Zabiłaś go, tchórzliwa kobieto, gdy był bezbronny, zamknięty w celi!}{}{}{}{re -50}
+{147}{Ach, tak. Czekałam na ciebie. Nie należysz do grona stałych kurierów... Dlaczego wysłali akurat ciebie?}{Ach, tak. Czekałam na ciebie. Nie należysz do grona stałych kurierów... Dlaczego wysłali akurat ciebie?}{}{}{}{}
+{148}{Nie wiem. Powiedziano mi jedynie, że mam ci to dostarczyć.}{}{5}{}{151}{}
+{149}{Mężczyzna mówić mi to gdzie ty zanieść. On nic więcej nie mówić.}{}{-4}{}{151}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Rozumiem. Sprawdzają, czy się nadajesz. Dobrze się spisałeś. A teraz daj mi tę przesyłkę.}{Rozumiem. Sprawdzają, czy się nadajesz. Dobrze się spisałaś. A teraz daj mi tę przesyłkę.}{}{}{}{}
+{152}{Proszę.}{}{5}{}{155}{qu1121 3}
+{153}{Masz.}{}{-4}{}{155}{qu1121 3}
+{154}{E:}{}{1}{}{155}{}
+{155}{Skoro nie masz dalszych instrukcji, wypłacę ci zwyczajową "opłatę za fatygę". Dziękuję za twoje zaangażowanie w sprawy Gildii Złodziei.}{Skoro nie masz dalszych instrukcji, wypłacę ci zwyczajową "opłatę za fatygę". Dziękuję za twoje zaangażowanie w sprawy Gildii Złodziei.}{}{}{}{$$ 250, qu1121 4}
+{156}{Dziękuję. Cała przyjemność po mojej stronie.}{}{5}{}{0}{}
+{157}{Dziękuję. Cała przyjemność po mojej stronie. Mogę cię o coś zapytać?}{}{5}{}{54}{}
+{158}{Dzięęęki.}{}{-4}{}{0}{}
+{159}{Dzięęęki. Ja móc coś spytać?}{}{-4}{}{54}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{[Powoli lustruje cię wzrokiem.] Wygląda na to, iż jesteś dość doświadczoną osobą. Słyszałeś może o kłopotach, z jakimi boryka się mój syn?}{[Powoli lustruje cię wzrokiem.] Wygląda na to, iż jesteś dość doświadczoną osobą. Słyszałaś może o kłopotach, z jakimi boryka się mój syn?}{}{}{}{}
+{162}{Tak. Siedzi w świetnie strzeżonym, kaladońskim więzieniu.}{}{5}{}{77}{}
+{163}{Nie. Co się stało?}{}{5}{}{167}{}
+{164}{Uch... Taaa. On siedzieć w kalodońskie więzienie.}{}{-4}{}{77}{}
+{165}{Nie. Co się stać?}{}{-4}{}{167}{}
+{166}{E:}{}{1}{}{0}{}
+{167}{Został złapany na gorącym uczynku, gdy włamywał się do zamku w Kaladonie, i król skazał go na dożywocie!}{Został złapany na gorącym uczynku, gdy włamywał się do zamku w Kaladonie, i król skazał go na dożywocie!}{}{}{}{}
+{168}{I teraz siedzi w tym świetnie strzeżonym, kaladońskim więzieniu?}{}{5}{}{77}{}
+{169}{Och. Uch... On siedzieć w kalodońskie więzienie?}{}{-4}{}{77}{}
+{170}{E:}{}{1}{}{0}{}
+

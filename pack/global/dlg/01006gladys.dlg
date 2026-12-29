@@ -1,0 +1,89 @@
+{1}{G: 9 160}{G: 9 160}{}{}{}{ }
+{2}{Czy mogę w czymkolwiek pomóc?}{}{5}{qu1003 0}{10}{ }
+{3}{Zastanawiam się nad twoim pierścieniem.}{}{5}{qu1003 1}{50}{ }
+{4}{Nadal szukam pani pierścienia.}{}{5}{qu1003 2, ni2801}{70}{ }
+{5}{Przykro mi z powodu pani pierścienia.}{}{5}{qu1003 6}{0}{fl 211}
+{6}{Udało mi się odnaleźć twój pierścień.}{}{5}{qa1003 1, in2801}{100}{ }
+{7}{Archibald nazwał cię wiedźmą i powiedział, że nigdy nie odda pierścienia.}{}{5}{gf2622 1}{215}{ }
+{8}{Udało mi się porozmawiać z Archibaldem. Ma twój pierścień.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Nie chcę obciążać nieznajomych moimi kłopotami.}{Nie chcę obciążać nieznajomych moimi kłopotami.}{}{}{}{ }
+{11}{Proszę, opowiedz mi o nich. Może uda mi się pomóc.}{}{5}{}{20}{ }
+{12}{To dobrze, bo sama rozmowa z tobą to straszne obciążenie.}{}{5}{}{0}{lf2 1, re-15, fl 210}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Skradziono mi pamiątkę rodzinną - srebrny pierścień, który należał do mojej babki.}{Skradziono mi pamiątkę rodzinną - srebrny pierścień, który należał do mojej babki.}{}{}{}{qu1003 1 }
+{21}{Czy podejrzewasz kogoś, kto mógł go ukraść?}{}{5}{}{30}{ }
+{22}{Kiedy ostatni raz widziałaś ten pierścień?}{}{5}{lf0 0}{80}{lf0 1 }
+{30}{Nie. Pierścień zaginął wiele lat temu. Obawiam się, że odejdę z tego świata, zanim znów go ujrzę.}{Nie. Pierścień zaginął wiele lat temu. Obawiam się, że odejdę z tego świata, zanim znów go ujrzę.}{}{}{}{ }
+{31}{Kiedy ostatni raz widziałaś ten pierścień?}{}{5}{lf0 0}{80}{lf0 1 }
+{32}{Ile mi zapłacisz za odnalezienie tego pierścienia?}{}{5}{}{60}{ }
+{39}{To naprawdę przykre. No cóż. Życzę dobrego dnia.}{}{5}{}{0}{re-5 }
+{40}{Dziękuję ci, dobry panie!}{Dziękuję ci, dobra pani!}{}{}{}{qu1003 2 }
+{41}{Kiedy ostatni raz widziałaś ten pierścień?}{}{5}{lf0 0}{80}{lf0 1 }
+{49}{Wrócę tu niebawem.}{}{5}{lf0 1}{0}{ }
+{50}{A więc pomożesz mi? Czy możesz odnaleźć dla mnie ten pierścień? Proszę?}{A więc pomożesz mi? Czy możesz odnaleźć dla mnie ten pierścień? Proszę?}{}{}{}{ }
+{51}{Czy jest za to jakaś nagroda?}{}{5}{}{60}{ }
+{52}{Oczywiście, jakże inaczej?}{}{5}{}{40}{re+5 }
+{53}{Zasmucasz mnie, żałosna biedaczko. }{}{5}{}{0}{lf2 1, re-15, fl 210}
+{59}{Nie, raczej nie. Do widzenia.}{}{5}{}{0}{re-5 }
+{60}{Jestem tylko biedną, starą kobietą. Nie mam nic do zaoferowania.}{Jestem tylko biedną, starą kobietą. Nie mam nic do zaoferowania.}{}{}{}{ }
+{61}{A więc w niczym ci nie pomogę.}{}{5}{}{0}{lf2 1, re-10, fl 210}
+{62}{Mimo wszystko pomogę ci.}{}{5}{}{40}{re+5 }
+{63}{Już dobrze, nie ma sprawy. Kiedy ostatni raz widziałaś ten pierścień?}{}{5}{lf0 0}{80}{lf0 1 }
+{70}{Rozumiem. Czekałam na ten pierścień 20 lat, to mogę poczekać dłużej.}{Rozumiem. Czekałam na ten pierścień 20 lat, to mogę poczekać dłużej.}{}{}{}{ }
+{71}{Kiedy ostatni raz widziałaś ten pierścień?}{}{5}{lf0 0}{80}{lf0 1 }
+{79}{E:}{}{1}{lf0 1}{0}{ }
+{80}{Powierzyłam go mojemu synowi, zanim umarł.}{Powierzyłam go mojemu synowi, zanim umarł.}{}{}{}{ }
+{81}{Kiedy umarł?}{}{5}{}{90}{ }
+{90}{Dwadzieścia lat temu. Zaraza zabrała mi i syna, i męża. Od tamtej pory żyję samotnie.}{Dwadzieścia lat temu. Zaraza zabrała mi i syna, i męża. Od tamtej pory żyję samotnie.}{}{}{}{ }
+{92}{Z kim jeszcze mogę porozmawiać o twoim synu?}{}{5}{}{180}{ }
+{100}{Tak? Jak ci się udało go znaleźć?}{Och, jestem ci dozgonnie wdzięczna! Mogę go dostać?}{}{}{}{ }
+{101}{Ee, Archibald... dał mi go.}{}{5}{in2801, gf1001 0}{250}{ }
+{102}{Archibald dał mi go i prosił, by cię pozdrowić.}{}{5}{in2801, gf1001 1}{130}{in 2801 }
+{103}{Łotr, który ci go ukradł, zginął z mojej ręki!}{}{5}{in2801, gf1001 0, gf2621 1}{0}{lf5 1, qu1003 6, re-20, fl 270}
+{110}{Dziękuję ci za fatygę...}{Dziękuję ci za fatygę...}{}{}{}{qu1003 4, re+10, al+50 }
+{111}{Cała przyjemność po mojej stronie, proszę pani.}{}{5}{}{0}{ }
+{130}{Tak? Jak to miło, że o mnie pomyślał.}{Tak? Jak to miło, że o mnie pomyślał.}{}{}{}{qu1003 4, re+25, al+50 }
+{131}{Powinnaś przekazać mu wyrazy uszanowania.}{}{5}{}{200}{xp1 }
+{140}{Jestem tylko biedną starą kobietą. Nie mam nic wartościowego. Proszę, oddaj mi pierścień.}{Jestem tylko biedną starą kobietą. Nie mam nic wartościowego. Proszę, oddaj mi pierścień.}{}{}{}{ }
+{141}{Oczywiście, oto on.}{}{5}{in2801}{110}{in 2801 }
+{142}{Zatrzymam go, dopóki nie znajdziesz 50 sztuk złota.}{}{5}{}{0}{qu1003 6, lf2 1, re-20, al-50, fl 212}
+{150}{Dziękuję za zwrócenie mi pierścienia.}{Dziękuję za zwrócenie mi pierścienia.}{}{}{}{ }
+{160}{[Staruszka cicho szlocha.]...Witaj...}{[Staruszka cicho szlocha.]...Witaj...}{}{}{}{ }
+{161}{Czy mogę w czymkolwiek pomóc?}{}{5}{qu1003 0}{10}{ }
+{162}{Zastanawiam się nad twoim pierścieniem.}{}{5}{qu1003 1}{50}{ }
+{163}{Nadal szukam pani pierścienia.}{}{5}{qu1003 2, ni2801}{70}{ }
+{164}{Przykro mi z powodu pani pierścienia.}{}{5}{qu1003 6}{0}{fl 211}
+{165}{Udało mi się odnaleźć twój pierścień.}{}{5}{qa1003 1, in2801}{100}{ }
+{166}{Udało mi się porozmawiać z Archibaldem. On ma twój pierścień.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{167}{Wiem o tej waszej gierce z Archibaldem.}{}{5}{gf2619 1, ni2801, lf15 0}{300}{lf15 1 }
+{169}{E:}{}{1}{}{0}{ }
+{170}{Och, jakie to smutne, bełkoczący idiota.}{Och, jakie to smutne, bełkocząca idiotka.}{}{}{}{ }
+{171}{Wurg.}{}{1}{}{0}{ }
+{180}{Zanim mój syn umarł, przyjaźnił się z nim niejaki Archibald.}{Zanim mój syn umarł, przyjaźnił się z nim niejaki Archibald.}{}{}{}{gf2620 1, ru2212 }
+{181}{Jak mogę odnaleźć tego Archibalda?}{}{5}{}{190}{ }
+{190}{Z tego, co ostatnio słyszałam, mieszkał w pobliżu doków.}{Z tego, co ostatnio słyszałam, mieszkał w pobliżu doków.}{}{}{}{ }
+{191}{Porozmawiam z nim. Może będzie coś wiedział.}{}{5}{}{40}{re+5 }
+{199}{Rozumiem. Muszę już iść. }{}{5}{}{0}{ }
+{200}{Świetny pomysł! Właśnie tak zrobię. Jeszcze raz dziękuję, młodzieńcze!}{Świetny pomysł! Właśnie tak zrobię. Jeszcze raz dziękuję, panienko!}{}{}{}{gf1002 1 }
+{209}{Powodzenia.}{}{5}{}{0}{ }
+{210}{Ty okropny młokosie!}{Ty niewychowana pannico!}{}{}{}{ }
+{211}{[Zaczyna szlochać i nie może się uspokoić.]}{[Zaczyna szlochać i nie może się uspokoić.]}{}{}{}{ }
+{212}{Wynoś się stąd! Nic ci nie zapłacę!}{Wynoś się stąd! Nic ci nie zapłacę!}{}{}{}{ }
+{213}{Zostaw mnie w spokoju, nędzniku!}{Zostaw mnie w spokoju, nędznico!}{}{}{}{ }
+{215}{Tego właśnie można było się spodziewać po tym psie!}{Tego właśnie można było się spodziewać po tym psie!}{}{}{}{ }
+{216}{Czy coś może mi jeszcze pomóc w odzyskaniu pierścienia?}{}{5}{}{0}{fl 240}
+{239}{E:}{}{1}{}{0}{ }
+{240}{Nic mi nie przychodzi do głowy.}{Nic mi nie przychodzi do głowy.}{}{}{}{ }
+{250}{Tak? [Wygląda na zasmuconą.] Rozumiem. No cóż... dziękuję. Czy mogę go dostać?}{Tak? [Wygląda na zasmuconą.] Rozumiem. No cóż... dziękuję. Czy mogę dostać mój pierścień?}{}{}{}{ }
+{260}{Nie rozstanę się z nim za mniej niż 50 monet.}{}{5}{}{140}{ }
+{261}{Oczywiście, oto on.}{}{5}{}{110}{in 2801 }
+{270}{Co?!!!! Jak śmiałeś zabić tego drogiego mi człowieka! Wynoś się stąd, nigdy więcej nie chcę widzieć ani ciebie, ani tego pierścienia!}{Co?!!!! Jak śmiałaś zabić tego drogiego mi człowieka! Wynoś się stąd, nigdy więcej nie chcę widzieć ani ciebie, ani tego pierścienia!}{}{}{}{ }
+{280}{Precz ode mnie, psie!}{Precz ode mnie, ladacznico!}{}{}{}{ }
+{290}{Tak?! Jestem zbulwersowana! Co za łotr!}{Naprawdę?! Jestem zbulwersowana! Co za łotr! }{}{}{}{ }
+{291}{Czy coś może mi jeszcze pomóc w odzyskaniu pierścienia?}{}{5}{}{0}{fl 240}
+{299}{E:}{}{1}{}{0}{ }
+{300}{Co... ee, o czym ty mówisz?}{Co... ee, o czym ty mówisz?}{}{}{}{ }
+{301}{Od samego początku wiedziałaś, że Archibald ma ten pierścień! Wykorzystałaś mnie!}{}{5}{}{0}{fl 310}
+{310}{Ja, eee, nie mam bladego pojęcia, o czym mówisz. Proszę, odzyskaj dla mnie mój pierścień...}{Ja, eee, nie mam bladego pojęcia, o czym mówisz. Proszę, odzyskaj dla mnie mój pierścień...}{}{}{}{ }
+

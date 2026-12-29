@@ -1,0 +1,158 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam, proszę pana. A kim pan jest?}{}{5}{me 0,  re 30}{12}{}
+{3}{Proszę pana! W czym problem?}{}{5}{me 0, re -29}{232}{}
+{4}{Już się znamy, panie Benchu... Czy mogę z panem porozmawiać?}{}{5}{me 1, re 30}{22}{}
+{5}{Panie Benchu! Czemu jest pan w takim złym humorze? Czy to z mojej winy?}{}{5}{me 1, re -29}{232}{}
+{6}{Cześć! Moja być gupia! Kim ty?}{}{-4}{me 0}{17}{}
+{7}{E:}{}{5}{}{0}{}
+{8}{Cześć, panie Bench! Ja z panem gadać?}{}{-4}{me 1}{22}{}
+{9}{Ja teraz iść.}{}{-4}{}{0}{}
+{12}{Jestem William Bench, miłośnikiem przyrody i człowiekiem obytym w terenie, a także szefem tej grupy, którą tu widzisz. A kim pan jest?}{Jestem William Bench, miłośnikiem przyrody i człowiekiem obytym w terenie, a także szefem tej grupy, którą tu widzisz. A kim pani jest?}{}{}{}{}
+{13}{Jestem @PCNAME@. Miło mi. Czy mogę z tobą porozmawiać...?}{}{5}{}{22}{}
+{17}{Jestem William Bench, mój prostoduszny przyjacielu! Jestem miłośnikiem przyrody, znawcą terenu i szefem tej grupy, którą tu widzisz. A z kim mam do czynienia?}{Jestem William Bench, moja prostoduszna przyjaciółko! Jestem miłośnikiem przyrody, znawcą terenu i szefem tej grupy, którą tu widzisz. A z kim mam do czynienia?}{}{}{}{}
+{18}{Ja @PCNAME@! Ja zadać ci pytanie?}{}{-4}{}{22}{}
+{22}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{23}{Co tu robisz?}{}{5}{}{32}{}
+{24}{Czemu ty tu?}{}{-4}{}{32}{}
+{32}{Jestem geodetą, a to mój zespół. Pracujemy dla Torringsdale Logging Company... Mamy kontrakt na sporządzenie map okolicznych ziem, które niedawno kupiła firma Torringsdale, oraz ocenę przydatności ich zasobów. To całkiem standardowa robota...}{Jestem geodetą, a to mój zespół. Pracujemy dla Torringsdale Logging Company... Mamy kontrakt na sporządzenie map okolicznych ziem, które niedawno kupiła firma Torringsdale, oraz ocenę przydatności ich zasobów. To całkiem standardowa robota...}{}{}{}{}
+{33}{Hmm. Możemy mieć tu problem, panie Benchu.}{}{5}{qu1019 2}{38}{}
+{34}{W takim razie róbcie swoje.}{}{5}{}{0}{gf1071 1}
+{35}{Uch... Dobra... Moja mieć problem...}{}{-4}{}{38}{}
+{36}{Pa-pa!}{}{-4}{}{0}{gf1071 1}
+{38}{Och, naprawdę? [Krzyżuje ręce.]  A cóż to za problem?}{Och, naprawdę? A cóż to za problem?}{}{}{}{}
+{39}{Niestety, nie powinniście tu być...}{}{5}{}{44}{}
+{40}{Ja żadnego nie widzę. Pójdę sobie...}{}{5}{}{0}{gf1071 1}
+{41}{Ty nie powinien tu być...}{}{-4}{}{44}{}
+{42}{Ja iść tera.}{}{-4}{}{0}{gf1071 1}
+{44}{Nie widzę tu żadnego problemu, nieznajomy. Właściwie będę musiał poprosić cię, byś sobie poszedł... To teren prywatny, a ty przebywasz tu bez pozwolenia. [Wskazuje kilku swoich drabów, którzy lustrują cię podejrzliwie.]}{Nie widzę tu żadnego problemu, nieznajoma. Właściwie będę musiał poprosić cię, byś sobie poszła... To teren prywatny, a ty przebywasz tu bez pozwolenia. [Wskazuje kilku swoich drabów, którzy lustrują cię podejrzliwie.]}{}{}{}{}
+{45}{Myślę, że będę w stanie cię przekonać...}{}{5}{ps 8}{61}{}
+{46}{Myślę, że będę w stanie cię przekonać...}{}{5}{ps -7}{52}{}
+{47}{To święta ziemia elfów. A wasza obecność tu jest bluźnierstwem.}{}{5}{}{175}{}
+{48}{Tak, bez wątpienia masz rację. W takim razie róbcie swoje.}{}{5}{}{0}{gf1071 1}
+{49}{To specjalna ziemia elfów! Wy iść!}{}{-4}{}{175}{}
+{50}{Pa-pa!}{}{-4}{}{0}{gf1071 1}
+{52}{Nie wydaje mi się, przyjacielu. Lepiej idź zawracać głowę komu innemu. Mam robotę do wykonania, a ty mi przeszkadzasz...}{Nie wydaje mi się, przyjaciółko. Lepiej idź zawracać głowę komu innemu. Mam robotę do wykonania, a ty mi przeszkadzasz...}{}{}{}{}
+{53}{To święta ziemia elfów. A wasza obecność tu jest bluźnierstwem.}{}{5}{}{175}{}
+{54}{Tak, bez wątpienia masz rację. W takim razie róbcie swoje.}{}{5}{}{0}{}
+{56}{[Śmieje się głośno.] Masz na myśli Gilberta Batesa? On nie żyje, nie słyszałeś? Nie wydaje mi się, żeby w obecnej chwili pan Bates interesował się czymkolwiek.}{[Śmieje się głośno.] Masz na myśli Gilberta Batesa? On nie żyje, nie słyszałaś? Nie wydaje mi się, żeby w obecnej chwili pan Bates interesował się czymkolwiek.}{}{}{}{}
+{57}{Zapomnij. To święta ziemia elfów, a wy sobie stąd pójdziecie...}{}{5}{}{175}{}
+{61}{Naprawdę? Słuchaj, przyjacielu. Jestem tu, by wykonać swoją robotę. William Bench dotrzymuje słowa, a Torringsdale oczekuje raportu w przeciągu tygodnia. Zapewniam, że nic, co powiesz, nie odwiedzie mnie od wykonania swojej roboty...}{Naprawdę? Słuchaj, przyjaciółko. Jestem tu, by wykonać swoją robotę. William Bench dotrzymuje słowa, a Torringsdale oczekuje raportu w przeciągu tygodnia. Zapewniam, że nic, co powiesz, nie odwiedzie mnie od wykonania swojej roboty...}{}{}{}{}
+{62}{Hmm. Nie byłbyś taki pewien, gdybyś wiedział, kogo reprezentuję.}{}{5}{}{67}{lc1 0}
+{63}{Te drzewa... one... uch... nie nadają się do wyrębu...}{}{5}{}{139}{}
+{64}{Dojdźmy do sedna. To święta ziemia elfów.}{}{5}{}{175}{}
+{67}{Kogo TY reprezentujesz? Rozumiem... niech zgadnę. Jesteś jednym z tych gości z Wextel Lumber, tak? Czekaj... już wszystko rozumiem... jesteś tu, by powiedzieć mi, że to WY macie prawo do tej ziemi...}{Kogo TY reprezentujesz? Rozumiem... niech zgadnę. Jesteś jedną z tych osób z Wextel Lumber, tak? Czekaj... już wszystko rozumiem... jesteś tu, by powiedzieć mi, że to WY macie prawo do tej ziemi...}{}{}{}{}
+{68}{Nie. Jestem z Zarządu Ziemi i Rozwoju.}{}{5}{}{145}{}
+{69}{Prawie, prawie, ale nie jestem z Wextel Lumber.}{}{5}{}{73}{                  }
+{70}{Zapomnij. To święta ziemia elfów. A wy sobie pójdziecie...}{}{5}{}{175}{}
+{71}{E:}{}{5}{}{0}{gf1071 1}
+{73}{Och... W takim razie od kogo jesteś?}{Och... W takim razie od kogo jesteś?}{}{}{}{}
+{74}{Reprezentuję elfy z Qintarry. To jest ich święta ziemia.}{}{5}{}{175}{}
+{75}{Jestem z Zarządu Ziemi i Rozwoju.}{}{5}{}{145}{}
+{76}{Gilbert Bates. Reprezentuję Gilberta Batesa.}{}{5}{gf1009 0}{81}{}
+{77}{Gilbert Bates. Reprezentuję Gilberta Batesa.}{}{5}{gf1009 1}{56}{}
+{78}{E:}{}{5}{}{0}{gf1071 1}
+{81}{Bates? [Człowiek jest zaskoczony.]  Bates? Co mu do wyrębu lasów? On zaopatruje nas w silniki do naszych wycinarek! }{Bates? [Człowiek jest zaskoczony.]  Bates? Co mu do wyrębu lasów? On zaopatruje nas w silniki do naszych wycinarek! }{}{}{}{}
+{82}{Słuchaj, to miejsce jest święte dla elfów. Znikajcie stąd.}{}{5}{}{172}{}
+{83}{Rozważa zajęcie się wyrębem lasów.}{}{5}{}{87}{}
+{84}{To jego ziemia. Wasza mapa musi być nieprawidłowa.}{}{5}{}{151}{}
+{85}{E:}{}{5}{}{0}{gf1071 1}
+{87}{Pan Bates? W branży drzewnej? Ale już tyle posiada! Czemu ktoś z tak oczywistym monopolem w swojej dziedzinie miałby chcieć przejąć również wyrąb lasów?}{Pan Bates? W branży drzewnej? Ale już tyle posiada! Czemu ktoś z tak oczywistym monopolem w swojej dziedzinie miałby chcieć przejąć również wyrąb lasów?}{}{}{}{}
+{88}{Zauważył, że nadarzyła się okazja... Będziesz kwestionować jego decyzje?}{}{5}{}{93}{}
+{89}{Interesy w dziedzinie maszyn parowych nie idą już tak jak kiedyś...}{}{5}{}{157}{}
+{90}{E:}{}{5}{}{0}{gf1071 1}
+{93}{Uch... nie, nie... Oczywiście, że nie! Nie twierdzę, że podważam osąd pana Batesa! Nie, proszę pana! Ale co dokładnie pan tu robi? Przecież ta ziemia należy do Torringsdale...}{Uch... nie, nie... Oczywiście, że nie! Nie twierdzę, że podważam osąd pana Batesa! Ale co dokładnie pani tu robi? Przecież ta ziemia należy do Torringsdale...}{}{}{}{}
+{94}{Nigdy nie zdarzyło mi się spotkać geodety z tak kiepską orientacją w terenie...}{}{5}{}{162}{}
+{95}{Jesteś pewien? Może źle odczytałeś mapy...}{}{5}{}{162}{}
+{96}{Cóż, pan Bates właśnie podważa to w sądzie...}{}{5}{}{99}{}
+{97}{E:}{}{5}{}{0}{gf1071 1}
+{99}{W sądzie? Mam tu dokumenty prawne potwierdzające ważność roszczeń Torringsdale! Jak pan Bates może je podważyć?}{W sądzie? Mam tu dokumenty prawne potwierdzające ważność roszczeń Torringsdale! Jak pan Bates może je podważyć?}{}{}{}{}
+{100}{Czy naprawdę sądzi pan, że legalność ma dla pana Batesa jakiekolwiek znaczenie?}{}{5}{}{105}{}
+{105}{Nie, rozumiem, o co pan chodzi. Co dokładnie pan proponuje? Nadal mam tu pracę do wykonania, ale nie chcę sobie narobić wrogów. Może pan Bates chce tu ubić jakiś interes?}{Nie, rozumiem, o co pani chodzi. Co dokładnie pani proponuje? Nadal mam tu pracę do wykonania, ale nie chcę sobie narobić wrogów. Może pan Bates chce tu ubić jakiś interes?}{}{}{}{}
+{106}{Proponuję, panie Bench, żeby pan po prostu zniknął...}{}{5}{}{167}{}
+{107}{Może szepnę o tobie jakieś dobre słówko...}{}{5}{}{111}{}
+{108}{E:}{}{5}{}{0}{gf1071 1}
+{111}{[Mruga do ciebie.] To, przyjacielu, byłoby naprawdę miłe. Bo wiesz, przypuśćmy, że nasza mała ekipka mogła napotkać jakieś kłopoty... Wiesz, zwykłe ryzyko zawodowe... Na przykład... może gwałtowna burza? No i skoro straciliśmy całe zaopatrzenie...}{[Mruga do ciebie.] To, przyjaciółko, byłoby naprawdę miłe. Bo wiesz, przypuśćmy, że nasza mała ekipka mogła napotkać jakieś kłopoty... Wiesz, zwykłe ryzyko zawodowe... Na przykład... może gwałtowna burza? No i skoro straciliśmy całe zaopatrzenie...}{}{}{}{}
+{112}{...Musieliście wracać wcześniej. Dobre, naprawdę dobre, Williamie.}{}{5}{}{117}{}
+{117}{Dziękuję ci, @PCNAME@. Zawsze miałem talent do opowiadania. A ty pamiętaj, żeby wstawić się za mną u pana Batesa. Będzie potrzebował geodetów...}{Dziękuję ci, @PCNAME@. Zawsze byłem dobrym gawędziarzem. Dopilnujesz, żeby pan Bates o mnie usłyszał? Będzie też potrzebował geodetów...}{}{}{}{gf1070 1, lf1 1, gf2705 1}
+{118}{Powiem, że zawsze można pana okłamać... to znaczy, że można na panu polegać, panie Bench.}{}{5}{}{}{fl 120}
+{120}{Jasne! Już się pakujemy i znikamy stąd. Będę czekać na wieści od ciebie...}{Jasne! Już się pakujemy i znikamy stąd. Będę czekać na wieści od ciebie...}{}{}{}{qu1019 4}
+{121}{[Mruga do ciebie.] Pamiętaj, żeby pozdrowić ode mnie Pana Batesa!}{[Mruga do ciebie.] Pamiętaj, żeby pozdrowić ode mnie Pana Batesa!}{}{}{}{}
+{139}{Złe miejsce do wyrębu? Zwariowałeś? To jeden z najlepszych lasów do pozyskiwania drewna, jakie widziałem! Widać, że nie masz POJĘCIA, o czym mówisz...}{Złe miejsce do wyrębu? Zwariowałaś? To jeden z najlepszych lasów do pozyskiwania drewna, jakie widziałem! Widać, że nie masz POJĘCIA, o czym mówisz...}{}{}{}{}
+{140}{To nieistotne. Czy masz pojęcie, kogo reprezentuję?}{}{5}{}{67}{lc1 1}
+{141}{Zapomnij. To święta ziemia elfów, a wy sobie stąd pójdziecie...}{}{5}{}{175}{}
+{142}{E:}{}{5}{}{0}{gf1071 1}
+{145}{Świetnie! Wspaniale! Mam pisemne zawiadomienie od WASZEGO komitetu, potwierdzające termin i warunki tej wyprawy! [Pokazuje ci dokument.] A czy mogę zobaczyć TWOJE dokumenty?}{Świetnie! Wspaniale! Mam pisemną wiadomość od WASZEGO komitetu, która potwierdza termin i warunki tej wyprawy! [Pokazuje ci dokument.] A czy mogę zobaczyć TWOJE dokumenty?}{}{}{}{}
+{146}{Słuchaj. Tak naprawdę to reprezentuję Gilberta Batesa...}{}{5}{lc1 0}{73}{lc1 1}
+{147}{Słuchaj. Tak naprawdę to reprezentuję Gilberta Batesa...}{}{5}{lc1 1}{172}{}
+{148}{Zapomnij. To święta ziemia elfów, a wy sobie stąd idziecie...}{}{5}{}{175}{}
+{149}{E:}{}{1}{}{0}{gf1071 1}
+{151}{Nieprawidłowa? Jestem GEODETĄ, @PCNAME@. Ustalenie, gdzie dokładnie się znajduję, to moja PRACA - muszę być w tym dokładny. A teraz... kim tak naprawdę jesteś? I co cię tu sprowadza?}{Nieprawidłowa? Jestem GEODETĄ, @PCNAME@. Ustalenie, gdzie dokładnie się znajduję, to moja PRACA - muszę być w tym dokładny. A teraz... kim tak naprawdę jesteś? I co cię tu sprowadza?}{}{}{}{}
+{152}{Jak już mówiłem, reprezentuję Batesa. On wchodzi w wyrąb...}{}{5}{lc1 0}{81}{lc1 1}
+{153}{Jak już mówiłam, reprezentuję Batesa. On wchodzi w wyrąb...}{}{5}{lc1 1}{172}{}
+{154}{E:}{}{5}{}{0}{}
+{157}{Co? Maszyny parowe przecież kwitną! Czy wiesz coś o interesach twojego pracodawcy? A może wcale nie pracujesz dla Batesa...}{Co? Maszyny parowe przecież kwitną! Czy wiesz coś o interesach twojego pracodawcy? A może wcale nie pracujesz dla Batesa...}{}{}{}{}
+{158}{Kwestionujesz moje słowo? Czy pana Batesa?}{}{5}{lc1 0}{93}{lc1 1}
+{159}{Kwestionujesz moje słowo? Czy pana Batesa?}{}{5}{lc1 1}{172}{}
+{160}{E:}{}{5}{}{0}{gf1071 1}
+{162}{Jestem GEODETĄ, @PCNAME@. Ustalenie, gdzie dokładnie się znajduję, to moja PRACA - muszę być w tym dokładny. Może to pan Bates popełnił błąd... albo TY... [Podchodzi bliżej, podobnie jak kilku innych.]}{Jestem GEODETĄ, @PCNAME@. Ustalenie, gdzie dokładnie się znajduję, to moja PRACA - muszę być w tym dokładny. Może to pan Bates popełnił błąd... albo TY... [Podchodzi bliżej, podobnie jak kilku innych.]}{}{}{}{}
+{163}{Cóż, w każdym razie pan Bates podważa posiadanie praw do tych ziem przez Torringsdale.}{}{5}{lc1 0}{99}{lc1 1}
+{164}{Cóż, w każdym razie pan Bates podważa posiadanie praw do tych ziem przez Torringsdale.}{}{5}{lc1 1}{172}{}
+{165}{E:}{}{5}{}{0}{gf1071 1}
+{167}{Zniknąć? Grozi mi pan? Mam poparcie związków zawodowych. Wiem, że pan Bates jest potężny, ale nawet on nie może prowadzić fabryk bez robotników. Jedno moje złe słowo, a jego interes stanie... co pan na to?}{Zniknąć? Grozi mi pani? Mam poparcie związków zawodowych. Wiem, że pan Bates jest potężny, ale nawet on nie może prowadzić fabryk bez robotników. Jedno moje złe słowo, a jego interes stanie... co pani na to?}{}{}{}{}
+{168}{Może po prostu wstawię się za tobą u Batesa?}{}{5}{lc1 0}{111}{lc1 1}
+{169}{Może po prostu wstawię się za tobą u Batesa?}{}{5}{lc1 1}{172}{}
+{170}{E:}{}{5}{}{0}{gf1071 1}
+{172}{Przykro mi, @PCNAME@, ale mam już dosyć twoich historyjek. Radzę, żebyś sobie poszedł. Coś jeszcze? Jeśli nie, to...}{Przykro mi, @PCNAME@, ale mam już dosyć twoich historyjek. Radzę, żebyś sobie poszła. Coś jeszcze? Jeśli nie, to...}{}{}{}{}
+{173}{Dobrze. To święta ziemia elfów. Musicie ją zostawić w spokoju.}{}{5}{}{175}{}
+{175}{[Rozgląda się z krzywym uśmiechem.] Nie widzę tu żadnych znaków, które określałyby to miejsce w ten sposób. Cholerne elfy o miękkich sercach... Ciągle próbują ratować lasy. Mamy solidne podstawy prawne... Jeśli elfy mają z tym problem, mogą złożyć skargę w sądzie. To nowe czasy i ludzie będą musieli w nich żyć...}{[Rozgląda się z krzywym uśmiechem.] Nie widzę tu żadnych znaków, które określałyby to miejsce w ten sposób. Cholerne elfy o miękkich sercach... Ciągle próbują ratować lasy. Mamy solidne podstawy prawne... Jeśli elfy mają z tym problem, mogą złożyć skargę w sądzie. To nowe czasy i ludzie będą musieli w nich żyć...}{}{}{}{}
+{176}{Chyba nie rozumiesz...}{}{5}{}{}{fl 180}
+{177}{Uch... czekać... Ty nie rozumieć... Ładna elf mówić...}{}{-4}{}{}{fl 180}
+{180}{Nie, przyjacielu, TY nie rozumiesz. Ruszaj stąd, albo będę zmuszony poczynić pewne kroki. Teraz zostaw nas w spokoju.}{Nie, przyjaciółko, TY nie rozumiesz. Ruszaj stąd, albo będę zmuszony poczynić pewne kroki. Teraz zostaw nas w spokoju.}{}{}{}{lc1 1, gf1071 1}
+{185}{Słuchaj, przyjacielu. Nie będę już więcej o tym mówić... Chcę, żebyś stąd zniknął. Już!}{Słuchaj, przyjaciółko. Nie będę już więcej o tym mówić... Chcę, żebyś stąd zniknęła. Już!}{}{}{}{}
+{186}{Słuchaj, chcę po prostu porozmawiać o tym rozsądnie...}{}{5}{}{}{gf1071 1, lc1 2, fl 204}
+{187}{Ha! Jakbym miał słuchać rozkazów takiego kundla jak ty!}{}{5}{}{209}{}
+{188}{Słuchać! Wy musieć iść, bo...}{}{-4}{}{}{gf1071 1, lc1 2, fl 204}
+{189}{Ty śmiesznie wyglądać! Wyglądać jak kobieta! Ha!}{}{-4}{}{209}{}
+{192}{Więcej tego nie powtórzę. Nie odejdziemy stąd i nic, co powiesz, nie zmusi nas do odejścia. A teraz idź!}{Więcej tego nie powtórzę. Nie odejdziemy stąd i nic, co powiesz, nie zmusi nas do odejścia. A teraz idź!}{}{}{}{}
+{193}{Ja wam nie grożę, ale MUSICIE stąd odejść...}{}{5}{}{}{gf1071 1, lc1 3, fl 204}
+{194}{Twoje ostrzeżenie jest śmiechu warte.}{}{5}{}{209}{}
+{195}{Czekaj! Wy musieć znikać ze specjalnej ziemi...}{}{-4}{}{}{gf1071 1, lc1 3, fl 204}
+{196}{Wiliam Bench! Ty mówić gupie rzeczy! Rozśmieszać mnie!}{}{-4}{}{209}{}
+{198}{[William Bench ignoruje cię.]}{[William Bench ignoruje cię.]}{}{}{}{}
+{199}{Bench! Porozmawiaj ze mną!}{}{5}{}{}{gf1071 1, fl 204}
+{200}{Nie chciałem o tym wspominać, ale masz naprawdę kobiece maniery...}{}{5}{}{209}{}
+{201}{Hej! Ja muszieć rozmawiać!}{}{-4}{}{}{gf1071 1, fl 204}
+{202}{Ty wyglądać jak małpa! I śmierdzieć jak małpa! Ha, ha!}{}{-4}{}{209}{}
+{204}{Mówiłem ci. Nie będę o tym już więcej rozmawiać. Proszę, po prostu idź sobie.}{Mówiłem ci. Nie będę o tym już więcej rozmawiać. Proszę, po prostu idź sobie.}{}{}{}{}
+{209}{Cooo? Teraz mnie obrażasz? Sprawdzasz moją cierpliwość...}{Cooo? Teraz mnie obrażasz? Sprawdzasz moją cierpliwość...}{}{}{}{}
+{210}{Chciałem tylko zwrócić twoją uwagę! A teraz słuchaj!}{}{5}{}{}{gf1071 1, fl 204}
+{211}{Twoja paplanina powoduje u mnie nudności. Miej trochę godności, człowieku!}{}{5}{}{215}{}
+{212}{Moja tylko chcieć, by wasza iść... wasza musieć iść...!}{}{-4}{}{}{gf1071 1, fl 204}
+{213}{Moja gupia, ale twoja GUPEK! Ha! Gupi gupek!}{}{-4}{}{215}{}
+{215}{Godność! Nie pozwolę, żeby ktoś zwracał się do mnie w ten sposób przy moich ludziach! Radzę panu przeprosić!}{Godność! Nie pozwolę, żeby ktoś zwracał się do mnie w ten sposób przy moich ludziach! Radzę pani przeprosić!}{}{}{}{}
+{216}{Przeprosić? Prędzej ucałuję tyłek pawiana...}{}{5}{}{221}{}
+{217}{Po prostu wysłuchaj mnie! Stawka jest wysoka...}{}{5}{}{}{gf1071 1, fl 204}
+{218}{Cha cha cha! Co ty zrobić, gupi gupku? HA!}{}{-4}{}{221}{}
+{219}{Dobra... ale twoja słuchać! Musieć słuchać!}{}{-4}{}{}{gf1071 1, fl 204}
+{221}{Ty... Na twoim miejscu uważałbym na słowa, nieznajomy! Człowiek może znieść tylko pewną dawkę obelg...}{Ty... Na twoim miejscu uważałbym na słowa, nieznajoma! Człowiek może znieść tylko pewną ilość obelg...}{}{}{}{}
+{222}{Więc akurat ty nie masz się czego obawiać, zważywszy, kim jesteś...}{}{5}{}{225}{}
+{223}{Głupi gupek robić się czerwony! Zaraz płakać! Ha, ha!}{}{-4}{}{225}{}
+{225}{Zamknij się! Zamknij się! Nie będę odpowiadał za swoje czyny, jeśli to potrwa dłużej...!}{Zamknij się! Zamknij się! Nie będę odpowiadał za swoje czyny, jeśli to potrwa dłużej...!}{}{}{}{}
+{226}{Znam twardsze barmanki! Dawaj! Spróbuj mnie uderzyć!}{}{5}{}{-12}{}
+{227}{HA HA! Dawaj, głupi gupek! Uderz mnie! HAHAHAHAHAHA!!!}{}{-4}{}{-12}{}
+{229}{Wystarczy! Sam się o to prosiłeś! Chłopcy, na niego!}{Wystarczy! Sama się o to prosiłaś! Chłopcy, na nią!}{}{}{}{}
+{232}{Radzę ci, przyjacielu, żebyś sobie poszedł... Sama twoja obecność wprowadza mnie w zły nastrój...}{Radzę ci, przyjaciółko, żebyś sobie poszła... Sama twoja obecność wprowadza mnie w zły nastrój...}{}{}{}{}
+{233}{Słuchaj, nie chcę cię obrazić. Porozmawiajmy o tym...}{}{5}{}{237}{re +10}
+{234}{Mam sposób, żeby cię raz na zawsze wyleczyć z tego humoru, przyjacielu...}{}{5}{}{}{re -10, co, fl 248}
+{235}{Myślę, że już podjąłeś decyzję. Żegnaj.}{}{5}{}{0}{}
+{237}{Hmm. Zwykle nie chowam urazy, ale NAPRAWDĘ mnie wkurzasz. Może najlepiej będzie, jeśli się stąd wyniesiesz...}{Hmm. Zwykle nie chowam urazy, ale NAPRAWDĘ mnie wkurzasz. Może najlepiej będzie, jeśli się stąd wyniesiesz...}{}{}{}{}
+{238}{Chcę naprawić tę sytuację...}{}{5}{}{242}{re +10}
+{239}{Zaraz będziesz miał swoje BEBECHY w swoich dłoniach...}{}{5}{}{}{re -10, co, fl 248}
+{240}{Przykro mi, że tak to postrzegasz. Pójdę sobie...}{}{5}{}{0}{}
+{242}{Och, no dobrze. Nie może być z tobą aż tak źle, skoro tak się płaszczysz. W czym mogę pomóc?}{Jesteś nieźle zdeterminowana. Och, dobrze! Nie mogę ci nie wybaczyć twoich widocznych wad charakteru...}{}{}{}{}
+{243}{Tak lepiej! Czy mogę zapytać, jak masz na imię?}{}{5}{me 0}{12}{}
+{244}{Dziękuję, panie Benchu. Mam pytanie...}{}{5}{me 1}{22}{}
+{245}{Płaszczyć się? Może jednak cię wybebeszę...}{}{5}{}{}{re -10, co, fl 248}
+{246}{E:}{}{5}{}{0}{}
+{248}{Co?! Nie będę tolerować twojej zuchwałości! Chłopcy, na niego!}{Co?! Nie będę tolerować twojej zuchwałości! Chłopcy, na nią!}{}{}{}{}
+

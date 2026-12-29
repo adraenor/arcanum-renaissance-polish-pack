@@ -1,0 +1,24 @@
+{1}{[Chwyta cię za ramię, gdy przechodzisz obok.] Daj, dobry panie, kilka monet dla biednego starego żebraka...}{[Chwyta cię za ramię, gdy przechodzisz obok.] Daj, dobra pani, kilka monet dla biednego starego żebraka...}{}{}{}{}
+{2}{Ależ oczywiście. Masz, weź te 10 monet.}{}{5}{$$10}{16}{$$-10, al +2}
+{3}{Przykro mi... Nie mam żadnych monet.}{}{5}{$$10, ni3608}{0}{al -4, re -2}
+{4}{Przykro mi... Nie mam żadnych monet.}{}{5}{in3608}{23}{}
+{5}{Przykro mi... Nie mam żadnych monet.}{}{5}{$$-9, ni3608}{0}{}
+{6}{Odczep się ode mnie! Idź i znajdź sobie jakąś pracę, ty bezwartościowy śmieciu!}{}{5}{}{0}{al -8, re -5}
+{7}{Uch... dobra. Oto 10 monet.}{}{-4}{$$10}{16}{$$-10, al +2}
+{8}{Mi być przykro... Ja nie mieć moneta.}{}{-4}{$$10, ni3608}{0}{al -4, re -2}
+{9}{Mi być przykro... Ja nie mieć moneta.}{}{-4}{in3608}{23}{}
+{10}{Mi być przykro... Ja nie mieć moneta.}{}{-4}{$$-9, ni3608}{0}{}
+{11}{Puść mnie! Iść pracować, leniuch!}{}{-4}{}{0}{al -8, re -5}
+{16}{Naprawdę dobry z ciebie człowiek, paniczu. Dzięki ci.}{Jesteś naprawdę dobra, proszę pani. Dzięki ci.}{}{}{}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{C:}{}{1}{}{20}{}
+{20}{Chcesz czegoś jeszcze?}{Chcesz czegoś jeszcze?}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+{23}{Och! Zacna butelka trunku, którą tam trzymasz, panie... Na pewno podniosłaby mnie na duchu, jeśli mogę tak powiedzieć...}{Och! Zacna butelka trunku, którą tam trzymasz, pani... Na pewno podniosłaby mnie na duchu, jeśli mogę tak powiedzieć...}{}{}{}{}
+{24}{Och! Oczywiście. Proszę. [Wręcz mu butelkę.]}{}{5}{}{16}{in3608, al -4, re -2}
+{25}{Nie. Nie będę cię wspomagać w twoim żebrackim żywocie. A teraz, z łaski swojej, puść mnie.}{}{5}{}{0}{}
+{26}{Ty parszywy pijaku! Jak śmiesz! Odejdź ode mnie czym prędzej!}{}{5}{}{0}{al -4, re -2}
+{27}{Uch... dobra. [Wręcz mu butelkę.]}{}{-4}{}{16}{in3608, al -4, re -2}
+{28}{Nie. Ja nie pomóc! Ty być obibok! Uch... Proooszę, puść mnie.}{}{-4}{}{0}{}
+{29}{Ty gupi pijak! Ja nic ci nie dać! Ty mnie puścić teraz!}{}{-4}{}{0}{al -4, re -2}
+

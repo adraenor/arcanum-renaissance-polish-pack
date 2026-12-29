@@ -1,0 +1,90 @@
+{1}{Stój, elfie! Jak ty chcieć żyć, dawać nam 200 monet!}{Stój, elfko! Jak ty chcieć żyć, dawać nam 200 monet!}{}{}{}{ }
+{2}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{3}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{4}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{5}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{9}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{10}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{11}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{12}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{13}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok! }{}{5}{}{0}{fl 119 ,co}
+{14}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{20}{Stój, ty mała gruba łasico! Jak ty chcieć żyć, dawać nam 200 monet!}{Stój, ty mała gruba łasico! Jak ty chcieć żyć, dawać nam 200 monet!}{}{}{}{ }
+{21}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{22}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{23}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{24}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{28}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{29}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{30}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{31}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{32}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{33}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{40}{Stój, ty mała gnomia ropucho! [Chwyta cię.] Dawaj nam 200 monet, jeśli ty chcieć żyć, chudy kurduplu!}{Stój, ty mała gnomia ropucho! [Chwyta cię.] Dawaj nam 200 monet, jeśli ty chcieć żyć, chuda kruszyno!}{}{}{}{ }
+{41}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{42}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{43}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{44}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{48}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{49}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{50}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{51}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{52}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{53}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{60}{Stój, ludzki wieprzu! Jak ty chcieć żyć, dawać nam 200 monet!}{Stój, ludzka świnio! Jak ty chcieć żyć, dawać nam 200 monet!}{}{}{}{ }
+{61}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{62}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{63}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{64}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{68}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{69}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{70}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{71}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{72}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{73}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{80}{Stój, krasnoludzka ropucho! Jak ty chcieć żyć, dawać nam 200 monet!}{Stój, krasnoludzka ropucho! Jak ty chcieć żyć, dawać nam 200 monet!}{}{}{}{ }
+{81}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{82}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{83}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{84}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{88}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{89}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{90}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{91}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{92}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{93}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{100}{Stój, człowie... [Przerywa, by ci się bliżej przyjrzeć.] Ha, ha! Ja myśleć, że ty człowiek! Ale ty być jednym z nas. Możesz iść, przyjacielu!}{Stój, człowie... [Przerywa, by ci się bliżej przyjrzeć.] Ha, ha! Ja myśleć, że ty człowiek! Ale ty być jedną z nas. Możesz iść, przyjaciółko!}{}{}{}{ }
+{101}{Zaraz... nie pochwalam tego wszystkiego! Psujesz nam reputację!}{}{5}{}{110}{re-10 }
+{102}{Do widzenia.}{}{5}{}{0}{lf1 1 }
+{103}{Dobra.}{}{-4}{}{0}{lf1 1 }
+{110}{Co?! Spadaj, lizusie, bo cię obijemy! My być prawdziwe orki!}{Co?! Spadaj, lizusko, bo cię obijemy! My być prawdziwe orki!}{}{}{}{ }
+{111}{Świnio, zanim to się skończy, będziesz lizać moje buty!}{}{5}{}{0}{fl 119 ,co}
+{112}{W takim razie życzę miłego wieczoru.}{}{5}{}{0}{lf1 1 }
+{119}{Giń!!!}{Giń!!!}{}{}{}{ }
+{120}{Stój, ty wielki durny klocu! Jak ty chcieć żyć, dawać nam 200 monet!}{Stój, ty wielka durna pokrako! Jak ty chcieć żyć, dawać nam 200 monet!}{}{}{}{ }
+{121}{A co, jeśli nie zapłacę?}{}{5}{}{145}{re-10 }
+{122}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{123}{Ale ja nie chcieć oddawać piniondz.}{}{-4}{}{145}{re-10 }
+{124}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{128}{Nie mam 200 monet, miły panie.}{}{5}{$$-199}{0}{fl 139  ,co}
+{129}{Ja nie mieć 200 moneta.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{130}{Może zamiast tego po prostu sobie pójdę.}{}{5}{}{145}{ }
+{131}{Ja teraz sobie pójść.}{}{-4}{}{145}{ }
+{132}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{133}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{139}{W takim razie zapłacisz krwią!}{W takim razie zapłacisz krwią!}{}{}{}{ }
+{140}{Wynoś się stąd, głupcze!}{Wynoś się stąd, głupia!}{}{}{}{ }
+{145}{Dawaj nam monety albo giń!!!}{Dawaj nam monety albo giń!!!}{}{}{}{ }
+{146}{Dobra, masz. [Dajesz mu monety.]}{}{5}{$$200}{0}{$$-200, fl 140 lf1 1}
+{147}{Dobra, dobra. [Dajesz mu monety.]}{}{-4}{$$200}{0}{$$-200, fl 140 lf1 1}
+{148}{Nie mam 200 monet, miły panie.}{}{5}{}{0}{fl 139 ,co}
+{149}{Ja nie mieć 200 moneta.}{}{-4}{}{0}{fl 139 ,co}
+{150}{Wolę zobaczyć, jak życie ucieka z twoich obrzydliwych zwłok!}{}{5}{}{0}{fl 119 ,co}
+{151}{Ja cię teraz zabić. Dobra?}{}{-4}{}{0}{fl 119 ,co}
+{160}{Wynoś się stąd!}{Wynoś się stąd!}{}{}{}{ }
+{161}{Kto tam jest?}{Kto tam jest?}{}{}{}{ }
+{170}{Dzień dobry, bracie! Trzymaj się.}{Dzień dobry, siostro! Trzymaj się.}{}{}{}{ }
+{171}{Zabiję cię dla zabawy.}{}{5}{}{0}{fl 119 ,co}
+{172}{Ja nie lubić cię, ja zabić cię.}{}{-4}{}{0}{fl 119 ,co}
+{173}{Żegnaj.}{}{5}{}{0}{lf1 1 }
+{174}{Doobra.}{}{-4}{}{0}{lf1 1 }

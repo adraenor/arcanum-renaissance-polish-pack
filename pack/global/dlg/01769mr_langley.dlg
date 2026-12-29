@@ -1,0 +1,106 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witam pana. A kimże pan jest?}{}{5}{me0, re41}{22}{}
+{3}{To tak rozmawiasz z gośćmi? Jak ci na imię?}{}{5}{me0, re-40}{22}{}
+{4}{Cześć, Ronaldzie. Czy mogę zadać kilka pytań?}{}{5}{me1, re41}{28}{}
+{5}{Hmm... Wciąż nieokrzesany, co, Ronaldzie? Mam parę pytań...}{}{5}{me1, re-40}{28}{}
+{6}{Madam Lil kazała mi z tobą porozmawiać...}{}{5}{QA1126 1, QB1126 2, lf5 0, lf6 0}{76}{}
+{7}{Przychodzę po pieniądze...}{}{5}{QA1126 1, QB1126 2, lf5 1, lf 13 0}{-4}{}
+{8}{Przychodzę po pieniądze...}{}{5}{QA1126 1, QB1126 2, lf6 1, lf 13 0}{-4}{}
+{9}{Cześć, Ronald... Byłeś ostatnio u Madam Lil?}{}{5}{QU1126 4}{}{fl 109}
+{12}{Hę... Hej, panie. Jak ty na imię?}{}{-4}{me0, re41}{22}{}
+{13}{To nieładnie... He... jak ty na imię?}{}{-4}{me0, re-40}{22}{}
+{14}{Hę... Cześć Ron. Ja zapytać o coś?}{}{-4}{me1, re41}{28}{}
+{15}{Ty niedobry, Ron. Hę... Ja chcieć zapytać o coś.}{}{-4}{me1, re-40}{28}{}
+{16}{Madam Lil kazać mi z tobą porozmawiać o monety...}{}{-4}{QA1126 1, QB1126 2, lf5 0, lf6 0}{76}{}
+{17}{Ja tu po monety...}{}{-4}{QA1126 1, QB1126 2, lf5 1, lf 13 0}{-4}{}
+{18}{Ja tu po monety...}{}{-4}{QA1126 1, QB1126 2, lf6 1, lf 13 0}{-4}{}
+{19}{Hę... Cześć Ron. Ty być ostatnio u Madam?}{}{-4}{QU1126 4}{}{fl 109}
+{22}{Nazywam się Ronald Langley. Jestem odźwiernym w Gospodzie Bridesdale, najlepszym hotelu w całym Tarancie.}{Nazywam się Ronald Langley. Jestem odźwiernym w Gospodzie Bridesdale, najlepszym hotelu w całym Tarancie.}{}{}{}{}
+{23}{Cześć, Ronaldzie. Czy mogę zadać kilka pytań?}{}{5}{}{28}{}
+{24}{Więc polecasz to miejsce?}{}{5}{lf1 0}{46}{}
+{25}{Hę... Cześć Ron. Ja zapytać o coś?}{}{-4}{}{28}{}
+{26}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{W czym mogę panu pomóc?}{W czym mogę pani pomóc?}{}{}{}{}
+{29}{Poleca pan ten zajazd?}{}{5}{lf1 0}{46}{}
+{30}{Jaki środek transportu w Tarancie jest najszybszy?}{}{5}{lf2 0}{69}{}
+{31}{Co warto zobaczyć w Tarancie?}{}{5}{lf3 0}{53}{}
+{32}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{33}{Jak ja w Tarant szybko poruszać?}{}{-4}{lf2 0}{69}{}
+{34}{Co ja zobaczyć w Tarant ciekawe?}{}{-4}{lf3 0}{53}{}
+{35}{T: 8}{}{1}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Czy mogę jeszcze w czymś panu pomóc?}{Czy mogę jeszcze w czymś pani pomóc?}{}{}{}{}
+{38}{Czy poleca pan ten zajazd?}{}{5}{lf1 0}{46}{}
+{39}{Jaki środek transportu w Tarancie jest najszybszy?}{}{5}{lf2 0}{69}{}
+{40}{Co warto zobaczyć w Tarancie?}{}{5}{lf3 0}{53}{}
+{41}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{42}{Jak ja w Tarant szybko poruszać?}{}{-4}{lf2 0}{69}{}
+{43}{Co ja zobaczyć w Tarant ciekawe?}{}{-4}{lf3 0}{53}{}
+{44}{T: 8}{}{1}{}{37}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Och, jak najbardziej polecam Bridesdale, proszę pana. Wystrój jest dosyć nowoczesny, pokoje komfortowo wyposażone, a ceny najniższe w całym Tarancie. Jestem pewien, że jeśli zdecyduje się pan u nas zostać, będzie pan zadowolony.}{Och, jak najbardziej polecam Bridesdale, proszę pani. Wystrój jest dosyć nowoczesny, pokoje komfortowo wyposażone, a ceny najniższe w całym Tarancie. Jestem pewien, że jeśli zdecyduje się pani u nas zostać, będzie pani zadowolona.}{}{}{}{lf1 1}
+{47}{Jaki środek transportu w Tarancie jest najszybszy?}{}{5}{lf2 0}{69}{}
+{48}{Co warto zobaczyć w Tarancie?}{}{5}{lf3 0}{53}{}
+{49}{Jak ja w Tarant szybko poruszać?}{}{-4}{lf2 0}{69}{}
+{50}{Co ja zobaczyć w Tarant ciekawe?}{}{-4}{lf3 0}{53}{}
+{51}{K:}{}{1}{}{37}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Park uniwersytecki to chyba obowiązkowe miejsce do zobaczenia w Tarancie. Ta dzielnica miasta jest skarbnicą wiedzy. Mieszczą się tam ratusz, stowarzyszenie zoologiczne i uniwersytet. Są to naprawdę zachwycające miejsca!}{Park uniwersytecki to chyba obowiązkowe miejsce do zobaczenia w Tarancie. Ta dzielnica miasta jest skarbnicą wiedzy. Mieszczą się tam ratusz, stowarzyszenie zoologiczne i uniwersytet. Są to naprawdę zachwycające miejsca!}{}{}{}{lf3 1}
+{54}{Czy poleca pan ten zajazd?}{}{5}{lf1 0}{46}{}
+{55}{Jaki środek transportu w Tarancie jest najszybszy?}{}{5}{lf2 0}{69}{}
+{56}{Potrzebuję czegoś bardziej rozrywkowego...}{}{5}{lf4 0}{62}{}
+{57}{Ja szukać prawdziwa zabawa...}{}{-4}{lf4 0}{62}{}
+{58}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{59}{Jak ja w Tarant szybko poruszać?}{}{-4}{lf2 0}{69}{}
+{60}{K:}{}{1}{}{37}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{Rozumiem. Wobec tego przybytek Madam Lil jest miejscem dla pana. Jestem pewien, że Madam znajdzie dla pana coś "rozrywkowego".}{Rozumiem. Więc może przejażdżka lokomotywą będzie odpowiednia. Jestem pewien, że to zaspokoi pani rozrywkowe pragnienia.}{}{}{}{lf4 1}
+{63}{Czy poleca pan ten zajazd?}{}{5}{lf1 0}{46}{}
+{64}{Jaki środek transportu w Tarancie jest najszybszy?}{}{5}{lf2 0}{69}{}
+{65}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{66}{Jak ja w Tarant szybko poruszać?}{}{-4}{lf2 0}{69}{}
+{67}{K:}{}{1}{}{37}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Stacje kolei parowej, proszę pana. To wspaniały wynalazek! Tarant jest połączony siecią podziemnych tuneli. W mieście jest osiem stacji... Nie ma w Tarancie szybszego środka lokomocji.}{Stacje kolei parowej, proszę pani. To wspaniały wynalazek! Tarant jest połączony siecią podziemnych tuneli. W mieście jest osiem stacji... Nie ma w Tarancie szybszego środka lokomocji.}{}{}{}{lf2 1}
+{70}{Czy poleca pan ten zajazd?}{}{5}{lf1 0}{46}{}
+{71}{Co warto zobaczyć w Tarancie?}{}{5}{lf3 0}{53}{}
+{72}{To być dobre miejsce do spania?}{}{-4}{lf1 0}{46}{}
+{73}{Co ja zobaczyć w Tarant ciekawe?}{}{-4}{lf3 0}{53}{}
+{74}{K:}{}{1}{}{37}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{[Patrzy z poczuciem winy w oczach] Wiem... Wiem... Jestem jej winien tyle pieniędzy! [Z frustracją] Te cholerne dziewczyny! Po prostu nie mogę się oprzeć! ...Willow... jest po prostu niesamowita! Sam już nie wiem, co zrobić...}{[Patrzy z poczuciem winy w oczach] Wiem... Wiem... Jestem jej winien tyle pieniędzy! [Z frustracją] Te cholerne dziewczyny! Po prostu nie mogę się oprzeć! ...Willow... jest po prostu niesamowita! Sam już nie wiem, co zrobić...}{}{}{}{}
+{77}{Chce swoje 400 monet. Mówi, że nie może tak po prostu zostawić tej sprawy...}{}{5}{}{82}{}
+{78}{Taa... Wiem o co chodzi. Ale ona chce swoje 400 monet...}{}{5}{}{82}{}
+{79}{Madam chcieć swoje 400 monet. Ona nie być zadowolona ty nie płacić...}{}{-4}{}{82}{}
+{80}{Taa... Willo ładna... Em... ale Madam chcieć swoje 400 monet!}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Nie mam tyle. Z tej pracy [wskazuje w stronę gospody] zarabiam ledwie tyle, żeby mieć dach nad głową... a co dopiero na moje... em... hobby. [Myśli przez chwilę.] W tej chwili mogę oddać 200 monet, ale nie mam 400.}{Nie mam tyle. Z tej pracy [wskazuje w stronę gospody] zarabiam ledwie tyle, żeby mieć dach nad głową... a co dopiero na moje... em... hobby. [Myśli przez chwilę.] W tej chwili mogę oddać 200 monet, ale nie mam 400.}{}{}{}{}
+{83}{Nie sądzę, żeby była zadowolona z połowy. Potrzebujesz jakiejś silniejszej motywacji?}{}{5}{}{88}{}
+{84}{[Ostrzegawczo] Słuchaj pan... Ona chce dostać to co jej się należy... i to już!}{}{5}{}{88}{}
+{85}{Madam nie być szczęśliwa z połowa. Ja zrobić coś co nakłonić cię żeby ty zapłacić?}{}{-4}{}{88}{}
+{86}{[Grożąc] Ty dać madam monety teraz!}{}{-4}{}{88}{}
+{87}{E:}{}{1}{}{0}{}
+{88}{[Blednąc] Przykro mi! Mam teraz tylko 200 monet... Ale moment! Za 5 dni dostanę pensję z Bridesdale. Jeśli wtedy wrócisz, dam ci całą sumę! [Lekko skomląc] ...To wszystko, co mogę zrobić...}{[Blednąc] Przykro mi! Mam teraz tylko 200 monet... Ale moment! Za 5 dni dostanę pensję z Bridesdale. Jeśli wtedy wrócisz, dam ci całą sumę! [Lekko skomląc] ...To wszystko, co mogę zrobić...}{}{}{}{}
+{89}{Wobec tego wrócę za 5 dni... I lepiej, żebyś je już wtedy miał!}{}{5}{}{-2}{lf5 1, lf 6 0}
+{90}{Nie ufam ci, Langley...}{}{5}{}{94}{}
+{91}{Ja wrócić za 5 dni... Ty lepiej je mieć! Cześć.}{}{-4}{}{-2}{lf5 1, lf 6 0}
+{92}{Ja ty nie ufać.}{}{-4}{}{94}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{[Z zaniepokojoną miną] Słuchaj... Spłacę dług... Możesz mi zaufać. A może tak? Na dowód moich dobrych zamiarów dam ci teraz 200. Wróć za 5 dni, a dam ci resztę. Tylko tyle mogę zrobić...}{[Z zaniepokojoną miną] Słuchaj... Spłacę dług... Możesz mi zaufać. A może tak? Na dowód moich dobrych zamiarów dam ci teraz 200. Wróć za 5 dni, a dam ci resztę. Tylko tyle mogę zrobić...}{}{}{}{}
+{95}{To będzie musiało na razie wystarczyć. [Bierzesz pieniądze.] Wrócę po resztę.}{}{5}{}{-2}{lf6 1, lf 5 0, $$200}
+{96}{Nie... Zaufam ci. Wrócę za 5 dni. Do widzenia.}{}{5}{}{-2}{lf5 1, lf 6 0, re+5}
+{97}{Hę... Dobra. [Bierzesz pieniądze.] Ja wrócić po resztę.}{}{-4}{}{-2}{lf6 1, lf 5 0, $$200}
+{98}{Nie... Ja zaczekać. Ja wrócić za 5 dni... Pa pa.}{}{-4}{}{-2}{lf5 1, lf 6 0, re+5}
+{99}{E:}{}{1}{}{0}{}
+{100}{Mówiłem ci, że wypłatę dostanę za 5 dni. Jeszcze nie mam pieniędzy. Będziesz musiał poczekać, aż minie cały ten czas, @pcname@.}{Mówiłem ci, że wypłatę dostanę za 5 dni. Jeszcze nie mam pieniędzy. Będziesz musiała poczekać, aż minie cały ten czas, @pcname@.}{}{}{}{}
+{101}{Proszę. [Wręcza ci pieniądze.] Przekaż Madam Lil moje pozdrowienia. Zapewnij ją w moim imieniu, że od tej pory będę zawsze płacił z góry. [Wzdycha] ...Jeszcze tydzień. Jeszcze tydzień i będę mógł znów spotkać się z Willow... }{Proszę. [Wręcza ci pieniądze.] Przekaż Madam Lil moje pozdrowienia. Zapewnij ją w moim imieniu, że od tej pory będę zawsze płacił z góry. [Wzdycha] ...Jeszcze tydzień. Jeszcze tydzień i będę mógł znów spotkać się z Willow... [Opamiętuje się.] Och! Przepraszam panią.}{}{}{}{QU1126 3, $$400, lf 13 1}
+{102}{Dziękuję, Ronaldzie. Oddam je Madam Lil. Do widzenia.}{}{5}{}{0}{}
+{103}{Dzięki. Ja iść do Madam. Pa pa.}{}{-4}{}{0}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Proszę. Widzisz... Mówiłem ci, że na moim słowie można polegać. [Wręcza ci pieniądze.] Przekaż Madam Lil moje pozdrowienia. Zapewnij ją w moim imieniu, że od tej pory będę zawsze płacił z góry. [Wzdycha] ...Jeszcze tydzień. Jeszcze tydzień i będę mógł znów spotkać się z Willow...}{Proszę. Widzisz... Mówiłem ci, że na moim słowie można polegać. [Wręcza ci pieniądze.] Przekaż Madam Lil moje pozdrowienia. Zapewnij ją w moim imieniu, że od tej pory będę zawsze płacił z góry. [Wzdycha] ...Jeszcze tydzień. Jeszcze tydzień i będę mógł znów spotkać się z Willow... [Opamiętuje się.] Och! Przepraszam panią.}{}{}{}{QU1126 3, $$200, lf 13 1}
+{106}{Dziękuję, Ronaldzie. Oddam je Madam Lil. Do widzenia.}{}{5}{}{0}{}
+{107}{Hę... Dobra. Ja iść do Madam. Pa pa.}{}{-4}{}{0}{}
+{108}{E:}{}{1}{}{0}{}
+{109}{[Mruga.] O tak... Nie wiem jak to miasto poradziłoby sobie bez jej wspaniałego przybytku!}{[Czerwieni się lekko.] Taak... [Odkasłuje.] Tak. Życzę pani miłego dnia.}{}{}{}{}
+

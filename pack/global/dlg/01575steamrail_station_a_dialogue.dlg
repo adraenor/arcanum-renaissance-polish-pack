@@ -1,0 +1,17 @@
+{1}{Witamy na Stacji Kolejowej A.  Bilet na przejazd kosztuje 5 sztuk złota.  Do jakiej stacji życzy pan sobie bilet?}{Witamy na Stacji Kolejowej A.  Bilet na przejazd kosztuje 5 sztuk złota.  Do jakiej stacji życzy pani sobie bilet?}{}{}{}{}
+{2}{Stacja B:  Stacja Vermillion}{}{1}{$$5, ma -40}{-8}{$$-5}
+{3}{Stacja C:  Uniwersytet Tarancki}{}{1}{$$5, ma -40}{-10}{$$-5}
+{4}{Stacja D:  Dzielnica Magazynów}{}{1}{$$5, ma -40}{-14}{$$-5}
+{5}{Stacja E:  Dzielnica Handlowa}{}{1}{$$5, ma -40}{-16}{$$-5}
+{6}{[Więcej.]}{}{1}{$$5, ma -40}{10}{}
+{7}{Nie stać mnie na bilet.  Przyjdę później...}{}{1}{$$-4, ma -40}{0}{}
+{8}{Jakie stacje mam do wyboru?}{}{5}{ma 41}{15}{}
+{9}{Uch, jakie stacje?}{}{-4}{ma 41}{15}{}
+{10}{Oto pozostałe stacje...}{Oto pozostałe stacje...}{}{}{}{}
+{11}{Stacja F:  Doki Tarantu}{}{1}{$$5}{-2}{$$-5}
+{12}{Stacja G:  Park Kensington}{}{1}{$$5}{-12}{$$-5}
+{13}{Stacja H: Kocioł (Brak połączenia powrotnego.)}{}{1}{$$5}{-6}{$$-5}
+{14}{E:}{}{1}{}{0}{}
+{15}{[Bileter macha przed tobą niewielkim urządzeniem.] Eee... bardzo mi przykro, szanowny panie, ale obawiam się, że nie może pan podróżować koleją. Ma pan nieco zbyt silne, hmm... predyspozycje magiczne...}{[Bileter macha przed tobą niewielkim urządzeniem.] Eee... bardzo mi przykro, szanowna pani, ale obawiam się, że nie może pani podróżować koleją. Ma pani nieco zbyt silne, hmm... predyspozycje magiczne...}{}{}{}{}
+{16}{E:}{}{1}{}{0}{}
+

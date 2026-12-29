@@ -1,0 +1,182 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{Chyba coś źle słyszę...}{}{5}{re-40, ch10}{140}{re50}
+{4}{Proszę mi wybaczyć to najście, proszę pana. Nie chcę pana urazić.}{}{5}{re-40, ch-9}{150}{}
+{5}{Odezwij się do mnie w ten sposób raz jeszcze, a naprawdę tego pożałujesz.}{}{5}{re-40, sk2 8, lf1 0}{210}{lf1 1, re-5}
+{6}{W:}{}{-4}{lf1 0}{240}{lf1 1}
+{7}{Chcę jeszcze porozmawiać z tobą o twojej... "ofercie".}{}{5}{lf2 1}{130}{}
+{8}{Ja chcieć gadać z tobą o tym, co ty mówić.}{}{-4}{lf2 1}{290}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{[Ten dość obleśny typek chwyta cię za rękę i niemal ją zaślinia, całując.] Proszę pani... bardzo mi miło panią poznać. Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona, do usług.}{[Ten dość obleśny typek chwyta cię za rękę i niemal ją zaślinia, całując.] Proszę pani... bardzo mi miło panią poznać. Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona, do usług.}{}{}{}{}
+{21}{Muszę uzyskać wstęp do pańskiego klubu, proszę pana.}{}{5}{gf2379 1}{30}{}
+{27}{Klub Dżentelmenów? Czy to znaczy, że kobiety nie są tam wpuszczane?}{}{5}{gf2379 0}{30}{}
+{30}{No, zasadniczo kobiety nie mają prawa przebywać w tych pomieszczeniach, ale zawsze zdarzają się jakieś wyjątki, prawda? [Puszcza do ciebie oczko.] Jestem przekonany, że coś by się dało załatwić...}{No, zasadniczo kobiety nie mają prawa przebywać w tych pomieszczeniach, ale zawsze zdarzają się jakieś wyjątki, prawda? [Puszcza do ciebie oczko.] Jestem przekonany, że coś by się dało załatwić...}{}{}{}{}
+{31}{Co pan ma na myśli?}{}{5}{re81}{40}{}
+{32}{Co pan ma na myśli?}{}{5}{re-80, re61}{50}{}
+{33}{Co pan ma na myśli?}{}{5}{re-59}{60}{}
+{40}{[Szybko ujmuje cię za rękę i zaczyna ją sugestywnie gładzić.] Być może dałbym się... "przekonać", by wręczyć ci osobiste zaproszenie do klubu, gdybyś... spędziła ze mną trochę czasu i, eee, okazała mi swoją wdzięczność...}{[Szybko ujmuje cię za rękę i zaczyna ją sugestywnie gładzić.] Być może dałbym się... "przekonać", by wręczyć ci osobiste zaproszenie do klubu, gdybyś... spędziła ze mną trochę czasu i, eee, okazała mi swoją wdzięczność...}{}{}{}{}
+{41}{Skoro muszę... załatwmy to szybko.}{}{5}{}{-10}{}
+{42}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{}{-10}{}
+{45}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{46}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{90}{}
+{47}{Och, bardzo bym chciała, ale mam inne pilne sprawy...}{}{5}{ps4}{330}{}
+{48}{Och, bardzo bym chciała, ale mam inne pilne sprawy...}{}{5}{ps-3}{320}{}
+{49}{Muszę przemyśleć twoją... "szczodrą" propozycję. Miłego dnia. }{}{5}{}{0}{lf2 1}
+{50}{Za drobniaki, powiedzmy 100 monet, można by uzyskać zaproszenie, które da ci wstęp do mojego klubu... [Ujmuje twoją rękę i sugestywnie ją gładzi.] ...i oczywiście oczekuję, że, eee, okażesz mi swoją wdzięczność...}{Za drobniaki, powiedzmy 100 monet, można by uzyskać zaproszenie, które da ci wstęp do mojego klubu... [Ujmuje twoją rękę i sugestywnie ją gładzi.] ...i oczywiście oczekuję, że, eee, okażesz mi swoją wdzięczność...}{}{}{}{}
+{51}{Skoro muszę... załatwmy to szybko.}{}{5}{$$100}{-10}{$$-100}
+{52}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$100}{-10}{$$-100}
+{55}{Nie mam w tej chwili 100 monet.}{}{5}{$$-99}{0}{lf2 1, fl 120}
+{56}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{57}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{100}{re-10}
+{58}{Muszę przemyśleć twoją... "szczodrą" propozycję. Miłego dnia. }{}{5}{}{0}{lf2 1}
+{59}{100 monet I jeszcze mam okazać ci wdzięczność?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{60}{Za drobniaki, powiedzmy 200 monet, można by uzyskać zaproszenie, które da ci wstęp do mojego klubu... [Ujmuje twoją rękę i sugestywnie ją gładzi.] ...i oczywiście oczekuję, że, eee, okażesz mi swoją wdzięczność...}{Za drobniaki, powiedzmy 200 monet, można by uzyskać zaproszenie, które da ci wstęp do mojego klubu... [Ujmuje twoją rękę i sugestywnie ją gładzi.] ...i oczywiście oczekuję, że, eee, okażesz mi swoją wdzięczność...}{}{}{}{}
+{61}{Skoro muszę... załatwmy to szybko.}{}{5}{$$200}{-10}{$$-200}
+{62}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$200}{-10}{$$-200}
+{65}{Nie mam w tej chwili 200 monet.}{}{5}{$$-199}{0}{lf2 1, fl 120}
+{66}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{67}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{110}{}
+{68}{Muszę przemyśleć twoją... "szczodrą" propozycję. Miłego dnia. }{}{5}{}{0}{lf2 1}
+{69}{200 monet I jeszcze mam okazać ci wdzięczność?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{70}{Aaach, taaak... to było całkiem... odświeżające. [Obrzuca cię obleśnym spojrzeniem.] Oto zaproszenie, które otworzy ci drzwi mojego klubu. Odwiedzaj mnie, kiedy tylko zechcesz. [Puszcza do ciebie oczko.]}{Aaach, taaak... to było całkiem... odświeżające. [Obrzuca cię obleśnym spojrzeniem.] Oto zaproszenie, które otworzy ci drzwi mojego klubu. Odwiedzaj mnie, kiedy tylko zechcesz. [Puszcza do ciebie oczko.]}{}{}{}{in-5231}
+{71}{Uuuch... miłego dnia, panie.}{}{5}{}{0}{lf3 1}
+{72}{Po tym, jak położyłeś na mnie swoje odrażające łapska, musisz umrzeć.}{}{5}{}{0}{fl 368 ,co}
+{73}{Nigdy, ty odrażający psie! Żegnam pana!!}{}{5}{}{0}{re-15, lf3 1}
+{74}{Dobra! Pa!}{}{-4}{}{0}{lf3 1}
+{75}{Ja i tak cię pobić dla zabawy!}{}{-4}{}{0}{fl 368 ,co}
+{80}{O rety! Nigdy nie słyszałem takich słów z ust kobiety! Nie może pani mówić poważnie... [Z twojego spojrzenia wnosi, że mówisz zupełnie poważnie.] He... he... Oczywiście tylko żartowałem. Proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{O rety! Nigdy nie słyszałem takich słów z ust kobiety! Nie może pani mówić poważnie... [Z twojego spojrzenia wnosi, że mówisz zupełnie poważnie.] He... he... Oczywiście tylko żartowałem. Proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{}{}{}{in-5231}
+{81}{Miło było robić z panem interesy. Do widzenia.}{}{5}{}{0}{lf5 1}
+{82}{Zmiana planów. Nie zasługujesz na to, by żyć.}{}{5}{}{0}{fl 368 ,co}
+{83}{Hura! Ja mieć zaprószenie!}{}{-4}{}{0}{lf5 1}
+{84}{Ja i tak cię pobić dla zabawy!}{}{-4}{}{0}{fl 368 ,co}
+{90}{He, he! Uwielbiam kobiety z ikrą! Proszę, pozwól mi pokazać, jak bardzo!}{He, he! Uwielbiam kobiety z ikrą! Proszę, pozwól mi pokazać, jak bardzo!}{}{}{}{}
+{91}{Proszę, pozwól mi wypruć ci mieczem flaki!}{}{5}{}{0}{fl 368 ,co}
+{92}{Skoro muszę... załatwmy to szybko.}{}{5}{}{-10}{}
+{100}{[Z odrazą odtrąca twoją rękę.] Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 200 monet, nie licząc zaspokojenia moich potrzeb!}{[Z odrazą odtrąca twoją rękę.] Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 200 monet, nie licząc zaspokojenia moich potrzeb!}{}{}{}{}
+{101}{Świnio! Wolę się zająć twoim pogrzebem!}{}{5}{}{0}{fl 368 ,co}
+{102}{Skoro muszę... załatwmy to szybko.}{}{5}{$$200}{-10}{$$-200}
+{103}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$200}{-10}{$$-200}
+{106}{Nie mam w tej chwili 200 monet.}{}{5}{$$-199}{0}{lf2 1, fl 120}
+{109}{200 monet I jeszcze mam ci "usługiwać"?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{110}{[Z odrazą odtrąca twoją rękę.] Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 300 monet, nie licząc zaspokojenia moich potrzeb!}{[Z odrazą odtrąca twoją rękę.] Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 300 monet, nie licząc zaspokojenia moich potrzeb!}{}{}{}{}
+{111}{Świnio! Wolę się zająć twoim pogrzebem!}{}{5}{}{0}{fl 368 ,co}
+{112}{Skoro muszę... załatwmy to szybko.}{}{5}{$$300}{-10}{$$-300}
+{113}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$300}{-10}{$$-300}
+{116}{Nie mam w tej chwili 300 monet.}{}{5}{$$-299}{0}{lf2 1, fl 120}
+{119}{300 monet I jeszcze mam ci "usługiwać"?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{120}{To pech. Musisz wrócić, gdy zdobędziesz potrzebne pieniądze, żebyśmy mogli dokończyć naszą... "transakcję".}{To pech. Musisz wrócić, gdy zdobędziesz potrzebne pieniądze, żebyśmy mogli dokończyć naszą... "transakcję".}{}{}{}{}
+{130}{[Spogląda na ciebie z lubieżnym uśmieszkiem.] Tak?}{[Spogląda na ciebie z lubieżnym uśmieszkiem.] Tak?}{}{}{}{}
+{131}{Jakie warunki mi proponowałeś?}{}{5}{re81}{40}{}
+{132}{Jakie warunki mi proponowałeś?}{}{5}{re-80, re61}{50}{}
+{133}{Jakie warunki mi proponowałeś?}{}{5}{re-59, re41}{60}{}
+{134}{Jakie warunki mi proponowałeś?}{}{5}{re-40}{190}{}
+{139}{Zmiana planów. Już sobie pójdę.}{}{5}{}{0}{}
+{140}{Och, proszę, wybacz mi brak uprzejmości... nie zdawałem sobie sprawy, że jesteś kobietą z... klasą. [W jego ustach słowo "klasa" brzmi jakoś odrażająco.]}{Och, proszę, wybacz mi brak uprzejmości... nie zdawałem sobie sprawy, że jesteś kobietą z... klasą. [W jego ustach słowo "klasa" brzmi jakoś odrażająco.]}{}{}{}{}
+{141}{Chcę jeszcze porozmawiać z tobą o twojej... "ofercie".}{}{5}{lf2 1}{130}{}
+{142}{W:}{}{5}{lf1 0}{20}{lf1 1}
+{149}{Muszę już iść. Do widzenia.}{}{5}{}{0}{}
+{150}{Cóóóż... Chyba nic nie możesz poradzić na to, że budzisz odrazę w kimś tak kulturalnym i szanowanym jak ja. Co mogę dla ciebie zrobić?}{Cóóóż... Chyba nic nie możesz poradzić na to, że budzisz odrazę w kimś tak kulturalnym i szanowanym jak ja. Co mogę dla ciebie zrobić?}{}{}{}{}
+{151}{Czy mogę spytać o twe imię?}{}{5}{lf1 0}{160}{lf1 1}
+{152}{Chcę jeszcze porozmawiać z tobą o twojej... "ofercie".}{}{5}{lf2 1}{130}{}
+{153}{Możesz mi pokazać, jak przystało umierać człowiekowi kulturalnemu!}{}{5}{}{0}{fl 368 ,co}
+{159}{Muszę już iść. Do widzenia.}{}{5}{}{0}{}
+{160}{Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona. [Ten obleśny typek przybiera pozę, którą zapewne uważa za bohaterską.]}{Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona.}{}{}{}{}
+{161}{Muszę uzyskać wstęp do pańskiego klubu, proszę pana.}{}{5}{gf2379 1}{170}{}
+{167}{Klub Dżentelmenów? Czy to znaczy, że kobiety nie są tam wpuszczane?}{}{5}{gf2379 0}{380}{}
+{170}{Ha! To wysoce nieprawdopodobne! Kobietom wstęp wzbroniony i koniec!}{Ha! To wysoce nieprawdopodobne! Kobietom wstęp wzbroniony i koniec!}{}{}{}{}
+{171}{Naprawdę? Ile kosztowałaby zmiana twojego zdania?}{}{5}{}{180}{}
+{180}{Widzę, że wiesz, jak się załatwia sprawy w tym świecie... [Próbuje przez chwilę wyglądać na zamyślonego.] Dla kogoś takiego jak ty: 500 monet. 500 wystarczy na zaproszenie, które otworzy ci drzwi mojego klubu. [Spogląda na ciebie lubieżnie.] I oczywiście oczekuję, że okażesz mi swoją, eee, "wdzięczność"...}{Widzę, że wiesz, jak się załatwia sprawy w tym świecie... [Próbuje przez chwilę wyglądać na zamyślonego.] Dla kogoś takiego jak ty: 500 monet. 500 wystarczy na zaproszenie, które otworzy ci drzwi mojego klubu. [Spogląda na ciebie lubieżnie.] I oczywiście oczekuję, że okażesz mi swoją, eee, "wdzięczność"...}{}{}{}{}
+{181}{"Okazać ci wdzięczność"? Przecież podobno budzę w tobie odrazę?}{}{5}{}{310}{}
+{182}{Skoro muszę... załatwmy to szybko.}{}{5}{$$500}{-10}{$$-500}
+{183}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$500}{-10}{$$-500}
+{184}{Nie mam w tej chwili 500 monet.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{185}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{186}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{200}{re-10}
+{187}{Muszę przemyśleć twoją... "szczodrą" propozycję. Żegnam. }{}{5}{}{0}{lf2 1}
+{188}{500 monet I jeszcze mam okazać ci wdzięczność?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{190}{Dla kogoś takiego jak ty: 500 monet. 500 wystarczy na zaproszenie, które otworzy ci drzwi mojego klubu. [Spogląda na ciebie lubieżnie.] I oczywiście oczekuję, że okażesz mi swoją, eee, "wdzięczność"...}{Dla kogoś takiego jak ty: 500 monet. 500 wystarczy na zaproszenie, które otworzy ci drzwi mojego klubu. [Spogląda na ciebie lubieżnie.] I oczywiście oczekuję, że okażesz mi swoją, eee, "wdzięczność"...}{}{}{}{}
+{191}{Skoro muszę... załatwmy to szybko.}{}{5}{$$500}{-10}{$$-500}
+{192}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$500}{-10}{$$-500}
+{193}{Nie mam w tej chwili 500 monet.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{194}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{195}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{200}{re-10}
+{196}{Muszę przemyśleć twoją... "szczodrą" propozycję. Żegnam. }{}{5}{}{0}{lf2 1}
+{197}{500 monet I jeszcze mam okazać ci wdzięczność?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{200}{Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 600 monet, nie licząc zaspokojenia moich potrzeb!}{Jeszcze nigdy w życiu nikt mnie tak nie obraził, dziwko! Cena właśnie wzrosła do 600 monet, nie licząc zaspokojenia moich potrzeb!}{}{}{}{}
+{201}{Świnio! Wolę się zająć twoim pogrzebem!}{}{5}{}{0}{co}
+{202}{Skoro muszę... załatwmy to szybko.}{}{5}{$$600}{-10}{$$-600}
+{203}{Oczywiście, proszę pana, będzie mi niezmiernie miło.}{}{5}{$$600}{-10}{$$-600}
+{206}{Nie mam w tej chwili 600 monet.}{}{5}{$$-599}{0}{lf2 1, fl 120}
+{209}{600 monet I jeszcze mam ci "usługiwać"?! Nigdy! Żegnam!}{}{5}{}{0}{lf2 1, re-5}
+{210}{O rety! Nigdy nie słyszałem takich słów z ust kobiety! Nie może pani mówić poważnie... [Z twojego spojrzenia wnosi, że mówisz zupełnie poważnie.] He... he... Oczywiście tylko żartowałem. N-nazywam się Wendell Wellington, Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona. Czego pani ode mnie chce?}{O rety! Nigdy nie słyszałem takich słów z ust kobiety! Nie może pani mówić poważnie... [Z twojego spojrzenia wnosi, że mówisz zupełnie poważnie.] He... he... Oczywiście tylko żartowałem. N-nazywam się Wendell Wellington, Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona. Czego pani ode mnie chce?}{}{}{}{}
+{211}{Muszę dostać się do twojego klubu... natychmiast!}{}{5}{gf2379 1}{220}{}
+{217}{Klub Dżentelmenów? Czy to znaczy, że kobiety nie są tam wpuszczane?}{}{5}{gf2379 0}{230}{}
+{220}{Aaak! To znaczy, eee, tak, oczywiście... proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{Aaak! To znaczy, eee, tak, oczywiście... proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{}{}{}{in-5231}
+{221}{Miło było robić z panem interesy. Do widzenia.}{}{5}{}{0}{lf5 1}
+{222}{Zmiana planów. Nie zasługujesz na to, by żyć.}{}{5}{}{0}{co}
+{230}{Eee... w eee, normalnych okolicznościach, ale, eee, klub "tylko dla panów" wydaje się tak archaicznym pomysłem! Co za przeżytek! Cóż, eee, zaraz to naprawię! Proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{Eee... w eee, normalnych okolicznościach, ale, eee, klub "tylko dla panów" wydaje się tak archaicznym pomysłem! Co za przeżytek! Cóż, eee, zaraz to naprawię! Proszę, przyjmij to zaproszenie z moim błogosławieństwem. [Wręcza ci zaproszenie, po czym wyjmuje chusteczkę i ociera nagle spocone czoło.]}{}{}{}{in-5231}
+{231}{Miło było robić z panem interesy. Do widzenia.}{}{5}{}{0}{lf5 1}
+{232}{Zmiana planów. Nie zasługujesz na to, by żyć.}{}{5}{}{0}{co}
+{240}{Jestem Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona, i nie mam czasu na zabawianie idiotów. Czego ode mnie chcesz?}{Jestem Wendell Wellington, właściciel słynnego Klubu Dżentelmenów Wellingtona, i nie mam czasu na zabawianie idiotów. Czego ode mnie chcesz?}{}{}{}{}
+{241}{Ja musieć wejść do klub...}{}{-4}{gf2379 1, re81}{250}{}
+{242}{Ja musieć wejść do klub...}{}{-4}{gf2379 1, re-80}{270}{}
+{248}{Dżentelme...? Ja móc wejść?}{}{-4}{gf2379 0}{300}{}
+{249}{Ja nie idiotka! Ja cię zabić!}{}{-4}{}{0}{co}
+{250}{Cóż, nawet idiotki mają swoje... walory, co? [Patrzy na ciebie pożądliwym wzrokiem.] Jestem pewien, że gdzieś tu się znajdzie jakieś zaproszenie do mojego klubu, jeśli tylko okażesz mi... swoją wdzięczność.}{Cóż, nawet idiotki mają swoje... walory, co? [Patrzy na ciebie pożądliwym wzrokiem.] Jestem pewien, że gdzieś tu się znajdzie jakieś zaproszenie do mojego klubu, jeśli tylko okażesz mi... swoją wdzięczność.}{}{}{}{}
+{251}{Eeeeee?}{}{-4}{}{260}{}
+{260}{TY MI ZROBISZ PRZYJEMNIE, JA CIĘ WPUSZCZĘ DO KLUBU!}{TY MI ZROBISZ PRZYJEMNIE, JA CIĘ WPUSZCZĘ DO KLUBU!}{}{}{}{}
+{261}{Dobra!}{}{-4}{}{-10}{}
+{262}{Ja cię pobić! To zabawa!}{}{-4}{sk2 8}{80}{}
+{269}{Ja nie chcieć! Ja sobie iść!}{}{-4}{}{0}{lf2 1}
+{270}{Cóż, nawet idiotki mają swoje... walory, co? [Patrzy na ciebie pożądliwym wzrokiem.] Z całą pewnością znajdę tu jakieś zaproszenie do mojego klubu za, powiedzmy, 500 monet... i oczywiście musisz mi okazać swoją... wdzięczność.}{Cóż, nawet idiotki mają swoje... walory, co? [Patrzy na ciebie pożądliwym wzrokiem.] Z całą pewnością znajdę tu jakieś zaproszenie do mojego klubu za, powiedzmy, 500 monet... i oczywiście musisz mi okazać swoją... wdzięczność.}{}{}{}{}
+{271}{Eeeee?}{}{-4}{}{280}{}
+{280}{TY DASZ MI 500 MONET I ZROBISZ PRZYJEMNOŚĆ, A JA CIĘ WPUSZCZĘ DO KLUBU!}{TY DASZ MI 500 MONET I ZROBISZ PRZYJEMNOŚĆ, A JA CIĘ WPUSZCZĘ DO KLUBU!}{}{}{}{}
+{281}{Dobra!}{}{-4}{$$500}{-10}{$$-500}
+{282}{Ja cię pobić! To zabawa!}{}{-4}{sk2 8}{80}{}
+{283}{Ja nie mieć 500!}{}{-4}{$$-499}{0}{lf2 1, fl 120}
+{289}{Ja nie chcieć! Ja sobie iść!}{}{-4}{}{0}{lf2 1}
+{290}{[Spogląda na ciebie z lubieżnym uśmieszkiem.] Tak?}{[Spogląda na ciebie z lubieżnym uśmieszkiem.] Tak?}{}{}{}{}
+{291}{Co ty mówić, że ja musieć zrobić, żeby wejść do klub?}{}{-4}{re81}{260}{}
+{292}{Co ty mówić, że ja musieć zrobić, żeby wejść do klub?}{}{-4}{re-80}{280}{}
+{299}{E:}{}{1}{}{0}{}
+{300}{Nie, głupia, jesteś KOBIETĄ, a nie DŻENTELMENEM! ROZUMIESZ?}{Nie, głupia, jesteś KOBIETĄ, a nie DŻENTELMENEM! ROZUMIESZ?}{}{}{}{}
+{301}{Proooooosić?}{}{-4}{re81}{250}{}
+{302}{Proooooosić?}{}{-4}{re-80}{270}{}
+{303}{Ja wejść albo ja cię zbić!}{}{-4}{sk2 8}{80}{}
+{310}{Może i tak, ale jestem mężczyzną, a mężczyźni mają swoje potrzeby...}{Może i tak, ale jestem mężczyzną, a mężczyźni mają swoje potrzeby...}{}{}{}{}
+{311}{Jesteś odrażający, ale skoro muszę... załatwmy to szybko.}{}{5}{$$500}{-10}{$$-500}
+{312}{Rozumiem. Z przyjemnością ci pomogę.}{}{5}{$$500}{-10}{$$-500}
+{313}{Nie mam w tej chwili 500 monet.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{314}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 8}{80}{re-10}
+{315}{A może pozwolę ci żyć, zamiast poderżnąć ci gardło?}{}{5}{sk2 -7}{200}{re-10}
+{316}{Muszę przemyśleć twoją... "szczodrą" propozycję. Żegnam. }{}{5}{}{0}{lf2 1}
+{317}{Ty podła, odrażająca ropucho! Żegnam!}{}{5}{}{0}{lf2 1, re-10}
+{320}{W takim razie nie zapomnij do mnie wrócić, kiedy skończysz...}{W takim razie nie zapomnij do mnie wrócić, kiedy skończysz...}{}{}{}{}
+{321}{Cóż, chyba mogę poświęcić ci chwilę lub dwie.}{}{5}{}{-10}{}
+{322}{Decyzja podjęta: dasz mi zaproszenie albo umrzesz!}{}{5}{sk2 8}{80}{re-10}
+{329}{W takim razie do widzenia.}{}{5}{}{0}{}
+{330}{[Wygląda na przygnębionego tą wiadomością.] Och... ale wrócisz? Chciałbym ci pokazać moje ryciny, jeśli wiesz, o co mi chodzi...}{[Wygląda na przygnębionego tą wiadomością.] Och... ale wrócisz? Chciałbym ci pokazać moje ryciny, jeśli wiesz, o co mi chodzi...}{}{}{}{}
+{331}{Oczywiście... ale zaproszenia potrzebuję już teraz, jeśli zechcesz mi je dać.}{}{5}{}{340}{}
+{332}{Jeśli czas mi pozwoli. Czy mógłbyś dać mi to zaproszenie już teraz?}{}{5}{}{350}{}
+{340}{Oczywiście, oczywiście! Proszę, wróć szybko! [Wręcza ci zaproszenie i puszcza do ciebie oczko.]}{Oczywiście, oczywiście! Proszę, wróć szybko! [Wręcza ci zaproszenie i puszcza do ciebie oczko.]}{}{}{}{in-5231}
+{349}{Do widzenia, proszę pana.}{}{5}{}{0}{lf4 1}
+{350}{Nie, chyba zatrzymam je do twojego powrotu. [Uśmiecha się nieszczerze.]}{Nie, chyba zatrzymam je do twojego powrotu. [Uśmiecha się nieszczerze.]}{}{}{}{}
+{351}{Dobra, w takim razie załatwmy to szybko.}{}{5}{}{-10}{}
+{352}{Dasz mi je albo ciężko ci będzie się uśmiechać bez twarzy!}{}{5}{sk2 8}{80}{re-10}
+{359}{Wrócę później.}{}{5}{}{0}{}
+{360}{Ach, moja droga... czyżbyś wróciła, abyśmy mogli dokończyć interesy? Jest coś, co... jesteś mi winna, jak mi się wydaje.}{Ach, moja droga... czyżbyś wróciła, abyśmy mogli dokończyć interesy? Jest coś, co... jesteś mi winna, jak mi się wydaje.}{}{}{}{}
+{361}{Tak, dotrzymuję słowa... choć to odrażająca sprawa.}{}{5}{}{-15}{}
+{362}{Nigdy cię nie dotknę, ty odrażająca ropucho!}{}{5}{}{0}{fl 368 ,co}
+{368}{Jak śmiesz ze mnie szydzić! Zginiesz za to!}{Jak śmiesz ze mnie szydzić! Zginiesz za to!}{}{}{}{}
+{369}{Aaach, taaak... to było całkiem... odświeżające. [Obrzuca cię obleśnym spojrzeniem.] Odwiedzaj mnie, kiedy tylko zechcesz. [Puszcza do ciebie oczko.]}{Aaach, taaak... to było całkiem... odświeżające. [Obrzuca cię obleśnym spojrzeniem.] Odwiedzaj mnie, kiedy tylko zechcesz. [Puszcza do ciebie oczko.]}{}{}{}{}
+{370}{Czyżbyś wróciła po kolejną porcję rozkoszy Wellingtona, hmm?}{Czyżbyś wróciła po kolejną porcję rozkoszy Wellingtona, hmm?}{}{}{}{}
+{371}{Oczywiście, jeśli zechcesz mi sprawić tę przyjemność.}{}{5}{}{-15}{}
+{372}{Wracam, żeby cię zabić za to, że zmusiłeś mnie do dotykania cię!}{}{5}{}{0}{fl 368 ,co}
+{373}{Dobra!}{}{-4}{}{-15}{}
+{374}{Nie, ja chcieć cię zabić! Ja cię nie lubić!}{}{-4}{}{0}{fl 368 ,co}
+{378}{E:}{}{1}{}{0}{}
+{379}{Eee, nie. Muszę już iść.}{}{5}{}{0}{}
+{380}{Oczywiście, że nie! Co powiedzieliby moi bywalcy? To zawsze był i zawsze będzie ekskluzywny klub dżentelmenów!}{Oczywiście, że nie! Co powiedzieliby moi bywalcy? To zawsze był i zawsze będzie ekskluzywny klub dżentelmenów!}{}{}{}{}
+{381}{Naprawdę? Ile kosztowałaby zmiana twojego zdania?}{}{5}{}{180}{}
+{389}{Proszę, zostaw mnie w spokoju. Nie chcę kłopotów, miła pani.}{Proszę, zostaw mnie w spokoju. Nie chcę kłopotów, miła pani.}{}{}{}{}
+

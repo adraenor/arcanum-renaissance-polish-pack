@@ -1,0 +1,141 @@
+{1}{[Ten mocno uperfumowany gnom wydawałby się śmieszny, gdyby nie blizny na jego twarzy i przesadnie duży sztylet u pasa.] A niby co ty tutaj robisz?}{[Ten mocno uperfumowany gnom wydawałby się śmieszny, gdyby nie blizny na jego twarzy i przesadnie duży sztylet u pasa.] A niby co ty tutaj robisz?}{}{}{}{}
+{2}{Muggs kazał mi spotkać się z Damianem. Właśnie mam za sobą robotę dla niego.}{}{5}{re41, qu1084 4}{11}{lf0 0}
+{3}{Przepraszam pana, ale chcę zobaczyć się z Damianem.}{}{5}{re-40, ch-15, qu1084 4}{11}{re+10, lf0 0}
+{4}{Muggs kazał mi spotkać się z Damianem. Właśnie mam za sobą robotę dla niego.}{}{5}{ch15, re-40, qu1084 4}{91}{re+15, lf0 0}
+{5}{Nikomu nie wolno odzywać się do mnie w ten sposób, szczególnie niziołkom!}{}{5}{re-40, ra-6}{111}{re-10, lf0 0}
+{6}{Zmierzam do środka.}{}{5}{qb1084 2}{91}{lf0 0}
+{7}{Nie wie. Ja iść do środka?}{}{-4}{qb1084 2}{91}{lf0 0}
+{8}{Co? Hę?}{}{-4}{ qu1084 4}{11}{lf0 0}
+{9}{Jestem tu by zobaczyć się z Damianem. Zejdź mi proszę z drogi.}{}{5}{re-40, ch-15, qu1084 4}{81}{re+10, lf0 0}
+{10}{E:}{}{1}{}{0}{lf0 1}
+{11}{Cóż, proszę pana, jestem Milo, niejako Piętaszek pana Mauga. Nikt nie wejdzie bez mojego pozwolenia.}{Cóż, proszę pani, jestem Milo, niejako Piętaszek pana Mauga. Nikt nie wejdzie bez mojego pozwolenia.}{}{}{}{}
+{12}{Ale Muggs kazał mi...}{}{5}{}{21}{}
+{13}{Hm. Tak?}{}{-4}{}{121}{}
+{14}{Jakiej ty jesteś płci, żeńskiej czy męskiej?}{}{5}{}{130}{re-10}
+{15}{Ty panna?}{}{-4}{}{130}{re-10}
+{16}{Jeśli mogę się zapytać, to co jakiś gnom robi w Kotle?}{}{5}{re41}{285}{}
+{21}{[Kładzie dłoń na swoim sztylecie próbując grozić, choć trudno brać go na serio.] Nie obchodzi mnie, co ten bydlak Muggs ci powiedział. Jak już mówiłem, to ja decyduję, kto może wejść. Nie wchodź mi w drogę, robię się raczej nieprzyjemny, kiedy jestem wściekły.}{[Kładzie dłoń na swoim sztylecie próbując grozić, choć trudno brać go na serio.] Nie obchodzi mnie, co ten bydlak Muggs ci powiedział. Jak już mówiłem, to ja decyduję, kto może wejść. Nie wchodź mi w drogę, robię się raczej nieprzyjemny, kiedy jestem wściekły.}{}{}{}{}
+{22}{Powiedziano mi, że mam tu przyjść i spotkać się z panem Maugiem. Dość tych wygłupów!}{}{5}{}{140}{re-10}
+{23}{No dobra, jaka jest cena za wpuszczenie mnie do środka?}{}{5}{}{31}{}
+{29}{Kiedy wpadam we wściekłość, tracę równowagę psychiczną i staję się nadmiernie brutalny.}{}{5}{}{140}{re-15}
+{30}{Więc lepiej już sobie pójdę.}{}{5}{}{0}{lf1 1}
+{31}{Nie kuś mnie! Gdybym tylko miał więcej czasu na igraszki. Cóż, zawsze potrzebujemy silnego ramienia - ja na pewno [uśmiecha się do siebie]. Interesuje cię trochę zwykłej brudnej roboty?}{Nie kuś mnie! Gdybym tylko miał więcej czasu na igraszki. Cóż, zawsze potrzebujemy silnego ramienia - ja na pewno [uśmiecha się do siebie]. Interesuje cię trochę zwykłej brudnej roboty?}{}{}{}{}
+{32}{Jaki rodzaj "brudnej roboty"?}{}{5}{}{41}{}
+{33}{Nie za bardzo lubię coś takiego, macie jakąś inną robotę?}{}{5}{}{150}{}
+{40}{Nie, muszę już iść.}{}{5}{}{0}{lf2 1}
+{41}{No wiesz, zwyczajne wybijanie konkurencyjnego gangu i inne takie. Pewnemu smagłemu dżentelmenowi, który przypadkiem należy do gangu Pollocka, spodobała się moja panienka. Chciałbym, żeby zniknął z tego świata.}{No wiesz, zwyczajne wybijanie konkurencyjnego gangu i inne takie. Pewnemu smagłemu dżentelmenowi, który przypadkiem należy do gangu Pollocka, spodobała się moja panienka. Chciałbym, żeby zniknął z tego świata.}{}{}{}{qu1087 1}
+{42}{Twoja panienka? Ty masz dziewczynę? Trochę trudno mi w to uwierzyć.}{}{5}{}{160}{}
+{43}{Jaka jest płaca za taką robotę?}{}{5}{}{51}{}
+{44}{Ty mi dać piniondz?}{}{-4}{}{51}{}
+{49}{E:}{}{-4}{}{0}{lf2 1}
+{50}{Nie interesuje mnie posada zabójcy. Żegnam.}{}{5}{}{0}{lf2 1}
+{51}{Powiedzmy, 500 sztuk złota?}{Powiedzmy, 500 sztuk złota?}{}{}{}{}
+{52}{Zgoda. Gdzie mogę znaleźć tego kolesia?}{}{5}{}{61}{qu1087 2}
+{53}{To trochę mała suma jak na "brudną robotę".}{}{5}{}{170}{}
+{54}{500 być dobre.}{}{-4}{}{61}{qu1087 2}
+{55}{500 nie dobre.}{}{-4}{}{170}{}
+{61}{Jako że należy do gangu Pollocka, mieszka w tej okropnej południowej części Kotła. Nazywa się Treat, paskudny orkowaty typ. Utrzymuje, że tylko po części wywodzi się od orków, ale z wyglądu można by przysiąc, że jest orkiem z krwi i kości.}{Jako że należy do gangu Pollocka, mieszka w tej okropnej południowej części Kotła. Nazywa się Treat, paskudny orkowaty typ. Utrzymuje, że tylko po części wywodzi się od orków, ale z wyglądu można by przysiąc, że jest orkiem z krwi i kości.}{}{}{}{}
+{62}{Uważaj go za zmarłego.}{}{5}{gf2184 0}{72}{re+5}
+{63}{Co? Przecież ten przeklęty zmiennokształtny już padł z mojej ręki!}{}{5}{gf2184 1}{181}{}
+{70}{Ja zabić wąż koleś. Już.}{}{-4}{gf2184 1}{181}{}
+{71}{Ja zabić go teraz.}{}{-4}{gf2184 0}{72}{re+5}
+{72}{Oooo! Wspaniale!}{Oooo! Wspaniale!}{}{}{}{}
+{73}{Do widzenia.}{}{5}{}{0}{}
+{81}{O niebiosa! Cóż za charakterek. Jaki przedwcześnie dojrzały! Mam słabość do takich twardzieli. Pozwól, że się przedstawię: jestem Milo, niejako Piętaszek pana Mauga. Nikt nie wejdzie bez mojego pozwolenia. Czy to jasne?}{O niebiosa! Cóż za charakterek. Jaki przedwcześnie dojrzały! Mam słabość do takich twardzieli. Pozwól, że się przedstawię: jestem Milo, niejako Piętaszek pana Mauga. Nikt nie wejdzie bez mojego pozwolenia. Czy to jasne?}{}{}{}{}
+{82}{Ale Muggs kazał mi...}{}{5}{}{21}{}
+{84}{Jakiej ty jesteś płci, żeńskiej czy męskiej?}{}{5}{}{130}{re-10}
+{91}{Uch, uch, nie sądzę, żeby to się udało. W obrębie tych murów wolno przebywać tylko członkom Klanu Mauga, i to wybranym. Zawróć i wracaj tam, skąd przybywasz.}{Uch, uch, nie sądzę, żeby to się udało. W obrębie tych murów wolno przebywać tylko członkom Klanu Mauga, i to wybranym. Zawróć i wracaj tam, skąd przybywasz.}{}{}{}{}
+{92}{Wejdę tam czy ci się to podoba, czy nie.}{}{5}{}{101}{re-10}
+{93}{Rozumiem. Więc lepiej już sobie pójdę.}{}{5}{}{0}{lf0 1}
+{94}{Nie. Ja wchodzić.}{}{-4}{}{101}{re-10}
+{95}{E:}{}{-4}{}{0}{lf0 1}
+{101}{Z przyjemnością poderżnąłbym ci gardło od ucha do ucha, ale byłby potem straszny bałagan. Więc idź już sobie, tłumoku.}{Z przyjemnością poderżnąłbym ci gardło od ucha do ucha, ale byłby potem straszny bałagan. Więc idź już sobie, niedorajdo.}{}{}{}{}
+{102}{No dobra, odchodzę.}{}{5}{}{0}{lf3 1}
+{103}{Nie martw się bałaganem. Powycieram krew twoją twarzą.}{}{5}{}{0}{fl 180 ,co}
+{111}{Jak śmiesz porównywać mnie do tych szczerzących zęby, bezmózgich kretynów! Z przyjemnością poderżnąłbym ci gardło od ucha do ucha, ale byłby potem straszny bałagan. Więc idź już sobie, tłumoku.}{Jak śmiesz porównywać mnie do tych szczerzących zęby, bezmózgich kretynów! Z przyjemnością poderżnąłbym ci gardło od ucha do ucha, ale byłby potem straszny bałagan. Więc idź już sobie, niedorajdo.}{}{}{}{}
+{112}{No dobra, odchodzę.}{}{5}{}{0}{lf3 1}
+{113}{Nie martw się bałaganem. Powycieram krew twoją twarzą.}{}{5}{}{0}{fl 180 ,co}
+{121}{Och, cóż za rozkosz! Prostacki brutal o inteligencji orka! Mam dla ciebie zadanie, zanim pozwolę ci wejść do środka.}{Och, cóż za rozkosz! Prostacka brutalka o inteligencji orka! Mam dla ciebie zadanie, zanim pozwolę ci wejść do środka.}{}{}{}{}
+{122}{Co takie?}{}{-4}{}{41}{}
+{130}{Ani trochę nie bawi mnie twoja kiepska próba żartu. Lepiej traktuj mnie z należnym mi szacunkiem, albo będę zmuszony cię spoliczkować.}{Ani trochę nie bawi mnie twoja kiepska próba żartu. Lepiej traktuj mnie z należnym mi szacunkiem, albo będę zmuszony cię spoliczkować.}{}{}{}{}
+{131}{Przepraszam. Czy teraz mógłbyś mnie wpuścić, mam w środku sprawę do załatwienia.}{}{5}{}{21}{}
+{132}{Ja przykro. Ja iść do środka?}{}{-4}{}{21}{}
+{133}{Przypominasz mi jedną moją dziewczynę. Zawsze jej nienawidziłem.}{1}{5}{}{0}{fl 180 ,co}
+{134}{Przynosisz hańbę wszystkim kobietom.}{0}{5}{}{0}{fl 180 ,co}
+{140}{Jeśli będziesz dalej naciskać, zrobi się tu dla ciebie bardzo nieprzyjemnie.}{Jeśli będziesz dalej naciskać, zrobi się tu dla ciebie bardzo nieprzyjemnie.}{}{}{}{}
+{141}{Nic nie mogłoby mnie w tej chwili bardziej uszczęśliwić niż zabicie cię.}{}{5}{}{0}{fl 180 ,co}
+{142}{Przepraszam za mój wybuch. Co mam zrobić, żeby dostać się do środka?}{}{5}{}{31}{}
+{149}{Nie zniosę dłużej tej rozmowy. Do widzenia.}{}{5}{}{0}{lf1 1}
+{150}{Może wolałbyś zajęcie w rodzaju sprzątania? Jesteśmy gangiem, kretynie. Władzę utrzymujemy tylko dzięki strachowi i zastraszaniu. Jeżeli jesteś zbyt wrażliwy na taką robotę, lepiej zmykaj.}{Może wolałabyś zajęcie w rodzaju sprzątania? Jesteśmy gangiem, kretynko. Władzę utrzymujemy tylko dzięki strachowi i zastraszaniu. Jeżeli jesteś zbyt wrażliwa na taką robotę, lepiej zmykaj.}{}{}{}{}
+{151}{Dobra, co to za zadanie?}{}{5}{}{41}{}
+{152}{Z większą chęcią zabiję ciebie niż kogokolwiek innego.}{}{5}{}{0}{fl 180 ,co}
+{159}{Więc lepiej już sobie pójdę. Do widzenia.}{}{5}{}{0}{lf2 1}
+{160}{Jakie to pocieszne. Jesteś taki zabawny. Chcesz w końcu tę robotę czy nie?}{Jakie to pocieszne. Jesteś taka zabawna. Chcesz w końcu tę robotę czy nie?}{}{}{}{}
+{161}{To zależy. Jaka jest płaca za taką robotę?}{}{5}{}{51}{}
+{169}{Nie, nie chcę. Do widzenia.}{}{5}{}{0}{lf2 1}
+{170}{Tyle to jest warte i jest to jedyny sposób na dostanie się do Bentley. No to jak w końcu?}{Tyle to jest warte i jest to jedyny sposób na dostanie się do Bentley. No to jak w końcu?}{}{}{}{}
+{171}{Zgoda, zrobię to. Gdzie mogę znaleźć tego kolesia?}{}{5}{}{61}{qu1087 2}
+{172}{Dobra. Gdzie ten koleś być?}{}{-4}{}{61}{qu1087 2}
+{173}{Jest jeszcze jedna droga do środka - po twoim trupie.}{}{5}{}{0}{fl 180 ,co}
+{174}{Ja zabić ty teraz, dobra?}{}{-4}{}{0}{fl 180 ,co}
+{178}{E:}{}{-4}{}{0}{}
+{179}{To ja już sobie pójdę.}{}{5}{}{0}{}
+{180}{Ooo! Walka! Uwielbiam zabijanie!}{Ooo! Walka! Uwielbiam zabijanie!}{}{}{}{}
+{181}{Oooo! Fantastycznie! Oto twoje 500 sztuk złota. Możesz wejść do majestatycznego Bentley, siedziby Klanu Mauga!}{Oooo! Fantastycznie! Oto twoje 500 sztuk złota. Możesz wejść do majestatycznego Bentley, siedziby Klanu Mauga!}{}{}{}{qu1087 4, gf2185 1}
+{182}{Dziękuję. Do widzenia.}{}{5}{}{0}{$$500}
+{183}{E:}{}{-4}{}{0}{$$500}
+{190}{Jak miło, postanowiłeś zaszczycić nas swoją obecnością raz jeszcze! O co chodzi tym razem?}{Jak miło, postanowiłaś zaszczycić nas swoją obecnością raz jeszcze! O co chodzi tym razem?}{}{}{}{}
+{191}{Przyjmuję tę robotę. Jaka będzie zapłata?}{}{5}{qu1087 1}{51}{}
+{192}{Wspomniałeś o pracy związanej z "brudną robotą"?}{}{5}{lf2 1, qu1087 0}{41}{}
+{193}{Co muszę zrobić, by móc dostać się do środka i porozmawiać z Damianem Maugiem?}{}{5}{lf1 1}{31}{}
+{194}{Wchodzę do środka.}{}{5}{qb1084 2}{91}{}
+{195}{Chcieć praca piniondz. Co zapłacić?}{}{-4}{qu1087 1}{51}{}
+{196}{Co robić jako praca?}{}{-4}{lf2 1, qu1087 0}{41}{}
+{197}{Ja rozmawiać z Damium Moog?}{}{-4}{lf1 1}{31}{}
+{198}{Ja do środka.}{}{-4}{qb1084 2}{91}{}
+{210}{Rycerski wojownik powraca! Czy przyszedłeś dostarczyć mi głowę Treata na przysłowiowej tacy?}{Rycerska wojowniczka powraca! Czy przyszłaś dostarczyć mi głowę Treata na przysłowiowej tacy?}{}{}{}{}
+{211}{On nie żyje.}{}{5}{gf2184 1, lf5 0}{181}{}
+{212}{Wygodnie ci było pominąć to, że potrafi zmieniać postać!}{}{5}{gf2184 1, lf4 0}{235}{lf4 1}
+{213}{Nie, jeszcze nie jest martwy.}{}{5}{gf2184 0}{225}{}
+{214}{Nie jest martwy, zmienił się w węża, ty łajdaku!}{}{5}{gf2186 1, gf2184 0}{265}{lf4 1}
+{215}{On trup.}{}{-4}{gf2184 1, lf5 0}{181}{}
+{216}{On zmienił! Uch... wąż gość coś.}{}{-4}{gf2184 1, lf4 0}{235}{lf4 1}
+{217}{Uch... nie?}{}{-4}{gf2184 0}{225}{}
+{218}{On nie martwy, on wąż!}{}{-4}{gf2186 1, gf2184 0}{265}{lf4 1}
+{219}{On nie żyje.}{}{5}{gf2184 1, lf5 1}{245}{}
+{220}{On trup.}{}{-4}{gf2184 1, lf5 1}{245}{}
+{225}{[Udaje, że powstrzymuje ziewnięcie.] Czemu mnie zanudzasz? Wynoś się, robolu.}{[Udaje, że powstrzymuje ziewnięcie.] Czemu mnie zanudzasz? Wynoś się, robolko.}{}{}{}{}
+{226}{Do widzenia.}{}{5}{}{0}{}
+{227}{E:}{}{-4}{}{0}{}
+{228}{Trudno ci będzie udawać znudzenie bez głowy!}{}{5}{}{0}{fl 180 ,co}
+{235}{No, no! Co za wybuch emocji. Jak myślisz, dlaczego sam tego nie zrobiłem? Te zmiennokształtne wężowe... "stworzenia" są przeraźliwie trudne do pokonania. I do tego brzydkie. Skoro jednak upierasz się przy tych lamentach, mogę dorzucić ci jeszcze 50 monet za dodatkowy trud!}{No, no! Co za wybuch emocji. Jak myślisz, dlaczego sam tego nie zrobiłem? Te zmiennokształtne wężowe... "stworzenia" są przeraźliwie trudne do pokonania. I do tego brzydkie. Skoro jednak upierasz się przy tych lamentach, mogę dorzucić ci jeszcze 50 monet za dodatkowy trud!}{}{}{}{}
+{236}{Zgoda.}{}{5}{}{245}{}
+{237}{Dobra.}{}{-4}{}{245}{}
+{238}{Chyba sobie żartujesz! Takie grosze to po prostu obraza!}{}{5}{}{255}{re-5}
+{239}{To za mało.}{}{-4}{}{255}{re-5}
+{245}{Oooo! Fantastycznie! Oto twoje 550 sztuk złota. Możesz wejść do majestatycznego Bentley, siedziby Klanu Mauga!}{Oooo! Fantastycznie! Oto twoje 550 sztuk złota. Możesz wejść do majestatycznego Bentley, siedziby Klanu Mauga!}{}{}{}{qu1087 4, gf2185 1}
+{246}{Dziękuję. Do widzenia.}{}{5}{}{0}{$$550}
+{247}{E:}{}{-4}{}{0}{$$550}
+{255}{Więcej nie dam. Mogę też nic ci nie zapłacić, jeżeli tak wolisz.}{Więcej nie dam. Mogę też nic ci nie zapłacić, jeżeli tak wolisz.}{}{}{}{}
+{256}{Niech będzie, zgadzam się.}{}{5}{}{245}{}
+{257}{Dobra.}{}{-4}{}{245}{}
+{258}{Wytrząsnę moją zapłatę z twojego kościstego cielska, palancie!}{}{5}{}{0}{fl 180 ,co}
+{259}{Ja zabić ty. Dobra?}{}{-4}{}{0}{fl 180 ,co}
+{265}{No, no! Co za wybuch emocji. Jak myślisz, dlaczego sam tego nie zrobiłem? Te zmiennokształtne wężowe... "stworzenia" są przeraźliwie trudne do pokonania. I do tego brzydkie. Skoro jednak upierasz się przy tych lamentach, mogę dorzucić ci jeszcze 50 monet za dodatkowy trud!}{No, no! Co za wybuch emocji. Jak myślisz, dlaczego sam tego nie zrobiłem? Te zmiennokształtne wężowe... "stworzenia" są przeraźliwie trudne do pokonania. I do tego brzydkie. Skoro jednak upierasz się przy tych lamentach, mogę dorzucić ci jeszcze 50 monet za dodatkowy trud!}{}{}{}{}
+{266}{Brzmi w porządku.}{}{5}{}{275}{lf5 1}
+{267}{Dobra.}{}{-4}{}{275}{lf5 1}
+{268}{Obraża mnie fakt, że jeszcze żyjesz.}{}{5}{}{0}{fl 180 ,co}
+{269}{Ja zabić ty. Dobra?}{}{-4}{}{0}{fl 180 ,co}
+{275}{No to idź sobie. Zaczynasz mnie nudzić.}{No to idź sobie. Zaczynasz mnie nudzić.}{}{}{}{}
+{276}{E:}{}{1}{}{0}{}
+{277}{Trudno ci będzie udawać znudzenie bez głowy!}{}{5}{}{0}{fl 180 ,co}
+{285}{To znaczy, dlaczego nie pławię się w luksusie jak wszyscy moi bracia z "wyższych sfer"? To bardzo proste. Zarabiam więcej w jeden miesiąc niż którykolwiek z nich przez cały rok. Folgowanie pierwotnym instynktom zawsze było najbardziej opłacalnym biznesem.}{To znaczy, dlaczego nie pławię się w luksusie jak wszyscy moi bracia z "wyższych sfer"? To bardzo proste. Zarabiam więcej w jeden miesiąc niż którykolwiek z nich przez cały rok. Folgowanie pierwotnym instynktom zawsze było najbardziej opłacalnym biznesem.}{}{}{}{}
+{286}{Rozumiem. A więc to nie dlatego, że nie wolno ci się pokazywać w kulturalnym towarzystwie?}{}{5}{}{130}{re-10}
+{287}{Ciekawe. No cóż, jeśli mógłbyś się odsunąć, chcę wejść do środka.}{}{5}{}{295}{}
+{295}{[Kładzie dłoń na sztylecie w zamierzonym geście groźby, choć trudno brać go na serio.] Jak już mówiłem, to ja decyduję, kto może wejść. Nie wchodź mi w drogę, kiedy się gniewam, robię się bardzo nieprzyjemny.}{[Kładzie dłoń na sztylecie w zamierzonym geście groźby, choć trudno brać go na serio.] Jak już mówiłem, to ja decyduję, kto może wejść. Nie wchodź mi w drogę, kiedy się gniewam, robię się bardzo nieprzyjemny.}{}{}{}{}
+{296}{Powiedziano mi, że mam tu przyjść i spotkać się z panem Maugiem. Dość tych wygłupów!}{}{5}{}{140}{re-10}
+{297}{No dobra, jaka jest cena za wpuszczenie mnie do środka?}{}{5}{}{31}{}
+{303}{Kiedy wpadam we wściekłość, tracę równowagę psychiczną i staję się nadmiernie brutalny.}{}{5}{}{140}{re-15}
+{304}{Więc lepiej już sobie pójdę.}{}{5}{}{0}{lf1 1}
+{305}{Proszę, wchodź.}{Proszę, wchodź.}{}{}{}{}
+

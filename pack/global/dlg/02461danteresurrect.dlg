@@ -1,0 +1,16 @@
+{1}{Dziękuję panu za przywrócenie mnie do życia.}{Dziękuję pani za przywrócenie mnie do życia.}{}{1}{}{}
+{2}{Naprawdę nie ma o czym mówić. Czy zechcesz się znowu do mnie przyłączyć?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Ty dołączyć.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{To będzie dla mnie zaszczyt.}{To będzie dla mnie zaszczyt.}{}{2}{}{}
+{11}{Chodźmy więc.}{}{5}{}{-6}{}
+{12}{Dobra.}{}{-4}{}{-6}{}
+{15}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Ja... jestem zagubiony... ból... gdzie jestem...}{Ja... jestem zagubiony... ból... gdzie jestem...}{}{4}{}{}
+{25}{Ach, to znowu ty.}{Ach, to znowu ty.}{}{5}{}{}
+{26}{Czy zechcesz się znowu do mnie przyłączyć?}{}{5}{}{15}{jo 0 10}
+{27}{Ty dołączyć.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{Dziękuję panu za przywrócenie mnie do życia.}{Dziękuję pani za przywrócenie mnie do życia.}{}{}{}{}
+

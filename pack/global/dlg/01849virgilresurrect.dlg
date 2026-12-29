@@ -1,0 +1,17 @@
+{1}{Na bogów! Umarłem! Dziękuję za wskrzeszenie! Nie jestem jeszcze gotów na śmierć...}{Na bogów! Umarłem! Dziękuję za wskrzeszenie! Nie jestem jeszcze gotów na śmierć...}{}{1}{}{ }
+{2}{Nie ma o czym wspominać, naprawdę. Przyłączysz się do mnie znów?}{}{5}{}{15}{lf30 1, jo 0 10}
+{3}{Ty przyłącz.}{}{-4}{}{15}{lf30 1, jo 0 10}
+{9}{E:}{}{1}{}{0}{lf30 1 }
+{10}{Oczywiście. Nie musisz nawet pytać.}{Oczywiście. Nie musisz nawet pytać.}{}{2}{}{ }
+{11}{E:}{}{1}{}{-9}{ }
+{14}{}{}{}{}{}{ }
+{15}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Aaaach! Proszę, uwolnij mnie od tej męczarni!}{Aaaach! Proszę, uwolnij mnie od tej męczarni!}{}{4}{}{ }
+{25}{Witam ponownie, proszę pana. Czym mogę służyć?}{Witam ponownie, proszę pani. Czym mogę służyć?}{}{5}{}{ }
+{26}{Virgilu, przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10}
+{27}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Dziękuję za wskrzeszenie mnie, przyjacielu...}{Dziękuję za wskrzeszenie mnie, przyjaciółko...}{}{6}{}{ }
+
+

@@ -1,0 +1,76 @@
+{1}{Dlaczego nam przerywasz, głupcze?}{Dlaczego nam przerywasz, głupia?}{}{}{}{re 30}
+{2}{Ja jestem głupcem? Popatrzcie na siebie... Jesteście żałośni!}{}{5}{}{0}{gf 2392 1, re-10, co, fl 9}
+{3}{Czy mogę pomóc, panowie?}{}{5}{}{10}{}
+{4}{Może ja mogę pomóc...}{}{5}{}{10}{}
+{5}{Ja głupol? Ha! Popatrzyć na siebie! Ty wyglądać gupio!}{}{-4}{}{0}{gf 2392 1, re-10, co, fl 9}
+{6}{Ja móc pomóc?}{}{-4}{}{10}{}
+{7}{I:}{}{1}{}{0}{gf 2392 1, re-10, co, fl 9}
+{8}{}{}{}{}{}{}
+{9}{Co? Jak śmiesz! Chodź, Tarry! Pokażmy temu śmieciowi, czym kończy się obrażanie nas!}{Co? Jak śmiesz! Chodź, Tarry! Pokażmy temu śmieciowi, czym kończy się obrażanie nas!}{}{}{}{}
+{10}{Pomóc! Nie sądzę, byś mógł mi pomóc w tym, że mój partner jest imbecylem! Czy też raczej EKS-partner!}{Pomóc! Nie sądzę, byś mogła mi pomóc w tym, że mój partner jest imbecylem! Czy też raczej EKS-partner!}{}{}{}{}
+{11}{Jesteście partnerami... Co się stało?}{}{5}{}{16}{}
+{12}{Co zrobił takiego, że do tego stopnia cię rozwścieczył?}{}{5}{}{16}{}
+{13}{Co się stać?}{}{-4}{}{16}{}
+{14}{Dlaczego ty strasznie zły?}{}{-4}{}{16}{}
+{15}{}{}{}{}{}{}
+{16}{Co się stało? Powiem ci, co się stało! Wybrałem sobie niewłaściwego partnera do interesów, oto co się stało! Wszyscy mnie ostrzegali. Nie zaczynaj biznesu, mając niziołka za wspólnika, mówili. Prosisz się tylko o kłopoty, mówili!}{Co się stało? Powiem ci, co się stało! Wybrałem sobie niewłaściwego partnera do interesów, oto co się stało! Wszyscy mnie ostrzegali. Nie zaczynaj biznesu, mając niziołka za wspólnika, mówili. Prosisz się tylko o kłopoty, mówili!}{}{}{}{}
+{17}{Rozumiem, że ich nie posłuchałeś?}{}{5}{}{22}{}
+{18}{Nie zadziałało?}{}{5}{}{22}{}
+{19}{Ty nie posłuchać?}{}{-4}{}{22}{}
+{20}{Nie poszło dobrze?}{}{-4}{}{22}{}
+{21}{}{}{}{}{}{}
+{22}{Pracowaliśmy wspólnie przez lata. Prowadziliśmy mały interes w branży ogrodniczej. Nic specjalnego, ale biznes zarabiał na siebie. Nigdy nie pozwoliłem Tarry'emu zajmować się finansami, o te sprawy dbałem sam. Byłem jednak na tyle głupi, że zaufałem mu przy ostatniej transakcji!}{Pracowaliśmy wspólnie przez lata. Prowadziliśmy mały interes w branży ogrodniczej. Nic specjalnego, ale biznes zarabiał na siebie. Nigdy nie pozwoliłem Tarry'emu zajmować się finansami, o te sprawy dbałem sam. Byłem jednak na tyle głupi, że zaufałem mu przy ostatniej transakcji!}{}{}{}{}
+{23}{Co takiego zrobił?}{}{5}{}{26}{}
+{24}{Co on zrobić?}{}{-4}{}{26}{}
+{25}{}{}{}{}{}{}
+{26}{Zdecydowaliśmy się odejść na emeryturę, więc wystawiliśmy na sprzedaż całe nasze wyposażenie. Dość szybko znalazł się zainteresowany kupiec, ale akurat musiałem pojechać w interesach do Tarantu. Zostawiłem więc Tarry'ego z DOKŁADNYMI instrukcjami co do cen, na jakie miał się zgadzać, a na jakie nie.}{Zdecydowaliśmy się odejść na emeryturę, więc wystawiliśmy na sprzedaż całe nasze wyposażenie. Dość szybko znalazł się zainteresowany kupiec, ale akurat musiałem pojechać w interesach do Tarantu. Zostawiłem więc Tarry'ego z DOKŁADNYMI instrukcjami co do cen, na jakie miał się zgadzać, a na jakie nie.}{}{}{}{}
+{27}{I ile wziął za sprzęt?}{}{5}{}{30}{}
+{28}{I co on zarobić?}{}{-4}{}{30}{}
+{29}{}{}{}{}{}{}
+{30}{FASOLKI! Sprzedał wszystkie nasze narzędzia za trzy "prawdopodobnie" magiczne fasolki! Myślałem, że ze mnie kpi, dopóki nie zobaczyłem pokwitowania! To była prawda! Wszystko, co sprzedaliśmy, było warte co najmniej 2000 monet! Ale nie, nie dla tego przemądrzałego idioty!}{FASOLKI! Sprzedał wszystkie nasze narzędzia za trzy "prawdopodobnie" magiczne fasolki! Myślałem, że ze mnie kpi, dopóki nie zobaczyłem pokwitowania! To była prawda! Wszystko, co sprzedaliśmy, było warte co najmniej 2000 monet! Ale nie, nie dla tego przemądrzałego idioty!}{}{}{}{}
+{31}{Czy sprawdzałeś je jakoś? Na obecność magii?}{}{5}{}{41}{}
+{32}{[Chichocząc] Nie, naprawdę nie należało powierzać mu tego zadania...}{}{5}{}{36}{}
+{33}{Ty sprawdzić je magia?}{}{-4}{}{41}{}
+{34}{[Śmiech] Zabawne! On naprawdę być głupi!}{}{-4}{}{36}{}
+{35}{E:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{36}{[Sarkastycznie] Cieszę się, że cię to bawi...}{[Sarkastycznie] Cieszę się, że cię to bawi...}{}{}{}{}
+{37}{O, przepraszam... Sprawdziłeś je przynajmniej?}{}{5}{}{41}{}
+{38}{Przepraszam. Pójdę już sobie. Proszę, nie przestawaj objeżdżać tego głupca.}{}{5}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{39}{Mi przykro. Ty sprawdzić fasola? One magia?}{}{-4}{}{41}{}
+{40}{Mi przykro. Ja iść. Ty więcej nakrzyczeć... on głupi!}{}{-4}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{41}{Czy sprawdziłem? Oszalałeś? Słyszałeś kiedykolwiek o magicznej FASOLI?! Szkoda, że nie słyszałeś tych wszystkich kłamstw, które oni mu wcisnęli! W rodzinie od pokoleń... mają potężną moc... stworzone przez pradawnego maga! Cóż za bzdety!}{Czy sprawdziłem? Oszalałaś? Słyszałaś kiedykolwiek o magicznej FASOLI?! Szkoda, że nie słyszałaś tych wszystkich kłamstw, które oni mu wcisnęli! W rodzinie od pokoleń... mają potężną moc... stworzone przez pradawnego maga! Cóż za bzdety!}{}{}{}{}
+{42}{A gdybyś tak mi je sprzedał? Co powiesz na 1000 monet?}{}{5}{$$1000}{47}{}
+{43}{[Chichocząc] Co za historia! Dalej... objeżdżaj głupka. Zasługuje na to!}{}{5}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{44}{Eee... Ja je kupić? Ja zapłacić 1000 moneta.}{}{-4}{$$1000}{47}{}
+{45}{[Śmiech] To być zabawne! Mi przykro. Ty go złoić. On bardzo głupi!}{}{-4}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{46}{E:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{47}{[Zszokowany] Naprawdę chcesz je kupić...? [Wybucha nagle śmiechem.] Tarry! Znalazłem większego głupca od ciebie, choć nie spodziewałem się, że to możliwe! Raczysz żartować, prawda, panie?}{[Zszokowany] Naprawdę chcesz je kupić...? [Wybucha nagle śmiechem.] Tarry! Znalazłem kogoś głupszego od ciebie, choć nie spodziewałem się, że to możliwe! Raczysz żartować, prawda, pani?}{}{}{}{}
+{48}{Mówię absolutnie poważnie. Zapłacę ci 1000 monet za te trzy fasolki.}{}{5}{}{71}{}
+{49}{[Z irytacją] Bierzesz te monety czy nie, starcze?}{}{5}{}{71}{}
+{50}{Uch... naprawdę! Ja kupić! Dać 1000 monet!}{}{-4}{}{71}{}
+{51}{[Z irytacją] Ja dać ci moneta czy nie, niedobry ty?}{}{-4}{}{71}{}
+{52}{F:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{53}{}{}{}{}{}{}
+{54}{Objeżdżać! Mam lepszy pomysł! Lepiej uciekaj, starcze, bo przetrzepię ci skórę tak jak jeszcze nikt dotąd!}{Objeżdżać! Mam lepszy pomysł! Lepiej uciekaj, starcze, bo przetrzepię ci skórę tak jak jeszcze nikt dotąd!}{}{}{}{gf 2391 0, gf 2392 1}
+{55}{[Gnom zastępuje ci drogę, kiedy próbujesz zagadnąć jego towarzysza.] Nie rozmawiaj z nim! Dlaczego nam przerywasz? Zajmij się swoimi sprawami!}{[Gnom zastępuje ci drogę, kiedy próbujesz zagadnąć jego towarzysza.] Nie rozmawiaj z nim! Dlaczego nam przerywasz? Zajmij się swoimi sprawami!}{}{}{}{re 30}
+{56}{Może mogę jakoś pomóc...}{}{5}{}{10}{}
+{57}{Czy mogę pomóc, panowie?}{}{5}{}{10}{}
+{58}{Ja móc pomóc?}{}{-4}{}{10}{}
+{59}{F:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{60}{}{}{}{}{}{}
+{61}{Ty niziołkowa ciemnoto!}{Ty niziołkowa ciemnoto!}{}{}{}{}
+{62}{Nie mogę uwierzyć, że można być takim kretynem!}{Nie mogę uwierzyć, że można być takim kretynem!}{}{}{}{}
+{63}{Wynoś się sprzed moich oczu!}{Wynoś się sprzed moich oczu!}{}{}{}{}
+{64}{Zrujnowałeś nas!}{Zrujnowałeś nas!}{}{}{}{}
+{65}{Przez ciebie zbankrutowaliśmy!}{Przez ciebie zbankrutowaliśmy!}{}{}{}{}
+{66}{Ty niekompetentny ignorancie!}{Ty niekompetentny ignorancie!}{}{}{}{}
+{67}{Fasolki! Fasolki! Cała nasza praca za FASOLKI!}{Fasolki! Fasolki! Cała nasza praca za FASOLKI!}{}{}{}{}
+{68}{Tylko ciemny niziołek mógł dać się nabrać na MAGICZNE FASOLKI!}{Tylko ciemny niziołek mógł dać się nabrać na MAGICZNE FASOLKI!}{}{}{}{}
+{69}{Oddałeś wszystko! Wszystko! Całą naszą pracę!}{Oddałeś wszystko! Wszystko! Całą naszą pracę!}{}{}{}{}
+{70}{Ty tępy naiwniaku!}{Ty tępy naiwniaku!}{}{}{}{}
+{71}{[Śmiejąc się dalej] Och! Nie wytrzymam z tobą! Cóż, no to dobiliśmy targu! Masz! Weź je. [Daje ci fasolki i zabiera od ciebie monety.]}{[Śmiejąc się dalej] Och! Nie wytrzymam z tobą! Cóż, no to dobiliśmy targu! Masz! Weź je. [Daje ci fasolki i zabiera od ciebie monety.]}{}{}{}{in-5677, in-5677, in-5677, $$-1000}
+{72}{E:}{}{1}{}{}{fl 73}
+{73}{Chodź, Tarry... Mamy nareszcie trochę monet, uczcijmy to!}{Chodź, Tarry... Mamy nareszcie trochę monet, uczcijmy to!}{}{}{}{gf 2392 1}
+{74}{}{}{}{}{}{}
+{75}{}{}{}{}{}{}
+

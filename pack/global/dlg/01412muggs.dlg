@@ -1,0 +1,141 @@
+{1}{Na Albericha, co ci podsunęło myśl, że możesz ze mną rozmawiać? No dalej, chłopcze!}{Na Albericha, co ci podsunęło myśl, że możesz ze mną rozmawiać? No dalej, dziewczyno!}{}{}{}{}
+{2}{Jeden z twoich chłopców kazał mi przyjść i pogadać z tobą o robocie.}{}{5}{gf2169 1}{10}{}
+{4}{Eee.}{}{-4}{}{50}{lf1 1}
+{5}{Nie wiem, skąd ta myśl. Już sobie pójdę.}{}{5}{}{50}{lf1 1}
+{6}{Ten gość tam. On powiedzieć, żeby ja z tobom pogadać o robocie za piniondze.}{}{-4}{gf2169 1}{10}{}
+{7}{Nie przychodzę tu, żeby rozmawiać. Zamierzam sprawić, że będziesz darł się jak mała dziewczynka.}{}{5}{}{0}{fl 79 ,co}
+{10}{No, to co innego. Chcesz wstąpić do klanu Damiana Mauga, co? Dobry wybór. Zdrowy wybór, jeżeli wiesz o co mi chodzi. Mam dla ciebie łatwą robótkę, windykację.}{No, to co innego. Chcesz wstąpić do klanu Damiana Mauga, co? Dobry wybór. Zdrowy wybór, jeżeli wiesz o co mi chodzi. Mam dla ciebie łatwą robótkę, windykację.}{}{}{}{}
+{11}{Słucham.}{}{5}{}{20}{}
+{12}{Ja słuchać.}{}{-4}{}{20}{}
+{13}{Ja musieć iść.}{}{-4}{lf1 1}{0}{fl 235 ,co}
+{14}{Przykro mi, ale muszę już iść. Naprawdę żałuję, że nie mogę posłuchać.}{}{5}{lf1 1}{0}{fl 235 ,co}
+{18}{Ja musieć iść.}{}{-4}{}{245}{re-10}
+{19}{Przykro mi, ale muszę już iść. Naprawdę żałuję, że nie mogę posłuchać.}{}{5}{lf1 0}{245}{re-10}
+{20}{Jest taki gość, Larrs, który zalega nieco ze spłatą długu. Ktoś - to będziesz właśnie ty - musi wpaść do starego Larrsa i odebrać 200 blaszek, które jest mi winien. Dam ci za tę robotę, powiedzmy, 25 monet.}{Jest taki gość, Larrs, który zalega nieco ze spłatą długu. Ktoś - to będziesz właśnie ty - musi wpaść do starego Larrsa i odebrać 200 blaszek, które jest mi winien. Dam ci za tę robotę, powiedzmy, 25 monet.}{}{}{}{qu1084 1}
+{21}{A co, jeżeli nie będzie ich miał?}{}{5}{}{30}{}
+{22}{Co jak on je nie mieć?}{}{-4}{}{30}{}
+{25}{Już mam twoje pieniądze.}{}{5}{gf2171 1, $$200}{121}{}
+{26}{Ja już mieć twoja piniondz.}{}{-4}{gf2171 1, $$200}{121}{}
+{27}{Za 25 monet? Nie ma mowy.}{}{5}{}{80}{}
+{28}{Za mało.}{}{-4}{}{80}{}
+{30}{Zabij go.}{Zabij go.}{}{}{}{}
+{31}{No dobrze, gdzie mieszka ten jegomość?}{}{5}{}{40}{}
+{32}{Dobra. Gdzie być ten koleś?}{}{-4}{}{40}{}
+{33}{Ten gość już zginął z mojej ręki.}{}{5}{gf2170 1}{90}{}
+{34}{Ja już go zabić.}{}{-4}{gf2170 1}{90}{}
+{38}{Ja nie chcieć być zły gość.}{}{-4}{}{70}{}
+{39}{Nie zamierzam być opryszkiem. Do widzenia.}{}{5}{}{70}{}
+{40}{Jego chata jest kawałek dalej w północno-zachodniej części Kotła, po lewej.}{Jego chata jest kawałek dalej w północno-zachodniej części Kotła, po lewej.}{}{}{}{rp1002}
+{41}{Wrócę z jego pieniędzmi albo z jego krwią.}{}{5}{}{0}{qu1084 2}
+{42}{Ja tu wrócić z piniondz.}{}{-4}{}{0}{qu1084 2}
+{50}{Jasne, zjeżdżaj durniu. Masz szczęście, że jestem wyrozumiały. Lepiej tu nie wracaj, jeżeli nie będziesz miał mi czegoś ważnego do powiedzenia.}{Jasne, zjeżdżaj idiotko. Masz szczęście, że jestem wyrozumiały. Lepiej tu nie wracaj, jeżeli nie będziesz miała mi czegoś ważnego do powiedzenia.}{}{}{}{}
+{51}{Tak, proszę pana. Zapamiętam to.}{}{5}{}{0}{}
+{52}{Dobra. Ja zapamientać.}{}{-4}{}{0}{}
+{58}{Ja cie tera ubić, dobra?}{}{-4}{}{0}{fl 79 ,co}
+{59}{A co powiesz na to, żebyśmy omówili twój pogrzeb?}{}{5}{}{0}{fl 79 ,co}
+{60}{[Bada cię wzrokiem.] Masz szczęście, chłoptasiu, że nie jestem w nastroju do awantur. Ale nie wracaj tu, jeśli nie myślisz poważnie o pracy. Następnym razem nie będziesz miał tyle szczęścia.}{[Bada cię wzrokiem.] Masz szczęście, laleczko, że nie jestem w nastroju do awantur. Ale nie wracaj tu, jeśli nie myślisz poważnie o pracy. Następnym razem nie będziesz miała tyle szczęścia.}{}{}{}{}
+{61}{Tak, proszę pana. Zapamiętam to.}{}{5}{}{0}{lf1 1}
+{62}{Następnym razem może wyczyszczę podłogę twoim językiem.}{}{5}{}{0}{fl 79 ,co}
+{63}{Taa.}{}{-4}{}{0}{lf1 1}
+{64}{Ja cię nie lubić. Ty musieć umrzeć.}{}{-4}{}{0}{fl 79 ,co}
+{70}{Co?! Chyba się przesłyszałem. Przyszedłeś tu pracować, a to jest twoje zlecenie. Nie masz już żadnego wyboru.}{Co?! Chyba się przesłyszałem. Przyszłaś tu pracować, a to jest twoje zlecenie. Nie masz już żadnego wyboru.}{}{}{}{}
+{71}{Rozumiem. Gdzie mieszka ten jegomość?}{}{5}{}{40}{}
+{72}{Nie zgadzam się. Wybieram pogruchotanie ci kręgosłupa, krasnoludzie.}{}{5}{ra-2}{0}{fl 79 ,co}
+{73}{Nie zgodzę się z tobą. Mam wybór, na przykład mogę pogruchotać ci kręgosłup.}{}{5}{ra 2}{0}{fl 79 ,co}
+{74}{Dobra. Gdzie być ten koleś?}{}{-4}{}{40}{}
+{75}{Ja cie nie lubić. Ty musieć umrzeć.}{}{-4}{}{0}{fl 79 ,co}
+{78}{}{}{}{}{}{}
+{79}{Wybrałeś przedwczesną śmierć, chłoptasiu!}{Wybrałaś przedwczesną śmierć, laleczko!}{}{}{}{}
+{80}{Twoje wynagrodzenie nie podlega negocjacji. Tyle dostaniesz, więc zamknij jadaczkę.}{Twoje wynagrodzenie nie podlega negocjacji. Tyle dostaniesz, więc zamknij jadaczkę.}{}{}{}{}
+{81}{Rozumiem. Gdzie mieszka ten jegomość?}{}{5}{}{40}{}
+{82}{Dobra. Gdzie być ten koleś?}{}{-4}{}{40}{}
+{83}{Nie. Nie warto tracić czasu za takie pieniądze.}{}{5}{}{70}{}
+{84}{Nie. Ty być skąpy frajer.}{}{-4}{}{70}{}
+{90}{Co zrobiłeś? Cóż, jako że wziąłeś to na siebie bez naszego pozwolenia, to wziąłeś na siebie też jego dług. 200 blaszek. Dawaj, dawaj.}{Co zrobiłaś? Cóż, jako że wzięłaś to na siebie bez naszego pozwolenia, to wzięłaś na siebie też jego dług. 200 blaszek. Dawaj, dawaj.}{}{}{}{}
+{91}{Ale przecież i tak zamierzałeś kazać mi go zabić.}{}{5}{}{100}{}
+{92}{No dobrze, masz swoje pieniądze.}{}{5}{$$200}{130}{$$-200}
+{93}{Ale ja ich nie mam.}{}{5}{$$-200}{110}{}
+{94}{Ale ja mieć go zabić dla ciebie.}{}{-4}{}{100}{}
+{95}{Dobra. Masz piniondz.}{}{-4}{$$200}{130}{$$-200}
+{96}{Ja nie mieć.}{}{-4}{$$-200}{110}{}
+{100}{Zabiłeś bez naszej zgody kogoś, kto był pod naszą ochroną. Masz szczęście, że jestem gotów darować ci to za te dwie stówy.}{Zabiłaś bez naszej zgody kogoś, kto był pod naszą ochroną. Masz szczęście, że jestem gotów darować ci to za te dwie stówy.}{}{}{}{}
+{101}{Ale ja ich nie mam.}{}{5}{}{110}{}
+{102}{Ja nie mieć.}{}{-4}{}{110}{}
+{103}{Rozumiem. Proszę, weź je. [Daj mu pieniądze.]}{}{5}{$$200}{130}{$$-200}
+{104}{Dobra. Masz tu piniondz.}{}{-4}{$$200}{130}{$$-200}
+{105}{Wolę cię zabić, durniu.}{}{5}{}{0}{fl 79 ,co}
+{106}{Ja woleć ciem zabić.}{}{-4}{}{0}{fl 79 ,co}
+{110}{No to masz pecha. Teraz będę musiał ukarać cię dla przykładu, idioto.}{No to masz pecha. Teraz będę musiał ukarać cię dla przykładu, idiotko.}{}{}{}{}
+{111}{Pozwól, że pokażę ci, co to umierać w bólu, wieprzu!}{}{5}{}{0}{fl 79 ,co}
+{112}{AAAAGH! Ty umrzeć!}{}{-4}{}{0}{fl 79 ,co}
+{113}{To ja już sobie pójdę.}{}{5}{}{0}{fl 120 ,co}
+{114}{Ja tera sobie iść.}{}{-4}{}{0}{fl 120 ,co}
+{120}{Raczej cię zabiję.}{Raczej cię zabiję.}{}{}{}{}
+{121}{Normalnie byłbym zły, że obrabowałeś kogoś, kto jest pod naszą ochroną. Ale lubię ludzi z inicjatywą. Dawaj pieniądze.}{Normalnie byłbym zły, że obrabowałaś kogoś, kto jest pod naszą ochroną. Ale lubię ludzi z inicjatywą. Dawaj pieniądze.}{}{}{}{}
+{122}{Proszę, oto one. [Daj mu pieniądze.]}{}{5}{$$200}{130}{$$-200}
+{123}{Dobra. Masz tu piniondz.}{}{-4}{$$200}{130}{$$-200}
+{124}{Źle mnie rozumiesz, matołku. Nie było mowy o tym, że dostaniesz pieniądze.}{}{5}{}{0}{fl 79 ,co}
+{125}{Ja je ci nie dać, gupi koleś.}{}{-4}{}{0}{fl 79 ,co}
+{130}{Dzięki za odwalenie dla nas roboty. Powinieneś teraz pójść porozmawiać z samym Damianem Maugiem, chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{Dzięki za odwalenie dla nas roboty. Powinnaś teraz pójść porozmawiać z samym Damianem Maugiem, chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{}{}{}{ru2191}
+{139}{E:}{}{1}{}{0}{}
+{140}{Już raz cię ostrzegłem, zasrańcu. Teraz będę musiał cię zbić.}{Już raz cię ostrzegłem, zdziro. Teraz będę musiał cię zbić.}{}{}{}{}
+{141}{Uspokój się. Jeden z twoich chłopców kazał mi przyjść i z tobą pogadać.}{}{5}{gf2169 1, lf4 0, lf10 0}{10}{lf4 1}
+{142}{Ten gość tam. On powiedzieć, żeby pogadać z tobom o robocie za piniondz.}{}{-4}{gf2169 1, lf4 0, lf10 0}{10}{lf4 1}
+{143}{Opanuj się, chcę się do was przyłączyć.}{}{5}{lf10 1}{255}{}
+{144}{Ale ja tu być, żeby być w wesoły klan.}{}{-4}{lf10 1}{255}{}
+{147}{Mylisz się. To ja CIEBIE zbiję.}{}{5}{}{0}{fl 79 ,co}
+{148}{Ja cie zabić!}{}{-4}{}{0}{fl 79 ,co}
+{149}{Proszę, nie rób mi krzywdy.}{}{5}{}{0}{fl 152 ,co}
+{150}{Nie bić mnie.}{}{-4}{}{0}{fl 152 ,co}
+{152}{Znieś te baty jak mężczyzna, szczeniaku!}{Znieś te baty jak kobieta, smarkulo!}{}{}{}{}
+{162}{Jak przebiegła wizyta u pana Larrsa?}{Jak przebiegła wizyta u pana Larrsa?}{}{}{}{}
+{163}{Nie mógł wykrzesać blaszek, więc zginął z mojej ręki.}{}{5}{gf2170 1}{172}{qu1084 4}
+{164}{Po odrobinie "perswazji" zapłacił. [Daj mu pieniądze.]}{}{5}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{165}{Ech... nasz przyjaciel jeszcze nie doczekał się mojej wizyty.}{}{5}{gf2170 0, gf2171 0}{192}{lf2 1, re-10}
+{166}{On nie mieć piniondz. Ja go zabić.}{}{-4}{gf2170 1}{172}{qu1084 4}
+{167}{Masz piniondz. [Daj mu pieniądze.]}{}{-4}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{168}{Ja jeszcze tego gościa nie widzieć.}{}{-4}{gf2170 0, gf2171 0}{192}{lf2 1, re-10}
+{169}{Nie mam przy sobie jego pieniędzy.}{}{5}{}{210}{re -15, lf3 1}
+{170}{Ja nie mieć piniondz.}{}{-4}{}{210}{re -15, lf3 1}
+{172}{Muszę ci powiedzieć, że podejrzewałem, że taki gość jak ty nie będzie nadawać się do mokrej roboty. Widać się pomyliłem, co? Masz tu swoje 25 monet. Powinieneś teraz pójść porozmawiać z samym Damianem Maugiem, który chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{Muszę ci powiedzieć, że podejrzewałem, że taka dziewczyna jak ty nie będzie nadawać się do mokrej roboty. Widać się pomyliłem, co? Masz tu swoje 25 monet. Powinnaś teraz pójść porozmawiać z samym Damianem Maugiem, który chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{}{}{}{$$25, ru2191}
+{181}{E:}{}{1}{}{0}{}
+{182}{Obawiałem się, że będziesz za miękki jak na pracę przy windykacji, ale wygląda na to, że źle cię oceniłem. Masz tu swoje 25 monet. Powinieneś teraz pójść porozmawiać z samym Damianem Maugiem, który chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{Obawiałem się, że będziesz za miękka jak na pracę przy windykacji, ale wygląda na to, że źle cię oceniłem. Masz tu swoje 25 monet. Powinnaś teraz pójść porozmawiać z samym Damianem Maugiem, który chce zamienić dwa słowa z naszym najnowszym członkiem. Jest w Bentley, w Północnym Kotle. Nie sposób nie trafić.}{}{}{}{$$25, ru2191}
+{191}{E:}{}{1}{}{0}{}
+{192}{To po co zawracasz mi głowę? Jeżeli wrócisz tu nie wykonawszy roboty, to cię zabiję.}{To po co zawracasz mi głowę? Jeżeli wrócisz tu nie wykonawszy roboty, to cię zabiję.}{}{}{}{}
+{193}{Rozumiem. Do widzenia.}{}{5}{}{0}{lf3 1}
+{194}{Dobra.}{}{-4}{}{0}{lf3 1}
+{195}{Po to wracam, żeby wepchnąć ci pięść do gęby.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{196}{Ja tu być, żeby ciem zabić, gupi koleś.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{200}{Nie zawracaj mi głowy. Powiedziałem ci, że jeśli chcesz dostać następną robotę, to musisz pogadać z Milo.}{Nie zawracaj mi głowy. Powiedziałem ci, że jeśli chcesz dostać następną robotę, to musisz pogadać z Milo.}{}{}{}{}
+{201}{Śmierć to i tak za mała kara dla ciebie, zdrajco!}{Śmierć to i tak za mała kara dla ciebie, zdrajczyni!}{}{}{}{}
+{202}{Każdy członek gangu Pollocka jest dla mnie martwy!}{Każdy członek gangu Pollocka jest dla mnie martwy!}{}{}{}{}
+{210}{[Chwyta cię za kołnierz.] Następnym razem, gdy tu wrócisz, masz mieć albo jego pieniądze, albo jego krew na rękach, inaczej będziesz trupem, rozumiesz?}{[Chwyta cię za kołnierz.] Następnym razem, gdy tu wrócisz, masz mieć albo jego pieniądze, albo jego krew na rękach, inaczej będziesz trupem, rozumiesz?}{}{}{}{}
+{211}{Rozumiem. Do widzenia.}{}{5}{}{0}{}
+{212}{Dobra.}{}{-4}{}{0}{}
+{213}{Twoja krew zaraz będzie na ścianach.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{214}{Ty umrzeć.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{220}{Jak przebiegła wizyta u pana Larrsa?}{Jak przebiegła wizyta u pana Larrsa?}{}{}{}{}
+{221}{Nie mógł wykrzesać blaszek, więc zginął z mojej ręki.}{}{5}{gf2170 1}{172}{qu1084 4}
+{222}{Po odrobinie "perswazji" zapłacił. [Daj mu pieniądze.]}{}{5}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{223}{Ech... nasz przyjaciel jeszcze nie doczekał się mojej wizyty.}{}{5}{}{0}{fl 235 ,co, rp1004}
+{224}{On nie mieć piniondz. Ja go zabić.}{}{-4}{gf2170 1}{172}{qu1084 4}
+{225}{Masz piniondz. [Daj mu pieniądze.]}{}{-4}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{226}{Ja jeszcze tego gościa nie widzieć.}{}{-4}{}{0}{fl 235 ,co, rp1004}
+{227}{Nie mam przy sobie jego pieniędzy.}{}{5}{}{0}{fl 235 ,co, rp1004}
+{228}{Ja nie mieć piniondz.}{}{-4}{}{0}{fl 235 ,co, rp1004}
+{235}{Już raz cię ostrzegłem, psie. Teraz cię chyba zabiję.}{Już raz cię ostrzegłem, suko. Teraz cię chyba zabiję.}{}{}{}{}
+{245}{Więc zmiataj stąd, idioto. Jeżeli jeszcze raz zechcesz zawracać mi głowę, to lepiej po to, żeby wstąpić do klanu. Inaczej uważaj.}{Więc zmiataj stąd, idiotko. Jeżeli jeszcze raz zechcesz zawracać mi głowę, to lepiej po to, żeby wstąpić do klanu. Inaczej uważaj.}{}{}{}{}
+{246}{Podobasz mi się, mości panie. Chyba w końcu chcę się przyłączyć.}{}{5}{}{20}{}
+{247}{Ja zmienić zdanie. Chcieć sie przyłonczyć.}{}{-4}{}{20}{}
+{248}{Prędzej po to, żebyś wylizał mi buty, kretynie.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{249}{Ja cie ubić. Tera.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{253}{Ja sobie iść.}{}{-4}{}{0}{lf10 1}
+{254}{Rozumiem. To ja już sobie pójdę.}{}{5}{}{0}{lf10 1}
+{255}{No, to co innego. A oto jak wygląda sprawa - jest taki gość, Larrs, który zalega nieco ze spłatą długu. Ktoś - to będziesz właśnie ty - musi wpaść do starego Larrsa i odebrać 200 blaszek, które jest mi winien. Dam ci za tę robotę, powiedzmy, 25 monet.}{No, to co innego. A oto jak wygląda sprawa - jest taki gość, Larrs, który zalega nieco ze spłatą długu. Ktoś - to będziesz właśnie ty - musi wpaść do starego Larrsa i odebrać 200 blaszek, które jest mi winien. Dam ci za tę robotę, powiedzmy, 25 monet.}{}{}{}{qu1084 1}
+{256}{A co, jeżeli nie będzie ich miał?}{}{5}{}{30}{}
+{257}{Co jak on je nie mieć?}{}{-4}{}{30}{}
+{260}{Już mam twoje pieniądze.}{}{5}{gf2171 1, $$200}{121}{}
+{261}{Ja już mieć twoja piniondz.}{}{-4}{gf2171 1, $$200}{121}{}
+{262}{Za 25 monet? Nie ma mowy.}{}{5}{}{80}{}
+{263}{Za mało.}{}{-4}{}{80}{}
+

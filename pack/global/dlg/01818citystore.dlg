@@ -1,0 +1,40 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9, 11}{}{1}{}{25}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ach... Wyczuwam przed sobą wielkiego maga. Jestem zaszczycony. Czym mogę służyć?}{Ach... Wyczuwam przed sobą wielką czarodziejkę. Jestem zaszczycony. Czym mogę służyć?}{}{}{}{re +10}
+{9}{T:9, 11}{}{1}{}{25}{}
+{10}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{11}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{@pcname@, wracając czynisz mi zaszczyt. Dziękuję, pańskie zadowolenie z moich usług dużo dla mnie znaczy. Czy tym razem interesuje pana coś konkretnego?}{@pcname@, wracając czynisz mi zaszczyt. Dziękuję, pani zadowolenie z moich usług dużo dla mnie znaczy. Czy tym razem interesuje panią coś konkretnego?}{}{}{}{}
+{15}{T:9, 11}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Widzę, że stoi przede mną mężczyzna o ogromnej wiedzy. Jestem zaszczycony, że mogę poznać tak wielkiego technologa. Czym mogę służyć?}{Widzę, że stoi przede mną kobieta o ogromnej wiedzy. Jestem zaszczycony, że mogę poznać tak wielką technolożkę. Czym mogę służyć?}{}{}{}{re +10}
+{20}{T:9, 11}{}{1}{}{25}{}
+{21}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{22}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Czy mogę coś dla pana zrobić?}{Czy mogę coś dla pani zrobić?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Posiadam szeroki asortyment codziennych produktów. Wszystkie są doskonałej produkcji i jakości. Widzę, że jest pan zaskoczony bogatym wyborem! Nie trzeba. Proszę po prostu się rozejrzeć i dać mi znać jeśli będę mógł jakoś pomóc.}{Posiadam szeroki asortyment codziennych produktów. Wszystkie są doskonałej produkcji i jakości. Widzę, że jest pani zaskoczona bogatym wyborem! Nie trzeba. Proszę po prostu się rozejrzeć i dać mi znać jeśli będę mógł jakoś pomóc.}{}{}{}{}
+{31}{T:9, 11}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Czego pan chce?}{Czego pani chce?}{}{}{}{}
+{36}{T:9, 11}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+

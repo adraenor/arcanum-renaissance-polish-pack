@@ -1,0 +1,45 @@
+{1}{Czym dzisiaj może służyć panu Tarancki Urząd Telegraficzny?}{Czym dzisiaj może służyć pani Tarancki Urząd Telegraficzny?}{}{}{}{}
+{2}{Czy macie może telegram do Virgila?}{}{5}{ru2146, lf1 0}{10}{}
+{3}{Ty mieć teligraf do Wirgila?}{}{-4}{ru2146, lf1 0}{10}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{[Przeszukuje sterty papierów naokoło.] Tak, w rzeczy samej. Należą się dwie monety.}{[Przeszukuje sterty papierów naokoło.] Tak, w rzeczy samej. Należą się dwie monety.}{}{}{}{}
+{11}{Dobrze, proszę bardzo. [Podaj mu pieniądze.]}{}{5}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
+{12}{Dobra. [Podaj mu pieniądze.]}{}{-4}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
+{13}{Niestety trochę mi brakuje do tej sumy.}{}{5}{$$-2}{0}{fl 30}
+{14}{Ja nie mieć.}{}{-4}{$$-2}{0}{fl 30}
+{19}{E:}{}{1}{}{0}{}
+{20}{Dziękuję, zapraszamy ponownie. [Podaje ci telegram.]}{Dziękuję, zapraszamy ponownie. [Podaje ci telegram.]}{}{}{}{}
+{30}{W takim razie proszę wrócić kiedy będzie pan mógł zapłacić za telegram. Do widzenia.}{W takim razie proszę wrócić kiedy będzie pani mogła zapłacić za telegram. Do widzenia.}{}{}{}{}
+{40}{Czego mógłbyś chcieć od Urzędu Telegraficznego?  Z pewnością nie mam niczego dla kogoś twojej...klasy.}{Czego mogłabyś chcieć od Urzędu Telegraficznego?  Z pewnością nie mam niczego dla kogoś twojej...klasy.}{}{}{}{}
+{41}{Czy masz może telegram do Virgila?}{}{5}{ru2146, lf1 0, ch-12}{49}{}
+{42}{Ty mieć teligraf do Wirgila?}{}{-4}{ru2146, lf1 0}{49}{}
+{43}{A może jednak masz. Przychodzę odebrać telegram do Virgila.}{}{5}{ru2146, lf1 0, ch12}{70}{re50}
+{44}{Za to ja mogę mieć coś dla ciebie, chyżego kopniaka w łeb.}{}{5}{}{80}{re-10}
+{48}{E:}{}{1}{}{0}{}
+{49}{[Przeszukuje sterty papierów naokoło i spogląda na ciebie podejrzliwie.] Ze zdumieniem stwierdzam, że mam. Należą się cztery monety.}{[Przeszukuje sterty papierów naokoło i spogląda na ciebie podejrzliwie.] Ze zdumieniem stwierdzam, że mam. Należą się cztery monety.}{}{}{}{}
+{50}{Dobrze, proszę bardzo. [Podaj mu pieniądze.]}{}{5}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
+{51}{Dobra. [Podaj mu pieniądze.]}{}{-4}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
+{52}{Niestety trochę mi brakuje do tej sumy.}{}{5}{}{0}{fl 69}
+{53}{Ja nie mieć.}{}{-4}{}{0}{fl 69}
+{58}{E:}{}{1}{}{0}{}
+{59}{Masz, weź go. [Rzuca w ciebie telegramem.] A teraz idź sobie, proszę.}{Masz, weź go. [Rzuca w ciebie telegramem.] A teraz idź sobie, proszę.}{}{}{}{}
+{69}{Więc dlaczego marnujesz mój czas? Powinienem był wiedzieć, że jesteś nędzarzem.}{Więc dlaczego marnujesz mój czas? Powinienem był wiedzieć, że nie masz grosza.}{}{}{}{}
+{70}{Och, proszę mi wybaczyć, szanowny panie. Wziąłem pana za kogoś z niższych sfer. Mam nadzieję, że wybaczy mi pan tę impertynencję. [Przeszukuje sterty papierów naokoło.] Tak, tak, oto pański telegram. Należy się... cóż, proszę go wziąć. Jeszcze raz przepraszam za moje niegrzeczne zachowanie.}{Och, proszę mi wybaczyć, szanowna pani. Wziąłem panią za kogoś z niższych sfer. Mam nadzieję, że wybaczy mi pani tę impertynencję. [Przeszukuje sterty papierów naokoło.] Tak, tak, oto pani telegram. Należy się... cóż, proszę go wziąć. Jeszcze raz przepraszam za moje niegrzeczne zachowanie.}{}{}{}{in-5230}
+{71}{Dziękuję.}{}{5}{}{0}{fl 75}
+{75}{To ja dziękuję, zapraszamy ponownie.}{To ja dziękuję, zapraszamy ponownie.}{}{}{}{}
+{80}{Nie widzę nic zabawnego w tym, co pośród prostaków uchodzi za humor. Sugeruję, żebyś sobie już poszedł.}{Nie widzę nic zabawnego w tym, co pośród prostaków uchodzi za humor. Sugeruję, żebyś sobie już poszła.}{}{}{}{}
+{81}{Dopiero gdy odbiorę telegram do Virgila.}{}{5}{ru2146, lf1 0}{90}{}
+{82}{Dopiero gdy zakończę twój nędzny żywot.}{}{5}{}{0}{fl 85 ,co}
+{84}{E:}{}{5}{}{0}{}
+{85}{Straż!}{Straż!}{}{}{}{}
+{90}{[Przeszukuje sterty papierów naokoło i spogląda na ciebie podejrzliwie.] Rzeczywiście mam jakiś do Virgila. Będzie cię kosztował 8 monet.}{[Przeszukuje sterty papierów naokoło i spogląda na ciebie podejrzliwie.] Rzeczywiście mam jakiś do Virgila. Będzie cię kosztował 8 monet.}{}{}{}{}
+{91}{Dobrze, proszę. [Podaj mu pieniądze.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
+{92}{Niestety trochę mi brakuje do tej sumy.}{}{5}{}{0}{fl 69}
+{93}{To jakiś absurd!}{}{5}{}{100}{}
+{99}{E:}{}{5}{}{0}{}
+{100}{Być może następnym razem będziesz pilnować swoich manier jeżeli chcesz płacić rozsądne ceny za telegramy w MOIM urzędzie.}{Być może następnym razem będziesz pilnować swoich manier jeżeli chcesz płacić rozsądne ceny za telegramy w MOIM urzędzie.}{}{}{}{}
+{101}{Dobrze, proszę. [Podaj mu pieniądze.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
+{102}{Niestety trochę mi brakuje do tej sumy.}{}{5}{}{0}{fl 69}
+{103}{Mam ciebie dosyć. Teraz zdechniesz.}{}{5}{}{0}{fl 85 ,co}
+{109}{E:}{}{5}{}{0}{}
+

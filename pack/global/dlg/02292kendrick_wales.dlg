@@ -1,0 +1,78 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana. Czy mogę spytać, kim pan jest?}{}{5}{me 0, re 41}{36}{lf1 1}
+{3}{Dzień dobry, Kendrick. Mogę ci zabrać chwilkę?}{}{5}{me 1, re 41}{41}{}
+{4}{Proszę pana! Dopiero co się poznaliśmy! Gdzie pańskie maniery?}{}{5}{me 0, re -40}{12}{}
+{5}{Panie Wales! Dlaczego mnie pan tak traktuje?}{}{5}{me 1, re -40}{12}{}
+{7}{Cześć! Ja pytać, kto ty być?}{}{-4}{me 0}{36}{}
+{8}{Cześć Kenning! Ja ci zadać kilka pytań?}{}{-4}{me 1}{41}{}
+{9}{E:}{}{1}{}{0}{}
+{12}{Po prostu nie mogę znieść pańskiego widoku. Proszę natychmiast opuścić ten dom!}{Po prostu nie mogę znieść pani widoku. Proszę natychmiast opuścić ten dom!}{}{}{}{}
+{13}{Słucham? Jest pan tego zupełnie pewien...?}{}{5}{ch 15}{31}{}
+{14}{Proszę pana! Przepraszam za ewentualne niedogodności. Ale czy naprawdę nie możemy chwilkę porozmawiać...?}{}{5}{me 0}{26}{re +15}
+{15}{Panie Wales! Przecież wydawało mi się, że jesteśmy przyjaciółmi!}{}{5}{me 1}{26}{re +15}
+{16}{Radzę ci, żebyś tak do mnie nie mówił, przyjacielu...}{}{5}{}{19}{re -5}
+{17}{E:}{}{5}{}{0}{}
+{19}{Naprawdę? Tak jakby mnie obchodziła pańska opinia! Szkoda na pana mojej śliny!}{Naprawdę? Tak jakby mnie obchodziła pani opinia! Szkoda na panią mojej śliny!}{}{}{}{}
+{20}{Ma pan rację. Proszę o wyrozumiałość...}{}{5}{}{26}{re +15}
+{21}{Rozumiem. Jeszcze większą stratą będą twoje flaki, gnomie...}{}{5}{}{}{co, fl 24}
+{22}{E:}{}{5}{}{0}{}
+{24}{Ha! Stawaj więc, kretynie!}{Ha! Stawaj więc, zdradziecka zdziro!}{}{}{}{}
+{26}{[Patrzy na ciebie z ukosa.] Chyba jestem w stanie wytrzymać z tobą chwilkę. Pod warunkiem, że nie zapomnisz, gdzie twoje miejsce...}{[Patrzy na ciebie z ukosa.] Chyba jestem w stanie wytrzymać z tobą chwilkę. Pod warunkiem, że nie zapomnisz, gdzie twoje miejsce...}{}{}{}{}
+{27}{Bardzo dziękuję. Czy mogę spytać, kim pan jest?}{}{5}{me 0}{36}{re +5}
+{28}{Bardzoś wyrozumiały, Kendrick. Masz chwilę?}{}{5}{me 1}{41}{}
+{29}{E:}{}{1}{}{0}{}
+{31}{[Mężczyzna najwyraźniej widzi cię w nowym świetle.] Ach! Z całego serca pana przepraszam, szanowny panie! Nie miałem pojęcia, że dopiero wkracza pan w towarzystwo! Proszę mi wybaczyć!}{[Mężczyzna najwyraźniej widzi cię w nowym świetle.] Ach! Z całego serca panią przepraszam! Nie miałem pojęcia, że jest pani damą o tak nienagannym wychowaniu! Proszę mi wybaczyć!}{}{}{}{}
+{32}{Rozumiem w zupełności. Czy mogę spytać, kim pan jest?}{}{5}{me 0}{36}{}
+{33}{Zapomnijmy o tym, Kendrick. Możemy chwilę porozmawiać? }{}{5}{me 1}{41}{}
+{34}{E:}{}{1}{}{0}{}
+{36}{Nazywam się... eee... Kendrick Wales i jestem uczonym badaczem i pisarzem. A pan?}{Nazywam się... eee... Kendrick Wales i jestem uczonym badaczem i pisarzem. A pani?}{}{}{}{}
+{37}{Nazywam się @PCNAME@. Czy mogę zadać kilka pytań?}{}{5}{}{41}{}
+{38}{Cześć! Ja @PCNAME@! Ja ci zadać kilka pytań?}{}{-4}{}{41}{}
+{39}{E:}{}{1}{}{0}{}
+{41}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{42}{Powiedział pan, że jest uczonym. Co pan bada?}{}{5}{lf1 0}{50}{}
+{43}{O czym, jak mówiłeś, jest twoja książka, Kendrick?}{}{5}{lf1 1}{55}{}
+{44}{Kendricku, musimy pomówić o T'sen-Ang...}{}{5}{ss 12}{70}{}
+{45}{Od kogo się dowiedziałeś, że Victor Misk ma egzemplarz tej książki, Kendrick?}{}{5}{qa1052 1}{79}{}
+{46}{Eee... co ty robić, Kenning?}{}{-4}{}{50}{}
+{47}{Kenning! Ja potrzebować pomoc w znalezienie Tenang!}{}{-4}{ss 12}{70}{}
+{48}{E:}{}{1}{}{0}{}
+{50}{Ja? A, takie tam... Głównie elfia historia. Gdy byłem młodszy, wykładałem na różnych uniwersytetach, ale od pięciu lat pracuję tylko nad moją pierwszą książką. Właśnie trafiła do druku!}{Ja? A, takie tam... Głównie elfia historia. Gdy byłem młodszy, wykładałem na różnych uniwersytetach, ale od pięciu lat pracuję tylko nad moją pierwszą książką. Właśnie trafiła do druku!}{}{}{}{}
+{51}{Naprawdę? O czym jest?}{}{5}{}{55}{lf1 1}
+{52}{Hę? Ty napisał książka?}{}{-4}{}{55}{lf1 1}
+{53}{E:}{}{1}{}{0}{}
+{55}{Nie powinienem o niej rozmawiać. Ale mogę ci powiedzieć, że jest zatytułowana "Klątwa T'sen-Ang" i lada dzień będzie można ją kupić! Nie lubię się chwalić, ale muszę przyznać, że to prawdziwe arcydzieło! Wspaniały przykład badań naukowych!}{Nie powinienem o niej rozmawiać. Ale mogę ci powiedzieć, że jest zatytułowana "Klątwa T'sen-Ang" i lada dzień będzie można ją kupić! Nie lubię się chwalić, ale muszę przyznać, że to prawdziwe arcydzieło! Wspaniały przykład badań naukowych!}{}{}{}{}
+{56}{Nic mi nie możesz o niej powiedzieć, Kendrick?}{}{5}{ss -11}{62}{}
+{57}{To interesujące... Szukam T'sen-Ang...}{}{5}{ss 12}{70}{}
+{58}{Eee...że co?}{}{-4}{ss -11}{66}{}
+{59}{Hej! Ja musieć znaleźć Tenang!}{}{-4}{ss 12}{70}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{}{}{}{}{}{}
+{62}{Przykro mi, drogi panie. Obowiązuje mnie kontrakt wydawniczy - nie mogę nic o niej powiedzieć. Jestem pewien, że lada dzień będzie dostępna w najlepszych księgarniach. Będzie pan musiał do tego czasu poczekać...}{Przykro mi, proszę pani. Obowiązuje mnie kontrakt wydawniczy - nie mogę nic o niej powiedzieć. Jestem pewien, że wkrótce będzie dostępna w najlepszych księgarniach... Będzie pani musiała poczekać...}{}{}{}{}
+{63}{Rozumiem. Czy mogę zadać jeszcze kilka pytań?}{}{5}{}{41}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{[Śmieje się.] Niezbyt bystry, prawda, przyjacielu? Nie szkodzi... Książka i tak pewnie byłaby dla ciebie zbyt trudna. Może powinieneś zająć się prostszymi sprawami...}{[Śmieje się.] Niezbyt bystra, prawda, przyjaciółko? Nie szkodzi... Książka i tak pewnie byłaby dla ciebie zbyt trudna. Może powinnaś zająć się prostszymi sprawami...}{}{}{}{}
+{67}{Eee... więcej pytań?}{}{-4}{}{41}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{A cóż pan może chcieć od tego okropnego miejsca? Sugeruję, aby nie zadawał pan na ten temat zbyt wielu pytań... Tym, którzy je zadają, zdają się przytrafiać złe rzeczy.}{A cóż pani może chcieć od tego okropnego miejsca? Sugeruję, aby nie zadawała pani na ten temat zbyt wielu pytań... Tym, którzy je zadają, zdają się przytrafiać złe rzeczy.}{}{}{}{}
+{71}{Naprawdę muszę je znaleźć. Wie pan, gdzie się znajduje?}{}{5}{}{74}{}
+{72}{Ja musieć tam iść! Ty mi pomóc?}{}{-4}{}{74}{}
+{74}{Nie czytał pan mojej książki? Właśnie o to chodzi, że NIKT nie wie, gdzie to jest! Podobno w "Grozie wśród Mrocznych Elfów" znajduje się mapa, ale jedyny pozostały egzemplarz tej książki posiada Victor Misk, kolekcjoner książek z Kaladonu. Jeśli chce pan znaleźć T'sen-Ang, to niech pan lepiej z nim pomówi...}{Nie czytała pani mojej książki? Właśnie o to chodzi, że NIKT nie wie, gdzie to jest! Podobno w "Grozie wśród Mrocznych Elfów" znajduje się mapa, ale jedyny pozostały egzemplarz tej książki posiada Victor Misk, kolekcjoner książek z Kaladonu. Jeśli chce pani znaleźć T'sen-Ang, to niech pani lepiej z nim pomówi...}{}{}{}{}
+{75}{Rozumiem. Czy mogę zadać jeszcze kilka pytań?}{}{5}{}{41}{}
+{76}{Eee...Dobra! Więcej pytań?}{}{-4}{}{41}{}
+{77}{E:}{}{1}{}{0}{}
+{79}{[Patrzy na ciebie podejrzliwie.] Dlaczego chce się pan tego dowiedzieć?}{[Patrzy na ciebie podejrzliwie.] Dlaczego chce się pani tego dowiedzieć?}{}{}{}{}
+{80}{Mam swoje powody. No więc kto to był?}{}{5}{}{82}{}
+{82}{[Jego twarz przybiera zacięty wyraz.] Chyba nie liczy pan, że ujawnię swoje źródła? Myśli pan, że sprzeniewierzyłbym się własnej rzetelności dziennikarskiej? To moja sprawa i więcej nic o tym nie powiem...}{[Jego twarz przybiera zacięty wyraz.] Chyba nie liczy pani, że ujawnię swoje źródła? Myśli pani, że sprzeniewierzyłbym się własnej rzetelności dziennikarskiej? To moja sprawa i więcej nic o tym nie powiem...}{}{}{}{}
+{83}{Rozumiem. Może jeszcze kilka pytań...}{}{5}{}{41}{}
+{84}{Chyba nie rozumie pan. Kendricku, ja nie proszę...}{}{5}{}{87}{re -5}
+{85}{E:}{}{1}{}{0}{}
+{87}{Niech mi pan nie grozi! Za chwilę sprowadzę tu władze! Nie mam zamiaru tego powtarzać... Nic mnie nie zmusi do zawiedzenia pokładanego we mnie zaufania. Rozumiemy się?}{Niech mi pani nie grozi! Za chwilę sprowadzę tu władze! Nie mam zamiaru tego powtarzać... Nic mnie nie zmusi do zawiedzenia pokładanego we mnie zaufania. Rozumiemy się?}{}{}{}{}
+{88}{Rozumiem. W takim wypadku mam jeszcze kilka pytań...}{}{5}{}{41}{}
+{89}{Jasne jest dla mnie jedno... Albo mi powiesz, albo umrzesz, żałując, że tego nie zrobiłeś.}{}{5}{}{92}{re -10}
+{90}{E:}{}{1}{}{0}{}
+{92}{[Wstaje zdecydowanie.] Nie powiem, proszę pana. Niech pan zrobi, co najgorsze!}{[Wstaje zdecydowanie.] Nie powiem, proszę pani. Niech pani zrobi, co najgorsze!}{}{}{}{}
+{93}{Dobra. Jeszcze kilka pytań...}{}{5}{}{41}{}
+{94}{W takim razie zginiesz, starcze.}{}{5}{}{}{co, fl 24}
+{95}{E:}{}{5}{}{0}{}
+

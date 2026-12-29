@@ -1,0 +1,16 @@
+{1}{Chciałbym panu z całego serca podziękować za wyrwanie mnie z grobu.}{Chciałbym pani z całego serca podziękować za wyrwanie mnie z grobu.}{}{1}{}{}
+{2}{Nie ma o czym wspominać, naprawdę. Przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{}
+{10}{Z wielką przyjemnością, panie.}{Z wielką przyjemnością, pani.}{}{2}{}{}
+{11}{A zatem chodźmy.}{}{5}{}{-10}{}
+{12}{My teraz iść.}{}{-4}{}{-10}{}
+{15}{Proszę, nie sądź, że odrzucam twoją ofertę przez niewdzięczność. Coś jeszcze?}{Proszę, nie sądź, że odrzucam twoją ofertę przez niewdzięczność. Coś jeszcze?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Jakie to okropne. Jestem martwy. Będę bardzo wdzięczny, jeśli pomożesz mi powrócić do krainy żywych... bo to jest dość bolesne.}{Jakie to okropne. Jestem martwy. Będę bardzo wdzięczny, jeśli pomożesz mi powrócić do krainy żywych... bo to jest dość bolesne.}{}{4}{}{}
+{21}{Witam. W czym mogę pomóc?}{Witam. W czym mogę pomóc?}{}{5}{}{}
+{22}{Przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10}
+{23}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10}
+{29}{E:}{}{1}{}{0}{}
+{30}{Chciałbym panu z całego serca podziękować za wyrwanie mnie z grobu.}{Chciałbym pani z całego serca podziękować za wyrwanie mnie z grobu.}{}{6}{}{}
+

@@ -1,0 +1,451 @@
+{1}{G: 1 10, 2 10, 3 10, 4 fl 730, 5 10, 6 10, 7 18, 8 0, 9 2}{G: 1 10, 2 10, 3 10, 4 fl 730, 5 10, 6 10, 7 18, 8 0, 9 2}{}{1}{}{gf2374 1 }
+{2}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami. Zostaw mnie w spokoju.}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami. Zostaw mnie w spokoju.}{}{2}{}{ }
+{3}{Uspokój się. Wcale nie chcę ci przeszkadzać, ale szukam pewnego grobu.}{}{5}{}{26}{ }
+{4}{A kimże ty jesteś?}{}{5}{}{122}{ }
+{5}{Szukać grób.}{}{-4}{}{26}{ }
+{10}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami, zwłaszcza tymi parającymi się magią. Zostaw mnie w spokoju.}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami, zwłaszcza tymi parającymi się magią. Zostaw mnie w spokoju.}{}{3}{}{ }
+{11}{Uspokój się. Wcale nie chcę ci przeszkadzać, ale szukam pewnego grobu.}{}{5}{}{26}{ }
+{12}{A kimże ty jesteś?}{}{5}{}{122}{ }
+{18}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami. Szczególnie z takimi, którzy nawet nie mają pojęcia, jak się należy ubierać. Zostaw mnie w spokoju.}{[Widzisz starego elfa w znoszonych i wystrzępionych szatach. Wydaje się poirytowany twoją obecnością.] Czego ode mnie chcesz? Zdecydowałem się żyć na tej wyspie bynajmniej nie dla jej atmosfery. [Odprawia cię machnięciem ręki.] Wybrałem odludzie, by nie być zmuszanym do zadawania się z głupcami. Szczególnie z takimi, którzy nawet nie mają pojęcia, jak się należy ubierać. Zostaw mnie w spokoju.}{}{4}{}{ }
+{19}{Uspokój się. Wcale nie chcę ci przeszkadzać, ale szukam pewnego grobu.}{}{5}{}{26}{ }
+{20}{A kimże ty jesteś?}{}{5}{}{122}{ }
+{21}{Szukać grób.}{}{-4}{}{26}{ }
+{26}{Tylko głupek mógłby przebyć taki szmat drogi tylko po to, by odnaleźć czyjeś zwłoki. Lękam się pytać, ale czyjego grobu szukasz?}{Tylko głupek mógłby przebyć taki szmat drogi tylko po to, by odnaleźć czyjeś zwłoki. Lękam się pytać, ale czyjego grobu szukasz?}{}{5}{}{ }
+{27}{Poszukuję miejsca wiecznego spoczynku Nasrudina.}{}{5}{}{102}{ }
+{28}{Dlaczego lękasz się pytać?}{}{5}{}{34}{ }
+{29}{Nasródin.}{}{-4}{}{102}{ }
+{34}{Lękam się pytać, bo znam odpowiedź. Jest tylko jeden powód, dla którego jakiś głupiec miałby ryzykować życie, by tu dotrzeć i jest to poszukiwanie "Wielkiego Nasrudina".}{Lękam się pytać, bo znam odpowiedź. Jest tylko jeden powód, dla którego jakiś głupiec miałby ryzykować życie, by tu dotrzeć i jest to poszukiwanie "Wielkiego Nasrudina".}{}{6}{}{ }
+{35}{Masz rację, szukam jego szczątków.}{}{5}{}{127}{ }
+{36}{Zdaje się, że niezbyt dobrze o nim myślisz.}{}{5}{}{37}{ }
+{37}{"Wielki Nasrudin" od wielu lat jest dla mnie cierniem w boku.}{"Wielki Nasrudin" od wielu lat jest dla mnie cierniem w boku.}{}{7}{}{ }
+{38}{Jak to? Przecież on nie żyje od 2000 lat.}{}{5}{pa -6409, pa -6426}{43}{ }
+{39}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa -6409, pa 6426}{-28}{ }
+{40}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa 6409, gf2449 1}{-35}{ }
+{41}{Jak to? Przecież on nie żyje od 2000 lat.}{}{5}{pa 6409, gf2449 0}{43}{ }
+{43}{POWINIENEM BYŁ umrzeć 2000 lat temu, gdyby nie jakiś durny instynkt samozachowawczy. [Patrzy w przestrzeń.] Powinienem był wtedy pozwolić sobie umrzeć.}{POWINIENEM BYŁ umrzeć 2000 lat temu, gdyby nie jakiś durny instynkt samozachowawczy. [Patrzy w przestrzeń.] Powinienem był wtedy pozwolić sobie umrzeć.}{}{8}{}{ }
+{44}{Ty jesteś Nasrudinem?}{}{5}{}{46}{ }
+{45}{Nie możesz nim być... To znaczy, to niemożliwe.}{}{5}{}{698}{ }
+{46}{Powiedziałbym "w całej swojej chwale", ale obawiam się, że nic się z niej nie ostało.}{Powiedziałbym "w całej swojej chwale", ale obawiam się, że nic się z niej nie ostało.}{}{9}{}{ }
+{47}{Przecież jesteś Nasrudinem! Uratowałeś świat przed Arronaksem!}{}{5}{}{54}{ }
+{48}{Dlaczemu? Ty zabić zły duży Arnomaks!}{}{-4}{}{569}{ }
+{54}{[Nagle jego nastrój przechodzi w cichy smutek. Wolno kręci głową.] Nie, to ja oddałem świat w ręce Arronaksa. Stworzyłem system, który, jak mu się wydawało, wystarczyło przejąć, przekazałem mu nawet moją elfią arogancję. Muszę ponieść pełną odpowiedzialność za jego czyny.}{[Nagle jego nastrój przechodzi w cichy smutek. Wolno kręci głową.] Nie, to ja oddałem świat w ręce Arronaksa. Stworzyłem system, który, jak mu się wydawało, wystarczyło przejąć, przekazałem mu nawet moją elfią arogancję. Muszę ponieść pełną odpowiedzialność za jego czyny.}{}{10}{}{ }
+{55}{Trochę dramatyzujesz, nie sądzisz? Czyny Arronaksa były jego własnym wyborem.}{}{5}{}{59}{ }
+{59}{Nic nie rozumiesz... on był moim synem. To ja go szkoliłem. We wszystkim. Tylko po to, by ujrzeć, jak daje się ponieść młodzieńczemu gniewowi. Powinienem był to przewidzieć. Musiał być jakiś sposób, by go powstrzymać zanim doszło do... do tego, do czego doszło.}{Nic nie rozumiesz... on był moim synem. To ja go szkoliłem. We wszystkim. Tylko po to, by ujrzeć, jak daje się ponieść młodzieńczemu gniewowi. Powinienem był to przewidzieć. Musiał być jakiś sposób, by go powstrzymać zanim doszło do... do tego, do czego doszło.}{}{11}{}{ru2111 }
+{60}{Tyle już legend mi opowiedziano - czy możesz mi powiedzieć, co naprawdę się wydarzyło?}{}{5}{}{65}{ }
+{65}{Wszystko zaczęło się podczas Ery Legend. Byłem młody i porywczy. Czułem, że mogę zmierzyć się z całym światem, i tak zrobiłem. Walczyłem w obronie dobra, by chronić "pomniejsze rasy", jak je w swej arogancji nazywałem, przed szalejącym na świecie chaosem. Smoki, demony, źli czarnoksiężnicy, walczyłem ze wszystkimi i zwyciężyłem. To było jeszcze przed czasami Rady Elfów.}{Wszystko zaczęło się podczas Ery Legend. Byłem młody i porywczy. Czułem, że mogę zmierzyć się z całym światem, i tak zrobiłem. Walczyłem w obronie dobra, by chronić "pomniejsze rasy", jak je w swej arogancji nazywałem, przed szalejącym na świecie chaosem. Smoki, demony, źli czarnoksiężnicy, walczyłem ze wszystkimi i zwyciężyłem. To było jeszcze przed czasami Rady Elfów.}{}{12}{}{ }
+{66}{W jaki sposób powstała Rada Elfów?}{}{5}{}{70}{ }
+{70}{Zebrałem grupę idealistycznych magów i założyliśmy Radę Elfów. "Dla dobra wszystkich". Szczerze w to wierzyliśmy. Chyba przez pewien czas nawet tak było. Naprawdę sądzę, że wszystko zaczęło się zmieniać, gdy odkryliśmy sposób na wygnanie czegoś z tej płaszczyzny istnienia.}{Zebrałem grupę idealistycznych magów i założyliśmy Radę Elfów. "Dla dobra wszystkich". Szczerze w to wierzyliśmy. Chyba przez pewien czas nawet tak było. Naprawdę sądzę, że wszystko zaczęło się zmieniać, gdy odkryliśmy sposób na wygnanie czegoś z tej płaszczyzny istnienia.}{}{13}{}{ }
+{71}{Dlaczego?}{}{5}{}{76}{ }
+{76}{To była broń ostateczna. Jeżeli raz coś zostanie wygnane z tej płaszczyzny istnienia, nie ma już powrotu. Tak ogromnej mocy zawsze towarzyszy ogromna odpowiedzialność i ogromne zepsucie. Bez wahania używaliśmy jej przeciw coraz to nowym i coraz straszniejszym przeciwnikom. Zagłada Kree. Kraka-Tur. Gorgoth. Kerghan.}{To była broń ostateczna. Jeżeli raz coś zostanie wygnane z tej płaszczyzny istnienia, nie ma już powrotu. Tak ogromnej mocy zawsze towarzyszy ogromna odpowiedzialność i ogromne zepsucie. Bez wahania używaliśmy jej przeciw coraz to nowym i coraz straszniejszym przeciwnikom. Zagłada Kree. Kraka-Tur. Gorgoth. Kerghan.}{}{14}{}{ }
+{77}{A co Arronax ma z tym wszystkim wspólnego?}{}{5}{}{83}{ }
+{83}{W którymś momencie tej heroicznej rzezi mój syn osiągnął pełnoletność. Szybko wprowadziłem go do rady mimo protestów niektórych jej członków z powodu jego młodego wieku i braku doświadczenia. I wtedy wszystko runęło mi na głowę. [Przerywa na chwilę.] Słuchaj, czy na pewno chcesz słuchać tych bredni, jak użalam się nad sobą?}{W którymś momencie tej heroicznej rzezi mój syn osiągnął pełnoletność. Szybko wprowadziłem go do rady mimo protestów niektórych jej członków z powodu jego młodego wieku i braku doświadczenia. I wtedy wszystko runęło mi na głowę. [Przerywa na chwilę.] Słuchaj, czy na pewno chcesz słuchać tych bredni, jak użalam się nad sobą?}{}{15}{}{ }
+{84}{Oczywiście. A więc co takiego strasznego zrobił Arronax?}{}{5}{}{1505}{}
+{90}{Gdy odzyskałem przytomność, leżałem na brzegu Thanatos. Odzyskałem akurat dość energii, by zamknąć się w osłonie regeneracyjnej. Pozostałem w niej przez tysiąc lat. Nikt nigdy nie przebywał w osłonie nawet w przybliżeniu tak długo. W jakiś sposób ta "magiczna hibernacja" pozwoliła mi żyć znacznie dłużej niż nawet najpotężniejsi elficcy magowie.}{Gdy odzyskałem przytomność, leżałem na brzegu Thanatos. Odzyskałem akurat dość energii, by zamknąć się w osłonie regeneracyjnej. Pozostałem w niej przez tysiąc lat. Nikt nigdy nie przebywał w osłonie nawet w przybliżeniu tak długo. W jakiś sposób ta "magiczna hibernacja" pozwoliła mi żyć znacznie dłużej niż nawet najpotężniejsi elficcy magowie.}{}{16}{}{gf2063 1, qu1024 4 }
+{91}{Dlaczego ukrywałeś się tu przez tysiąc lat?}{}{5}{}{136}{lf8 1 }
+{92}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0, na799, gf1097 0, lf7 0}{192}{lf7 1 }
+{93}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu swoją historię.]}{}{5}{gf2000 1, na 799, lf7 0}{192}{lf7 1 }
+{94}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu swoją historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0}{322}{lf7 1 }
+{95}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0, na -800, lf7 0}{499}{lf7 1 }
+{96}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu swoją historię.]}{}{5}{gf2000 1, na -800, lf7 0}{499}{lf7 1 }
+{97}{Czy wiesz, że istnieje religia, która cię czci?}{}{5}{}{142}{ }
+{98}{Czy mógłbyś opowiedzieć mi o innych, którzy zostali wygnani?}{}{5}{}{374}{ }
+{100}{Muszę już iść. Do widzenia, panie.}{}{5}{}{454}{ }
+{101}{Ja potrzebować pomocy, bo Ronaks iść mnie skrzywdzić. [Opowiedz mu całą historię.]}{}{-4}{}{192}{ }
+{102}{Oczywiście. Szukasz "Wielkiego Nasrudina". Ha! "Wielki Nasrudin". Co w nim takiego wielkiego? Przeklęty głupiec, jak na mój gust.}{Oczywiście. Szukasz "Wielkiego Nasrudina". Ha! "Wielki Nasrudin". Co w nim takiego wielkiego? Przeklęty głupiec, jak na mój gust.}{}{17}{}{ }
+{103}{Może i tak, ja tam muszę znaleźć jego szczątki.}{}{5}{pa -6409, pa -6426}{112}{ }
+{104}{Zdajesz się mieć pewną urazę do kogoś, kto nie żyje od 2000 lat.}{}{5}{pa -6409, pa -6426}{43}{ }
+{105}{Nie obchodzić. Musieć znaleźć ciało.}{}{-4}{pa -6409, pa -6426}{112}{ }
+{106}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa -6409, pa 6426}{-28}{ }
+{107}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa 6409, gf2449 1}{-35}{ }
+{108}{Może i tak, ja tam muszę znaleźć jego szczątki.}{}{5}{pa 6409, gf2449 0}{112}{ }
+{109}{Yyy... dlaczego ty nie lubić Nasrodin?}{}{-4}{pa -6409, pa 6426}{-28}{ }
+{110}{Yyy... dlaczego ty nie lubić Nasrodin?}{}{-4}{pa 6409, gf2449 1}{-35}{ }
+{111}{Nie obchodzić. Musieć znaleźć ciało.}{}{-4}{pa 6409, gf2449 0}{112}{ }
+{112}{No cóż, patrzysz właśnie na to, co zostało z "Nie tak znowu Wielkiego" Nasrudina. Znacznie mniej by ze mnie zostało, gdyby nie jakiś durny instynkt samozachowawczy. [Patrzy w przestrzeń.] Powinienem był wtedy pozwolić sobie umrzeć.}{No cóż, patrzysz właśnie na to, co zostało z "Nie tak znowu Wielkiego" Nasrudina. Znacznie mniej by ze mnie zostało, gdyby nie jakiś durny instynkt samozachowawczy. [Patrzy w przestrzeń.] Powinienem był wtedy pozwolić sobie umrzeć.}{}{18}{}{ }
+{113}{Zaraz, czy chcesz powiedzieć, że jesteś Nasrudinem?}{}{5}{}{46}{ }
+{114}{Nie możesz nim być... To znaczy, to niemożliwe.}{}{5}{}{698}{ }
+{115}{Dlaczemu? Ty zabić zły duży Arnomaks!}{}{-4}{}{569}{ }
+{122}{Nie jestem nikim ważnym, tylko starą duszą, która chce, by ją zostawiono w spokoju. Pozwolę sobie przypomnieć, że już cię o to prosiłem.}{Nie jestem nikim ważnym, tylko starą duszą, która chce, by ją zostawiono w spokoju. Pozwolę sobie przypomnieć, że już cię o to prosiłem.}{}{19}{}{ }
+{123}{Jeśli mógłbyś więc mnie skierować do grobu Nasrudina...}{}{5}{}{127}{ }
+{127}{Ach, szukasz "Wielkiego Nasrudina". Ha! "Wielki Nasrudin". Co w nim takiego wielkiego? Przeklęty głupiec, jak na mój gust.}{Ach, szukasz "Wielkiego Nasrudina". Ha! "Wielki Nasrudin". Co w nim takiego wielkiego? Przeklęty głupiec, jak na mój gust.}{}{20}{}{ }
+{128}{Może i tak, ja tam muszę znaleźć jego szczątki.}{}{5}{pa -6409, pa -6426}{112}{ }
+{129}{Zdajesz się mieć pewną urazę do kogoś, kto nie żyje od 2000 lat.}{}{5}{pa -6409, pa -6426}{43}{ }
+{130}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa -6409, pa 6426}{-28}{ }
+{131}{Wydajesz się żywić sporo urazy do tego staruszka...}{}{5}{pa 6409, gf2449 1}{-35}{ }
+{132}{Może i tak, ja tam muszę znaleźć jego szczątki.}{}{5}{pa 6409, gf2449 0}{112}{ }
+{133}{Zdajesz się mieć pewną urazę do kogoś, kto nie żyje od 2000 lat.}{}{5}{pa 6409, gf2449 0}{43}{ }
+{136}{Tamten świat nie jest moim światem, przypomina mi tylko o mojej porażce. Wszyscy, których znałem, wszystko, co było mi drogie, już nie istnieje. Ja sam powinienem był umrzeć dawno temu. Poza tym, nie podoba mi się pomysł bycia czczonym jako bóg.}{Tamten świat nie jest moim światem, przypomina mi tylko o mojej porażce. Wszyscy, których znałem, wszystko, co było mi drogie, już nie istnieje. Ja sam powinienem był umrzeć dawno temu. Poza tym, nie podoba mi się pomysł bycia czczonym jako bóg.}{}{21}{}{ }
+{137}{Wiesz o Panarii?}{}{5}{}{142}{ }
+{138}{Znam to uczucie. Panarii myślą, że jestem twoją reinkarnacją.}{}{5}{gf2004 1}{162}{ }
+{140}{E:}{}{5}{lf6 0}{454}{ }
+{141}{E:}{}{5}{qu1051 2}{0}{ }
+{142}{Tak, wiem o całych tych wygłupach Panarii. Kiedy wyszedłem ze stanu regeneracyjnego, udałem się na kontynent. Chyba myślałem, że mógłbym znów żyć wśród innych... po rozmowie z tym tam Mannoksem zrozumiałem, że się łudziłem.}{Tak, wiem o całych tych wygłupach Panarii. Kiedy wyszedłem ze stanu regeneracyjnego, udałem się na kontynent. Chyba myślałem, że mógłbym znów żyć wśród innych... po rozmowie z tym tam Mannoksem zrozumiałem, że się łudziłem.}{}{22}{}{lf3 1 }
+{143}{Czy powiedział ci o tym, jak powstała religia Panarii?}{}{5}{}{175}{ }
+{144}{Nie powiedziałeś mu, kim jesteś?}{}{5}{}{152}{ }
+{145}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na 799, gf1097 0}{192}{lf7 1 }
+{146}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na 799}{192}{lf7 1 }
+{147}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0}{322}{lf7 1 }
+{148}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na -800}{499}{lf7 1 }
+{149}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na -800}{499}{lf7 1 }
+{150}{E:}{}{5}{lf6 0}{454}{ }
+{151}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{qu1051 2}{0}{qu1051 2, gf2089 1, gf2089 1 }
+{152}{Kiedy przez długie, jak mi się wydawało, godziny wysłuchałem jego szalonych wierzeń, dałem mu do zrozumienia, że naprawdę znałem Nasrudina. Był już zbyt głęboko pogrążony w swym obłędzie. Nie uwierzyłby w żadne moje protesty ani zaprzeczenia mojej boskości. Pewnie zinterpretowałby całe to zdarzenie jako jakiś test.}{Kiedy przez długie, jak mi się wydawało, godziny wysłuchałem jego szalonych wierzeń, dałem mu do zrozumienia, że naprawdę znałem Nasrudina. Był już zbyt głęboko pogrążony w swym obłędzie. Nie uwierzyłby w żadne moje protesty ani zaprzeczenia mojej boskości. Pewnie zinterpretowałby całe to zdarzenie jako jakiś test.}{}{23}{}{ }
+{153}{Co się stało z Mannoksem? Wierzą, że "wniebowstąpił" razem z tobą.}{}{5}{gf2020 0, gf2022 1}{182}{lf5 1 }
+{154}{Oni wierzą, że jestem twoją reinkarnacją.}{}{5}{gf2004 1}{162}{lf4 1 }
+{155}{Czy wiesz o tym, że K'an Hua zamordował Mannoksa?}{}{5}{gf2020 1}{342}{lf5 1 }
+{156}{Czy wiesz, że tu też istniało czczące cię plemię?}{}{5}{na 799}{740}{ }
+{160}{E:}{}{5}{lf6 0, gf2039 0}{454}{ }
+{161}{E:}{}{5}{qu1051 2, gf2039 0}{0}{ }
+{162}{W takim razie współczuję ci. Miałem okazję posmakować tego uwielbienia dla bohaterów dzięki Mannoksowi i wierz mi, ani odrobinę mi ono nie smakowało.}{W takim razie współczuję ci. Miałem okazję posmakować tego uwielbienia dla bohaterów dzięki Mannoksowi i wierz mi, ani odrobinę mi ono nie smakowało.}{}{24}{}{ }
+{163}{Biorąc wszystko pod uwagę, ciekawy punkt widzenia...}{}{5}{pa 6409, gf2444 0}{-40}{ }
+{164}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{pa 6409, gf2444 1, lf7 0}{192}{lf7 1 }
+{165}{A więc wiedziałeś o Mannoksie i Panarii?}{}{5}{pa 6409, gf2444 1}{142}{ }
+{166}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{qu1051 2,  pa 6409, gf2444 1}{0}{qu1051 2, gf2089 1 }
+{167}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na 799, pa -6409, gf1097 0}{192}{lf7 1 }
+{168}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na 799, pa -6409}{192}{lf7 1 }
+{169}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0, pa -6409}{322}{lf7 1 }
+{170}{A więc wiedziałeś o Mannoksie i Panarii?}{}{5}{lf3 0, pa -6409}{142}{ }
+{171}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na -800, pa -6409}{499}{lf7 1 }
+{172}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na -800, pa -6409}{499}{lf7 1 }
+{173}{E:}{}{5}{lf6 0, pa -6409}{454}{ }
+{174}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{qu1051 2, pa  -6409}{0}{qu1051 2, gf2089 1 }
+{175}{Nie wiedział dużo, głównie były to jakieś nierzeczywiste idee wymieszane z kawałkami historii. Jak udało mi się domyślić w trakcie rozmowy, K'rynn Urden, ostatni żyjący członek rady, założył Panarii po prostu po to, by podtrzymać pieczęcie. By je okresowo umacniać.}{Nie wiedział dużo, głównie były to jakieś nierzeczywiste idee wymieszane z kawałkami historii. Jak udało mi się domyślić w trakcie rozmowy, K'rynn Urden, ostatni żyjący członek rady, założył Panarii po prostu po to, by podtrzymać pieczęcie. By je okresowo umacniać.}{}{25}{}{ }
+{176}{Czy powiedziałeś Mannoksowi, kim jesteś?}{}{5}{}{152}{ }
+{177}{Co się stało z Mannoksem? Wierzą, że "wniebowstąpił" razem z tobą.}{}{5}{gf2020 0, gf2022 1}{182}{ }
+{178}{Czy wiesz o tym, że K'an Hua zamordował Mannoksa?}{}{5}{gf2020 1}{342}{ }
+{181}{E:}{}{5}{qu1051 2, gf2039 0}{0}{ }
+{182}{Tak, wieść o tym w końcu do mnie dotarła. Mogę jedynie przypuszczać, że jakoś się domyślił, kim byłem i zaczął rozpowiadać o swoim "widzeniu". Nie mam pojęcia, jak powstała ta część legendy o wniebowstąpieniu.}{Tak, wieść o tym w końcu do mnie dotarła. Mogę jedynie przypuszczać, że jakoś się domyślił, kim byłem i zaczął rozpowiadać o swoim "widzeniu". Nie mam pojęcia, jak powstała ta część legendy o wniebowstąpieniu.}{}{26}{}{ }
+{183}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na 799, gf1097 0}{192}{lf7 1 }
+{184}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na 799}{192}{lf7 1 }
+{185}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0}{322}{lf7 1 }
+{186}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na -800}{499}{lf7 1 }
+{187}{Potrzebuję twojej pomocy. Arronax wraca. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na -800}{499}{lf7 1 }
+{190}{E:}{}{5}{lf6 0, gf2039 0}{454}{ }
+{191}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{qu1051 2, gf2039 0}{0}{qu1051 2, gf2089 1 }
+{192}{[Wzdycha. Niemalże widzisz, jak przygniata go ciężar twoich słów.] Czuję się, jakbym oczekiwał tych słów, odkąd się wieki temu obudziłem. Miałem nadzieję, że to się nigdy nie wydarzy. [Wykrzykuje w cierpieniu.] Dlaczego, Arronaksie? Czemu nie potrafisz dostrzec zgubnej głupoty obranej przez siebie drogi? [Spogląda na ciebie.] Co w tej sytuacji zamierzasz zrobić?}{[Wzdycha. Niemalże widzisz, jak przygniata go ciężar twoich słów.] Czuję się, jakbym oczekiwał tych słów, odkąd się wieki temu obudziłem. Miałem nadzieję, że to się nigdy nie wydarzy. [Wykrzykuje w cierpieniu.] Dlaczego, Arronaksie? Czemu nie potrafisz dostrzec zgubnej głupoty obranej przez siebie drogi? [Spogląda na ciebie.] Co w tej sytuacji zamierzasz zrobić?}{}{27}{}{ }
+{193}{Co ja zamierzam zrobić? On jest twoim synem. Co TY zamierzasz zrobić?}{}{5}{}{202}{ }
+{194}{Proszę cię, nie wciągaj mnie w swoje problemy rodzinne.}{}{5}{}{479}{re -5 }
+{195}{Ale on twoja syn. Co TY zrobić?}{}{-4}{na 799}{576}{ }
+{196}{Ale on twoja syn. Co TY zrobić?}{}{-4}{na -800}{579}{ }
+{197}{Nie wiedzieć. Ale musieć iść.}{}{-4}{}{0}{lf14 1 }
+{202}{Obawiam się, że nic nie mogę zrobić. Jestem stary i zmęczony. Nie wydaje mi się, żebym teraz mógł mierzyć się z moim synem, nawet gdybym znalazł w sobie dość siły ducha, by spróbować.}{Obawiam się, że nic nie mogę zrobić. Jestem stary i zmęczony. Nie wydaje mi się, żebym teraz mógł mierzyć się z moim synem, nawet gdybym znalazł w sobie dość siły ducha, by spróbować.}{}{28}{}{ }
+{203}{Jak to możliwe, że po tylu latach on wciąż jest tak potężny?}{}{5}{}{212}{ }
+{204}{Cóż, coś trzeba zrobić.}{}{5}{}{222}{ }
+{210}{E:}{}{5}{lf6 0}{454}{ }
+{211}{E:}{}{5}{qu1051 2}{0}{ }
+{212}{Nie wiemy, jak wygląda życie w Otchłani, o ile można nazwać to życiem. Kto wie, jakie źródła mocy można znaleźć po drugiej stronie?}{Nie wiemy, jak wygląda życie w Otchłani, o ile można nazwać to życiem. Kto wie, jakie źródła mocy można znaleźć po drugiej stronie?}{}{29}{}{ }
+{213}{Musi być jakiś sposób, żeby go powstrzymać.}{}{5}{}{222}{ }
+{222}{Przychodzi mi na myśl tylko jeden możliwy sposób pokonania go. Musisz odzyskać Urządzenie z Vendigroth, które miało go zniszczyć.}{Przychodzi mi na myśl tylko jeden możliwy sposób pokonania go. Musisz odzyskać Urządzenie z Vendigroth, które miało go zniszczyć.}{}{30}{}{qu1051 1, ss 18, gf2089 1 }
+{223}{Urządzenie z Vendigroth? Mówiłeś, że Vendigroth zostało zniszczone.}{}{5}{}{232}{ }
+{224}{Już je mam.}{}{5}{gf2027 1}{464}{ss19 }
+{225}{Udało mi się odzyskać urządzenie, ale uległo zniszczeniu w trakcie moich podróży...}{}{5}{gf2028 1}{474}{ss19 }
+{226}{Ale Wendigrot zniszczyć Arnoraks?}{}{-4}{}{232}{ }
+{227}{Już mieć to coś.}{}{-4}{gf2027 1}{464}{ss19 }
+{228}{Ja je zepsuć.}{}{-4}{gf2028 1}{474}{ss19 }
+{232}{Owszem, Vendigroth zostało zniszczone, ale na powierzchni. Pod ziemią znajduje się sieć tuneli i katakumb. Niektórzy członkowie Rady próbowali odzyskać urządzenie, by użyć go w walce z Arronaksem, ale żaden nigdy nie wrócił. Byliśmy zmuszeni walczyć z nim bez niego i sam wiesz, co z tego wynikło.}{Owszem, Vendigroth zostało zniszczone, ale na powierzchni. Pod ziemią znajduje się sieć tuneli i katakumb. Niektórzy członkowie Rady próbowali odzyskać urządzenie, by użyć go w walce z Arronaksem, ale żaden nigdy nie wrócił. Byliśmy zmuszeni walczyć z nim bez niego i sama wiesz, co z tego wynikło.}{}{31}{}{ }
+{233}{Jak działa to urządzenie?}{}{5}{}{242}{ }
+{234}{Ja się bać ta sprawa. Ja sobie iść.}{}{-4}{}{484}{ }
+{240}{Nie podoba mi się wizja "tuneli i katakumb". Żegnam.}{}{5}{}{484}{re -5 }
+{241}{Co to coś robić?}{}{-4}{}{582}{ }
+{242}{Wyjątkowo potężni magowie umieją w przypadku poważnych ran regenerować się, tak jak ja to zrobiłem. Gdy znajdzie się ktoś wystarczająco potężny, by poważnie zranić mistrza magii, ten chowa się do osłony regeneracyjnej i opuszcza ją jeszcze silniejszy. To urządzenie jest jedynym znanym sposobem na zakłócenie takiej osłony.}{Wyjątkowo potężni magowie umieją w przypadku poważnych ran regenerować się, tak jak ja to zrobiłem. Gdy znajdzie się ktoś wystarczająco potężny, by poważnie zranić mistrza magii, ten chowa się do osłony regeneracyjnej i opuszcza ją jeszcze silniejszy. To urządzenie jest jedynym znanym sposobem na zakłócenie takiej osłony.}{}{32}{}{ }
+{243}{I zakłócenie osłony zabija znajdującego się w środku maga?}{}{5}{}{252}{ }
+{252}{Tak. Technologia tego urządzenia ma zakłócić pole w taki sposób, by spowodować, że osłona zacznie wyczerpywać siły witalne, zamiast je przywracać. Raczej makabryczny pomysł, jak się nad tym zastanowić. Co więcej, podobno ten, kto zginie w ten sposób, zostaje na zawsze oddzielony od tego świata, bez szans na powrót magiczny czy jakikolwiek inny.}{Tak. Technologia tego urządzenia ma zakłócić pole w taki sposób, by spowodować, że osłona zacznie wyczerpywać siły witalne, zamiast je przywracać. Raczej makabryczny pomysł, jak się nad tym zastanowić. Co więcej, podobno ten, kto zginie w ten sposób, zostaje na zawsze oddzielony od tego świata, bez szans na powrót magiczny czy jakikolwiek inny.}{}{33}{}{ru2118 }
+{253}{Jak mam znaleźć to urządzenie?}{}{5}{}{262}{ }
+{254}{Dlaczego sam nie odzyskasz tego urządzenia?}{}{5}{lf17 0}{272}{lf17 1 }
+{262}{Musisz przeszukać ruiny Vendigroth, leżące na pustkowiu, gdzie niegdyś znajdowało się to miasto.}{Musisz przeszukać ruiny Vendigroth, leżące na pustkowiu, gdzie niegdyś znajdowało się to miasto.}{}{34}{}{ }
+{263}{Dlaczego sam nie odzyskasz tego urządzenia?}{}{5}{lf17 0}{272}{lf17 1 }
+{264}{Gdzie znajdę te ruiny? Jak sam wiesz, pustkowia są rozległe.}{}{5}{}{354}{ }
+{265}{Już mam to urządzenie.}{}{5}{gf2027 1}{464}{ss19 }
+{266}{Udało mi się odzyskać urządzenie, ale uległo zniszczeniu w trakcie moich podróży...}{}{5}{gf2028 1}{474}{ss19 }
+{267}{Chyba nie chcę już ryzykować życiem, podejmując się bezsensownych zadań.}{}{5}{}{484}{ }
+{272}{Muszę oszczędzać resztki mojej energii, by móc cię wygnać do Otchłani po tym, jak odzyskasz urządzenie z Vendigroth. Zaklęcie wygnania rzadko jest wykonywane przez pojedynczego maga, tak ogromna jest potrzebna do niego moc.}{Muszę oszczędzać resztki mojej energii, by móc cię wygnać do Otchłani po tym, jak odzyskasz urządzenie z Vendigroth. Zaklęcie wygnania rzadko jest wykonywane przez pojedynczego maga, tak ogromna jest potrzebna do niego moc.}{}{35}{}{ }
+{273}{Zaraz, zaraz - chcesz mnie wygnać do Otchłani?}{}{5}{}{282}{ }
+{282}{Oczywiście. Obawiam się, że jeżeli będziemy czekać, aż Arronax przełamie pieczęcie, liczba ofiar będzie niewyobrażalna.}{Oczywiście. Obawiam się, że jeżeli będziemy czekać, aż Arronax przełamie pieczęcie, liczba ofiar będzie niewyobrażalna.}{}{36}{}{ }
+{283}{Zdaje się, że wszystko znowu spada na moje barki.}{}{5}{ar20}{292}{ }
+{284}{Gdzie znajdę te ruiny?}{}{5}{ar-20}{354}{ }
+{292}{Ironia całej tej sytuacji nie uszła mojej uwadze. Można niemal uwierzyć, że przepowiednie są prawdziwe. Faktycznie wydaje się, że w powstrzymaniu tego kataklizmu odgrywasz zasadniczą rolę. Szkoda, że jest to konieczne. Miałem nadzieję, że... Miałem nadzieję, że jeżeli Arronax kiedykolwiek powróci, to zrozumie błąd tkwiący w jego postępowaniu.}{Ironia całej tej sytuacji nie uszła mojej uwadze. Można niemal uwierzyć, że przepowiednie są prawdziwe. Faktycznie wydaje się, że w powstrzymaniu tego kataklizmu odgrywasz zasadniczą rolę. Szkoda, że jest to konieczne. Miałem nadzieję, że... Miałem nadzieję, że jeżeli Arronax kiedykolwiek powróci, to zrozumie błąd tkwiący w jego postępowaniu.}{}{37}{}{ }
+{293}{Sądząc po moim spotkaniu z nim, według mnie nie zrozumiał.}{}{5}{}{302}{ }
+{302}{Tak, tak. Widzę wyraźnie, że wybrał drogę, która może się skończyć tylko jego zgubą.}{Tak, tak. Widzę wyraźnie, że wybrał drogę, która może się skończyć tylko jego zgubą.}{}{38}{}{ }
+{303}{Co mam zrobić, gdy znajdę już Urządzenie z Vendigroth?}{}{5}{gf2027 0, gf2028 0, lf11 0}{312}{ }
+{304}{Jeśli muszę poddać się wygnaniu, niech tak będzie.}{}{5}{lf11 1}{312}{ }
+{312}{Musisz spotkać się ze mną w miejscu pieczęci, zwanym obecnie Pierścieniem Brodgara. Bariera między światami jest w tym miejscu wystarczająco cienka, bym mógł sam wysłać cię na drugą stronę. Radzę przyprowadzić wszystkich pomocników, jakich zdołasz znaleźć, bo pokonanie Arronaksa nie będzie łatwe.}{Musisz spotkać się ze mną w miejscu pieczęci, zwanym obecnie Pierścieniem Brodgara. Bariera między światami jest w tym miejscu wystarczająco cienka, bym mógł sam wysłać cię na drugą stronę. Radzę przyprowadzić wszystkich pomocników, jakich zdołasz znaleźć, bo pokonanie Arronaksa nie będzie łatwe.}{}{39}{}{lf6 1, ss 18 }
+{313}{Czas więc ruszać na pustkowia.}{}{5}{}{0}{qu1051 2, gf2089 1 }
+{314}{Podejmę się tego zadania, ale czy mógłbyś wyjaśnić mi kilka rzeczy, zanim wyruszę?}{}{5}{}{364}{qu1051 2, gf2089 1 }
+{322}{[Wzdycha. Niemalże widzisz, jak przygniata go ciężar twoich słów.] Czuję się, jakbym oczekiwał tych słów, odkąd się wieki temu obudziłem. Miałem nadzieję, że to się nigdy nie wydarzy. Z twojej opowieści mogę jedynie wnioskować, że Klan Czarnej Góry został wygnany do Otchłani, by tam skonstruować jakieś urządzenie technologiczne, które zniweczy działanie pieczęci.}{[Wzdycha. Niemalże widzisz, jak przygniata go ciężar twoich słów.] Czuję się, jakbym oczekiwał tych słów, odkąd się wieki temu obudziłem. Miałem nadzieję, że to się nigdy nie wydarzy. Z twojej opowieści mogę jedynie wnioskować, że Klan Czarnej Góry został wygnany do Otchłani, by tam skonstruować jakieś urządzenie technologiczne, które zniweczy działanie pieczęci.}{}{40}{}{qu1016 4 }
+{323}{A więc to w taki sposób Arronax zamierza wrócić?}{}{5}{na 799}{332}{ }
+{324}{A więc to w taki sposób Arronax zamierza wrócić?}{}{5}{na -800}{499}{ }
+{332}{[Wykrzykuje w cierpieniu.] Dlaczego, Arronaksie? Czemu nie potrafisz dostrzec zgubnej głupoty obranej przez siebie drogi? [Spogląda na ciebie.] Co w tej sytuacji zamierzasz uczynić?}{[Wykrzykuje w cierpieniu.] Dlaczego, Arronaksie? Czemu nie potrafisz dostrzec zgubnej głupoty obranej przez siebie drogi? [Spogląda na ciebie.] Co w tej sytuacji zamierzasz uczynić?}{}{41}{}{ }
+{333}{Co JA zamierzam uczynić? On jest twoim synem. Co TY zamierzasz uczynić?}{}{5}{}{202}{ }
+{342}{Kiedy zniknął Mannox, wiedziałem, że coś takiego musiało się wydarzyć.}{Kiedy zniknął Mannox, wiedziałem, że coś takiego musiało się wydarzyć.}{}{42}{}{ }
+{343}{I nic nie zrobiłeś?}{}{5}{}{347}{ }
+{347}{Uznałem, że nie do mnie już należy odgrywanie roli boga. Kim jestem, żeby decydować o tym, kto ma rację? Przyjąłem tę rolę wcześniej i... cóż, wiesz już, co się wtedy wydarzyło.}{Uznałem, że nie do mnie już należy odgrywanie roli boga. Kim jestem, żeby decydować o tym, kto ma rację? Przyjąłem tę rolę wcześniej i... cóż, wiesz już, co się wtedy wydarzyło.}{}{43}{}{ }
+{348}{Teraz będziesz musiał coś zrobić. [Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na 799, gf1097 0}{192}{lf7 1 }
+{349}{Teraz będziesz musiał coś zrobić. [Opowiedz mu swoją historię.]}{}{5}{gf2000 1, lf7 0, na 799}{192}{lf7 1 }
+{350}{Teraz będziesz musiał coś zrobić. [Opowiedz mu swoją historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0}{322}{lf7 1 }
+{351}{Teraz będziesz musiał coś zrobić. [Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na -800}{499}{lf7 1 }
+{352}{Teraz będziesz musiał coś zrobić. [Opowiedz mu swoją historię.]}{}{5}{gf2000 1, lf7 0, na -800}{499}{lf7 1 }
+{353}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{qu1051 2}{0}{qu1051 2, gf2089 1 }
+{354}{Nie wiem dokładnie. Te czasy dawno już minęły, a wraz z nimi większa część mojej pamięci, niestety. Wiem tylko, że kiedyś Vendigroth i jego osady zajmowały cały ten obszar, który obecnie jest znany jako Pustkowia. Był też most prowadzący do prowincji Vendigroth, o tutaj. [Zaznacza ci to na mapie.]}{Nie wiem dokładnie. Te czasy dawno już minęły, a wraz z nimi większa część mojej pamięci, niestety. Wiem tylko, że kiedyś Vendigroth i jego osady zajmowały cały ten obszar, który obecnie jest znany jako Pustkowia. Był też most prowadzący do prowincji Vendigroth, o tutaj. [Zaznacza ci to na mapie.]}{}{44}{}{mm20, lf2 1 }
+{355}{Dlaczego sam nie odzyskasz tego urządzenia?}{}{5}{lf17 0}{272}{lf17 1 }
+{362}{Ciekawe. No cóż, czas ruszać do Vendigroth.}{}{5}{}{0}{qu1051 2, gf2089 1 }
+{364}{Co takiego cię trapi?}{Co takiego cię trapi?}{}{45}{}{lf6 1 }
+{365}{Czy wiesz o Panarii?}{}{5}{lf3 0}{142}{lf3 1 }
+{366}{Dlaczego ukrywasz się tu od tysiąca lat?}{}{5}{lf8 0}{136}{lf8 1 }
+{367}{Jak mogę pokonać Arronaksa?}{}{5}{qu1051 0, lf7 1}{222}{ }
+{368}{Czy wiesz o tym, że K'an Hua zamordował Mannoksa?}{}{5}{gf2020 1, lf3 1}{342}{lf5 1 }
+{369}{Arronax znalazł sposób, by wrócić.}{}{5}{lf7 0}{705}{ }
+{370}{Czy mógłbyś opowiedzieć mi o innych, którzy zostali wygnani?}{}{5}{}{374}{ }
+{371}{Panarii wierzą, że jestem twoją reinkarnacją.}{}{5}{gf2004 1, lf4 0}{162}{lf4 1 }
+{372}{Co się stało z Mannoksem? Wierzą, że "wniebowstąpił" razem z tobą.}{}{5}{gf2022 1, gf2020 0, lf3 1}{182}{lf5 1 }
+{373}{E:}{}{5}{}{0}{ }
+{374}{Czyją smutną historię chciałbyś usłyszeć?}{Czyją smutną historię chciałabyś usłyszeć?}{}{46}{}{ }
+{375}{Historię Gorgotha.}{}{5}{}{424}{ }
+{376}{Czy mógłbyś opowiedzieć mi o Kerghanie?}{}{5}{}{384}{ }
+{377}{Może o Zagładzie Kree?}{}{5}{}{434}{ }
+{378}{O Kraka-Turze?}{}{5}{}{444}{ }
+{380}{K:}{}{5}{}{364}{ }
+{382}{Muszę już ruszać do Vendigroth.}{}{5}{lf6 1, gf2039 0}{0}{ }
+{383}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{384}{Kerghan był członkiem Rady, w istocie jej jedynym ludzkim członkiem. Lubił się parać rozmaitymi dziedzinami magii, ciągle eksperymentował i poszukiwał nowych zaklęć. Odkrycie Szkoły Nekromancji było początkiem jego końca. Rada niechętnie odnosiła się do zaklęć zdolnych manipulować samą siłą życiową istot; nakazaliśmy mu więc zaprzestać dalszych badań w tym kierunku.}{Kerghan był członkiem Rady, w istocie jej jedynym ludzkim członkiem. Lubił się parać rozmaitymi dziedzinami magii, ciągle eksperymentował i poszukiwał nowych zaklęć. Odkrycie Szkoły Nekromancji było początkiem jego końca. Rada niechętnie odnosiła się do zaklęć zdolnych manipulować samą siłą życiową istot; nakazaliśmy mu więc zaprzestać dalszych badań w tym kierunku.}{}{47}{}{ru2113 }
+{385}{Rozumiem, że nie posłuchał?}{}{5}{}{389}{ }
+{389}{Całkowicie zlekceważył ostrzeżenia i kontynuował swoje koszmarne eksperymenty. Arronax został wyznaczony do przeprowadzenia śledztwa i wrócił z niepokojącymi nowinami. Kerghan kradł zwłoki i eksperymentował z ich siłą życiową. Jednak o wiele bardziej zaniepokoiła mnie zawziętość, z jaką Arronax dążył do wygnania Kerghana do Otchłani, zamiast zwyczajnie w jakieś odludne miejsce.}{Całkowicie zlekceważył ostrzeżenia i kontynuował swoje koszmarne eksperymenty. Arronax został wyznaczony do przeprowadzenia śledztwa i wrócił z niepokojącymi nowinami. Kerghan kradł zwłoki i eksperymentował z ich siłą życiową. Jednak o wiele bardziej zaniepokoiła mnie zawziętość, z jaką Arronax dążył do wygnania Kerghana do Otchłani, zamiast zwyczajnie w jakieś odludne miejsce.}{}{48}{}{ }
+{390}{Dlaczego postawa Arronaksa cię niepokoiła?}{}{5}{}{394}{lf9 1 }
+{391}{Co masz na myśli mówiąc "eksperymentował z ich siłą życiową"?}{}{5}{}{414}{ }
+{394}{Naszym zadaniem było bezstronnie osądzać, rządzić dla wspólnego dobra, niezależnie od naszych osobistych uczuć. Arronax nawet nie próbował ukryć swojej nienawiści do Kerghana. Co gorsza, zawsze podejrzewałem, że Arronax nienawidził Kerghana bardziej dlatego, że był człowiekiem należącym do Rady Elfów, niż z powodu faktów tej sprawy.}{Naszym zadaniem było bezstronnie osądzać, rządzić dla wspólnego dobra, niezależnie od naszych osobistych uczuć. Arronax nawet nie próbował ukryć swojej nienawiści do Kerghana. Co gorsza, zawsze podejrzewałem, że Arronax nienawidził Kerghana bardziej dlatego, że był człowiekiem należącym do Rady Elfów, niż z powodu faktów tej sprawy.}{}{49}{}{gf2065 1 }
+{395}{A ty nie uważałeś, że zbrodnie Kerghana zasługiwały na wygnanie?}{}{5}{}{404}{ }
+{404}{Uważam, że nasza decyzja o wygnaniu go była właściwa. Chodzi o to, że Arronax nie zachowywał się tak, jak powinien, nie był ani obiektywny, ani wolny od uprzedzeń. Zacząłem mieć poważne wątpliwości co do jego członkostwa w radzie. Krótko potem wybuchł cały kryzys wokół Vendigroth i nie miałem czasu na decyzję dotyczącą roli Arronaksa w Radzie.}{Uważam, że nasza decyzja o wygnaniu go była właściwa. Chodzi o to, że Arronax nie zachowywał się tak, jak powinien, nie był ani obiektywny, ani wolny od uprzedzeń. Zacząłem mieć poważne wątpliwości co do jego członkostwa w radzie. Krótko potem wybuchł cały kryzys wokół Vendigroth i nie miałem czasu na decyzję dotyczącą roli Arronaksa w Radzie.}{}{50}{}{ }
+{405}{W jaki sposób Kerghan "eksperymentował" z siłą życiową swoich ofiar?}{}{5}{lf10 0}{414}{ }
+{406}{K:}{}{1}{}{364}{ }
+{412}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{413}{Muszę już ruszać do Vendigroth.}{}{1}{lf6 1, gf2039 0}{0}{ }
+{414}{Kerghan próbował komunikować się ze zmarłymi przywracając ich dusze z zaświatów, eksperymentował przy tym na różne sposoby, starając się udoskonalić swoją magię wskrzeszania oraz, co najgorsze, ponownie oddzielał ich siłę życiową od ciała.}{Kerghan próbował komunikować się ze zmarłymi przywracając ich dusze z zaświatów, eksperymentował przy tym na różne sposoby, starając się udoskonalić swoją magię wskrzeszania oraz, co najgorsze, ponownie oddzielał ich siłę życiową od ciała.}{}{51}{}{lf10 1 }
+{415}{Dlaczego martwił cię stosunek Arronaksa do tego wszystkiego?}{}{5}{lf9 0}{394}{lf9 1 }
+{416}{K:}{}{1}{}{364}{ }
+{422}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{423}{Muszę już ruszać do Vendigroth.}{}{1}{lf6 1, gf2039 0}{0}{ }
+{424}{Historia Gorgotha jest niezbyt skomplikowana, choć nieprzyjemnie typowa dla Ery Legend. Był bezrozumną bestią o nienasyconym apetycie. O ile dobrze pamiętam, miał smaczek na niziołki. Pokonanie go wymagało nawet dość zaciekłej, choć bezmyślnej bitwy. Nie wiedzieliśmy, co z nim zrobić, więc wygnaliśmy go do Otchłani, tak by już nigdy więcej nie mógł siać w świecie spustoszenia.}{Historia Gorgotha jest niezbyt skomplikowana, choć nieprzyjemnie typowa dla Ery Legend. Był bezrozumną bestią o nienasyconym apetycie. O ile dobrze pamiętam, miał smaczek na niziołki. Pokonanie go wymagało nawet dość zaciekłej, choć bezmyślnej bitwy. Nie wiedzieliśmy, co z nim zrobić, więc wygnaliśmy go do Otchłani, tak by już nigdy więcej nie mógł siać w świecie spustoszenia.}{}{52}{}{ru2116 }
+{425}{K:}{}{1}{}{364}{ }
+{431}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{432}{Muszę już ruszać do Vendigroth.}{}{1}{lf6 1, gf2039 0}{0}{ }
+{434}{Zagłada Kree... To właśnie doprowadzenie go przed oblicze sprawiedliwości ugruntowało moją reputację wojownika i dało początek legendom o mnie, których później nie mogłem już kontrolować. Był to wojownik z ludu koczowników, który zdołał zjednoczyć niemal wszystkie pradawne plemiona nomadów i stworzyć z nich okrutną armię. Włączyłem się do walki po tym, jak wyrżnął wojska Kree.}{Zagłada Kree... To właśnie doprowadzenie go przed oblicze sprawiedliwości ugruntowało moją reputację wojownika i dało początek legendom o mnie, których później nie mogłem już kontrolować. Był to wojownik z ludu koczowników, który zdołał zjednoczyć niemal wszystkie pradawne plemiona nomadów i stworzyć z nich okrutną armię. Włączyłem się do walki po tym, jak wyrżnął wojska Kree.}{}{53}{}{ru2114 }
+{435}{Co się wtedy stało?}{}{-4}{}{720}{ }
+{441}{Co się wtedy stało?}{}{5}{}{720}{ }
+{442}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{443}{Muszę już ruszać do Vendigroth.}{}{1}{lf6 1, gf2039 0}{0}{ }
+{444}{Kraka-Tur był spiskującym tchórzem, który znalazł sposób na przeistoczenie się w wypaczonego potwora, pół człowieka, pół smoka. W tej formie terroryzował miasta i wioski, zabijając ich mieszkańców i paląc je do cna. Po ogromnej bitwie, gdy został już pokonany przez Radę, z płaczem błagał nas, żebyśmy go nie skazywali na wygnanie. Żałosne.}{Kraka-Tur był spiskującym tchórzem, który znalazł sposób na przeistoczenie się w wypaczonego potwora, pół człowieka, pół smoka. W tej formie terroryzował miasta i wioski, zabijając ich mieszkańców i paląc je do cna. Po ogromnej bitwie, gdy został już pokonany przez Radę, z płaczem błagał nas, żebyśmy go nie skazywali na wygnanie. Żałosne.}{}{54}{}{ru2115, gf2439 1 }
+{445}{K:}{}{1}{}{364}{ }
+{451}{E:}{}{1}{lf6 0, gf2039 0}{454}{ }
+{452}{Muszę już ruszać do Vendigroth.}{}{1}{lf6 1, gf2039 0}{0}{ }
+{454}{Ryzykowałeś życiem, by tu dotrzeć tylko po to, by posłuchać moich opowieści? Sądziłem, że miałeś jakiś inny powód, by mnie odszukać.}{Ryzykowałaś życiem, by tu dotrzeć tylko po to, by posłuchać moich opowieści? Sądziłem, że miałaś jakiś inny powód, by mnie odszukać.}{}{55}{}{ }
+{455}{Nie myliłeś się. Naprawdę potrzebuję twojej pomocy. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na 799, gf1097 0}{192}{lf7 1 }
+{456}{Nie myliłeś się. Naprawdę potrzebuję twojej pomocy. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na 799}{192}{lf7 1 }
+{457}{Nie myliłeś się. Naprawdę potrzebuję twojej pomocy. [Opowiedz mu całą historię.]}{}{5}{gf1097 1, gf2000 0, lf7 0}{322}{lf7 1 }
+{459}{Nie myliłeś się. Naprawdę potrzebuję twojej pomocy. [Opowiedz mu całą historię.]}{}{5}{gf1099 1, gf2000 0, lf7 0, na -800}{499}{lf7 1 }
+{460}{Nie myliłeś się. Naprawdę potrzebuję twojej pomocy. [Opowiedz mu całą historię.]}{}{5}{gf2000 1, lf7 0, na -800}{499}{lf7 1 }
+{462}{Rzeczywiście chodziło mi też o coś innego, ale to musi zaczekać. Żegnam.}{}{5}{}{0}{lf1 1 }
+{464}{Dobrze się składa. Pozostaje jedynie wygnać cię do Otchłani.}{Dobrze się składa. Pozostaje jedynie wygnać cię do Otchłani.}{}{56}{}{ }
+{465}{Zaraz, zaraz - chcesz mnie wygnać?}{}{5}{}{282}{lf11 1 }
+{466}{Ty mnie wygnać?}{}{-4}{}{681}{ }
+{474}{To co najmniej niefortunna okoliczność. Przypuszczam, że jedyne co można zrobić, to wygnać cię do Otchłani. O ile szczęście ci dopisze, po drugiej stronie uda ci się znaleźć jakiś inny sposób na pokonanie go.}{To co najmniej niefortunna okoliczność. Przypuszczam, że jedyne co można zrobić, to wygnać cię do Otchłani. O ile szczęście ci dopisze, po drugiej stronie uda ci się znaleźć jakiś inny sposób na pokonanie go.}{}{57}{}{ }
+{475}{Zaraz, zaraz - chcesz mnie wygnać?}{}{5}{}{282}{lf11 1 }
+{476}{Ty mnie wygnać?}{}{-4}{}{685}{ }
+{479}{Sądząc po tym, co mi powiedziałeś, jesteś zamieszany w moje "problemy rodzinne", czy tego chcesz, czy nie.}{Sądząc po tym, co mi powiedziałaś, jesteś zamieszana w moje "problemy rodzinne", czy tego chcesz, czy nie.}{}{58}{}{ }
+{480}{Może i masz rację, ale dlaczego sam się tym nie zajmiesz?}{}{5}{}{202}{ }
+{484}{A więc chcesz się odwrócić od swoich powinności na samą myśl o niebezpieczeństwie?}{A więc chcesz się odwrócić od swoich powinności na samą myśl o niebezpieczeństwie?}{}{59}{}{ }
+{485}{To nie są moje powinności.}{}{5}{}{489}{re -5 }
+{486}{No cóż, możesz mieć trochę racji. Jak działa to urządzenie?}{}{5}{}{242}{ }
+{487}{Cholera, ty rację mieć. Musieć już iść.}{}{-4}{}{0}{lf15 1 }
+{488}{Dobra. Ty racja. Jak działać urzondzenie?}{}{-4}{}{582}{ }
+{489}{Nie my wybieramy nasze powinności w tym życiu, niezależnie od tego, jak się może komuś wydawać. Możesz być pewien, że to jest twoje zadanie.}{Nie my wybieramy nasze powinności w tym życiu, niezależnie od tego, jak się może komuś wydawać. Możesz być pewna, że to jest twoje zadanie.}{}{60}{}{ }
+{490}{No dobrze, ale nie powiem, żeby mnie to cieszyło. Gdzie jest to urządzenie?}{}{5}{}{262}{ }
+{491}{Jeśli tak, to czemu starasz się zrzucić swoje obowiązki na mnie?}{}{5}{}{494}{re -10 }
+{493}{Żałuję zatem, że nie mogę się go podjąć.}{}{5}{}{0}{re -5, lf12 1 }
+{494}{Więc odejdź stąd, tchórzliwy robaku.}{Więc precz stąd, tchórzliwy robaku.}{}{61}{}{lf12 1 }
+{495}{Wybacz, proszę, moją zuchwałość. Gdzie mogę znaleźć to urządzenie?}{}{5}{}{262}{lf12 0 }
+{496}{Z przyjemnością. I tak mam cię dosyć.}{}{5}{}{0}{re -5 }
+{499}{Ktoś musi coś zrobić w tej sytuacji, ale ja jestem za stary, a tobie nie ufam. Zbyt dużo w tobie zła.}{Ktoś musi coś zrobić w tej sytuacji, ale ja jestem za stary, a tobie nie ufam. Zbyt dużo w tobie zła.}{}{62}{}{ }
+{500}{Zapewniam cię, że możesz mi zaufać.}{}{5}{}{504}{ }
+{501}{Zaufaj mi, na pewno sprawię, że twoja śmierć będzie wyjątkowo bolesna.}{}{5}{}{0}{fl 557 ,co}
+{504}{Prędzej bym zaufał Arronaksowi. Jeżeli chcesz zdobyć moje zaufanie, musisz zaryzykować życie w sprawie dobra.}{Prędzej bym zaufał Arronaksowi. Jeżeli chcesz zdobyć moje zaufanie, musisz zaryzykować życie w sprawie dobra.}{}{63}{}{ }
+{505}{Co mam zrobić?}{}{5}{}{509}{ }
+{506}{Wolę postawić na to, że zabiję cię bez żadnego powodu.}{}{5}{}{0}{fl 557 ,co}
+{507}{Nie interesuje mnie udowadnianie ci mojej wartości.}{}{5}{}{0}{lf13 1 }
+{508}{Hmm... Dobra.}{}{-4}{}{509}{ }
+{509}{Jakieś sto lat temu żyjące na tej wyspie plemię prymitywnych ludzi zdecydowało, że jestem bogiem. Przychodzili tu składać mi ofiary, niezależnie od tego, jak bardzo próbowałem ich od tego odwieść. Ostatnim razem, kiedy próbowali tu przyjść, zostali napadnięci przez Bogarotha. Zbyt późno natrafiłem na miejsce rzezi i nie mogłem ich już ocalić.}{Jakieś sto lat temu żyjące na tej wyspie plemię prymitywnych ludzi zdecydowało, że jestem bogiem. Przychodzili tu składać mi ofiary, niezależnie od tego, jak bardzo próbowałem ich od tego odwieść. Ostatnim razem, kiedy próbowali tu przyjść, zostali napadnięci przez Bogarotha. Zbyt późno natrafiłem na miejsce rzezi i nie mogłem ich już ocalić.}{}{64}{}{qu1053 1 }
+{510}{I ja mam to coś zabić?}{}{5}{}{514}{ }
+{511}{Dlaczego go nie zabiłeś?}{}{5}{}{519}{ }
+{512}{Słuchaj, ty zniedołężniały elfie, jeżeli nie jesteś w stanie go zabić, nie spodziewaj się, że ja to zrobię.}{}{5}{}{529}{re -10 }
+{513}{Co gdy ja zabić toto?}{}{-4}{}{514}{ }
+{514}{Jeżeli zabijesz Bogarotha, powiem ci, co masz zrobić, żeby zwyciężyć Arronaksa.}{Jeżeli zabijesz Bogarotha, powiem ci, co masz zrobić, żeby zwyciężyć Arronaksa.}{}{65}{}{ }
+{515}{Zgoda. Gdzie znajdę to coś?}{}{5}{}{524}{qu1053 2 }
+{516}{Bardziej podoba mi się pomysł torturowania cię powoli, dopóki nie zaczniesz błagać o litość.}{}{5}{}{0}{fl 557 ,co}
+{517}{Doobra. Gdzie być Bogorot?}{}{-4}{}{524}{qu1053 2 }
+{518}{Ja ciebie zabić zamiast niego.}{}{-4}{}{0}{fl 557 ,co}
+{519}{Jestem już stary i moja moc szybko słabnie. Uważałem za konieczne oszczędzać ją, jak tylko mogłem, na wypadek, gdyby Arronax kiedyś znalazł sposób, by wrócić. A i tak mam dziś o wiele za mało mocy, by po upływie tylu lat móc zmierzyć się ze swoim synem.}{Jestem już stary i moja moc szybko słabnie. Uważałem za konieczne oszczędzać ją, jak tylko mogłem, na wypadek, gdyby Arronax kiedyś znalazł sposób, by wrócić. A i tak mam dziś o wiele za mało mocy, by po upływie tylu lat móc zmierzyć się ze swoim synem.}{}{66}{}{ }
+{520}{Zgoda. Gdzie są te doły?}{}{5}{}{524}{qu1053 2 }
+{521}{Wspaniale! To znaczy, że łatwo będzie cię zabić!}{}{5}{}{0}{fl 557 ,co}
+{524}{Pozwól, że zaznaczę ci to na mapie.}{Pozwól, że zaznaczę ci to na mapie.}{}{67}{}{mm52 }
+{525}{Wrócę, kiedy zabiję tę bestię.}{}{5}{}{0}{ }
+{526}{Ja wrócić jak ZABIĆ ZABIĆ ZABIĆ! He, he, he.}{}{-4}{}{0}{ }
+{529}{Uważaj, panie! To dla ciebie szansa na odkupienie win! Nie powinno mnie dziwić, że ktoś twojego pokroju szydzi z takiej okazji.}{Uważaj, pani! To dla ciebie szansa na odkupienie win! Nie powinno mnie dziwić, że ktoś twojego pokroju szydzi z takiej okazji.}{}{68}{}{ }
+{530}{Masz rację. Gdzie są te doły?}{}{5}{}{524}{qu1053 2 }
+{531}{I tak nie przepuszczę okazji, by cię wypatroszyć.}{}{5}{}{0}{fl 557 ,co}
+{535}{Jesteś gotów się zrehabilitować, istoto zła?}{Jesteś gotowa się zrehabilitować, istoto zła?}{}{69}{}{ }
+{536}{Tak. Co mam zrobić?}{}{5}{}{509}{qu1053 2 }
+{537}{Bardziej podoba mi się pomysł oczyszczającego rytuału krwi. Twojej krwi.}{}{5}{}{0}{fl 557 ,co}
+{540}{Rozumiem, że uwolniłeś już świat od zła Bogarotha?}{Rozumiem, że uwolniłaś już świat od zła Bogarotha?}{}{70}{}{ }
+{541}{Tak, jego krew została przelana. Teraz powiedz mi, jak pokonać Arronaksa.}{}{5}{gf2049 1}{222}{qu1053 4 }
+{542}{Bestia jeszcze żyje.}{}{5}{gf2049 0}{545}{ }
+{543}{Taa.}{}{-4}{gf2049 1}{222}{qu1053 4 }
+{544}{Ja tego jeszcze nie zabić.}{}{-4}{gf2049 0}{545}{ }
+{545}{Nie mamy już o czym rozmawiać, dopóki bestia żyje.}{Nie mamy już o czym rozmawiać, dopóki bestia żyje.}{}{71}{}{ }
+{546}{A więc ruszam ją zabić.}{}{5}{}{0}{ }
+{547}{W takim razie teraz umrzesz.}{}{5}{}{0}{fl 557 ,co}
+{549}{Jednak stwierdziłeś, że chcesz ode mnie czegoś więcej, niż poprzednio myślałeś?}{Jednak stwierdziłaś, że chcesz ode mnie czegoś więcej, niż poprzednio myślałaś?}{}{72}{}{ }
+{550}{K:}{}{5}{}{364}{ }
+{551}{E:}{}{5}{}{0}{ }
+{553}{Czy zdecydowałeś się przestać głupio zaprzeczać swemu przeznaczeniu i wziąć na siebie odpowiedzialność, jaką wyznaczyła ci twoja droga?}{Czy zdecydowałaś się przestać głupio zaprzeczać swemu przeznaczeniu i wziąć na siebie odpowiedzialność, jaką wyznaczyła ci twoja droga?}{}{73}{}{ }
+{554}{Tak. Gdzie znajdę to urządzenie?}{}{5}{}{262}{ }
+{555}{Moim jedynym obowiązkiem jest dopilnować, by twój koniec był straszliwy.}{}{5}{}{0}{fl 557 ,co}
+{557}{Twoje istnienie jest błędem, który zaraz naprawię!}{Twoje istnienie jest błędem, który zaraz naprawię!}{}{74}{}{ }
+{559}{Gdzie jest to urządzenie? Czy już je odzyskałeś?}{Gdzie jest to urządzenie? Czy już je odzyskałaś?}{}{75}{}{ }
+{560}{Nie nadarzyła mi się jeszcze okazja, by odzyskać to urządzenie.}{}{5}{}{562}{ }
+{561}{Eee... Nie.}{}{-4}{}{562}{ }
+{562}{Czemu z tym zwlekasz? Trzeba koniecznie powstrzymać Arronaksa, zanim powróci!}{Czemu z tym zwlekasz? Trzeba koniecznie powstrzymać Arronaksa, zanim powróci!}{}{76}{}{ }
+{563}{Masz rację. Bezzwłocznie ruszam po nie.}{}{5}{}{0}{ }
+{564}{Decyzja zapadła: zamiast tego zabawniej będzie cię zabić.}{}{5}{}{0}{fl 557 ,co}
+{565}{Co tutaj robisz? Kazałem ci spotkać się ze mną w Pierścieniu Brodgara! Pospiesz się, dołączę do ciebie na miejscu.}{Co tutaj robisz? Kazałem ci spotkać się ze mną w Pierścieniu Brodgara! Pospiesz się, dołączę do ciebie na miejscu.}{}{77}{}{ }
+{566}{A więc spotkamy się na miejscu.}{}{5}{}{-24}{ }
+{567}{E:}{}{-4}{}{-24}{ }
+{569}{[Patrzy na ciebie, jakby usiłował podjąć jakąś decyzję.] Masz pewnie na myśli Arronaksa, a tak naprawdę to go nie zabiłem... dobrze się czujesz?}{[Patrzy na ciebie, jakby usiłował podjąć jakąś decyzję.] Masz pewnie na myśli Arronaksa, a tak naprawdę to go nie zabiłem... dobrze się czujesz?}{}{78}{}{ }
+{570}{Ja dobrze. Czemu pytać?}{}{-4}{}{572}{ }
+{571}{Ty chcieć coś źle o moja mówić?}{}{-4}{}{574}{ }
+{572}{Hmm, bez powodu. Pytałeś o Arronaksa. [Jeszcze raz dokładnie ci się przygląda.] Arronax był moim synem, rozumiesz? To ja przewodziłem Radzie Elfów, która wygnała go do Otchłani.}{Hmm, bez powodu. Pytałaś o Arronaksa. [Jeszcze raz dokładnie ci się przygląda.] Arronax był moim synem, rozumiesz? To ja przewodziłem Radzie Elfów, która wygnała go do Otchłani.}{}{79}{}{ru2111 }
+{573}{Czemu Aronaks tak zły, że wy go wygnać?}{}{-4}{}{1505}{ }
+{574}{Oczywiście, że nie, mój niezbyt bystry przyjacielu. [Przewraca oczami.] Pytałeś o Arronaksa. On był moim synem, rozumiesz? To ja przewodziłem Radzie Elfów, która wygnała go do Otchłani.}{Oczywiście, że nie, moja niezbyt bystra przyjaciółko. [Przewraca oczami.] Pytałaś o Arronaksa. On był moim synem, rozumiesz? To ja przewodziłem Radzie Elfów, która wygnała go do Otchłani.}{}{80}{}{ }
+{575}{Czemu Annonaks tak zły, że wy go wygnać?}{}{-4}{}{1505}{ }
+{576}{Jestem już za stary. Nie mogę nic zrobić, trochę tak jak twój umysł.}{Jestem już za stary. Nie mogę nic zrobić, trochę tak jak twój umysł.}{}{81}{}{ }
+{577}{Ty musieć mi pomóc.}{}{-4}{}{222}{ }
+{579}{Jestem już za stary. Nie mogę nic zrobić, trochę tak jak twój umysł. Zresztą to bez znaczenia. Nie powierzyłbym takiego zadania komuś tak złemu jak ty, nawet gdybyś był choć trochę kompetentny.}{Jestem już za stary. Nie mogę nic zrobić, trochę tak jak twój umysł. Zresztą to bez znaczenia. Nie powierzyłbym takiego zadania komuś tak złemu jak ty, nawet gdybyś była choć trochę kompetentna.}{}{82}{}{ }
+{580}{Ja być dobra.}{}{-4}{}{504}{ }
+{582}{Wyjątkowo potężni magowie umieją w przypadku poważnych ran regenerować się, tak jak ja to zrobiłem. Gdy znajdzie się ktoś wystarczająco potężny, by poważnie zranić mistrza magii... [Dostrzega twoją ogłupiałą minę.] Eee... zraniony magiczny gość leczy się w dużej kuli, to coś wysysa z niego życie. To takie, eee... glutowate. I nie można go, eee... znowu ożywić.}{Wyjątkowo potężni magowie umieją w przypadku poważnych ran regenerować się, tak jak ja to zrobiłem. Gdy znajdzie się ktoś wystarczająco potężny, by poważnie zranić mistrza magii... [Dostrzega twoją ogłupiałą minę.] Eee... zraniony magiczny gość leczy się w dużej kuli, to coś wysysa z niego życie. To takie, eee... glutowate. I nie można go, eee... znowu ożywić.}{}{83}{}{ru2118 }
+{583}{Dobra. Gdzie ja znaleźć to coś?}{}{-4}{}{585}{ }
+{585}{Ruiny Vendigroth zaginęły z biegiem czasu na rozległej pustyni, która powstała, gdy Arronax sprowadził tam zagładę. Mogę ci jedynie powiedzieć, żebyś udał się na pustkowia i spróbował coś znaleźć.}{Ruiny Vendigroth zaginęły z biegiem czasu na rozległej pustyni, która powstała, gdy Arronax sprowadził tam zagładę. Mogę ci jedynie powiedzieć, żebyś udała się na pustkowia i spróbowała coś znaleźć.}{}{84}{}{mm 20 }
+{586}{Dobra. A potem co?}{}{-4}{}{587}{ }
+{587}{Wtedy musisz spotkać się ze mną w Pierścieniu Brodgara. Tam wygnam cię do Otchłani. Aha, koniecznie przyprowadź tylu pomocników, ilu zdołasz znaleźć, bo nawet z tym urządzeniem nie będzie łatwo pokonać Arronaksa.}{Wtedy musisz spotkać się ze mną w Pierścieniu Brodgara. Tam wygnam cię do Otchłani. Aha, koniecznie przyprowadź tylu pomocników, ilu zdołasz znaleźć, bo nawet z tym urządzeniem nie będzie łatwo pokonać Arronaksa.}{}{85}{}{qu1051 2, gf2089 1 }
+{588}{Nie chcieć, żeby mnie wygnać.}{}{-4}{}{591}{ }
+{589}{Ty mnie nie wygnać! Papatki.}{}{-4}{}{0}{qu1051 2, gf2089 1, fl 680}
+{591}{Słuchaj, idioto. To jedyny sposób. Idź po urządzenie. Spotkamy się przy Pierścieniu Brodgara. Nie masz żadnego wyboru.}{Słuchaj, idiotko. To jedyny sposób. Idź po urządzenie. Spotkamy się przy Pierścieniu Brodgara. Nie masz żadnego wyboru.}{}{86}{}{ }
+{592}{No dooobra.}{}{-4}{}{0}{qu1051 2, gf2089 1 }
+{593}{Ja może zabić ty.}{}{-4}{}{0}{fl 557 ,co}
+{594}{Dobra. Ja może zadać pytania?}{}{-4}{}{596}{qu1051 2, gf2089 1 }
+{596}{Oczywiście, mój mało bystry kolego. Co takiego chcesz wiedzieć?}{Oczywiście, moja mało bystra pani. Co takiego chcesz wiedzieć?}{}{87}{}{ }
+{597}{Ty wiedzieć o ludzie Panarji?}{}{-4}{lf3 0}{605}{lf3 1 }
+{598}{Ja być ty?}{}{-4}{lf4 0}{613}{lf4 1 }
+{599}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{600}{E:}{}{-4}{}{0}{ }
+{605}{Tak, wiem o całych tych wygłupach Panarii. Kiedy wyszedłem ze stanu regeneracyjnego, udałem się na kontynent. Chyba myślałem, że mógłbym znów żyć wśród innych... po rozmowie z tym tam Mannoksem zrozumiałem, że się łudziłem.}{Tak, wiem o całych tych wygłupach Panarii. Kiedy wyszedłem ze stanu regeneracyjnego, udałem się na kontynent. Chyba myślałem, że mógłbym znów żyć wśród innych... po rozmowie z tym tam Mannoksem zrozumiałem, że się łudziłem.}{}{88}{}{ }
+{606}{Ja być ty?}{}{-4}{lf4 0}{613}{lf4 1 }
+{607}{Kan Huhu zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{lf5 1 }
+{608}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{609}{E:}{}{-4}{}{0}{ }
+{613}{Ach, mówisz o przepowiedniach. Jeśli ktoś jest przesądny lub tak naiwny jak ty, niemal mogłoby mu się wydawać, że się sprawdzają. Rzeczywiście wydajesz się być w jakiś sposób w samym środku tego wszystkiego.}{Ach, mówisz o przepowiedniach. Jeśli ktoś jest przesądny lub tak naiwny jak ty, niemal mogłoby mu się wydawać, że się sprawdzają. Rzeczywiście wydajesz się być w jakiś sposób w samym środku tego wszystkiego.}{}{89}{}{ }
+{614}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{615}{Ty wiedzieć o ludzie Panarji?}{}{-4}{lf3 0}{605}{lf3 1 }
+{616}{Kanhua zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{lf5 1 }
+{618}{E:}{}{-4}{}{0}{ }
+{620}{Kiedy dotarły do mnie wieści o zniknięciu Mannoksa, przypuszczałem, że coś w tym rodzaju musiało się wydarzyć.}{Kiedy dotarły do mnie wieści o zniknięciu Mannoksa, przypuszczałem, że coś w tym rodzaju musiało się wydarzyć.}{}{90}{}{ }
+{621}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{622}{Ty wiedzieć o ludzie Panarji?}{}{-4}{lf3 0}{605}{lf3 1 }
+{623}{Ja być ty?}{}{-4}{lf4 0}{613}{lf4 1 }
+{624}{E:}{}{-4}{}{0}{ }
+{627}{O której z tych nieszczęsnych dusz chciałbyś usłyszeć? O Gorgothu? Kraka-Turze? Kerghanie? A może o Zagładzie Kree?}{O której z tych nieszczęsnych dusz chciałabyś usłyszeć? O Gorgothu? Kraka-Turze? Kerghanie? A może o Zagładzie Kree?}{}{91}{}{ }
+{628}{O Golgoth.}{}{-4}{}{641}{ }
+{629}{O Krakaturu.}{}{-4}{}{648}{ }
+{630}{O Kierganie.}{}{-4}{}{635}{ }
+{631}{O Zkała Bri.}{}{-4}{}{654}{ }
+{633}{E:}{}{-4}{}{0}{ }
+{635}{KERGHAN był jedynym ludzkim członkiem Rady Elfów. Upierał się przy rozwijaniu sztuki nekromancji, po tym, jak Rada kazała mu tego zaprzestać. Niezbyt przyjemne zajęcie, naprawdę. Kradzież zwłok, eksperymenty na nich, przywracanie ich do życia tylko po to, by znowu zabić.}{KERGHAN był jedynym ludzkim członkiem Rady Elfów. Upierał się przy rozwijaniu sztuki nekromancji, po tym, jak Rada kazała mu tego zaprzestać. Niezbyt przyjemne zajęcie, naprawdę. Kradzież zwłok, eksperymenty na nich, przywracanie ich do życia tylko po to, by znowu zabić.}{}{92}{}{ru2113 }
+{636}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{637}{K:}{}{-4}{lf3 0}{596}{ }
+{638}{Kanhu Ha zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{ }
+{639}{E:}{}{-4}{}{0}{ }
+{641}{Historia GORGOTHA jest niezbyt skomplikowana, choć nieprzyjemnie typowa dla Ery Legend. Był bezrozumną bestią o nienasyconym apetycie. O ile dobrze pamiętam, miał smaczek na niziołki. Pokonanie go wymagało dość zaciekłej, choć bezmyślnej bitwy. Nie wiedzieliśmy, co z nim zrobić, więc wygnaliśmy go do Otchłani, by nie mógł już nigdy siać spustoszenia.}{Historia GORGOTHA jest niezbyt skomplikowana, choć nieprzyjemnie typowa dla Ery Legend. Był bezrozumną bestią o nienasyconym apetycie. O ile dobrze pamiętam, miał smaczek na niziołki. Pokonanie go wymagało dość zaciekłej, choć bezmyślnej bitwy. Nie wiedzieliśmy, co z nim zrobić, więc wygnaliśmy go do Otchłani, by nie mógł już nigdy siać spustoszenia.}{}{93}{}{ru2116 }
+{642}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{643}{K:}{}{-4}{lf3 0}{596}{ }
+{644}{Kan Huha zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{ }
+{645}{E:}{}{-4}{}{0}{ }
+{648}{Kraka-Tur był spiskującym tchórzem, który znalazł sposób na przeistoczenie się w wypaczonego potwora, pół człowieka, pół smoka. W tej formie terroryzował miasta i wioski, zabijając ich mieszkańców i paląc je do cna. Po ogromnej bitwie, gdy został już pokonany przez Radę, z płaczem błagał nas, żebyśmy go nie skazywali na wygnanie. Żałosne.}{Kraka-Tur był spiskującym tchórzem, który znalazł sposób na przeistoczenie się w wypaczonego potwora, pół człowieka, pół smoka. W tej formie terroryzował miasta i wioski, zabijając ich mieszkańców i paląc je do cna. Po ogromnej bitwie, gdy został już pokonany przez Radę, z płaczem błagał nas, żebyśmy go nie skazywali na wygnanie. Żałosne.}{}{94}{}{ru2115, gf2439 1 }
+{649}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{650}{K:}{}{-4}{lf3 0}{596}{ }
+{651}{Kan Uha zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{ }
+{652}{E:}{}{-4}{}{0}{ }
+{654}{Zagłada Kree... To właśnie doprowadzenie go przed oblicze sprawiedliwości ugruntowało moją reputację wojownika i dało początek legendom o mnie, których później nie mogłem już kontrolować. Był to wojownik z ludu koczowników, który zdołał zjednoczyć niemal wszystkie pradawne plemiona nomadów i stworzyć z nich okrutną armię. Włączyłem się do walki po tym, jak wyrżnął wojska Kree.}{Zagłada Kree... To właśnie doprowadzenie go przed oblicze sprawiedliwości ugruntowało moją reputację wojownika i dało początek legendom o mnie, których później nie mogłem już kontrolować. Był to wojownik z ludu koczowników, który zdołał zjednoczyć niemal wszystkie pradawne plemiona nomadów i stworzyć z nich okrutną armię. Włączyłem się do walki po tym, jak wyrżnął wojska Kree.}{}{95}{}{ru2114 }
+{655}{A co z inne wygnane?}{}{-4}{}{627}{ }
+{656}{K:}{}{-4}{}{596}{ }
+{657}{Kan Uua zabić Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{ }
+{658}{E:}{}{-4}{}{0}{ }
+{666}{Wróciłeś, by dopełnić swego przeznaczenia?}{Wróciłaś, by dopełnić swego przeznaczenia?}{}{97}{}{ }
+{667}{Co?}{}{-4}{}{669}{ }
+{668}{E:}{}{-4}{}{0}{ }
+{669}{WRÓCIŁEŚ DOWIEDZIEĆ SIĘ, CO ROBIĆ?}{WRÓCIŁAŚ DOWIEDZIEĆ SIĘ, CO ROBIĆ?}{}{98}{}{ }
+{670}{Ja się dowiedzieć, co ty zrobić.}{}{-4}{na 799}{576}{ }
+{671}{Ja się dowiedzieć, co ty zrobić.}{}{-4}{na -800}{579}{ }
+{672}{E:}{}{-4}{}{0}{ }
+{675}{Wróciłeś dowiedzieć się, co powinieneś zrobić, prostaku?}{Wróciłaś dowiedzieć się, co powinnaś zrobić, prostaczko?}{}{99}{}{ }
+{676}{Co robić to urzondzenie?}{}{-4}{}{582}{ }
+{677}{Gdzie ja znaleźć to urzondzenie?}{}{-4}{}{585}{ }
+{680}{Nie możesz zaprzeczyć swemu przeznaczeniu. Spotkasz się ze mną przy Pierścieniu Brodgara, czy w to wierzysz, czy nie. Ruszaj, głuptasie.}{Nie możesz zaprzeczyć swemu przeznaczeniu. Spotkasz się ze mną przy Pierścieniu Brodgara, czy w to wierzysz, czy nie. Ruszaj, głuptasie.}{}{100}{}{ }
+{681}{Oczywiście. Musisz się wtedy spotkać ze mną w Pierścieniu Brodgara. Stamtąd wygnam cię do Otchłani. Aha, przyprowadź tylu sprzymierzeńców, ilu zdołasz, bo nawet z tym urządzeniem nie będzie łatwo pokonać Arronaksa.}{Oczywiście. Musisz się wtedy spotkać ze mną w Pierścieniu Brodgara. Stamtąd wygnam cię do Otchłani. Aha, przyprowadź tylu sprzymierzeńców, ilu zdołasz, bo nawet z tym urządzeniem nie będzie łatwo pokonać Arronaksa.}{}{101}{}{ }
+{682}{Nie chcieć być wygnać.}{}{-4}{}{591}{ }
+{683}{Ty mnie nie wygnać, nie ma mowy. Pa-pa.}{}{-4}{}{0}{qu1051 2, gf2089 1, fl 680}
+{685}{Oczywiście. Musisz się wtedy spotkać ze mną w Pierścieniu Brodgara. Stamtąd wygnam cię do Otchłani. Aha, przyprowadź tylu sprzymierzeńców, ilu zdołasz, bo bez tego urządzenia nie będzie łatwo pokonać Arronaksa.}{Oczywiście. Musisz się wtedy spotkać ze mną w Pierścieniu Brodgara. Stamtąd wygnam cię do Otchłani. Aha, przyprowadź tylu sprzymierzeńców, ilu zdołasz, bo bez tego urządzenia nie będzie łatwo pokonać Arronaksa.}{}{102}{}{ }
+{686}{Nie chcieć być wygnać.}{}{-4}{}{591}{ }
+{687}{Ty mnie nie wygnać, nie ma mowy. Pa-pa.}{}{-4}{}{0}{qu1051 2, gf2089 1, fl 680}
+{696}{Wygląda na to, że księżniczka Raven zaginęła. Będziesz jej potrzebować w nadchodzącej walce. Znajdź ją i wróć do mnie...}{Wygląda na to, że księżniczka Raven zaginęła. Będziesz jej potrzebować w nadchodzącej walce. Znajdź ją i wróć do mnie...}{}{115}{}{ }
+{697}{E:}{}{1}{}{0}{ }
+{698}{Przypuszczam, że nigdy nie słyszałeś o osłonie regeneracyjnej, czy tak? Nie dziwi mnie to, tylko najpotężniejsi magowie potrafią ją stworzyć. Ja sam wolałbym nigdy nie nauczyć się tej sztuki. Nie miałbym wtedy tysiąca lat na myślenie nad moimi koszmarnymi błędami.}{Przypuszczam, że nigdy nie słyszałaś o osłonie regeneracyjnej, czy tak? Nie dziwi mnie to, tylko najpotężniejsi magowie potrafią ją stworzyć. Ja sam wolałbym nigdy nie nauczyć się tej sztuki. Nie miałbym wtedy tysiąca lat na myślenie nad moimi koszmarnymi błędami.}{}{104}{}{ }
+{699}{Czemu tak mówisz? Uratowałeś świat przed Arronaksem!}{}{5}{}{54}{ }
+{705}{[Jego pięści się zaciskają, a oczy zaczynają płonąć z zaskakującą intensywnością.] Co?! Co ty mówisz?}{[Jego pięści się zaciskają, a oczy zaczynają płonąć z zaskakującą intensywnością.] Co?! Co ty mówisz?}{}{105}{}{ }
+{706}{[Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0, na 799, gf1097 0}{192}{lf7 1 }
+{707}{[Opowiedz mu swoją historię.]}{}{5}{gf2000 1, lf7 0, na 799}{192}{lf7 1 }
+{708}{[Opowiedz mu swoją historię.]}{}{5}{gf1097 1, gf2000 0}{322}{lf7 1 }
+{709}{[Opowiedz mu swoją historię.]}{}{5}{gf1099 1, gf2000 0,  na -800}{499}{lf7 1 }
+{710}{[Opowiedz mu swoją historię.]}{}{5}{gf2000 1,  na -800}{499}{lf7 1 }
+{720}{Jego legendarna odwaga zawiodła go. Gdy stanął w obliczu nieuchronnej klęski, stracił rozum i uciekł z powrotem do Kree. W desperacji kazał swojej armii wymordować każdego mężczyznę, kobietę i dziecko. Nie wiem, co miał nadzieję przez to osiągnąć. Kiedy go dogoniłem, mnie samemu udzieliło się nieco tego szaleństwa. W furii wygnałem go w pojedynkę, co nawet wtedy nie było łatwe.}{Jego legendarna odwaga zawiodła go. Gdy stanął w obliczu nieuchronnej klęski, stracił rozum i uciekł z powrotem do Kree. W desperacji kazał swojej armii wymordować każdego mężczyznę, kobietę i dziecko. Nie wiem, co miał nadzieję przez to osiągnąć. Kiedy go dogoniłem, mnie samemu udzieliło się nieco tego szaleństwa. W furii wygnałem go w pojedynkę, co nawet wtedy nie było łatwe.}{}{106}{}{ }
+{721}{K:}{}{1}{}{364}{ }
+{723}{E:}{}{1}{lf6 0, ia-13}{454}{ }
+{724}{Muszę już ruszać do Vendigroth.}{}{1}{qu1051 2, ia-13}{0}{ }
+{730}{Wynoś się, wstrętna kreaturo.}{Wynoś się, wstrętna kreaturo.}{}{107}{}{ }
+{740}{Tak. [Potrząsa głową ze smutkiem.] Około stu lat temu z jakiegoś powodu uznali mnie za boga. Przemierzali całą drogę aż tutaj, by składać mi ofiary, choć usiłowałem ich od tego odwieść. Ostatnim razem, gdy próbowali tu dotrzeć, napadł ich Bogaroth. Natknąłem się na miejsce rzezi zbyt późno, by ich ocalić.}{Tak. [Potrząsa głową ze smutkiem.] Około stu lat temu z jakiegoś powodu uznali mnie za boga. Przemierzali całą drogę aż tutaj, by składać mi ofiary, choć usiłowałem ich od tego odwieść. Ostatnim razem, gdy próbowali tu dotrzeć, napadł ich Bogaroth. Natknąłem się na miejsce rzezi zbyt późno, by ich ocalić.}{}{117}{}{ }
+{741}{Bogaroth?}{}{5}{}{750}{ }
+{750}{Tak. To wyjątkowo silne i wyjątkowo złe stworzenie.}{Tak. To wyjątkowo silne i wyjątkowo złe stworzenie.}{}{116}{}{ }
+{751}{Gdzie znajdę to coś? Chcę je zabić.}{}{5}{}{760}{ }
+{752}{Gdzie ono jest? Wolę je omijać, o ile to możliwe.}{}{5}{}{770}{ }
+{760}{Jego leże jest gdzieś... tutaj. [Wskazuje miejsce na twojej mapie.] Nie polecałbym jednak się tam wybierać. Ja sam nie zdołałem go pokonać.}{Jego leże jest gdzieś... tutaj. [Wskazuje miejsce na twojej mapie.] Nie polecałbym jednak się tam wybierać. Ja sam nie zdołałem go pokonać.}{}{118}{}{mm52 }
+{761}{Co stało się z Mannoksem? Wierzą, że "wniebowstąpił" razem z tobą.}{}{5}{gf2020 0, gf2022 1}{182}{lf5 1 }
+{762}{Panarii wierzą, że jestem twoją reinkarnacją.}{}{5}{gf2004 1}{162}{lf4 1 }
+{763}{Czy wiesz o tym, że K'an Hua zamordował Mannoksa?}{}{5}{gf2020 1}{342}{lf5 1 }
+{768}{E:}{}{5}{lf6 0, ia-13}{454}{ }
+{769}{E:}{}{5}{qu1051 2, ia-13}{0}{ }
+{770}{Jego leże jest gdzieś... tutaj. [Wskazuje miejsce na twojej mapie.] Masz rację, że chcesz go omijać. Ja sam nie byłem w stanie go pokonać.}{Jego leże jest gdzieś... tutaj. [Wskazuje miejsce na twojej mapie.] Masz rację, że chcesz go omijać. Ja sam nie byłem w stanie go pokonać.}{}{119}{}{mm52 }
+{771}{Co stało się z Mannoksem? Wierzą, że "wniebowstąpił" razem z tobą.}{}{5}{gf2020 0, gf2022 1}{182}{lf5 1 }
+{772}{Panarii wierzą, że jestem twoją reinkarnacją.}{}{5}{gf2004 1}{162}{lf4 1 }
+{773}{Czy wiesz o tym, że K'an Hua zamordował Mannoksa?}{}{5}{gf2020 1}{342}{lf5 1 }
+{778}{E:}{}{5}{lf6 0, ia-13}{454}{ }
+{779}{E:}{}{5}{qu1051 2, ia-13}{0}{ }
+{1505}{Jak sam to określił, postanowił "utrzymywać równowagę". Uważał, że bycie członkiem Rady usprawiedliwia każdy obrany przez niego sposób działania. Oznaczało to, że atakował wszystko, co postrzegał jako zagrożenie, na przykład to miasto, które zaczęło produkować zaawansowane technologicznie urządzenia. Nazywało się Vendigroth.}{Jak sam to określił, postanowił "utrzymywać równowagę". Uważał, że bycie członkiem Rady usprawiedliwia każdy obrany przez niego sposób działania. Oznaczało to, że atakował wszystko, co postrzegał jako zagrożenie, na przykład to miasto, które zaczęło produkować zaawansowane technologicznie urządzenia. Nazywało się Vendigroth.}{}{108}{}{ }
+{1506}{[Dalej]}{}{1}{}{1507}{ }
+{1507}{Ostrzegł ich, by zaprzestali tego "destrukcyjnego zachowania", i by podkreślić swoje racje, zniszczył jedną z ich fabryk. Słusznie obawiając się o własne życie, mieszkańcy szybko skonstruowali urządzenie będące w stanie zniszczyć nawet najpotężniejszego maga. W odpowiedzi Arronax wezwał siły, które niewielu z nas wcześniej widziało, i jednym uderzeniem starł z powierzchni Arcanum nie tylko samo miasto, ale całą prowincję Vendigroth.}{Ostrzegł ich, by zaprzestali tego "destrukcyjnego zachowania", i by podkreślić swoje racje, zniszczył jedną z ich fabryk. Słusznie obawiając się o własne życie, mieszkańcy szybko skonstruowali urządzenie będące w stanie zniszczyć nawet najpotężniejszego maga. W odpowiedzi Arronax wezwał siły, które niewielu z nas wcześniej widziało, i jednym uderzeniem starł z powierzchni Arcanum nie tylko samo miasto, ale całą prowincję Vendigroth.}{}{109}{}{ }
+{1508}{[Dalej]}{}{1}{}{-20}{ru2117 }
+{1509}{Gdy Rada potępiła jego czyny, poczuł się zdradzony. Nie okazał ani odrobiny skruchy. W swej arogancji był pewien, że koniec końców przyznamy mu rację. To mój głos zadecydował o wygnaniu mojego własnego syna. A on, krzycząc "Jeżeli mam umrzeć, to jako ostatni!", rzucił zaklęcie, które przyniosło koniec Radzie, Erze Legend i mojej chęci życia.}{Gdy Rada potępiła jego czyny, poczuł się zdradzony. Nie okazał ani odrobiny skruchy. W swej arogancji był pewien, że koniec końców przyznamy mu rację. To mój głos zadecydował o wygnaniu mojego własnego syna. A on, krzycząc "Jeżeli mam umrzeć, to jako ostatni!", rzucił zaklęcie, które przyniosło koniec Radzie, Erze Legend i mojej chęci życia.}{}{110}{}{ }
+{1510}{[Dalej]}{}{1}{}{1511}{ }
+{1511}{Nastał ponury świt, gdy nasze armie zgromadziły się na Czarnej Iglicy. Część Rady, czy to z obawy przed utratą kontroli nad światem, czy ze strachu przed mocą Arronaksa, stanęła po jego stronie, jednak większość opowiedziała się za mną. Tego dnia wezwano moce, których nie widziano ani wcześniej, ani później.}{Nastał ponury świt, gdy nasze armie zgromadziły się na Czarnej Iglicy. Część Rady, czy to z obawy przed utratą kontroli nad światem, czy ze strachu przed mocą Arronaksa, stanęła po jego stronie, jednak większość opowiedziała się za mną. Tego dnia wezwano moce, których nie widziano ani wcześniej, ani później.}{}{111}{}{ }
+{1512}{[Dalej]}{}{1}{}{1513}{ }
+{1513}{Gdy bitwa zbliżała się do końca, na polu walki ostaliśmy się tylko ja, dwóch członków Rady i Arronax. Wszyscy jego sojusznicy byli albo martwi, albo umierający, a my rozpoczęliśmy zaklęcie wygnania.}{Gdy bitwa zbliżała się do końca, na polu walki ostaliśmy się tylko ja, dwóch członków Rady i Arronax. Wszyscy jego sojusznicy byli albo martwi, albo umierający, a my rozpoczęliśmy zaklęcie wygnania.}{}{112}{}{ }
+{1514}{[Dalej]}{}{1}{}{1515}{ }
+{1515}{Wreszcie, tylko dzięki naszej połączonej mocy udało nam się obezwładnić Arronaksa. Widziałem wtedy, jak mój własny syn pogrążał się w koszmarach Otchłani. Ale furia i moc uwolnione podczas tego konfliktu były tak ogromne, że rozdarły strukturę rzeczywistości.}{Wreszcie, tylko dzięki naszej połączonej mocy udało nam się obezwładnić Arronaksa. Widziałem wtedy, jak mój własny syn pogrążał się w koszmarach Otchłani. Ale furia i moc uwolnione podczas tego konfliktu były tak ogromne, że rozdarły strukturę rzeczywistości.}{}{113}{}{ }
+{1516}{[Dalej]}{}{1}{}{1517}{ }
+{1517}{Wykorzystując resztki sił zamknęliśmy przejście potężnymi pieczęciami. Wtedy też odszedłem, choć ledwo byłem w stanie chodzić czy patrzeć, gdzie idę. Po jakimś czasie znalazłem się nad brzegiem wody. Wyczerpany i majaczący, wczołgałem się do starej, porzuconej łodzi i zacząłem dryfować bez celu po morzach Arcanum. Kiedy odzyskałem świadomość, byłem na brzegu Thanatos.}{Wykorzystując resztki sił zamknęliśmy przejście potężnymi pieczęciami. Wtedy też odszedłem, choć ledwo byłem w stanie chodzić czy patrzeć, gdzie idę. Po jakimś czasie znalazłem się nad brzegiem wody. Wyczerpany i majaczący, wczołgałem się do starej, porzuconej łodzi i zacząłem dryfować bez celu po morzach Arcanum. Kiedy odzyskałem świadomość, byłem na brzegu Thanatos.}{}{114}{}{ }
+{1518}{[Dalej]}{}{1}{}{90}{ }
+

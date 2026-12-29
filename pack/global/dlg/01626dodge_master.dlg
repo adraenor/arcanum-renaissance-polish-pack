@@ -1,0 +1,375 @@
+{1}{Stój!  Nie wiesz, że umiem wyczuć twoją obecność, głupcze?!}{Stój!  Nie wiesz, że umiem wyczuć twoją obecność, głupia?!}{}{}{}{re 30 }
+{2}{Eee... witam pana.  Czy mogę spytać, kim pan jest?}{}{5}{lf1 0}{16}{re 30 }
+{3}{Witaj, Adkinie. Możemy chwilę porozmawiać? }{}{5}{lf1 1}{154}{re 30 }
+{4}{Mam dla ciebie podarunek od Lady Druelli.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{5}{Mam oczy Sir Garricka Stouta!}{}{5}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{6}{Mam oczy Sir Garricka Stouta!}{}{5}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{7}{Moje umiejętności wzrosły.  Proszę o trening.}{}{5}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
+{8}{Ja już mieć więcej umiejętności. Ty mnie trenować?}{}{-4}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
+{9}{Ja mieć oczy!  Ja mieć oczy!}{}{-4}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{10}{Ja mieć oczy!  Ja mieć oczy!}{}{-4}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{11}{Eee... dobra...  Ja cię o coś spytać?}{}{-4}{lf1 1}{154}{re 30 }
+{12}{Eee...  Ja tak pachnieć?}{}{-4}{lf1 0}{16}{re 30 }
+{13}{Ja mieć ładna butelka od piękna pani.}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{15}{E:}{}{1}{}{0}{ }
+{16}{Naprawdę wydawało ci się, że uda ci się mnie podejść, prawda?  Kto cię tu przysłał? }{Naprawdę wydawało ci się, że uda ci się mnie podejść, prawda?  Kto cię tu przysłał? }{}{}{}{ }
+{17}{Nie mam złych zamiarów. Może mi pan chociaż powiedzieć, jak się pan nazywa?}{}{5}{}{21}{ }
+{19}{Mnie nikt nie przysłać... eee... Jak tobie na imię?}{}{-4}{}{21}{ }
+{20}{E:}{}{1}{}{0}{ }
+{21}{Imiona... imiona... Cóż znaczą imiona?  To tylko narzędzia, z których korzystają nasi wrogowie, aby nas zniszczyć!  Jakież imię spowoduje twoją zgubę?}{Imiona... imiona... Cóż znaczą imiona?  To tylko narzędzia, z których korzystają nasi wrogowie, aby nas zniszczyć!  Jakież imię spowoduje twoją zgubę?}{}{}{}{ }
+{22}{Eee... tak... Nazywają mnie @pcname@. Czy mogę się spytać o pańskie imię?}{}{5}{}{26}{ }
+{23}{Moje imię ma równie małe znaczenie jak pańskie.}{}{5}{}{0}{ }
+{24}{Że co?}{}{-4}{}{103}{ }
+{25}{E:}{}{1}{}{0}{ }
+{26}{Dlaczego przybywasz męczyć ślepego starca, @pcname@?  Przysłał cię, żebyś mnie wykończył?  Tak?!}{Dlaczego przybywasz męczyć ślepego starca, @pcname@?  Przysłał cię, żebyś mnie wykończyła?  Tak?!}{}{}{}{ }
+{27}{Nie wiem, o czym pan mówi. Nikt mnie nie przysłał.}{}{5}{}{46}{ }
+{29}{Bogowie, pytam tylko o pańskie imię! Pan mnie sprawdza...}{}{5}{}{33}{ }
+{30}{Ja nie rozumieć.}{}{-4}{}{46}{ }
+{31}{Ty mnie wkurzać... Nie odpowiadać, gdy ja pytać!}{}{-4}{}{33}{ }
+{32}{Czas, żebym dał ci nauczkę...}{Czas, żebym dał ci nauczkę...}{}{}{}{re -15 }
+{33}{Więc się stąd wynoś!  Nie życzę sobie, żeby jakiś imbecyl gapił się na groteskową maskę niegdyś pozwalającą mi widzieć.  Nie męcz mnie już!}{Więc się stąd wynoś!  Nie życzę sobie, żeby jakaś imbecylka gapiła się na groteskową maskę niegdyś pozwalającą mi widzieć.  Nie męcz mnie już!}{}{}{}{ }
+{35}{Któż taki próbuje cię skrzywdzić?}{}{5}{}{46}{ }
+{36}{Na nic mi się nie przydasz, szurnięty głupcze!  Idę stąd!}{}{5}{}{40}{ }
+{37}{Ty potrzebować pomocy?  Ktoś zły chcieć skrzywdzić ślepy gość?}{}{-4}{}{46}{ }
+{38}{Kto cię krzywdzić? }{}{-4}{}{46}{ }
+{39}{Ty szalony!  Ja sobie iść!}{}{-4}{}{40}{ }
+{40}{Zaczekaj!  Uważaj... Jeśli powiesz komuś o naszym spotkaniu tutaj, to twoje imię trafi na listę osób skazanych na śmierć przez tego złoczyńcę, zaraz obok mojego.  [Śmieje się opętańczo.]  Zły.  ZŁY!  Złodziej wzroku!  Niszczyciel niewinnych!}{Zaczekaj!  Uważaj... Jeśli powiesz komuś o naszym spotkaniu tutaj, to twoje imię trafi na listę osób skazanych na śmierć przez tego złoczyńcę, zaraz obok mojego.  [Śmieje się opętańczo.]  Zły.  ZŁY!  Złodziej wzroku!  Niszczyciel niewinnych!}{}{}{}{ }
+{41}{Wydaje mi się, że za długo już tu sam siedzisz...}{}{5}{}{0}{ }
+{42}{Ślepiec czy nie, i tak jesteś zbyt denerwujący, aby cię zostawić przy życiu!}{}{5}{}{}{co, fl 32}
+{44}{Ty szalony! Ja sobie iść.}{}{-4}{}{0}{ }
+{45}{Ja umierać?!?  Nie!  TY UMIERAĆ!}{}{-4}{}{}{co, fl 32}
+{46}{Nigdy mnie nie znalazł... i nigdy nie znajdzie!  Mnie nie!  Mistrz Uników jest zbyt zdolny dla takich jak Stout!  ...nigdy, nigdy, nigdy... }{Nigdy mnie nie znalazł... i nigdy nie znajdzie!  Mnie nie!  Mistrz Uników jest zbyt zdolny dla takich jak Stout!  ...nigdy, nigdy, nigdy... }{}{}{}{ }
+{47}{To ty jesteś Adkin Chambers, Mistrz Uników?}{}{5}{tr1 2, tr1 -2}{64}{lf1 1 }
+{48}{Mistrz Uników?  To ty jesteś Mistrzem Uników?!}{}{5}{tr1 -1}{55}{ }
+{49}{Ty masz być Mistrzem? A to dobre... Powiedz jeszcze coś śmiesznego, kaleko.}{}{5}{tr1 -1}{55}{ }
+{50}{Ty Mistrz Uniki?  Aken Czabers?  Ja ciebie szukać!}{}{-4}{tr1 2, tr1 -2}{64}{lf1 1 }
+{53}{Cha, cha, cha...  Ślepiec śmieszny!  Kto ty naprawdę być?}{}{-4}{tr1 -1}{55}{ }
+{54}{E:}{}{1}{}{0}{ }
+{55}{Nie wiesz, z kim rozmawiasz, głupcze?  Nazywam się Adkin Chambers... Mistrz Uników!}{Nie wiesz, z kim rozmawiasz, głupia?  Nazywam się Adkin Chambers... Mistrz Uników!}{}{}{}{lf1 1, gf2280 1 }
+{56}{Skoro jesteś tym "mistrzem", to może mnie wytrenujesz?}{}{5}{}{81}{ }
+{57}{Mistrz Uników to szalony ślepiec...  Udowodnij to!}{}{5}{}{}{co, fl 32}
+{58}{Czy mogę zadać panu pytanie, panie Chambers?}{}{5}{}{139}{ }
+{60}{Ty mistrzu, co? Jeśli tak, to ty trenować @pcname@!}{}{-4}{}{81}{ }
+{61}{Dobra, śmieszny gość od uniki... Jak ty taki mistrz, to TEGO uniknij!}{}{-4}{}{}{co, fl 32}
+{62}{Ja cię o coś pytać?}{}{-4}{}{139}{ }
+{63}{E:}{}{1}{}{0}{ }
+{64}{Kto ci o tym powiedział?!  Co wiesz?  Myślałem, że nic nie wiesz... A teraz znasz moje imię... Kłamca!  Wciąż jestem najlepszy... Nie zabijesz mnie!}{Kto ci o tym powiedział?!  Co wiesz?  Myślałem, że nic nie wiesz... A teraz znasz moje imię...  Kłamiesz!  Wciąż jestem najlepszy... Nie zabijesz mnie!}{}{}{}{ }
+{65}{Szukam cię, ale tylko w celu treningu.}{}{5}{tr1 2, tr1 -2}{69}{ }
+{67}{Ja nie kłamać!  Ja tylko chcieć trening.  Ty mi pomóc?}{}{-4}{tr1 2, tr1 -2}{69}{ }
+{68}{E:}{}{1}{}{0}{ }
+{69}{Kłamca!  Przysłał cię, żebyś mnie wykończył!  Prawda?!  Nie wystarczyło mu, że mi zabrał Druellę?!  Albo to, że mnie oślepił i zostawił na pewną śmierć?}{Kłamiesz!  Przysłał cię, żebyś mnie wykończyła!  Prawda?!  Nie wystarczyło mu, że mi zabrał Druellę?!  Albo to, że mnie oślepił i zostawił na pewną śmierć?}{}{}{}{ }
+{70}{Nie, proszę pana. Przybywam jedynie po pańską naukę.}{}{5}{}{75}{ }
+{73}{Ja tylko chcieć trening!}{}{-4}{}{75}{ }
+{74}{E:}{}{1}{}{0}{ }
+{75}{I ja mam uwierzyć, że szukałeś ślepego starca, aby ukończyć swój mistrzowski trening w unikach?  Za jakiego durnia mnie uważasz?}{I ja mam uwierzyć, że szukałaś ślepego starca, aby ukończyć swój mistrzowski trening w unikach?  Za jakiego durnia mnie uważasz?}{}{}{}{ }
+{76}{To prawda, proszę pana. Nie ma innego powodu - tylko trening.}{}{5}{}{81}{ }
+{79}{Ślepy gość wciąż trenować? Czy za trudne?}{}{-4}{}{81}{ }
+{80}{E:}{}{1}{}{0}{ }
+{81}{[Sarkastycznie] A jak mam niby ocenić twoje zdolności w sztuce uników?    Jeśli naprawdę jesteś dobry, to powinieneś przewidzieć TO...  [Nagle próbuje cię uderzyć ręką...]}{[Sarkastycznie] A jak mam niby ocenić twoje zdolności w sztuce uników?    Jeśli naprawdę jesteś dobra, to powinnaś przewidzieć TO...  [Nagle próbuje cię uderzyć ręką...]}{}{}{}{ }
+{82}{Co do diab...? [Unik]}{}{5}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{83}{Co do diab...? [Unik]}{}{5}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{84}{Co do diab...? [Unik]}{}{5}{tr1 1, tr1 -1}{186}{ }
+{85}{Hej! Szalony staruch! [Unik]}{}{5}{tr1 -1}{186}{ }
+{86}{Ej! [Unik]}{}{-4}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{87}{Ej! [Unik]}{}{-4}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{88}{Ej! [Unik]}{}{-4}{tr1 1, tr1 -1}{186}{ }
+{89}{Hej!  Ty być szalony! [Unik]}{}{-4}{tr1 -1}{186}{ }
+{90}{Ha!  Dobrze!  Powiedzmy, że ci "uwierzę".  Jeśli naprawdę chcesz treningu mistrzowskiego, to mam dla ciebie zadanie. Nie podzielę się z tobą moimi sekretami, dopóki go nie wypełnisz.}{Ha!  Dobrze!  Powiedzmy, że ci "uwierzę".  Jeśli naprawdę chcesz treningu mistrzowskiego, to mam dla ciebie zadanie. Nie podzielę się z tobą moimi sekretami, dopóki go nie wypełnisz.}{}{}{}{ }
+{91}{Zrobię wszystko, mistrzu.}{}{5}{}{96}{ }
+{92}{Czego ode mnie wymagasz na potwierdzenie moich umiejętności?}{}{5}{}{96}{ }
+{94}{Co ja mieć robić?}{}{-4}{}{96}{ }
+{95}{E:}{}{1}{}{0}{ }
+{96}{Śmierć!  Chcę śmierci!  Zabij Sir Garricka Stouta, Mistrza Walki Wręcz!  Ha ha!  Właśnie!  Udowodnij, że to nie on jest twoim mistrzem, a nagrodzę cię treningiem! }{Śmierć!  Chcę śmierci!  Zabij Sir Garricka Stouta, Mistrza Walki Wręcz!  Ha ha!  Właśnie!  Udowodnij, że to nie on jest twoim mistrzem, a nagrodzę cię treningiem! }{}{}{}{qu1105 1 }
+{97}{Mam dla ciebie zabić Mistrza Walki Wręcz?  Ale dlaczego?}{}{5}{gf2291 0}{107}{ }
+{98}{Dlaczego tak nastajesz na jego życie?}{}{5}{gf2291 0}{107}{ }
+{99}{Ten arogancki głupiec już zginął z mojej ręki.}{}{5}{gf2291  1}{336}{ }
+{100}{Dlaczego ja mieć zabić Mistrzu Walki Wręcz?}{}{-4}{gf2291 0}{107}{ }
+{101}{Co on ci zrobić?}{}{-4}{gf2291 0}{107}{ }
+{102}{Ja już zabić zła gość.}{}{-4}{gf2291  1}{336}{ }
+{103}{Ha!  Najwyraźniej przysłał idiotę, aby wykonał jego zadanie.  Nie mógł znaleźć nikogo lepszego?!  Pytałem się o twoje imię, durniu!}{Ha!  Najwyraźniej przysłał idiotkę, aby wykonała jego zadanie.  Nie mógł znaleźć nikogo lepszego?!  Pytałem się o twoje imię, durna babo!}{}{}{}{ }
+{104}{Och... @pcname@.  To być moje imię.}{}{-4}{}{26}{ }
+{105}{Ja nie być debil!  Ty mnie wkurzać...  Ja cię teraz dorwać!}{}{-4}{}{}{co, fl 32}
+{106}{E:}{}{-4}{}{0}{ }
+{107}{Dlaczego ma umrzeć?  DLACZEGO MA UMRZEĆ?!  Za zmarnowanie mi życia i oślepienie mnie, durniu!  Druella była moja!  Moja, moja, moja!  Wiedział o tym, wiedział, że mnie kochała...  Dlatego jej zapragnął!}{Dlaczego ma umrzeć?  DLACZEGO MA UMRZEĆ?!  Za zmarnowanie mi życia i oślepienie mnie, durna babo!  Druella była moja!  Moja, moja, moja!  Wiedział o tym, wiedział, że mnie kochała...  Dlatego jej zapragnął!}{}{}{}{ }
+{108}{Oślepił cię z powodu kobiety?}{}{5}{}{112}{ }
+{110}{Wy walczyć o dziewczyna?}{}{-4}{}{112}{ }
+{111}{E:}{}{1}{}{0}{ }
+{112}{Kłóciliśmy się od zawsze.  Ale wtedy on mnie wyzwał na pojedynek o jej rękę.  Byłem wściekły!  Ten nadęty wieprz!  Uniosłem się dumą, więc zgodziłem się, mimo jej protestów... Nie wiedziałem, jak wielką obsesję miał na punkcie Druelli...}{Kłóciliśmy się od zawsze.  Ale wtedy on mnie wyzwał na pojedynek o jej rękę.  Byłem wściekły!  Ten nadęty wieprz!  Uniosłem się dumą, więc zgodziłem się, mimo jej protestów... Nie wiedziałem, jak wielką obsesję miał na punkcie Druelli...}{}{}{}{ }
+{113}{Dlaczego zostałeś oślepiony, ale nie zabity?}{}{5}{}{118}{ }
+{116}{On cię oślepić w pojedy... pojedynek?  To być dziwne.}{}{-4}{}{118}{ }
+{117}{E:}{}{1}{}{0}{ }
+{118}{Popełniłem jeden błąd i już mnie miał. Poddałem się, lecz on nie ustępował... Próbował mnie zmusić do wychwalania jego umiejętności w walce.  Gdy odmówiłem, powiedział, że zadba o to, abym już nigdy nie mógł się uważać za równego jemu.  Po czym oślepił mnie swoim mieczem.  Ostatnim dźwiękiem, jaki usłyszałem, zanim ból spowodował utratę przytomności, był krzyk Druelli.}{Popełniłem jeden błąd i już mnie miał. Poddałem się, lecz on nie ustępował... Próbował mnie zmusić do wychwalania jego umiejętności w walce.  Gdy odmówiłem, powiedział, że zadba o to, abym już nigdy nie mógł się uważać za równego jemu.  Po czym oślepił mnie swoim mieczem.  Ostatnim dźwiękiem, jaki usłyszałem, zanim ból spowodował utratę przytomności, był krzyk Druelli.}{}{}{}{ }
+{119}{Co się stało potem?}{}{5}{}{124}{ }
+{120}{Pomszczę cię!  Czego żądasz jako dowodu?}{}{5}{}{134}{qu1105 2 }
+{121}{Co potem?}{}{-4}{}{124}{ }
+{122}{Ja go dorwać dla ciebie! }{}{-4}{}{134}{qu1105 2 }
+{124}{Gdy dochodziłem do siebie w lecznicy, okaleczony i ślepy, ma nienawiść do Stouta przerodziła się w nienasyconą żądzę.  Pochłania każdą chwilę mego czuwania.  A ty jesteś narzędziem, które mi zesłano. Będziesz moimi oczyma!}{Gdy dochodziłem do siebie w lecznicy, okaleczony i ślepy, ma nienawiść do Stouta przerodziła się w nienasyconą żądzę.  Pochłania każdą chwilę mego czuwania.  A ty jesteś narzędziem, które mi zesłano. Będziesz moimi oczyma!}{}{}{}{ }
+{125}{Pomszczę cię! }{}{5}{}{134}{qu1105 2 }
+{126}{Ja go dorwać dla ciebie!}{}{-4}{}{134}{qu1105 2 }
+{127}{To potężny przeciwnik.  Muszę to przemyśleć. }{}{5}{}{0}{ }
+{128}{On duży gość.  Ja nie wiedzieć...  Ja tu wrócić.}{}{-4}{}{0}{ }
+{129}{Słyszałem plotki, że Druella wyrwała się z jego szponów.  Ta myśl to moja jedyna życiowa przyjemność.  Może uda ci się ją znaleźć w trakcie swoich podróży.  Z radością powitam wszystkie dotyczące jej informacje, jakie tylko zdobędziesz.  [Nagle znów wpada w swą obsesję...]  W końcu zapłaci za zniszczenie naszego życia, Druello, kochana! W końcu zapłaci!!!  ...IDŹ!  Zmiażdż demona zwanego Garrickiem Stoutem i przynieś mi jego oczy!!!}{Słyszałem plotki, że Druella wyrwała się z jego szponów.  Ta myśl to moja jedyna życiowa przyjemność.  Może uda ci się ją znaleźć w trakcie swoich podróży.  Z radością powitam wszystkie dotyczące jej informacje, jakie tylko zdobędziesz.  [Nagle znów wpada w swą obsesję...]  W końcu zapłaci za zniszczenie naszego życia, Druello, kochana! W końcu zapłaci!!!  ...IDŹ!  Zmiażdż demona zwanego Garrickiem Stoutem i przynieś mi jego oczy!!!}{}{}{}{ }
+{130}{Ja iść!}{}{5}{}{0}{ }
+{131}{Tak zrobię!  Mam jednak jedno pytanie, zanim wyruszę...}{}{5}{}{139}{ }
+{132}{Ja go dorwać!}{}{-4}{}{0}{ }
+{133}{Tak!  Ale ja najpierw się pytać...}{}{-4}{}{139}{ }
+{134}{[Śmieje się złośliwie.] Przynieś mi jego oczy.  To będzie wystarczający dowód jego śmierci.}{[Śmieje się złośliwie.] Przynieś mi jego oczy.  To będzie wystarczający dowód jego śmierci.}{}{}{}{ }
+{135}{Już są twoje. Jeśli można zapytać... Co się stało z Druellą?}{}{5}{}{129}{ }
+{137}{Ja je zdobyć!  Co się stać z dziewczyna?}{}{-4}{}{129}{ }
+{138}{E:}{}{1}{}{0}{ }
+{139}{O co chodzi?}{O co chodzi?}{}{}{}{ }
+{140}{Wyszkolisz mnie w mistrzowskiej sztuce uników?}{}{5}{qb 1105 0, qb 1116 0}{75}{ }
+{143}{Zabiję dla ciebie Stouta.}{}{5}{qu1105 1}{134}{qu1105 2 }
+{144}{Mam oczy twojego wroga!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{145}{Mam dla ciebie podarunek od Lady Druelli.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{146}{Ja mieć coś dla ciebie... Od twoja pani!}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{147}{Ty mnie trenować na Mistrz Uniki?}{}{-4}{qb 1105 0, qb 1116 0}{75}{ }
+{149}{Ja dorwać dla ciebie Stout! }{}{-4}{qu1105 1}{134}{qu1105 2 }
+{150}{Ja mieć oczy!  Ja mieć oczy!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{151}{E:}{}{1}{}{0}{ }
+{152}{Jeszcze nie mam oczu Stouta.}{}{5}{qu1105 2, ni5660}{157}{ }
+{153}{Jeszcze nie mieć oczów.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{154}{A, to ty, @pcname@.  Wydawało mi się właśnie, że skądś znam ten smród!}{A, to ty, @pcname@.  Wydawało mi się właśnie, że skądś znam te perfumy!}{}{}{}{ }
+{155}{Mam pytanie...}{}{5}{}{139}{ }
+{156}{Ja pytać?}{}{-4}{}{139}{ }
+{157}{Więc co tu jeszcze robisz!?!  Nic ode mnie nie dostaniesz, dopóki Stout żyje!  ZABIJ GO!!!}{Więc co tu jeszcze robisz!?!  Nic ode mnie nie dostaniesz, dopóki Stout żyje!  ZABIJ GO!!!}{}{}{}{ }
+{158}{K:}{}{1}{}{139}{ }
+{159}{E:}{}{1}{}{0}{ }
+{162}{[Śmieje się jak maniak.]  Tak!  TAK!!  Wiedziałem, że się nadasz!  Daj mi je!}{[Śmieje się jak maniak.]  Tak!  TAK!!  Wiedziałem, że się nadasz!  Daj mi je!}{}{}{}{lf 15 1 }
+{163}{Proszę, weź je.}{}{5}{}{167}{in 5660 }
+{164}{Zabieraj te obrzydlistwa! }{}{5}{}{167}{in 5660 }
+{165}{Dobra.  Oto one.}{}{-4}{}{167}{in 5660 }
+{166}{Ty zabierać te brzydkie, złe rzeczy!}{}{-4}{}{167}{in 5660 }
+{167}{[Mówi do oczu.] Wiedziałem, że doczekam się mojej zemsty!  Teraz zapłaciłeś za swe zbrodnie!  Zemsta jest MOJA!  [Z radością zaciska pięści, miażdżąc oczy i śmiejąc się bezustannie.]}{[Mówi do oczu.] Wiedziałem, że doczekam się mojej zemsty!  Teraz zapłaciłeś za swe zbrodnie!  Zemsta jest MOJA!  [Z radością zaciska pięści, miażdżąc oczy i śmiejąc się bezustannie.]}{}{}{}{ }
+{168}{Khm. Co z moim treningiem, panie Chambers?}{}{5}{}{170}{ }
+{169}{Eee...  Ja teraz trenować?}{}{-4}{}{170}{ }
+{170}{Oczywiście, mój synu!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta udowodniłeś swe zdolności w sztuce, którą praktykuję. Pozwól mi przekazać ci tytuł Mistrza Uników.  Dziękuję.  Tak bardzo dziękuję.}{Oczywiście, moja pani!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta udowodniłaś swe zdolności w sztuce, którą praktykuję. Pozwól mi przekazać ci tytuł Mistrzyni Uników.  Dziękuję.  Tak bardzo dziękuję.}{}{}{}{tr1 3, qu1105 4, rq2163, rp1013 }
+{171}{Dziękuję.  Wracam na szlak przygody...}{}{5}{}{-15}{ }
+{172}{Teraz muszę się ciebie pozbyć. Może być tylko jeden Mistrz!}{}{5}{}{}{co, fl 32}
+{173}{Przynoszę podarek... od Lady Druelli!}{}{5}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{175}{Dziękuję ci, Mistrzu.}{}{-4}{}{-15}{ }
+{176}{Ja mieć coś dla ciebie... Od twoja pani!}{}{-4}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{177}{Dobra. Teraz ty ginąć! Tylko ja być mistrz!}{}{-4}{}{}{co, fl 32}
+{178}{E:}{}{1}{}{-15}{ }
+{179}{[Udaje ci się uchylić przed jego ciosem.]  Widzę, że osiągnąłeś już poziom eksperta w tej umiejętności...}{[Udaje ci się uchylić przed jego ciosem.]  Widzę, że osiągnęłaś już poziom eksperta w tej umiejętności...}{}{}{}{ }
+{180}{Przecież mówię, że potrzebuję tylko treningu!}{}{5}{}{90}{ }
+{181}{Dość tego, ślepcze!  Broń się!}{}{5}{}{}{co, fl 32}
+{183}{Hej!  Ty wariat - ja tylko chcieć uczenie!}{}{-4}{}{90}{ }
+{184}{Ty mnie chcieć zranić!  Ja cię dorwać!}{}{-4}{}{}{co, fl 32}
+{185}{E:}{}{1}{}{0}{ }
+{186}{[Trafia cię zaskakująco silny cios ślepca.]  Ha!  Wiedziałem, że kłamiesz!  Jako że zdecydowanie brakuje ci umiejętności koniecznych do zostania mistrzem, musisz być szpiegiem!  Odejdź lub staw czoła konsekwencjom!}{[Trafia cię zaskakująco silny cios ślepca.]  Ha!  Wiedziałem, że kłamiesz!  Jako że zdecydowanie brakuje ci umiejętności koniecznych do zostania mistrzynią, musisz być szpiegiem!  Odejdź lub staw czoła konsekwencjom!}{}{}{}{ }
+{187}{Dość tego, jesteś wariatem!  Idę stąd!}{}{5}{}{40}{ }
+{188}{Zapłacisz za to, ślepcze...}{}{5}{}{}{co, fl 32}
+{189}{Ty szalony!  Ja sobie iść!}{}{-4}{}{40}{ }
+{190}{Hej!  Ty mnie uderzyć!  Teraz ja cię uderzyć!}{}{-4}{}{}{co, fl 32}
+{191}{[Usiłujesz uniknąć ciosu, ale zaskakująco szybki ślepiec muska cię ciosem.]  Hmm...  Osiągnąłeś poziom eksperta w sztuce Uników.  Mimo to poziom twych umiejętności jest wciąż niewystarczający, aby zostać Mistrzem.  Zwiększ go - może wtedy będę cię trenować.}{[Usiłujesz uniknąć ciosu, ale zaskakująco szybki ślepiec muska cię ciosem.]  Hmm...  Osiągnęłaś poziom eksperta w sztuce Uników.  Mimo to poziom twych umiejętności jest wciąż niewystarczający, aby zostać Mistrzynią.  Zwiększ go - może wtedy będę cię trenować.}{}{}{}{ }
+{192}{Poprawię się i wrócę.}{}{5}{}{0}{ }
+{193}{Dość tego, ślepcze!  Broń się!}{}{5}{}{}{co, fl 32}
+{195}{Ja się poprawić.  Wtedy ja wrócić.}{}{-4}{}{0}{ }
+{196}{Ty mnie chcieć zranić!  Ja cię dorwać!}{}{-4}{}{}{co, fl 32}
+{197}{E:}{}{1}{}{0}{ }
+{198}{Lady Druella!  Widziałeś ją!  Co przysyła?}{Lady Druella!  Widziałaś ją!  Co przysyła?}{}{}{}{ }
+{199}{Miksturę.  Powiedziano mi, że przywróci ci ona wzrok!}{}{5}{ gf2291 1}{203}{ }
+{200}{Miksturem.  Ty ją wzić i znowu widzieć!}{}{-4}{gf2291 1}{203}{ }
+{201}{Miksturę.  Powiedziano mi, że przywróci ci ona wzrok!}{}{5}{gf2291 0}{-10}{ }
+{202}{Miksturem.  Ty ją wziąć i znowu widzieć!}{}{-4}{ gf2291 0}{-10}{ }
+{203}{Przywróci mi wzrok?!  Gdzie zdobyła coś takiego?  Czy to jakieś oszustwo?}{Przywróci mi wzrok?!  Gdzie zdobyła coś takiego?  Czy to jakieś oszustwo?}{}{}{}{ }
+{204}{Garrick próbował szantażem zmusić ją do małżeństwa, posługując się tą miksturą.}{}{5}{}{206}{ }
+{205}{Gariik próbować zmusić ją, coby ona za niego wyjść, a ty dostać oczy.}{}{-4}{}{206}{ }
+{206}{Zła, przebiegła bestia!  Czy jego okrucieństwa nie miały końca?  Dobrze, że pozbyłeś się go z tego świata.  Na co czekasz?  Daj mi tę miksturę!}{Zła, przebiegła bestia!  Czy jego okrucieństwa nie miały końca?  Dobrze, że pozbyłaś się go z tego świata.  Na co czekasz?  Daj mi tę miksturę!}{}{}{}{ }
+{207}{Proszę.  Pij na zdrowie.}{}{5}{}{-10}{ }
+{209}{Masz.  Pij. }{}{-4}{}{-10}{ }
+{211}{Widzę!  Widzę!  Bogom niech będą dzięki!  Nigdy wcześniej nie słyszałem o takiej magii!  Ten potwór musiał słono zapłacić za taki napój!  Niech bogowie ci błogosławią!  Proszę... Co z Druellą?}{Widzę!  Widzę!  Bogom niech będą dzięki!  Nigdy wcześniej nie słyszałem o takiej magii!  Ten potwór musiał słono zapłacić za taki napój!  Niech bogowie ci błogosławią!  Proszę... Co z Druellą?}{}{}{}{gf 2292 1, qu 1115 4, in 3603, al +100, fp }
+{212}{Jest w Dernholmie - nie była pewna, czy wciąż ją kochasz.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{213}{W zamian za twój wzrok została żoną Sir Garricka.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{214}{Obawiam się, że nie przeżyła. Kochała cię do samego końca.}{}{5}{gf2290 1}{229}{ }
+{215}{Denerwowała mnie. Jej śmierć to moja sprawka, a teraz kolej na ciebie.}{}{5}{gf2290 1}{}{co, fl 234}
+{216}{Ona czekać w Dernholm.  Ona nie wiedzieć, czy ty ją kochać.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{217}{Ona w Dernholm, wyjść za Sir Gariik, cobyś ty mógł widzieć.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{218}{Mi być przykro.  Ona cię kochać do śmierci...}{}{-4}{gf2290 1}{229}{ }
+{219}{Ona mnie wkurzać.  Ja ją zabić, tak jak ja teraz ciebie zabić!}{}{-4}{gf2290 1}{}{co, fl 234}
+{220}{Moja miłość do niej nie osłabła ani na chwilę.  Natychmiast wyruszam!  Dziękuję ci za wszystko, co dla nas zrobiłeś.  Jesteś szlachetnym wojownikiem.  Niech bogowie błogosławią ci w podróży!  Żegnaj!}{Moja miłość do niej nie osłabła ani na chwilę.  Natychmiast wyruszam!  Dziękuję ci za wszystko, co dla nas zrobiłaś.  Jesteś szlachetną wojowniczką.  Niech bogowie błogosławią ci w podróży!  Żegnaj!}{}{}{}{ }
+{221}{Żegnam.}{}{5}{}{-15}{ }
+{222}{Mógłbyś coś dla mnie zrobić, Mistrzu Uników?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{223}{Muszę ci powiedzieć - Sir Garrick nie żyje. Mam jego oczy.}{}{5}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{224}{Skoro już walka jest uczciwa... Zabiję cię!}{}{5}{}{}{co, fl 32}
+{225}{Gariik trup! Ja mieć jego ooooczyyyyy!}{}{-4}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{226}{Tak. Ja ciągle podskakiwać. Ja chcieć mistrzostwo w unikach.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{227}{Cześć.}{}{-4}{}{-15}{ }
+{228}{Ty widzieć, jak ja cię zabijać!!}{}{-4}{}{}{co, fl 32}
+{229}{NIEEE!  Powiedz, że to nieprawda!  Och!  Jak wielką cenę trzeba było zapłacić za mój wzrok!  Jak wielką cenę!  Oddałbym go natychmiast, gdyby tylko ona żyła!  [Żałość wstrząsa jego ciałem, gdy płacze] Proszę... Zostaw mnie, abym mógł cierpieć w samotności.}{NIEEE!  Powiedz, że to nieprawda!  Och!  Jak wielką cenę trzeba było zapłacić za mój wzrok!  Jak wielką cenę!  Oddałbym go natychmiast, gdyby tylko ona żyła!  [Żałość wstrząsa jego ciałem, gdy płacze] Proszę... Zostaw mnie, abym mógł cierpieć w samotności.}{}{}{}{ }
+{230}{Przykro mi, Adkinie.  Pójdę już.  Żegnam.}{}{5}{}{0}{ }
+{231}{Zobaczymy, czy będzie cię tak łatwo zabić, jak ją...}{}{5}{}{}{co, fl 234}
+{232}{Przykro mi, Aken. Cześć.}{}{-4}{}{0}{ }
+{233}{Ja sprawdzić, czy ciebie tak łatwo zabić, jak ją.  Ty wrzeszczeć jak baba?}{}{-4}{}{}{co, fl 234}
+{234}{Co!?!  Ty!  Jak śmiesz tu wracać i się tym pysznić!  Zemszczę się na tobie!}{Co!?!  Ty!  Jak śmiesz tu wracać i się tym pysznić!  Zemszczę się na tobie!}{}{}{}{ }
+{235}{}{}{}{}{}{ }
+{236}{}{}{}{}{}{ }
+{237}{}{}{}{}{}{ }
+{238}{}{}{}{}{}{ }
+{239}{}{}{}{}{}{ }
+{240}{Lady Druella!  Widziałeś ją!  Co przysyła?}{Lady Druella!  Widziałaś ją!  Co przysyła?}{}{}{}{ }
+{241}{Miksturę. Powiedziano mi, że przywróci ci ona wzrok!}{}{5}{}{-10}{ }
+{242}{Miksturem.  Dzięki jej ty znów widzieć!  Masz.  Pij.}{}{-4}{}{-10}{ }
+{244}{}{}{}{}{}{ }
+{245}{}{}{}{}{}{ }
+{246}{}{}{}{}{}{ }
+{247}{}{}{}{}{}{ }
+{248}{}{}{}{}{}{ }
+{249}{}{}{}{}{}{ }
+{252}{[Myśli przez chwilę.]... Jego oczy.  [Śmieje się złośliwie] Tak.  Jego oczy!  Takiego dowodu żądam!  Przynieś mi oczy Sir Garricka Stouta, a doprowadzę cię do mistrzostwa w sztuce uników.}{[Myśli przez chwilę.]... Jego oczy.  [Śmieje się złośliwie] Tak.  Jego oczy!  Takiego dowodu żądam!  Przynieś mi oczy Sir Garricka Stouta, a doprowadzę cię do mistrzostwa w sztuce uników.}{}{}{}{ }
+{253}{Wkrótce je przyniosę.}{}{5}{}{0}{qu1116 2 }
+{254}{Przykro mi. Nie chcę go zabijać. Żegnaj.}{}{5}{}{0}{ }
+{255}{Ja iść po nie.  Wkrótce wracać.}{}{-4}{}{0}{qu1116 2 }
+{256}{Nie. Ja nie chcieć zabić Sir Gariik.  Cześć.}{}{-4}{}{0}{ }
+{257}{[Śmieje się jak maniak.]  Tak!  TAK!!  Wiedziałem, że się nadasz!  Daj mi je!}{[Śmieje się jak maniak.]  Tak!  TAK!!  Wiedziałem, że się nadasz!  Daj mi je!}{}{}{}{lf 15 1 }
+{258}{Proszę, weź je.}{}{5}{}{262}{in 5660 }
+{259}{Zabieraj te obrzydlistwa! }{}{5}{}{262}{in 5660 }
+{260}{Dobra.  Oto one.}{}{-4}{}{262}{in 5660 }
+{261}{Ty zabierać te brzydkie, złe rzeczy!}{}{-4}{}{262}{in 5660 }
+{262}{[Mówi do oczu.] Wiedziałem, że doczekam się mojej zemsty!  Teraz zapłaciłeś za swe zbrodnie!  Zemsta jest MOJA!  [Z radością zaciska pięści, miażdżąc oczy i śmiejąc się bezustannie.]}{[Mówi do oczu.] Wiedziałem, że doczekam się mojej zemsty!  Teraz zapłaciłeś za swe zbrodnie!  Zemsta jest MOJA!  [Z radością zaciska pięści, miażdżąc oczy i śmiejąc się bezustannie.]}{}{}{}{ }
+{263}{Khm.  Adkinie, czy możesz mnie teraz trenować?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{264}{Eee...  Ja teraz trenować?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{265}{Khm.  Adkinie, czy możesz mnie teraz trenować?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{266}{Eee...  Ja teraz trenować?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{267}{Khm.  Adkinie, czy możesz mnie teraz trenować?}{}{5}{tr 1 -1}{285}{ }
+{268}{Eee...  Ja teraz trenować?}{}{-4}{tr 1 -1}{285}{ }
+{271}{Oczywiście, mój synu!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta, udowodniłeś swe zdolności w sztuce, którą praktykuję. Pozwól mi przekazać ci tytuł Mistrza Uników.  Dziękuję.  Tak bardzo dziękuję... A co z moją ukochaną Druellą?}{Oczywiście, moja córko!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta udowodniłaś swe zdolności w sztuce, którą praktykuję. Pozwól mi przekazać ci tytuł Mistrzyni Uników.  Dziękuję.  Tak bardzo dziękuję... A co z moją ukochaną Druellą?}{}{}{}{tr1 3, qu1116 4, Rq2163, rp1013 }
+{272}{Jest w Dernholmie - nie była pewna, czy wciąż ją kochasz.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{273}{W zamian za twój wzrok została żoną Sir Garricka.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{274}{Obawiam się, że nie przeżyła.  Kochała cię do samego końca.}{}{5}{gf2290 1}{229}{ }
+{275}{Denerwowała mnie. Jej śmierć to moja sprawka, a teraz kolej na ciebie.}{}{5}{gf2290 1}{}{co, fl 234}
+{276}{Ona czekać w Dernholm.  Ona nie wiedzieć, czy ty ją kochać.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{277}{Ona w Dernholm, wyjść za Sir Gariik, cobyś ty mógł widzieć.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{278}{Mi być przykro.  Ona cię kochać do śmierci...}{}{-4}{gf2290 1}{229}{ }
+{279}{Ona mnie wkurzać.  Ja ją zabić, tak jak ja teraz ciebie zabić!}{}{-4}{gf2290 1}{}{co, fl 234}
+{280}{Trening, który prowadzę, jest ściśle specjalistyczny.  Nie mogę cię uczyć, zanim nie osiągniesz stopni Ucznia i Eksperta oraz nie poćwiczysz wystarczająco długo, aby zasłużyć na trening mistrzowski.  Przykro mi.  Tylko to mogę ci zaoferować...}{Trening, który prowadzę, jest ściśle specjalistyczny.  Nie mogę cię uczyć, zanim nie osiągniesz stopni Ucznia i Eksperta oraz nie poćwiczysz wystarczająco długo, aby zasłużyć na trening mistrzowski.  Przykro mi.  Tylko to mogę ci zaoferować...}{}{}{}{ }
+{281}{Rozwinę moje zdolności. Jak mam udowodnić, że Stout nie żyje?}{}{5}{}{252}{qu1116 2 }
+{283}{Ja się poprawić.  Ja go zabić.  Co ja mieć przynieść jako dowód, że on nie żyć?}{}{-4}{}{252}{qu1116 2 }
+{284}{E:}{}{1}{}{0}{ }
+{285}{Trening, który prowadzę, jest ściśle specjalistyczny.  Nie mogę cię uczyć, zanim nie osiągniesz stopni Ucznia i Eksperta oraz nie poćwiczysz wystarczająco długo, aby zasłużyć na trening mistrzowski.  Przykro mi.  Wróć, gdy trochę się podszkolisz.  Będę cię trenować.}{Trening, który prowadzę, jest ściśle specjalistyczny.  Nie mogę cię uczyć, zanim nie osiągniesz stopni Ucznia i Eksperta oraz nie poćwiczysz wystarczająco długo, aby zasłużyć na trening mistrzowski.  Przykro mi.  Wróć, gdy trochę się podszkolisz.  Będę cię trenować.}{}{}{}{ }
+{286}{Poprawię się i wrócę.}{}{5}{}{0}{ }
+{288}{Ja się poprawić.  Wtedy ja wrócić.}{}{-4}{}{0}{ }
+{289}{E:}{}{1}{}{0}{ }
+{292}{}{}{}{}{}{ }
+{293}{}{}{}{}{}{ }
+{294}{}{}{}{}{}{ }
+{295}{}{}{}{}{}{ }
+{296}{Oczywiście, mój synu!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta udowodniłeś swoje zdolności wojownika.  W dowolnej chwili... Mam nadzieję, że już wkrótce...gdy będziesz gotów na naukę, przekażę ci tytuł Mistrza Uników.  Dziękuję.  Tak bardzo dziękuję... A co z moją ukochaną Druellą?}{Oczywiście, moja córko!  Cokolwiek sobie zażyczysz za pozbycie się tej przeklętej kreatury z tego świata!  Zabijając Stouta udowodniłaś swoje zdolności wojowniczki.  W dowolnej chwili... Mam nadzieję, że już wkrótce...gdy będziesz gotowa na naukę, przekażę ci tytuł Mistrzyni Uników.  Dziękuję.  Tak bardzo dziękuję... A co z moją ukochaną Druellą?}{}{}{}{ }
+{297}{Jest w Dernholmie - nie była pewna, czy wciąż ją kochasz.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{298}{W zamian za twój wzrok została żoną Sir Garricka.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{299}{Obawiam się, że nie przeżyła.  Kochała cię do samego końca.}{}{5}{gf2290 1}{229}{ }
+{300}{Denerwowała mnie. Jej śmierć to moja sprawka, a teraz kolej na ciebie.}{}{5}{gf2290 1}{}{co, fl 260}
+{301}{Ona czekać w Dernholm.  Ona nie wiedzieć, czy ty ją kochać.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{302}{Ona w Dernholm, wyjść za Sir Gariik, cobyś ty mógł widzieć.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{303}{Mi być przykro.  Ona cię kochać do śmierci...}{}{-4}{gf2290 1}{229}{ }
+{304}{Ona mnie wkurzać.  Ja ją zabić, tak jak ja teraz ciebie zabić!}{}{-4}{gf2290 1}{}{co, fl 260}
+{309}{Wreszcie opanowałeś wszystkie potrzebne umiejętności. Nadaję ci tytuł Mistrza Uników!}{Wreszcie opanowałaś wszystkie potrzebne umiejętności. Nadaję ci tytuł Mistrzyni Uników!}{}{}{}{tr1 3, qu1116 4, rq2163, rp1013 }
+{310}{Dziękuję za twoją cierpliwość.}{}{5}{}{0}{ }
+{312}{Ja mówić dziękuję, Mistrzu!}{}{-4}{}{0}{ }
+{313}{E:}{}{1}{}{0}{ }
+{314}{G:}{G:}{}{}{}{ }
+{315}{Zgodnie z żądaniem, mam oczy Garricka Stouta!}{}{5}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
+{316}{Wciąż usiłuję zabić Stouta i przynieść ci jego oczy!}{}{5}{ni5660, lf 13 0}{0}{ }
+{317}{Mogę już rozpocząć trening mistrzowski.}{}{5}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{318}{Wciąż doskonalę swoje umiejętności, aby móc uczestniczyć w treningu.}{}{5}{tr 1 -1, tr 1 1}{0}{ }
+{319}{Wciąż doskonalę swoje umiejętności.}{}{5}{sk1 -17, tr 1 1}{0}{ }
+{320}{Nie mogę jeszcze wziąć udziału w treningu.}{}{5}{}{0}{ }
+{321}{Ja mieć oczy zły człowiek.}{}{-4}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
+{322}{Ja wkrótce mieć oczy zły człowiek.}{}{-4}{ni5660, lf 13 0}{0}{ }
+{323}{Ugh! Ty mnie trenować. Teraz!}{}{-4}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{324}{Ugh! Ja nie trenować. Ja musieć trenować. Ja teraz iść!}{}{-4}{tr 1 -1, tr 13 1}{0}{ }
+{325}{Ugh! Ja nie trenować. Ja potrzebować umiejętności. Ja teraz iść!}{}{-4}{sk1 -17, tr 13 1}{0}{ }
+{326}{Ugh! Ja jeszcze nie móc się uczyć.}{}{-4}{}{0}{ }
+{327}{Jeśli nie przyniesiesz mi oczu Sir Garricka Stouta, nie wypełnię swojej części umowy. Przynieś mi jego oczy!}{Jeśli nie przyniesiesz mi oczu Sir Garricka Stouta, nie wypełnię swojej części umowy. Przynieś mi jego oczy!}{}{}{}{ }
+{328}{E:}{}{1}{}{0}{ }
+{330}{[Śmieje się] Już jesteś mistrzem! Życzę ci szczęścia na szlaku przygód!}{[Śmieje się] Już jesteś mistrzynią! Życzę ci szczęścia na szlaku przygód!}{}{}{}{qu 1116 4 }
+{331}{E:}{}{1}{}{0}{ }
+{335}{Zabij Stouta! I przynieś mi jego oczy!}{Zabij Stouta! I przynieś mi jego oczy!}{}{}{}{ }
+{336}{[Otwiera szeroko usta ze zdziwienia.]  Co mówisz?  Garrick Stout nie żyje?}{[Otwiera szeroko usta ze zdziwienia.]  Co ty mówisz?  Garrick Stout nie żyje?}{}{}{}{ }
+{337}{Tak.}{}{5}{}{339}{ }
+{338}{Taaa!  On trup.}{}{-4}{}{339}{ }
+{339}{Masz na to jakiś dowód?  Był mistrzem w walce wręcz.   Nie tak łatwo go pokonać.}{Masz na to jakiś dowód?  Był mistrzem w walce wręcz.   Nie tak łatwo go pokonać.}{}{}{}{ }
+{340}{Mówię, że nie żyje.  Wątp we mnie na własne ryzyko.}{}{5}{}{343}{ }
+{341}{Proszę nie podawać w wątpliwość mojego honoru.}{}{5}{}{343}{ }
+{342}{On bardzo, bardzo martwy. Ja mieć pewność!}{}{-4}{}{343}{ }
+{343}{[Uznaje to za prawdę.] Na bogów Arcanum! Wiedziałem, że doczekam swej zemsty!  Zemsta jest wreszcie MOJA!  Ha ha ha ha!}{[Uznaje to za prawdę.] Na bogów Arcanum! Wiedziałem, że doczekam swej zemsty!  Zemsta jest wreszcie MOJA!  Ha ha ha ha!}{}{}{}{ }
+{344}{Khm.  Adkinie, czy możemy teraz pomówić o treningu?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{345}{Eee...  Ja teraz trenować?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{346}{Khm.  Adkinie, czy możemy teraz pomówić o treningu?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{347}{Eee...  Ja teraz trenować?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{348}{Khm.  Adkinie, czy możemy teraz pomówić o treningu?}{}{5}{tr 1 -1}{285}{ }
+{349}{Eee...  Ja teraz trenować?}{}{-4}{tr 1 -1}{285}{ }
+{350}{Ależ oczywiście...Po tym wszystkim, co dla mnie zrobiłeś, @pcname@, będzie dla mnie zaszczytem pokazać ci sekret sztuki Uników.  Trening potrwa kilka godzin.  Zacznijmy...}{Ależ oczywiście...Po tym wszystkim, co dla mnie zrobiłaś, @pcname@, będzie dla mnie zaszczytem pokazać ci sekret sztuki Uników.  Trening potrwa kilka godzin.  Zacznijmy...}{}{}{}{ }
+{351}{[Rozpocznij trening]}{}{1}{}{0}{tr 1 3 , rq2163, rp1013 }
+{352}{}{}{}{}{}{ }
+{353}{Nic nie mam... Chwila!  Dysponuję dużymi umiejętnościami.  Jestem w końcu Mistrzem Uników.  Oferuję ci trening mistrzowski, jeśli go zabijesz.}{Nic nie mam... Chwila!  Dysponuję dużymi umiejętnościami.  Jestem w końcu Mistrzem Uników.  Oferuję ci trening mistrzowski, jeśli go zabijesz.}{}{}{}{qu1116 1 }
+{354}{Zabiję go dla ciebie. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{355}{Brakuje mi umiejętności potrzebnych do osiągnięcia mistrzostwa.}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{356}{Nie zabijam na zlecenie - odmawiam.}{}{5}{}{157}{ }
+{357}{Och!  Ja chcieć być mistrz.  Ja go zabić. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{358}{Brzmieć dobrze. Ale ja nie mieć dość umiejętności, żeby być Mistrz.}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{359}{Ja go nie zabić. Ja mówić nie.}{}{-4}{}{157}{ }
+{360}{}{}{}{}{}{ }
+{361}{Witam cię, @pcname@, nie jestem w stanie wyrazić swojej wdzięczności za przywrócenie mi wzroku. Jestem twoim dłużnikiem na wieki.}{Witam cię, @pcname@, nie jestem w stanie wyrazić swojej wdzięczności za przywrócenie mi wzroku. Jestem twoim dłużnikiem na wieki.}{}{}{}{ }
+{362}{Mógłbyś coś dla mnie zrobić, Mistrzu Uników?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{363}{Tak. Ja ciągle podskakiwać. Ja chcieć mistrzostwo w unikach.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{364}{Udzielisz mi więc mistrzowskiego treningu w sztuce uników?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{365}{Ja chcieć zostać Mistrzu Uników. Ty mnie uczyć?}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{366}{Rozważam twoją propozycję zabicia Stouta.}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
+{367}{Ja myśleć o zabiciu Stout.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
+{368}{Mam oczy Sir Garricka Stouta!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{369}{Ja mieć oczy!  Ja mieć oczy!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{370}{Jeszcze nie mam oczu Stouta.}{}{5}{qu1105 2, ni5660}{157}{ }
+{371}{Jeszcze nie mieć oczów.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{372}{E:}{}{1}{}{0}{ }
+{373}{[W zamyśleniu] Tak, ale pod jednym warunkiem... Ten Garrick Stout musi zginąć.  Zabij go, a będę cię trenować.}{[W zamyśleniu] Tak, ale pod jednym warunkiem... Ten Garrick Stout musi zginąć.  Zabij go, a będę cię trenować.}{}{}{}{ }
+{374}{Jeśli go zabiję, to w zamian będziesz mnie trenować?}{}{5}{}{383}{ }
+{375}{Nie. W niczym mi nie zawinił.  Nie zrobię tego.}{}{5}{}{0}{ }
+{376}{Tak mu się chcesz zrewanżować? Musisz zginąć!}{}{5}{}{}{co, fl 32}
+{377}{Jak ja go zabić, to ty mnie trenować?}{}{-4}{}{383}{ }
+{378}{Nie. Ja nie gniewać się na Sir Gariik. Ja go nie zabić.}{}{-4}{}{0}{ }
+{379}{On cię załatwić! To ty musieć zginąć!}{}{-4}{}{}{co, fl 32}
+{380}{}{}{}{}{}{ }
+{381}{}{}{}{}{}{ }
+{382}{}{}{}{}{}{ }
+{383}{Oferuję ci trening mistrzowski, jeśli go zabijesz.}{Oferuję ci trening mistrzowski, jeśli go zabijesz.}{}{}{}{qu1116 1 }
+{384}{Zabiję go dla ciebie. }{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{385}{Nie zabijam na zlecenie - odmawiam.}{}{5}{}{157}{ }
+{386}{Och!  Ja chcieć być mistrz.  Ja go zabić. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{387}{Ja go nie zabić. Ja mówić nie.}{}{-4}{}{157}{ }
+{388}{}{}{}{}{}{ }
+{389}{}{}{}{}{}{ }
+{390}{}{}{}{}{}{ }
+{391}{}{}{}{}{}{ }
+{392}{[Śmieje się złośliwie] Przynieś mi jego oczy.  To będzie wystarczający dowód jego śmierci.}{[Śmieje się złośliwie] Przynieś mi jego oczy.  To będzie wystarczający dowód jego śmierci.}{}{}{}{ }
+{393}{Już są twoje.}{}{5}{}{0}{qu 1105 2 }
+{394}{E:}{}{5}{}{0}{ }
+{395}{Ja je zdobyć!}{}{-4}{}{0}{qu 1105 2 }
+{396}{E:}{}{1}{}{0}{ }
+{397}{}{}{}{}{}{ }
+{398}{}{}{}{}{}{ }
+{399}{}{}{}{}{}{ }
+{400}{[Osłupiał] Nie! Jak wielką cenę trzeba było zapłacić za mój wzrok!  Jak wielką cenę!  Nigdy bym od niej nie zażądał, aby poślubiła tego potwora!  ...On musi zginąć!  Ale udowodnił już swoją wyższość nade mną...  Wydajesz się być silny.  Zniszczysz tę podłą bestię?  Co ty na to?}{[Osłupiał] Nie!  ...Jak wielką cenę trzeba było zapłacić za mój wzrok!  Jak wielką cenę!  Nigdy bym od niej nie zażądał, aby poślubiła tego potwora!  ...On musi zginąć!  Ale udowodnił już swoją wyższość nade mną...  Wydajesz się być silna.  Zniszczysz tę podłą bestię?  Co ty na to?}{}{}{}{ }
+{401}{Jaką formę zapłaty proponujesz?}{}{5}{qu 1105 0}{353}{ }
+{402}{Już wcześniej proponowałeś zabicie Stouta.}{}{5}{qa 1105 1, qb 1105 2}{414}{ }
+{403}{Mam oczy Sir Garricka Stouta!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{404}{Ja mieć oczy!  Ja mieć oczy!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{405}{Nie. W niczym mi nie zawinił.  Nie zrobię tego.}{}{5}{}{0}{ }
+{406}{Tak mu się chcesz zrewanżować? Musisz zginąć!}{}{5}{}{}{co, fl 32}
+{407}{Co ty mi dać, jak ja go zabić?}{}{-4}{qu 1105 0}{353}{ }
+{408}{Ty już ze mną mówić o zabicie Stout.}{}{-4}{qa 1105 1, qb 1105 2}{414}{ }
+{409}{Jeszcze nie mam oczu Stouta.}{}{5}{qu1105 2, ni5660}{157}{ }
+{410}{Jeszcze nie mieć oczów.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{411}{Nie. Ja nie gniewać się na Sir Gariik. Ja go nie zabić.}{}{-4}{}{0}{ }
+{412}{On cię załatwić! To ty musieć zginąć!}{}{-4}{}{}{co, fl 32}
+{413}{E:}{}{1}{}{0}{ }
+{414}{Tak... I moja żądza zemsty nie jest teraz ani odrobinę mniejsza!  Zabij Stouta i przynieś mi na dowód jego oczy!  Zrób to, a wytrenuję cię na Mistrza Uników!}{Tak... I moja żądza zemsty nie jest teraz ani odrobinę mniejsza!  Zabij Stouta i przynieś mi na dowód jego oczy!  Zrób to, a wytrenuję cię na Mistrzynię Uników!}{}{}{}{ }
+{415}{Zabiję go dla ciebie i wrócę.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{416}{Nie zabijam na zlecenie - odmawiam.}{}{5}{}{0}{ }
+{417}{Och!  Ja chcieć być mistrz.  Ja go zabić. }{}{-4}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{418}{Ja go nie zabić. Ja mówić nie.}{}{-4}{}{0}{ }
+{419}{E:}{}{1}{}{0}{ }
+{420}{}{}{}{}{}{ }
+{421}{}{}{}{}{}{ }
+

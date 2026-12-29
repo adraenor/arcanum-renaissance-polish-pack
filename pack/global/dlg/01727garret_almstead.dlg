@@ -1,0 +1,236 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, panie. Czy jesteś miejscowym kowalem?}{}{5}{re 41, lf1 0}{23}{}
+{3}{Witaj, Garret. Czy możesz mi w czymś pomóc?}{}{5}{re 41, lf1 1}{33}{}
+{4}{To nie było uprzejme. Czy jesteś kowalem?}{}{5}{re -40, lf1 0}{23}{}
+{5}{Eee... tak. Garret, czy mogę cię o coś zapytać?}{}{5}{re -40, lf1 1}{27}{}
+{6}{Garret, czy nadal chcesz zwrócić szkatułkę za 50 monet?}{}{5}{lf4 1, qb1083 2}{134}{}
+{7}{Oto ustalone 80 monet za szkatułkę.}{}{5}{lf5 1, qb1083 2}{154}{$$ -80}
+{8}{Czy zastanowiłeś się nad tym? Czy obniżysz cenę za szkatułkę?}{}{5}{lf6 1, qb1083 2}{138}{}
+{9}{Garret, czy ty nadal oddać szkatułka za 50 monet?}{}{-4}{lf4 1, qb1083 2}{134}{}
+{10}{Ja mieć 80 monet. Ja zabrać szkatułka do pan Hallaway?}{}{-4}{lf5 1, qb1083 2}{154}{$$ -80}
+{11}{Ty już pomyśleć? Ty obniżyć cena za szkatułka?}{}{-4}{lf6 1, qb1083 2}{138}{}
+{12}{Ty kowal?}{}{-4}{re 41, lf1 0}{23}{}
+{13}{Hej, Garret... Ja zapytać o coś?}{}{-4}{re 41, lf1 1}{33}{}
+{14}{Ty kowal, złośliwcze?}{}{-4}{re -40, lf1 0}{23}{}
+{15}{Hej! To niegrzeczne, Garret... Ja móc o coś spytać?}{}{-4}{re -40, lf1 1}{27}{}
+{16}{I:}{}{1}{re -40, lf2 0}{0}{lf2 1, re -5}
+{17}{I:}{}{1}{re -40, lf2 1}{0}{co, fl 45}
+{18}{Chcę przejść szkolenie na poziom ekspercki w naprawie.}{}{5}{tr12-1}{39}{et12 216}
+{19}{Ja chcieć być ekspret naprawy.}{}{-4}{tr12-1}{39}{et12 216}
+{20}{Chcę przejść szkolenie na poziom ekspercki w ślusarstwie.}{}{5}{tr14-1}{39}{et14 193}
+{21}{Ja chcieć być ekspret szlusarstwa.}{}{-4}{tr14-1}{39}{et14 193}
+{22}{E:}{}{1}{}{0}{}
+{23}{Jestem. Nazywam się Garret Almstead.}{Jestem. Nazywam się Garret Almstead.}{}{}{}{lf1 1}
+{24}{Czy mogę cię o coś spytać, Garret?}{}{5}{}{27}{}
+{25}{Ja zapytać o coś?}{}{-4}{}{27}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{O co chodzi? Tylko szybko, bo nie mam całego dnia.}{O co chodzi? Tylko szybko, bo nie mam całego dnia.}{}{}{}{}
+{28}{T:12, 14, 15}{}{1}{}{39}{}
+{29}{U:12}{}{1}{}{39}{}
+{30}{[Więcej]}{}{1}{}{46}{}
+{31}{B:}{}{1}{}{39}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{W czym mogę ci pomóc, @pcname@?}{W czym mogę ci pomóc, @pcname@?}{}{}{}{}
+{34}{T:12, 14, 15}{}{1}{}{39}{}
+{35}{U:12}{}{1}{}{39}{}
+{36}{B:}{}{1}{}{39}{}
+{37}{[Więcej]}{}{1}{}{46}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Czego jeszcze potrzebujesz?}{Czego jeszcze potrzebujesz?}{}{}{}{}
+{40}{T:12, 14, 15}{}{1}{}{39}{}
+{41}{U:12}{}{1}{}{39}{}
+{42}{[Więcej]}{}{1}{}{46}{}
+{43}{B:}{}{1}{}{39}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{I:}{I:}{}{}{}{}
+{46}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{47}{Właśnie wracam z gospody, z rozmowy z panem Hallawayem...}{}{5}{qa1083 1, qb 1083 2}{70}{}
+{48}{Podobno przetrzymujesz własność pana Hallawaya, oberżysty.}{}{5}{qa1083 1, qb 1083 2}{70}{}
+{49}{Jak półork został miejscowym kowalem?}{}{5}{lf3 0}{55}{}
+{50}{C:}{}{1}{}{39}{}
+{51}{Ja rozmawiać z pan Hallaway w gospoda...}{}{-4}{qa1083 1, qb 1083 2}{70}{}
+{52}{Pan Hallaway mówić ty trzymać jego coś!}{}{-4}{qa1083 1, qb 1083 2}{70}{}
+{53}{Jak półork zostać kowal?}{}{-4}{lf3 0}{55}{}
+{54}{[Wstecz]}{}{1}{}{39}{}
+{55}{Często mnie o to pytają. Jako dziecko zostałem porzucony. Spędziłem kilka lat żyjąc na ulicach, grzebiąc w śmietnikach i kradnąc wszystko, czego potrzebowałem do przeżycia. Nigdy nie zatrzymywałem się na dłużej w jednym miejscu... póki nie zawędrowałem do Czarnokorzenia.}{Często mnie o to pytają. Jako dziecko zostałem porzucony. Spędziłem kilka lat żyjąc na ulicach, grzebiąc w śmietnikach i kradnąc wszystko, czego potrzebowałem do przeżycia. Nigdy nie zatrzymywałem się na dłużej w jednym miejscu... póki nie zawędrowałem do Czarnokorzenia.}{}{}{}{}
+{57}{Co takiego specjalnego było w Czarnokorzeniu?}{}{5}{}{60}{}
+{58}{Co się stało, gdy ty tu przybyć?}{}{-4}{}{60}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Poprzedni kowal, Gurney, nie miał żadnych dzieci, a chciał, aby ktoś dalej opiekował się interesem po jego śmierci. Więc zlitował się nade mną i zostałem jego uczniem. Musiałem ciężko pracować przez długie godziny, ale był wobec mnie uczciwy. Odszedł parę lat temu. Wciąż mi go brakuje.}{Poprzedni kowal, Gurney, nie miał żadnych dzieci, a chciał, aby ktoś dalej opiekował się interesem po jego śmierci. Więc zlitował się nade mną i zostałem jego uczniem. Musiałem ciężko pracować przez długie godziny, ale był wobec mnie uczciwy. Odszedł parę lat temu. Wciąż mi go brakuje.}{}{}{}{}
+{61}{No tak, ludzie umierają. Szkoda. Mam jeszcze jedno pytanie...}{}{5}{}{39}{re -5, lf3 1}
+{62}{Dość ciekawa historia. Mogę cię jeszcze o coś zapytać?}{}{5}{}{39}{lf3 1}
+{63}{O! Miałeś ciężkie życie. Przykro mi z powodu twojej straty.}{}{5}{}{67}{re +10, lf3 1}
+{64}{He-ee... To przykro. Ja zapytać o coś jeszcze?}{}{-4}{}{39}{re -5, lf3 1}
+{65}{To ciężkie życie. Przykro on umrzeć. Ty być dlatego smutny...}{}{-4}{}{67}{re +10, lf3 1}
+{66}{E:}{}{1}{}{0}{lf3 1}
+{67}{Wiesz... Większość ludzi ma mnie w nosie... Nazywają mnie cholernym mieszańcem i bękartem, i takie tam. Niektórzy nawet mówią mi to prosto w twarz. Rzadko się zdarza, aby ktoś przejął się mną na tyle, żeby powiedzieć mi dobre słowo. Dziękuję. Proszę... Masz, weź to. Sam zrobiłem ten drobiazg. To podarunek za twoją dobroć.}{Wiesz... Większość ludzi ma mnie w nosie... Nazywają mnie cholernym mieszańcem i bękartem, i takie tam. Niektórzy nawet mówią mi to prosto w twarz. Rzadko się zdarza, aby ktoś przejął się mną na tyle, żeby powiedzieć mi dobre słowo. Dziękuję. Proszę... Masz, weź to. Sam zrobiłem ten drobiazg. To podarunek za twoją dobroć.}{}{}{}{in -2824}
+{68}{Och... Dziękuję! Czy mogę cię jeszcze o coś zapytać?}{}{5}{}{39}{}
+{69}{O! Dzięki. Ja zapytać o coś jeszcze?}{}{-4}{}{39}{}
+{70}{Ależ z niego rozrzutnik! Założę się, że naopowiadał ci, jak próbuję wyciągnąć od niego za dużo pieniędzy za jego drogocenną szkatułkę, prawda? Ma najładniejszy lokal w mieście, a targuje się o parę monet...}{Ależ z niego rozrzutnik! Założę się, że naopowiadał ci, jak próbuję wyciągnąć od niego za dużo pieniędzy za jego drogocenną szkatułkę, prawda? Ma najładniejszy lokal w mieście, a targuje się o parę monet...}{}{}{}{}
+{71}{Wspominał o tym zdarzeniu. Możesz mi powiedzieć, co zaszło?}{}{5}{}{75}{}
+{72}{Więc przyniósł ci szkatułkę?}{}{5}{}{75}{}
+{73}{Taa. On mi mówić. On przynieść ci szkatułka, a ty ją trzymać.}{}{-4}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{Przyniósł mi tę szkatułkę do naprawy. Powiedział, że zatrzask się zacina, i poprosił, żebym go naprawił. Podałem szacunkową cenę 50 monet. Gdy już miałem szkatułkę, zauważyłem, że zawiasy są w złym stanie, więc je wymieniłem, a jeden z narożników był wyszczerbiony, więc go naprawiłem. Ostateczna cena wyniosła 137 monet.}{Przyniósł mi tę szkatułkę do naprawy. Powiedział, że zatrzask się zacina, i poprosił, żebym go naprawił. Podałem szacunkową cenę 50 monet. Gdy już miałem szkatułkę, zauważyłem, że zawiasy są w złym stanie, więc je wymieniłem, a jeden z narożników był wyszczerbiony, więc go naprawiłem. Ostateczna cena wyniosła 137 monet.}{}{}{}{}
+{76}{Więc naprawiłeś rzeczy, o które cię nie prosił?}{}{5}{}{82}{}
+{77}{Nie zlecił tych napraw, prawda?}{}{5}{}{82}{}
+{78}{Dla mnie to wygląda, jakbyś próbował go oszukać.}{}{5}{}{82}{}
+{79}{Ty naprawić rzeczy, których on ci nie kazać?}{}{-4}{}{82}{}
+{80}{Ja myśleć, ty próbować go oszukać...}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Słuchaj no. Jeśli coś robię, robię to dobrze. On zna jakość mojej pracy. Gdyby przynosił do mnie rzeczy, kiedy tylko zaczną się zużywać, naprawa nie kosztowałaby tyle pieniędzy! Dopóki nie zapłaci, szkatuła pozostanie pod kluczem w moim sklepie!}{Słuchaj no. Jeśli coś robię, to robię to dobrze. On zna jakość mojej pracy. Gdyby przynosił do mnie rzeczy, kiedy tylko zaczną się zużywać, naprawa nie kosztowałaby tyle pieniędzy! Dopóki nie zapłaci, szkatuła pozostanie pod kluczem w moim sklepie!}{}{}{}{}
+{83}{Czy pan Hallaway był przez te wszystkie lata dobrym klientem?}{}{5}{ch 7}{94}{}
+{84}{Czy pan Hallaway był przez te wszystkie lata dobrym klientem?}{}{5}{ch -6}{157}{}
+{85}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na -50}{177}{re -5}
+{86}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na 49}{138}{}
+{87}{Chcę tę szkatułkę... Czy muszę uciekać się do przemocy?...}{}{5}{na -50}{177}{re -5}
+{88}{Pan Hallaway dobry klient przedtem?}{}{-4}{ch 7}{94}{}
+{89}{Pan Hallaway dobry klient przedtem?}{}{-4}{ch -6}{157}{}
+{90}{[Groźnie] Ty lepiej oddać szkatułka... już.}{}{-4}{na -50}{177}{re -5}
+{91}{[Groźnie] Ty lepiej oddać szkatułka... już.}{}{-4}{na 49}{138}{}
+{92}{Ja chcieć to szkatułka. Ty dać, czy musieć cię walnąć?}{}{-4}{na -50}{177}{re -5}
+{93}{E:}{}{1}{}{0}{}
+{94}{No cóż, w zasadzie tak. Regularnie przynosi do mnie różne rzeczy. Zawsze płaci szybko. Nieźle mu się powodzi, no wiesz.}{No cóż, w zasadzie tak. Regularnie przynosi do mnie różne rzeczy. Zawsze płaci szybko. Nieźle mu się powodzi, no wiesz.}{}{}{}{}
+{95}{Czy czasem ci pomaga? Przysyłał ci innych klientów?}{}{5}{ch 11}{100}{}
+{96}{Więc gdyby się na ciebie pogniewał, mogłoby to poważnie zaszkodzić twoim interesom?}{}{5}{ch -10}{104}{}
+{97}{On ci pomagać? Dawać ci pracę od ludzi z gospody?}{}{-4}{ch 11}{100}{}
+{98}{To jak on zły na ciebie, to ty na tym tracić, nie tylko on?}{}{-4}{ch -10}{104}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Teraz, kiedy o tym wspominasz... Jeśli jego goście potrzebują, żeby im coś naprawić, zawsze czym prędzej przysyła ich do mnie.}{Teraz, kiedy o tym wspominasz... Jeśli jego goście potrzebują, żeby im coś naprawić, zawsze czym prędzej przysyła ich do mnie.}{}{}{}{}
+{101}{Więc gdyby się na ciebie pogniewał, mogłoby to poważnie zaszkodzić twoim interesom?}{}{5}{}{104}{}
+{102}{To jak on zły na ciebie, to ty na tym tracić, nie tylko on?}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Hmm. Chyba masz rację. Może trzeba będzie podreperować stosunki między nami. Jak mógłbym to zrobić?}{Hmm. Chyba masz rację. Może trzeba będzie podreperować stosunki między nami. Jak mógłbym to zrobić?}{}{}{}{}
+{105}{Cóż. Przede wszystkim, czemu nie dasz mi szkatułkę, a ja zaniosę ją do właściciela.}{}{5}{}{108}{}
+{106}{Jak ty mu dać szkatułka, on być znowu szczęśliwy.}{}{-4}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Za darmo!?!}{Za darmo!?!}{}{}{}{}
+{109}{Byłby to gest dobrej woli. Nie chcesz chyba stracić takiego klienta...}{}{5}{ch 15}{146}{re +5}
+{110}{Byłby to gest dobrej woli. Nie chcesz chyba stracić takiego klienta...}{}{5}{ch -14}{114}{re -5}
+{111}{Ty wtedy wypaść dobrze. Ty nie chcieć on nigdy nie wrócić, nie?}{}{-4}{ch 15}{146}{re +5}
+{112}{Ty wtedy wypaść dobrze. Ty nie chcieć on nigdy nie wrócić, nie?}{}{-4}{ch -14}{114}{re -5}
+{113}{E:}{}{1}{}{0}{}
+{114}{Nie ma mowy, żebym po tym całym trudzie oddał szkatułkę za darmo! Nie obchodzi mnie, czy stracę go jako klienta!}{Nie ma mowy, żebym po tym całym trudzie oddał szkatułkę za darmo! Nie obchodzi mnie, czy stracę go jako klienta!}{}{}{}{}
+{115}{Rozumiem. A gdybyś zgodnie z umową policzył mu tylko 50?}{}{5}{ch 11}{134}{}
+{116}{Rozumiem. A gdybyś zgodnie z umową policzył mu tylko 50?}{}{5}{ch 7, ch -10}{122}{re -5}
+{117}{Rozumiem. A gdybyś zgodnie z umową policzył mu tylko 50?}{}{5}{ch -6}{138}{re -10}
+{118}{Dobra. A może ty chcieć tylko 50, jak ty mówić na początek?}{}{-4}{ch 11}{134}{}
+{119}{Dobra. A może ty chcieć tylko 50, jak ty mówić na początek?}{}{-4}{ch 7, ch -10}{122}{re -5}
+{120}{Dobra. A może ty chcieć tylko 50, jak ty mówić na początek?}{}{-4}{ch -6}{138}{re -10}
+{121}{E:}{}{1}{}{0}{}
+{122}{Na pewno się na to nie zgodzę. Zbyt wiele czasu poświęciłem na tę naprawę. Nawet straciłem przez to zlecenie naprawy furmanki pana Werthera, tylko po to, żeby móc skończyć szkatułkę. Z drugiej strony, szkoda byłoby go stracić jako klienta. A jeśli obniżę cenę do 80 monet?}{Na pewno się na to nie zgodzę. Zbyt wiele czasu poświęciłem na tę naprawę. Nawet straciłem przez to zlecenie naprawy furmanki pana Werthera, tylko po to, żeby móc skończyć szkatułkę. Z drugiej strony, szkoda byłoby go stracić jako klienta. A jeśli obniżę cenę do 80 monet?}{}{}{}{lf5 1}
+{123}{To rozsądniejsza cena. Oto pieniądze. Zaniosę mu szkatułkę.}{}{5}{$$80}{154}{$$ -80}
+{124}{To zdecydowanie za dużo! Nie zgodzi się na to!}{}{5}{}{128}{}
+{125}{To lepiej. Masz. Ja mieć 80 monet. Ja zabrać pudełko.}{}{-4}{$$80}{154}{$$ -80}
+{126}{To za dużo! On tyle nie zapłacić!}{}{-4}{}{128}{}
+{127}{E:}{}{1}{}{0}{}
+{128}{W takim razie chyba będę miał własną zabytkową szkatułkę! Żegnaj!}{W takim razie chyba będę miał własną zabytkową szkatułkę! Żegnaj!}{}{}{}{}
+{129}{Czekaj! Może być 80. Trzymaj. Weź pieniądze, a ja wezmę dla niego szkatułkę.}{}{5}{$$80}{154}{$$ -80}
+{130}{Daj mi tę szkatułkę, Garrecie!}{}{5}{}{138}{}
+{131}{Czekaj! Ja dać 80. Masz. Ja zabrać szkatułka do niego.}{}{-4}{$$80}{154}{$$ -80}
+{132}{Ty dać mi szkatułka Garret!}{}{-4}{}{138}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{Sądzę, że mógłbym oddać szkatułkę za tę cenę. Straciłem zlecenie, naprawiając ją... Nie chciałbym stracić i tych pieniędzy. Ale sądzę, że jeszcze gorzej byłoby stracić takiego klienta jak pan Hallaway. Taa. Oddam ją, jeśli dostanę 50 monet, o których była mowa na początku.}{Sądzę, że mógłbym oddać szkatułkę za tę cenę. Straciłem zlecenie, naprawiając ją... Nie chciałbym stracić i tych pieniędzy. Ale sądzę, że jeszcze gorzej byłoby stracić takiego klienta jak pan Hallaway. Taa. Oddam ją, jeśli dostanę 50 monet, o których była mowa na początku.}{}{}{}{lf4 1}
+{135}{Z pewnością się ucieszy. Trzymaj. Oto pieniądze. Zaniosę mu szkatułkę.}{}{5}{$$50}{154}{$$ -50}
+{136}{On na pewno cieszyć. Ja mieć pieniądze. Ja zabrać szkatułka do niego.}{}{-4}{$$50}{154}{$$ -50}
+{137}{E:}{}{1}{}{0}{}
+{138}{Ha! Nie sądzę. Powiedz temu skąpcowi, że jeśli chce dostać swoją szkatułkę, musi zapłacić mi 137 monet... plus odsetki! Powiedz mu to!}{Ha! Nie sądzę. Powiedz temu skąpcowi, że jeśli chce dostać swoją szkatułkę, musi zapłacić mi 137 monet... plus odsetki! Powiedz mu to!}{}{}{}{lf6 1, lf5 0, lf4 0}
+{139}{Moje ostrzeżenie nic nie dało... Czas umierać!}{}{5}{}{}{co, fl 45}
+{140}{Bierz, niech będzie, zapłacę. To śmieszne! Tu jest 140 monet! [Płacisz mu.]}{}{5}{$$140}{171}{$$-140}
+{141}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na -50}{177}{re -5}
+{142}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na 49}{165}{re -5}
+{143}{Dosyć! Ja zabić cię i wziąć szkatułka! Durny Garret...}{}{-4}{}{}{co, fl 45}
+{144}{Tutaj. Ty wziąć monety. A ja oddać. Tu być 140! [Płacisz mu.]}{}{-4}{$$140}{171}{$$-140}
+{145}{F:}{}{1}{}{0}{}
+{146}{Naprawdę myślisz, że to pomoże?}{Naprawdę myślisz, że to pomoże?}{}{}{}{}
+{147}{Naprawdę tak sądzę. Daj mi ją. Przekażę mu szkatułkę wraz z twoimi pozdrowieniami.}{}{5}{}{151}{}
+{148}{To zdziała cuda. Pozwól, że oddam mu to jako prezent od ciebie.}{}{5}{}{151}{}
+{149}{Taaa! Dać szkatułka. Ja zabrać do niego. To być prezent od ciebie.}{}{-4}{}{151}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Dobra. Zabierz szkatułkę do pana Hallawaya i powiedz mu, że przepraszam za to nieporozumienie. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Dziękuję, @pcname@. Byłeś bardzo pomocny.}{Dobra. Zabierz szkatułkę do pana Hallawaya i powiedz mu, że przepraszam za to nieporozumienie. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Dziękuję, @pcname@. Byłaś bardzo pomocna.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{152}{Będzie wniebowzięty. Nie pożałujesz tego.}{}{5}{}{0}{}
+{153}{On być szczęśliwy. Dzięki.}{}{-4}{}{0}{}
+{154}{No dobrze. Zabierz szkatułkę do pana Hallawaya. Powiedz mu, że przepraszam za to nieporozumienie i mam nadzieję, że znów będziemy mogli robić interesy. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz.}{No dobrze. Zabierz szkatułkę do pana Hallawaya. Powiedz mu, że przepraszam za to nieporozumienie i mam nadzieję, że znów będziemy mogli robić interesy. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{155}{Dostarczę mu to. Dziękuję.}{}{5}{}{0}{}
+{156}{Dzięki. Ja zabrać do niego.}{}{-4}{}{0}{}
+{157}{Nie obchodzi mnie, jakim był klientem. Jeśli mi nie zapłaci, nie dostanie z powrotem swojej szkatułki!}{Nie obchodzi mnie, jakim był klientem. Jeśli mi nie zapłaci, nie dostanie z powrotem swojej szkatułki!}{}{}{}{}
+{158}{Daj spokój... Bądź rozsądny... Czemu nie obniżysz trochę ceny?}{}{5}{}{138}{}
+{159}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na -50}{177}{re -5}
+{160}{[Groźnie] Radzę ci oddać mu tę szkatułkę... i to natychmiast.}{}{5}{na 49}{165}{re -5}
+{161}{Proszę... Ty być miły. Obniżyć cena?}{}{-4}{}{138}{}
+{162}{[Groźnie] Ty lepiej oddać szkatułka... już.}{}{-4}{na -50}{177}{re -5}
+{163}{[Groźnie] Ty lepiej oddać szkatułka... już.}{}{-4}{na 49}{165}{re -5}
+{164}{E:}{}{1}{}{0}{}
+{165}{Zapłaci pełną cenę... i koniec dyskusji!}{Zapłaci pełną cenę... i koniec dyskusji!}{}{}{}{}
+{166}{Dobra! Może przemoc pomoże...}{}{5}{}{}{co, fl 45}
+{167}{Dosyć! Ja zabić cię i wziąć szkatułka!}{}{-4}{}{}{co, fl 45}
+{168}{Dobra! Oto 150 monet. To powinno pokryć koszty. Dawaj szkatułkę!}{}{5}{$$150}{171}{$$ -150}
+{169}{Dobra! Masz 150. To być dość! Daj szkatułka, ja ją zwrócić!}{}{-4}{$$150}{171}{$$ -150}
+{170}{F:}{}{1}{}{0}{}
+{171}{Tak znacznie lepiej! Trochę rekompensaty za moje kłopoty, co? Dalej, zabierz szkatułkę do pana Hallawaya. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Powiedz mu, żeby następnym razem lepiej przyszedł sam spłacić swoje długi, zamiast przysyłać jakiegoś sługusa!}{Tak znacznie lepiej! Trochę rekompensaty za moje kłopoty, co? Dalej, zabierz szkatułkę do pana Hallawaya. Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Powiedz mu, żeby następnym razem lepiej przyszedł sam spłacić swoje długi, zamiast przysyłać jakąś sługuskę!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{172}{Żegnam!}{}{5}{}{0}{}
+{173}{Ja wziąć szkatułka i iść!}{}{-4}{}{0}{}
+{174}{Dosyć! To już o jedną obelgę za dużo...}{}{5}{}{}{co, fl 45}
+{175}{Dosyć! Obrazić mnie za dużo!}{}{-4}{}{}{co, fl 45}
+{176}{E:}{}{1}{}{0}{}
+{177}{Grozisz mi?!}{Grozisz mi?!}{}{}{}{}
+{178}{[Groźnie] Żebyś wiedział... }{}{5}{}{184}{re -10}
+{179}{[Groźnie] A, rozumiemy się. A teraz dawaj szkatułkę!}{}{5}{}{184}{re -10}
+{180}{A zdawało mi się, że był bardzo dobrym klientem. A może nie.}{}{5}{}{94}{}
+{181}{Ja myśleć on dobry klient. Pewnie pomylić.}{}{-4}{}{94}{}
+{182}{[Groźnie] Taa, zara to zrobić...}{}{-4}{}{184}{re -10}
+{183}{E:}{}{1}{}{184}{}
+{184}{[Ze zmartwioną miną] Słuchaj. Nie chcę kłopotów. Ostatnie, czego mi trzeba, to straż na karku... Ale nie mogę mu oddać szkatułki za darmo... Naprawa kosztowała mnie pieniądze... Przez to, że szkatułka nie była gotowa, przepadło mi inne zlecenie... Nie możemy pozwolić, żeby bogaci tak nami rządzili... Po prostu nie możemy!}{[Ze zmartwioną miną] Słuchaj. Nie chcę kłopotów. Ostatnie, czego mi trzeba, to straż na karku... Ale nie mogę mu oddać szkatułki za darmo... Naprawa kosztowała mnie pieniądze... Przez to, że szkatułka nie była gotowa, przepadło mi inne zlecenie... Nie możemy pozwolić, żeby bogaci tak nami rządzili... Po prostu nie możemy!}{}{}{}{}
+{185}{Albo dajesz szkatułkę, albo będziesz miał masę kłopotów.}{}{5}{}{190}{re -5}
+{186}{Nie obchodzą mnie twoje drobne problemy. Daj mi szkatułkę!}{}{5}{}{190}{re -5}
+{187}{Albo ty dać szkatułka, albo będzie masa kłopotów.}{}{-4}{}{190}{re -5}
+{188}{Nie interesować się twoimi problemy. Daj szkatułka!}{}{-4}{}{190}{re -5}
+{189}{E:}{}{1}{}{0}{}
+{190}{Dobra! Bierz! Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Zabieraj szkatułkę i wynoś się!}{Dobra! Bierz! Jest w kufrze, obok drzwi do mojej sypialni. Oto klucz. Zabieraj szkatułkę i wynoś się!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{191}{Tak znacznie lepiej! Miło się z tobą robi interesy, Garret.}{}{5}{}{0}{}
+{192}{To lepiej. To cześć, Garret.}{}{-4}{}{0}{}
+{193}{Taa... Mogę to zrobić. Ale chcę 500 monet z góry jako opłatę za szkolenie. }{Taa... Mogę to zrobić. Ale chcę 500 monet z góry jako opłatę za szkolenie. }{}{}{}{}
+{194}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk14 9}{207}{}
+{195}{Dobra. Zaczynajmy.}{}{5}{$$500, sk14 9}{207}{}
+{196}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk14 -8}{203}{}
+{197}{Dobra. Zaczynajmy.}{}{5}{$$500, sk14 -8}{203}{}
+{198}{Muszę pójść po więcej pieniędzy. Żegnaj.}{}{5}{$$-499}{0}{}
+{199}{Hę...? Dobra. Ja już móc zaczynać.}{}{-4}{$$500, sk14 9}{207}{}
+{200}{Hę... Dobra. Ja już móc zaczynać.}{}{-4}{$$500, sk14 -8}{203}{}
+{201}{Hę... Ja przynieść więcej pieniędzy. Wrócić potem.}{}{-4}{$$-499}{0}{}
+{202}{F:}{}{1}{}{0}{}
+{203}{Chwileczkę... [Przygląda ci się dokładnie.] Z pewnością masz JAKIEŚ pojęcie o ślusarstwie, ale nie sądzę, żebyś był gotów na awans na eksperta. Idź się podszkolić, a potem porozmawiamy.}{Chwileczkę... [Przygląda ci się dokładnie.] Z pewnością masz JAKIEŚ pojęcie o ślusarstwie, ale nie sądzę, żebyś była gotowa na awans na eksperta. Idź się podszkolić, a potem porozmawiamy.}{}{}{}{}
+{204}{Dobrze. Wrócę niedługo.}{}{5}{}{0}{}
+{205}{Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{206}{F:}{}{1}{}{0}{}
+{207}{Dzięki! [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Przedstawia ci szczegóły budowy i działania różnych mechanizmów zamków.] No dobrze, @pcname@. Teraz jesteś ekspertem ślusarstwa. Dziękuję za pieniądze.}{Dzięki! [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Przedstawia ci szczegóły budowy i działania różnych mechanizmów zamków.] No dobrze, @pcname@. Teraz jesteś ekspertką ślusarstwa. Dziękuję za pieniądze.}{}{}{}{tr14 2, $$-500, rq2183}
+{208}{Dziękuję. A gdzie znajdę Mistrza Ślusarstwa?}{}{5}{}{210}{}
+{209}{Dzięki. A gdzie być mistrz od zamków?}{}{-4}{}{210}{}
+{210}{He! [Wygląda na nieco rozbawionego.] Wiem, gdzie możesz go znaleźć! J.T. Morgan jest osobą, której szukasz. Łatwo go teraz znaleźć, bo odsiaduje wyrok dożywocia w kaladońskim więzieniu. Powodzenia w drodze do mistrzostwa!}{He! [Wygląda na nieco rozbawionego.] Wiem, gdzie możesz go znaleźć! J.T. Morgan jest osobą, której szukasz. Łatwo go teraz znaleźć, bo odsiaduje wyrok dożywocia w kaladońskim więzieniu. Powodzenia w drodze do mistrzostwa!}{}{}{}{ru2173}
+{211}{Cóż... z tym może być ciężko. Mimo wszystko dziękuję. Żegnaj.}{}{5}{}{0}{}
+{212}{To brzmi, jakby mogło mi się przydać! Dzięki za szkolenie. Żegnaj.}{}{5}{}{0}{}
+{213}{O! To niedobrze. Hmm... Dzięki za nauka. Pa pa.}{}{-4}{}{0}{}
+{214}{Yhy... Może ja potrzebować szczęścia! Dzięki za nauka. Ja teraz iść. Pa pa.}{}{-4}{}{0}{}
+{215}{E:}{}{1}{}{0}{}
+{216}{Taa... Mogę to zrobić. Ale chcę 500 monet z góry, jako opłatę za szkolenie. }{Taa... Mogę to zrobić. Ale chcę 500 monet z góry, jako opłatę za szkolenie. }{}{}{}{}
+{217}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk12 9}{230}{}
+{218}{Dobra. Zaczynajmy.}{}{5}{$$500, sk12 9}{230}{}
+{219}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk12 -8}{226}{}
+{220}{Dobra. Zaczynajmy.}{}{5}{$$500, sk12 -8}{226}{}
+{221}{Muszę pójść po więcej pieniędzy. Żegnam.}{}{5}{$$-499}{0}{}
+{222}{Hę... Dobra. Ja już móc zaczynać.}{}{-4}{$$500, sk12 9}{230}{}
+{223}{Hę... Dobra. Ja już móc zaczynać.}{}{-4}{$$500, sk12 -8}{226}{}
+{224}{Hę... Ja znaleźć więcej pieniędzy. Wrócić potem.}{}{-4}{$$-499}{0}{}
+{225}{F:}{}{1}{}{0}{}
+{226}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się dokładnie.] Z pewnością masz JAKIEŚ pojęcie o naprawie, ale nie sądzę, żebyś był gotów na awans na eksperta. Idź się podszkolić, a potem porozmawiamy.}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się dokładnie.] Z pewnością masz JAKIEŚ pojęcie o naprawie, ale nie sądzę, żebyś była gotowa na awans na eksperta. Idź się podszkolić, a potem porozmawiamy.}{}{}{}{}
+{227}{Dobrze. Wrócę niedługo.}{}{5}{}{0}{}
+{228}{Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{229}{F:}{}{1}{}{0}{}
+{230}{Dzięki. [Bierze od ciebie pieniądze.] Pozwól, że pokażę ci parę sztuczek... [Poszerza twoją wiedzę o naprawianiu różnych urządzeń.] W porządku, @pcname@. Teraz jesteś ekspertem w naprawie. Dziękuję za pieniądze.}{Dzięki. [Bierze od ciebie pieniądze.] Pozwól, że pokażę ci parę sztuczek... [Poszerza twoją wiedzę o naprawianiu różnych urządzeń.] W porządku, @pcname@. Teraz jesteś ekspertką w naprawie. Dziękuję za pieniądze.}{}{}{}{tr12 2, $$-500}
+{231}{Dziękuję. A teraz, gdzie znajdę Mistrza Naprawy?}{}{5}{}{233}{}
+{232}{Dzięki. A gdzie być Mistrz Naprawa?}{}{-4}{}{233}{}
+{233}{Musisz znaleźć Hieronima Maxima. Ma wielką fabrykę w Kaladonie. Warto ją zobaczyć.}{Musisz znaleźć Hieronima Maxima. Ma wielką fabrykę w Kaladonie. Warto ją zobaczyć.}{}{}{}{ru2171}
+{234}{Nie mogę się doczekać, aż ją zobaczę. Dziękuję i do widzenia.}{}{5}{}{0}{}
+{235}{Ooo! Ja chcieć zobaczyć! Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{236}{E:}{}{1}{}{0}{}
+

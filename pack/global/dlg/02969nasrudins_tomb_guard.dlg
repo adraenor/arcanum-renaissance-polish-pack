@@ -1,0 +1,23 @@
+{1}{Stać! Co cię tu sprowadza, przyjacielu?}{Stać! Co cię tu sprowadza, przyjaciółko?}{}{}{}{}
+{2}{Ciekawi mnie, dokąd prowadzą te drzwi...}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Gdzie te drzwi prowadzić?}{}{-4}{lf1 0}{10}{lf1 1}
+{4}{Chcę zobaczyć grobowiec Nasrudina...}{}{5}{lf1 1}{-2}{}
+{5}{Kcem zobaczyć grobowiec naz-ruu-dina!}{}{-4}{lf1 1}{-2}{}
+{6}{E:}{}{1}{}{0}{}
+{10}{Te drzwi prowadzą do Grobowca Nasrudina.}{Te drzwi prowadzą do Grobowca Nasrudina.}{}{}{}{}
+{11}{Rozumiem. Mogę wejść i go obejrzeć?}{}{5}{}{20}{}
+{12}{Och! Kcem wejść i obczaić!}{}{-4}{}{20}{}
+{13}{E:}{}{1}{}{0}{}
+{20}{Przykro mi, ale poza Starszyzną Kościoła jedynie bracia i siostry Panarii odbywający pielgrzymkę mają prawo zobaczyć szczątki, a tych nie widzieliśmy już od bardzo, ale to bardzo dawna...}{Przykro mi, ale poza Starszyzną Kościoła jedynie bracia i siostry Panarii odbywający pielgrzymkę mają prawo zobaczyć szczątki, a tych nie widzieliśmy już od bardzo, ale to bardzo dawna...}{}{}{}{}
+{21}{Och... Ale, uch, ja też odbywam pielgrzymkę! Chcę tylko zobaczyć szczątki...}{}{5}{}{-2}{}
+{22}{Umm... Ja pielgrzymować!}{}{-4}{}{-2}{}
+{23}{E:}{}{1}{}{0}{}
+{50}{[Przygląda ci się.] Oczywiście, bracie! Minęło już tyle lat, odkąd widzieliśmy kogoś w Szatach Pielgrzyma! Witamy cię z radością. Prosimy tylko, żeby nie dotykać świętych szczątków naszego mistrza... możesz przebywać w grobowcu tak długo, jak tylko zechcesz...}{[Przygląda ci się.] Oczywiście, siostro! Minęło już tyle lat, odkąd widzieliśmy kogoś w Szatach Pielgrzyma! Witamy cię z radością. Prosimy tylko, żeby nie dotykać świętych szczątków naszego mistrza... możesz przebywać w grobowcu tak długo, jak tylko zechcesz...}{}{}{}{gf2730 1}
+{51}{Dziękuję.}{}{5}{}{-14}{}
+{52}{Dzienki!}{}{-4}{}{-14}{}
+{55}{Niech ci towarzyszy duch Nasrudina...}{Niech ci towarzyszy duch Nasrudina...}{}{}{}{}
+{100}{Przykro mi, ale nie nosisz Szat Pielgrzyma. Nie lubię też, gdy ktoś mnie okłamuje, nieznajomy. Lepiej już idź. Życzę ci dobrego dnia...}{Przykro mi, ale nie nosisz Szat Pielgrzyma. Nie lubię też, gdy ktoś mnie okłamuje, nieznajoma. Lepiej już idź. Życzę ci dobrego dnia...}{}{}{}{}
+{101}{E:}{}{1}{}{0}{}
+{150}{Przykro mi, ale nie wszyscy macie na sobie Szaty Pielgrzyma. Tak jak powiedziałem, tylko pielgrzymi mogą oglądać grobowiec. Życzę wam dobrego dnia...}{Przykro mi, ale nie wszyscy macie na sobie Szaty Pielgrzyma. Tak jak powiedziałem, tylko pielgrzymi mogą oglądać grobowiec. Życzę wam dobrego dnia...}{}{}{}{}
+{151}{E:}{}{1}{}{0}{}
+

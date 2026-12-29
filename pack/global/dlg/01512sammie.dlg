@@ -1,0 +1,233 @@
+{1}{I:}{I:}{}{}{}{lf 1 0, lf2 0, lf3 0, lf5 0, lf11 0, lf 7 0, lf 12 0, lf 19 0, re 35}
+{2}{Witaj, hm... miło mi...}{}{5}{lf 15 0, qb1094 0}{25}{lf 15 1}
+{3}{Przepraszam, ale czy byłbyś łaskaw przemyśleć tę wypowiedź?}{}{5}{ps 15, lf0 0}{18}{lf0 1}
+{4}{Przepraszam, ale czy byłbyś łaskaw przemyśleć tę wypowiedź?}{}{5}{ps -14, lf0 0}{25}{lf0 1}
+{5}{Humor ci dzisiaj dopisuje, czyż nie, Sammie?}{}{5}{lf 9 1, qb1094 1}{103}{}
+{6}{Jak widzisz, udało mi się zrobić to, o co prosiłeś.}{}{5}{qu 1094 2, lf14 0}{-2}{lf14 1}
+{7}{Czy już jesteś zadowolony?}{}{5}{qu 1094 2, lf 14 1}{-2}{}
+{8}{Zastanawiam się nad tym, o czym rozmawialiśmy.}{}{5}{qu 1094 1}{165}{}
+{9}{Jak zwykle, miło jest cię spotkać, Sammie...}{}{5}{qa 1094 4}{103}{}
+{10}{Aha, proszę pana... ja mówić cześć!}{}{-4}{lf 15 0, qb1094 0}{25}{lf 15 1}
+{11}{He he he, Sammie. Ty zabawny mały człowiek.}{}{-4}{lf 9 1, qb1094 1}{103}{}
+{12}{Ja robić co ty mówić.}{}{-4}{qu 1094 2, lf14 0}{-2}{lf14 1}
+{13}{Ja już zrobić więcej, jak ty mówić. Ty tera szczęśliwy?}{}{-4}{qu 1094 2, lf 14 1}{-2}{}
+{14}{Ja chcieć mówić o co ty mówić do ja.}{}{-4}{qu 1094 1}{165}{}
+{15}{Jak zwykle, miło cię widzieć, Sammie...}{}{-4}{qa 1094 4}{103}{}
+{16}{I:}{}{1}{}{25}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{Nie! Ludzie tacy jak ty przyprawiają mnie o mdłości. Zawsze się puszycie, jakbyście byli lepsi od innych! Możesz sobie skoczyć do rzeki, nic mnie to nie obchodzi!}{Nie! Ludzie tacy jak ty przyprawiają mnie o mdłości. Zawsze się puszycie, jakbyście byli lepsi od innych! Możesz sobie skoczyć do rzeki, nic mnie to nie obchodzi!}{}{}{}{}
+{19}{Za to ty jesteś światłym wzorem, który wszyscy inni powinni naśladować?}{}{5}{}{22}{}
+{20}{I:}{}{5}{}{25}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Och, jak szybko osądzasz innych! Ach, wstydź się! Ty zadufany w sobie, pretensjonalny, tępy głupcze!}{Och, jak szybko osądzasz innych! Ach, wstydź się! Ty zadufana w sobie, pretensjonalna, tępa, zakuta pało!}{}{}{}{}
+{23}{I:}{}{5}{}{25}{}
+{24}{E:}{}{5}{}{0}{}
+{25}{I:}{I:}{}{}{}{re 40}
+{26}{I:}{}{1}{}{34}{}
+{27}{Przynajmniej starajmy się zachowywać jak cywilizowani ludzie!}{}{5}{}{34}{}
+{28}{A:}{}{1}{}{0}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Zastanawiam się nad tym, o czym rozmawialiśmy.}{}{5}{qu 1094 1}{165}{}
+{31}{Ja chcieć mówić z ty o co ty mówić do ja.}{}{-4}{qu 1094 1}{165}{}
+{32}{}{}{}{}{}{}
+{33}{}{}{}{}{}{}
+{34}{I:}{I:}{}{}{}{re 45}
+{35}{I:}{}{1}{}{43}{}
+{36}{Proszę, przestań.}{}{5}{}{43}{}
+{37}{A:}{}{1}{}{0}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{}{}{}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{I:}{I:}{}{}{}{re 50}
+{44}{Proszę, już wystarczy.}{}{5}{}{25}{}
+{45}{I:}{}{1}{}{51}{}
+{46}{A:}{}{1}{}{0}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{}{}{}{}{}{}
+{49}{}{}{}{}{}{}
+{50}{}{}{}{}{}{}
+{51}{I:}{I:}{}{}{}{re 55}
+{52}{Proszę, powstrzymaj się od obrażania mnie.}{}{5}{}{33}{}
+{53}{I:}{}{1}{}{59}{}
+{54}{A:}{}{1}{}{0}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{}{}{}{}{}{}
+{57}{}{}{}{}{}{}
+{58}{}{}{}{}{}{}
+{59}{I:}{I:}{}{}{}{re 60}
+{60}{I:}{}{1}{}{59}{}
+{61}{Wiesz co? Myślę, że ty naprawdę lubisz obrażać ludzi.}{}{5}{lf4 0}{67}{lf4 1}
+{62}{Ja myśleć ty się dobrze bawić... Nabijać się z ludzie.}{}{-4}{lf4 0}{67}{lf4 1}
+{63}{Dobra, wystarczy!}{}{5}{lf4 1}{103}{}
+{64}{Dobra, Sammie, ja musieć o coś rozmawiać.}{}{-4}{lf4 1}{103}{}
+{65}{F:}{}{1}{}{0}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{[Uśmiecha się od ucha do ucha.] Cha cha cha, a więc odkryłeś mój sekret, przyjacielu! To prawda! Niech mi bogowie przebaczą, ale nie potrafię się powstrzymać od przekomarzania się z pospolitymi ludźmi. Jednak ty wydajesz się do nich nie należeć.  Nazywam się Sammie White, ale ludzie mówią do mnie po prostu Sammie. A jak ty się nazywasz?}{[Uśmiecha się od ucha do ucha.] Cha cha cha, a więc odkryłaś mój sekret, przyjaciółko! To prawda! Niech mi bogowie przebaczą, ale nie potrafię się powstrzymać od przekomarzania się z pospolitymi ludźmi. Jednak ty wydajesz się do nich nie należeć.  Nazywam się Sammie White, ale ludzie mówią do mnie po prostu Sammie. A jak ty się nazywasz?}{}{}{}{lf9 1, re 75}
+{68}{Jestem @pcname@.}{}{5}{}{80}{}
+{69}{Wolę, jak na razie, nie wyjawiać swojego imienia.}{}{5}{sk 5 18, lf6 0}{74}{lf6 1}
+{70}{Wolę, jak na razie, nie wyjawiać swojego imienia.}{}{5}{sk 5 -17, lf6 0}{77}{lf6 1}
+{71}{Ja @pcname@.}{}{-4}{}{80}{}
+{72}{Ja ci nie mówić moja imienia.}{}{-4}{sk 5 18, lf6 0}{74}{lf6 1}
+{73}{Ja ci nie mówić moja imienia.}{}{-4}{sk 5 -17, lf6 0}{77}{lf6 1}
+{74}{W zupełności cię rozumiem, przyjacielu. W naszej pracy trzeba zachować ostrożność.}{W zupełności cię rozumiem, przyjaciółko. W naszej pracy trzeba zachować ostrożność.}{}{}{}{}
+{75}{Tak, oczywiście.}{}{5}{}{80}{}
+{76}{Ano.}{}{-4}{}{80}{}
+{77}{W pełni to rozumiem, przyjacielu.}{W pełni to rozumiem, przyjaciółko.}{}{}{}{}
+{78}{To dobrze.}{}{5}{}{80}{}
+{79}{To być dobrze!}{}{-4}{}{80}{}
+{80}{[Ziewa.] Znudziła mnie ta rozmowa. Czego chcesz?}{[Ziewa.] Znudziła mnie ta rozmowa. Czego chcesz?}{}{}{}{}
+{81}{Czym się zajmujesz?}{}{5}{sk 5 -17, lf7 0, qb 1094 1}{93}{lf7 1}
+{82}{Czym się zajmujesz?}{}{5}{sk 5 18, lf7 0,  qb 1094 1}{96}{lf7 1}
+{83}{Dlaczego obrażanie ludzi sprawia ci przyjemność?}{}{5}{lf12 0, qb 1094 1}{115}{lf12 1}
+{84}{Czy zgodzisz się wyszkolić mnie na lepszego kieszonkowca?}{}{5}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{85}{R:($0, 1040-1049)}{}{5}{lf13 0}{80}{lf13 1}
+{86}{Co ty robić, mały gość?}{}{-4}{sk 5 -17, lf7 0, qb 1094 1}{93}{lf7 1}
+{87}{Co ty robić, mały gość?}{}{-4}{sk 5 18, lf7 0,  qb 1094 1}{96}{lf7 1}
+{88}{Czemu ty niemiły dla ludzie? }{}{-4}{lf12 0, qb 1094 1}{115}{lf12 1}
+{89}{Proszę ty uczyć ja... ja chcieć być lepszy kieszonkowiec.}{}{-4}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{90}{R:($0, 1040-1049)}{}{-4}{lf13 0}{80}{lf13 1}
+{91}{C:}{}{1}{lf 19 0}{80}{lf 19 1}
+{92}{E:}{}{1}{}{0}{re 50}
+{93}{Cóż, tak dokładnie to trudno powiedzieć, a poza tym to nie twój interes! Idź już sobie albo znowu zacznę cię wyzywać!}{Cóż, tak dokładnie to trudno powiedzieć, a poza tym to nie twój interes! Idź już sobie albo znowu zacznę cię wyzywać!}{}{}{}{}
+{94}{I:}{}{1}{}{59}{re 50}
+{95}{E:}{}{1}{}{0}{re 50}
+{96}{Pan ma zaszczyt rozmawiać z największym żyjącym kieszonkowcem w całym Arcanum! Jestem najlepszy! Nikt mnie nigdy nie przyłapał i nikomu to się nigdy nie uda. Staram się być skromny, ale to trudne, gdy się jest tak dobrym jak ja.}{Pani ma zaszczyt rozmawiać z największym żyjącym kieszonkowcem w całym Arcanum! Jestem najlepszy! Nikt mnie nigdy nie przyłapał i nikomu to się nigdy nie uda. Staram się być skromny, ale to trudne, gdy się jest tak dobrym jak ja.}{}{}{}{lf10 1}
+{97}{W jaki sposób zostałeś Mistrzem?}{}{5}{}{188}{}
+{98}{Czy zgodzisz się wyszkolić mnie na lepszego kieszonkowca?}{}{5}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{99}{Dzięki, miło było z tobą pogadać, ale muszę już iść.}{}{5}{}{0}{re 50}
+{100}{Jak ty się nauczyć kraść rzeczy, panie?}{}{-4}{}{188}{}
+{101}{Proszę, ty uczyć mnie... ja chcieć lepiej po cichu podkradać.}{}{-4}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{102}{Ja mówić pa pa, mały przyjaciel.}{}{-4}{}{0}{re 50}
+{103}{Cóż, nasza konwersacyjka była przyjemną odmianą po tych wszystkich przyziemnych sprawach, które muszę znosić tu, w Tarancie. Co takiego ode mnie chciałeś? Zdaje się, że zapomniałem. [Ziewa.]}{Cóż, nasza konwersacyjka była przyjemną odmianą po tych wszystkich przyziemnych sprawach, które muszę znosić tu, w Tarancie. Co takiego ode mnie chciałaś? Zdaje się, że zapomniałem. [Ziewa.]}{}{}{}{}
+{104}{Czym się zajmujesz?}{}{5}{sk 5 -9, lf7 0}{93}{lf7 1}
+{105}{Czym się zajmujesz?}{}{5}{sk 5 10, lf7 0, me 0}{96}{lf7 1}
+{106}{Dlaczego obrażanie ludzi sprawia ci przyjemność?}{}{5}{lf12 0}{115}{lf12 1}
+{107}{Chcę z tobą jeszcze porozmawiać o szkoleniu.}{}{5}{lf18 1, qb 1094 1}{130}{}
+{108}{Co ty robić, mały człowiek?}{}{-4}{sk 5 -9, lf7 0}{93}{lf7 1}
+{109}{Co ty robić, mały człowiek?}{}{-4}{sk 5 10, lf7 0, me 0}{96}{lf7 1}
+{110}{Czemu ty niemiły dla ludzie? }{}{-4}{lf12 0}{115}{lf12 1}
+{111}{Ja chcieć mówić z ty o co ty mówić do ja o szkolić.}{}{-4}{lf18 1, qb 1094 1}{130}{}
+{112}{R:($0, 1040-1049)}{}{1}{lf13 0}{80}{lf13 1}
+{113}{E:}{}{1}{}{0}{re 50}
+{114}{}{}{}{}{}{}
+{115}{Dlaczego? A dlaczego nie?! Tarant miało podobno być centrum świata!  Cóż, Sammie ci mówi, że wcale nie jest tak wspaniale. Tak naprawdę, to okazuje się, że jest tu po prostu drętwo. A tutejsi ludzie to głównie banda aroganckich niemrawych nudziarzy.}{Dlaczego? A dlaczego nie?! Tarant miało podobno być centrum świata!  Cóż, Sammie ci mówi, że wcale nie jest tak wspaniale. Tak naprawdę, to okazuje się, że jest tu po prostu drętwo. A tutejsi ludzie to głównie banda aroganckich niemrawych nudziarzy.}{}{}{}{}
+{116}{Zdaje się, że masz silne antyspołeczne skłonności.}{}{5}{}{80}{}
+{117}{Hmm... mów dalej.}{}{5}{}{120}{}
+{118}{Ty mieć chora głowa. Ty potrzebować doktora.}{}{-4}{}{80}{}
+{119}{Ja rozumieć co ty mówić.}{}{-4}{}{120}{}
+{120}{Tylko spójrz na tych wszystkich sztywnych i zawsze poprawnych ludzi dookoła. Wszyscy ubrani według najnowszej mody! Każdy myśli, że jest lepszy od pozostałych! Aż mnie dławi!}{Tylko spójrz na tych wszystkich sztywnych i zawsze poprawnych ludzi dookoła. Wszyscy ubrani według najnowszej mody! Każdy myśli, że jest lepszy od pozostałych! Aż mnie dławi!}{}{}{}{}
+{121}{Nie jest się aroganckim przez samo noszenie czystych ubrań.}{}{5}{}{80}{}
+{122}{Rozumiem...}{}{5}{}{125}{}
+{123}{Ja myśleć ładni ludzie nie źli ludzie... Ty zły.}{}{-4}{}{80}{}
+{124}{Aha...}{}{-4}{}{125}{}
+{125}{Wszyscy oni są grubi i bogaci. Co więcej, myślą tylko o tym, jak stać się jeszcze grubszymi i bogatszymi! To odrażające. [W tej chwili wydaje się być bardzo dumny z siebie.] Więc staram się pokazać im, gdzie ich miejsce. No wiesz, tu na dole, w rynsztoku, razem z nami!}{Wszyscy oni są grubi i bogaci. Co więcej, myślą tylko o tym, jak stać się jeszcze grubszymi i bogatszymi! To odrażające. [W tej chwili wydaje się być bardzo dumny z siebie.] Więc staram się pokazać im, gdzie ich miejsce. No wiesz, tu na dole, w rynsztoku, razem z nami!}{}{}{}{}
+{126}{Dzięki, pomyślę nad tym co powiedziałeś.}{}{5}{}{80}{}
+{127}{To brudna robota, ale ktoś ją musi wykonywać.}{}{5}{}{80}{}
+{128}{[Ziewnięcie] Ja chcieć spać.}{}{-4}{}{80}{}
+{129}{Ty mądry mały człowiek. Ja też myśleć tak jak ty.}{}{-4}{}{80}{}
+{130}{[Wyraźnie nie jest tobą zainteresowany.] Szkolenie jest takie nudne. Wolałbym się nie zajmować niekompetentnymi uczniami, bez obrazy. Jaki jest twój obecny poziom umiejętności kradzieży kieszonkowej?}{[Wyraźnie nie jest tobą zainteresowany.] Szkolenie jest takie nudne. Wolałbym się nie zajmować niekompetentnymi uczniami, bez obrazy. Jaki jest twój obecny poziom umiejętności kradzieży kieszonkowej?}{}{}{}{lf 18 1}
+{131}{Trochę umiem, ale bez formalnego szkolenia.}{}{5}{sk 5 1, sk 5 -9, tr 5 -1}{140}{}
+{132}{Jestem Uczniem.}{}{5}{tr 5 1, tr 5 -1}{140}{}
+{133}{Jestem Ekspertem.}{}{5}{tr 5 2, tr 5 -2, sk 5 -17}{143}{}
+{134}{Jestem Ekspertem.}{}{5}{tr 5 2, tr 5 -2, sk 5 18}{147}{}
+{135}{Trochę umiem, ale bez formalnego szkolenia.}{}{-4}{sk 5 1, sk 5 -9, tr 5 -1}{140}{}
+{136}{Ja być teraz uczeń.}{}{-4}{tr 5 1, tr 5 -1}{140}{}
+{137}{Ja być ekspert.}{}{-4}{tr 5 2, tr 5 -2, sk 5 -17}{143}{}
+{138}{Ja być ekspert.}{}{-4}{tr 5 2, tr 5 -2, sk 5 18}{147}{}
+{139}{E:}{}{1}{}{0}{re 50}
+{140}{Cóż, jak mówiłem. Nie zajmuję się amatorami. Wróć, kiedy zostaniesz Ekspertem i będziesz umiał wystarczająco wiele, by ubiegać się o tytuł Mistrza. Wtedy o tym porozmawiamy.}{Cóż, jak mówiłem. Nie zajmuję się amatorami. Wróć, kiedy zostaniesz ekspertem i będziesz umiała wystarczająco wiele, by ubiegać się o tytuł Mistrza. Wtedy o tym porozmawiamy.}{}{}{}{lf11 1}
+{141}{A:}{}{1}{}{80}{}
+{142}{}{}{}{}{}{}
+{143}{Jesteś Ekspertem, ale musisz trochę poprawić swoje umiejętności zanim zgodzę się marnować na ciebie mój czas. Zdobądź nieco więcej doświadczenia a wtedy nad tym pomyślimy.}{Jesteś Ekspertem, ale musisz trochę poprawić swoje umiejętności zanim zgodzę się marnować na ciebie mój czas. Zdobądź nieco więcej doświadczenia a wtedy nad tym pomyślimy.}{}{}{}{lf11 1}
+{144}{A:}{}{1}{}{80}{}
+{145}{E:}{}{1}{}{0}{re 50}
+{146}{}{}{}{}{}{}
+{147}{Rozumiem... Muszę przyznać, że masz do tego smykałkę. Ale nigdy nie będziesz tak dobry jak ja.... [Ziewa.] Szkolenie jest takie nudne! Jest tak koszmarnie nieciekawe, że męczy mnie samo myślenie o tym!}{Rozumiem... Muszę przyznać, że masz do tego smykałkę. Ale nigdy nie będziesz tak dobra jak ja.... [Ziewa.] Szkolenie jest takie nudne! Jest tak koszmarnie nieciekawe, że męczy mnie samo myślenie o tym!}{}{}{}{}
+{148}{Ile mnie to będzie kosztowało?}{}{5}{}{154}{}
+{149}{Czy mogę ci coś zdobyć?}{}{5}{}{154}{}
+{150}{Wiem jak się dobrze zabawić...}{0}{5}{}{154}{}
+{151}{Co ty chcieć, żeby ja ci zdobyć? Ja mieć monety.}{}{-4}{$$ 500}{154}{}
+{152}{Czego chcieć? Ja ci dać błyszczący monety?}{}{-4}{$$ -499}{154}{}
+{153}{}{}{}{}{}{}
+{154}{Nie, nie, nie, nic z tych rzeczy! Niczego nie chcę. Sam mogę zdobyć wszystko, czego chcę. Jestem MISTRZEM kieszonkowców! Hmm, jest jednak coś co mógłbyś zrobić... Coś co trzeba zrobić... Coś co da tym wszystkim zarozumiałym Tarantczykom nauczkę. Ha! To doskonałe!}{Nie, nie, nie, nic z tych rzeczy! Niczego nie chcę. Sam mogę zdobyć wszystko, czego chcę. Jestem MISTRZEM kieszonkowców! Hmm, jest jednak coś co mogłabyś zrobić... Coś co trzeba zrobić... Coś co da tym wszystkim zarozumiałym Tarantczykom nauczkę. Ha! To doskonałe!}{}{}{}{}
+{155}{Dlaczego mam przeczucie, że to mi się nie spodoba?}{}{5}{}{157}{}
+{156}{He?  Ja nie rozumieć?  Ja chcieć się uczyć.}{}{-4}{}{157}{}
+{157}{[Śmieje się histerycznie.] Rozbierzesz się do naga i przebiegniesz po całym mieście, świecąc swoim brzydkim tyłkiem tak, by wszyscy cię zobaczyli! Ci aroganccy Tarantczycy padną z wrażenia. Ha! Już widzę ich miny! Ha! Ich cywilizowane miasto najechane przez zboczeńców! To wspaniałe!}{[Śmieje się histerycznie.] Rozbierzesz się do naga i przebiegniesz po całym mieście, świecąc swoim brzydkim tyłkiem tak, by wszyscy cię zobaczyli! Ci aroganccy Tarantczycy padną z wrażenia. Ha! Już widzę ich miny! Ha! Ich cywilizowane miasto najechane przez zboczeńców! To wspaniałe!}{}{}{}{qu 1094 1}
+{158}{Chyba oszalałeś, jeśli myślisz że się na to zgodzę!}{}{5}{}{165}{}
+{159}{Choć wiem, że będę tego żałować, zgadzam się to zrobić.}{}{5}{}{171}{}
+{160}{Muszę się nad tym zastanowić. Wrócę później.}{}{5}{}{177}{}
+{161}{Ja myśleć to niedobre ale ja mówić dobra.  Ja robić co ty chcieć.}{}{-4}{}{171}{}
+{162}{Ja mówić nie! Ja nie taki facet.}{1}{-4}{}{165}{}
+{163}{Ja mówić nie! Ja nie taka panna.}{0}{-4}{}{165}{}
+{164}{Może, ja wrócić potem.}{}{-4}{}{177}{}
+{165}{Słuchaj, przyjacielu, albo chcesz, żebym cię szkolił, albo nie. Taka jest moja cena. Przyjmij ją albo zrezygnuj.}{Słuchaj, przyjaciółko, albo chcesz, żebym cię szkolił, albo nie. Taka jest moja cena. Przyjmij ją albo zrezygnuj.}{}{}{}{}
+{166}{Nic nie jest warte takiego upokorzenia. Zapomnij o rozmowie, bo ja tego nie zrobię.}{}{5}{}{177}{}
+{167}{Nie dajesz mi wyboru. Przyjmę twoją ofertę.}{}{5}{}{171}{}
+{168}{Ja mówić nie! Ja nie taki facet.}{1}{-4}{}{177}{}
+{169}{Ja mówić nie! Ja nie taka panna.}{0}{-4}{}{177}{}
+{170}{To nie podobać się mi.  Ja widzieć kłopoty, ale zrobić co ty chcieć.}{}{-4}{}{171}{}
+{171}{Zasady są następujące. Musisz to zrobić za dnia. Musisz być nagi... i przebiec w tę i z powrotem ulicą Kensington oraz parę razy wokół tego placu. Kiedy skończysz, wróć do mnie, a wyszkolę cię.}{Zasady są następujące. Musisz to zrobić za dnia. Musisz być naga... i przebiec w tę i z powrotem ulicą Kensington oraz parę razy wokół tego placu. Kiedy skończysz, wróć do mnie, a wyszkolę cię.}{}{}{}{}
+{172}{Dobra, zgoda.}{}{5}{}{0}{qu 1094 2 , re 50}
+{173}{Po namyśle jednak odmówię.}{}{5}{}{177}{}
+{174}{Dobra, ja robić co ty mówić.}{}{-4}{}{0}{qu 1094 2 , re 50}
+{175}{Nie. Ja nie taki facet.}{1}{-4}{}{177}{}
+{176}{Nie. Ja nie taka panna.}{0}{-4}{}{177}{}
+{177}{[Wzdycha.] No cóż, po prostu nie potrafisz docenić estetycznych zalet geniuszu komizmu. Jeżeli zmienisz zdanie, będę na ciebie czekał. Do widzenia. }{[Wzdycha.] No cóż, po prostu nie potrafisz docenić estetycznych zalet geniuszu komizmu. Jeżeli zmienisz zdanie, będę na ciebie czekał. Do widzenia. }{}{}{}{re 50}
+{178}{Nie mogę przyjąć takiej oferty.}{}{5}{}{0}{}
+{179}{E:}{}{1}{}{0}{}
+{180}{}{}{}{}{}{}
+{181}{[Śmieje się z ciebie histerycznie.] Coooo?! Jeszcze nie skończyłeś! W żadnym razie! Dajesz naprawdę fantastyczne przedstawienie! Nadal świetnie się bawię i wcale nie chcę, żebyś już kończył. Sammie mówi: wracaj tam i pobiegaj jeszcze trochę. [Odprawia cię machnięciem ręki.] Cha cha cha! No dalej... nie bądź taki nieśmiały.}{[Śmieje się z ciebie histerycznie.] Coooo?! Jeszcze nie skończyłaś! W żadnym razie! Dajesz naprawdę fantastyczne przedstawienie! Nadal świetnie się bawię i wcale nie chcę, żebyś już kończyła. Sammie mówi: wracaj tam i pobiegaj jeszcze trochę. [Odprawia cię machnięciem ręki.] Cha cha cha! No dalej... nie bądź taka nieśmiała.}{}{}{}{}
+{182}{E:}{}{1}{}{0}{re 50}
+{183}{}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{Moja przeszłość to nie temat do rozmowy. Wystarczy, jak powiem, że ćwiczenie czyni mistrza i że teraz gdy jestem mistrzem tej profesji, mogę mieć, co tylko zechcę. Wszystko może stać się moją własnością. Dopiero teraz odkrywam, jaki nudny i pozbawiony wyzwań jest świat.}{Moja przeszłość to nie temat do rozmowy. Wystarczy, jak powiem, że ćwiczenie czyni mistrza, i że teraz, gdy jestem mistrzem tej profesji, mogę mieć, co tylko zechcę. Wszystko może stać się moją własnością. Dopiero teraz odkrywam, jaki nudny i pozbawiony wyzwań jest świat.}{}{}{}{}
+{189}{Rozumiem.}{}{5}{}{96}{}
+{190}{E:}{}{5}{}{0}{re 50}
+{191}{Eee.  Hmm.}{}{-4}{}{96}{}
+{192}{E:}{}{-4}{}{0}{re 50}
+{193}{}{}{}{}{}{}
+{194}{No i, wystarczy już?}{No i, wystarczy już?}{}{}{}{}
+{195}{Oczywiście, bardziej niż chętnie skończę z tymi wygłupami.}{}{5}{}{204}{}
+{196}{Nie, chcę to robić jeszcze trochę.}{}{5}{lf23 0}{211}{lf23 1, fl  211}
+{197}{Tak, zmęczyć się.  Ja nie lubić jak ludzie się ze mnie śmiać.}{}{-4}{}{204}{}
+{198}{Nie, ja chcieć więcej.}{}{-4}{lf23 0}{211}{lf23 1, fl  211}
+{199}{Nie rozumiesz? Teraz, kiedy wszyscy mieszkańcy Tarantu wykpili i wyśmiali cię, odkryjesz, że o wiele "przyjemniej" będzie ci okradać tych grubych, aroganckich zarozumialców. Nazywają cię Zboczeńcem z Tarantu! Trudno ci się będzie pozbyć tej reputacji. Ale nie martw się, dzięki nowym umiejętnościom zdołasz wyrównać rachunki.}{Nie rozumiesz? Teraz, kiedy wszyscy mieszkańcy Tarantu wykpili i wyśmiali cię, odkryjesz, że o wiele "przyjemniej" będzie ci okradać tych grubych, aroganckich zarozumialców. Nazywają cię Zboczeńcem z Tarantu! Trudno ci się będzie pozbyć tej reputacji. Ale nie martw się, z twoimi nowymi umiejętnościami będziesz w stanie wyrównać rachunki.}{}{}{}{}
+{200}{Ma pan wyjątkowo pokrętną logikę. Do widzenia.}{}{5}{lf23 0}{218}{fl 218}
+{201}{Ma pan wyjątkowo pokrętną logikę. Do widzenia.}{}{5}{lf23 1}{215}{}
+{202}{Dobra, panie. Ty niemądry człowiek. Ja mówić pa.}{}{-4}{lf23 0}{218}{fl 218}
+{203}{Dobra, panie. Ty niemądry człowiek. Ja mówić pa.}{}{-4}{lf23 1}{215}{}
+{204}{[Śmieje się z ciebie w głos.] Gratulacje, jesteś już Mistrzem Kieszonkowców. Szkolenie nie będzie konieczne... Możesz już iść.}{[Śmieje się głośno.] Gratulacje, jesteś już Mistrzynią Kieszonkowców. Szkolenie nie będzie konieczne... Możesz już iść.}{}{}{}{tr 5 3, qu1094 4, rq2160}
+{205}{Co? Czyżbyś próbował wycofać się z naszej umowy?}{}{5}{}{199}{}
+{206}{Nie rozumiem. Co chcesz powiedzieć?}{}{5}{}{199}{}
+{207}{Jak ci poderżnę gardło to przestaniesz się ze mnie śmiać!  Czas umierać, niziołku!}{}{5}{}{0}{co}
+{208}{Coooo ?  Ty kłamca.  Ty kłamca.  Ty uczyć mnie teraz!}{}{-4}{}{199}{}
+{209}{Ja nie rozumieć. Ja myśleć ty musieć powiedzieć czemu! TERA!}{}{-4}{}{199}{}
+{210}{Ja tera zabić mały człowieczek.}{}{-4}{}{0}{co}
+{211}{Nie będę cię zatrzymywał. Ruszaj! I baw się dobrze!}{Nie będę cię zatrzymywał. Ruszaj! I baw się dobrze!}{}{}{}{}
+{212}{Jeszcze tu wrócę.}{}{5}{}{0}{re 50}
+{213}{Ja wrócić.}{}{-4}{}{0}{re 50}
+{214}{}{}{}{}{}{}
+{215}{Poczekaj, zachowywałeś się naprawdę w porządku. Przyjmij, proszę, ten znakomity pistolet jako dowód naszej przyjaźni, mam ich niewyczerpany zapas. Chyba takie ryzyko zawodowe.}{Poczekaj, zachowywałaś się naprawdę w porządku. Przyjmij, proszę, ten znakomity pistolet jako dowód naszej przyjaźni, mam ich niewyczerpany zapas. Chyba takie ryzyko zawodowe.}{}{}{}{in -2032}
+{216}{A:}{}{1}{}{}{fl 218}
+{217}{}{}{}{}{}{}
+{218}{Nie ma za co. Wpadaj do mnie na przyjacielską wymianę docinków kiedy tylko zechcesz! Do widzenia.}{Nie ma za co. Wpadaj do mnie na przyjacielską wymianę docinków kiedy tylko zechcesz! Do widzenia.}{}{}{}{}
+{219}{}{}{}{}{}{}
+{220}{Drogie dziecko, nawet nie zacząłeś! Czy chcesz, żebym jeszcze raz ci powtórzył zasady naszej małej gry, ty tępy troglodyto?}{Drogie dziecko, nawet nie zaczęłaś! Czy chcesz, żebym jeszcze raz ci powtórzył zasady naszej małej gry, ty tępa troglodytko?}{}{}{}{}
+{221}{I:}{}{1}{}{0}{re 50}
+{222}{F:}{}{1}{}{0}{re 50}
+{223}{Jakie były te zasady?}{}{5}{}{227}{}
+{224}{Prosze mówić mi zasady jeszcze raz, mały człowiek.}{}{-4}{}{227}{}
+{225}{E:}{}{1}{}{0}{re 50}
+{226}{}{}{}{}{}{}
+{227}{Zasady są następujące. Musisz to zrobić za dnia, musisz być nagi... i musisz przebiec w tę i z powrotem ulicą Kensington oraz parę razy wokół tego placu. Kiedy skończysz, wróć tutaj, a wyszkolę cię.}{Zasady są następujące. Musisz to zrobić za dnia, musisz być naga... i musisz przebiec w tę i z powrotem ulicą Kensington oraz parę razy wokół tego placu. Kiedy skończysz, wróć tutaj, a wyszkolę cię.}{}{}{}{}
+{228}{Oczywiście, jak mogło mi to umknąć?}{}{5}{}{0}{re 50}
+{229}{Ja mówić dzięki mały człowiek.}{}{-4}{}{0}{re 50}
+{230}{E:}{}{1}{}{0}{re 50}
+{231}{}{}{}{}{}{}
+{232}{}{}{}{}{}{}
+

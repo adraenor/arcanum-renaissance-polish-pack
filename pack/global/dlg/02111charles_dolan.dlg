@@ -1,0 +1,85 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{69}{}
+{3}{T:9}{}{1}{ta -69, ma -69}{69}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{re 41}{78}{}
+{5}{Co ty tu mieć?}{}{-4}{re 41}{78}{}
+{6}{To nie było potrzebne.}{}{5}{re -40, ta -69, ma -69}{74}{}
+{7}{Możemy pohandlować?}{}{5}{re 41, me0, ma 70}{27}{}
+{8}{To było grubiańskie... Możemy pohandlować?}{}{5}{re -40, me0, ma 70}{38}{}
+{9}{Możemy pohandlować?}{}{5}{re 41, me1, ma 70}{33}{}
+{10}{To było grubiańskie... Możemy pohandlować?}{}{5}{re -40, me1, ma 70}{44}{}
+{11}{Możemy pohandlować?}{}{5}{re 41, me0, ta 70}{48}{}
+{12}{To było grubiańskie... Możemy pohandlować?}{}{5}{re -40, me0, ta 70}{54}{}
+{13}{Możemy pohandlować?}{}{5}{re 41, me1, ta 70}{59}{}
+{14}{To było grubiańskie... Możemy pohandlować?}{}{5}{re -40, me1, ta 70}{65}{}
+{15}{To chamskie.}{}{-4}{re -40, ta -69, ma -69}{74}{}
+{16}{My handlować rzeczy.}{}{-4}{re 41, me0, ma 70}{27}{}
+{17}{To chamskie. Hę... My handlować rzeczy.}{}{-4}{re -40, me0, ma 70}{38}{}
+{18}{My handlować rzeczy.}{}{-4}{re 41, me1, ma 70}{33}{}
+{19}{To chamskie. Hę... My handlować rzeczy.}{}{-4}{re -40, me1, ma 70}{44}{}
+{20}{My handlować rzeczy.}{}{-4}{re 41, me0, ta 70}{48}{}
+{21}{To chamskie. Hę... My handlować rzeczy.}{}{-4}{re -40, me0, ta 70}{54}{}
+{22}{Hę... My handlować rzeczy.}{}{-4}{re 41, me1, ta 70}{59}{}
+{23}{To chamskie. Hę... My handlować rzeczy.}{}{-4}{re -40, me1, ta 70}{65}{}
+{24}{Jestem tutaj, żeby coś zabrać dla Jongle'a Dunne'a...}{}{1}{qu1058 2, lf1 0}{85}{lf1 1}
+{25}{E:}{}{1}{}{0}{}
+{27}{Hej! Jesteś wielkim magiem, czyż nie? W okolicy nie ma zbyt wielu takich jak ty. Miło cię spotkać. Co mogę dla ciebie zrobić?}{Hej! Jesteś wielką czarodziejką, czyż nie? W okolicy nie ma zbyt wielu takich jak ty. Miło cię spotkać. Co mogę dla ciebie zrobić?}{}{}{}{}
+{28}{T:9}{}{1}{}{69}{}
+{29}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{78}{}
+{30}{Co ty tu mieć?}{}{-4}{}{78}{}
+{31}{B:}{}{1}{}{69}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Dobrze cię znowu widzieć, @pcname@. Co ci podać?}{Dobrze cię znowu widzieć, @pcname@. Co ci podać?}{}{}{}{}
+{34}{T:9}{}{1}{}{69}{}
+{35}{B:}{}{1}{}{69}{}
+{36}{C:}{}{1}{}{69}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Hej! Jesteś wielkim magiem, czyż nie? Przepraszam za ten komentarz... W okolicy nie ma zbyt wielu takich jak ty. Co mogę dla ciebie zrobić?}{Hej! Jesteś wielką czarodziejką, czyż nie? Przepraszam za ten komentarz... W okolicy nie ma zbyt wielu takich jak ty. Co mogę dla ciebie zrobić?}{}{}{}{}
+{39}{T:9}{}{1}{}{69}{}
+{40}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{78}{}
+{41}{Co ty tu mieć?}{}{-4}{}{78}{}
+{42}{B:}{}{1}{}{69}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{Och! Przepraszam za to, @pcname@... Chyba uprzedzenia są tu głęboko zakorzenione, wiesz? Co ci podać?}{Och! Przepraszam za to, @pcname@... Chyba uprzedzenia są tu głęboko zakorzenione, wiesz? Co ci podać?}{}{}{}{}
+{45}{T:9}{}{1}{}{69}{}
+{46}{B:}{}{1}{}{69}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Hej! Jesteś jednym z tych bystrych znawców techniki, prawda? Niewielu takich jak ty tu bywa. Co mogę dla ciebie zrobić?}{Hej! Jesteś jedną z tych bystrych znawczyń techniki, co? Niewiele takich jak ty tu bywa. Co mogę dla ciebie zrobić?}{}{}{}{}
+{49}{T:9}{}{1}{}{69}{}
+{50}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{78}{}
+{51}{Co ty tu mieć?}{}{-4}{}{78}{}
+{52}{B:}{}{1}{}{69}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Dobrze cię znowu widzieć, @pcname@. Co ci podać?}{Dobrze cię znowu widzieć, @pcname@. Co ci podać?}{}{}{}{}
+{55}{T:9}{}{1}{}{69}{}
+{56}{B:}{}{1}{}{69}{}
+{57}{C:}{}{1}{}{69}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Hej! Jesteś jednym z tych bystrych znawców techniki, prawda? Przepraszam za tamtą uwagę... Niewielu takich jak ty tu bywa. Co mogę dla ciebie zrobić?}{Hej! Jesteś jedną z tych bystrych znawczyń techniki, co? Przepraszam za tamtą uwagę... Niewiele takich jak ty tu bywa. Co mogę dla ciebie zrobić?}{}{}{}{}
+{60}{T:9}{}{1}{}{69}{}
+{61}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{78}{}
+{62}{Co ty tu mieć?}{}{-4}{}{78}{}
+{63}{B:}{}{1}{}{69}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Och! Przepraszam za to, @pcname@... Chyba uprzedzenia są tu głęboko zakorzenione, wiesz? Co ci podać?}{Och! Przepraszam za to, @pcname@... Chyba uprzedzenia są tu głęboko zakorzenione, wiesz? Co ci podać?}{}{}{}{}
+{66}{T:9}{}{1}{}{69}{}
+{67}{B:}{}{1}{}{69}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Chcesz jeszcze czegoś?}{Chcesz jeszcze czegoś?}{}{}{}{}
+{70}{T:9}{}{1}{}{69}{}
+{71}{C:}{}{1}{}{69}{}
+{72}{B:}{}{1}{}{69}{}
+{73}{E:}{}{1}{}{0}{}
+{74}{Czego chcesz?}{Czego chcesz?}{}{}{}{}
+{75}{T:9}{}{1}{}{69}{}
+{76}{B:}{}{1}{}{69}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Proszę się rozejrzeć, proszę pana... Specjalizujemy się w towarach w przystępnych cenach i o doskonałym stosunku jakości do ceny. Mamy rzeczy codziennego użytku, po trochu wszystkiego, czego może pan potrzebować. Jeśli mogę pomóc, proszę dać znać.}{Proszę się rozejrzeć, proszę pani... Specjalizujemy się w towarach w przystępnych cenach i o doskonałym stosunku jakości do ceny. Mamy rzeczy codziennego użytku, po trochu wszystkiego, czego może pani potrzebować. Jeśli mogę pomóc, proszę dać znać.}{}{}{}{}
+{79}{T:9}{}{1}{}{69}{}
+{80}{C:}{}{1}{}{69}{}
+{81}{B:}{}{1}{}{69}{}
+{82}{E:}{}{1}{}{0}{}
+{85}{Ach. Stary Jongle przysłał wiadomość, że się zjawisz, przyjacielu. Mam tu dla niego paczkę. [Wręcza ci ją.] Ten czarownik to stuknięty staruch...}{Ach. Stary Jongle przysłał wiadomość, że się zjawisz, przyjaciółko. Mam tu dla niego paczkę. [Wręcza ci ją.] Ten czarownik to stuknięty staruch...}{}{}{}{in -5623}
+{86}{Dziękuję. Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{1}{}{78}{}
+{87}{E:}{}{1}{}{0}{}
+

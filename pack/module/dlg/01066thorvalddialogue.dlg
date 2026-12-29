@@ -1,0 +1,476 @@
+{1}{G:}{G:}{}{}{}{gf2727 1}
+{2}{Witam, chcę porozmawiać z Thorvaldem.}{}{5}{gf1036 1,me 0,gf1037 1}{29}{}
+{3}{Witam, chcę porozmawiać z Thorvaldem.}{}{5}{gf1036 1,me 0,gf1037 0,gf1059 1}{36}{}
+{4}{Witam, chcę porozmawiać z Thorvaldem.}{}{5}{gf1036 1,me 0,gf1038 1,gf1059 0}{297}{}
+{5}{Muszę rozmawiać z Thorvaldem.}{}{5}{gf1036 0,me 0}{317}{gf1061 1}
+{6}{Czy mogę z tobą porozmawiać?}{}{5}{me 1, re 41}{526}{}
+{7}{Czy mogę z tobą porozmawiać?}{}{5}{me 1, re -20}{551}{}
+{8}{Czy mogę z tobą porozmawiać?}{}{5}{me 1, re 21, re -40}{317}{}
+{9}{Ja szukać więcej takich maluchów jak ty.}{}{-4}{gf1035 0}{563}{}
+{10}{Cześć!}{}{-4}{gf1035 1}{683}{}
+{11}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$1500,lf20 1,gf2526 0}{26}{$$-1500,lf20 0}
+{12}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$-1499,lf20 1,gf2526 0}{452}{}
+{13}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$1000,lf21 1,gf2526 0}{26}{$$-1000,lf21 0}
+{14}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$-999,lf21 1,gf2526 0}{452}{}
+{15}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$500,lf22 1,gf2526 0}{26}{$$-500,lf22 0}
+{16}{Oto twoje pieniądze. A teraz proszę, powiedz mi, gdzie jest Klan Koła.}{}{5}{$$-499,lf22 1,gf2526 0}{452}{}
+{17}{Oto dzban bimbru Noriana. A teraz informacje...}{}{5}{in 3602, lf24 1,gf2526 0}{463}{in 3602}
+{18}{Dobrze, masz moje słowo, opowiem Klanowi Koła o tobie.}{}{5}{lf23 1,ch -14,gf2526 0}{26}{lf23 0}
+{19}{Dobrze, masz moje słowo, opowiem Klanowi Koła o tobie.}{}{5}{lf23 1,ch 15,gf2526 0}{133}{lf23 0}
+{20}{E:}{}{5}{me 1}{0}{}
+{26}{Dobrze, pokaż mi swoją mapę.}{Dobrze, pokaż mi swoją mapę.}{}{}{}{}
+{27}{[Pokaż mu swoją mapę]}{}{1}{}{467}{}
+{28}{E:}{}{5}{}{0}{}
+{29}{Co cię tu sprowadza?}{Co tu robisz?}{}{}{}{}
+{30}{Ogdin mnie wpuścił.}{}{5}{}{32}{}
+{31}{Chcę porozmawiać z Thorvaldem.}{}{5}{}{41}{}
+{32}{Na młot Albericha, po co w ogóle mam strażnika? Ten przeklęty przeintelektualizowany mieszaniec wpuszcza tu każdego.}{Na młot Albericha, po co w ogóle mam strażnika? Ten przeklęty przeintelektualizowany mieszaniec wpuszcza tu każdego.}{}{}{}{}
+{33}{Muszę porozmawiać z Thorvaldem. Czy jesteś nim?}{}{5}{}{41}{}
+{34}{Nie udało mi się spotkać na wyspie żadnego innego krasnoluda. Jesteś tu jedyny?}{}{5}{}{48}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Aaach. To ty. Pierwszy, który pokonał Boraga. Muszę przyznać, że jestem pod wrażeniem tego wyczynu.}{Aaach. To ty. Pierwsza, która pokonała Boraga. Muszę przyznać, że jestem pod wrażeniem tego wyczynu.}{}{}{}{}
+{37}{Był groźnym przeciwnikiem.}{}{5}{}{39}{}
+{38}{Jego poprzedni przeciwnicy musieli być słabi. Nie stanowił żadnego problemu.}{}{5}{}{39}{re -2}
+{39}{Chciałeś ze mną porozmawiać. W czym mogę ci pomóc?}{Chciałaś ze mną porozmawiać. W czym mogę ci pomóc?}{}{}{}{}
+{40}{Muszę porozmawiać z Thorvaldem. Czy jesteś nim?}{}{5}{}{41}{}
+{41}{Rozmawiasz z nim.}{Rozmawiasz z nim.}{}{}{}{}
+{42}{Czy jesteś jedynym krasnoludem na tej wyspie?}{}{5}{}{48}{}
+{43}{Jak zostałeś przywódcą tych ludzi?}{}{5}{}{45}{}
+{44}{E:}{}{5}{}{0}{}
+{45}{Jestem jedynym pechowym deklem, który pozostał na tej wyspie. Tej wiosny minie chyba ze sto lat, odkąd tu jestem. To było na dobre 5 lat przed tym, zanim zesłali tu kogokolwiek, by cierpiał ze mną. Przypuszczam, że większość po prostu przyjęła, że ja tu dowodzę, skoro byłem tu pierwszy.}{Jestem jedynym pechowym deklem, który pozostał na tej wyspie. Tej wiosny minie chyba ze sto lat, odkąd tu jestem. To było na dobre 5 lat przed tym, zanim zesłali tu kogokolwiek, by cierpiał ze mną. Przypuszczam, że większość po prostu przyjęła, że ja tu dowodzę, skoro byłem tu pierwszy.}{}{}{}{}
+{46}{Więc gdzie jest Klan Czarnej Góry?}{}{5}{}{58}{}
+{47}{Jak tu trafiłeś?}{}{5}{lf3 0}{245}{re +5}
+{48}{Przez ostatnie 100 lat byłem tu jedynym krasnoludem. Dodam, że zesłano mnie tu niesprawiedliwie.}{Przez ostatnie 100 lat byłem tu jedynym krasnoludem. Dodam, że zesłano mnie tu niesprawiedliwie.}{}{}{}{}
+{49}{Gdzie jest reszta Klanu Czarnej Góry?}{}{5}{lf0 0}{58}{}
+{50}{Niesprawiedliwie? Czyż nie wszyscy tak mówią?}{}{5}{}{52}{}
+{51}{E:}{}{5}{}{0}{}
+{52}{W oczach Albericha postąpiłem słusznie. Tylko to się dla mnie liczy.}{W oczach Albericha postąpiłem słusznie. Tylko to się dla mnie liczy.}{}{}{}{}
+{53}{Co się stało?}{}{5}{}{245}{}
+{54}{Więc powiedz mi, gdzie jest reszta Klanu Czarnej Góry?}{}{5}{lf0 0}{58}{}
+{58}{Klan Czarnej Góry? Nie ma tu nikogo z tego klanu. Jestem jedynym krasnoludem, jaki kiedykolwiek mieszkał na tej skale.}{Klan Czarnej Góry? Nie ma tu nikogo z tego klanu. Jestem jedynym krasnoludem, jaki kiedykolwiek mieszkał na tej skale.}{}{}{}{ru2026}
+{59}{Nie jesteś z Klanu Czarnej Góry?}{}{5}{}{68}{lf0 1}
+{68}{Jestem Thorvald Dwa Głazy z Klanu Koła. Trochę zbłądziłeś - Klan Czarnej Góry znajduje się na najdalszym północnym krańcu Gór Kamiennych.}{Jestem Thorvald Dwa Głazy z Klanu Koła. Trochę zbłądziłaś - Klan Czarnej Góry znajduje się na najdalszym północnym krańcu Gór Kamiennych.}{}{}{}{}
+{69}{Mam już za sobą wizytę w tym miejscu. Ich kopalnie są opuszczone.}{}{5}{}{79}{}
+{78}{To oczywiste, że na nic mi się nie przydasz. Do widzenia.}{}{5}{}{0}{re -10}
+{79}{To dziwne. Ale dlaczego sądzisz, że oni tu są?}{Dziwne? Ale dlaczego sądzisz, że oni tu są?}{}{}{}{}
+{80}{Oni mieli być tu wygnani. Z rozkazu Klanu Koła.}{}{5}{}{89}{}
+{81}{A czemu ty mi tego nie powiesz? To twój klan ich tu wygnał.}{}{5}{}{82}{lf1 1,re -5}
+{82}{Niedorzeczne! Skąd przyszedł ci do głowy tak absurdalny pomysł?}{Niedorzeczne! Skąd przyszedł ci do głowy tak absurdalny pomysł?}{}{}{}{}
+{83}{Powiedział mi to samotny krasnoludzki pustelnik, mieszkający głęboko w kopalniach Czarnej Góry.}{}{5}{}{367}{}
+{89}{Kto ci to powiedział?}{Kto ci to powiedział?}{}{}{}{}
+{90}{Słaby na umyśle krasnolud ukryty głęboko w ich kopalniach.}{}{5}{}{99}{}
+{99}{Jak się nazywał?}{Jak się nazywał?}{}{}{}{}
+{100}{Powiedział, że nazywa się Gudmund.}{}{5}{}{109}{}
+{109}{Gudmund? Gudmund Zginacz Metali i ja byliśmy przyjaciółmi, ale z pewnością nie był słaby na umyśle. Był jednym z najodważniejszych wojowników, jakich znałem. Trudno mi sobie wyobrazić, że w tak krótkim czasie mógł tak podupaść na umyśle.}{Gudmund? Gudmund Zginacz Metali i ja byliśmy przyjaciółmi, ale z pewnością nie był słaby na umyśle. Był jednym z najodważniejszych wojowników, jakich znałem. Trudno mi sobie wyobrazić, że w tak krótkim czasie mógł tak podupaść na umyśle.}{}{}{}{}
+{110}{Opowiedział mi bardzo niepokojącą historię.}{}{5}{}{111}{}
+{111}{Co ci powiedział?}{Co ci powiedział?}{}{}{}{}
+{112}{[Opowiedz mu historię Gudmunda o wygnaniu.]}{}{5}{}{121}{}
+{121}{Przepadł cały klan, a mój klan miałby się mieszać w sprawy magii? To nie ma sensu! Czy rozmawiałeś o tym z Klanem Koła?}{Przepadł cały klan, a mój klan miałby się mieszać w sprawy magii? To nie ma sensu! Czy rozmawiałaś o tym z Klanem Koła?}{}{}{}{qu1017 2}
+{122}{Nie wiem nawet, gdzie jest Klan Koła. A ty wiesz?}{}{5}{gf1040 0, re 41}{131}{}
+{123}{Wiem, gdzie on jest. Czy jest coś jeszcze, o czym muszę wiedzieć?}{}{5}{gf1040 1,gf1035 0}{142}{}
+{124}{Nie wiem nawet, gdzie jest Klan Koła. A ty wiesz?}{}{5}{gf1040 0, re -40}{407}{}
+{131}{Oczywiście, że wiem. Pokaż, zaznaczę ci to na mapie. Ale znajomość jego położenia nie wystarczy.}{Oczywiście, że wiem. Pokaż, zaznaczę ci to na mapie. Ale znajomość jego położenia nie wystarczy.}{}{}{}{mm 9, gf 1040 1, ss7, qu1015 4, gf2701 1}
+{132}{Co przez to rozumiesz?}{}{5}{}{142}{}
+{133}{Dobrze, pokaż mi swoją mapę. Ale znajomość jego położenia nie wystarczy.}{Dobrze, pokaż mi swoją mapę. Ale znajomość jego położenia nie wystarczy.}{}{}{}{mm 9}
+{134}{Co przez to rozumiesz?}{}{5}{}{142}{}
+{142}{Żeby nie dopuścić do nas nikogo z zewnątrz, nasz klan stworzył ogromne złudzenie optyczne za pomocą szkła i luster. Dzięki niemu wejście do naszej kopalni wygląda tak, jakby nigdy nie istniało.}{Żeby nie dopuścić do nas nikogo z zewnątrz, stworzyliśmy ogromne złudzenie optyczne za pomocą szkła i luster. Dzięki niemu wejście do naszej kopalni wygląda tak, jakby nigdy nie istniało.}{}{}{}{}
+{143}{Więc jak wchodzicie do środka?}{}{5}{}{152}{}
+{152}{Za pomocą specjalnych okularów, których soczewki wykonano z cienkich płytek Kryształu z Kathorn. Każdy członek Klanu Koła ma takie okulary. Nadal mam swoje.}{Za pomocą specjalnych okularów, których soczewki wykonano z cienkich płytek Kryształu z Kathorn. Każdy członek Klanu Koła ma takie okulary. Nadal mam swoje.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{153}{Będę potrzebować tych okularów, by dostać się do Klanu Koła. Czy mogę je wykorzystać?}{}{5}{}{162}{}
+{154}{Zabiorę cię z tej wyspy, jeśli ty wprowadzisz mnie do Klanu Koła.}{}{5}{}{162}{}
+{155}{Dziękuję za pomoc. Pa.}{}{5}{}{0}{}
+{162}{Nie... Nie wierzę, że kiedykolwiek opuścisz tę wyspę. W każdym razie żywy.}{Nie... Nie wierzę, że kiedykolwiek opuścisz tę wyspę. W każdym razie żywa.}{}{}{}{}
+{163}{Czemu to mówisz?}{}{5}{}{172}{}
+{172}{Myślałeś, że możesz przypłynąć łodzią na tę wyspę, a nikt się o tym nie dowie? Jestem pewien, że już ją przejęto, a twego kapitana rzucono rekinom na pożarcie...}{Myślałaś, że możesz przypłynąć łodzią na tę wyspę, a nikt się o tym nie dowie? Jestem pewien, że już ją przejęto, a twego kapitana rzucono rekinom na pożarcie...}{}{}{}{gf1043 1}
+{173}{Więc chodź ze mną. Z tobą u boku na pewno nas przepuszczą.}{}{5}{}{182}{}
+{174}{To już mój problem. Ale nadal będę potrzebować twoich okularów.}{}{5}{}{195}{}
+{182}{Brzmi kusząco, ale to zbyt ryzykowne. Zajmuję tu niezłą pozycję i nie chcę jej narażać. Gdyby moi ludzie odkryli, że do ciebie dołączyłem i zamierzałem zostawić ich tu, żeby zgnili, oboje zapłacilibyśmy za to głowami.}{Brzmi kusząco, ale to zbyt ryzykowne. Zajmuję tu niezłą pozycję i nie chcę jej narażać. Gdyby moi ludzie odkryli, że do ciebie dołączyłem i zamierzałem zostawić ich tu, żeby zgnili, oboje zapłacilibyśmy za to głowami.}{}{}{}{}
+{183}{W takim razie daj mi te okulary. Nie masz nic do stracenia.}{}{8}{}{195}{lf5 1}
+{184}{Jesteś krasnoludem czy gnomem? Chcesz się wynieść z tego kamyka czy nie?}{}{5}{ps 9, ra -5}{701}{jo 1 693}
+{185}{Jak chcesz. Ja stąd znikam, w ten czy w inny sposób.}{}{8}{}{186}{}
+{186}{Cóż?... Jeśli rzeczywiście uda ci się uciec z tego "kamyka", to czy możesz mi zrobić przysługę?}{Cóż?... Jeśli rzeczywiście uda ci się uciec z tego "kamyka", to czy możesz mi zrobić przysługę?}{}{}{}{}
+{187}{Y:}{}{5}{}{190}{lf8 1}
+{188}{Może, co mam zrobić?}{}{5}{}{190}{}
+{189}{Zapomnij.}{}{5}{}{0}{re -10}
+{190}{Jeśli uda ci się dostać do Klanu Koła, proszę, powiedz im, że tu jestem.}{Jeśli uda ci się dostać do Klanu Koła, proszę, powiedz im, że tu jestem.}{}{}{}{}
+{191}{Jasne. [Prawda]}{}{5}{}{222}{qu1042 2}
+{192}{Jasne. [Kłamstwo]}{}{5}{}{222}{al -30}
+{193}{Daj mi te okulary i umowa stoi.}{}{5}{lf8 0,ha 9}{225}{}
+{194}{Gdybyś rzeczywiście mi pomógł, może dałoby się to rozważyć. Miłego dnia.}{}{5}{lf8 0}{0}{re -10}
+{195}{Nic do stracenia?... Moje życie? Okulary? Jesteś tępy?}{Nic do stracenia?... Moje życie? Okulary? Jesteś tępa?}{}{}{}{}
+{196}{Nie, wysłuchaj mnie.}{}{5}{}{205}{}
+{205}{Mów...}{Mów...}{}{}{}{}
+{206}{Umm... Wymyślę coś.}{}{-12}{}{208}{}
+{207}{Jeśli nie odzyskam statku, powiedz swoim ludziom, że to ja odpowiadam za kradzież okularów.}{}{9}{}{212}{}
+{208}{Wątpię. Czy coś jeszcze?}{Wątpię. Czy coś jeszcze?}{}{}{}{}
+{209}{Czy mogę zadać ci parę innych pytań?}{}{5}{re 41}{526}{}
+{210}{Czy mogę zadać ci parę innych pytań?}{}{5}{re -40}{}{}
+{211}{E:}{}{5}{}{0}{}
+{212}{[Zastanawia się przez chwilę]}{[Zastanawia się przez chwilę]}{}{}{}{}
+{213}{Thorvaldzie?... Nie mam czasu, muszę odzyskać mój statek. Proszę.}{}{5}{}{218}{}
+{214}{[Czekaj]}{}{5}{}{215}{}
+{215}{Dobrze... Powiedzmy, że uda ci się opuścić wyspę? Co wtedy?}{Dobrze... Powiedzmy, że uda ci się opuścić wyspę? Co wtedy?}{}{}{}{}
+{216}{Opowiem twojemu klanowi o twojej sytuacji, a oni przybędą ci na pomoc.}{}{5}{ps 5}{225}{}
+{217}{Opowiem twojemu klanowi o twojej sytuacji, a oni przybędą ci na pomoc.}{}{5}{ps -4}{218}{}
+{218}{Nie. Nie przekonasz mnie. Za dużo ryzykuję. Kryształ z Kathorn jest pospolity. Możesz zrobić swoje własne okulary.}{Nie. Nie przekonasz mnie. Za dużo ryzykuję. Kryształ z Kathorn jest pospolity. Możesz zrobić swoje własne okulary.}{}{}{}{}
+{219}{Dobrze. Ale i tak poinformuję twój klan o twojej sytuacji.}{}{5}{}{222}{al +50,qu1042 2}
+{220}{W takim razie, czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{}{526}{}
+{221}{E:}{}{5}{}{0}{}
+{222}{Dziękuję ci i życzę powodzenia.}{Dziękuję ci i życzę powodzenia.}{}{}{}{}
+{223}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
+{224}{E:}{}{5}{}{0}{}
+{225}{Dam ci te okulary, ale musisz przysiąc, że opowiesz mojemu klanowi o moim tutejszym położeniu.}{Dam ci te okulary, ale musisz przysiąc, że opowiesz mojemu klanowi o moim tutejszym położeniu.}{}{}{}{}
+{226}{Przysięgam. [Kłamstwo]}{}{5}{}{235}{al -10}
+{227}{Przysięgam. [Prawda]}{}{5}{}{235}{qu1042 2}
+{228}{E:}{}{5}{}{0}{}
+{229}{Proszę, opowiedz mojemu klanowi o moim położeniu.}{Proszę, opowiedz mojemu klanowi o moim położeniu.}{}{}{}{}
+{235}{Masz. [Wręcza ci okulary.]}{Masz. [Wręcza ci okulary.]}{}{}{}{in-2806}
+{236}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
+{237}{E:}{}{5}{}{0}{}
+{245}{Broniłem honoru mojego klanu. Te nadęte, tępe gnomy i ich prawa wywiozły mnie na tę wyspę. }{Broniłem honoru mojego klanu. Te nadęte, tępe gnomy i ich prawa wywiozły mnie na tę wyspę. }{}{}{}{}
+{246}{Zapewne miały swoje powody. Co zrobiłeś?}{}{5}{lf3 0}{256}{re -2}
+{247}{Mów...}{}{5}{lf3 1}{256}{re +2}
+{248}{Czy ty i twój klan nie zostaliście wygnani za dzielenie się waszą technologią?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{}
+{249}{Może honor twego klanu nie był warty obrony.}{}{5}{}{511}{re -5}
+{256}{Siedziałem sobie w pubie, zajmując się własnymi sprawami, kiedy usłyszałem, jak gnomi kupiec wygadywał, że Klan Koła to tylko banda nędznych, nic niewartych kopaczy rowów.}{Siedziałem sobie w pubie, zajmując się własnymi sprawami, kiedy usłyszałem, jak gnomi kupiec wygadywał, że Klan Koła to tylko banda nędznych, nic niewartych kopaczy rowów.}{}{}{}{}
+{257}{Mów dalej...}{}{5}{}{266}{}
+{258}{To fascynujące, ale gdzie jest reszta twojego klanu?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{266}{Podszedłem do niego i kazałem mu przeprosić. Nie chciał. Zamiast tego pozwolił, żeby przemówił za niego alkohol, więc ja pozwoliłem przemówić swojej pięści.}{Podszedłem do niego i kazałem mu przeprosić. Nie chciał. Zamiast tego pozwolił, żeby przemówił za niego alkohol, więc ja pozwoliłem przemówić swojej pięści.}{}{}{}{}
+{267}{Mów dalej...}{}{5}{lf3 0}{277}{re +10}
+{268}{Mów dalej...}{}{5}{lf3 1}{277}{}
+{269}{Ta, ta, fascynujące. Gdzie jest reszta twojego klanu?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{277}{Wystarczyło jedno solidne uderzenie i już go nie było. Nie było. Sukinsyny o słabych karkach. Następnego dnia wywieziono mnie na tę skałę.}{Wystarczyło jedno solidne uderzenie i już go nie było. Nie było. Sukinsyny o słabych karkach. Następnego dnia wywieziono mnie na tę skałę.}{}{}{}{}
+{278}{Gdzie trafiła reszta twojego klanu, kiedy została wygnana?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1}
+{279}{Wiesz, gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{lf0 1,gf1040 0,lf7 0,lf2 0,lf3 0,lf10 0}{555}{lf3 1}
+{280}{Czy mogę zadać ci parę innych pytań?}{}{5}{re -40}{317}{lf3 1}
+{281}{Czy mogę zadać ci parę innych pytań?}{}{5}{re 41}{526}{lf3 1}
+{286}{E:}{}{5}{}{0}{lf3 1}
+{287}{O czym ty gadasz? Z mojego klanu jestem tu tylko ja.}{O czym ty gadasz? Z mojego klanu jestem tu tylko ja.}{}{}{}{}
+{288}{Ale gdzie jest reszta Klanu Czarnej Góry?}{}{5}{}{58}{}
+{297}{Jestem Thorvald. Ale powiedz, czemu musiałeś zabić Boraga? Był moim dobrym przyjacielem.}{Jestem Thorvald. Ale powiedz, czemu musiałaś zabić Boraga? Był moim dobrym przyjacielem.}{}{}{}{}
+{298}{To mnie nie dotyczy. Reguły dołu są, jakie są.}{}{5}{}{317}{}
+{299}{Takie były reguły, których kazano mi się trzymać. Wierz mi, nie było to moim zamiarem.}{}{5}{}{-17}{}
+{307}{[Westchnienie.] Rozumiem. W czym mogę ci pomóc?}{[Westchnienie.] Rozumiem. W czym mogę ci pomóc?}{}{}{}{re +20}
+{308}{Czy jesteś jedynym krasnoludem na tej wyspie?}{}{5}{}{48}{}
+{309}{Jesteś sentymentalny jak stara baba.}{}{5}{}{0}{co,fl 522}
+{317}{Czego chcesz? Tylko szybko.}{Czego chcesz? Tylko szybko.}{}{}{}{}
+{318}{Czy jesteś jedynym krasnoludem na tej wyspie?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{336}{}
+{319}{Szukam krasnoludów z Klanu Czarnej Góry.}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{330}{}
+{320}{Czy jest coś, czego potrzebuję, by dostać się do Klanu Koła?}{}{5}{gf1035 0,gf1040 1}{325}{}
+{321}{Chcę zadać ci parę pytań.}{}{5}{lf0 1, gf1040 0,lf7 1,lf2 1,lf3 1}{526}{}
+{322}{Jak tu trafiłeś?}{}{5}{lf0 1, gf1040 1,lf7 1,lf2 1,lf3 1}{0}{fl 523}
+{323}{Mogę ci złamać kark całkiem szybko.}{}{5}{}{0}{co, fl 523}
+{324}{Nieważne.}{}{5}{me 1}{0}{}
+{325}{Tak, para okularów z soczewkami z Kryształu z Kathorn. I nie, nie możesz dostać moich. Nawet nie pytaj. I tak już mi wystarczająco zawracasz głowę.}{Tak, para okularów z soczewkami z Kryształu z Kathorn. I nie, nie możesz dostać moich. Nawet nie proś.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{326}{Czy mogę zadać ci jeszcze jakieś pytanie?}{}{5}{}{0}{fl 523}
+{327}{Proszę, czy nie możesz mi chociaż powiedzieć, gdzie mogę znaleźć parę?}{}{5}{}{471}{}
+{328}{Może po prostu je sobie wezmę!}{}{5}{}{0}{co,fl 522}
+{329}{Żegnaj.}{}{5}{}{0}{}
+{330}{Tu nigdy nie było żadnych Czarnogórniaków. Żadnych krasnoludów poza mną.}{Tu nigdy nie było żadnych Czarnogórniaków. Żadnych krasnoludów poza mną.}{}{}{}{ru2026}
+{331}{A co z tobą? Nie jesteś z Klanu Czarnej Góry?}{}{5}{lf3 0}{338}{}
+{332}{Powiedziano mi, że zostali wygnani na tę wyspę.}{}{5}{}{333}{}
+{333}{Kto ci to naopowiadał?}{Kto ci to naopowiadał?}{}{}{}{}
+{334}{Mam te informacje od krasnoludzkiego pustelnika.}{}{5}{}{367}{}
+{335}{Był trochę słaby na umyśle, ale powiedział, że nazywa się Gudmund.}{}{5}{}{109}{re 45}
+{336}{Jestem jedynym krasnoludem, jaki kiedykolwiek przebywał na tej wyspie, kropka.}{Jestem jedynym krasnoludem, jaki kiedykolwiek przebywał na tej wyspie, kropka.}{}{}{}{ru2026}
+{337}{Ale gdzie jest reszta Klanu Czarnej Góry?}{}{5}{}{338}{}
+{338}{Jesteś głupi? Co to ma wspólnego z Klanem Czarnej Góry? Ja nie jestem jednym z nich.}{Jesteś głupia? Co to ma wspólnego z Klanem Czarnej Góry? Ja nie jestem jednym z nich.}{}{}{}{lf0 1}
+{339}{Więc gdzie jest Klan Czarnej Góry?}{}{5}{}{347}{}
+{340}{Wybacz mi, nie było moim zamiarem cię urazić.}{}{5}{ps 5}{68}{re 41}
+{341}{Wybacz mi, nie było moim zamiarem cię urazić.}{}{5}{ps -4}{347}{}
+{347}{Każdy głupiec wie, że Klan Czarnej Góry zamieszkuje północny kraniec Gór Kamiennych. Najwidoczniej każdy głupiec, za wyjątkiem ciebie.}{Każdy głupiec wie, że Klan Czarnej Góry zamieszkuje północny kraniec Gór Kamiennych. Najwidoczniej każdy głupiec, za wyjątkiem ciebie.}{}{}{}{}
+{348}{Udało mi się tam dotrzeć. To miejsce jest opuszczone.}{}{5}{}{357}{}
+{349}{Pilnuj języka! Albo ci go utnę!}{}{5}{}{0}{co,fl 522}
+{357}{To dziwne. Ale czemu uważasz, że oni tu są?}{To dziwne. Ale czemu uważasz, że oni tu są?}{}{}{}{}
+{358}{Krasnoludzki pustelnik powiedział mi, że ich klan został tu wygnany.}{}{5}{}{367}{}
+{367}{Co dokładnie ci powiedział?}{Co dokładnie ci powiedział?}{}{}{}{}
+{368}{[Opowiedz mu historię Gudmunda o wygnaniu.]}{}{5}{}{377}{}
+{369}{Był trochę słaby na umyśle, ale powiedział, że nazywa się Gudmund.}{}{5}{lf1 0}{109}{re 45}
+{377}{Przepadł cały klan, a krasnoludy miałyby się mieszać w sprawy magii? Ta cała historia jest niedorzeczna.}{Przepadł cały klan, a krasnoludy miałyby się mieszać w sprawy magii? Ta cała historia jest niedorzeczna.}{}{}{}{}
+{378}{Tak czy inaczej, muszę odnaleźć Klan Czarnej Góry...}{}{5}{}{387}{}
+{387}{Czy rozmawiałeś o tym z Klanem Koła?}{Czy rozmawiałaś o tym z Klanem Koła?}{}{}{}{qu1017 2}
+{388}{Wiesz, gdzie ich mogę znaleźć?}{}{5}{gf1040 0}{407}{}
+{407}{Będziesz potrzebował dwóch rzeczy. Powiem ci wszystko, co powinieneś wiedzieć, za odpowiednią cenę.}{Będziesz potrzebowała dwóch rzeczy. Powiem ci wszystko, co powinnaś wiedzieć, za odpowiednią cenę.}{}{}{}{lf10 1}
+{408}{Czego chcesz?}{}{5}{}{411}{}
+{409}{Wolę siłą wydrzeć z ciebie odpowiedzi.}{}{5}{}{0}{co,fl 522}
+{410}{Nie interesuje mnie to. Miłego dnia.}{}{5}{}{0}{}
+{411}{Za 1500 monet i twoje słowo, że powiadomisz mój klan o moim pobycie tutaj, dostaniesz potrzebne informacje.}{Za 1500 monet i twoje słowo, że powiadomisz mój klan o moim pobycie tutaj, dostaniesz potrzebne informacje.}{}{}{}{lf20 1}
+{412}{Niech tak będzie.}{}{5}{$$1500}{467}{$$-1500,lf7 1}
+{413}{Dobrze, ale przyniosę ci je później.}{}{5}{$$-1499}{0}{lf2 1,lf7 1,fl 525}
+{414}{1500? Moim zdaniem to odrobinkę za drogo.}{}{5}{}{416}{}
+{415}{Zapomnij.}{}{5}{}{0}{lf7 1}
+{416}{Może za drogo na twoją kieszeń. Ile masz?}{Może za drogo na twoją kieszeń. Ile masz?}{}{}{}{lf7 1}
+{417}{Dobrze, niech będzie 1500.}{}{5}{$$1500, ha -4}{467}{}
+{418}{Dobrze, niech będzie 1500.}{}{5}{$$-1499, ha -4}{452}{}
+{419}{1000 monet.}{}{5}{ha 5, ha -8}{426}{lf21 1,lf20 0}
+{420}{500 monet.}{}{5}{ha 9}{432}{lf22 1,lf20 0}
+{421}{Wydaje się, że szansa na wolność powinna wystarczyć.}{}{5}{ha 13}{438}{lf23 1,lf20 0}
+{422}{Wydaje się, że szansa na wolność powinna wystarczyć.}{}{5}{ha -12}{445}{}
+{423}{Mam tu butelkę bimbru Noriana...[Daj mu ją.]}{}{5}{in 3602,ps 9,lf24 1}{463}{in -3602}
+{424}{Co jeszcze chcesz?}{}{5}{ps 9,lf24 0,lf11 0}{458}{lf24 1,lf20 0}
+{425}{Zapomnij.}{}{5}{}{0}{}
+{426}{Hmm. Jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie, przyjmę twoją ofertę.}{Hmm. Jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie, przyjmę twoją ofertę.}{}{}{}{lf2 1}
+{427}{Daję ci moje słowo. [Prawda]}{}{5}{$$1000}{26}{$$-1000,qu1042 2}
+{428}{Daję ci moje słowo. [Kłamstwo]}{}{5}{$$1000}{26}{al -100,$$-1000}
+{429}{Daję ci moje słowo. [Prawda]}{}{5}{$$-999}{452}{qu1042 2}
+{430}{Daję ci moje słowo. [Kłamstwo]}{}{5}{$$-999}{452}{al -100}
+{431}{E:}{}{5}{}{0}{}
+{432}{[Zastanawia się przez chwilę] Dobrze. Przyjmę twoją ofertę, jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie.}{[Zastanawia się przez chwilę] Dobrze. Przyjmę twoją ofertę, jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie.}{}{}{}{lf2 1}
+{433}{Daję ci moje słowo. [Prawda]}{}{5}{$$500}{26}{$$-500qu1042 2}
+{434}{Daję ci moje słowo. [Kłamstwo]}{}{5}{$$500}{26}{al -100,$$-500}
+{435}{Daję ci moje słowo. [Prawda]}{}{5}{$$-499}{452}{qu1042 2}
+{436}{Daję ci moje słowo. [Kłamstwo]}{}{5}{$$-499}{452}{al -100}
+{437}{E:}{}{5}{}{0}{}
+{438}{[Zastanawia się przez chwilę.]}{[Zastanawia się przez chwilę.]}{}{}{}{lf2 1}
+{439}{Thorvaldzie, proszę. W tej sytuacji czas bardzo się liczy.}{}{5}{}{0}{lf20 1,lf23 0,re -10,fl 474}
+{440}{Thorvaldzie?}{}{5}{}{441}{}
+{441}{Myśl o wolności jest bardzo przekonująca. [Zastanawia się przez chwilę] Dobrze. Przyjmę twoją ofertę, jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie.}{Myśl o wolności jest bardzo przekonująca. [Zastanawia się przez chwilę] Dobrze. Przyjmę twoją ofertę, jeśli przysięgniesz, że opowiesz Klanowi Koła o moim losie.}{}{}{}{}
+{442}{Daję ci moje słowo. [Prawda]}{}{5}{}{26}{qu1042 2}
+{443}{Daję ci moje słowo. [Kłamstwo]}{}{5}{}{26}{al -100}
+{444}{Niee... Nie potrzebuję twojej pomocy.}{}{5}{}{0}{lf20 1,lf23 0, re -10,fl 474}
+{445}{Nie pogrywaj ze mną. Cena to 1500. Bierzesz albo nie.}{Nie pogrywaj ze mną. Cena to 1500. Bierzesz albo nie.}{}{}{}{lf20 1,lf2 1}
+{446}{Zgoda, 1500 i powiem klanowi o twej sytuacji. [Prawda]}{}{5}{$$1500}{467}{qu1042 2}
+{447}{Zgoda, 1500 i powiem klanowi o twej sytuacji. [Kłamstwo]}{}{5}{$$1500}{467}{al -100}
+{448}{Zgoda, 1500 i powiem klanowi o twej sytuacji. [Prawda]}{}{5}{$$-1499}{452}{}
+{449}{Zgoda, 1500 i powiem klanowi o twej sytuacji. [Kłamstwo]}{}{5}{$$-1499}{452}{}
+{450}{Zastanowię się nad tym, a potem wrócę do ciebie...}{}{5}{}{0}{}
+{451}{Daruj sobie!}{}{5}{}{0}{re -5}
+{452}{Nie masz pieniędzy, przyjacielu. Bez pieniędzy nie ma informacji.}{Tak, tak... Nie masz pieniędzy, przyjaciółko. Bez pieniędzy nie ma informacji.}{}{}{}{lf2 1}
+{453}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
+{454}{Czy jest coś, co mógłbyś wziąć w zamian?}{}{5}{ps9}{458}{}
+{456}{Dobrze... Wrócę, gdy zdobędę pieniądze...}{}{5}{}{0}{}
+{457}{E:}{}{5}{}{0}{}
+{458}{Hmm. W mieście jest niejaki Norian, który sam pędzi ziemniaczany bimber. Przynieś mi butelkę, a może się zastanowię...}{Hmm. W mieście jest niejaki Norian, który sam pędzi ziemniaczany bimber. Przynieś mi butelkę, a może się zastanowię...}{}{}{}{lf20 1, ru2196,lf11 1,lf24 1}
+{459}{Tak się składa, że mam tu butelkę. [Daj mu ją.]}{}{5}{in 3602}{463}{in 3602}
+{460}{Czy mogę zadać ci parę innych pytań?}{}{5}{}{526}{}
+{461}{Zastanowię się nad tym, a potem wrócę do ciebie...}{}{5}{}{0}{}
+{462}{Hmm. Porozmawiajmy o innych opcjach...}{}{5}{}{416}{}
+{463}{No proszę, naprawdę udało ci się nakłonić starego Noriana do oddania butelki? Nawet mnie trudno zdobyć te pomyje. [Krzywiąc się, pociąga potężny łyk.] Uggghh. Do tego nigdy się człowiek nie przyzwyczai...}{No proszę, naprawdę udało ci się nakłonić starego Noriana do oddania butelki? Nawet mnie trudno zdobyć te pomyje. [Krzywiąc się, pociąga potężny łyk.] Uggghh. Do tego nigdy się człowiek nie przyzwyczai...}{}{}{}{}
+{464}{Rozumiem. A teraz miałeś mi opowiedzieć o Klanie Koła...}{}{5}{ch -14}{26}{}
+{465}{Rozumiem. A teraz miałeś mi opowiedzieć o Klanie Koła...}{}{5}{ch 15}{133}{}
+{467}{Klan Koła znajduje się tutaj. [Zaznacza na twojej mapie] Żeby zobaczyć wejście, będziesz też potrzebować okularów z soczewkami zrobionymi z Kryształu z Kathorn.}{Klan Koła znajduje się tutaj. [Zaznacza na twojej mapie] Żeby zobaczyć wejście, będziesz też potrzebować okularów z soczewkami zrobionymi z Kryształu z Kathorn.}{}{}{}{gf1040 1, mm 9, ru2027, gf2526 1, ss7,gf1035 1, qu1015 4, gf2701 1}
+{468}{Gdzie mogę znaleźć takie okulary?}{}{5}{}{471}{}
+{469}{E:}{}{5}{}{0}{}
+{471}{To już twój problem. Poza tym i tak nie wydostaniesz się z tej wyspy. W każdym razie żywy.}{To już twój problem. Poza tym nigdy nawet nie uda ci się opuścić tej wyspy. W każdym razie żywa.}{}{}{}{}
+{472}{Czemu to mówisz?}{}{5}{}{481}{}
+{473}{E:}{}{5}{}{0}{}
+{474}{Zapomnij. Nici z układu! 1500, bierzesz albo nie!}{Zapomnij. Nici z układu! 1500, bierzesz albo nie!}{}{}{}{}
+{481}{Naprawdę myślisz, że możesz przypłynąć łodzią na tę wyspę, a nikt się o tym nie dowie? Jestem pewien, że już ją przejęto, a twego kapitana rzucono rekinom na pożarcie...}{Naprawdę myślisz, że możesz przypłynąć łodzią na tę wyspę, a nikt się o tym nie dowie? Jestem pewien, że już ją przejęto, a twego kapitana rzucono rekinom na pożarcie...}{}{}{}{gf1043 1}
+{482}{W takim razie po prostu ją sobie odbiorę, czyż nie?}{}{5}{}{0}{fl 492}
+{483}{Jeśli tak jest w rzeczywistości, to czy nie leży to w twoim interesie, by mi pomóc?}{}{5}{}{501}{}
+{484}{E:}{}{5}{}{0}{}
+{491}{Powodzenia.}{Powodzenia.}{}{}{}{}
+{492}{Taa? Powodzenia, będzie ci potrzebne.}{Taa? Powodzenia, będzie ci potrzebne.}{}{}{}{}
+{501}{Wątpię. Jestem tu przywódcą tylko tak długo, jak długo cieszę się szacunkiem moich ludzi. Gdyby uznali, że działam przeciwko nim, pozbyliby się mnie równie szybko jak każdego innego.}{Wątpię, przyjaciółko. Jestem tu przywódcą tylko tak długo, jak długo cieszę się szacunkiem moich ludzi. Gdyby uznali, że działam przeciwko nim, pozbyliby się mnie równie szybko jak każdego innego.}{}{}{}{}
+{502}{Na pewno sobie z tym poradzę. Do widzenia.}{}{5}{}{0}{fl 492}
+{511}{Może rozmowa z tobą nie jest warta mojego czasu.}{Może rozmowa z tobą nie jest warta mojego czasu.}{}{}{}{}
+{512}{Nie gniewaj się. To był tylko żart.}{}{5}{ps 9}{256}{}
+{513}{Nie gniewaj się. To był tylko żart.}{}{5}{ps -8}{0}{re -10,fl 523}
+{519}{Powiedz mi po prostu, gdzie jest reszta Klanu Czarnej Góry.}{}{5}{gf1040 0, lf0 0}{338}{lf3 1}
+{521}{E:}{}{5}{}{0}{}
+{522}{Mam tego dosyć! Koniec rozmowy.}{Mam tego dosyć! Koniec rozmowy.}{}{}{}{}
+{523}{Mam dosyć rozmowy z tobą.}{Mam dosyć rozmowy z tobą.}{}{}{}{}
+{524}{G:}{G:}{}{}{}{}
+{525}{Żegnam.}{Żegnam.}{}{}{}{}
+{526}{Tak, co chcesz wiedzieć?}{Tak, co chcesz wiedzieć?}{}{}{}{}
+{527}{Wiesz, gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf0 0,lf10 0}{58}{}
+{528}{Wiesz, gdzie mogę znaleźć Klan Czarnej Góry?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf10 1}{407}{}
+{529}{Jak tu trafiłeś?}{}{5}{re 41,}{245}{}
+{530}{Zdawało mi się, że krasnoludy nie ujawniają swoich nazwisk rodowych.}{}{5}{re 41,pa -6411, lf9 0, gf2712 1}{712}{lf9 1}
+{531}{Zdawało mi się, że krasnoludy nie ujawniają swoich nazwisk rodowych.}{}{5}{re 41,pa 6411, lf9 0, gf2712 1}{857}{lf9 1}
+{532}{Ile będzie mnie kosztować poznanie położenia Klanu Koła?}{}{5}{lf7 1,gf1040 0,lf20 1}{411}{}
+{533}{Czy potrzebuję czegoś, by dostać się do Klanu Koła?}{}{5}{gf1040 0,gf1040 1}{152}{}
+{534}{Ile będzie mnie kosztować poznanie położenia Klanu Koła?}{}{5}{lf20 1,lf12 1}{411}{}
+{535}{Ile będzie mnie kosztować poznanie położenia Klanu Koła?}{}{5}{lf21 1,gf1040 0}{539}{}
+{536}{Ile będzie mnie kosztować poznanie położenia Klanu Koła?}{}{5}{lf22 1,gf1040 0}{545}{}
+{537}{Mówiłeś coś o "bimbrze" w zamian za informację?}{}{5}{lf24 1,gf1040 0}{458}{}
+{538}{Nic, nieważne.}{}{5}{}{0}{}
+{539}{1000 monet i twoje słowo, że poinformujesz mój klan o moim nieszczęściu.}{1000 monet i twoje słowo, że poinformujesz mój klan o moim nieszczęściu.}{}{}{}{}
+{540}{Dobrze, oto twoje pieniądze. A teraz informacja.}{}{5}{$$1000,lf21 1}{26}{}
+{541}{Wrócę, kiedy zdobędę pieniądze.}{}{5}{$$-999,lf21 1}{0}{fl 525}
+{542}{Czy mogę cię przekonać, żebyś zamiast tego wziął 500?}{}{5}{ha 9,$$500}{26}{lf21 0,lf22 1}
+{545}{500 monet i twoje słowo, że poinformujesz mój klan o moim nieszczęściu.}{500 monet i twoje słowo, że poinformujesz mój klan o moim nieszczęściu.}{}{}{}{}
+{546}{Dobrze, oto twoje pieniądze. A teraz informacja.}{}{5}{$$500,lf22 1}{26}{}
+{547}{Wrócę, kiedy zdobędę pieniądze.}{}{5}{$$-499,lf22 1}{0}{fl 525}
+{548}{Proszę, powiem twojemu klanowi, że tu jesteś. Czy można to wycenić?}{}{5}{ha 13}{26}{lf22 0,lf23 1}
+{551}{Nie mam ci nic do powiedzenia.}{Nie mam ci nic do powiedzenia.}{}{}{}{}
+{552}{S:}{}{5}{ps 5}{526}{re 40}
+{553}{S:}{}{5}{ps -4}{0}{fl 523}
+{554}{E:}{}{5}{}{0}{}
+{555}{Klan Czarnej Góry? Są na najdalszym północnym krańcu Gór Kamiennych.}{Klan Czarnej Góry? Są na najdalszym północnym krańcu Gór Kamiennych.}{}{}{}{}
+{556}{Mam już za sobą wizytę w tym miejscu. Ich kopalnie są opuszczone.}{}{5}{}{79}{}
+{557}{E:}{}{5}{}{0}{}
+{558}{Naprawdę nie chcę marnować czasu na rozmowy z takimi jak ty.}{Naprawdę nie chcę marnować czasu na rozmowy z takimi jak ty.}{}{}{}{}
+{559}{S:}{}{5}{ps 5}{526}{}
+{560}{S:}{}{5}{ps -4}{0}{fl 523}
+{561}{I:}{}{5}{}{0}{co, fl 522}
+{562}{E:}{}{5}{}{0}{}
+{563}{Co masz na myśli, mówiąc o maluchach takich jak ja? Krasnoludy?}{Co masz na myśli, mówiąc o maluchach takich jak ja? Krasnoludy?}{}{}{}{}
+{564}{O tak! Tak! Gdzie oni być?}{}{-4}{}{573}{}
+{573}{Jestem tu jedynym krasnoludem, przyjacielu.}{Jestem tu jedynym krasnoludem, przyjaciółko.}{}{}{}{ru2026}
+{574}{Nieeee... Klan Góry być tu. Ja wiem.}{}{-4}{}{583}{}
+{583}{Klan Czarnej Góry? Strasznie się zgubiłeś. Są na najdalszym północnym krańcu Gór Kamiennych.}{Klan Czarnej Góry? Strasznie się zgubiłaś. Są na najdalszym północnym krańcu Gór Kamiennych.}{}{}{}{}
+{584}{Jeden maluch tam. Ja szukać więcej.}{}{-4}{}{593}{}
+{593}{Powiem ci, co zrobimy. Udaj się do mojego klanu, Klanu Koła, i powiedz im, że Thorvald Dwa Głazy jest uwięziony na Wyspie Rozpaczy, a pomogą ci odnaleźć Klan Czarnej Góry.}{Powiem ci, co zrobimy. Udaj się do mojego klanu, Klanu Koła, i powiedz im, że Thorvald Dwa Głazy jest uwięziony na Wyspie Rozpaczy, a pomogą ci odnaleźć Klan Czarnej Góry.}{}{}{}{}
+{594}{Dooobra. Ja to zrobić.}{}{-4}{}{603}{qu1042 2}
+{603}{Co im powiesz?}{Co im powiesz?}{}{}{}{}
+{604}{Dwa łyse kamyki Tora być uwięzione w rozpaczy.}{}{-4}{}{622}{}
+{622}{Co??? Cóż, postaraj się najlepiej, jak umiesz.}{Co??? Cóż, postaraj się najlepiej, jak umiesz.}{}{}{}{}
+{623}{Ja iść tera.}{}{-4}{}{632}{}
+{632}{Czekaj! Musisz wiedzieć, gdzie to jest.}{Czekaj! Musisz wiedzieć, gdzie to jest.}{}{}{}{}
+{633}{Och! A, tak!}{}{-4}{}{642}{}
+{642}{Proszę, zaznaczę ci to na mapie. Musisz też zdobyć takie okulary jak te. [Pokazuje ci proste okulary z soczewkami z kryształu Kathorn.] Bez nich nie zobaczysz wejścia do kopalni Klanu Koła.}{Proszę, zaznaczę ci to na mapie. Musisz też zdobyć takie okulary jak te. [Pokazuje ci proste okulary z soczewkami z kryształu Kathorn.] Bez nich nie zobaczysz wejścia do kopalni Klanu Koła.}{}{}{}{gf2526 1, gf1035 1,mm 9, ru2027, ss7, gf1040 1, qu1015 4, gf2701 1, qu1017 2}
+{643}{Ja chcem twoje patrzałki.}{}{-4}{ps 4}{673}{}
+{652}{Ja chcem twoje patrzałki.}{}{-4}{ps -3}{662}{}
+{662}{Przykro mi, te są moje, a ty musisz znaleźć sobie własne. }{Przykro mi, te są moje, a ty musisz znaleźć sobie własne. }{}{}{}{}
+{663}{Dobra, Ja iść tera.}{}{-4}{}{0}{}
+{672}{NIE! Ty mi je dać TERA!!!}{}{-4}{}{675}{re -5}
+{673}{Dobrze, ale musisz obiecać mi, że powiesz im o mnie.}{Dobrze, ale musisz obiecać mi, że powiesz im o mnie.}{}{}{}{}
+{674}{Dobra, obiecujem.}{}{-4}{}{0}{in-2806, qu1042 2}
+{675}{Czy ty mi grozisz?}{Czy ty mi grozisz?}{}{}{}{}
+{676}{Dawaj patrzałki JUŻ!!!}{}{-4}{lf4 1}{0}{co, fl 522}
+{677}{Dawaj patrzałki JUŻ!!!}{}{-4}{lf4 0}{681}{}
+{678}{Ja potrzeebuuuję patrzałki!!!}{}{-4}{ps 15}{673}{}
+{679}{Ja potrzeebuuuję patrzałki!!!}{}{-4}{ps -14}{662}{re -5}
+{680}{Ja zdobyć własne. Pa.}{}{-4}{}{0}{}
+{681}{Masz, bierz je. Nie chcę żadnych kłopotów.}{Masz, bierz je. Nie chcę żadnych kłopotów.}{}{}{}{}
+{682}{Ooooo patrzałki...}{}{-4}{}{0}{}
+{683}{Witaj, mój niemądry przyjacielu.}{Witaj, moja niemądra przyjaciółko.}{}{}{}{}
+{684}{Cześć.}{}{-4}{re 21}{686}{}
+{685}{Cześć.}{}{-4}{re -20}{689}{}
+{686}{Witam.}{Witam.}{}{}{}{}
+{687}{Cześć.}{}{-4}{}{696}{re -2}
+{688}{Nieważne.}{}{-4}{}{0}{fl 700}
+{689}{Mam już tego powoli dosyć.}{Mam już tego powoli dosyć.}{}{}{}{}
+{690}{Cześć.}{}{-4}{re 5}{0}{re -5}
+{691}{Cześć.}{}{-4}{re -4}{0}{co, fl 699}
+{692}{Dobra, Ja iść tera.}{}{-4}{}{0}{fl 700}
+{693}{Dobra, chodźmy... Już i tak za długo tu jestem.}{Dobra, chodźmy... Już i tak za długo tu jestem.}{}{}{}{}
+{694}{Chodźmy...}{}{5}{}{0}{}
+{695}{Nie jesteś typem faceta, z którym chciałbym wędrować.}{Jeszcze czego! Żeby kobieta miała mnie prowadzić!}{}{}{}{}
+{696}{Tak?}{Tak?}{}{}{}{}
+{697}{Cześć.}{}{-4}{}{0}{re -2,fl 700}
+{698}{Nieważne.}{}{-4}{}{0}{fl 700}
+{699}{Mam tego dosyć!}{Mam tego dosyć!}{}{}{}{}
+{700}{Żegnaj.}{Żegnaj.}{}{}{}{}
+{701}{...i zapewniam cię, że jestem krasnoludem, a takie uwagi tylko utwierdzają mnie w słuszności decyzji, gdy mówię: "Nie, nie dołączę do ciebie". Więc nie pytaj więcej!}{...i zapewniam cię, że jestem krasnoludem, a takie uwagi tylko utwierdzają mnie w słuszności decyzji, gdy mówię: "Nie, nie dołączę do ciebie". Więc nie pytaj więcej, kobieto!}{}{}{}{re -15}
+{702}{Czy w takim razie dostanę te okulary?}{}{10}{lf5 0}{732}{}
+{703}{W takim razie możesz umrzeć w straszliwych męczarniach.}{}{5}{}{0}{co,fl 522}
+{704}{Przykro mi, że tak to widzisz. Czy mogę zadać ci kilka pytań?}{}{5}{re 41}{526}{}
+{705}{Przykro mi, że tak to widzisz. Czy mogę zadać ci kilka pytań?}{}{5}{re -40}{317}{}
+{711}{E:}{}{5}{}{0}{}
+{712}{Co? To niedorzeczne. Gdzie udało ci się coś takiego usłyszeć?}{Co? To niedorzeczne. Gdzie udało ci się coś takiego usłyszeć?}{}{}{}{}
+{713}{Od krasnoluda, którego udało mi się spotkać w mieście.}{}{5}{}{714}{}
+{714}{Typowy miejski krasnolud.}{Typowy miejski krasnolud.}{}{}{}{}
+{721}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{re 41}{526}{}
+{722}{Czy mogę zadać ci jeszcze jedno pytanie?}{}{5}{re -40}{317}{}
+{723}{E:}{}{5}{}{0}{}
+{732}{Nie, musisz znaleźć sobie własne. }{Nie, musisz znaleźć sobie własne. }{}{}{}{}
+{733}{Ale zapewniam cię, że nie masz nic do stracenia. Proszę, wysłuchaj mnie.}{}{10}{}{195}{}
+{742}{E:}{}{5}{}{0}{}
+{743}{Czemu? Czemu to się stało, Alberichu, proszę...}{Czemu? Czemu to się stało, Alberichu, proszę...}{}{}{}{}
+{744}{Musisz odpowiedzieć mi na pytanie.}{}{5}{gf1035 0}{749}{}
+{745}{Musisz odpowiedzieć mi na pytanie.}{}{5}{gf1035 1}{830}{}
+{749}{Pytania?}{Pytania?}{}{}{}{}
+{750}{Gdzie są krasnoludy z Klanu Czarnej Góry?}{}{5}{gf1035 0}{755}{}
+{751}{Gdzie jest twój klan? Klan Koła.}{}{5}{lf0 1}{799}{}
+{755}{Przepadli...}{Przepadli...}{}{}{}{}
+{756}{Dokąd odeszli? Gdzieś na wyspie?}{}{5}{}{760}{}
+{757}{Gdzie jest twój klan? Klan Koła.}{}{5}{lf0 1}{799}{}
+{760}{Nigdy na wyspie...}{Nigdy na wyspie...}{}{}{}{ru2026}
+{761}{W takim razie gdzie oni są?}{}{5}{}{773}{}
+{773}{Daleko... W imię Albericha, proszę, pozwól mi spocząć...}{Daleko... W imię Albericha, proszę, pozwól mi spocząć...}{}{}{}{}
+{774}{Ale gdzie oni są?}{}{5}{}{755}{}
+{779}{Do jakiego klanu należysz?}{}{5}{lf0 0}{789}{}
+{780}{Gdzie jest twój klan? Klan Koła.}{}{5}{lf0 1}{799}{}
+{781}{Potrzebuję odpowiedzi.}{}{5}{}{789}{}
+{782}{E:}{}{5}{}{0}{}
+{789}{Klan Koła...}{Klan Koła...}{}{}{}{}
+{790}{Gdzie mogę znaleźć Klan Koła?}{}{5}{}{799}{}
+{799}{Głęboko w Szarych Górach... tam. [Wskazuje miejsce na twojej mapie.]}{Głęboko w Szarych Górach... tam. [Wskazuje miejsce na twojej mapie.]}{}{}{}{mm 9, gf1040 1, ss7, qu1015 4, gf2701 1}
+{800}{Czy coś jeszcze muszę wiedzieć, zanim tam pójdę?}{}{5}{}{809}{}
+{809}{Tak...}{Tak...}{}{}{}{}
+{810}{Co muszę wiedzieć?}{}{5}{}{819}{}
+{811}{E:}{}{5}{}{0}{}
+{819}{Aby wejść... Potrzebujesz nowych oczu...}{Aby wejść... Potrzebujesz nowych oczu...}{}{}{}{}
+{820}{Chodzi ci o okulary?}{}{12}{}{826}{}
+{821}{Nie rozumiem. Co masz na myśli?}{}{5}{}{823}{}
+{822}{E:}{}{5}{}{0}{}
+{823}{Nowe oczy... ze szkła...}{Nowe oczy... ze szkła...}{}{}{}{}
+{824}{Chodzi ci o okulary?}{}{12}{}{826}{}
+{825}{Mam jeszcze pytanie.}{}{5}{}{830}{}
+{826}{Tak... Kathorn....}{Tak... Kathorn...}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{827}{Mam jeszcze pytanie.}{}{5}{}{830}{}
+{828}{E:}{}{5}{}{0}{}
+{830}{Nie mam odpowiedzi...}{Nie mam odpowiedzi...}{}{}{}{}
+{831}{Znam położenie twojego klanu.}{}{5}{}{833}{}
+{832}{E:}{}{5}{}{0}{}
+{833}{Pytania?}{Pytania?}{}{}{}{}
+{834}{Wybiję ich wszystkich i to z twojej winy.}{}{5}{}{842}{al -2}
+{835}{E:}{}{5}{}{0}{}
+{836}{Czy wiesz o czymś, co mogłoby mi się przydać, zanim tam pójdę?}{}{5}{gf1035 0}{823}{}
+{842}{NIE!!! [Duch Thorvalda wije się z bólu.]}{NIE!!! [Duch Thorvalda wije się z bólu.]}{}{}{}{}
+{843}{I pozostawię ich ciała na wolnym powietrzu.}{}{5}{lf6 0}{846}{lf6 1, al -10}
+{844}{To będzie piękne. Setki martwych krasnoludów.}{}{5}{lf61}{846}{al -10}
+{845}{E:}{}{5}{}{0}{}
+{846}{MÓJ LUD!!! [Duch Thorvalda krzyczy w bólu.]}{MÓJ LUD!!! [Duch Thorvalda krzyczy w bólu.]}{}{}{}{}
+{848}{A teraz ruszam w drogę... Trzeba ubić parę krasnoludów.}{}{5}{}{0}{al -20,fl 846}
+{854}{Nie spocznę, dopóki nie zdechnie ostatni.}{}{5}{}{842}{al -10}
+{855}{E:}{}{5}{}{0}{}
+{857}{Co? Krasnolud nie trzyma swojego nazwiska w tajemnicy! Jest z niego dumny i każdemu je zdradzi! Kto ci nagadał takich głupot?}{Co? Krasnolud nie trzyma swojego nazwiska w tajemnicy! Jest z niego dumny i każdemu je zdradzi! Kto ci nagadał takich głupot?}{}{}{}{}
+{858}{Uch... Magnusie? Jak to wytłumaczysz?}{}{5}{}{-24}{}
+{869}{Taa? Czego chcesz?}{W czym mogę ci pomóc?}{}{}{}{}
+{870}{B:}{}{1}{wa 0}{}{}
+{871}{K:}{}{1}{wa 0}{878}{}
+{872}{Pragnę, żebyś coś dla mnie zrobił, Thorvaldzie...}{}{5}{wa 0}{886}{}
+{873}{Ja chcem, żeby ty coś zrobić, Thorvald.}{}{-4}{wa 0}{886}{}
+{874}{Możesz już przestać czekać, Thorvaldzie.}{}{5}{wa 1}{913}{uw 1 899}
+{875}{Już nie czekaj, Thorvaldzie!}{}{-4}{wa 1}{913}{uw 1 899}
+{876}{E:}{}{1}{}{0}{}
+{878}{Co chcesz wiedzieć?}{Co chcesz wiedzieć?}{}{}{}{}
+{879}{Chcę dowiedzieć się kilku rzeczy o tobie, Thorvaldzie...}{}{5}{}{}{ce}
+{880}{Co powinniśmy teraz zrobić?}{}{5}{}{923}{}
+{881}{Ja chcieć wiedzieć różne rzeczy o tobie, Thorvald!}{}{-4}{}{}{ce}
+{882}{Co ty myśleć, co tera robić, Thorvald?}{}{-4}{}{923}{}
+{883}{[Wstecz]}{}{5}{ia-9}{927}{}
+{884}{Co wiesz o tym miejscu?}{}{5}{ia 9}{930}{}
+{885}{E:}{}{1}{}{0}{}
+{886}{Nie jestem przyzwyczajony do przyjmowania rozkazów, ale chyba mogę zrobić wyjątek...}{Nie jestem przyzwyczajony do przyjmowania rozkazów, ale chyba mogę zrobić wyjątek...}{}{}{}{}
+{887}{Odsuń się trochę, Thorvaldzie.}{}{5}{}{0}{so}
+{888}{Odsuwaj sie, Thorvald!}{}{-4}{}{0}{so}
+{889}{Przysuń się bliżej, Thorvaldzie.}{}{5}{}{0}{sc}
+{890}{Chodź no tu, Thorvald!}{}{-4}{}{0}{sc}
+{891}{Poczekaj tu chwilę...}{}{5}{}{902}{wa}
+{892}{Uch... Czekaj tu chfilem...}{}{-4}{}{902}{wa}
+{895}{Najlepiej będzie, jeśli opuścisz grupę.}{}{5}{}{905}{lv}
+{896}{Ja ciebie już nie chcem w grupie...}{}{-4}{}{905}{lv}
+{897}{[Wstecz]}{}{1}{}{869}{}
+{899}{Gdy tylko zechcesz, jestem gotów do drogi...}{Gdy tylko zechcesz, jestem gotów do drogi...}{}{}{}{}
+{900}{E:}{}{1}{}{0}{}
+{902}{Cóż, nie będę długo czekał. Pospiesz się...}{Cóż, nie będę długo czekał. Pospiesz się...}{}{}{}{}
+{903}{E:}{}{1}{}{0}{}
+{905}{Hmmpf. Powinienem był wiedzieć, że nie warto zadawać się z kimś obcym. I tak lepiej sobie radzę sam. Dobrze, że się ciebie pozbywam...}{Hmmpf. Powinienem był wiedzieć, że nie warto zadawać się z kimś obcym. I tak lepiej sobie radzę sam. Dobrze, że się ciebie pozbywam...}{}{}{}{lf31 1}
+{906}{E:}{}{1}{}{0}{}
+{908}{Ach tak... zdecydowałeś się wrócić? Czego tu chcesz, chłopcze?}{Ach tak... zdecydowałaś się wrócić? Czego tu chcesz, dziewczyno?}{}{}{}{}
+{909}{Zastanawiam się, czy nie przyłączyłbyś się do mnie ponownie, Thorvaldzie...}{}{5}{}{913}{jo 1 916}
+{910}{Chcesz znowu ze mną iść, Thorvald?}{}{-4}{}{913}{jo 1 916}
+{911}{E:}{}{1}{}{0}{}
+{913}{Czy jeszcze czegoś potrzebujesz, chłopcze?}{Czy jeszcze czegoś potrzebujesz, dziewczę?}{}{}{}{}
+{914}{E:}{}{1}{}{0}{}
+{916}{Taa, ale chodźmy do tego przeklętego Klanu Koła i to szybko...}{Taa, ale chodźmy do tego przeklętego Klanu Koła i to szybko...}{}{}{}{lf31 0}
+{917}{E:}{}{1}{}{0}{}
+{919}{Co do cholery? Co ci każe sądzić, że możesz kazać mi tak długo czekać? Za mniej rozwalałem mężczyznom łby...}{Co do cholery? Co ci każe sądzić, że możesz kazać mi tak długo czekać? Za mniej rozwalałem kobietom łby...}{}{}{}{}
+{920}{Czy chciałbyś się do mnie ponownie przyłączyć, Thorvaldzie?}{}{5}{}{913}{jo 1 916}
+{921}{Ty chodź ze mną znowu!}{}{-4}{}{913}{jo 1 916}
+{923}{Teraz najlepiej wyruszyć z powrotem do Klanu Koła. Nie będę wiecznie czekał...}{Teraz najlepiej wyruszyć z powrotem do Klanu Koła. Nie będę wiecznie czekał...}{}{}{}{}
+{924}{K:}{}{1}{}{869}{}
+{925}{E:}{}{1}{}{0}{}
+{927}{Wiem jedno, chłopcze: to nie Klan Koła. Musimy tam dotrzeć NAPRAWDĘ szybko...}{Wiem jedno, dziewczyno: to nie Klan Koła. Musimy tam dotrzeć NAPRAWDĘ szybko...}{}{}{}{}
+{928}{K:}{}{1}{}{869}{}
+{929}{E:}{}{1}{}{0}{}
+{930}{Taa. To mój dom... Klan Koła. Tak dawno mnie tu nie było...}{Taa. To mój dom... Klan Koła. Tak dawno mnie tu nie było...}{}{}{}{}
+{931}{K:}{}{1}{}{869}{}
+{932}{E:}{}{1}{}{0}{}
+{933}{Aaach! Jak dobrze, że wydostaliśmy się z tej okropnej wyspy! Chodźmy do Klanu Koła!}{Aaach! Jak dobrze, że wydostaliśmy się z tej okropnej wyspy! Chodźmy do Klanu Koła!}{}{}{}{}
+{934}{Co tu robimy? Chcę wracać do domu, do Klanu Koła. Już zbyt długo mnie tam nie było!}{Co tu robimy? Chcę wracać do domu, do Klanu Koła. Już zbyt długo mnie tam nie było!}{}{}{}{}
+{935}{To oczywiste, że nie zamierzasz mnie zabrać do mojego klanu, więc sam się tam udam. Dziękuję za uratowanie mnie.}{To oczywiste, że nie zamierzasz mnie zabrać do mojego klanu, więc sam się tam udam. Dziękuję za uratowanie mnie.}{}{}{}{}

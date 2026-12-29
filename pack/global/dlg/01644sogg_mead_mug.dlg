@@ -1,0 +1,186 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, mości ogrze.  Można spytać, jak cię zwą?}{}{5}{me 0, re 41}{27}{}
+{3}{Witaj, Sogg.  Pozwolisz, że zajmę ci chwilę czasu?}{}{5}{me 1, re 41}{41}{}
+{4}{Powiedz szczerze, dobry ogrze.  Po co te szorstkie słowa?}{}{5}{me 0, re -40}{11}{}
+{5}{Sogg! Czy coś z mojej strony cię uraziło?}{}{5}{me 1, re -40}{11}{}
+{7}{Cześć!  Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Hej, Sogg!  Ty i ja rozmawiać...?}{}{-4}{me 1}{41}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Ogr zerka na ciebie groźnie swymi na wpół przymkniętymi, przekrwionymi oczyma.]  Zbytnio to ja [HEP!] cię nie lubię, nieznajoooomy.  Ty wiesz co? A weź ty mnie lepiej [HEP!] zostaw w spokoju i róbta tam, co chceta...}{[Ogr zerka na ciebie groźnie swymi na wpół przymkniętymi, przekrwionymi oczyma.]  Zbytnio to ja [HEP!] cię nie lubię, panieeenko.  Ty wiesz co? A weź ty mnie lepiej [HEP!] zostaw w spokoju i róbta tam, co chceta...}{}{}{}{}
+{12}{Proszę pana!  Może, hm... postawić panu drinka...?}{}{5}{me 0}{23}{re +10}
+{13}{Sogg!  Nie pamiętasz?  Przecież mam ci postawić drinka...}{}{5}{me 1}{23}{re +10}
+{14}{Żadna pijaczyna nie będzie mnie tak traktować...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Eee?  A kogo ty zwiesz pijanym, co?  [Ogr, chwiejąc się straszliwie, obraca się w twoim kierunku i stara się skupić na tobie wzrok.  Ogłusza cię swym wrzaskiem, któremu towarzyszy wylatująca ze świstem z jego gęby ślina.]  Żaden pijany nie jestem!  Mogem se wlać w gębę tyle piwska, co każdy [HEP!] inny.  Szukasz [HEP!] kłopotów, chłopie, co?}{Eee?  A kogo ty zwiesz pijanym, co?  [Ogr, chwiejąc się straszliwie, obraca się w twoim kierunku i stara się skupić na tobie wzrok.  Ogłusza cię swym wrzaskiem, któremu towarzyszy wylatująca ze świstem z jego gęby ślina.]  Żaden pijany nie jestem!  Mogem se wlać w gębę tyle piwska, co każdy [HEP!] inny.  Szukasz [HEP!] kłopotów, panienko, co?}{}{}{}{}
+{17}{Nie, ależ skądże.  Może, hmm... postawić ci kolejkę?}{}{5}{}{23}{re +10}
+{18}{Właśnie wbiłeś ostatni gwóźdź do swojej trumny, pijaczyno...}{}{5}{ra -8}{}{co, fl 21}
+{19}{Stanowisz zakałę całej ogrzej rasy, ty piwna gąbko...}{}{5}{ra 8}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{[Ogr wydaje z siebie nieartykułowany ryk, po czym rzuca się na ciebie.]}{[Ogr wydaje z siebie nieartykułowany ryk, po czym rzuca się na ciebie.]}{}{}{}{}
+{23}{[Jego oczy otwierają się szerzej, zaś na twarzy odmalowuje się głupkowaty uśmiech.]  No... Teraz to gadasz do rzeczy, chłopie!  Jasne, że chętnie bym się czego napił!  Wiesz co? W sumie to [HEP!] nie jest z ciebie taki zły typ! }{[Jego oczy otwierają się szerzej, zaś na twarzy odmalowuje się głupkowaty uśmiech.]  No... Teraz to gadasz do rzeczy, panienko!  Jasne, że chętnie bym się czego napił!  Wiesz co? W sumie to [HEP!] nie jest z ciebie taka zła dziewka!}{}{}{}{}
+{24}{Tak, zaraz się tym zajmiemy... Pozwolisz, że spytam, jak cię zwą?}{}{5}{me 0}{27}{re +5}
+{25}{Teraz już lepiej, Sogg.  Porozmawiajmy przez chwilę...}{}{5}{me 1}{41}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Jaaa?  [Ogr odstawia na chwilę swój kufel od piwa i wypina pierś, co stanowi doprawdy żałosny widok.]  Nazywam się Sogg Kufel!}{Jaaa?  [Ogr odstawia na chwilę swój kufel od piwa i wypina pierś, co stanowi doprawdy żałosny widok.]  Nazywam się Sogg Kufel!}{}{}{}{}
+{28}{Kufel?  Wybacz, że o to pytam, ale to twoje nazwisko?}{}{5}{}{35}{}
+{29}{Miło cię poznać, Sogg.  Mogę ci zadać kilka pytań?}{}{5}{}{41}{}
+{31}{Uch... "Kufel"?  To być twoje imię?}{}{-4}{}{35}{}
+{32}{Cześć, Sogg!  Ja móc zadać kilka pytań...?}{}{-4}{}{41}{}
+{33}{E:}{}{1}{}{0}{}
+{35}{A, jasne!  Nie masz bladego pojęcia [HEP!], jak to się ogry zowią, nieznajomy?  U nas nazwisko to nazwisko - całą ci prawdę wyśpiewa o tym, co to je nosi, albo o jego rodzince.  [Odbiega wzrokiem na bok, nieco zmieszany.]  Jak tak się zastanowię, to mi cosik świta [HEP!], że to nie moje prawdziwe nazwisko.  Ale tak mnie tu wszyscy wołają...}{A, jasne!  Nie masz bladego pojęcia [HEP!], jak to się ogry zowią, kobieto?  U nas nazwisko to nazwisko - całą ci prawdę wyśpiewa o tym, co to je nosi, albo o jego rodzince.  [Odbiega wzrokiem na bok, nieco zmieszany.]  Jak tak się zastanowię, to mi cosik świta [HEP!], że to nie moje prawdziwe nazwisko.  Ale tak mnie tu wszyscy wołają...}{}{}{}{}
+{36}{K:}{}{1}{}{41}{}
+{37}{E:}{}{1}{}{0}{}
+{41}{Jasne.  A co byś [HEP!] chciał wiedzieć?}{Jasne.  A co byś [HEP!] chciała wiedzieć?}{}{}{}{}
+{42}{Czym się tu zajmujesz, w Zamglonych Wzgórzach?}{}{5}{}{51}{}
+{43}{Co mógłbyś mi powiedzieć o tym miejscu?}{}{5}{}{60}{}
+{44}{Nie chciałbyś się do mnie przyłączyć, Sogg?  Chcę się jakoś wydostać z miasta...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{45}{Nie chciałbyś się do mnie przyłączyć, Sogg?  Chcę się jakoś wydostać z miasta...}{}{5}{lf1 1, ch -8}{76}{}
+{46}{Uch... Czym ty się zajmać w Zamglone Wzgórza, Sogg?}{}{-4}{}{51}{}
+{47}{Co ty wiedzieć o to miejsce?}{}{-4}{}{60}{}
+{48}{Może ty się do mnie przyłączyć, Sogg!  Ja chcieć wyjść z miasto!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{49}{Może ty się do mnie przyłączyć, Sogg!  Ja chcieć wyjść z miasto!}{}{-4}{lf1 1, ch -8}{76}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Jaaa?  E, prawie niczym.  Od czasu do czasu wpadnie mi w ręce jakaś praca, to mam nieco grosza [HEP!] na moje potrzeby.  Większość czasu spędzam jednak tu, w tej wspaniałej gospodzie!  Mówię ci, przyja [HEP!] ...cielu, byłem już chyba w każdej gospodzie i karczmie Arcanum, jednak tej [HEP!] nic nie przebije!}{Jaaa?  E, prawie niczym.  Od czasu do czasu wpadnie mi w ręce jakaś praca, to mam nieco grosza [HEP!] na moje potrzeby.  Większość czasu spędzam jednak tu, w tej wspaniałej Gospodzie!  Mówię ci, panien [HEP!] ...ko, byłem już chyba w każdej gospodzie i karczmie Arcanum, jednak tej [HEP!] nic nie przebije!}{}{}{}{}
+{52}{Rozumiem.  Mógłbyś mi co nieco powiedzieć o Zamglonych Wzgórzach?}{}{5}{}{60}{}
+{53}{Może się do mnie przyłączysz?  Przydałaby mi się osoba, która się tak zna na karczmach...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{54}{Może się do mnie przyłączysz?  Przydałaby mi się osoba, która się tak zna na karczmach...}{}{5}{lf1 1, ch -8}{76}{}
+{55}{Co ty wiedzieć o to miejsce?}{}{-4}{}{60}{}
+{56}{Może ty się do mnie przyłączyć!  My iść stąd razem!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{57}{Może ty się do mnie przyłączyć!  My iść stąd razem!}{}{-4}{lf1 1, ch -8}{76}{}
+{58}{K:}{}{1}{}{41}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{O Zamglonych [HEP!] Wzgórzach?  Nawet nie takie złe miejsce, ale trochę tu nuuuudno... [Chwieje się nieznacznie.  Przez chwilę wygląda, jakby miał zaraz zasnąć.]  Teraz to się nawet nigdzie nie można wybrać.  Przy moście się rozłożyli cholerni złodzieje, co to nie puszczają nikogo [HEP!] za miasto!  Pobierają jakąś cholerną opłatę, a ja jestem akurat spłukany...}{O Zamglonych [HEP!] Wzgórzach?  Nawet nie takie złe miejsce, ale trochę tu nuuuudno... [Chwieje się nieznacznie.  Przez chwilę wygląda, jakby miał zaraz zasnąć.]  Teraz to się nawet nigdzie nie można wybrać.  Przy moście się rozłożyli cholerni złodzieje, co to nie puszczają nikogo [HEP!] za miasto!  Pobierają jakąś cholerną opłatę, a ja jestem akurat spłukany...}{}{}{}{lf1 1}
+{61}{Może powinieneś się do mnie przyłączyć? Chcę się jakoś wydostać z miasta...}{}{5}{ch 9}{68}{jo 0 73}
+{62}{Może powinieneś się do mnie przyłączyć? Chcę się jakoś wydostać z miasta...}{}{5}{ch -8}{76}{}
+{63}{Może my iść razem, Sogg!  Ja też chcieć wyjść z miasto!}{}{-4}{ch 9}{68}{jo 0 73}
+{64}{Może my iść razem, Sogg!  Ja też chcieć wyjść z miasto!}{}{-4}{ch -8}{76}{}
+{65}{K:}{}{-4}{}{41}{}
+{66}{E:}{}{1}{}{0}{}
+{68}{Chcesz no [HEP!] czegoś jeszcze?}{Chcesz no [HEP!] czegoś jeszcze?}{}{}{}{}
+{69}{K:}{}{1}{}{41}{}
+{70}{E:}{}{1}{}{0}{}
+{73}{Jasne!  Wygląda mi to na [HEP!] świetny pomysł!  Co dwie głowy, to nie [BURP!] jedna, nawet jeśli jedna z nich jest tak pijana jak moja!  Ha!  Ruszajmy stąd czym prędzej!}{Jasne!  Wygląda mi to na [HEP!] świetny pomysł!  Co dwie głowy, to nie [BURP!] jedna, nawet jeśli jedna z nich jest tak pijana jak moja!  Ha!  Ruszajmy stąd czym prędzej!}{}{}{}{}
+{74}{Dobrze.  Chodźmy więc...}{}{5}{}{0}{}
+{75}{My iść!}{}{-4}{}{0}{}
+{76}{Eee, nie sądzę, przyjacielu. [HEP!] Bez obrazy, ale nie jestem przekonany, że [HEP!] ...że jesteś gościem, z którym mógłbym gdzieś ruszyć...}{Eee, nie sądzę, panienko. [HEP!]  Bez obrazy, ale nie jestem przekonany, że [HEP!] jesteś kobitą, z którą mógłbym gdzieś ruszyć...}{}{}{}{}
+{77}{K:}{}{1}{}{41}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{W czym mogę [HEP!] ci pomóc?}{W czym mogę [HEP!] ci pomóc?}{}{}{}{}
+{80}{B:}{}{1}{wa 0}{}{}
+{81}{K:}{}{1}{wa 0}{87}{}
+{82}{Chcę, żebyś coś dla mnie zrobił, Sogg...}{}{5}{wa 0}{190}{}
+{83}{Ja chcieć ty coś zrobić, Sogg...}{}{-4}{wa 0}{190}{}
+{84}{Nie musisz już czekać, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{85}{Ty już nie czekać, Sogg!}{}{-4}{wa 1}{222}{uw 0 208}
+{86}{E:}{}{1}{}{0}{}
+{87}{A co chcesz wiedzieć?}{A co chcesz wiedzieć?}{}{}{}{}
+{88}{Mógłbyś powiedzieć mi nieco więcej o sobie, Sogg...?}{}{5}{}{}{ce}
+{89}{Chcieć wiedzieć więcej o ty...}{}{-4}{}{}{ce}
+{90}{Co wiesz o tym miejscu?}{}{5}{ia 1}{241}{}
+{91}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 1}{241}{}
+{92}{Co wiesz o tym miejscu?}{}{5}{ia 21}{245}{}
+{93}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 21}{245}{}
+{94}{Co wiesz o tym miejscu?  [Czarnokorzeń.]}{}{5}{ia 3}{249}{}
+{95}{Co wiesz o tym miejscu?  [Kaladon.]}{}{5}{ia 4}{253}{}
+{96}{Co wiesz o tym miejscu?  [Dernholm.]}{}{5}{ia 5}{257}{}
+{97}{Co wiesz o tym miejscu?  [Ashbury.]}{}{5}{ia 8}{261}{}
+{98}{Co wiesz o tym miejscu?  [Stillwater.]}{}{5}{ia 10}{265}{}
+{99}{Co wiesz o tym miejscu?  [Roseburg.]}{}{5}{ia 13}{269}{}
+{100}{Co wiesz o tym miejscu?  [Wyspa Rozpaczy.]}{}{5}{ia 19}{273}{}
+{101}{Co ty wiedzieć o to miejsce?  [Czarnokorzeń.]}{}{-4}{ia 3}{249}{}
+{102}{Co ty wiedzieć o to miejsce?  [Kaladon.]}{}{-4}{ia 4}{253}{}
+{103}{Co ty wiedzieć o to miejsce?  [Dernholm.]}{}{-4}{ia 5}{257}{}
+{104}{Co ty wiedzieć o to miejsce?  [Ashbury.]}{}{-4}{ia 8}{261}{}
+{105}{Co ty wiedzieć o to miejsce?  [Stillwater.]}{}{-4}{ia 10}{265}{}
+{106}{Co ty wiedzieć o to miejsce?  [Roseburg.]}{}{-4}{ia 13}{269}{}
+{107}{Co ty wiedzieć o to miejsce?  [Wyspa Rozpaczy.]}{}{-4}{ia 19}{273}{}
+{108}{Sogg... Chyba jesteś na mnie zły. Mogę temu jakoś zaradzić?}{}{5}{re -20}{120}{}
+{109}{Sogg!  Ty być zły!  Ja móc coś zrobić?}{}{-4}{re -20}{120}{}
+{110}{E:}{}{1}{}{0}{}
+{120}{Wiesz co...? [HEP!] Zbytnio czepliwy to ja raczej nie jestem, ale... [BURP!] Jakoś mi się nie widzi [HEP!] to, co robisz.  Ale to pestka, rzecz jasna. Butelczyna winka powinna załatwić sprawę... [HEP!]}{Wiesz co...? [HEP!] Zbytnio czepliwy to ja raczej nie jestem, ale... [BURP!] Jakoś mi się nie widzi [HEP!] to, co robisz.  Ale to pestka, rzecz jasna. Butelczyna winka powinna załatwić sprawę... [HEP!]}{}{69}{}{}
+{121}{Sogg... Wszystko się u ciebie sprowadza do jednego?}{}{5}{ch 20}{130}{re +20}
+{122}{Jasne, przyjacielu!  A tak się akurat składa, że mam jedną przy sobie!}{}{5}{in 3608, ch -19}{-11}{re +20}
+{123}{Na pewno znajdziemy dla ciebie jakąś butelkę, Sogg.  Wrócę do ciebie...}{}{5}{ni 3608, ch -19}{133}{}
+{124}{Sądzę, że to OSTATNIA rzecz, jakiej byś potrzebował, mój nadto już podchmielony przyjacielu.  Chodźmy już...}{}{5}{}{}{re -5, fl 139}
+{125}{Ja mieć tu jedna, Sogg!}{}{-4}{in 3608, ch -19}{-11}{re +20}
+{126}{Uch... Ja znaleźć jakaś dla ciebie, Sogg!}{}{-4}{ni 3608, ch -19}{133}{}
+{127}{Ty nie dostać żadna.  My już iść...}{}{-4}{}{}{re -5, fl 139}
+{130}{[Początkowo zerka na ciebie groźnie, po czym obdarza szerokim, rozbrajającym uśmiechem.]  Choooleera! Masz rację!  To wińsko do szczętu mnie [HEP!] ...rozczula!  Przepraszam za kłopot, chłopie...}{[Początkowo zerka na ciebie groźnie, po czym obdarza szerokim, rozbrajającym uśmiechem.]  Choooleera! Masz rację!  To wińsko do szczętu mnie [HEP!] ...rozczula!  Przepraszam za kłopot, dziewczyno...}{}{70}{}{}
+{131}{E:}{}{1}{}{0}{}
+{133}{[Bierze od ciebie butelkę i wypija jej zawartość jednym, potężnym haustem.]  Noooo!  Od razu mi [BURP!] ...lepiej!  Mogę ruszać w drogę [HEP!] ...kiedy tylko zechcesz!}{[Bierze od ciebie butelkę i wypija jej zawartość jednym, potężnym haustem.]  Noooo!  Od razu mi [BURP!] ...lepiej!  Mogę ruszać w drogę [HEP!] ...kiedy tylko zechcesz!}{}{71}{}{}
+{134}{Nie chciałbyś się do mnie ponownie przyłączyć?}{}{5}{pa -6612}{222}{jo 0 233}
+{135}{Ty chcieć iść znowu tam, gdzie ja, Sogg?}{}{-4}{pa -6612}{222}{jo 0 233}
+{136}{E:}{}{1}{}{0}{}
+{137}{Tylko się [HEP!] ...szybko uwijaj, bo sam się za nią rozejrzę...}{Tylko się [HEP!] ...szybko uwijaj, bo sam się za nią rozejrzę...}{}{72}{}{}
+{138}{E:}{}{1}{}{0}{}
+{139}{[Wygląda na to, że Sogg nie jest zbyt zadowolony z twej odpowiedzi.]  Będziesz MI mówić, co mam pić... [BURP!] ...a co nie pić!  [HEP!]  Dłużej tego nie wytrzymam!}{[Wygląda na to, że Sogg nie jest zbyt zadowolony z twej odpowiedzi.]  Będziesz MI mówić, co mam pić... [BURP!] ...a co nie pić!  [HEP!]  Dłużej tego nie wytrzymam!}{}{73}{}{}
+{190}{Co chcesz, żebym [HEP!] zrobił?}{Co chcesz, żebym [HEP!] zrobił?}{}{}{}{}
+{191}{Cofnij się, Sogg...}{}{5}{}{0}{so}
+{192}{Ty się cofnąć, Sogg!}{}{-4}{}{0}{so}
+{193}{Przybliż się, Sogg...}{}{5}{}{0}{sc}
+{194}{Ty podejść bliżej, Sogg!}{}{-4}{}{0}{sc}
+{195}{Sogg, poczekaj tu, proszę...}{}{5}{wa 0}{211}{wa}
+{196}{Ty tu czekać, Sogg!}{}{-4}{wa 0}{211}{wa}
+{197}{Nie musisz już czekać, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{198}{Ty już nie czekać, Sogg!}{}{-4}{wa 1}{222}{uw 0 208}
+{199}{Lepiej chyba będzie, jeśli opuścisz naszą grupę, Sogg...}{}{5}{}{214}{lv}
+{200}{Ja chcieć ty stąd iść!}{}{-4}{}{214}{lv}
+{201}{[Wstecz]}{}{1}{}{79}{}
+{208}{Doobra... Jestem [HEP!] gotów do drogi...}{Doobra... Jestem [HEP!] gotów do drogi...}{}{}{}{}
+{209}{E:}{}{1}{}{0}{}
+{211}{Jasne. [HEP!]  Pokręcę się tu jakiś czas... Ale jeśli się szybko nie uwiniesz, pewnie się rozejrzę za jakąś karczemką...}{Jasne. [HEP!]  Pokręcę się tu jakiś czas... Ale jeśli się szybko nie uwiniesz, pewnie się rozejrzę za jakąś karczemką...}{}{}{}{}
+{212}{E:}{}{1}{}{0}{}
+{214}{Niech ci będzie.  Może się jeszcze [HEP!] kiedyś spotkamy.  A teraz... Gdzie to jesteśmy?  Musi gdzieś tu być jakaś karczma...}{Niech ci będzie.  Może się jeszcze [HEP!] kiedyś spotkamy.  A teraz... Gdzie to jesteśmy?  Musi gdzieś tu być jakaś karczma...}{}{}{}{lf31 1}
+{215}{E:}{}{1}{}{0}{}
+{217}{No, no!  Czyż to nie mój stary [HEP!] kompan?!  Chcesz łyknąć co nieco...?}{No, no!  Czyż to nie moja stara [HEP!] znajoma!  Chcesz łyknąć co nieco...?}{}{}{}{}
+{218}{Nie, Sogg.  Nie chciałbyś się do mnie ponownie przyłączyć?}{}{5}{}{222}{jo 0 225}
+{219}{Ty chcieć iść znowu tam, gdzie ja, Sogg?}{}{-4}{}{222}{jo 0 225}
+{220}{Sogg... Chyba jesteś na mnie zły. Mogę temu jakoś zaradzić?}{}{5}{re -20}{120}{}
+{221}{Sogg!  Ty być zły!  Ja móc coś zrobić?}{}{-4}{re -20}{120}{}
+{222}{Chcesz no [HEP!] czegoś jeszcze?}{Chcesz no [HEP!] czegoś jeszcze?}{}{}{}{}
+{223}{E:}{}{1}{}{0}{}
+{225}{Jasne!  I tak nie mam nic ciekawszego do roboty... [HEP!]  Ruszajmy stąd czym prędzej!}{Jasne!  I tak nie mam nic ciekawszego do roboty... [HEP!]  Ruszajmy stąd czym prędzej!}{}{}{}{lf31 0}
+{226}{E:}{}{1}{}{0}{}
+{228}{Najwyższa pora, chłopie! [Głowa opada mu bezwładnie.]  Masz ty pojęcie, ile żem tu czekał?  Chwila... [Rozgląda się wokół, zmieszany.]  Gdzież ja jestem, do diaska!  Cholernie milutka karczemka, no no...}{Najwyższa pora, panienko! [Głowa opada mu bezwładnie.]  Masz ty pojęcie, ile żem tu czekał?  Chwila... [Rozgląda się wokół, zmieszany.]  Gdzież ja jestem, do diaska!  Cholernie milutka karczemka, no no...}{}{}{}{}
+{229}{Nie chciałbyś się do mnie ponownie przyłączyć?}{}{5}{}{222}{jo 0 233}
+{230}{Ty chcieć iść znowu tam, gdzie ja, Sogg?}{}{-4}{}{222}{jo 0 233}
+{231}{Sogg... Chyba jesteś na mnie zły. Mogę temu jakoś zaradzić?}{}{5}{re -20}{120}{}
+{232}{Sogg!  Ty być zły!  Ja móc coś zrobić?}{}{-4}{re -20}{120}{}
+{233}{Ta, chyba tak.  Jeśli, oczywista, nie każesz mi znowu sterczeć [HEP!] tak bezczynnie przez cały dzień.  Ruszajmy!}{Ta, chyba tak.  Jeśli, oczywista, nie każesz mi znowu sterczeć [HEP!] tak bezczynnie przez cały dzień.  Ruszajmy!}{}{}{}{}
+{234}{E:}{}{1}{}{0}{}
+{241}{Eeee... Wygląda mi to na Zamglone [HEP!] Wzgórza!  Mają tu przemiłą gospodę... Karczmę w Zamglonych Wzgórzach... i tawernę!  W całym Arcanum [HEP!] nie kosztowałem lepszego piwa, niż tu!  Jak sądzisz, może moglibyśmy zrobić mały postój i wpaść na jeden kufelek...?}{Eeee... Wygląda mi to na Zamglone [HEP!] Wzgórza!  Mają tu przemiłą gospodę... Karczmę w Zamglonych Wzgórzach... i tawernę!  W całym Arcanum [HEP!] nie kosztowałem lepszego piwa, niż tu!  Jak sądzisz, może moglibyśmy zrobić mały postój i wpaść na jeden kufelek...?}{}{}{}{}
+{242}{K:}{}{1}{}{190}{}
+{243}{E:}{}{1}{}{0}{}
+{244}{}{}{}{}{}{}
+{245}{Eee?  [Rozgląda się niemrawo, nieznacznie się przy tym chwiejąc.]  To mi wygląda na Tarant.  Powinniśmy zahaczyć o Tawernę Granta... Eeee... Gdzieś przy Kensington, jeśli mnie pamięć nie myli.  Najlepsze winko [HEP!] w całym mieście.  No, zawsze jeszcze pozostaje melina Caleba Malloya w Kotle, ale tam to się trzeba [HEP!] mieć na baczności...}{Eee?  [Rozgląda się niemrawo, nieznacznie się przy tym chwiejąc.]  To mi wygląda na Tarant.  Powinniśmy zahaczyć o Tawernę Granta... Eeee... Gdzieś przy Kensington, jeśli mnie pamięć nie myli.  Najlepsze winko [HEP!] w całym mieście.  No, zawsze jeszcze pozostaje melina Caleba Malloya w Kotle, ale tam to się trzeba [HEP!] mieć na baczności...}{}{}{}{}
+{246}{K:}{}{1}{}{190}{}
+{247}{E:}{}{1}{}{0}{}
+{248}{}{}{}{}{}{}
+{249}{[BURP!] Eee?  Hej!  To przecież Czarnokorzeń!  Musimy się rozejrzeć za Tawerną pod Kwaśnym Skorupiakiem - i to czym prędzej!  To najlepsza tawerna na całym wschodnim wybrzeżu!   Pełno tam przeżartych słoną wodą wilków morskich, a to piwo...! Ciemniejsze niż kły orka!  Pewnie jest gdzieś tu w pobliżu!}{[BURP!] Eee?  Hej!  To przecież Czarnokorzeń!  Musimy się rozejrzeć za Tawerną pod Kwaśnym Skorupiakiem - i to czym prędzej!  To najlepsza tawerna na całym wschodnim wybrzeżu!   Pełno tam przeżartych słoną wodą wilków morskich, a to piwo...! Ciemniejsze niż kły orka!  Pewnie jest gdzieś tu w pobliżu!}{}{}{}{}
+{250}{K:}{}{1}{}{190}{}
+{251}{E:}{}{1}{}{0}{}
+{252}{}{}{}{}{}{}
+{253}{[HEP!] To Kaladon!  Całkiem miłe miejsce, jeśli ktoś lubi takie przyjemniutkie i czyste miasteczka.  Bo wiesz, ja tam lubię trochę brudu. [BURP!]  Ale chwila!  Gdzieś tu powinna być milutka knajpa, co to się zowie Płacząca Cebula.  Ech... Mógłbym o niej [HEP!] snuć opowieści!}{[HEP!] To Kaladon!  Całkiem miłe miejsce, jeśli ktoś lubi takie przyjemniutkie i czyste miasteczka.  Bo wiesz, ja tam lubię trochę brudu. [BURP!]  Ale chwila!  Gdzieś tu powinna być milutka knajpa, co to się zowie Płacząca Cebula.  Ech... Mógłbym o niej [HEP!] snuć opowieści!}{}{}{}{}
+{254}{K:}{}{1}{}{190}{}
+{255}{E:}{}{1}{}{0}{}
+{256}{}{}{}{}{}{}
+{257}{[Sogg sprawia wrażenie, jakby dopiero co się przebudził i rozgląda się wokół nieco zmieszany.]  Eee? A... tak!  To Dernholm, w Kambrii.  Raczej nie ma co tu [BURP!] zwiedzać, jest tu jednak świetna tawerna, Oddech Smoka.  Ech... Ileż to ja tam [HEP!] nocy przy barze spędziłem, bawiąc się [HEP!] nieziemsko.  Sądzę też, żem był jedyny, co się tam przy piwie radował... Wiesz, niewielu tu szczęśliwych ludzi...}{[Sogg sprawia wrażenie, jakby dopiero co się przebudził i rozgląda się wokół nieco zmieszany.]  Eee? A... tak!  To Dernholm, w Kambrii.  Raczej nie ma co tu [BURP!] zwiedzać, jest tu jednak świetna tawerna, Oddech Smoka.  Ech... Ileż to ja tam [HEP!] nocy przy barze spędziłem, bawiąc się [HEP!] nieziemsko.  Sądzę też, żem był jedyny, co się tam przy piwie radował... Wiesz, niewielu tu szczęśliwych ludzi...}{}{}{}{}
+{258}{K:}{}{1}{}{190}{}
+{259}{E:}{}{1}{}{0}{}
+{260}{}{}{}{}{}{}
+{261}{O tym? To chyba Ashbury, czyż nie?  Skłamałbym, gdybym tak przyznał, że nadto przepadam za tym miejscem, jest tu jednak w pobliżu niewielka, przyjemna tawerna... Jak to się ona zwała...? A!  Tawerna pod Szalonym Królem!  To idealna pora, żeby się nieco napić, nie sądzisz...?}{O tym? To chyba Ashbury, czyż nie?  Skłamałbym, gdybym tak przyznał, że nadto przepadam za tym miejscem, jest tu jednak w pobliżu niewielka, przyjemna tawerna... Jak to się ona zwała...? A!  Tawerna pod Szalonym Królem!  To idealna pora, żeby się nieco napić, nie sądzisz...?}{}{}{}{}
+{262}{K:}{}{1}{}{190}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{}{}{}{}{}{}
+{265}{[BURP!]  Co wiem o tym miejscu?  To Stillwater!  Pełno tu zdziwaczałych [HEP!] łowców potworów i ludzi religijnych, z tego, co pamiętam.  A!  Karczma Pod Spragnioną Duszyczką to świetne miejsce, żeby wpaść i zakosztować nieco ognistej wody, by się tak ciut [HEP!] rozgrzać.  Chodźmy tam jak najszybciej!}{[BURP!]  Co wiem o tym miejscu?  To Stillwater!  Pełno tu zdziwaczałych [HEP!] łowców potworów i ludzi religijnych, z tego, co pamiętam.  A!  Karczma Pod Spragnioną Duszyczką to świetne miejsce, żeby wpaść i zakosztować nieco ognistej wody, by się tak ciut [HEP!] rozgrzać.  Chodźmy tam jak najszybciej!}{}{}{}{}
+{266}{K:}{}{1}{}{190}{}
+{267}{E:}{}{1}{}{0}{}
+{268}{}{}{}{}{}{}
+{269}{Uuu...eee...hmmm.  [BURP!]  A, tak!  To Roseburg!  Jest tu jakiś wiekowy relikt czy coś takiego. [HEP!]  Alem go nigdy nie widział, jako żem nie chciał porzucać zagrzanego miejsca przy barze w Karczmie... Eeee... Jak to jej było? Jakoś tak cudacznie i w [HEP!] ogóle.  Chwila!  Już wiem!  Po Trzykroć Złamane Serce!  A jaka tam miła barmanka...}{Uuu...eee...hmmm.  [BURP!]  A, tak!  To Roseburg!  Jest tu jakiś wiekowy relikt czy coś takiego. [HEP!]  Alem go nigdy nie widział, jako żem nie chciał porzucać zagrzanego miejsca przy barze w Karczmie... Eeee... Jak to jej było? Jakoś tak cudacznie i w [HEP!] ogóle.  Chwila!  Już wiem!  Po Trzykroć Złamane Serce!  A jaka tam miła barmanka...}{}{}{}{}
+{270}{K:}{}{1}{}{190}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{}{}{}{}{}{}
+{273}{[HEP!]  Eee... Chwileczkę... To Wyspa Rozpaczy, czyż nie?  Wiele to o niej nie mogę [BURP!] powiedzieć.  Pamiętam tylko, jak jakiś dziwak ze Stillwater coś mi kiedyś bajdurzył, że jest tu jakiś gościu, który [HEP!] pędzi najmocniejszy bimber w całym Arcanum! Zwał się Norian czy coś [BURP!] w tym rodzaju.  Sądzę, że jakbyśmy się nieco postarali, to byśmy do niego jakoś trafili...}{[HEP!]  Eee... Chwileczkę... To Wyspa Rozpaczy, czyż nie?  Wiele to o niej nie mogę [BURP!] powiedzieć.  Pamiętam tylko, jak jakiś dziwak ze Stillwater coś mi kiedyś bajdurzył, że jest tu jakiś gościu, który [HEP!] pędzi najmocniejszy bimber w całym Arcanum! Zwał się Norian czy coś [BURP!] w tym rodzaju.  Sądzę, że jakbyśmy się nieco postarali, to byśmy do niego jakoś trafili...}{}{}{}{}
+{274}{K:}{}{1}{}{190}{}
+{275}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,55 @@
+{1}{[Stara, wysuszona postać nie reaguje na ciebie. Nie możesz nawet mieć pewności, że cię zobaczyła.]}{[Stara, wysuszona postać nie reaguje na ciebie. Nie możesz nawet mieć pewności, że cię zobaczyła.]}{}{}{}{ }
+{2}{Hm, przepraszam bardzo?}{}{5}{}{10}{lf1 1 }
+{3}{Eeekhm?}{}{-4}{}{10}{lf1 1 }
+{10}{Ach, a oto i wędrowiec. Przybyłeś, żeby porozmawiać z Simeonem Torem.}{Ach, a oto i podróżniczka. Przybyłaś, żeby porozmawiać z Simeonem Torem.}{}{}{}{ }
+{11}{Tak?}{}{5}{}{20}{ }
+{12}{Hę?}{}{-4}{}{90}{ }
+{20}{[Przez jego twarz przebiega ironiczny uśmiech. Mówi dalej, jakbyś w ogóle się nie odezwał.] Zanim się z nim zobaczysz, musisz coś dla mnie zrobić.}{[Przez jego twarz przebiega ironiczny uśmiech. Mówi dalej, jakbyś w ogóle się nie odezwała.] Zanim się z nim zobaczysz, musisz coś dla mnie zrobić.}{}{}{}{ }
+{21}{Potrzebuję ważnych informacji! Los Arcanum wisi na włosku!}{}{5}{}{30}{ }
+{22}{Proszę cię, panie, szukam niezmiernie ważnych informacji.}{}{5}{}{30}{ }
+{30}{To możliwe.}{To możliwe.}{}{}{}{ }
+{31}{Ale mnie przysyła Nasrudin! Nie mam zbyt wiele czasu!}{}{5}{}{40}{ }
+{32}{Dobrze, powiedz mi, co mam zrobić.}{}{5}{}{70}{ }
+{40}{Niezupełnie tak to widzę.}{Niezupełnie tak to widzę.}{}{}{}{ }
+{41}{Więc wiesz, czym się zajmuję?}{}{5}{}{50}{ }
+{50}{Może.}{Może.}{}{}{}{ }
+{51}{A zatem wpuść mnie i przestań grać ze mną w te gry!}{}{5}{}{60}{ }
+{52}{A zatem proszę, wpuść mnie.}{}{5}{}{60}{ }
+{60}{Ale to nie działa w ten sposób.}{Ale to nie działa w ten sposób.}{}{}{}{ }
+{61}{Dobrze, powiedz mi, co mam zrobić.}{}{5}{}{70}{ }
+{62}{To działa w ten sposób, że będę cię bić, dopóki mnie nie wpuścisz.}{}{5}{}{100}{ }
+{70}{Idź obejrzeć fresk w głównym holu. Jest tuż obok jarzącego się koła na podłodze - musiałeś obok niego przejść po drodze. A potem możesz się zobaczyć z Simeonem Torem.}{Idź obejrzeć fresk w głównym holu. Jest tuż obok jarzącego się koła na podłodze - musiałaś obok niego przejść po drodze. A potem możesz się zobaczyć z Simeonem Torem.}{}{}{}{ru2155 }
+{71}{I to wszystko? Iść obejrzeć fresk? Ale dlaczego?}{}{5}{}{80}{ }
+{72}{Dobrze. Pójdę go obejrzeć.}{}{5}{}{0}{ }
+{73}{Dobra!}{}{-4}{}{0}{ }
+{74}{Fresk mam już obejrzany.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
+{75}{Ja już patrzeć na obrazek.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
+{80}{Bo właśnie to musisz zrobić.}{Bo właśnie to musisz zrobić.}{}{}{}{ }
+{81}{Dobrze. Pójdę go obejrzeć.}{}{5}{}{0}{ }
+{82}{Męczy mnie całe to mistyczne gadanie! Wpuść mnie albo zginiesz!}{}{5}{}{110}{ }
+{88}{Ale fresk mam już obejrzany.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
+{89}{Ja już patrzeć na obrazek.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
+{90}{[Stara, pomarszczona postać wydaje się zaskoczona.] Jesteś idiotą! Tego nie przewidziano!}{[Stara, pomarszczona postać wydaje się zaskoczona.] Jesteś idiotką! Tego nie przewidziano!}{}{}{}{ }
+{92}{Ja nie idiota.}{}{-4}{}{70}{ }
+{100}{Rozśmieszasz mnie. [Wcale nie wygląda na rozbawionego.] Masz obejrzeć fresk w głównym holu. Jest tuż obok jarzącego się koła na podłodze - musiałeś obok niego przejść po drodze. A potem możesz się zobaczyć z Simeonem Torem.}{Rozśmieszasz mnie. [Wcale nie wygląda na rozbawionego.] Masz obejrzeć fresk w głównym holu. Jest tuż obok jarzącego się koła na podłodze - musiałaś obok niego przejść po drodze. A potem możesz się zobaczyć z Simeonem Torem.}{}{}{}{ru2155 }
+{101}{I to wszystko? Iść obejrzeć fresk? Ale dlaczego?}{}{5}{}{80}{ }
+{102}{Dobrze. Pójdę go obejrzeć.}{}{5}{}{0}{ }
+{103}{Mówię całkiem poważnie - zaraz oberwiesz.}{}{5}{}{110}{ }
+{110}{[Teraz wygląda na rozbawionego.] Więc Arcanum wskutek wyjątkowo brutalnej śmierci straci swojego zbawcę.}{[Teraz wygląda na rozbawionego.] Więc Arcanum wskutek wyjątkowo brutalnej śmierci straci swoją zbawczynię.}{}{}{}{ }
+{111}{Może masz rację. Pójdę obejrzeć ten fresk.}{}{5}{lf2 0}{0}{ }
+{112}{Przejdźmy od słów do czynów, staruchu!}{}{5}{}{0}{co }
+{113}{Może masz rację. Miłego dnia.}{}{5}{lf2 1}{0}{ }
+{120}{Nie widziałeś jeszcze fresku.}{Nie widziałaś jeszcze fresku.}{}{}{}{ }
+{130}{Widziałeś fresk. Teraz możesz porozmawiać z Simeonem Torem.}{Widziałaś fresk. Teraz możesz porozmawiać z Simeonem Torem.}{}{}{}{gf2376 1, lf3 1 }
+{131}{Ale dlaczego kazano mi obejrzeć fresk?}{}{5}{}{140}{ }
+{132}{Dziękuję. Miłego dnia.}{}{5}{}{0}{ }
+{133}{E:}{}{-4}{}{0}{ }
+{140}{Bo właśnie to trzeba było zrobić.}{Bo właśnie to trzeba było zrobić.}{}{}{}{ }
+{141}{To nie jest odpowiedź!}{}{5}{}{150}{ }
+{142}{To nas donikąd nie doprowadzi. Miłego dnia.}{}{5}{}{0}{ }
+{150}{To jedyna możliwa odpowiedź.}{To jedyna możliwa odpowiedź.}{}{}{}{ }
+{151}{To nas donikąd nie doprowadzi. Miłego dnia.}{}{5}{}{0}{ }
+{152}{Mam tego powyżej uszu. Przygotuj się na śmierć, głupcze.}{}{5}{}{110}{lf2 1 }
+{160}{[Jorian niemal niedostrzegalnie kiwa głową w twoją stronę.] Wędrowcze.}{[Jorian niemal niedostrzegalnie kiwa głową w twoją stronę.] Podróżniczko.}{}{}{}{ }
+{170}{Nie zrozumiałeś. Musisz iść i przyjrzeć mu się jeszcze raz, wtedy cię wpuszczę.}{Nie zrozumiałaś. Musisz iść i przyjrzeć mu się jeszcze raz, wtedy cię wpuszczę.}{}{}{}{ }
+

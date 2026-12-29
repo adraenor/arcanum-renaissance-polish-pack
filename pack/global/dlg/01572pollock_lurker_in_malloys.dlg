@@ -1,0 +1,99 @@
+{1}{Czego chcesz, chłoptasiu...?}{Czego chcesz, paniusiu...? [Taksuje cię oceniającym spojrzeniem.]}{}{}{}{}
+{2}{Mam parę pytań, jeśli nie masz nic przeciwko...}{}{5}{lf1 0}{-2}{}
+{3}{Mam parę pytań, jeśli nie masz nic przeciwko...}{}{5}{lf1 1, lf2 0}{42}{}
+{4}{Mam parę pytań, jeśli nie masz nic przeciwko...}{}{5}{lf2 1, lf1 0}{88}{}
+{5}{Nic szczególnego.}{}{5}{}{}{fl 10}
+{6}{Uch... mieć pytania!}{}{-4}{lf5 0}{93}{}
+{7}{Uch... mieć pytania!}{}{-4}{lf5 1}{106}{}
+{8}{E:}{}{-4}{}{}{fl 10}
+{10}{Ta, tak właśnie myślałem.  Jeśli zaraz sobie stąd pójdziesz, to nic ci się nie stanie...}{Ta, paniusiu... to dla ciebie najlepsze.  [Klepie cię po tyłku.]}{}{}{}{}
+{12}{[Spogląda na ciebie i uśmiecha się szyderczo.]  Tak właściwie, to MAM coś przeciwko, chłopcze.  Czy masz w ogóle pojęcie, z kim tutaj zadzierasz?  Jesteś taki słaby i kościsty...dziwię się, że nikt jeszcze nie przerobił cię na krwawą papkę...[Szczerzy się w stronę kompanów.]}{[Spogląda na ciebie i uśmiecha się szyderczo.]  Tak właściwie, to MAM coś przeciwko, panienko.  Czy masz w ogóle pojęcie, z kim tutaj zadzierasz?  Jesteś taka słaba i koścista... dziwię się, że nikt jeszcze nie przerobił cię na krwawą papkę... [Szczerzy się w stronę kompanów.]}{}{}{}{}
+{13}{Tak, wiem o swoim braku siły.  Proszę... poświęć mi choć chwilę swojego czasu...}{}{5}{}{22}{}
+{14}{Rozumiem.  Może TY chcesz spróbować tego dokonać, chwalipięto.}{}{5}{}{26}{}
+{17}{[Przygląda ci się uważnie, dokonując oceny.] Hmm. Nie znam cię, przyjacielu. Nie żebym mówił to bez powodu, ale facet nie powinien łazić po Kotle i zadawać pytań ludziom, których nie zna. [Patrzy na swojego drinka.] Nawet jeśli wygląda tak mocarnie jak ty. To zazwyczaj niezdrowe...}{[Przygląda ci się uważnie, dokonując oceny.] Hmm. Nie znam cię, panienko. Nie żebym mówił to bez powodu, ale kobieta nie powinna łazić po Kotle i zadawać pytań ludziom, których nie zna. [Patrzy na swojego drinka.] Nawet jeśli wygląda tak mocarnie jak ty. To zazwyczaj niezdrowe...}{}{}{}{lf1 1}
+{18}{Nie przychodzę tu, by wszczynać kłopoty, po prostu jestem tu od niedawna...}{}{5}{}{31}{re +5}
+{19}{Będę zadawać pytania komu tylko zechcę, psie...}{}{5}{}{35}{re -5}
+{20}{Może wrócę później.  Do widzenia...}{}{5}{}{0}{}
+{22}{Ha ha ha!  Słyszeliście chłopcy?  Ten biedny koleś WIE że jest słaby.  [Podchodzi do ciebie.]  Wiesz co się dzieje w Kotle z chłoptasiami takimi jak ty?  Nawet nie chcesz o tym słyszeć.  Wynoś się, zanim ktoś cię stąd wyniesie...}{Ha ha ha!  Słyszeliście chłopcy?  Ta biedna panienka WIE że jest słaba.  [Podchodzi do ciebie.]  Wiesz co się dzieje w Kotle z kobietkami takimi jak ty?  Nawet nie chcesz o tym słyszeć.  Wynoś się, zanim ktoś cię stąd wyniesie...}{}{}{}{}
+{23}{Oczywiście, proszę pana.  Bardzo przepraszam, proszę pana...}{}{5}{}{0}{}
+{24}{Nie wierzę, że masz dość odwagi, by się ze mną zmierzyć, głupcze...}{}{5}{}{26}{}
+{26}{[Oczy zaczynają mu płonąć, ale potem niemal się uśmiecha.]  Hmm.  Może jednak masz w sobie trochę iskry, chłopcze.  Kocioł szybko ci pokaże, ile dokładnie.  Dam ci dobrą radę...nie mów niczego, czego naprawdę nie masz na myśli i nie ustępuj nikomu.  Chyba że, rzecz jasna, wpadniesz na Pollocka...}{[Oczy zaczynają mu płonąć, ale potem niemal się uśmiecha.]  Hmm.  Może jednak masz w sobie trochę iskry, panienko.  Kocioł szybko ci pokaże, ile dokładnie.  Dam ci dobrą radę...nie mów niczego, czego naprawdę nie masz na myśli i nie ustępuj nikomu.  Chyba że, rzecz jasna, wpadniesz na Pollocka...}{}{}{}{lf1 1}
+{27}{Dzięki za radę.  Czy mogę ci zadać jeszcze parę pytań?}{}{5}{}{42}{}
+{28}{Nikt nie słucha rad dawanych przez trupa...}{}{5}{}{}{co, fl 40}
+{29}{Do widzenia...}{}{5}{}{0}{}
+{31}{[Wydaje się zadowolony z twojej reakcji.]  Nowy w Kotle, ta?  Cóż, to niezbyt miłe miejsce dla nikogo, szczególnie dla obcych.  Lepiej uważaj tu na siebie, nieznajomy.  To tylko bezpłatna porada...}{[Wydaje się zadowolony z twojej reakcji.]  Nowa w Kotle, ta?  Cóż, to niezbyt miłe miejsce dla nikogo, szczególnie dla obcych.  Lepiej uważaj tu na siebie, nieznajoma.  To tylko bezpłatna porada...}{}{}{}{}
+{32}{Dzięki za radę.  Czy mogę ci zadać jeszcze parę pytań?}{}{5}{}{42}{}
+{33}{E:}{}{5}{}{0}{}
+{35}{[Wygląda na przestraszonego, ale wstaje.  Jego kumple odstawiają swoje drinki.]  Myślisz że możesz powiedzieć coś takiego do kogoś z gangu Pollocka i ujść z życiem?  Nieważne na jak silnego wyglądasz. Jeśli dalej będziesz tak pyskował, wciągnę twój cholerny tyłek na flagsztok! }{[Wygląda na przestraszonego, ale wstaje.  Jego kumple odstawiają swoje drinki.]  Myślisz że możesz powiedzieć coś takiego do kogoś z gangu Pollocka i ujść z życiem?  Nieważne, na jak silną wyglądasz. Jeśli dalej będziesz tak pyskowała, wciągnę twój cholerny tyłek na flagsztok! }{}{}{}{lf3 1}
+{36}{Czasami język za bardzo mi się rozwiązuje. Bez obrazy...}{}{5}{}{31}{re +5}
+{37}{Czy cały "gang Pollocka" jest tak żałosny jak wy?}{}{5}{}{}{co, fl 40}
+{38}{Może będzie lepiej jeśli wrócę później...}{}{5}{}{0}{lf2 1}
+{40}{To był błąd, chłopcze.  Duży błąd...}{To był błąd, panienko.  Duży błąd...}{}{}{}{}
+{42}{Czemu nie? Tylko mów szybko...}{Czemu nie? Tylko mów szybko...}{}{}{}{}
+{43}{Co to za pub w którym jesteśmy?}{}{5}{lf4 0}{50}{lf4 1}
+{44}{Czym jest "Kocioł"?}{}{5}{}{69}{}
+{45}{Czym jest Klan Mauga?}{}{5}{lf4 1}{56}{}
+{46}{Kim jest Pollock?}{}{5}{lf3 1}{-5}{}
+{47}{W jaki sposób najlepiej jest załatwić tu sobie robotę?}{}{5}{gf2172 0}{76}{}
+{48}{E:}{}{5}{}{0}{}
+{50}{To miejsce to pub Caleba Malloya. To najlepsze miejsce w Kotle, żeby się czegoś napić i usłyszeć, co nowego.  Jest tu też dużo gości z Klanu Mauga, ale ten pub to ziemia niczyja... Pollock zakazał bijatyk w środku, więc nie wszczynamy awantur...}{To miejsce to pub Caleba Malloya. To najlepsze miejsce w Kotle, żeby się czegoś napić i usłyszeć, co nowego.  Jest tu też dużo gości z Klanu Mauga, ale ten pub to ziemia niczyja... Pollock zakazał bijatyk w środku, więc nie wszczynamy awantur...}{}{}{}{lf3 1}
+{51}{Kto wchodzi w skład Klanu Mauga?}{}{5}{}{56}{}
+{52}{Kim jest Pollock?}{}{5}{}{-5}{}
+{53}{Jeszcze parę pytań...}{}{5}{}{42}{}
+{54}{E:}{}{5}{}{0}{}
+{56}{Klan Mauga? Banda kolesi bez kręgosłupa, którzy mieszkają w północnym Kotle. To głównie orki i półorki. Ich szef nazywa się Darian Maug i mieszka w Bentley... w okazałej chałupie tuż na północ stąd. Cholerne książątko, chowa się w swoim małym ślicznym domku. [Spluwa na ziemię.] Chciałbym go dostać w swoje ręce...}{Klan Mauga? Banda kolesi bez kręgosłupa, którzy mieszkają w północnym Kotle. To głównie orki i półorki. Ich szef nazywa się Darian Maug i mieszka w Bentley... w okazałej chałupie tuż na północ stąd. Cholerne książątko, chowa się w swoim małym ślicznym domku. [Spluwa na ziemię.] Chciałbym go dostać w swoje ręce...}{}{}{}{}
+{57}{Kim jest Pollock?}{}{5}{}{-5}{}
+{58}{Jeszcze parę pytań...}{}{5}{}{42}{}
+{60}{Więcej pytań...}{}{-4}{}{106}{}
+{61}{E:}{}{1}{}{0}{}
+{63}{Pollock?  To nasz szef... [Wskazuje na swoich towarzyszy.]  Wszyscy jesteśmy z gangu Pollocka.  I cholerne z nas skurczysyny!  Nie, chłopaki?  [Wszyscy głośno wyją i wznoszą toast ponad stołem, wylewając większość swoich napitków.]  Pollock jest półogrem, mieszka w południowym Kotle.  Jest więc dwóch szefów tu, w Kotle, ale to Pollocka należy się bać... }{Pollock?  To nasz szef... [Wskazuje na swoich towarzyszy.]  Wszyscy jesteśmy z gangu Pollocka.  I cholerne z nas skurczysyny!  Nie, chłopaki?  [Wszyscy głośno wyją i wznoszą toast ponad stołem, wylewając większość swoich napitków.]  Pollock jest półogrem, mieszka w południowym Kotle.  Jest więc dwóch szefów tu, w Kotle, ale to Pollocka należy się bać... }{}{}{}{}
+{64}{Rozumiem.  Jeszcze parę pytań...}{}{5}{}{42}{}
+{66}{Więcej pytań...}{}{-4}{}{106}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{Kocioł?  Właśnie w nim jesteś, chłopcze!  To wszystko po zachodniej stronie mostu Garillion.  Niezbyt to imponujące, ale to nasze królestwo... nie, chłopaki?  Za gang Pollocka!  [Wszyscy ryczą różne okrzyki i przekleństwa, wznosząc w górę szklanki.  Sporo piwa ląduje na podłodze.]}{Kocioł?  Właśnie w nim jesteś, panienko!  To wszystko po zachodniej stronie mostu Garillion.  Niezbyt to imponujące, ale to nasze królestwo...nie, chłopaki?  Za gang Pollocka!  [Wszyscy ryczą różne okrzyki i przekleństwa, wznosząc w górę szklanki.  Sporo piwa ląduje na podłodze.]}{}{}{}{}
+{70}{Rozumiem.  Czy jest coś jeszcze, co warto wiedzieć o Kotle?}{}{5}{}{72}{}
+{72}{Jeżeli masz pytania dotyczące Kotła, to porozmawiaj z Calebem Malloyem, szynkarzem.  Jest tu od dawna, dłużej niż większość innych i na dowód tego ma mnóstwo blizn...}{Jeżeli masz pytania dotyczące Kotła, to porozmawiaj z Calebem Malloyem, szynkarzem.  Jest tu od dawna, dłużej niż większość innych, i na dowód tego ma mnóstwo blizn...}{}{}{}{}
+{73}{Może tak zrobię.  Jeszcze parę pytań...}{}{5}{}{42}{}
+{74}{E:}{}{5}{}{0}{}
+{76}{Cóż... trzeba uważać dla kogo się pracuje tu w Kotle.  Na przykład, powiedzmy, że będziesz pracował dla Klanu Mauga.  Wtedy my, ja i moi kumple, członkowie gangu Pollocka, nie bylibyśmy z tego zbyt zadowoleni.  Rozumiesz co mam na myśli?  [Poklepuje grubą pałkę, którą ma przypiętą do paska.]  Ta, trzeba NAPRAWDĘ uważać...}{Cóż... trzeba uważać dla kogo się pracuje tu w Kotle.  Na przykład, powiedzmy, że będziesz pracowała dla Klanu Mauga.  Wtedy my, ja i moi kumple, członkowie gangu Pollocka, nie bylibyśmy z tego zbyt zadowoleni.  Rozumiesz co mam na myśli?  [Poklepuje grubą pałkę, którą ma przypiętą do paska.]  Ta, trzeba NAPRAWDĘ uważać...}{}{}{}{}
+{77}{A jeśli zechcę przyłączyć się do gangu Pollocka?}{}{5}{}{82}{}
+{79}{Uch... a co jeśli ja chcieć w Pollok gang?}{}{-4}{}{82}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Chyba jesteś mądrzejszy, niż na to wyglądasz, chłopcze.  Jeśli chcesz pracować dla Pollocka, to pogadaj z Mirandą Tears... to ta niebezpiecznie wyglądająca panna, co stoi przy barze.  Powiedz jej, że my cię przysłaliśmy, a ona zdecyduje czy warto marnować dla ciebie czas...}{Chyba jesteś mądrzejsza niż na to wyglądasz.  Jeśli chcesz pracować dla Pollocka, to pogadaj z Mirandą Tears... to ta niebezpiecznie wyglądająca panna, co stoi przy barze.  Powiedz jej, że my cię przysłaliśmy, a ona zdecyduje czy warto marnować dla ciebie czas...}{}{}{}{gf2172 1}
+{83}{Rozumiem.  Jeszcze parę pytań...}{}{5}{}{42}{}
+{85}{Dobra!  Więcej pytań...}{}{-4}{}{106}{}
+{86}{E:}{}{1}{}{0}{}
+{88}{Czy to przypadkiem nie ty przed chwilą trzaskałeś mordą?  Myślisz, że o tobie zapomnimy, chłopczyku?  Wynoś się stąd, i to szybko...}{Czy to przypadkiem nie ty przed chwilą trzaskałaś mordą?  Myślisz, że o tobie zapomnimy, dziewuszko?  Wynoś się stąd, i to szybko...}{}{}{}{}
+{89}{Czasami język za bardzo mi się rozwiązuje. Bez obrazy...}{}{5}{}{31}{lf2 0, lf1 1, re +5}
+{90}{Tak właściwie, to wracam tylko po to, żeby cię wykończyć, tchórzu...}{}{5}{}{}{co, fl 40}
+{91}{E:}{}{5}{}{0}{}
+{93}{[Patrzy na ciebie z niedowierzaniem.] Patrzcie no, chłopaki! Ależ z niego bystrzacha! Chyba brakuje mu kilku klepek pod sufitem! HA HA HA! Nigdy nie myślałem, że doczekam dnia, kiedy idiota będzie łazić po ulicach Kotła!}{[Patrzy na ciebie z niedowierzaniem.] Patrzcie no, chłopaki! Ależ z niej bystrzacha! Chyba brakuje jej kilku klepek pod sufitem! HA HA HA! Nigdy nie myślałem, że doczekam dnia, kiedy idiotka będzie łazić po ulicach Kotła!}{}{}{}{}
+{94}{Uch... CHACHACHACHA!  Ty zabawny!  Zabawny gość!}{}{-4}{}{100}{}
+{95}{Nie podobać się mi twoje głupie słowa.  Ja zabić ty i twoje kumple...}{}{-4}{}{}{co, fl 98}
+{96}{E:}{}{-4}{}{0}{}
+{98}{To fatalne posunięcie, tu w Kotle, niezależnie od tego, czy masz trochę oleju w czaszce czy nie...}{To fatalne posunięcie, tu w Kotle, niezależnie od tego, czy masz trochę oleju w czaszce czy nie...}{}{}{}{}
+{100}{[Zgina się ze śmiechu.]  On nawet nie rozumie, że to z NIEGO się żartuje!  Nie uśmiałem się tak od lat... [Odstawia swoje piwo, łzy ciekną mu po twarzy.]  Ale się ubawiłem.  Nie każdego dnia spotyka się kogoś, kto ma przeciąg między uszami!}{[Zgina się ze śmiechu.]  Ona nawet nie rozumie, że to z NIEJ się żartuje!  Nie uśmiałem się tak od lat... [Odstawia swoje piwo, łzy ciekną mu po twarzy.]  Ale się ubawiłem.  Nie każdego dnia spotyka się kogoś, kto ma przeciąg między uszami!}{}{}{}{}
+{101}{Więc... ty mi pomóc?}{}{-4}{}{103}{lf5 1}
+{103}{[Osusza oczy i bierze łyk piwa.]  Jasne, chłopcze.  Ktoś taki, jak ty potrzebuje każdej pomocy, jaką może dostać.  Czego chcesz?}{[Osusza oczy i bierze łyk piwa.]  Jasne, panienko.  Ktoś taki, jak ty, potrzebuje każdej pomocy jaką może dostać.  Czego chcesz?}{}{}{}{}
+{104}{Ja mieć pytania!}{}{-4}{}{106}{}
+{106}{Co takiego chcesz wiedzieć?}{Co takiego chcesz wiedzieć?}{}{}{}{}
+{107}{Uch... co być "Kocioł"?}{}{-4}{}{113}{}
+{108}{Kto Pollock?}{}{-4}{lf6 1}{63}{}
+{109}{Co być Klan Mauga?}{}{-4}{lf6 1}{56}{}
+{110}{Jak ja tu dostać praca?}{}{-4}{lf6 1, gf2172 0}{76}{}
+{111}{E:}{}{-4}{}{0}{}
+{113}{Kocioł?  Właśnie w nim jesteś, chłopcze!  To wszystko po zachodniej stronie mostu Garillion.  I nie jest to miejsce po którym chciałbyś się pałętać... szczególnie kiedy Klan Mauga i gang Pollocka wałęsają się po ulicach.  Ktoś taki jak ty na pewno oberwie.  Jeśli masz więcej pytań o Kotle, to zapytaj się Caleba Malloya, szynkarza.}{Kocioł?  Właśnie w nim jesteś, panienko!  To wszystko po zachodniej stronie mostu Garillion.  I nie jest to miejsce po którym chciałabyś się pałętać... szczególnie kiedy Klan Mauga i gang Pollocka wałęsają się po ulicach.  Ktoś taki jak ty na pewno oberwie.  Jeśli masz więcej pytań o Kotle, to zapytaj się Caleba Malloya, szynkarza.}{}{}{}{lf6 1}
+{114}{Więcej pytań...}{}{-4}{}{106}{}
+{115}{E:}{}{-4}{}{}{}
+{150}{Wypiję za to!}{Wypiję za to!}{}{}{}{}
+{151}{Za pływanie z łukonogimi kobitkami!}{Za pływanie z łukonogimi kobitkami!}{}{}{}{}
+{152}{Haaaaarrr!!!!}{Haaaarrr!!!!}{}{}{}{}
+{153}{Piekielnie nieźle, chłopcze!}{Piekielnie nieźle, panno!}{}{}{}{}
+{154}{Przemawiasz moim językiem!}{Przemawiasz moim językiem!}{}{}{}{}
+{155}{Bueeerk!}{Bueeerk!}{}{}{}{}
+{156}{To za starego Zezowatego Bena!}{To za starego Zezowatego Bena!}{}{}{}{}
+{157}{Do dna!}{Do dna!}{}{}{}{}
+{158}{Może to i pomyje dla świń, ale na pewno się tym upijesz!}{Może to i pomyje dla świń, ale na pewno się tym upijesz!}{}{}{}{}
+{159}{Do dna, chłopaki!}{Do dna, chłopaki!}{}{}{}{}
+{160}{Zawsze tak mówi, cholerny gnojek!}{Zawsze tak mówi, cholerny gnojek!}{}{}{}{}
+

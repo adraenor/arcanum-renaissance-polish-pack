@@ -1,0 +1,144 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam panią. Kim pani jest?}{}{5}{me 0, re 41}{11}{}
+{3}{Witam panią, pani Beston. Czy mogę z panią chwilę porozmawiać?}{}{5}{me 1, re 41}{25}{}
+{4}{Ależ proszę pani! Pierwsze spotkanie i od razu tak ostre słowa?}{}{5}{me 0, re -40}{17}{re +10}
+{5}{Pani Beston! Takie słowa w ustach damy!}{}{5}{me 1, re -40}{21}{re +10}
+{7}{Uch, cześć pani! Kto ty? }{}{-4}{me 0}{11}{}
+{8}{Cześć, pani Beston! Ja ci zadać kilka pytań?}{}{-4}{me 1}{25}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Kobieta patrzy na ciebie szeroko otwartymi oczyma, po czym zdaje się odzyskiwać panowanie nad sobą.] Tak, oczywiście. Nazywam się Delores Beston, jestem medium spirytystycznym i przepowiadam przyszłość! Żyję tu, aby służyć dobrym i szlachetnym obywatelom Tarantu... aby rozjaśniać ciemności i wzywać pomocy, gdy jest potrzebna. W czym mogę pomóc?}{[Kobieta patrzy na ciebie szeroko otwartymi oczyma, po czym zdaje się odzyskiwać panowanie nad sobą.] Tak, oczywiście. Nazywam się Delores Beston, jestem medium spirytystycznym i przepowiadam przyszłość! Żyję tu, aby służyć dobrym i szlachetnym obywatelom Tarantu... aby rozjaśniać ciemności i wzywać pomocy, gdy jest potrzebna. W czym mogę pomóc?}{}{}{}{lf1 1}
+{12}{Czy mogę zadać ci kilka pytań, Delores?}{}{5}{}{25}{}
+{14}{Cześć Delores! Ja zadać kilka pytań?}{}{-4}{}{25}{}
+{15}{E:}{}{-4}{}{0}{}
+{17}{[Kobieta wygląda na przestraszoną twoim widokiem.] Przepraszam... nie chciałam cię urazić... Może to dowód, jak złudne bywają pierwsze wrażenia... Proszę o wybaczenie...}{[Kobieta wygląda na przestraszoną twoim widokiem.] Przepraszam... nie chciałam cię urazić... Może to dowód, jak złudne bywają pierwsze wrażenia... Proszę o wybaczenie...}{}{}{}{}
+{18}{Już po sprawie, proszę pani. Czy mogę spytać, kim pani jest?}{}{5}{}{11}{}
+{19}{E:}{}{5}{}{0}{}
+{21}{Och... tak, bardzo przepraszam. Byłeś już tutaj! Proszę... wybacz mi mój wybuch...}{Och... tak, bardzo przepraszam. Byłaś już tutaj! Proszę... wybacz mi mój wybuch...}{}{}{}{}
+{22}{Nie przejmuj się tym, Delores. Czy możesz poświęcić mi chwilę?}{}{5}{}{25}{}
+{23}{E:}{}{5}{}{0}{}
+{25}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{26}{Czym się zajmujesz?}{}{5}{qu1064 0}{44}{lf2 1}
+{27}{Przepowiesz moją przyszłość?}{}{5}{lf2 1, qu1064 0}{71}{}
+{28}{Chcę pomówić o twojej propozycji dotyczącej znalezienia kryształowej kuli...}{}{5}{qu1064 1}{81}{}
+{29}{Mogę potrzebować twojej pomocy w znalezieniu tej kryształowej kuli...}{}{5}{lf3 1, lf4 0, qu1064 2, ni 5628}{95}{}
+{30}{Wciąż szukam kryształowej kuli...}{}{5}{qu1064 2, ni 5628}{120}{}
+{31}{Mam kryształową kulę...}{}{5}{qu1064 2, in 5628, qb1065 1}{125}{}
+{32}{Mam kryształową kulę...}{}{5}{in 5628, qu1065 2, qa 1064 1, qb1064 2}{175}{}
+{33}{Delores, mam coś dla ciebie...}{}{5}{qu1064 0, qu1065 2, in 5628}{178}{}
+{34}{Co ty tu robić?}{}{-4}{qu1064 0}{44}{lf2 1}
+{35}{Ty mi przepowiedzieć przyszłość, pani?}{}{-4}{lf2 1, qu1064 0}{71}{}
+{36}{Może ja ci pomóc znaleźć kryształowa kula?}{}{-4}{qu1064 1}{81}{}
+{37}{Ja potrzebować pomocy, żeby znaleźć kula!}{}{-4}{lf3 1, lf4 0, qu1064 2, ni 5628}{95}{}
+{38}{Wciąż szukać kula!}{}{-4}{qu1064 2, ni 5628}{120}{}
+{39}{Ja znaleźć kula!}{}{-4}{qu1064 2, in 5628, qb1065 1}{125}{}
+{40}{Ja znaleźć kula!}{}{-4}{in 5628, qa1064 1, qb1064 2, qu1065 2}{175}{}
+{41}{Ja mieć coś dla ciebie, pani!}{}{-4}{qu1064 0, qu1065 2, in 5628}{178}{}
+{42}{E:}{}{1}{}{0}{}
+{44}{Rozmawiam z duchami i zaglądam w daleką przyszłość, aby zobaczyć, co czeka tych, którzy odważą się w nią spojrzeć! Jestem przewodniczką po zaświatach, panią spraw tajemnych!}{Rozmawiam z duchami i zaglądam w daleką przyszłość, aby zobaczyć, co czeka tych, którzy odważą się w nią spojrzeć! Jestem przewodniczką po zaświatach, panią spraw tajemnych!}{}{}{}{}
+{45}{Kim są twoi klienci?}{}{5}{}{67}{}
+{46}{Czy możesz przepowiedzieć MOJĄ przyszłość?}{}{5}{qu1064 0}{71}{}
+{47}{Przykro mi, ale sądzę, że to wszystko jedna wielka bzdura...}{}{5}{}{54}{re -5}
+{48}{Może jeszcze kilka pytań...}{}{5}{}{25}{}
+{50}{Eee... ty mi przepowiedzieć przyszłość, pani?}{}{-4}{qu1064 0}{71}{}
+{51}{Więcej pytań!}{}{-4}{}{25}{}
+{52}{E:}{}{1}{}{0}{}
+{54}{[Widać, że nieco ją zraziło twoje zachowanie.] To chyba normalne, że do naszej profesji podchodzi się nieco sceptycznie, ale nie trzeba od razu być niegrzecznym...}{[Widać, że nieco ją zraziło twoje zachowanie.] To chyba normalne, że do naszej profesji podchodzi się nieco sceptycznie, ale nie trzeba od razu być niegrzecznym...}{}{}{}{}
+{55}{Nie mam sceptycznego nastawienia... po prostu myślę, że to TY jesteś oszustką...}{}{5}{}{59}{re -5}
+{56}{Wybacz mi. Opowiedz mi o swoich klientach...}{}{5}{}{67}{re +5}
+{57}{Może jeszcze kilka pytań...}{}{5}{}{25}{}
+{58}{E:}{}{5}{}{0}{}
+{59}{Jak tak można... Jak śmiesz! Wśród moich klientek są najbardziej wpływowe damy Tarantu! Nic o mnie nie wiesz!}{Jak tak można... Jak śmiesz! Wśród moich klientek są najbardziej wpływowe damy Tarantu! Nic o mnie nie wiesz!}{}{}{}{}
+{60}{Prędzej zasięgnę rady talerza pasterskiej zapiekanki. Jesteś oszustką!}{}{5}{}{}{lf3 1, fl 64}
+{61}{Przepraszam. A więc kim są twoje klientki?}{}{5}{}{67}{}
+{62}{Może jeszcze kilka pytań...}{}{5}{}{25}{}
+{63}{E:}{}{5}{}{0}{}
+{64}{Więcej się do ciebie nie odezwę! Nie muszę tego wysłuchiwać!}{Więcej się do ciebie nie odezwę! Nie muszę tego wysłuchiwać!}{}{}{}{}
+{65}{Już nie jesteś tu mile widziany. Poszukaj towarzystwa gdzie indziej.}{Już nie jesteś tu mile widziana. Poszukaj towarzystwa gdzie indziej.}{}{}{}{}
+{67}{Służę większości zamożnych rodzin Tarantu... Willoughsbych, Garringsburgów... panie mi ufają, a ja robię, co mogę, żeby je skierować na spokojniejsze wody...}{Służę większości zamożnych rodzin Tarantu... Willoughsbych, Garringsburgów... panie mi ufają, a ja robię, co mogę, żeby je skierować na spokojniejsze wody...}{}{}{}{}
+{68}{Czy możesz przepowiedzieć MOJĄ przyszłość?}{}{5}{qu1064 0}{71}{}
+{69}{Może jeszcze kilka pytań...}{}{5}{}{25}{}
+{70}{E:}{}{5}{}{0}{}
+{71}{Bardzo mi przykro, ale w chwili obecnej mam problem z moją kryształową kulą. Pewnego dnia mi upadła - od tej pory wizje są zamglone i niewyraźne. Próbowałam sprowadzić inną, ale jak zapewne przypuszczasz, kryształowa kula to raczej rzadki produkt...}{Bardzo mi przykro, ale w chwili obecnej mam problem z moją kryształową kulą. Pewnego dnia mi upadła - od tej pory wizje są zamglone i niewyraźne. Próbowałam sprowadzić inną, ale jak zapewne przypuszczasz, kryształowa kula to raczej rzadki produkt...}{}{}{}{}
+{72}{Nie dziwi mnie to. Może mogę ci pomóc w poszukaniu innej?}{}{5}{}{81}{}
+{73}{Może jeszcze kilka pytań...}{}{5}{}{25}{}
+{75}{Może ja ci znaleźć drugą!}{}{-4}{}{81}{}
+{76}{Więcej pytań!}{}{-4}{}{25}{}
+{77}{E:}{}{1}{}{0}{}
+{81}{[Uśmiecha się tajemniczo.] Sądziłam, że powiesz coś takiego. Wyczuwam takie rzeczy. Wiedziałam, że jesteś wyjątkowy, od chwili gdy tu wszedłeś...}{[Uśmiecha się tajemniczo.] Sądziłam, że powiesz coś takiego. Wyczuwam takie rzeczy. Wiedziałam, że jesteś wyjątkowa, od chwili gdy tu weszłaś...}{}{}{}{}
+{82}{Nie dajmy się ponieść emocjom, proszę pani...}{}{5}{}{85}{}
+{83}{Eee... dobra, niech będzie...}{}{-4}{}{85}{}
+{85}{Rozumiem... nie każdy wierzy. W każdym razie... bardzo przydałaby mi się twoja pomoc. Jeśli znajdziesz dla mnie nową kryształową kulę, zapłacę ci 200 sztuk złota. Co ty na to?}{Rozumiem... nie każdy wierzy. W każdym razie... bardzo przydałaby mi się twoja pomoc. Jeśli znajdziesz dla mnie nową kryształową kulę, zapłacę ci 200 sztuk złota. Co ty na to? }{}{}{}{qu1064 1, gf2716 1}
+{86}{Interesujące. Tak się składa, że mam ze sobą kryształową kulę... }{}{5}{in 5628}{125}{}
+{87}{Oczywiście... Z przyjemnością ci pomogę.}{}{5}{}{95}{qu1064 2, gf2716 1}
+{88}{Przemyślę to. Może jeszcze kilka pytań...?}{}{5}{}{25}{}
+{90}{Ja mieć kryształowa kula!}{}{-4}{in 5628}{125}{}
+{91}{Taaa! Ja pomóc!}{}{-4}{}{95}{qu1064 2, gf2716 1}
+{92}{Pomyśleć o to. Więcej pytań! }{}{-4}{}{25}{}
+{93}{E:}{}{1}{}{0}{}
+{95}{Wspaniale! Być może będę w stanie pomóc ci w znalezieniu kuli. Jak mówiłam, moja kryształowa kula nie działa poprawnie, ale czasem fragment ciała osoby, której się przyglądam w kuli, pomaga wyostrzyć wizję. Czy mogę dostać kosmyk twoich włosów?}{Wspaniale! Być może będę w stanie pomóc ci w znalezieniu kuli. Jak mówiłam, moja kryształowa kula nie działa poprawnie, ale czasem fragment ciała osoby, której się przyglądam w kuli, pomaga wyostrzyć wizję. Czy mogę dostać kosmyk twoich włosów?}{}{}{}{}
+{96}{Oczywiście.}{}{5}{}{105}{}
+{97}{To chyba nie będzie konieczne. Zdam się na własny spryt. Do widzenia...}{}{5}{}{101}{}
+{98}{Pewnie!}{}{-4}{}{105}{}
+{99}{Ja nie potrzebować magia! Ja samemu znaleźć kula! Cześć!}{}{-4}{}{101}{}
+{101}{[Śmieje się.] Jeszcze nie uwierzyłeś? No cóż... Życzę ci szczęścia w poszukiwaniach. Wróć, jeśli będziesz potrzebował moich wskazówek...}{[Śmieje się.] Jeszcze nie uwierzyłaś? No cóż... Życzę ci szczęścia w poszukiwaniach. Wróć, jeśli będziesz potrzebowała moich wskazówek...}{}{}{}{}
+{102}{E:}{}{1}{}{0}{}
+{105}{Wspaniale! [Wyjmuje nożyczki i odcina mały kosmyk twoich włosów.] Dobrze... zajrzyjmy w kulę, zobaczmy to, co się da zobaczyć. [Patrzy intensywnie, machając sobie kosmykiem przed oczyma.] Obraz jest zamglony, ale coś się wyłania... tak! Widzę gdzie znajdziesz kulę...!}{Wspaniale! [Wyjmuje nożyczki i odcina mały kosmyk twoich włosów.] Dobrze... zajrzyjmy w kulę, zobaczmy to, co się da zobaczyć. [Patrzy intensywnie, machając sobie kosmykiem przed oczyma.] Obraz jest zamglony, ale coś się wyłania... tak! Widzę gdzie znajdziesz kulę...!}{}{}{}{lf4 1}
+{106}{Gdzie? }{}{5}{}{109}{}
+{107}{Gdzie kula? }{}{-4}{}{109}{}
+{109}{W Dzielnicy Magazynów... widzę dom publiczny... tak! Tuż obok niego jest mały sklepik... Widzę szyld... Madame Toussaude! W tym sklepie jest kryształowa kula! Znajdź Madame Toussaude, a znajdziesz kryształową kulę!}{W Dzielnicy Magazynów... widzę dom publiczny... tak! Tuż obok niego jest mały sklepik... Widzę szyld... Madame Toussaude! W tym sklepie jest kryształowa kula! Znajdź Madame Toussaude, a znajdziesz kryształową kulę!}{}{}{}{}
+{110}{Madame Toussaude? Wiesz coś o niej? }{}{5}{}{114}{}
+{111}{Kto Maddam Tissot?}{}{-4}{}{114}{}
+{114}{Sama nigdy o niej nie słyszałam... w Tarancie jest tylu samozwańczych wróżbitów... Najprawdopodobniej to jakaś przyjezdna Cyganka, która chce szybko zarobić. ALE! Uważaj... nigdy nie wiadomo, czego się spodziewać po tych koczownikach...}{Sama nigdy o niej nie słyszałam... w Tarancie jest tylu samozwańczych wróżbitów... Najprawdopodobniej to jakaś przyjezdna Cyganka, która chce szybko zarobić. ALE! Uważaj... nigdy nie wiadomo, czego się spodziewać po tych koczownikach...}{}{}{}{}
+{115}{Dziękuję ci. Może jeszcze kilka pytań... }{}{5}{}{25}{}
+{116}{Tak zrobię, moja pani. Dziękuję za radę. Wrócę później... }{}{5}{}{0}{}
+{117}{Dobra! Więcej pytań! }{}{-4}{}{25}{}
+{118}{Dobrze, pani! Ja wrócić później! }{}{-4}{}{0}{}
+{120}{Mam nadzieję, że szybko ją znajdziesz... Od kiedy pękła poprzednia, interesy kiepsko idą. Czy mogę ci jeszcze w czymś pomóc?}{Mam nadzieję, że szybko ją znajdziesz... Od kiedy pękła poprzednia, interesy kiepsko idą. Czy mogę ci jeszcze w czymś pomóc?}{}{}{}{}
+{121}{Tak... jeszcze kilka pytań...}{}{5}{}{25}{}
+{123}{Więcej pytań!}{}{-4}{}{25}{}
+{124}{E:}{}{1}{}{0}{}
+{125}{[Wygląda na zaskoczoną.] To... cóż, to świetnie! Oto zapłata! [Daje ci 200 sztuk złota.] Skąd ją wziąłeś?}{[Wygląda na zaskoczoną.] To... cóż, to świetnie! Oto zapłata! [Daje ci 200 sztuk złota.] Skąd ją wzięłaś?}{}{}{}{qu1064 4, $$200}
+{126}{Od Madame Toussaude, medium z Dzielnicy Magazynów...}{}{5}{}{129}{}
+{127}{Eee... jakaś dziwna pani... Ti-ss-ot?}{}{-4}{}{129}{}
+{129}{Hahaha! Stara oszustka! Nic nie wiedziała! Wiedziałam od samego początku, że kłamie...!}{Hahaha! Stara oszustka! Nic nie wiedziała! Wiedziałam od samego początku, że kłamie...!}{}{}{}{}
+{130}{Przepraszam...o czym mówisz?}{}{5}{}{133}{}
+{131}{Eeee... że co?}{}{-4}{}{133}{}
+{133}{Oj, skoro już musisz wiedzieć... Słyszałam plotki o niej po mieście... Ludzie mówili, że ona naprawdę widzi przyszłość! Bzdura! Nikt tak NAPRAWDĘ nic nie widzi... to tylko sztuczki! Całymi dniami okłamuję te stare baby... mówię im dokładnie to, co chcą usłyszeć! Więc poszłam do tej całej Madame Toussaude i powiedziałam, że chcę, by przepowiedziała MOJĄ przyszłość...}{Oj, skoro już musisz wiedzieć... Słyszałam plotki o niej po mieście... Ludzie mówili, że ona naprawdę widzi przyszłość! Bzdura! Nikt tak NAPRAWDĘ nic nie widzi... to tylko sztuczki! Całymi dniami okłamuję te stare baby... mówię im dokładnie to, co chcą usłyszeć! Więc poszłam do tej całej Madame Toussaude i powiedziałam, że chcę, by przepowiedziała MOJĄ przyszłość...}{}{}{}{}
+{134}{I co powiedziała?}{}{5}{}{137}{}
+{135}{Co ona ci powiedzieć?}{}{-4}{}{137}{}
+{137}{Powiedziała mi, że pewnego dnia do mojego sklepu wejdzie nieznajomy i że będzie to oznaczało moją śmierć. Jesteś to sobie w stanie wyobrazić? Moją śmierć! Więc możesz sobie wyobrazić moje zdziwienie... i obawy, gdy tu wszedłeś...}{Powiedziała mi, że pewnego dnia do mojego sklepu wejdzie nieznajoma i że będzie to oznaczało moją śmierć. Jesteś to sobie w stanie wyobrazić? Moją śmierć! Więc możesz sobie wyobrazić moje zdziwienie... i obawy, gdy tu weszłaś...}{}{}{}{}
+{138}{Oczywiście... }{}{5}{}{141}{}
+{139}{Ehe...}{}{-4}{}{141}{}
+{141}{Nie widzisz ironii tej sytuacji? Poszedłeś tam i ją zabiłeś! To ONA powinna się ciebie bać... nie ja! Na wszelki wypadek, gdyby ktoś miał się pokazać, stłukłam swoją własną kryształową kulę... a koniec końców ty zabiłeś JĄ, a ja na dodatek dostałam jej kryształową kulę! HA! To by było na tyle, jeśli chodzi o Madame Toussaude...}{Nie widzisz ironii tej sytuacji? Poszłaś tam i ją zabiłaś! To ONA powinna się ciebie bać... nie ja! Na wszelki wypadek, gdyby ktoś miał się pokazać, stłukłam swoją własną kryształową kulę... a koniec końców ty zabiłaś JĄ, a ja na dodatek dostałam jej kryształową kulę! HA! To by było na tyle, jeśli chodzi o Madame Toussaude...}{}{}{}{}
+{142}{Tak... cieszę się, że wszystko się dla ciebie dobrze skończyło. Do widzenia.}{}{5}{gf2120 1}{0}{}
+{143}{Eee... Dobra! Cześć!}{}{-4}{gf2120 1}{0}{}
+{144}{Tak... Ale ona przeklęła mnie, umierając! I to TWOJA wina!}{}{5}{gf2120 1}{159}{}
+{145}{Eee... ona mnie przekląć! Przez ciebie!}{}{-4}{gf2120 1}{159}{}
+{146}{Nie padło z moich ust, że ona nie żyje, Delores...}{}{5}{gf2120 0}{149}{}
+{147}{Eee... kto powiedzieć, że ona martwa, pani?}{}{-4}{gf2120 0}{149}{}
+{149}{C-co? Jak więc zdobyłeś kulę...?}{C-co? Jak więc zdobyłaś kulę...?}{}{}{}{}
+{150}{Dała mi ją. Dla ciebie...}{}{5}{}{153}{}
+{151}{Ona mówić, że ona chcieć, coby TY ją mieć... }{}{-4}{}{153}{}
+{153}{Ja... nie... proszę... zabierz ją ode mnie...!}{Ja... nie... proszę... zabierz ją ode mnie...!}{}{}{}{}
+{154}{To podarunek, Delores! Tylko dla ciebie... [Wręczasz kulę.]}{}{5}{}{-3}{in 5628}
+{155}{Nie... ona NAPRAWDĘ chcieć, żeby ty dostać kula... [Wręczasz kulę.]}{}{-4}{}{-3}{in 5628}
+{156}{[Delores drży, dotykając kuli. Nagle jej kończyny sztywnieją, a jej zbielałe palce ściskają kulę. Oczy jej się rozszerzają, a potem rozpościera się w nich tępa pustka - umiera, ze strachu lub innej przyczyny.]}{[Delores drży, dotykając kuli. Nagle jej kończyny sztywnieją, a jej zbielałe palce ściskają kulę. Oczy jej się rozszerzają, a potem rozpościera się w nich tępa pustka - umiera, ze strachu lub innej przyczyny.]}{}{}{}{}
+{157}{O bogowie! Nie... NIEEEEEEE!!! }{O bogowie! Nie... NIEEEEEEE!!!}{}{}{}{}
+{159}{[Cofa się.] Przeklęła cię? Bardzo mi przykro... gdyby było coś, co mogłabym zrobić...}{[Cofa się.] Przeklęła cię? Bardzo mi przykro...gdyby było coś, co mogłabym zrobić... }{}{}{}{}
+{160}{Z pewnością nie ma nic takiego. I właśnie na tym polega problem...}{}{5}{}{165}{}
+{161}{Wydawało mi się, że powinnaś o tym wiedzieć. Życzę miłego dnia...}{}{5}{}{0}{}
+{162}{TY tego pożałować...}{}{-4}{}{165}{}
+{163}{Eee, w porządku. Cześć... }{}{-4}{}{0}{}
+{165}{Odsuń się ode mnie! Nie mam z tym nic wspólnego... tylko chciałam się chronić! To nie moja wina!}{Odsuń się ode mnie! Nie mam z tym nic wspólnego... tylko chciałam się chronić! To nie moja wina!}{}{}{}{}
+{166}{Madame Toussaude cały czas miała rację. Zabiję cię...}{}{5}{}{}{co, fl 171}
+{167}{Może masz rację. Żegnam.}{}{5}{}{0}{}
+{168}{Ja cię teraz zabić, pani.}{}{-4}{}{}{co, fl 171}
+{169}{Tissot mieć racja... Ja cię zabić...}{}{-4}{}{0}{}
+{171}{Pomocy! Pomocy! Atakują mnie!}{Pomocy! Pomocy! Atakują mnie!}{}{}{}{}
+{175}{[Wygląda na zaskoczoną.] To... cóż, to świetnie. Skąd ją wziąłeś?}{[Wygląda na zaskoczoną.] To... cóż, to świetnie. Skąd ją wzięłaś?}{}{}{}{}
+{176}{Od Madame Toussaude, medium z Dzielnicy Magazynów...}{}{5}{}{129}{}
+{177}{Eee... Dziwna pani... Tissot? }{}{-4}{}{129}{}
+{178}{[Wygląda na zdezorientowaną.] Kryształowa kula? To świetnie! Właśnie takiej potrzebuję! Skąd ją wziąłeś?}{[Wygląda na zdezorientowaną.] Kryształowa kula? To świetnie! Właśnie takiej potrzebuję! Skąd ją wzięłaś?}{}{}{}{}
+{179}{Od Madame Toussaude, medium z Dzielnicy Magazynów...}{}{5}{}{129}{}
+{180}{Eee... Dziwna pani... Tissot?}{}{-4}{}{129}{}
+

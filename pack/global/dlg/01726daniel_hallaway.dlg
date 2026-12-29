@@ -1,0 +1,195 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana. Czy wolno zapytać, czym się pan zajmuje?}{}{5}{lf1 0, re 41}{54}{}
+{3}{Panie! Czy zawsze witasz w ten sposób nowych gości?!}{}{5}{lf1 0, re -40, ch -10}{29}{}
+{4}{Panie! Czy zawsze witasz w ten sposób nowych gości?!}{}{5}{lf1 0, re -40, ch 11}{46}{}
+{5}{Witam pana, panie Hallaway. Czy mogę zająć panu chwilę?}{}{5}{lf1 1, lf2 0, Re 41}{74}{}
+{6}{Nie ma potrzeby zachowywać się grubiańsko, panie Hallaway.}{}{5}{lf1 1, lf2 0, Re -40}{80}{}
+{7}{Nie ma potrzeby zachowywać się grubiańsko, panie Hallaway.}{}{5}{lf2 1, re -40, re 25}{}{re -5, fl 45}
+{8}{Nie ma potrzeby zachowywać się grubiańsko, panie Hallaway.}{}{5}{lf2 1, re -24}{}{co, fl 44}
+{9}{Być może uda mi się odzyskać tę szkatułkę dla pana...}{}{5}{qu1083 1, ni 5645}{103}{}
+{10}{Wciąż jeszcze muszę odzyskać dla pana tę szkatułkę...}{}{5}{qu1083 2, ni 5645}{110}{}
+{11}{Mam szkatułkę.}{}{5}{qa1083 1, qb1083 3,  in 5645}{144}{}
+{15}{Kto ty?}{}{-4}{lf1 0, re 41}{54}{}
+{16}{Hej! To nieładnie!}{}{-4}{lf1 0, re -40, ch -10}{29}{}
+{17}{Hej! To nieładnie!}{}{-4}{lf1 0, re -40, ch 11}{46}{}
+{18}{Ja zapytać o coś pana Hallaway?}{}{-4}{lf1 1, lf2 0, Re 41}{74}{}
+{19}{Ja spytać złośliwca o coś?}{}{-4}{lf1 1, lf2 0, Re -40}{80}{}
+{20}{Ja spytać złośliwca o coś?}{}{-4}{lf2 1, re -40, re 25}{}{re -5, fl 45}
+{21}{Ja spytać złośliwca o coś?}{}{-4}{lf2 1, re -24}{}{co, fl 44}
+{22}{Dobra. Ja pójść zdobyć szkatułkę...}{}{-4}{qu1083 1, ni 5645}{103}{}
+{23}{Nie zdobyć jeszcze szkatułki...}{}{-4}{qu1083 2, ni 5645}{110}{}
+{24}{Ja mieć szkatułka! Mieć szkatułka!}{}{-4}{qa1083 1, qb1083 3,  in 5645}{144}{}
+{25}{E:}{}{-4}{}{0}{}
+{29}{Nie obsługujemy tu takich jak ty. Opuść ten przybytek, albo będę zmuszony wezwać strażnika.}{Nie obsługujemy tu takich jak ty. Opuść ten przybytek, albo będę zmuszony wezwać strażnika.}{}{}{}{}
+{30}{Proszę, dobry panie, chcę tylko zadać kilka pytań.}{}{5}{}{50}{}
+{31}{Lepiej uważaj, jak się do mnie odzywasz.}{}{5}{sk2 -11}{37}{re -5}
+{32}{Lepiej uważaj, jak się do mnie odzywasz.}{}{5}{sk2 12}{46}{}
+{33}{Ech... ja nie chcieć źle. Ja tylko zapytać o coś...}{}{-4}{}{50}{}
+{34}{[Groźnie] Ja myśleć ty lepiej być grzeczny.}{}{-4}{sk2 -11}{37}{re -5}
+{35}{[Groźnie] Ja myśleć ty lepiej być grzeczny.}{}{-4}{sk2 12}{46}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Czy to groźba, mój panie?}{Czy to groźba, moja pani?}{}{}{}{}
+{38}{Nie, nie... Nie było moim zamiarem cię obrazić. Przyjmij moje przeprosiny.}{}{5}{}{50}{}
+{39}{[Patrząc na niego groźnie] Tak, ty arogancki bufonie.}{}{5}{}{}{re -5, lf2 1, fl 43}
+{40}{O! Nie... Nie... Ja nie chcieć źle. Przykro. Ja zapytać o coś?}{}{-4}{}{50}{}
+{41}{[Patrząc na niego groźnie] Taa... Może ty mądrzejszy niż wyglądać...}{}{-4}{}{}{re -5, lf2 1, fl 43}
+{42}{E:}{}{1}{}{0}{}
+{43}{Proszę opuścić mój przybytek. Nikt nie odzywa się w ten sposób do pana Hallawaya! Jeśli jeszcze raz się do mnie odezwiesz, bezzwłocznie skontaktuję się z władzami!}{Proszę opuścić mój przybytek. Nikt nie odzywa się w ten sposób do pana Hallawaya! Jeśli jeszcze raz się do mnie odezwiesz, bezzwłocznie skontaktuję się z władzami!}{}{}{}{}
+{44}{Straż! Straż!!}{Straż! Straż!!}{}{}{}{}
+{45}{To nie była czcza groźba. Jeśli nie przestaniesz mnie nachodzić, będę zmuszony podjąć przeciwko tobie działania!}{To nie była czcza groźba. Jeśli nie przestaniesz mnie nachodzić, będę zmuszony podjąć przeciwko tobie działania!}{}{}{}{}
+{46}{Och... Ja, eee... ja nie... to znaczy, proszę przyjąć moje przeprosiny, proszę pana! Musiałem pana z kimś pomylić. W czym mogę pomóc?}{Och... Ja, eee... ja nie... to znaczy, proszę przyjąć moje przeprosiny, proszę pani! Musiałem panią z kimś pomylić. W czym mogę pomóc?}{}{}{}{re+10}
+{47}{Można wiedzieć, kim jesteś?}{}{5}{}{54}{}
+{48}{Jak ty na imię?}{}{-4}{}{54}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{[Patrzy na ciebie pogardliwie] O co chodzi? Szybko. Nie mam czasu dla takich jak ty.}{[Patrzy na ciebie pogardliwie] O co chodzi? Szybko. Nie mam czasu dla takich jak ty.}{}{}{}{}
+{51}{Można wiedzieć, kim jesteś?}{}{5}{}{54}{}
+{52}{Jak ty na imię?}{}{-4}{}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Jestem pan Hallaway, oberżysta w tej wspaniałej gospodzie.}{Jestem pan Hallaway, oberżysta w tej wspaniałej gospodzie.}{}{}{}{lf1 1}
+{55}{To dla mnie przyjemność, panie Hallaway. Co macie do zaoferowania podróżnym?}{}{5}{re 41}{60}{}
+{56}{Czy to przybytek o wysokim standardzie, panie Hallaway?}{}{5}{re-40}{68}{}
+{57}{Panie Hallaway? Eeeee...... Ja chcieć ładny miejsce... to miejsce ładny?}{}{-4}{re 41}{60}{}
+{58}{Panie Hallaway? Eeeee...... Ja chcieć ładny miejsce... to miejsce ładny?}{}{-4}{re-40}{68}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Och, z pewnością, proszę pana! Oferujemy tylko pokoje najwyższej jakości z doskonałymi udogodnieniami. Każdy pokój jest udekorowany zgodnie z najnowszą modą i wyposażony w kufry do przechowywania kosztowności. Dodatkowo zatrudniamy strażników, aby czuwali nad bezpieczeństwem naszych gości, a to wszystko za jedyne 25 monet za noc.}{Och, z pewnością, proszę pani! Oferujemy tylko pokoje najwyższej jakości z doskonałymi udogodnieniami. Każdy pokój jest udekorowany zgodnie z najnowszą modą i wyposażony w kufry do przechowywania kosztowności. Dodatkowo zatrudniamy strażników, aby czuwali nad bezpieczeństwem naszych gości, a to wszystko za jedyne 25 monet za noc.}{}{}{}{lf3 1}
+{61}{Brzmi wspaniale, ale nie stać mnie na to.}{}{5}{lf 10 0, gf 2400 0}{86}{}
+{62}{Brzmi bardzo nowocześnie. Może innym razem. Dziękuję.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{63}{Chcę pokój na jedną noc.}{}{5}{$$25, lf 10 0, gf 2400 0}{118}{}
+{64}{Och fajnie! Ech... za dużo monety.}{}{-4}{lf 10 0, gf 2400 0}{86}{}
+{65}{Ja chcieć pokój na noc.}{}{-4}{$$25, lf 10 0, gf 2400 0}{118}{}
+{66}{K:}{}{1}{}{74}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Phi! A co TY możesz wiedzieć o jakości? Powiem ci coś... Nie przenocujesz w tym zajeździe za mniej niż 35 monet za noc. To jest pewne! Z twojego wyglądu wnoszę, że nie masz przy sobie nawet tej marnej sumy. Precz z mojego lokalu, włóczęgo!}{Phi! A co TY możesz wiedzieć o jakości? Powiem ci coś... Nie przenocujesz w tym zajeździe za mniej niż 35 monet za noc. To jest pewne! Z twojego wyglądu wnoszę, że nie masz przy sobie nawet tej marnej sumy. Precz z mojego lokalu, włóczęgo!}{}{}{}{lf3 1}
+{69}{Może innym razem. Żegnaj.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{70}{Mam pieniądze! Proszę!}{}{5}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1 , lf 10 1, gf 2326 0}
+{71}{Ech... Za dużo monet! Ja teraz iść.}{}{-4}{lf 10 0, gf 2400 0}{0}{}
+{72}{Ja mieć pieniądze. Widzieć? [Pokazujesz mu pieniądze] Tu 35 za noc.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{73}{F:}{}{1}{}{0}{re-1}
+{74}{Ależ tak, oczywiście! Czego potrzebujesz...?}{Oczywiście. Czego potrzebujesz...?}{}{}{}{}
+{75}{T:9, 11}{}{1}{}{74}{}
+{76}{Chcę pokój na jedną noc.}{}{5}{lf 10 0, gf 2400 0}{118}{}
+{77}{Ja zostać tu noc?}{}{-4}{lf 10 0, gf 2400 0}{118}{}
+{78}{R:$0, 1175-1184}{}{1}{}{74}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{[Wygląda na bardzo poirytowanego] O co chodzi TYM razem?}{[Wygląda na bardzo poirytowanego] O co chodzi TYM razem?}{}{}{}{}
+{81}{T:9, 11}{}{1}{}{80}{}
+{82}{Ile kosztuje jedna noc?}{}{5}{lf 10 0, gf 2400 0}{125}{}
+{83}{Ja zostać tu noc? Ile?}{}{-4}{lf 10 0, gf 2400 0}{125}{}
+{84}{R:$0, 1175-1184}{}{1}{}{80}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{[Ogląda cię od stóp do głów, jakby szacując twoje możliwości] Cóż, interes kiepsko się ostatnio kręci. Czy w zamian za pokój podejmiesz się wykonania pewnego zadania?}{[Ogląda cię od stóp do głów, jakby szacując twoje możliwości] Cóż, interes kiepsko się ostatnio kręci. Czy w zamian za pokój podejmiesz się wykonania pewnego zadania?}{}{}{}{}
+{87}{To chyba zależy od zadania.}{}{5}{}{91}{}
+{88}{Co ja zrobić dla ty?}{}{-4}{}{91}{}
+{89}{K:}{}{1}{}{74}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Swego czasu zaniosłem swoją szkatułę do naprawy do miejscowego kowala, Garreta. Powiedział, że naprawa będzie kosztowała 50 monet, a ja się na to zgodziłem. Kiedy po nią wróciłem, zażądał 137 monet. Odmówiłem zapłaty, nie dam się oszukać przez tego łachudrę! Z drugiej strony, to stara pamiątka rodzinna, dlatego chcę ją odzyskać.}{Swego czasu zaniosłem swoją szkatułę do naprawy do miejscowego kowala, Garreta. Powiedział, że naprawa będzie kosztowała 50 monet, a ja się na to zgodziłem. Kiedy po nią wróciłem, zażądał 137 monet. Odmówiłem zapłaty, nie dam się oszukać przez tego łachudrę! Z drugiej strony, to stara pamiątka rodzinna, dlatego chcę ją odzyskać.}{}{}{}{}
+{92}{Więc potrzebujesz mojej pomocy w odzyskaniu szkatuły?}{}{5}{}{103}{}
+{93}{Czy kowal nie podał żadnej przyczyny podwyżki?}{}{5}{}{99}{}
+{94}{Najprawdopodobniej jestem w posiadaniu szkatułki, o którym mówisz.}{}{5}{in 5645}{113}{re -10}
+{95}{Ja przynieść szkatułka?}{}{-4}{}{103}{}
+{96}{O, więcej monet.... To niedobrze.}{}{-4}{}{99}{}
+{97}{Mieć szkatułka! Mieć szkatułka!}{}{-4}{in 5645}{113}{re -10}
+{98}{E:}{}{1}{}{0}{}
+{99}{Próbował mi wmówić, że prosiłem o parę dodatkowych napraw, czego nie uczyniłem, że zabrało to znacznie więcej czasu niż się spodziewał i że stracił inne zlecenie przez to, że zajmował się moją szkatułą. Próbowałem się jakoś dogadać, ale z tym prymitywem nie ma żadnej rozmowy!}{Próbował mi wmówić, że prosiłem o parę dodatkowych napraw, czego nie uczyniłem, że zabrało to znacznie więcej czasu niż się spodziewał i że stracił inne zlecenie przez to, że zajmował się moją szkatułą. Próbowałem się jakoś dogadać, ale z tym prymitywem nie ma żadnej rozmowy!}{}{}{}{}
+{100}{Potrzebujesz mojej pomocy w odzyskaniu szkatuły?}{}{5}{}{103}{}
+{101}{Może ja pomóc, panie Hallaway?}{}{-4}{}{103}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{Tak... Byłbym bardzo wdzięczny za twoją pomoc. Jeśli odzyskasz dla mnie szkatułę, odwdzięczę ci się darmowym pokojem. W gruncie rzeczy... jeśli mi ją przyniesiesz, możesz dostać pokój na tak długo, jak tylko będziesz potrzebował.}{Tak... Byłbym bardzo wdzięczny za twoją pomoc. Jeśli odzyskasz dla mnie szkatułę, odwdzięczę ci się darmowym pokojem. W gruncie rzeczy... jeśli mi ją przyniesiesz, możesz dostać pokój na tak długo, jak tylko będziesz potrzebowała.}{}{}{}{qu1083 1}
+{104}{To jest bardzo dobra propozycja. Załatwię tę sprawę!}{}{5}{}{108}{qu1083 2}
+{105}{Zastanowię się nad tym. Miłego dnia...}{}{5}{}{0}{}
+{106}{Hej! Ja to zrobić!}{}{-4}{}{108}{qu1083 2}
+{107}{Nie wiem, pogadać o tym później...}{}{-4}{}{0}{}
+{108}{Wspaniała umowa, mój panie. Czekam na twój powrót.}{Wspaniała umowa, moja pani. Z niecierpliwością czekam na twój powrót.}{}{}{}{}
+{109}{E:}{}{1}{}{0}{}
+{110}{Dobrze by było, gdybyś ją jak najszybciej odzyskał...}{Dobrze by było, gdybyś ją jak najszybciej odzyskała...}{}{}{}{}
+{111}{K:}{}{1}{}{74}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Jesteś w posiadaniu mojej szkatuły...? Co...? Jak? [Jego twarz nabiera wyrazu zrozumienia.] Złodziej! [Wyrywa ci szkatułkę.] Ty złodzieju! Straż!}{Jesteś w posiadaniu mojej szkatuły...? Co...? Jak? [Jego twarz nabiera wyrazu zrozumienia.] Złodziejka! [Wyrywa ci szkatułkę.] Ty złodziejko! Straż!}{}{}{}{qu1083 6, in 5645 }
+{114}{A można było oczekiwać, że będziesz szczęśliwy z odzyskania szkatuły...}{}{5}{}{}{co, fl 44}
+{115}{O-o.... Ty nie szczęśliwy ty odzyskać szkatułę?}{}{-4}{}{}{co, fl 44}
+{116}{Nie było takiej potrzeby.}{}{5}{}{}{co, fl 44}
+{117}{Zły pan Hallaway... Nie wołać strażników...}{}{-4}{}{}{co, fl 44}
+{118}{Och, ależ oczywiście, panie. To będzie 25 monet.}{Och, ależ oczywiście, pani. To będzie 25 monet.}{}{}{}{}
+{119}{Proszę.}{}{5}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
+{120}{O! To trochę dużo... czy to twoja ostateczna cena?}{}{5}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{121}{Eee, proszę.}{}{-4}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
+{122}{O! To dużo! Ty wziąć mniej za pokój?}{}{-4}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{123}{K:}{}{1}{}{74}{re -5}
+{124}{E:}{}{1}{}{0}{}
+{125}{35 monet. I ani monety mniej! Wątpię, żeby taki szmaciarz jak ty był w posiadaniu takiej sumy!}{35 monet. I ani monety mniej! Wątpię, żeby taka szmaciara jak ty była w posiadaniu takiej sumy!}{}{}{}{}
+{126}{Oto pieniądze... Proszę.}{}{5}{$$35 , lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{127}{I tak pewnie nie byłoby to warte takiej ceny. Żegnaj.}{}{5}{lf 10 0, gf 2400 0}{0}{0}
+{128}{Ja mieć pieniądze. Widzieć? [Pokazujesz mu pieniądze] Tu 35 za noc.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{129}{To miejsce brzydkie za 35! Ja teraz mieć. Ha!}{}{-4}{lf 10 0, gf 2400 0}{0}{0}
+{130}{K:}{}{1}{}{80}{re -5}
+{131}{F:}{}{1}{}{0}{}
+{132}{Zgodnie z umową dam ci pokój do twojego użytku. Nieco dalej w korytarzu znajdziesz wspaniały apartament. Mam nadzieję, że będziesz zadowolony z pobytu u nas. Jeszcze raz dziękuję.}{Zgodnie z umową dam ci pokój do twojego użytku. Nieco dalej w korytarzu znajdziesz wspaniały apartament. Mam nadzieję, że będziesz zadowolona z pobytu u nas. Jeszcze raz dziękuję.}{}{}{}{GF2400 1, gf2326 1}
+{133}{Interesy z tobą to przyjemność.}{}{5}{}{0}{}
+{134}{Dziękuję. Mam jeszcze parę pytań...}{}{5}{}{74}{}
+{135}{Dzięki.}{}{-4}{}{0}{}
+{136}{Dzięki.  Ja zapytać o coś?}{}{-4}{}{74}{}
+{137}{Dziękuję, panie! Twój pokój jest na prawo. Mam nadzieję, że będziesz zadowolony z pobytu u nas.}{Dziękuję, pani! Twój pokój jest na prawo. Mam nadzieję, że będziesz zadowolona z pobytu u nas.}{}{}{}{}
+{138}{Dziękuję.}{}{5}{}{0}{}
+{139}{Eeee...dzięki.}{}{-4}{}{0}{}
+{140}{K:}{}{1}{}{74}{}
+{141}{Cóż! To z pewnością niespodzianka... Myślę, że możesz wziąć pokój po lewej. [Mamrocze: "Wątpię, czy po tobie będzie śmierdział jeszcze gorzej niż teraz."] Będąc tutaj, zachowuj się przyzwoicie. Będę miał na ciebie oko...}{Cóż! To z pewnością niespodzianka... Myślę, że możesz wziąć pokój po lewej. [Mamrocze: "Wątpię, czy po tobie będzie śmierdział jeszcze gorzej niż teraz."] Będąc tutaj, zachowuj się przyzwoicie. Będę miał na ciebie oko...}{}{}{}{re +3}
+{142}{K:}{}{1}{}{80}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Och, wspaniale! Można? [Bierze od ciebie szkatułę.] Jestem pewien, że nie było łatwo dogadać się z tym głupkiem. Powiedz... jak zdołałeś ją wyrwać ze szponów tego barbarzyńcy?}{Och, wspaniale! Można? [Bierze od ciebie szkatułę.] Jestem pewien, że nie było łatwo dogadać się z tym głupkiem. Powiedz... jak zdołałaś ją wyrwać ze szponów tego barbarzyńcy?}{}{}{}{in 5645}
+{145}{Był twardy, ale chyba udało mi się wynegocjować rozsądną cenę.}{}{5}{}{155}{qu1083 4}
+{146}{Podejrzewam, że ten głupiec nawet nie zauważył, że zniknęła... jak na razie.}{}{5}{}{161}{re -5}
+{147}{Nie odważył się oszukać kogoś o takich zdolnościach jak moje.}{}{5}{}{155}{qu1083 4}
+{148}{Powiedzmy, że więcej nie będzie już sprawiał problemów...}{}{5}{}{176}{re -5}
+{149}{Garret przeprasza i zwraca ci ją za darmo.}{}{5}{}{158}{qu1083 4, re +10}
+{150}{Taa. To trudne. Ale ja ją dostać za dobra cena.}{}{-4}{}{155}{qu1083 4}
+{151}{Ja mieć pewność jego jeszcze nie wie ona zniknąć.}{}{-4}{}{161}{re -5}
+{152}{On raz spojrzeć i jeszcze raz pomyśleć, czy mnie oszukać.}{}{-4}{}{155}{qu1083 4}
+{153}{Nie mieć z nim kłopot... już nigdy.}{}{-4}{}{176}{re -5}
+{154}{On przykro zdenerwować ty. Dać szkatułka darmo.}{}{-4}{}{158}{qu1083 4, re +10}
+{155}{Świetnie! Tak się cieszę, że ją mam z powrotem!}{Świetnie! Tak się cieszę, że ją mam z powrotem!}{}{}{}{}
+{156}{A nasza umowa?}{}{5}{}{132}{}
+{157}{Ja dostać pokój?}{}{-4}{}{132}{}
+{158}{"Oddał" mi ją!?! To niesamowite! Musisz mieć prawdziwy talent we władaniu słowem. Jestem pod wrażeniem. Być może Garret nie jest takim półgłówkiem, za jakiego go uważałem...}{"Oddał" mi ją!?! To niesamowite! Musisz mieć prawdziwy talent we władaniu słowem. Jestem pod wrażeniem. Być może Garret nie jest takim półgłówkiem, za jakiego go uważałem...}{}{}{}{}
+{159}{Cieszę się, że moja praca na coś się przydała. A nasza umowa?}{}{5}{}{132}{}
+{160}{Ja cieszyć, że pomóc. Ja dostać pokój?}{}{-4}{}{132}{}
+{161}{Ukradłeś ją!?!}{Ukradłaś ją!?!}{}{}{}{}
+{162}{Tak.}{}{5}{}{166}{re -5}
+{163}{To brzmi fatalnie. Przecież po prostu udało mi się zwrócić szkatułkę jej właścicielowi.}{}{5}{}{166}{re -5}
+{164}{Taa. Zabrać.}{}{-4}{}{166}{re -5}
+{165}{Nie podobać mi to słowo. Tylko dać temu kto należy.}{}{-4}{}{166}{re -5}
+{166}{Nie wiedziałem, że stosujesz takie metody! Nie wiem, co z tym począć. Nie rozwiązałeś mojego problemu! Jeszcze bardziej go skomplikowałeś! Nie wiesz, że kiedy zauważy, że zniknęła, przyjdzie prosto do mnie?!}{Nie wiedziałem, że stosujesz takie metody! Nie wiem, co z tym począć. Nie rozwiązałaś mojego problemu! Jeszcze bardziej go skomplikowałaś! Nie wiesz, że kiedy zauważy, że zniknęła, przyjdzie prosto do mnie?!}{}{}{}{}
+{167}{Czemu miałby to robić? Nie wie, że ją masz.}{}{5}{}{171}{}
+{168}{Nie ma pojęcia, gdzie zawędrowała. Czemu miałby podejrzewać ciebie?}{}{5}{}{171}{}
+{169}{Czemu on to robić? On nie wiedzieć twoja mieć szkatułkę.}{}{-4}{}{171}{}
+{170}{On nie wiedzieć szkatułka tu. Ty ostatnia osoba on chcieć rozmawiać!}{}{-4}{}{171}{}
+{171}{[Zastanawia się przez chwilę.] Pewnie masz rację. Nie wpadnie na to, że mam coś wspólnego z jej zniknięciem, co? [Nagle się rozwesela.] Poza tym, jeśli go o nią zapytam... będzie musiał przyznać się, że jej nie ma. A wtedy będzie musiał mi zapłacić jej pełną wartość! To całkiem szczęśliwy obrót sprawy!}{[Zastanawia się przez chwilę.] Pewnie masz rację. Nie wpadnie na to, że mam coś wspólnego z jej zniknięciem, co? [Nagle się rozwesela.] Poza tym, jeśli go o nią zapytam... będzie musiał przyznać się, że jej nie ma. A wtedy będzie musiał mi zapłacić jej pełną wartość! To całkiem szczęśliwy obrót sprawy!}{}{}{}{re +15}
+{172}{Tak. Nietrudno było przewidzieć, że będziesz szczęśliwy. A teraz - co z naszą umową?}{}{5}{}{132}{qu1083 4}
+{173}{Nasza umowa?}{}{5}{}{132}{qu1083 4}
+{174}{Taaa! Ja wiedzieć ty być szczęśliwy.  Ja dostać teraz pokój?}{}{-4}{}{132}{qu1083 4}
+{175}{Ja dostać teraz pokój?}{}{-4}{}{132}{qu1083 4}
+{176}{Ty... Zabiłeś go!?! [Jest ogromnie przerażony] Ja tylko chciałem odzyskać szkatułę za uczciwą cenę... nie chciałem jego śmierci! Co to za pomysł!?!}{Ty... Zabiłaś go!?! [Jest ogromnie przerażony] Ja tylko chciałem odzyskać szkatułę za uczciwą cenę... nie chciałem jego śmierci! Co to za pomysł!?!}{}{}{}{}
+{177}{To był wypadek. Przykro mi, że to się tak potoczyło.}{}{5}{}{183}{}
+{178}{Ta świnia zasługiwała na śmierć! Był tylko marnym złodziejaszkiem!}{}{5}{}{183}{}
+{179}{Masz swoją szkatułkę. Moje metody nie powinny mieć znaczenia.}{}{5}{}{183}{}
+{180}{Przykro. To być wypadek.}{}{-4}{}{183}{}
+{181}{On zły. Dobrze, że go zabić!}{}{-4}{}{183}{}
+{182}{Ty mieć szkatułka. Nieważne, jak ja ją zdobyć.}{}{-4}{}{183}{}
+{183}{Będę musiał o tym donieść władzom. Nie możesz tak po prostu zabijać ludzi!}{Będę musiał o tym donieść władzom. Nie możesz tak po prostu zabijać ludzi!}{}{}{}{}
+{184}{[Groźnie] Radzę ci się dobrze zastanowić... zawarliśmy umowę.}{}{5}{}{195}{}
+{185}{Chyba nie chcesz, żeby znaleźli 2 ciała, co? A co do naszej umowy...}{}{5}{}{195}{}
+{186}{Nie, nie. Już sobie idę. Nie ma potrzeby.}{}{5}{}{190}{}
+{187}{[Groźnie] Ty lepiej tego nie robić... My mieć umowa.}{}{-4}{}{195}{}
+{188}{Ty nie chcieć oni znaleźć 2 trupy, co? Ja chcieć ten pokój.}{}{-4}{}{195}{}
+{189}{Nie. Nie wołać ich. Ja iść stąd.}{}{-4}{}{190}{}
+{190}{Proszę opuścić mój przybytek. Nie chcemy tu takich jak ty. Jeśli jeszcze raz się do mnie odezwiesz, bezzwłocznie skontaktuję się z władzami!}{Proszę opuścić mój przybytek. Nie chcemy tu takich jak ty. Jeśli jeszcze raz się do mnie odezwiesz, bezzwłocznie skontaktuję się z władzami!}{}{}{}{}
+{191}{Wychodzę.}{}{5}{}{0}{lf2 1, qu1083 4}
+{192}{[Groźnie] Radzę ci się dobrze zastanowić... mieliśmy umowę.}{}{5}{}{195}{}
+{193}{Ja teraz iść.}{}{-4}{}{0}{lf2 1, qu1083 4}
+{194}{[Groźnie] Ty lepiej tego nie robić... My mieć umowa.}{}{-4}{}{195}{}
+{195}{[Krew odpływa mu z twarzy.] Uch... Tak... to prawda. Hę... Twój [kaszle] Twój pokój jest na prawo... Możesz tam mieszkać, ile tylko zechcesz. Jestem... em... jestem [kaszle] bardzo szczęśliwy, że tu jesteś.}{[Krew odpływa mu z twarzy.] Uch... Tak... to prawda. Hę... Twój [kaszle] Twój pokój jest na prawo... Możesz tam mieszkać, ile tylko zechcesz. Jestem... em... jestem [kaszle] bardzo szczęśliwy, że tu jesteś.}{}{}{}{GF2400 1, gf 2326 1}
+{196}{Tak lepiej. Żegnam.}{}{5}{}{0}{qu1083 4}
+{197}{Tera lepiej. Pa pa.}{}{-4}{}{0}{qu1083 4}
+{198}{}{}{}{}{}{}
+{199}{}{}{}{}{}{}
+{200}{}{}{}{}{}{}
+

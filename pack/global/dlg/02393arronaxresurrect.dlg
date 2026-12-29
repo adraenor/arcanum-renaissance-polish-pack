@@ -1,0 +1,16 @@
+{1}{Wielkie dzięki za przywrócenie mnie do krainy żywych. Ta cała śmierć to, wiesz, dość kłopotliwa sprawa.}{Wielkie dzięki za przywrócenie mnie do krainy żywych. Ta cała śmierć to, wiesz, dość kłopotliwa sprawa.}{}{1}{}{ }
+{2}{Nie ma za co, naprawdę. Chcesz znów do mnie dołączyć?}{}{5}{}{15}{jo 1 10 lf30 1}
+{3}{Ty dołączyć.}{}{-4}{}{15}{jo 1 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Oczywiście.}{Oczywiście. Nie musisz nawet pytać.}{}{2}{}{ }
+{11}{Chodźmy więc.}{}{5}{}{-10}{ }
+{12}{Dobra.}{}{-4}{}{-10}{ }
+{15}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Proszę, uwolnij mnie, jeśli nie zamierzasz przywrócić mnie do życia... Ten ból jest nieco ponad moje siły...}{Proszę, uwolnij mnie, jeśli nie zamierzasz przywrócić mnie do życia... Ten ból jest nieco ponad moje siły...}{}{4}{}{ }
+{25}{Jeszcze raz dziękuję za wskrzeszenie moich starych kości. Nawet tu jest lepiej niż po tamtej stronie. Czego ci potrzeba?}{Jeszcze raz dziękuję za wskrzeszenie moich starych kości. Nawet tu jest lepiej niż po tamtej stronie. Czego ci potrzeba?}{}{5}{}{ }
+{26}{Nie ma za co, naprawdę. Czy znów do mnie dołączysz?}{}{5}{}{15}{jo 1 10}
+{27}{Ty dołączyć.}{}{-4}{}{15}{jo 1 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Stokrotne dzięki za przywrócenie mnie do krainy żywych. Wiesz, cała ta sprawa ze śmiercią to spore utrudnienie.}{Wielkie dzięki za przywrócenie mnie do krainy żywych. Ta cała śmierć to, wiesz, dość kłopotliwa sprawa.}{}{6}{}{ }
+

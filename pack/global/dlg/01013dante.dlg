@@ -1,0 +1,158 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Jak na księdza jesteś dość opryskliwy.}{}{5}{re-40}{10}{re41}
+{3}{To rzadki widok - ksiądz w takim miejscu.}{}{5}{re41}{100}{}
+{4}{H:}{}{5}{re41}{300}{}
+{5}{Mam plan. Przyłączysz się do mnie?}{}{5}{lf1 1, qu1000 2}{201}{lf4 1, jo 0  140}
+{9}{E:}{}{1}{}{0}{}
+{10}{Też byłbyś opryskliwy, gdyby nie chciano cię w ojczyźnie. Ale to nie usprawiedliwia niegrzeczności wobec innych. Wybacz, panie.}{Też byłabyś opryskliwa, gdyby nie chciano cię w ojczyźnie. Ale to nie usprawiedliwia niegrzeczności wobec innych. Wybacz, pani.}{}{}{}{}
+{11}{Skąd pochodzisz?}{}{5}{}{20}{}
+{12}{Też humor by mi się psuł, gdyby co dzień przyszło mi oglądać w lustrze twoją twarz.}{}{5}{ch13}{171}{}
+{13}{Może spotkajmy się kiedy będziesz w lepszym nastroju.}{}{5}{}{0}{re-5, fl 170}
+{14}{Zmień ton, albo nauczę cię dobrych manier.}{}{5}{}{180}{re-15}
+{20}{Pochodzę z Dernholmu, stolicy Kambrii. Wypędzono mnie z mojej kochanej Kambrii i skończyłem w tym miejscu.}{Pochodzę z Dernholmu, stolicy Kambrii. Wypędzono mnie z mojej kochanej Kambrii i skończyłem tutaj.}{}{}{}{}
+{21}{Ale Czarnokorzeń też jest prowincją Kambrii.}{}{5}{gv1001 0, gf1000 0, qa1000 1}{30}{}
+{22}{Lepiej pakuj manatki. Czarnokorzeń powrócił do Kambrii.}{}{5}{gf1000 1}{190}{}
+{23}{Czemu tu zostałeś? Czemu nie przeniosłeś się dalej?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{24}{Nie obawiasz się, że wypędzą cię również z Czarnokorzenia?}{}{5}{gv1001 0, gf1000 0}{30}{}
+{25}{Czy mogę jakoś pomóc?}{}{5}{}{335}{}
+{29}{Przykro mi. Być może jeszcze się spotkamy.}{}{5}{}{0}{}
+{30}{Ha! Widać, że nie jesteś tu od dawna. Burmistrz zdradził Pretora i sprzymierzył Czarnokorzeń z Tarantem.}{Ha! Widać, że nie jesteś tu od dawna. Burmistrz zdradził Pretora i sprzymierzył Czarnokorzeń z Tarantem.}{}{}{}{gv1001 1}
+{31}{To hańba! Muszę natychmiast donieść Pretorowi!}{}{5}{qu1000 2}{40}{}
+{32}{Król Pretor powinien się o tym dowiedzieć.}{}{5}{qu1000 1}{40}{}
+{33}{Czemu tu zostałeś? Czemu nie przeniosłeś się dalej?}{}{5}{}{50}{}
+{34}{I dobrze. Dzięki bogom, Kambria już niemal nie istnieje.}{}{5}{}{150}{re-10}
+{35}{Ktoś musi pokazać burmistrzowi jak bardzo zbłądził.}{}{5}{qa1000 1}{160}{re+10}
+{39}{E:}{}{5}{}{0}{}
+{40}{Wielu próbowało mu to powiedzieć, ale to tylko wznieca w nim gniew. Możesz mi wierzyć, mnie też się nie udało.}{Wielu próbowało mu to powiedzieć, ale to tylko wznieca w nim gniew. Możesz mi wierzyć, mnie też się nie udało.}{}{}{}{}
+{41}{Co duchowny robi w pubie?}{}{5}{}{100}{}
+{42}{Ktoś powinien dać Pretorowi nauczkę.}{}{5}{}{150}{re-10}
+{43}{Czemu nie opuściłeś Kambrii na dobre?}{}{5}{}{50}{}
+{49}{E:}{}{5}{}{0}{}
+{50}{Spędziłem w Kambrii całe swoje życie. To mój dom. Jestem... byłem głową kambryjskiego Kościoła.}{Spędziłem w Kambrii całe swoje życie. To mój dom. Jestem... byłem głową kambryjskiego Kościoła.}{}{}{}{}
+{51}{Dlaczego już nie jesteś głową Kościoła?}{}{5}{}{60}{}
+{52}{Religia naprawdę świetnie ci się przysłużyła, co, bracie?}{}{5}{}{180}{re-15}
+{59}{E:}{}{5}{}{0}{}
+{60}{Król Pretor nie ma się dobrze. Kiedy gospodarka Kambrii wymknęła się spod kontroli, wyładował gniew na doradcach. Gdy próbowałem przemówić mu do rozsądku, wygnał również mnie.}{Król Pretor nie ma się dobrze. Kiedy gospodarka Kambrii wymknęła się spod kontroli, wyładował gniew na doradcach. Gdy próbowałem przemówić mu do rozsądku, wygnał również mnie.}{}{}{}{lf3 1}
+{61}{Król Pretor ma się źle od kiedy się urodził.}{}{5}{}{150}{re-15}
+{62}{Jesteś głupcem, próbując porozumieć się z głupcem.}{}{5}{}{180}{re-15}
+{63}{A więc można wnioskować, że nie przepadasz za Pretorem?}{}{5}{}{70}{}
+{64}{Czy możesz mi pomóc? Przybywam po podatki dla Pretora.}{}{5}{qu1000 2}{201}{lf4 1, jo 0 80}
+{65}{Gdzie leży Dernholm?}{}{5}{ar-5}{355}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{Skądże. Pretor potrzebuje dziś pomocy bardziej niż kiedykolwiek, skoro zaczyna tracić rozum. Nawet na wygnaniu będę bronił króla do ostatniego tchnienia.}{Skądże. Pretor potrzebuje dziś pomocy bardziej niż kiedykolwiek, skoro zaczyna tracić rozum. Nawet na wygnaniu będę bronił króla do ostatniego tchnienia.}{}{}{}{}
+{71}{Czy możesz mi pomóc? Przybywam po podatki dla Pretora.}{}{5}{qu1000 2}{201}{lf4 1, jo 0 80}
+{72}{Decyzja podjęta: odbiorę podatki dla Pretora. Możesz mi pomóc?}{}{5}{qu1000 1, ps13}{201}{qu1000 2, jo 0 80}
+{73}{Decyzja podjęta: odbiorę podatki dla Pretora. Możesz mi pomóc?}{}{5}{qu1000 1, ps-12}{90}{}
+{74}{Chętnie mu pomogę wskazując drogę do grobu.}{}{5}{}{150}{re-10}
+{75}{Gdzie leży Dernholm?}{}{5}{ar-5}{355}{}
+{79}{E:}{}{5}{}{0}{}
+{80}{Tak, to może poprawić moje stosunki z Pretorem. Zrobię to, bogowie mi świadkami.}{Tak, to może poprawić moje stosunki z Pretorem. Zrobię to, bogowie mi świadkami.}{}{}{}{}
+{81}{A więc do dzieła!}{}{5}{}{0}{}
+{82}{Chcę cię o coś spytać.}{}{5}{}{220}{}
+{83}{Właściwie nie sądzę, żebyś był godzien mi pomagać.}{}{5}{}{130}{re-15}
+{90}{Nie wiem czy Pretorowi spodoba się, że mieszam się w jego sprawy.}{Nie wiem czy Pretorowi spodoba się, że mieszam się w jego sprawy.}{}{}{}{}
+{91}{To najlepsza okazja, by okazać swoją lojalność.}{}{5}{}{201}{re+10, lf4 1, jo 0 80}
+{92}{Myślę, że brak ci hartu ducha do tego zadania.}{}{5}{ps13}{120}{}
+{93}{Nie byłby w stanie funkcjonować bez pomocy innych.}{}{5}{ch13}{110}{re+15}
+{94}{Jesteś wyraźnie za słaby, żeby myśleć samodzielnie.}{}{5}{ch-12}{130}{re-15}
+{95}{Myślę, że brak ci hartu ducha do tego zadania.}{}{5}{ps-12}{130}{re-15}
+{99}{Być może masz rację. Do widzenia.}{}{5}{}{0}{}
+{100}{To doprawdy mój drugi dom. Właściwie ostatnie miejsce, gdzie jeszcze mnie przyjmują.}{To doprawdy mój drugi dom. Właściwie ostatnie miejsce, gdzie jeszcze mnie przyjmują.}{}{}{}{}
+{101}{To zrozumiałe, zważywszy na twój odrażający odór.}{}{5}{}{180}{re-15}
+{102}{A tak naprawdę skąd pochodzisz?}{}{5}{lf2 0}{20}{}
+{103}{W innych miastach przyjęliby cię z otwartymi ramionami. Czemu nie opuścisz Kambrii?}{}{5}{lf2 1}{50}{}
+{109}{Przykro mi. Do widzenia.}{}{5}{}{0}{}
+{110}{Ha! Święta prawda, mój drogi. Cóż, mojej sytuacji już bardziej nie pogorszę, prawda?}{Ha! Święta prawda, moja droga. Cóż, mojej sytuacji już bardziej nie pogorszę, prawda?}{}{}{}{}
+{111}{To może poprawić twoją sytuację.}{}{5}{}{201}{jo 0 80}
+{112}{Wątpię czy nadajesz się do jakiegokolwiek zadania.}{}{5}{}{180}{re-15}
+{113}{Właściwie nie sądzę, żebyś był godzien mi pomagać.}{}{5}{}{130}{re-15}
+{119}{E:}{}{5}{}{0}{}
+{120}{Śmiesz wątpić w moje zaangażowanie, panie? Zniosę wszystko, co możesz na mnie sprowadzić.}{Śmiesz wątpić w moje zaangażowanie, pani? Zniosę wszystko, co możesz na mnie sprowadzić.}{}{}{}{}
+{121}{A więc postaraj się za mną nadążać, jeśli jesteś w stanie.}{}{5}{}{201}{lf4 1, jo 0 140}
+{122}{Zobaczmy, jak zniesiesz wypatroszenie.}{}{5}{}{0}{fl 200 ,co}
+{123}{Wątpię. Do widzenia.}{}{5}{}{0}{re-10}
+{129}{E:}{}{5}{}{0}{}
+{130}{Śmiesz we mnie wątpić?! Precz, nim cię uduszę, szczeniaku!}{Śmiesz we mnie wątpić?! Precz, nim cię uduszę, ladacznico!}{}{}{}{}
+{131}{Przy mnie będziesz musiał znieść więcej niż ostry język.}{}{5}{ps10}{201}{re+10, lf4 1, jo 0 140}
+{132}{Muszę mieć pełne zaufanie do tych, którzy ze mną idą.}{}{5}{ps-9}{201}{re-10}
+{133}{Zginiesz zanim zdążysz się do mnie zbliżyć.}{}{5}{}{0}{fl 200 ,co}
+{140}{Brawo! Podziwiam mężczyznę, który nie boi się pokazać, na co go stać. Niech diabli wezmą każdego, kto stanie nam na drodze! Prowadź, dobry panie.}{Brawo! Podziwiam kobietę, która nie boi się pokazać, na co ją stać. Niech diabli wezmą każdego, kto stanie nam na drodze! Prowadź, pani.}{}{}{}{}
+{141}{A więc do dzieła!}{}{5}{}{0}{}
+{142}{Chcę cię o coś spytać.}{}{5}{}{220}{}
+{150}{Lepiej uważaj na to co mówisz. Może jestem wygnany, ale nadal lojalny wobec Kambrii.}{Lepiej uważaj na to co mówisz. Może jestem wygnany, ale nadal lojalny wobec Kambrii.}{}{}{}{}
+{151}{Nie wierzę, że nie żywisz urazy do Pretora.}{}{5}{lf3 1}{70}{}
+{152}{Nie, będziesz mógł pilnować swego języka, kiedy ci go odetnę.}{}{5}{}{0}{fl 200 ,co}
+{153}{Dlaczego cię wygnano?}{}{5}{lf3 0}{60}{}
+{159}{Tysięczne przeprosiny, teraz już się oddalę.}{}{5}{}{0}{}
+{160}{Słusznie! Słusznie! Masz do zaproponowania jakiś plan działania?}{Słusznie! Słusznie! Masz do zaproponowania jakiś plan działania?}{}{}{}{}
+{161}{Ściągnę podatki dla Pretora, czy burmistrz tego chce, czy nie.}{}{5}{}{201}{lf4 1, jo 0 140}
+{162}{Tak, i obejmuje zadanie ci dotkliwego bólu.}{}{5}{}{0}{fl 200 ,co}
+{163}{Na razie nie. Dam ci znać, jeśli coś wymyślę. Do widzenia.}{}{5}{}{0}{lf1 1}
+{170}{Krzyżyk na drogę, ty zarozumiała ropucho.}{Krzyżyk na drogę, podła ladacznico!}{}{}{}{}
+{171}{He, he! Prześcignął mnie pan dowcipem. Chylę czoła.}{He, he! Prześcignęła mnie pani dowcipem. Chylę czoła.}{}{}{}{}
+{172}{Skąd pochodzisz?}{}{5}{}{20}{}
+{173}{To rzadki widok - ksiądz w takim miejscu.}{}{5}{}{100}{}
+{174}{Nietrudno przechytrzyć kogoś o ograniczonym umyśle.}{}{5}{}{180}{re-15}
+{179}{Nie mam czasu na twoje przekomarzanie. Czas już na mnie.}{}{5}{}{0}{}
+{180}{Lepiej niech pan dwa razy się zastanowi, zanim znów zacznie mnie tak wyśmiewać.}{Lepiej niech pani dwa razy się zastanowi, zanim znów zacznie mnie tak wyśmiewać.}{}{}{}{}
+{181}{Przepraszam. Gdzie właściwie mieszkasz?}{}{5}{lf2 0, gf1000 0}{20}{}
+{182}{Przepraszam. Dlaczego wygnano cię z Kambrii?}{}{5}{lf2 1, gf1000 0}{60}{}
+{183}{Przykro mi... A więc gardzisz Pretorem za to, że cię wygnał?}{}{5}{lf3 1, gf1000 0}{70}{}
+{184}{Będę ci urągać, jak mi się żywnie podoba, ty nieokrzesany głupcze.}{}{5}{}{0}{fl 200 ,co}
+{190}{Co?! Może nadszedł czas, by opuścić starą dobrą Kambrię na dobre.}{Co?! Może nadszedł czas, by opuścić starą dobrą Kambrię na dobre.}{}{}{}{}
+{191}{Albo w końcu się postawić, ty mięczaku.}{}{5}{}{180}{re-15}
+{192}{Ciężka sprawa, mój drogi. Cóż, może jeszcze się spotkamy.}{}{5}{}{0}{}
+{200}{Mam nadzieję, że pojednałeś się ze swoimi bogami, bo za chwilę się z nimi spotkasz!}{Mam nadzieję, że pojednałaś się ze swoimi bogami, bo za chwilę się z nimi spotkasz!}{}{}{}{}
+{201}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{202}{Nie lubię takich pochlipujących kretynów jak ty.}{}{5}{}{0}{fl 200 ,co}
+{209}{E:}{}{5}{}{0}{}
+{210}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{211}{H:}{}{5}{}{210}{}
+{212}{Muszę dać ci wskazówki.}{}{5}{}{310}{}
+{213}{B:}{}{5}{}{210}{}
+{219}{E:}{}{5}{}{0}{}
+{220}{W czym mogę pomóc?}{W czym mogę pomóc?}{}{}{}{}
+{221}{H:}{}{5}{}{210}{}
+{222}{Musisz coś dla mnie zrobić.}{}{5}{}{310}{}
+{223}{B:}{}{5}{}{210}{}
+{224}{Dante, powiedz mi coś o sobie.}{}{5}{}{0}{ce}
+{229}{E:}{}{5}{}{0}{}
+{255}{Miło znów pana widzieć. Może jeszcze się do czegoś przydam?}{Miło znów panią widzieć. Może jeszcze się do czegoś przydam?}{}{}{}{}
+{256}{Tak. Dołączysz do mnie ponownie w moich wyprawach?}{}{5}{qu1000 2, gf1003 0}{201}{jo 0 270}
+{259}{Niestety nie, muszę już iść.}{}{5}{}{0}{}
+{270}{Miałem nadzieję, że mnie zaprosisz. Będę zaszczycony.}{Miałem nadzieję, że mnie zaprosisz. Będę zaszczycony.}{}{}{}{}
+{271}{Doskonale. Chodźmy więc.}{}{5}{}{0}{}
+{272}{H:}{}{5}{}{210}{}
+{273}{B:}{}{5}{}{210}{}
+{274}{Musisz coś dla mnie zrobić, Dante.}{}{5}{}{310}{}
+{275}{Czego chcesz? Proszę, zostaw mnie w spokoju.}{Czego chcesz? Proszę, zostaw mnie w spokoju.}{}{}{}{}
+{277}{Chcę zobaczyć, jak twoje zwłoki bieleją i gniją na słońcu.}{}{5}{}{0}{fl 200 ,co}
+{278}{Jak chcesz. Do widzenia.}{}{5}{}{0}{}
+{300}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{301}{To rzadki widok - ksiądz w takim miejscu.}{}{5}{}{100}{}
+{302}{Jesteś dość opryskliwy jak na księdza.}{}{5}{}{10}{}
+{303}{N:}{}{5}{}{0}{}
+{310}{Co mam zrobić?}{Co mam zrobić?}{}{}{}{}
+{311}{Czy możesz trochę się odsunąć?}{}{1}{}{210}{so}
+{312}{Nie stój tak daleko ode mnie.}{}{1}{}{210}{sc}
+{313}{Możesz tu zaczekać?}{}{1}{wa 0}{0}{wa, fl 325}
+{314}{Dołącz do mnie z powrotem.}{}{1}{wa 1}{201}{uw 0 270}
+{315}{Obawiam się Dante, że czas się rozstać.}{}{1}{}{0}{lv, fl 326}
+{316}{Właściwie nic.}{}{1}{}{210}{}
+{325}{Oczywiście.}{Oczywiście.}{}{}{}{}
+{326}{Być może jeszcze kiedyś się spotkamy.}{Być może jeszcze kiedyś się spotkamy.}{}{}{}{}
+{329}{Miło znów pana widzieć.}{Miło znów panią widzieć.}{}{}{}{}
+{330}{Tak, tu jest mój dom. Jestem ci wdzięczny za pomoc, dzięki której mogę wrócić i znów służyć mojej ukochanej Kambrii.}{Tak, tu jest mój dom. Jestem ci wdzięczny za pomoc, dzięki której mogę wrócić i znów służyć mojej ukochanej Kambrii.}{}{}{}{lf30 1, lv}
+{331}{Być może jeszcze kiedyś się spotkamy.}{}{5}{}{-16}{}
+{335}{Obawiam się, że nie... Mnie już nic nie pomoże.}{Obawiam się, że nie... Mnie już nic nie pomoże.}{}{}{}{}
+{336}{Powiedz przynajmniej, gdzie leży Dernholm.}{}{5}{ar-5}{345}{}
+{337}{Lepiej pakuj manatki. Czarnokorzeń powrócił do Kambrii.}{}{5}{gf1000 1}{190}{}
+{338}{Czemu tu zostałeś? Czemu nie przeniosłeś się dalej?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{344}{Przykro mi. Być może jeszcze się spotkamy.}{}{5}{}{0}{}
+{345}{Oczywiście... proszę. [Zaznacza miejsce na mapie.]}{Oczywiście... proszę. [Zaznacza miejsce na mapie.]}{}{}{}{mm5}
+{346}{Przykro mi to mówić, ale Czarnokorzeń powrócił do Kambrii.}{}{5}{gf1000 1}{190}{}
+{347}{Czemu tu zostałeś? Czemu nie przeniosłeś się dalej?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{354}{Dzięki ci. Do widzenia.}{}{5}{}{0}{}
+{355}{Oczywiście... proszę. [Zaznacza miejsce na mapie.]}{Oczywiście... proszę. [Zaznacza miejsce na mapie.]}{}{}{}{mm5}
+{364}{Dzięki ci. Do widzenia.}{}{5}{}{0}{}
+

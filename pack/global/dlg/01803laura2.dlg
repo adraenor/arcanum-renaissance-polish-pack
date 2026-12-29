@@ -1,0 +1,137 @@
+{1}{...@pcname@! Miło cię widzieć!}{...@pcname@! Miło cię widzieć!}{}{}{}{re 65}
+{2}{Lauro! Widzę, że zrobiłaś wrażenie na Madam Lil. A widzisz... moje słowa się sprawdziły.}{}{5}{ lf1 0}{15}{}
+{3}{Laura! Ja cieszyć ty podobać Madam! Ja mówić, że tak być.}{}{-4}{ lf1 0}{15}{}
+{4}{Chodź, Lauro... Potrzeba mi prawdziwej kobiety.}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{37}{}
+{5}{Ty kobieta dla mnie, Laura?}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{37}{}
+{6}{Chodź, Lauro... Potrzeba mi prawdziwej kobiety.}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{51}{}
+{7}{Ty kobieta dla mnie, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{51}{}
+{8}{Chodź, Lauro... Potrzeba mi prawdziwej kobiety.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{65}{}
+{9}{Ty kobieta dla mnie, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{65}{}
+{10}{Chodź, Lauro... Potrzeba mi prawdziwej kobiety.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{77}{}
+{11}{Ty kobieta dla mnie, Laura?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{77}{}
+{12}{Chodź, Lauro... Potrzeba mi prawdziwej kobiety.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{89}{}
+{13}{Ty kobieta dla mnie, Laura?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{89}{}
+{14}{E:}{}{1}{}{0}{}
+{15}{Strasznie ci dziękuję! Tyle dla mnie zrobiłeś. Może w ramach podziękowania chcesz jakiś darmowy numerek? Nie jestem aż taką nimfomanką, jak niektóre dziewczyny tutaj. Lubię to robić tradycyjnie. Proste i przyjemne sposoby... Miłość z mężczyzną takim jak ty jest dla mnie wystarczająco podniecająca... Chcesz spróbować?}{Tak ci strasznie dziękuję! Tyle dla mnie zrobiłaś. Może w ramach podziękowania chcesz jakiś darmowy numerek? Nie jestem aż taką nimfomanką, jak niektóre dziewczyny tutaj. Lubię to robić tradycyjnie. Proste i przyjemne sposoby... Miłość z kobietą taką jak ty jest dla mnie wystarczająco podniecająca... Chcesz spróbować?}{}{}{}{lf1 1}
+{16}{Niezła nagroda! Dobrze!}{}{5}{}{-2}{lf2 1, lf13 1, lf 9 1}
+{17}{Nie, dziękuję. Po prostu cieszę się, że jesteś szczęśliwa. Do widzenia.}{1}{5}{}{0}{}
+{18}{Nie, dziękuję. Po prostu cieszę się, że jesteś szczęśliwa. Do widzenia.}{0}{5}{}{0}{}
+{19}{Dobrze! To być podziękowanie!}{}{-4}{}{-2}{lf2 1, lf13 1, lf 9 1}
+{20}{Eee... Dzięki, nie. Ja cieszyć ty szczęśliwa. Pa pa.}{1}{-4}{}{0}{}
+{21}{Eee... Dzięki, nie. Ja cieszyć ty szczęśliwa. Pa pa.}{0}{-4}{}{0}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Nie jestem aż taką nimfomanką, jak niektóre dziewczyny tutaj. Lubię to robić tradycyjnie. Proste i przyjemne sposoby... Miłość z mężczyzną takim jak ty jest dla mnie wystarczająco podniecająca... Chcesz spróbować?}{Nie jestem aż taką nimfomanką, jak niektóre dziewczyny tutaj. Lubię to robić tradycyjnie. Proste i przyjemne sposoby... Miłość z kobietą taką jak ty jest dla mnie wystarczająco podniecająca... Chcesz spróbować?}{}{}{}{lf1 1}
+{24}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{25}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{26}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{27}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{28}{Będziesz wyuzdana, jeśli tego sobie zażyczę?}{}{5}{}{101}{}
+{29}{Eee... Może później...}{}{5}{}{0}{}
+{30}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{31}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{32}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{33}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{34}{Ty być nimfa manka, jeśli ja chcieć?}{}{-4}{}{101}{}
+{35}{Eee... Może później...}{}{-4}{}{0}{}
+{36}{T:11}{}{1}{}{37}{}
+{37}{Po to tu jestem, kochanie... }{Po to tu jestem, kochanie... }{}{}{}{lf2 1}
+{38}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{39}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{40}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{41}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{42}{Będziesz wyuzdana, jeśli tego sobie zażyczę?}{}{5}{}{101}{}
+{43}{Eee... Może później...}{}{5}{}{0}{}
+{44}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{45}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{46}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{47}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{48}{Ty być nimfa manka, jeśli ja chcieć?}{}{-4}{}{101}{}
+{49}{Eee... Może później...}{}{-4}{}{0}{}
+{50}{T:11}{}{1}{}{37}{}
+{51}{Jesteś gotów znów znaleźć się w moich objęciach, @pcname@?}{Jesteś gotowa znów znaleźć się w moich objęciach, @pcname@?}{}{}{}{lf3 1}
+{52}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{53}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{54}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{55}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{56}{Będziesz wyuzdana, jeśli tego sobie zażyczę?}{}{5}{}{101}{}
+{57}{Eee... Może później...}{}{5}{}{0}{}
+{58}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{59}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{60}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{61}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{62}{Ty być nimfa manka, jeśli ja chcieć?}{}{-4}{}{101}{}
+{63}{Eee... Może później...}{}{-4}{}{0}{}
+{64}{T:11}{}{1}{}{37}{}
+{65}{Poprzednim razem nieźle się spisałeś... Może tym razem ja spróbuję z tobą?}{Poprzednim razem nieźle się spisałaś... Może spróbujemy, czy tym razem będzie równie dobrze?}{}{}{}{lf4 1}
+{66}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{67}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{68}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{69}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{70}{Eee... Może później...}{}{5}{}{0}{}
+{71}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{72}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{73}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{74}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{75}{Eee... Może później...}{}{-4}{}{0}{}
+{76}{T:11}{}{1}{}{37}{}
+{77}{Ach... @pcname@, pokazałeś mi, co potrafi prawdziwy mężczyzna. Chcesz, żebym ci pokazała, co potrafi prawdziwa kobieta?}{Ach... @pcname@, pokazałaś mi, co potrafi prawdziwa kobieta. Chcesz mi pokazać jeszcze raz?}{}{}{}{lf5 1}
+{78}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{79}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{80}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{81}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{82}{Eee... Może później...}{}{5}{}{0}{}
+{83}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{84}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{85}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{86}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{87}{Eee... Może później...}{}{-4}{}{0}{}
+{88}{T:11}{}{1}{}{37}{}
+{89}{Och, @pcname@... Ostatnim razem poczułam prawdziwą eksplozję magii... Możemy to zrobić jeszcze raz?}{Och, @pcname@... Ostatnim razem poczułam prawdziwą eksplozję magii... Możemy to zrobić jeszcze raz?}{}{}{}{}
+{90}{O tak! Zaczynajmy!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{91}{O tak! Zaczynajmy!}{}{5}{gf2335 1}{115}{}
+{92}{O tak! Zaczynajmy!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{93}{O tak! Zaczynajmy!}{}{5}{gf2336 1}{117}{}
+{94}{Eee... Może później...}{}{5}{}{0}{}
+{95}{Eee... Taa! My zacząć!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{96}{Eee... Taa! My zacząć!}{}{-4}{gf2335 1}{115}{}
+{97}{Eee... Taa! My zacząć!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{98}{Eee... Taa! My zacząć!}{}{-4}{gf2336 1}{117}{}
+{99}{Eee... Może później...}{}{-4}{}{0}{}
+{100}{T:11}{}{1}{}{37}{}
+{101}{Cóż... Jeśli tego naprawdę chcesz, to zgoda... Ale inne dziewczyny są w tym lepsze. Może powinieneś z nimi porozmawiać...}{Cóż... Jeśli tego naprawdę chcesz, to zgoda... Ale inne dziewczyny są w tym lepsze. Może powinnaś z nimi porozmawiać...}{}{}{}{}
+{102}{Dzięki. Tak zrobię.}{}{5}{}{0}{}
+{103}{Nie... Wolę, żebyś ty to zrobiła.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{104}{Nie... Wolę, żebyś ty to zrobiła.}{}{5}{gf2335 1}{115}{}
+{105}{Nie... Wolę, żebyś ty to zrobiła.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{106}{Nie... Wolę, żebyś ty to zrobiła.}{}{5}{gf2336 1}{117}{}
+{107}{Eee... Dobrze. Ja iść zobaczyć ją.}{}{-4}{}{0}{}
+{108}{Eee... Ja chcieć Laura.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{109}{Eee... Ja chcieć Laura.}{}{-4}{gf2335 1}{115}{}
+{110}{Eee... Ja chcieć Laura.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{111}{Eee... Ja chcieć Laura.}{}{-4}{gf2336 1}{117}{}
+{112}{Najpierw musisz zapłacić Madam Lil, @pcname@... Wróć tutaj, kiedy już to zrobisz, a wtedy będziemy mogli razem się zabawić.}{Najpierw musisz zapłacić Madam Lil, @pcname@... Wróć tutaj, kiedy już to zrobisz, a wtedy będziemy mogły razem się zabawić.}{}{}{}{}
+{113}{Aha... dobrze. Wrócę tu za chwilę.}{}{5}{}{0}{}
+{114}{Eee... Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{115}{Ha! Nie sądzę, @pcname@... Wiem, że zapłaciłeś Madam Lil tylko za Belle... nie za mnie. Pewnie będziesz się dobrze bawić... [Uśmiecha się z rozbawieniem.]}{Ha! Nie sądzę, @pcname@... Wiem, że zapłaciłaś Madam Lil tylko za Belle... nie za mnie. Pewnie będziesz się dobrze bawić... [Uśmiecha się z rozbawieniem.]}{}{}{}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Ach! Trójkącik, co, kotku? Cóż... Wchodzę w to... Kogo jeszcze sobie życzysz?}{Ach! Trójkącik, co, kotku? Cóż... Wchodzę w to... Kogo jeszcze sobie życzysz?}{}{}{}{gf 2445 1}
+{118}{Bunny}{}{5}{}{-25}{}
+{119}{Willow}{}{5}{}{-34}{}
+{120}{Alice}{}{5}{}{-31}{}
+{121}{Cassie}{}{5}{}{-28}{}
+{122}{Buni}{}{-4}{}{-25}{}
+{123}{Alice}{}{-4}{}{-31}{}
+{124}{Wilo}{}{-4}{}{-34}{}
+{125}{Kassy}{}{-4}{}{-28}{}
+{126}{}{}{}{}{}{}
+{127}{Więc chodźmy! Podarujmy sobie trochę przyjemności!}{Więc chodźmy! Podarujmy sobie trochę przyjemności!}{}{}{}{gf 2445 1}
+{128}{O tak! Zaczynajmy!}{}{5}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{129}{Eee... Taa! My zacząć!}{}{-4}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{130}{}{}{}{}{}{}
+{131}{Pomogę ci zdjąć ubranie!}{Pomogę ci zdjąć ubranie!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf 2445 0, gf 2338 0, lf 9 0}
+{132}{To z pewnością lepsze niż mycie podłóg!}{To z pewnością lepsze niż mycie podłóg!}{}{}{}{lf13 0 }
+{133}{Nie spiesz się tak. Spuścisz całą parę, zanim dojedziemy do stacji!}{Nie spiesz się tak. Spuścisz całą parę, zanim dojedziemy do stacji!}{}{}{}{}
+{134}{Szkoda czasu, proszę pana. Ruszajmy do sypialni!}{Szkoda czasu, proszę pani. Ruszajmy do sypialni!}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+

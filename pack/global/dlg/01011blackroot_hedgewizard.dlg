@@ -1,0 +1,28 @@
+{1}{Aaaa! Złodziej w moim domu! Czego chcesz?}{Aaaa! Złodziejka w moim domu! Czego chcesz?}{}{}{}{}
+{2}{Potrzebna mi zawartość twojej skrzyni. Nie stawaj mi na drodze.}{}{5}{qu1006 2}{5}{}
+{3}{Tylko tędy przechodzę. Przepraszam za zawracanie głowy.}{}{5}{}{0}{}
+{4}{Kim jesteś?}{}{5}{}{24}{}
+{5}{Co? Jesteś z bandy D'ak Taana? [Wypina pierś, choć trzęsą mu się kolana.] Cz-czy nie powiedział ci, co zrobiłem z ostatnim kretynem, którego tu przysłał?}{Co? Jesteś z bandy D'ak Taana? [Wypina pierś, choć trzęsą mu się kolana.] Cz-czy nie powiedział ci, co zrobiłem z ostatnim kretynem, którego tu przysłał?}{}{}{}{}
+{6}{Może mi pokażesz?}{}{5}{}{9}{}
+{7}{Mam dość twojego bełkotu. Chyba cię zabiję.}{}{5}{}{}{co, fl 22}
+{8}{E:}{}{5}{}{0}{}
+{9}{Proszę! Tylko żartowałem! [Mierzy cię wzrokiem.] M-może się dogadamy, co?}{Proszę! Tylko żartowałem! [Ocenia cię wzrokiem.] M-może się dogadamy, co?}{}{}{}{}
+{10}{Streszczaj się, staruchu.}{}{5}{}{13}{}
+{11}{Przykro mi, wiąże mnie przysięga złożona D'ak Taanowi. Z drogi.}{}{5}{}{}{co, fl 22}
+{12}{E:}{}{5}{}{0}{}
+{13}{Dobrze! Dobrze! Dam ci bardzo potężny zwój, o ile zostawisz w spokoju resztę moich rzeczy. Pomoże ci zabić D'ak Taana i jego kamratów, a wtedy zabierzesz wszystkie JEGO skarby!}{Dobrze! Dobrze! Dam ci bardzo potężny zwój, o ile zostawisz w spokoju resztę moich rzeczy. Pomoże ci zabić D'ak Taana i jego kamratów, a wtedy zabierzesz wszystkie JEGO skarby!}{}{}{}{}
+{14}{Przysięga złodzieja to jednak przysięga. Przykro mi...}{}{5}{}{}{co, fl 22}
+{15}{Brzmi nieźle. Zgoda.}{}{5}{}{}{lf2 1, in -4001, fl 18}
+{16}{E:}{}{5}{}{0}{}
+{18}{Bardzo ci dziękuję, dobry panie! Nie pożałujesz swojej decyzji!}{Bardzo ci dziękuję, pani! Nie pożałujesz swojej decyzji!}{}{}{}{}
+{22}{Nie! Jestem tylko starym człowiekiem! Zostaw mnie w spokoju!}{Nie! Jestem tylko starym człowiekiem! Zostaw mnie w spokoju!}{}{}{}{}
+{24}{Jestem tylko starym czarodziejem, nikomu nie wadzę! Proszę, nie męcz mnie...}{Jestem tylko starym czarodziejem, nikomu nie wadzę! Proszę, nie męcz mnie...}{}{}{}{}
+{25}{Przychodzę po zawartość skrzyni, staruszku.}{}{5}{qu1006 2}{5}{}
+{26}{Wybacz mi, dobry panie. Zostawię cię w spokoju.}{}{5}{}{0}{}
+{30}{Aaaa! Złodziej w moim domu! Czego chcesz?}{Aaaa! Złodziejka w moim domu! Czego chcesz?}{}{}{}{}
+{31}{Eee...}{}{-4}{}{35}{lf1 1}
+{35}{Och... jesteś przygłupi. Chyba nie muszę się ciebie obawiać. Do widzenia.}{Och... jesteś przygłupia. Chyba nie muszę się ciebie obawiać. Do widzenia.}{}{}{}{}
+{36}{Czego? Ja nie idjotu! Ja ciem zabijem!}{}{-4}{}{}{co, fl 22}
+{37}{E:}{}{-4}{}{0}{}
+{40}{Ależ mój panie, proszę. Nie mam czasu na głupoty...}{Ależ moja pani, proszę. Nie mam czasu na głupoty...}{}{}{}{}
+

@@ -1,0 +1,748 @@
+// this file holds the descriptions of item effects that the player
+// will see when he or she hovers over the item
+// NOTE: leave the first message 0 blank
+
+{0}{}
+
+//Weapons
+{6029}{}
+{6030}{}
+{6031}{}
+{6032}{}
+{6033}{}
+{6034}{}
+{6035}{}
+{6036}{}
+{6037}{}
+{6038}{}
+{6039}{}
+{6040}{ObrE:10-40 Wymaga Naładowania}Tesla Rod 
+{6041}{}
+{6042}{}
+{6043}{}
+{6044}{}
+{6045}{}
+{6046}{}
+{6047}{}
+{6048}{}
+{6049}{}
+{6050}{}
+{6051}{}
+{6052}{}
+{6053}{}
+{6054}{Obr:1-4 Zm:1-2 (Mana:10)}
+{6055}{Obr:1-4 Zm:1-2 (Szybkość+4)}
+{6056}{}
+{6057}{}
+{6058}{}
+{6059}{}
+{6060}{}
+{6061}{}
+{6062}{}
+{6063}{}
+{6064}{Obr:1-8 Zm:1-4 (KP+15)}
+{6065}{Obr:1-8(+4) Zm:1-4 (Przyzwanie Zwierzęcia)}
+{6066}{}
+{6067}{}
+{6068}{}
+{6069}{}
+{6070}{Obr:1-12(+10 Nieumarli) Zm:1-9}Reaper's Axe 
+{6071}{Obr:1-12 Zm:1-9 (SI+1 KN+1)}Axe of Strength 
+{6072}{}
+{6073}{}
+{6074}{}
+{6075}{}
+{6076}{}
+{6077}{}
+{6078}{Obr:1-8 Zmęczenie:1-10 (Traf. Kryt.:+10%)}Crushing Hammer 
+{6079}{}
+{6080}{}
+{6081}{}
+{6082}{}
+{6083}{}
+{6084}{}
+{6085}{}
+{6086}{}
+{6087}{}
+{6088}{}
+{6089}{}
+{6090}{}
+{6091}{}
+{6092}{}
+{6093}{}
+{6094}{Obrażenia:4-16 Zmęczenie:3-11 (Waga:20)}
+{6095}{}
+{6096}{}
+{6097}{}
+{6098}{}
+{6099}{Obr:1-10 Zm:2-5 (Traf. Kryt.:+50 Bestie) Zasięg:15}
+{6100}{Obr:1-12 Zm:3-9 (5% Szansa Przestraszenia) Zasięg:20}
+{6101}{}
+{6102}{}
+{6103}{}
+{6104}{}
+{6105}{}
+{6106}{}
+{6107}{}
+{6108}{}
+{6109}{}
+{6110}{ObrE:5-10 Wymaga Naładowania}
+{6111}{}
+{6112}{Obr:1-8 Zm:3-12 Większe Uleczenie}
+{6113}{Obr:1-8 Zm:3-12 Większe Uleczenie, Zauroczenie Bestii, Regeneracja}
+{6114}{Obr:1-8 Zm:3-12 (Mana:50) Rozświetlenie, Dwimerytowa Tarcza}
+{6115}{}
+{6116}{}
+{6117}{}
+{6118}{}
+{6119}{}
+{6120}{Obr:1-8(+12) Zm:1-4 Efekt Traf.Kryt.:+50, Kryt.Por:+20}
+{6123}{Obr:1-4(+6) Zm:1-2(+1) (Mana:5)}
+{6124}{Obr:1-4(+9) Zm:1-2(+2) (Mana:10)}
+{6125}{Obr:1-6(+12) Zm:1-2(+4) (Mana:20)}
+{6128}{Obr:1-8(+8) Zm:1-4(+2) (Mana:4)}
+{6129}{Obr:1-8(+12) Zm:1-4(+4) (Mana:8)}
+{6130}{Obr:1-8(+16) Zm:1-4(+8) (Mana:16)}
+{6135}{Obr:1-12(+10) Zm:1-9(+3) (Mana:4)}
+{6136}{Obr:1-13(+15) Zm:1-9(+6) (Mana:8)}
+{6137}{Obr:3-14(+20) Zm:2-10(+9) (Mana:16)}
+{6138}{Obr:1-5(+4) Zm:1-9(+2) (Mana:8)}
+{6139}{Obr:2-5(+8) Zm:2-9(+4) (Mana:16)}
+{6140}{Obr:1-9(+12) Zm:1-12(+8) (Mana:24)}
+{6141}{Obr:3-9(+16) Zm:3-12(+12) (Mana:32)}
+{6142}{Obr:4-16(+4) Zm:3-11(+4) (Mana:8)}
+{6143}{Obr:4-16(+8) Zm:3-11(+8) (Mana:12)}
+{6144}{Obr:4-16(+12) Zm:3-11(+12) (Mana:16)}
+{6145}{Obr:4-16(+16) Zm:3-11(+16) (Mana:20)}
+{6154}{ObrE:10-80 Wymaga Naładowania} Tesla Gun
+{6160}{Obr:1-8 Zm:3-12(+6) (Mana:20)}
+{6161}{Obr:1-8 Zm:3-12(+12) (Mana:40)}
+{6162}{Obr:1-8 Zm:3-12(+18) (Mana:60)}
+{6163}{Obr:1-8 Zm:3-12(+24) (Mana:80)}
+{6164}{}
+{6165}{}
+{6166}{}
+{6167}{}
+{6168}{}
+{6169}{}
+{6170}{}
+{6171}{}
+{6172}{}
+{6173}{}
+{6174}{}
+{6175}{}
+{6176}{Obr:3-6 Pomija KP/OObr}Stiletto
+
+
+//Ammo
+{7038}{Strzały}
+{7039}{Naboje}
+{7040}{Bateria}
+{7041}{Paliwo}
+
+//Armour
+{8042}{}
+{8043}{}
+{8044}{}
+{8045}{}
+{8046}{}
+{8047}{}
+{8048}{}
+{8049}{}
+{8050}{}
+{8051}{KP:2 OObr:5 PE:-1}
+{8052}{}
+{8053}{}
+{8054}{}
+{8055}{}
+{8056}{}
+{8057}{ZR:+2}
+{8058}{}
+{8059}{}
+{8060}{}
+{8061}{}
+{8062}{}
+{8063}{}
+{8064}{}
+{8065}{}
+{8066}{}
+{8067}{}
+{8068}{}
+{8069}{}
+{8070}{}
+{8071}{KP:9 OObr:16 OO:5 Skradanie się, Kradzież kieszonkowa, Wykrywanie pułapek +1}
+{8072}{}
+{8073}{}
+{8074}{KP:5 OObr:7 OO:3 Skradanie się +2}
+{8075}{}
+{8076}{}
+{8077}{KP:2  OObr:1  +20 Reakcja}
+{8078}{}
+{8079}{KP:9 OObr:14 OO:5 KH:+5 Skradanie się, Kradzież kieszonkowa, Wykrywanie pułapek +1}
+{8080}{}
+{8081}{}
+{8082}{KP:5 OObr:7 OO:3 Skradanie się +2}
+{8083}{}
+{8084}{}
+{8085}{KP:2  OObr:1  +20 Reakcja}
+{8086}{}
+{8087}{KP:9 OObr:18 OO:5 KH:-5 Skradanie się, Kradzież kieszonkowa, Wykrywanie pułapek +1} 
+{8088}{}
+{8089}{KP:2  OObr:1  +20 Reakcja}
+{8090}{}
+{8091}{}
+{8092}{}
+{8093}{}
+{8094}{}
+{8095}{}
+{8096}{}
+{8097}{}
+{8098}{}
+{8099}{}
+{8100}{}
+{8101}{}
+{8102}{}
+{8103}{}
+{8104}{}
+{8105}{}
+{8106}{}
+{8107}{}
+{8108}{}
+{8109}{}
+{8110}{}
+{8111}{}
+{8112}{}
+{8113}{}
+{8114}{}
+{8115}{}
+{8116}{}
+{8117}{}
+{8118}{}
+{8119}{}
+{8120}{}
+{8121}{}
+{8122}{}
+{8123}{}
+{8124}{}
+{8125}{}
+{8126}{}
+{8127}{}
+{8128}{}
+{8129}{}
+{8130}{}
+{8131}{}
+{8132}{}
+{8133}{}
+{8134}{}
+{8135}{}
+{8136}{KP:2  OObr:1  +20 Reakcja}
+{8137}{KP:2  OObr:1  +20 Reakcja}
+{8138}{KP:2  OObr:1  +20 Reakcja}
+{8139}{}
+{8140}{}
+{8141}{}
+{8142}{}
+{8143}{}
+{8144}{}
+{8145}{}
+{8146}{}
+{8147}{}
+{8148}{KP:8 OObr:14 OO:5 Przysp. Leczenie, Ładowana}
+{8149}{KP:8 OObr:14 OO:5 Przysp. Leczenie, Ładowana}
+{8150}{KP:8 OObr:14 OO:5 Przysp. Leczenie, Ładowana}
+{8151}{}
+{8152}{}
+{8153}{}
+{8154}{KP:10 OObr:+5 OO:+5 KH:-10(+15) Atak z zask., Skradanie +2}
+{8155}{}
+{8156}{}
+{8157}{}
+{8158}{}
+{8159}{}
+{8160}{UR:+2}
+{8161}{Odporność na Magię +40}
+{8162}{}
+{8163}{}
+{8164}{}
+{8165}{Szansa na Traf. Kryt. +5, Hazard +1}
+{8166}{}
+{8167}{}
+{8168}{}
+{8169}{}
+{8170}{}
+{8171}{}
+{8172}{}
+{8173}{}
+{8174}{KP:5 OObr:+6 KH:-10 Szybkość +5} 
+{8175}{}
+{8176}{}
+{8177}{} 
+{8178}{}
+{8179}{OObr:+5  Premia do K. Kieszonkowej}
+{8180}{OObr:+5 ZR:+2}
+{8181}{KP:6 OObr:9 PE:-1}
+{8182}{KP:10 OObr:12 PE:-1}
+{8183}{+2 PE}Eye Gear 
+{8184}{PE <8 +1, w przeciwnym wypadku -1}
+{8185}{}
+{8186}{}
+{8187}{OObr:+20}
+{8188}{KP:3 OObr:7 PE:-1 Światło}
+{8189}{KP:3(+15) OObr:7 PE:-1}
+{8190}{}
+{8191}{}
+{8192}{}
+{8193}{} Kite Shield 
+{8194}{Wykrywa Pułapki, Wymaga Naładowania} 
+{8195}{KP:30 ObrE:1-10 zadawane atakującemu}
+{8196}{KP=Zły Charakter/2} 
+{8197}{}
+{8198}{}  
+{8199}{KP:3 OObr:7 PE:-1}
+{8200}{KP:2  OObr:+1  KH:-10 +20 Reakcja}
+{8201}{} Officer's Uniform 
+{8202}{} Small Officer's Uniform 
+{8203}{Maks. liczba towarzyszy: +1, zwiększona premia do reakcji} 
+{8204}{KP:6 OObr:9 PE:-1 Uzdoln.Magiczne:+20 Charakter:-20} 
+{8205}{KP:3, udźwig: +1000, SW: -2} 
+{8206}{Tempo leczenia zatrucia: x2, pogorszona reakcja: -5} 
+{8207}{}
+{8208}{}
+{8209}{}
+{8210}{}
+{8211}{}
+{8212}{}
+{8213}{}
+{8214}{}
+{8215}{}
+{8216}{}
+{8217}{}
+{8218}{}
+{8219}{}
+{8220}{}
+{8221}{KP:12(+5) OObr:23 OO:5 OE:-10 Wszystkie Odporności(+5)}
+{8222}{KP:12(+5) OObr:10 OO:5 OE:-10 Wszystkie Odporności(+5)}
+{8223}{KP:12(+10) OObr:23 OO:5 OE:-10 Wszystkie Odporności(+10)}
+{8224}{KP:12(+10) OObr:10 OO:5 OE:-10 Wszystkie Odporności(+10)}
+{8225}{KP:12(+15) OObr:23 OO:5 OE:-10 Wszystkie Odporności(+15)}
+{8226}{KP:12(+15) OObr:10 OO:5 OE:-10 Wszystkie Odporności(+15)}
+{8227}{KP:12(+20) OObr:23 OO:5 OE:-10 Wszystkie Odporności(+20)}
+{8228}{KP:12(+20) OObr:21 OO:5 OE:-10 Wszystkie Odporności(+20)}
+{8229}{}
+{8230}{}
+{8231}{}
+{8232}{KP:3 OObr:3 OO:2(+10) Pozostałe Odporności(+10)}
+{8233}{KP:3 OObr:3 OO:2(+10) Pozostałe Odporności(+10)}
+{8234}{KP:3 OObr:3 OO:2(+20) Pozostałe Odporności(+20)}
+{8235}{KP:3 OObr:3 OO:2(+20) Pozostałe Odporności(+20)}
+{8236}{KP:3 OObr:3 OO:2(+35) Pozostałe Odporności(+35)}
+{8237}{KP:3 OObr:3 OO:2(+35) Pozostałe Odporności(+35)}
+{8238}{KP:3 OObr:3 OO:2(+50) Pozostałe Odporności(+50)}
+{8239}{KP:3 OObr:3 OO:2(+50) Pozostałe Odporności(+50)}
+{8240}{}
+{8241}{}
+{8242}{}
+{8243}{}
+{8244}{}
+{8245}{}
+{8246}{}
+{8247}{}
+{8248}{}
+{8249}{}
+{8250}{KP:15(+4) OObr:36 OO:10 OE:-20 Wszystkie Odporności(+4)}
+{8251}{KP:15(+4) OObr:32 OO:10 OE:-20 Wszystkie Odporności(+4)}
+{8252}{KP:15(+6) OObr:36 OO:10 OE:-20 Wszystkie Odporności(+6)}
+{8253}{KP:15(+6) OObr:32 OO:10 OE:-20 Wszystkie Odporności(+6)}
+{8254}{KP:15(+8) OObr:36 OO:10 OE:-20 Wszystkie Odporności(+8)}
+{8255}{KP:15(+8) OObr:32 OO:10 OE:-20 Wszystkie Odporności(+8)}
+{8256}{KP:15(+10) OObr:36 OO:10 OE:-20 Wszystkie Odporności(+10)}
+{8257}{KP:15(+10) OObr:32 OO:10 OE:-20 Wszystkie Odporności(+10)}
+{8258}{}
+{8259}{}
+{8260}{}
+{8261}{}
+{8262}{}
+{8263}{}
+{8264}{KP:10(+4) OObr:12(+2) PE:-1}
+{8265}{KP:10(+6) OObr:12(+4) PE:-1}
+{8266}{KP:10(+8) OObr:12(+6) PE:-1}
+{8267}{KP:10(+10) OObr:12(+8) PE:-1}
+{8268}{}
+{8269}{}
+{8270}{}
+{8271}{}
+{8272}{}
+{8273}{}
+{8274}{}
+{8275}{}
+{8276}{}
+{8277}{}
+{8278}{}
+{8279}{}
+{8280}{}
+{8281}{}
+{8282}{}
+{8283}{}
+{8284}{}
+{8285}{}
+{8286}{}
+{8287}{}
+{8288}{}
+{8289}{}
+{8290}{KP:6 OObr:9 PE:+3}
+
+//Gold
+{9056}{}
+
+// Food
+{10057}{}
+{10058}{}
+{10059}{Leczy lekkie rany}
+{10060}{}
+{10061}{}
+{10062}{}
+{10063}{}
+{10064}{}
+{10065}{}
+{10066}{}
+{10067}{}
+{10068}{}
+{10069}{}
+{10070}{}
+{10071}{}
+{10072}{}
+{10073}{}
+{10074}{Leczy do 20 Punktów Zdrowia}
+{10075}{}Strong Poison
+{10076}{Przywraca do 60 punktów zdrowia i zmęczenia}
+{10077}{Zmniejsza poziom zatrucia}
+{10078}{}Fatigue Limiter
+{10079}{}Heal Accelerator
+{10080}{}
+{10081}{}
+{10082}{}
+{10083}{}
+{10084}{}Wonder Drug
+{10085}{}
+{10086}{}
+{10087}{}
+{10088}{}
+{10089}{}
+{10090}{}Potion of Paralysis
+{10091}{}
+{10092}{}
+{10093}{}
+{10094}{}
+{10095}{}
+{10096}{}
+{10097}{}Revitalizer
+{10098}{}Mind Marvel
+{10099}{}Tonic of Increased Reflexes
+{10100}{}Energizer
+{10101}{}
+{10102}{}
+{10103}{}Liquid of Awareness
+{10104}{}
+{10105}{}
+{10106}{}
+{10107}{}
+{10108}{}
+{10109}{}
+{10110}{}
+{10111}{}Elixir of Hypnotic Suggestion
+{10112}{}Brain Builder
+{10113}{}Muscle Maker
+{10114}{}Invigorator
+{10115}{}Reanimator
+{10116}{}Miracle Cure
+{10117}{}Mental Inhibitor
+{10118}{}Necromizer
+{10119}{}Fortifier
+{10120}{}Sleep Aid
+{10121}{}Potion of Paralysis
+{10122}{}
+{10123}{}
+{10124}{}
+{10125}{}
+{10126}{}
+{10127}{}
+{10128}{}
+{10129}{}
+{10130}{}
+{10131}{}
+{10132}{}Vendigrothian Elixir
+{10133}{}Vivifier
+{10134}{Leczy do 80 Punktów Zdrowia.}
+{10135}{Przywraca do 30 punktów zmęczenia.}
+{10136}{Przywraca do 70 punktów zmęczenia.}
+{10137}{Usuwa do 120 punktów zatrucia.}
+{10138}{Przywraca do 120 punktów zdrowia i zmęczenia oraz usuwa tyle samo punktów zatrucia.}
+{10139}{Spowalnia zużycie Punktów Zmęczenia.}
+{10140}{Podnosi Inteligencję.}
+{10141}{Zwiększa Szybkość.}
+{10142}{Zwiększa Odporność na Obrażenia.}
+{10143}{Zwiększa Odporność na Trucizny.}
+{10144}{Przywraca życie wskazanej postaci.}
+
+//Scrolls
+
+{11059}{Rozbraja przeciwnika.}
+{11060}{Pozwala odblokować drzwi i pojemniki.}
+{11061}{Odpycha wroga.}
+{11062}{Pozwala na teleportację o kilka stóp w dowolnym kierunku.}
+{11063}{Pozwala na teleportację do znanych lokacji.}
+{11064}{Pozwala na poznanie Charakteru celu.}
+{11065}{Pozwala na obejrzenie zawartości pojemnika.}
+{11066}{Pozwala na poznanie cech celu.}
+{11067}{Pozwala dostrzec ukryte pułapki i niewidzialne stworzenia.}
+{11068}{Pozwala na identyfikację nieznanych przedmiotów.}
+{11069}{Zwiększa Kondycję celu.}
+{11070}{Tworzy trującą chmurę.}
+{11071}{Wywołuje magiczny wiatr przesuwający twoich wrogów.}
+{11072}{Przekształca cel w Żywiołaka Powietrza.}
+{11073}{Przyzywa Żywiołaka Powietrza.}
+{11074}{Zwiększa Siłę celu.}
+{11075}{Rzuca magiczny kamień w kierunku twoich wrogów.}
+{11076}{Tworzy magiczny mur z kamienia.}
+{11077}{Przekształca cel w Żywiołaka Ziemi.}
+{11078}{Przyzywa Żywiołaka Ziemi.}
+{11079}{Zwiększa Zręczność celu.}
+{11080}{Tworzy magiczny mur z ognia.}
+{11081}{Rzuca magiczną kulę ognia w kierunku twoich wrogów.}
+{11082}{Przekształca cel w Żywiołaka Ognia.}
+{11083}{Przyzywa Żywiołaka Ognia.}
+{11084}{Zwiększa Urodę celu.}
+{11085}{Tworzy kłąb mgły, który dezorientuje twoich wrogów.}
+{11086}{Wywołuje gwałtowną lodową burzę.}
+{11087}{Przekształca cel w Żywiołaka Wody.}
+{11088}{Przyzywa Żywiołaka Wody.}
+{11089}{Tworzy magiczną tarczę.}
+{11090}{Poraża prądem przeciwników w promieniu kilku stóp od rzucającego.}
+{11091}{Tworzy magiczny mur mocy.}
+{11092}{Ciska piorun.}
+{11093}{Dezintegruje zarówno przedmioty jak i wrogów.}
+{11094}{Poprawia reakcję innych na ciebie.}
+{11095}{Ogłusza wrogów na kilka chwil.}
+{11096}{Obniża Siłę Woli twoich przeciwników.}
+{11097}{Sprawia, iż wrogowie uciekają w strachu przed tobą.}
+{11098}{Przekształca wrogów w bezrozumnych niewolników.}
+{11099}{Zwiększa odporność magiczną celu.}
+{11100}{Wyłącza wszystkie czary rzucone na cel.}
+{11101}{Znacznie zwiększa odporność magiczną celu.}
+{11102}{Nie pozwala celowi na rzucanie magicznych zaklęć.}
+{11103}{Odbija czary w stronę rzucającego.}
+{11104}{Zwiększa obrażenia od ataków bez broni.}
+{11105}{Zmniejsza Siłę celu.}
+{11106}{Zmniejsza cel.}
+{11107}{Zamienia cel w kamień.}
+{11108}{Zamienia cel w zwierzę.}
+{11109}{Oswaja zwierzę.}
+{11110}{Przyzywa magiczne pędy roślin, unieruchamiające wrogów.}
+{11111}{Przyzywa magicznego zwierzęcego chowańca.}
+{11113}{Zwiększa tempo leczenia całej drużyny.}
+{11114}{Rani cel, zmniejszając jego żywotność.}
+{11115}{Pozwala rzucającemu na rozmowę ze zmarłymi.}
+{11116}{Przyzywa nieumarłego współtowarzysza spoza grobu.}
+{11117}{Tworzy nieumarłego towarzysza z dowolnych pobliskich zwłok.}
+{11118}{Zabija cel, kradnąc jego duszę.}
+{11119}{Zwiększa żywotność celu.}
+{11120}{Leczy zatrucie celu.}
+{11121}{Zwiększa żywotność celu.}
+{11122}{Pozwala celowi poruszać się wśród nieumarłych.}
+{11123}{Wskrzesza cel.}
+{11124}{Rozświetla pobliże celu.}
+{11125}{Oślepia twoich wrogów.}
+{11126}{Sprawia, że trudniej jest trafić w cel.}
+{11127}{Przyzywa iluzorycznego potwora.}
+{11128}{Sprawia, że cel staje się niewidzialny.}
+{11129}{Przyzywa rój magicznych owadów.}
+{11130}{Przyzywa straszliwego orka do walki u twego boku.}
+{11131}{Przyzywa wielkiego ogra do walki u twego boku.}
+{11132}{Przyzywa strasznego demona do walki u twego boku.}
+{11133}{Przyzywa potężnego chowańca do walki u twego boku.}
+{11134}{Magicznie zamyka drzwi i pojemniki.}
+{11135}{Spowalnia czas dla wrogów, przez co poruszają się wolniej.}
+{11136}{Zwiększa Szybkość celu.}
+{11137}{Unieruchamia cel.}
+{11138}{Zwiększa twoją Szybkość, jednocześnie obniżając Szybkość wrogów.}
+{11139}{}
+{11140}{}
+{11141}{}
+
+// Keys
+{12060}{}
+
+// Key Rings
+{13061}{}
+
+// Written
+{14062}{}
+{14063}{}
+{14064}{}
+{14065}{}
+{14066}{}
+{14067}{}
+{14068}{}
+{14069}{}
+{14070}{}
+{14071}{}
+
+// Items
+{15065}{}
+{15066}{}
+{15067}{}
+{15068}{}
+{15069}{}
+{15070}{}
+{15071}{}
+{15072}{}
+{15073}{}
+{15074}{}
+{15075}{}
+{15076}{}
+{15077}{}
+{15078}{}
+{15079}{}
+{15080}{}
+{15081}{}
+{15082}{}
+{15083}{}
+{15084}{}
+{15085}{}
+{15086}{}
+{15087}{}
+{15088}{}
+{15089}{}
+{15090}{}
+{15091}{}
+{15092}{}
+{15093}{}
+{15094}{}
+{15095}{}
+{15096}{}
+{15097}{Ten osmalony aparat ma raczej za sobą dni świetności.}
+{15098}{}
+{15099}{}
+{15100}{}
+{15101}{}
+{15102}{}
+{15103}{}
+{15104}{}
+{15105}{}
+{15106}{}
+{15107}{}
+{15108}{}
+{15109}{}
+{15110}{}
+{15111}{}
+{15112}{Bariera z ognia}Fire Obstruction
+{15113}{}
+{15114}{}
+{15115}{}
+{15116}{}
+{15117}{}
+{15118}{}
+{15119}{}
+{15120}{}
+{15121}{}
+{15122}{}
+{15123}{}
+{15124}{}
+{15125}{}
+{15126}{}
+{15127}{}
+{15128}{}
+{15129}{}
+{15130}{}
+{15131}{}
+{15132}{Obr:5-30 Zm:5-30}Explosive Grenade
+{15133}{}
+{15134}{Obr:100-200 Zm:5-20}Dynamite
+{15135}{}
+{15136}{}
+{15137}{}
+{15138}{}
+{15139}{}
+{15140}{}
+{15141}{}
+{15142}{}
+{15143}{}
+{15144}{}
+{15145}{}
+{15146}{}
+{15147}{}
+{15148}{}
+{15149}{}
+{15150}{Oślepia cel}Flash Grenade
+{15151}{Bariera z dymu}Smoke Grenade
+{15152}{Ogłusza cel}Stun Grenade
+{15153}{Tworzy kurtynę ognia}Fire Obstruction
+{15154}{}
+{15155}{}
+{15156}{}
+{15157}{Pierwszy składnik potrzebny do stworzenia przedmiotu technologicznego}
+{15158}{Drugi składnik potrzebny do stworzenia przedmiotu technologicznego}
+{15159}{Rzuca losowe zaklęcie}
+{15160}{}
+{15161}{Pozbawia cel przytomności}Knock Out Gas Grenade
+{15162}{Zmusza cel do ucieczki}Hallucination Grenade
+{15163}{Obr:1-5 ObrP:5-30}Electrocution Grenade
+{15164}{Obr:25-50 Zm:10-20}Concussion Grenade
+{15165}{Paraliżuje cel}Paralysis Grenade
+{15166}{Bariera z trucizny}Mustard Gas Grenade
+{15167}{}
+{15168}{}
+{15169}{}
+{15170}{}
+{15171}{}
+{15172}{}
+{15173}{}
+{15174}{}
+{15175}{}
+{15176}{}
+{15177}{}
+{15178}{}
+{15179}{}
+{15180}{}
+{15181}{}
+{15182}{}
+{15183}{}
+{15184}{}
+{15185}{}
+{15186}{}
+{15187}{}
+{15188}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15189}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15190}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15191}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15192}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15193}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15194}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15195}{Zapewnia premię do biegłości równą Inteligencji; premie się sumują}
+{15196}{}
+{15197}{}
+{15198}{}
+{15199}{}
+{15200}{}
+{15201}{}
+{15202}{}
+{15203}{}
+{15204}{}
+{15205}{}
+{15206}{}
+{15207}{}
+{15208}{}
+{15209}{Obr:3-15 Zm:3-15}Molotov Cocktail
+{15210}{}
+{15211}{}
+{15212}{}
+{15213}{Dzieli się zdobytym doświadczeniem z resztą drużyny}
+
+
+// Traps
+
+// Basic Unique NPC's
+
+
+// Monsters
+

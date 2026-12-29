@@ -1,0 +1,259 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Witaj, mości panie. Czy mogę zapytać, jak się nazywasz?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Witaj, Geoffreyu. Czy mogę zająć ci chwilę?}{}{5}{lf1 1, re 41}{85}{}
+{4}{Ależ mój panie! Czemu tak do mnie mówisz?}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{Geoffreyu? Co w ciebie wstąpiło?}{}{5}{lf1 1, re -40}{11}{}
+{7}{Cześć! Uch... kto ty być?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Cześć Geefry! My pogadać...?}{}{-4}{lf1 1}{}{fl 21}
+{9}{E:}{}{1}{}{0}{}
+{11}{Robisz na mnie jak najgorsze wrażenie, mój panie. Jeszcze nigdy nie widziałem nic podobnego. Odrażające, delikatnie mówiąc...}{Robisz na mnie jak najgorsze wrażenie, moja pani. Jeszcze nigdy nie widziałem nic podobnego. Odrażające, delikatnie mówiąc...}{}{2}{}{}
+{12}{Ktoś taki jak ty powinien chyba być trochę bardziej tolerancyjny...}{}{5}{}{23}{re +10}
+{13}{Twoje oblicze będzie wykazywać podobne cechy, gdy z tobą skończę...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{[Powoli się uśmiecha.] Chcesz wypróbować moją moc, nieznajomy? Nie polecałbym tego...}{[Powoli się uśmiecha.] Chcesz wypróbować moją moc, nieznajoma? Nie polecałbym tego...}{}{3}{}{}
+{17}{Może jednak znajdziemy jakiś kompromis...}{}{5}{}{23}{re +10}
+{18}{Próba twojego tchórzostwa już za nami, i to z wynikiem celującym...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Co za strata... czasu. Żegnam...}{Co za strata... czasu. Żegnam...}{}{4}{}{}
+{23}{[Mężczyzna spogląda na ciebie wyniośle, po czym śmieje się niepewnie.] Tak... wolałbym nie miąć moich szat dla tak błahej sprawy. Myślę, że mogę zapomnieć twoje przewiny ten jeden raz...}{[Mężczyzna spogląda na ciebie wyniośle, po czym śmieje się niepewnie.] Tak... wolałbym nie miąć moich szat dla tak błahej sprawy. Myślę, że mogę zapomnieć twoje przewiny ten jeden raz...}{}{5}{}{}
+{24}{Ja zrobię tak samo. Czy mogę zapytać, kim jesteś?}{}{5}{me 0}{27}{re +5}
+{25}{Tak, wiem, Geoffrey. Masz może chwilę...?}{}{5}{me 1}{}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Nazywam się Geoffrey Tarrellond-Ashe. A kim, jeśli mogę zapytać, jesteś ty?}{Nazywam się Geoffrey Tarrellond-Ashe. A kim, jeśli mogę zapytać, jesteś ty?}{}{6}{}{lf1 1}
+{28}{Nazywam się @PCNAME@. Czym się tu zajmujesz?}{}{5}{pa -6591}{35}{}
+{29}{Nazywam się @PCNAME@. Czym się tu zajmujesz?}{}{5}{pa 6591}{-36}{}
+{30}{E:}{}{5}{}{0}{}
+{31}{Ja być @PCNAME@! Co ty tu robić?}{}{-4}{pa -6591}{35}{}
+{32}{Ja być @PCNAME@! Co ty tu robić?}{}{-4}{pa 6591}{-36}{}
+{33}{E:}{}{-4}{}{0}{}
+{35}{Zajmuję się własnymi sprawami, ot co. [Przewraca oczyma.] Dalibóg... co za plebejskie maniery...}{Zajmuję się własnymi sprawami, ot co. [Przewraca oczyma.] Dalibóg... co za plebejskie maniery...}{}{7}{}{}
+{36}{Słucham? Czy dobrze cię słyszę...?}{}{5}{}{40}{re -5}
+{37}{Bardzo śmieszne. Zaraz pomyślę, że masz poczucie humoru...}{}{5}{}{46}{re +5}
+{38}{Ja nie lubić twojej głupiej gadki. Ja chyba cię tera zabić...}{}{-4}{}{}{co, fl 21}
+{39}{E:}{}{-4}{}{0}{}
+{40}{[Zwraca się prosto do ciebie.] Myślę, mój panie, że doskonale mnie słyszałeś. A teraz, jeśli nie zamierzasz być mniej uciążliwy, to lepiej już sobie idź. Naprawdę szkoda mi czasu na twoje bzdury...}{[Zwraca się prosto do ciebie.] Myślę, moja pani, że doskonale mnie słyszałaś. A teraz, jeśli nie zamierzasz być mniej uciążliwa, to lepiej już sobie idź. Naprawdę szkoda mi czasu na twoje bzdury...}{}{8}{}{}
+{41}{Czy to jest elokwentny sposób na powiedzenie, że nie masz tu nic do roboty...?}{}{5}{}{46}{re +5}
+{42}{Chyba mam już dość twojego pozerstwa, durniu. Teraz za to zapłacisz.}{}{5}{}{}{co, fl 21}
+{46}{[Śmieje się serdecznie.] Może jednak nie jesteś aż tak ciemny i mdły, jak się wydajesz, nieznajomy. Przynajmniej masz dość rozumu, by wymyślić zabawną ripostę. Nieźle... nie wychowywali cię barbarzyńcy, jak sądziłem.}{[Śmieje się serdecznie.] Może jednak nie jesteś aż tak ciemna i mdła, jak się wydajesz, nieznajoma. Przynajmniej masz dość rozumu, by wymyślić zabawną ripostę. Nieźle... nie wychowywali cię barbarzyńcy, jak sądziłem.}{}{9}{}{}
+{47}{A co możesz mi powiedzieć o SOBIE, Geoffreyu...? }{}{5}{}{50}{}
+{48}{E:}{}{5}{}{0}{}
+{50}{O mnie? Och, nic wielkiego... wychowałem się w Kaladonie, nauki pobierałem w Tarancie, wakacje spędzałem u wybrzeży Kattan. Pochodzę z falsburskiego rodu Tarrelond-Ashe, jeżeli coś ci to mówi. Spędziłem parę lat w Tulii, wśród starych czarodziejów... cholernie nudna banda pierników...}{O mnie? Och, nic wielkiego... wychowałem się w Kaladonie, nauki pobierałem w Tarancie, wakacje spędzałem u wybrzeży Kattan. Pochodzę z falsburskiego rodu Tarrelond-Ashe, jeżeli coś ci to mówi. Spędziłem parę lat w Tulii, wśród starych czarodziejów... cholernie nudna banda pierników...}{}{10}{}{}
+{51}{Ach tak. Jaką szkołę magii studiowałeś?}{}{5}{}{53}{}
+{53}{Och... liznąłem trochę nekromancji, głównie jej mroczniejszej strony... trochę tego i owego. Czeka na mnie w Tarancie stanowisko w jednym z nowych konsorcjów magów, jeżeli kiedykolwiek zechce mi się tam wybrać...}{Och... liznąłem trochę nekromancji, głównie jej mroczniejszej strony... trochę tego i owego. Czeka na mnie w Tarancie stanowisko w jednym z nowych konsorcjów magów, jeżeli kiedykolwiek zechce mi się tam wybrać...}{}{11}{}{lf4 1}
+{54}{Ciekawe. Cóż więc robisz TUTAJ?}{}{5}{}{57}{}
+{55}{E:}{}{5}{}{0}{}
+{57}{Nie słyszałeś? Ashbury ma problem ze swoim cmentarzem. Wygląda na to, że cholerne zombie co noc po prostu wyskakują z ziemi i nikt nie wie, dlaczego. Przejeżdżałem tędy, wracając do Kaladonu, i pomyślałem, że może przyjrzałbym się tej sprawie...}{Nie słyszałaś? Ashbury ma problem ze swoim cmentarzem. Wygląda na to, że cholerne zombie co noc po prostu wyskakują z ziemi i nikt nie wie, dlaczego. Przejeżdżałem tędy, wracając do Kaladonu, i pomyślałem, że może przyjrzałbym się tej sprawie...}{}{12}{}{lf2 1}
+{58}{I co, jak sądzisz, jest przyczyną kłopotów...?}{}{5}{}{60}{}
+{60}{[Nachyla się do ciebie.] Cóż, tak między nami, na cmentarzu w Ashbury pochowany jest dość znany jegomość. Facet nazywał się Malachi Rench i za swoich czasów był niezłym nekromantą... napisał kilka kontrowersyjnych dzieł, takie tam...}{[Nachyla się do ciebie.] Cóż, tak między nami, na cmentarzu w Ashbury pochowany jest dość znany jegomość. Facet nazywał się Malachi Rench i za swoich czasów był niezłym nekromantą... napisał kilka kontrowersyjnych dzieł, takie tam...}{}{13}{}{}
+{61}{Ale skoro jest martwy...?}{}{5}{}{63}{}
+{63}{Tak, tak... zaraz do tego dojdę. Myślę, że stary koleżka został z czymś pochowany... czymś potężnym. Cokolwiek to jest, w końcu się wydostało i teraz każdy truposz z tego miasta wraca na kolację! Ha! Niezła historyjka, jeżeli lubisz takie klimaty...}{Tak, tak... zaraz do tego dojdę. Myślę, że stary koleżka został z czymś pochowany... czymś potężnym. Cokolwiek to jest, w końcu się wydostało i teraz każdy truposz z tego miasta wraca na kolację! Ha! Niezła historyjka, jeżeli lubisz takie klimaty...}{}{14}{}{}
+{64}{Tak więc?}{}{5}{}{68}{}
+{68}{Tak więc...? Tak więc chcę mieć to, co tam, do cholery, jest! Zamierzam się dowiedzieć, co to takiego, jak tylko wymyślę jakiś sposób na pozbycie się tych przeklętych zombie...}{Tak więc...? Tak więc chcę mieć to, co tam, do cholery, jest! Zamierzam się dowiedzieć, co to takiego, jak tylko wymyślę jakiś sposób na pozbycie się tych przeklętych zombie...}{}{15}{}{}
+{69}{Hmm. Może mogę ci pomóc?}{}{5}{}{74}{}
+{70}{Tak... niełatwa sprawa. Powodzenia i bywaj zdrów...}{}{5}{}{0}{}
+{71}{Przykro mi, stary, ale mam to coś przy sobie. To klejnot...}{}{5}{in 5637}{123}{}
+{74}{Tak... [Omiata cię wzrokiem.] Tak, mógłbyś się jednak przydać. Jestem gotów zapłacić ci 500 sztuk złota za to, co ożywia te zombie.}{Tak... [Omiata cię wzrokiem.] Tak, mogłabyś się jednak przydać. Jestem gotów zapłacić ci 500 sztuk złota za to, co ożywia te zombie.}{}{16}{}{qu1075 1}
+{75}{Umowa stoi. Wrócę, jak tylko to znajdę...}{}{5}{}{0}{qu1075 2}
+{76}{Hmm. Może moglibyśmy nad tym popracować razem?}{}{5}{}{78}{jo 0 81}
+{77}{Może się tym zajmę. Miłego dnia życzę...}{}{5}{}{0}{}
+{78}{Chcesz czegoś jeszcze?}{Chcesz czegoś jeszcze?}{}{17}{}{}
+{79}{Nadal przyjmuję twoją propozycję. Wrócę, jak tylko znajdę ten przedmiot...}{}{5}{}{0}{qu1075 2}
+{80}{Zastanowię się nad twoją propozycją. Na razie bywaj...}{}{5}{}{0}{}
+{81}{Doskonale. Bierzmy się więc do roboty.}{Doskonale. Bierzmy się więc do roboty.}{}{18}{}{qu1075 2, lf5 0}
+{82}{E:}{}{1}{}{0}{}
+{85}{Tak? O co chodzi?}{Tak? O co chodzi?}{}{19}{}{}
+{86}{Opowiedz mi o sobie, Geoffrey...}{}{5}{lf4 0}{50}{}
+{87}{Czemu stoisz tu przy cmentarzu?}{}{5}{lf4 1, qu1075 0}{57}{}
+{88}{Chciałbyś, żeby ci pomóc w rozwiązaniu tego problemu?}{}{5}{qu1075 1, lf2 1, ni 5637}{74}{}
+{89}{Geoffreyu, udało mi się znaleźć to, co było pod cmentarzem...}{}{5}{lf2 1, in 5637}{123}{}
+{90}{E:}{}{5}{}{0}{}
+{93}{Doskonale! Wygląda na to, że jednak wybrałem sobie kompetentnego towarzysza. Teraz zechciej dać mi ten klejnot, a ja dam ci pieniądze...}{Doskonale! Wygląda na to, że jednak wybrałem sobie kompetentną towarzyszkę. Teraz zechciej dać mi ten klejnot, a ja dam ci pieniądze...}{}{20}{}{}
+{94}{Oczywiście... proszę bardzo...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{95}{Zaczekaj, chcę mu się najpierw przyjrzeć...}{}{5}{}{109}{re -5}
+{96}{Hmm. Chyba go jednak zatrzymam...}{}{5}{}{109}{re -5}
+{99}{[Wręcza ci monety, obracając klejnot w dłoniach.] Dziękuję bardzo. To mi się jeszcze na pewno przyda. Powiedz mi... może powinniśmy podróżować dalej razem? Jesteś całkiem znośny, jak już bliżej cię poznać...}{[Wręcza ci monety, obracając klejnot w dłoniach.] Dziękuję bardzo. To mi się jeszcze na pewno przyda. Powiedz mi... może powinniśmy podróżować dalej razem? Jesteś całkiem znośna, jak już bliżej cię poznać...}{}{21}{}{}
+{100}{Nie ma sprawy, Geoffrey. Myślę, że wytrzymam z tobą jeszcze trochę...}{}{5}{pa -6591}{}{fl 107}
+{102}{Nie ma sprawy, Geoffrey. Myślę, że wytrzymam z tobą jeszcze trochę...}{}{5}{pa 6591}{-18}{}
+{103}{Przykro mi, Geoffrey. Nie chcę przeciągać tej znajomości...}{}{5}{}{}{lf31 1, lv, fl 105}
+{105}{Phi! Ośmielę się stwierdzić, że chyba jednak nie jesteś tak dobrze wychowany, jak sądziłem. Miłego dnia życzę...}{Phi! Ośmielę się stwierdzić, że chyba jednak nie jesteś tak dobrze wychowana, jak sądziłem. Miłego dnia życzę...}{}{22}{}{}
+{107}{Świetnie! To będzie dopiero przygoda! Przyda mi się zaznać trochę niewygód. Naprzód!}{Świetnie! To będzie dopiero przygoda! Przyda mi się zaznać trochę niewygód. Naprzód!}{}{23}{}{}
+{109}{[Podchodzi bliżej ze złością w oczach.] Przykro mi, stary. To nie było częścią naszej umowy. Teraz oddaj mi klejnot i załatwmy to kulturalnie...}{[Podchodzi bliżej ze złością w oczach.] Przykro mi, kobieto. To nie było częścią naszej umowy. Teraz oddaj mi klejnot i załatwmy to kulturalnie...}{}{24}{}{}
+{110}{Tak... mieliśmy umowę...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{111}{Słuchaj, Geoffrey... Chcę tylko, do cholery, na niego popatrzeć...}{}{5}{}{114}{re -5}
+{112}{Przykro mi... chyba jednak zmieniam zdanie...}{}{5}{}{114}{re -5}
+{114}{[Dookoła niego pojawia się lekka poświata. Zaczynają mu się trząść ręce.] Pytam grzecznie po raz ostatni. Jak będzie?}{[Dookoła niego pojawia się lekka poświata. Zaczynają mu się trząść ręce.] Pytam grzecznie po raz ostatni. Jak będzie?}{}{25}{}{}
+{115}{Dobra. Bierz sobie to cholerstwo...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
+{116}{Zostaje u mnie i na tym koniec...}{}{5}{}{}{lv, co, fl 118}
+{118}{Zdobędę ten klejnot... tak czy inaczej. Do widzenia, przyjacielu...}{Zdobędę ten klejnot... tak czy inaczej. Do widzenia, przyjaciółko...}{}{26}{}{}
+{120}{Więc to chyba nasze rozstanie. Nie powiem, żebym się szczególnie martwił twoim odejściem...}{Więc to chyba nasze rozstanie. Nie powiem, żebym się szczególnie martwił twoim odejściem...}{}{27}{}{}
+{121}{E:}{}{5}{}{0}{}
+{123}{Poważnie? [Wydaje się podekscytowany.] Byłbym BARDZO zainteresowany nabyciem tego przedmiotu. Mogę ci za niego na miejscu zapłacić 500 sztuk złota...}{Poważnie? [Wydaje się podekscytowany.] Byłbym BARDZO zainteresowany nabyciem tego przedmiotu. Mogę ci za niego na miejscu zapłacić 500 sztuk złota...}{}{28}{}{}
+{124}{Hmm. Brzmi nieźle. Proszę bardzo...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{125}{Nie sądzę, Geoffrey...}{}{5}{}{129}{}
+{127}{Ogromnie dziękuję. Do widzenia...}{Ogromnie dziękuję. Do widzenia...}{}{29}{}{}
+{129}{Może powinienem wyrażać się jaśniej. DASZ mi ten klejnot, a ja ZAPŁACĘ ci za niego okrągłą sumkę 500 sztuk złota. A teraz mi go daj...}{Może powinienem wyrażać się jaśniej. DASZ mi ten klejnot, a ja ZAPŁACĘ ci za niego okrągłą sumkę 500 sztuk złota. A teraz mi go daj...}{}{30}{}{}
+{130}{Oczywiście. Proszę bardzo...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{131}{Obawiam się, Geoffreyu, że nie podoba mi się twój ton...}{}{5}{}{133}{}
+{133}{[Dookoła niego pojawia się lekka poświata. Zaczynają mu się trząść ręce.] Pytam grzecznie po raz ostatni. Jak będzie?}{[Dookoła niego pojawia się lekka poświata. Zaczynają mu się trząść ręce.] Pytam grzecznie po raz ostatni. Jak będzie?}{}{31}{}{}
+{134}{Dobra. Bierz sobie to cholerstwo...}{}{5}{}{}{qu1075 4, in 5637, $$500, lf3 1, fl 127}
+{135}{Zostaje u mnie i na tym koniec.}{}{5}{}{}{co, fl 118}
+{137}{Nie jesteś taki zły. Przyjemnie się z tobą robi interesy...}{Nie jesteś taka zła. Przyjemnie się z tobą robi interesy...}{}{32}{}{}
+{139}{Przepraszam, ale chyba idziemy w złą stronę. Czy poważnie zamierzasz sprawdzić, co dzieje się na tym cmentarzu, czy nie?}{Przepraszam, ale chyba idziemy w złą stronę. Czy poważnie zamierzasz sprawdzić, co dzieje się na tym cmentarzu, czy nie?}{}{33}{}{}
+{140}{Oczywiście, Geoffreyu... zawracajmy...}{}{5}{}{0}{}
+{141}{Nieszczególnie. Może zajmiemy się tym później...}{}{5}{}{}{lf5 1, lv, fl 143}
+{143}{Ach tak. Cóż, jeśli będziesz już gotów, to znajdziesz mnie przy wejściu na cmentarz...}{Ach tak. Cóż, jeśli będziesz już gotowa, to znajdziesz mnie przy wejściu na cmentarz...}{}{34}{}{}
+{145}{Widzę, że nie zamierzasz rozwiązać tajemnicy cmentarza. Jeśli się zdecydujesz, to spotkaj się ze mną przy bramie cmentarza...}{Widzę, że nie zamierzasz rozwiązać tajemnicy cmentarza. Jeśli się zdecydujesz, to spotkaj się ze mną przy bramie cmentarza...}{}{35}{}{}
+{147}{Czy jesteś gotów poszukać tego, co ożywia te zombie?}{Czy jesteś gotowa poszukać tego, co ożywia te zombie?}{}{36}{}{}
+{148}{Tak... ruszajmy...}{}{5}{ni 5637}{78}{jo 0 81}
+{149}{Może innym razem... do widzenia.}{}{5}{ni 5637}{0}{}
+{150}{Udało mi się już to ustalić. To był ten klejnot...}{}{5}{in 5637}{123}{}
+{152}{Czym znowu zawracasz mi głowę?}{Czym znowu zawracasz mi głowę?}{}{37}{}{}
+{153}{B:}{}{5}{wa 0}{}{}
+{154}{K:}{}{5}{wa 0}{162}{}
+{155}{Chcę, Geoffreyu, żebyś coś dla mnie zrobił...}{}{5}{wa 0}{271}{}
+{156}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{ni 5637, gf2142 0, wa 1}{303}{uw 0 284}
+{157}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{in 5637, gf2142 0, wa 1}{93}{}
+{158}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{pa -6591, gf2142 1, wa 1}{303}{uw 0 284}
+{159}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{pa 6591, gf2142 1, wa 1}{-18}{}
+{160}{E:}{}{5}{}{0}{}
+{161}{Eee...}{}{-4}{}{}{fl 530}
+{162}{Tak, chyba mógłbym odpowiedzieć na parę banalnych pytań...}{Tak, chyba mógłbym odpowiedzieć na parę banalnych pytań...}{}{38}{}{}
+{163}{Chcę się czegoś o tobie dowiedzieć, Geoffreyu...}{}{1}{}{}{ce}
+{168}{Geoffreyu, czy wiesz, gdzie leży Wyspa Rozpaczy?}{}{1}{ss 5, ss -5}{494}{}
+{171}{Geoffreyu, czy wiesz, jak moglibyśmy się dostać do Qintarry?}{}{1}{ss 8, ss -8}{498}{}
+{176}{Czy mówi ci coś nazwisko Victor Misk?}{}{1}{ss 13, ss -13}{502}{}
+{177}{Co możesz mi powiedzieć o Mrocznych Elfach, Geoffrey?}{}{1}{ss 14, ss -14}{506}{}
+{178}{Czy wiesz coś na temat tego całego Arronaksa?}{}{1}{ss 15, ss -15}{506}{}
+{179}{Czy wiesz coś na temat Nasrudina, Geoffrey?}{}{1}{ss 16, ss -16}{510}{}
+{181}{Co możesz mi powiedzieć o Ruinach Vendigroth, Geoffrey?}{}{1}{ss 18, ss -18}{514}{}
+{182}{Co wiesz o Pierścieniu Brodgara?}{}{1}{ss 19, ss -19}{518}{}
+{186}{Geoffreyu, co wiesz o Kerghanie?}{}{1}{ss 22, ss -22}{522}{}
+{187}{Geoffrey! Co powinniśmy teraz zrobić?}{}{1}{ss 24, ss -24}{526}{}
+{188}{Co wiesz o tym miejscu?}{}{1}{ia 1}{317}{}
+{189}{Co wiesz o tym miejscu?}{}{1}{ia 21}{321}{}
+{191}{Co wiesz o tym miejscu?}{}{1}{ia 4}{325}{}
+{192}{Co wiesz o tym miejscu?}{}{1}{ia 5}{329}{}
+{195}{Co wiesz o tym miejscu?}{}{1}{ia 8}{333}{}
+{197}{Co wiesz o tym miejscu?}{}{1}{ia 10}{337}{}
+{198}{Co wiesz o tym miejscu?}{}{1}{ia 11}{341}{}
+{200}{Co wiesz o tym miejscu?}{}{1}{ia 16}{345}{}
+{201}{Co wiesz o tym miejscu?}{}{1}{ia 19}{349}{}
+{204}{Co wiesz o tym miejscu?}{}{1}{ia 23}{357}{}
+{205}{Geoffrey, chyba masz do mnie o coś żal. Czy mogę coś dla ciebie zrobić?}{}{1}{re -20}{250}{}
+{206}{E:}{}{1}{}{0}{}
+{250}{O! Jak to miło, że wreszcie zauważyłeś! Jak to uprzejmie z twojej strony, że pomyślałeś o kimś oprócz swojej cholernej osoby. Nie wiem, czy będę w stanie ci to wybaczyć, ale... cóż... jeśli znalazłbyś dla mnie butelkę brandy Chateau de Be'ron, to może mógłbym zapomnieć o twoim niedopatrzeniu...}{O! Jak to miło, że wreszcie zauważyłaś! Jak to uprzejmie z twojej strony, że pomyślałaś o kimś oprócz swojej cholernej osoby. Nie wiem, czy będę w stanie ci to wybaczyć, ale... cóż... jeśli znalazłabyś dla mnie butelkę brandy Chateau de Be'ron, to może mógłbym zapomnieć o twoim niedopatrzeniu...}{}{69}{}{}
+{251}{Jesteś tego taki pewien, Geoffrey?}{}{1}{ch 20}{257}{re +20}
+{252}{Doskonały wybór! I właśnie mam jedną przy sobie!}{}{1}{in 3613, ch -19}{-52}{re +20}
+{253}{Wezmę to pod uwagę, Geoffrey...}{}{1}{ni 3613, ch -19}{264}{}
+{254}{Nie jesteś wart tak wyśmienitej brandy, Geoffrey. Ruszajmy...}{}{1}{}{}{re -5, fl 266}
+{257}{[Geoffrey spogląda na ciebie ponuro, lecz w końcu się uśmiecha.] Och, jesteś niewybaczalnie uroczy, nieprawdaż? Chyba możemy o tym zapomnieć. Na razie, pamiętaj...}{[Geoffrey spogląda na ciebie ponuro, lecz w końcu się uśmiecha.] Och, jesteś niewybaczalnie urocza, nieprawdaż? Chyba możemy o tym zapomnieć. Na razie, pamiętaj...}{}{70}{}{}
+{258}{Tak, tak, jasne. Ruszajmy, Geoffrey...}{}{1}{}{0}{}
+{260}{[Bierze brandy, wącha ją, potem pociąga łyk.] Ach! Doskonała, przyjacielu! Muszę przyznać, że ciężko mi już sobie przypomnieć, o co się na ciebie gniewałem!}{[Bierze brandy, wącha ją, potem pociąga łyk.] Ach! Doskonała, przyjaciółko! Muszę przyznać, że ciężko mi już sobie przypomnieć, o co się na ciebie gniewałem!}{}{71}{}{}
+{261}{Więc przyłączysz się do mnie ponownie, Geoffreyu?}{}{1}{pa -6591, gf2142 1, pa -6577}{303}{jo 0 306}
+{262}{Więc przyłączysz się do mnie ponownie, Geoffreyu?}{}{1}{pa 6591, gf2142 1, pa -6577}{-18}{}
+{263}{Bardzo mnie to cieszy, Geoffreyu.}{}{1}{}{0}{}
+{264}{Na twoim miejscu nie zwlekałbym z tym zbyt długo, przyjacielu. Ludzka cierpliwość jest ograniczona, wiesz...}{Na twoim miejscu nie zwlekałbym z tym zbyt długo, przyjaciółko. Ludzka cierpliwość jest ograniczona, wiesz...}{}{72}{}{}
+{265}{Rozumiem, Geoffrey. Ruszajmy...}{}{1}{}{0}{}
+{266}{Hola! Nie zasługuję na takie traktowanie ze strony kogoś takiego jak ty! Jeszcze zobaczysz, co z tego wyjdzie!}{Hola! Nie zasługuję na takie traktowanie ze strony kogoś takiego jak ty! Jeszcze zobaczysz, co z tego wyjdzie!}{}{73}{}{}
+{271}{O ile nie będzie to zbyt uciążliwe...}{O ile nie będzie to zbyt uciążliwe...}{}{39}{}{}
+{272}{Odsuń się, Geoffrey.}{}{5}{}{0}{so}
+{273}{Przybliż się nieco, Geoffrey.}{}{5}{}{0}{sc}
+{274}{Zaczekaj tu chwilę...}{}{5}{wa 0}{287}{wa}
+{275}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{ni 5637, gf2142 0, wa 1}{303}{uw 0 284}
+{276}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{in 5637, gf2142 0, wa 1}{93}{}
+{277}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{pa -6591, gf2142 1, wa 1}{303}{uw 0 284}
+{278}{Geoffreyu, nie musisz już dłużej czekać...}{}{5}{pa 6591, gf2142 1, wa 1}{-18}{}
+{279}{Najlepiej będzie, jeśli opuścisz drużynę.}{}{5}{}{290}{lv}
+{280}{[Z powrotem]}{}{1}{}{152}{}
+{284}{Nie śpieszyłeś się z tym, psiakrew. No dobra, ruszajmy...}{Nie śpieszyłaś się z tym, psiakrew. No dobra, ruszajmy...}{}{40}{}{}
+{285}{E:}{}{1}{}{0}{}
+{287}{Tak, chyba mogę tu chwilę zaczekać. Ale pośpiesz się z tym! Nie będę tu sterczał w nieskończoność...}{Tak, chyba mogę tu chwilę zaczekać. Ale pośpiesz się z tym! Nie będę tu sterczał w nieskończoność...}{}{41}{}{}
+{288}{E:}{}{1}{}{0}{}
+{290}{Dobrze więc. Jakbym nie mógł sobie znaleźć innych towarzyszy podróży. Najpewniej będą mieli lepsze maniery i nieco więcej oleju w głowie. Żegnam...}{Dobrze więc. Jakbym nie mógł sobie znaleźć innych towarzyszy podróży. Najpewniej będą mieli lepsze maniery i nieco więcej oleju w głowie. Żegnam...}{}{42}{}{lf31 1}
+{291}{E:}{}{1}{}{0}{}
+{292}{A, to ty. Nie mogę powiedzieć, żebym był zdziwiony, że wracasz. Może zaraziłeś się gdzieś łagodną formą uprzejmości... czy tak? Czego chcesz?}{A, to ty. Nie mogę powiedzieć, żebym był zdziwiony, że wracasz. Może zaraziłaś się gdzieś łagodną formą uprzejmości... czy tak? Czego chcesz?}{}{43}{}{}
+{293}{Może zechciałbyś się ponownie do mnie przyłączyć, Geoffreyu?}{}{5}{ni 5637, gf2142 0}{303}{jo 0 306}
+{294}{Może zechciałbyś się ponownie do mnie przyłączyć, Geoffreyu?}{}{5}{in 5637, gf2142 0}{93}{}
+{295}{Może zechciałbyś się ponownie do mnie przyłączyć, Geoffreyu?}{}{5}{pa -6591, gf2142 1}{303}{jo 0 306}
+{296}{Może zechciałbyś się ponownie do mnie przyłączyć, Geoffreyu?}{}{5}{pa 6591, gf2142 1}{-18}{}
+{297}{Geoffreyu, chyba masz do mnie o coś żal. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{250}{}
+{298}{Eee...}{}{-4}{}{}{fl 530}
+{299}{Odpieprz się, Smythe! Zawsze byłeś takim sztywniakiem! Z pewnością nasz przyjaciel ma wystarczająco dobry gust, żeby wybrać mnie, a nie takiego starego fajtłapę jak ty. Mam rację? PRZYJACIELU?}{Odpieprz się, Smythe! Zawsze byłeś takim sztywniakiem! Z pewnością nasza przyjaciółka ma wystarczająco dobry gust, żeby wybrać mnie, a nie takiego starego fajtłapę jak ty. Mam rację? PRZYJACIÓŁKO?}{}{44}{}{}
+{300}{Z pewnością Perriman zrozumie, że jego zachowanie jest dziecinne...}{}{1}{ch 20}{-24}{}
+{301}{Przykro mi, Geoffreyu. Obawiam się, że stanę po stronie Perrimana...}{}{1}{}{290}{lv}
+{302}{Oczywiście, Geoffreyu. Pozwól, że pozbędę się Perrimana...}{}{1}{}{0}{}
+{303}{Chcesz czegoś jeszcze?}{Chcesz czegoś jeszcze?}{}{45}{}{}
+{304}{E:}{}{1}{}{0}{}
+{305}{}{}{}{}{}{}
+{306}{Cóż, chyba zniosę twoje towarzystwo jeszcze przez pewien czas. Nie mogę powiedzieć, żebym się z tobą nudził. No dobrze! Ruszajmy więc...}{Cóż, chyba zniosę twoje towarzystwo jeszcze przez pewien czas. Nie mogę powiedzieć, żebym się z tobą nudził. No dobrze! Ruszajmy więc...}{}{46}{}{lf31 0}
+{307}{E:}{}{1}{}{0}{}
+{308}{Ha! Widzę, że w końcu zdecydowałeś się wrócić! Nie martw się, że stary Geoffrey musiał tu tyle czekać! O nie!}{Ha! Widzę, że w końcu zdecydowałaś się wrócić! Nie martw się, że stary Geoffrey musiał tu tyle czekać! O nie!}{}{47}{}{}
+{309}{Chciałbyś się do mnie ponownie przyłączyć, Geoffreyu?}{}{5}{ni 5637, gf2142 0}{303}{jo 0 315}
+{310}{Chciałbyś się do mnie ponownie przyłączyć, Geoffreyu?}{}{5}{in 5637, gf2142 0}{93}{}
+{311}{Chciałbyś się do mnie ponownie przyłączyć, Geoffreyu?}{}{5}{pa -6591, gf2142 1}{303}{jo 0 315}
+{312}{Chciałbyś się do mnie ponownie przyłączyć, Geoffreyu?}{}{5}{pa 6591, gf2142 1}{-18}{}
+{313}{Geoffreyu, chyba masz do mnie o coś żal. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{250}{}
+{314}{Eee...}{}{-4}{}{}{fl 530}
+{315}{Cóż... ten jeden raz chyba mogę ci wybaczyć. W końcu nie można od ciebie za dużo wymagać, nieprawdaż? Ruszamy...?}{Cóż... ten jeden raz chyba mogę ci wybaczyć. W końcu nie można od ciebie za dużo wymagać, nieprawdaż? Ruszamy...?}{}{48}{}{}
+{316}{E:}{}{1}{}{0}{}
+{317}{Nie wiem... ale jest cholernie ciasne i śmierdzi jak obora. Co to, krowie placki? Mój BOŻE...}{Nie wiem... ale jest cholernie ciasne i śmierdzi jak obora. Co to, krowie placki? Mój BOŻE...}{}{49}{}{}
+{318}{K:}{}{1}{}{152}{}
+{319}{E:}{}{1}{}{0}{}
+{320}{}{}{}{}{}{}
+{321}{Co wiem o tym miejscu? To jest Tarant! Czego ja o nim NIE wiem? Pełno tu barbarzyńskich technologów i nieokrzesanych robotników. To całe przeklęte miasto aż KRZYCZY "nowobogactwo". Ciężko będzie tu znaleźć porządną filiżankę herbaty. Nie mówiąc o tym, że nie przepadają tu za ludźmi parającymi się magią, takimi jak ja.}{Co wiem o tym miejscu? To jest Tarant! Czego ja o nim NIE wiem? Pełno tu barbarzyńskich technologów i nieokrzesanych robotników. To całe przeklęte miasto aż KRZYCZY "nowobogactwo". Ciężko będzie tu znaleźć porządną filiżankę herbaty. Nie mówiąc o tym, że nie przepadają tu za ludźmi parającymi się magią, takimi jak ja.}{}{50}{}{}
+{322}{K:}{}{1}{}{152}{}
+{323}{E:}{}{1}{}{0}{}
+{324}{}{}{}{}{}{}
+{325}{Kaladon? Nie jest to najgorsze miejsce... na pewno lepsze niż Tarant, chociaż niewiele. Pełne starej arystokracji, która nie odróżnia dobrego smaku od swoich wymiętych pantalonów. I ciągle mają tu cholernego króla! To dopiero są przestarzałe poglądy polityczne! Porzygać się można!}{Kaladon? Nie jest to najgorsze miejsce... na pewno lepsze niż Tarant, chociaż niewiele. Pełne starej arystokracji, która nie odróżnia dobrego smaku od swoich wymiętych pantalonów. I ciągle mają tu cholernego króla! To dopiero są przestarzałe poglądy polityczne! Porzygać się można!}{}{51}{}{}
+{326}{K:}{}{1}{}{152}{}
+{327}{E:}{}{1}{}{0}{}
+{329}{Dernholm? Bogowie... nie każ mi o tym mówić. Nigdy w historii Arcanum nie było bardziej żałosnego, nudnego i dobijającego miejsca! Nie zawsze tak było, ale stary dobry Król Pretor pogrzebał ten kraj swoją przerażającą krótkowzrocznością. Im szybciej stąd wyjedziemy, tym lepiej...}{Dernholm? Bogowie... nie każ mi o tym mówić. Nigdy w historii Arcanum nie było bardziej żałosnego, nudnego i dobijającego miejsca! Nie zawsze tak było, ale stary dobry Król Pretor pogrzebał ten kraj swoją przerażającą krótkowzrocznością. Im szybciej stąd wyjedziemy, tym lepiej...}{}{52}{}{}
+{330}{K:}{}{1}{}{152}{}
+{331}{E:}{}{1}{}{0}{}
+{333}{Ashbury? Jedno słowo... STARCY. Ale niedaleko stąd jest dość ciekawy zamek... pamiętam, że ponoć jest nawiedzony...  W sam raz dla mnie... he he...}{Ashbury? Jedno słowo... STARCY. Ale niedaleko stąd jest dość ciekawy zamek... pamiętam, że ponoć jest nawiedzony... W sam raz dla mnie... he he...}{}{53}{}{}
+{334}{K:}{}{1}{}{152}{}
+{335}{E:}{}{1}{}{0}{}
+{337}{Tak, tak... coś niecoś wiem o Stillwater. Mają tu jakąś legendę o stworze włóczącym się po okolicznych wzgórzach, który wysysa mięso z nieostrożnych myśliwych czy coś w tym stylu. Znasz mnie... zawsze chętnie słucham opowieści z dreszczykiem. Chyba robią tu też całkiem przyzwoitą broń...}{Tak, tak... coś niecoś wiem o Stillwater. Mają tu jakąś legendę o stworze włóczącym się po okolicznych wzgórzach, który wysysa mięso z nieostrożnych myśliwych czy coś w tym stylu. Znasz mnie... zawsze chętnie słucham opowieści z dreszczykiem. Chyba robią tu też całkiem przyzwoitą broń...}{}{54}{}{}
+{338}{K:}{}{1}{}{152}{}
+{339}{E:}{}{1}{}{0}{}
+{341}{Och, Tulię to znam aż za dobrze. Spędziłem tu dwa NAJNUDNIEJSZE lata swojego życia. Nie rozstałem się z dyrektorem szkoły w najlepszej atmosferze, jeśli wiesz, o co mi chodzi. Zrzędliwy stary piernik, nazywa się Simeon Tor...}{Och, Tulię to znam aż za dobrze. Spędziłem tu dwa NAJNUDNIEJSZE lata swojego życia. Nie rozstałem się z dyrektorem szkoły w najlepszej atmosferze, jeśli wiesz, o co mi chodzi. Zrzędliwy stary piernik, nazywa się Simeon Tor...}{}{55}{}{}
+{342}{K:}{}{1}{}{152}{}
+{343}{E:}{}{1}{}{0}{}
+{345}{Nie mogę powiedzieć, żebym cokolwiek wiedział o tym miejscu, ale muszę przyznać, że bawię się tu wyśmienicie. Te Mroczne Elfy to towarzystwo w sam raz dla mnie... aż czuć płynące tu zło. Niezła okolica na domek letniskowy...}{Nie mogę powiedzieć, żebym cokolwiek wiedział o tym miejscu, ale muszę przyznać, że bawię się tu wyśmienicie. Te Mroczne Elfy to towarzystwo w sam raz dla mnie... aż czuć płynące tu zło. Niezła okolica na domek letniskowy...}{}{56}{}{}
+{346}{K:}{}{1}{}{152}{}
+{347}{E:}{}{1}{}{0}{}
+{349}{Wyspa Rozpaczy? Pełna jest kryminalistów i wrednych typów... jak dla mnie całkiem w porządku.}{Wyspa Rozpaczy? Pełna jest kryminalistów i wrednych typów... jak dla mnie całkiem w porządku.}{}{57}{}{}
+{350}{K:}{}{1}{}{152}{}
+{351}{E:}{}{1}{}{0}{}
+{357}{To? To tylko wyspa Thanatos. Chyba nazywają ją Wyspą Potworów. Nie powiem, żebym jakoś strasznie cieszył się, że tu jestem, jako że jest to prawie na pewno najbardziej niebezpieczne miejsce w Arcanum. Czy podziękowałem ci już za wspaniałe wakacje, przyjacielu?}{To? To tylko wyspa Thanatos. Chyba nazywają ją Wyspą Potworów. Nie powiem, żebym jakoś strasznie cieszył się, że tu jestem, jako że jest to prawie na pewno najbardziej niebezpieczne miejsce w Arcanum. Czy podziękowałem ci już za wspaniałe wakacje, przyjaciółko?}{}{59}{}{}
+{358}{K:}{}{1}{}{152}{}
+{359}{E:}{}{1}{}{0}{}
+{494}{Wyspa Rozpaczy? Pewnie, a kto nie wie? Leży tuż przy wschodnim wybrzeżu... daj, zaznaczę ci ją na mapie. [Robi to.] Nie żeby miało to ci się do czegoś przydać... to kolonia karna, nie ma jak się tam dostać. Turyści raczej omijają to miejsce...}{Wyspa Rozpaczy? Pewnie, a kto nie wie? Leży tuż przy wschodnim wybrzeżu... daj, zaznaczę ci ją na mapie. [Robi to.] Nie żeby miało to ci się do czegoś przydać... to kolonia karna, nie ma jak się tam dostać. Turyści raczej omijają to miejsce...}{}{60}{}{mm 19}
+{495}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{496}{E:}{}{1}{}{0}{}
+{498}{Qintarra? Nadrzewne miasto elfów? Byłbym bogaty, gdybym to wiedział! Oczywiście, nie żebym pod jakimkolwiek względem był biedny. Lecz położenie Qintarry to sekret, który wielu chciałoby poznać... ciężko będzie ci znaleźć kogoś, kto wie, gdzie ona leży...}{Qintarra? Nadrzewne miasto elfów? Byłbym bogaty, gdybym to wiedział! Oczywiście, nie żebym pod jakimkolwiek względem był biedny. Lecz położenie Qintarry to sekret, który wielu chciałoby poznać... ciężko będzie ci znaleźć kogoś, kto wie, gdzie ona leży...}{}{61}{}{}
+{499}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{500}{E:}{}{1}{}{0}{}
+{502}{Victor Misk? Tak, to brzmi znajomo. Dość szanowany kolekcjoner ksiąg, chyba że się mylę. A RZADKO mi się to zdarza. Sądzę, że mieszka w Kaladonie... gusta niektórych ludzi są dla mnie zagadką...}{Victor Misk? Tak, to brzmi znajomo. Dość szanowany kolekcjoner ksiąg, chyba że się mylę. A RZADKO mi się to zdarza. Sądzę, że mieszka w Kaladonie... gusta niektórych ludzi są dla mnie zagadką...}{}{62}{}{}
+{503}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{504}{E:}{}{1}{}{0}{}
+{506}{Arronax! Cholernie potężny stary elf, chyba że z kimś go mylę... podczas Ery Legend biegało tych elfów na pęczki. W tamtych czasach bez bladej cery i szpiczastych uszu nie było co marzyć, by dostać się na karty historii. Jakie to BARDZO staromodne...}{Arronax! Cholernie potężny stary elf, chyba że z kimś go mylę... podczas Ery Legend biegało tych elfów na pęczki. W tamtych czasach bez bladej cery i szpiczastych uszu nie było co marzyć, by dostać się na karty historii. Jakie to BARDZO staromodne...}{}{63}{}{}
+{507}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{508}{E:}{}{1}{}{0}{}
+{510}{Czy już tego nie przerabialiśmy? A, racja... rozmawialiśmy o tym drugim. Nasrudin... poczekaj... przewodniczący Rady Elfów podczas Ery Legend, jak sądzę. Wydaje mi się, że także ci Panarii darzą go sporym szacunkiem. Mądrość elfów i takie tam. Cholernie nudne, jeśli chcesz znać moje zdanie...}{Czy już tego nie przerabialiśmy? A, racja... rozmawialiśmy o tym drugim. Nasrudin... poczekaj... przewodniczący Rady Elfów podczas Ery Legend, jak sądzę. Wydaje mi się, że także ci Panarii darzą go sporym szacunkiem. Mądrość elfów i takie tam. Cholernie nudne, jeśli chcesz znać moje zdanie...}{}{64}{}{}
+{511}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{512}{E:}{}{1}{}{0}{}
+{514}{Ruiny Vendigroth? Nawet nie wiedziałem, że takie coś istnieje. Nie żebym się dziwił... Na Pustkowiach Vendigroth wszystko po pewnym czasie zamieni się w ruinę! Ha! Czasami jestem cholernie dowcipny!}{Ruiny Vendigroth? Nawet nie wiedziałem, że takie coś istnieje. Nie żebym się dziwił... Na Pustkowiach Vendigroth wszystko po pewnym czasie zamieni się w ruinę! Ha! Czasami jestem cholernie dowcipny!}{}{65}{}{}
+{515}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{516}{E:}{}{1}{}{0}{}
+{518}{Pierścień Brodgara? To ma jakiś związek z Nasrudinem i Arronaksem... niech to diabli! Przespałem większość zajęć z historii elfów. Wydaje mi się, że pamiętam coś o jakichś magicznych zabezpieczeniach czy innych takich bzdurach...}{Pierścień Brodgara? To ma jakiś związek z Nasrudinem i Arronaksem... niech to diabli! Przespałem większość zajęć z historii elfów. Wydaje mi się, że pamiętam coś o jakichś magicznych zabezpieczeniach czy innych takich bzdurach...}{}{66}{}{}
+{519}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{520}{E:}{}{1}{}{0}{}
+{522}{Kerghan? To był pierwszy z Nekromantów, mój niedouczony przyjacielu! To on rozkręcił całe to cholerstwo... przyzywanie dusz, ożywianie zmarłych... jeżeli coś było złe albo zabronione, to Kerghan to robił! Ciekawy gość... muszę powiedzieć, że nie mogę się już doczekać spotkania z nim...}{Kerghan? To był pierwszy z Nekromantów, moja niedouczona przyjaciółko! To on rozkręcił całe to cholerstwo... przyzywanie dusz, ożywianie zmarłych... jeżeli coś było złe albo zabronione, to Kerghan to robił! Ciekawy gość... muszę powiedzieć, że nie mogę się już doczekać spotkania z nim...}{}{67}{}{}
+{523}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{524}{E:}{}{1}{}{0}{}
+{526}{Co powinniśmy teraz zrobić? Żartujesz sobie? Przestaniemy już grać w tę grę, bo już wygrałeś, przeklęty głupku! Idź spać... wiesz, która jest godzina? Cholera, nie rozumiem niektórych osób...}{Co powinniśmy teraz zrobić? Żartujesz sobie? Przestaniemy już grać w tę grę, bo już wygrałaś, przeklęta ciemnoto! Idź spać... wiesz, która jest godzina? Cholera, nie rozumiem niektórych osób...}{}{68}{}{}
+{527}{Mam jeszcze jedną lub dwie sprawy...}{}{1}{}{152}{}
+{528}{E:}{}{1}{}{0}{}
+{530}{[Geoffrey spogląda na ciebie wyniośle. Jest jasne, że nie będzie z tobą rozmawiał przy twoim obecnym stanie umysłu.]}{[Geoffrey spogląda na ciebie wyniośle. Jest jasne, że nie będzie z tobą rozmawiał przy twoim obecnym stanie umysłu.]}{}{}{}{}
+

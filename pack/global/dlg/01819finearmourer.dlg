@@ -1,0 +1,61 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:2, 12}{}{1}{}{29}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{35}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{35}{}
+{6}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{7}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{8}{E:}{}{1}{}{0}{}
+{9}{Zatrzymaj się... jesteś potężnym magiem! Obawiam się, że będziesz musiał wyjść. Nie chcę, żeby moje doskonałe wyroby z metalu uległy zniszczeniu.}{Zatrzymaj się... jesteś potężną czarodziejką! Obawiam się, że będziesz musiała wyjść. Nie chcę, żeby moje doskonałe wyroby z metalu uległy zniszczeniu.}{}{}{}{}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Cieszę się, że wróciłeś. Jak idą eksperymenty? Z pewnością wspaniale. Czy potrzebujesz czegokolwiek z mojego sklepu?}{Cieszę się, że wróciłaś. Jak idą eksperymenty? Z pewnością wspaniale. Czy potrzebujesz czegokolwiek z mojego sklepu?}{}{}{}{}
+{16}{T:2, 12}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{19}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{20}{E:}{}{1}{}{0}{}
+{21}{Wyglądasz mi panie na wielkiego technologa. Jestem zaszczycony znajomością z kimś takim jak ty. Czy mogę coś dla ciebie zrobić?}{Wyglądasz mi pani na wielką technolożkę. Jestem zaszczycony znajomością z kimś takim jak ty. Czy mogę coś dla ciebie zrobić?}{}{}{}{}
+{22}{T:2, 12}{}{1}{}{29}{}
+{23}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{35}{}
+{24}{Hę... Co ty tu mieć?}{}{-4}{}{35}{}
+{25}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{26}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{27}{B:}{}{1}{}{29}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{30}{T:2, 12}{}{1}{}{29}{}
+{31}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{32}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{33}{B:}{}{1}{}{29}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Proszę się rozejrzeć... Mam dobre ceny na całe masy codziennych artykułów. Wszystkiego po trochu, można powiedzieć... Proszę dać mi znać jeśli będę potrzebny.}{Proszę się rozejrzeć... Mam dobre ceny na całe masy codziennych artykułów. Wszystkiego po trochu, można powiedzieć... Proszę dać mi znać jeśli będę potrzebny.}{}{}{}{}
+{36}{T:2, 12}{}{1}{}{29}{}
+{37}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{38}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{39}{B:}{}{1}{}{29}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{Czego chcesz?}{Czego chcesz?}{}{}{}{}
+{48}{T:2, 12}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{50}{Czy mógłbyś coś dla mnie zreperować?}{}{5}{}{0}{ri}
+{51}{Hę... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{52}{E:}{}{1}{}{0}{}
+{53}{Proszę, wyjdź. Teraz widzę, że masz spore magiczne zdolności, a tu jest pełno różnych technologicznych wynalazków.}{Proszę, wyjdź. Teraz widzę, że masz spore magiczne zdolności, a tu jest pełno różnych technologicznych wynalazków.}{}{}{}{}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Chcesz mnie zrujnować? Wynocha z mojego sklepu!}{Chcesz mnie zrujnować? Wynocha z mojego sklepu!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}
+

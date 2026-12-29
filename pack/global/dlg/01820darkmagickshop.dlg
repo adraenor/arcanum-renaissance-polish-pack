@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:11, 4}{}{1}{}{25}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Och! Widzę, że jesteś doskonale wytrenowany, magu. To zaszczyt spotkać kogoś o twojej potędze. Czym mogę służyć?}{Och! Widzę, że jesteś doskonale wytrenowana, czarodziejko. To zaszczyt spotkać kogoś o twojej potędze. Czym mogę służyć?}{}{}{}{}
+{9}{T:11, 4}{}{1}{}{25}{}
+{10}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{11}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Wróciłeś. Bądź pozdrowiony, o wielki. Jaką masz potrzebę?}{Wróciłaś. Bądź pozdrowiona, o wielka. Jaką masz potrzebę?}{}{}{}{}
+{15}{T:11, 4}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Stój! Otacza cię aura technologii... opuść to miejsce! Nie masz tu nic do roboty.}{Stój! Otacza cię aura technologii. Opuść to miejsce. Nie masz tu nic do roboty.}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{26}{T:11, 4}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Prowadzę sklep z artykułami z zakresu magii ofensywnej i czarnej nekromancji. Zaczarowane laski, zwoje i mikstury, rzeczy, których potrzebuje mag, żeby czuć się pewnie w każdej sytuacji. Proszę, rozejrzyj się dookoła i daj mi znać, jeśli będziesz miał jakiekolwiek pytania.}{Prowadzę sklep z artykułami z zakresu magii ofensywnej i czarnej nekromancji. Zaczarowane laski, zwoje i mikstury, rzeczy, których potrzebuje mag, żeby czuć się pewnie w każdej sytuacji. Proszę, rozejrzyj się dookoła i daj mi znać, jeśli będziesz miała jakiekolwiek pytania.}{}{}{}{}
+{31}{T:11, 4}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Czego chcesz, @pcname@?}{Czego chcesz, @pcname@?}{}{}{}{}
+{36}{T:11, 4}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{[Po jego twarzy widać, że cię rozpoznaje.] Powróciłeś, żeby kusić los, co? Jesteś głupcem! W tej chwili opuść to miejsce... inaczej twoja obecność wypaczy działanie mojej magii!}{[Po jego twarzy widać, że cię rozpoznaje.] Powróciłaś, żeby kusić los, co? Jesteś głupia! W tej chwili opuść to miejsce... inaczej twoja obecność wypaczy działanie mojej magii!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Opuść to miejsce, ty technologiczna zarazo!}{Opuść to miejsce, ty technologiczna zarazo!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

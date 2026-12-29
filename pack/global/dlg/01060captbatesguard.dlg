@@ -1,0 +1,305 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Czyj to dom?}{}{5}{lf1 0}{19}{lf1 1 }
+{3}{Pragnę poprosić o audiencję u pana Batesa.}{}{5}{lf1 1, gf1007 0, gf1024 0, qu1040 0}{27}{ }
+{4}{Mam sprawę wielkiej wagi do omówienia z panem Batesem.}{}{5}{ gf1023 0, gf1007 0, lf1 1, gf1024 0, qu1040 0}{77}{ }
+{5}{Sabotażyści, którzy was nękali, zostali "usunięci".}{}{5}{gf1023 1, gf 1007 0, gf1024 0}{127}{ }
+{6}{Usunę dla was tych sabotażystów.}{}{5}{qu1040 1}{57}{qu1040 2, qu1041 6 }
+{7}{Kto dom?}{}{-4}{lf1 0}{19}{ }
+{8}{Ubić sab-o-tystów.}{}{-4}{gf1023 1, gf1024 0}{179}{qu1040 4 }
+{9}{Ja musieć rozmawiać z Bejts!}{}{-4}{lf1 1, gf1024 1}{299}{ }
+{10}{Moja musieć rozmawiać z Bejts!}{}{-4}{lf1 1, gf1024 0}{27}{ }
+{11}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qu1014 4, gf1007 1, gf1024 0}{152}{ }
+{12}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qb1013 1, gf 1007 1, qb1014 1, gf1024 0}{152}{ }
+{14}{Jestem tu, by zobaczyć się z panem Batesem.}{}{5}{qu1040 4, qa1013 2, gf1024 0}{299}{ }
+{15}{Jestem tu, by zobaczyć się z panem Batesem.}{}{5}{gf1024 1}{299}{ }
+{16}{Usunę dla was tych sabotażystów.}{}{5}{qu1040 1, qa1041 2}{450}{ }
+{17}{To Appleby stoi za sabotażem. Chciał mnie do tego zatrudnić.}{}{5}{qa1041 2, qb1041 3, qu1040 2, ch10}{87}{ }
+{18}{E:}{}{1}{}{0}{ }
+{19}{Tu mieszka Gilbert Bates, przemysłowiec.}{Tu mieszka Gilbert Bates, przemysłowiec.}{}{}{}{ }
+{20}{Pragnę poprosić o audiencję u pana Batesa.}{}{5}{}{27}{ }
+{21}{Sabotażyści, którzy was nękali, zostali "usunięci".}{}{5}{gf1023 1, qu1040 0}{127}{ }
+{22}{Moja ubić sab-o-tystów!}{}{-4}{gf1023 1}{179}{ }
+{23}{Ja musieć rozmawiać z Bejts!}{}{-4}{}{27}{ }
+{24}{Mam sprawę wielkiej wagi do omówienia z panem Batesem.}{}{5}{}{77}{ }
+{26}{E:}{}{1}{}{0}{ }
+{27}{To niemożliwe. Pan Bates nie przyjmuje nikogo, zwłaszcza teraz, po ostatnim zamachu na jego życie.}{Obawiam się, że jest to niemożliwe. Pan Bates nie widuje nikogo, a szczególnie teraz, po ostatnich zamachach na jego życie.}{}{}{}{gf1028 1 }
+{28}{Zamach na jego życie?}{}{5}{lf15 0}{302}{ }
+{29}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qu1014 4}{152}{ }
+{30}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qb1013 1, gf 1007 1, qb1014 1}{152}{ }
+{31}{Koniecznie muszę porozmawiać z panem Batesem.}{}{5}{lf2 1, qb1041 1}{117}{ }
+{32}{Mam pierścień, który należał kiedyś do pana Batesa.}{}{5}{in 2804, lf3 0}{138}{lf3 1 }
+{33}{Muszę porozmawiać z panem Batesem o jego pierścieniu, który udało mi się znaleźć.}{}{5}{ni 2804, lf3 0}{138}{lf3 1 }
+{34}{Ja musieć rozmawiać z Bejts!}{}{-4}{}{157}{ }
+{35}{Rozmowa z panem Batesem jest rzeczą nadrzędną.}{}{5}{lf2 1, qa1041 2}{450}{ }
+{36}{E:}{}{1}{}{0}{ }
+{37}{Cóż... Mieliśmy trochę problemów z sabotażystami w fabryce. Jeśli "zająłbyś się" nimi, jestem pewien, że pan Bates podziękowałby ci osobiście.}{Cóż... Mieliśmy trochę problemów z sabotażystami w fabryce. Jeśli "zajęłabyś się" nimi, jestem pewien, że pan Bates podziękowałby ci osobiście.}{}{}{}{qu1040 1 }
+{38}{To brzmi niebezpiecznie. Pan Bates byłby niezadowolony, gdyby coś mi się przytrafiło.}{}{5}{ps4, lf4 0}{194}{ }
+{39}{Wzbudzasz moją ciekawość. Co jeszcze możesz mi powiedzieć?}{}{5}{}{47}{ }
+{46}{E:}{}{5}{}{0}{ }
+{47}{Niewiele. Zazwyczaj uderzają w środku nocy, trochę po północy. Straciliśmy kilku strażników, których wysłaliśmy, aby ich powstrzymali.}{Niewiele. Zazwyczaj uderzają w środku nocy, trochę po północy. Straciliśmy kilku strażników, których wysłaliśmy, aby ich powstrzymali.}{}{}{}{ }
+{48}{Zajmę się nimi.}{}{5}{}{57}{qu1040 2, qu1041 6 }
+{49}{Jeśli wasi strażnicy nie potrafili ich zatrzymać, jaką ja mam szansę?}{}{5}{}{67}{ }
+{57}{He, he. Powodzenia. Fabryka mieści się na końcu Al. Ten Hands. Oto klucz. Straż będzie na ciebie czekać. Wróć, jak się nimi zajmiesz, a wpuszczę cię na audiencję z panem Batesem.}{He, he. Powodzenia. Fabryka mieści się na końcu Al. Ten Hands. Oto klucz. Straż będzie na ciebie czekać. Wróć, jak się nimi zajmiesz, a wpuszczę cię na audiencję z panem Batesem.}{}{}{}{in-4417, gf2438 1 }
+{58}{E:}{}{5}{}{0}{ }
+{67}{Obawiam się, że niezbyt dużą. Pytałeś, jak można zobaczyć się z panem Batesem, a ja ci powiedziałem. Jeśli nie jesteś zainteresowany, odejdź.}{Obawiam się, że niezbyt dużą. Pytałaś, jak można zobaczyć się z panem Batesem, a ja ci powiedziałem. Jeśli nie jesteś zainteresowana, odejdź.}{}{}{}{ }
+{68}{W takim razie zajmę się waszym problemem.}{}{5}{}{57}{qu1040 2, qu1041 6 }
+{69}{E:}{}{5}{}{0}{ }
+{77}{A ta sprawa dotyczy...?}{A ta sprawa dotyczy...?}{}{}{}{ }
+{78}{Cedric Appleby próbował mnie wynająć do przeprowadzenia sabotażu w fabryce Batesa.}{}{5}{qu1041 1, ch10}{87}{ }
+{79}{Cedric Appleby zatrudnił mnie do przeprowadzenia sabotażu w fabryce Batesa.}{}{5}{qa1041 2, lf2 0}{97}{lf2 1 }
+{80}{Mam pierścień, który należał kiedyś do pana Batesa.}{}{5}{in 2804, lf3 0}{138}{lf3 1 }
+{81}{Muszę porozmawiać z panem Batesem o jego pierścieniu, który udało mi się znaleźć.}{}{5}{ni 2804, lf3 0}{138}{lf3 1 }
+{82}{Cedric Appleby próbował mnie wynająć do przeprowadzenia sabotażu w fabryce Batesa.}{}{5}{qu1041 1, ch -9}{97}{ }
+{83}{Muszę porozmawiać z panem Batesem o jego pierścieniu.}{}{5}{lf3 0, qa1041 2}{460}{ }
+{86}{F:}{}{5}{}{0}{ }
+{87}{Co?! Nie powinienem się dziwić. Czas najwyższy, żeby ktoś złożył wizytę panu Appleby... Na przykład "przyjaciele" pana Batesa. Pan Bates będzie chciał ci podziękować osobiście. Na pewno. Proszę, wejdź.}{Co?! Nie powinienem się dziwić. Czas najwyższy, żeby ktoś złożył wizytę panu Appleby... Na przykład "przyjaciele" pana Batesa. Pan Bates będzie chciał ci podziękować osobiście. Na pewno. Proszę, wejdź.}{}{}{}{qu1040 4, gf1012 1, gf1024 1, np1060 1, qu1041 6 }
+{88}{A:}{}{1}{}{-62}{ }
+{97}{Och, sprzymierzeniec pana Appleby, hę? Co tym razem?}{Och, wspólniczka pana Appleby, hę? Co tym razem?}{}{}{}{ }
+{98}{Nie rozumiesz, Appleby chce dokonać sabotażu na waszej fabryce!}{}{5}{}{107}{ }
+{99}{Twoja nie rozumieć! Ja nie lubić Apfelsbi!}{}{-4}{}{107}{ }
+{106}{F:}{}{1}{}{0}{ }
+{107}{Proponuję, byś sobie poszedł zanim każę cię aresztować. Nie mam cierpliwości dla Appleby'ego czy też jego szumowin.}{Proponuję, byś sobie poszła zanim każę cię aresztować. Nie mam cierpliwości dla Appleby'ego czy też jego szumowin.}{}{}{}{ }
+{115}{Jesteś upośledzony? Próbuję cię ostrzec!}{}{5}{}{180}{re-5 }
+{116}{E:}{}{1}{}{0}{ }
+{117}{Cóż, skoro jesteś takim przyjacielem pana Appleby, nie powinno stanowić dla ciebie problemu usunięcie naszego problemu z sabotażystami. Jeśli tego dokonasz, Pan Bates zechce ci podziękować osobiście.}{Cóż, skoro jesteś taką przyjaciółką pana Appleby, nie powinno stanowić dla ciebie problemu usunięcie naszego problemu z sabotażystami. Jeśli tego dokonasz, Pan Bates zechce ci podziękować osobiście.}{}{}{}{ }
+{118}{Jeśli to jedyny sposób, żeby wejść, niech tak będzie. Jakie szczegóły możesz mi podać?}{}{5}{}{47}{ }
+{119}{Właściwie to mam wiadomość od pana Appleby: Gińcie, faszystowskie świnie!}{}{5}{}{0}{fl 193 ,co}
+{126}{F:}{}{5}{}{0}{ }
+{127}{Dzięki bogom! Myślałem, że już nigdy się ich nie pozbędziemy. Proszę, wejdź. Pan Bates będzie chciał ci podziękować.}{Dzięki bogom! Myślałem, że już nigdy się ich nie pozbędziemy. Proszę, wejdź. Pan Bates będzie chciał ci podziękować.}{}{}{}{qu1040 4, gf1024 1 }
+{128}{A:}{}{5}{}{-62}{ }
+{137}{Oczywiście. Wchodź.}{Oczywiście. Wchodź.}{}{}{}{ }
+{138}{Ty i każdy inny zabójca czy wariat, który tu przyjdzie. Znikaj stąd.}{Ty i każdy inny zabójca czy wariat, który tu przyjdzie. Znikaj stąd.}{}{}{}{ }
+{139}{Pan Bates będzie wściekły, gdy się o tym dowie.}{}{5}{ps-3}{145}{ }
+{140}{Jak, w takim razie, mogę się z nim zobaczyć?}{}{5}{}{27}{ }
+{141}{Pan Bates będzie wściekły, gdy się o tym dowie.}{}{5}{ps4, lf4 0}{194}{ }
+{142}{Więc znasz każdego bliskiego przyjaciela pana Batesa?}{}{5}{ps4, lf4 1, lf5 0}{228}{ }
+{144}{E:}{}{5}{}{0}{ }
+{145}{Zaryzykuję. A teraz drogi panie, jeśli nie masz już żadnych głupot do powiedzenia, proszę stąd ruszać.}{Zaryzykuję. A teraz droga pani, jeśli nie masz już żadnych głupot do powiedzenia, proszę stąd ruszać.}{}{}{}{ }
+{146}{Jak, w takim razie, mogę się z nim zobaczyć?}{}{5}{}{27}{ }
+{147}{Nie mam już nic do wyrzucenia z siebie, prócz krwi z twoich uszu.}{}{5}{}{0}{fl 193 ,co}
+{148}{E:}{}{5}{}{0}{ }
+{152}{Powiedziałeś: Klan Czarnej Góry?! Na bogów!! Mamy rozkazy, ale nigdy nie przypuszczałem... To znaczy, niech pan wchodzi.}{Powiedziałaś: Klan Czarnej Góry?! Na bogów!! Mamy rozkazy, ale nigdy nie przypuszczałem... To znaczy, niech pani wejdzie.}{}{}{}{gf1024 1 }
+{153}{A:}{}{5}{qu1040 0}{-62}{ }
+{154}{A:}{}{5}{qa1040 1}{-62}{qu1040 6 }
+{155}{A:}{}{-4}{qu1040 0}{-62}{ }
+{156}{A:}{}{-4}{qa1040 1}{-62}{qu1040 6 }
+{157}{Słuchaj idioto. Nikt nie wchodzi, by porozmawiać z Batesem.}{Słuchaj idiotko. Nikt nie wchodzi, by porozmawiać z Batesem.}{}{}{}{ }
+{158}{Ja musieć rozmawiać z Bejts!}{}{-4}{qu1040 0, qb1041 1}{161}{ }
+{159}{Ja musieć rozmawiać z Bejts!}{}{-4}{qa1040 1, qb1041 1}{175}{ }
+{160}{Ja musieć rozmawiać z Bejts!}{}{-4}{qa1041 2}{450}{ }
+{161}{Jeśli to dla ciebie takie ważne, to może mam dla ciebie robotę.}{Jeśli to dla ciebie takie ważne, to może mam dla ciebie robotę.}{}{}{}{ }
+{162}{Tak tak tak tak. Robota. Moja dobra w robotach.}{}{-4}{}{166}{ }
+{163}{Eeeeee.}{}{-4}{}{0}{ }
+{166}{Jest kilku sabota... uch, to nie zadziała... ZABIĆ ZŁYCH LUDZI, CO IŚĆ DO FABRYKI PO PÓŁNOCY.}{Jest kilku sabota... uch, to nie zadziała... ZABIĆ ZŁYCH LUDZI, CO IŚĆ DO FABRYKI PO PÓŁNOCY.}{}{}{}{qu1040 1 }
+{167}{Dobra.}{}{-4}{}{171}{qu1040 2 }
+{168}{Nie.}{}{-4}{}{0}{ }
+{171}{He, he. POWODZENIA. FABRYKA BYĆ NA KOŃCU ALEI TEN HANDS. JAK TWOJA UBIĆ, TWOJA WRÓCIĆ. OTO KLUCZ, ŻEBY TWOJA WEJŚĆ.}{He, he. POWODZENIA. FABRYKA BYĆ NA KOŃCU ALEI TEN HANDS. JAK TWOJA UBIĆ, TWOJA WRÓCIĆ. OTO KLUCZ, ŻEBY TWOJA WEJŚĆ.}{}{}{}{in-4417, gf2438 1 }
+{172}{Wurg.}{}{-4}{}{0}{ }
+{175}{Mówiłem ci, ubić, potem wejść.}{Mówiłem ci, ubić, potem wejść.}{}{}{}{ }
+{176}{Dobra. Moja ubić.}{}{-4}{qb1040 1}{171}{qu1040 2 }
+{177}{Urf.}{}{-4}{}{0}{ }
+{179}{Moje gratulacje, mój głupi przyjacielu. Dziękuję ci za pomoc. Proszę, wchodź, jestem pewien, że pan Bates będzie chciał ci osobiście podziękować.}{Moje gratulacje, moja głupia przyjaciółko. Dziękuję ci za pomoc. Proszę, wchodź, jestem pewien, że pan Bates będzie chciał ci osobiście podziękować.}{}{}{}{gf1024 1 }
+{180}{Zabierz swoje obraźliwe słowa gdzie indziej. Ja mam robotę do wykonania.}{Zabierz swoje obraźliwe słowa gdzie indziej. Ja mam robotę do wykonania.}{}{}{}{ }
+{182}{E:}{}{5}{}{0}{ }
+{183}{Czy jest coś jeszcze, w czym mógłbym ci pomóc?}{Czy jest coś jeszcze, w czym mógłbym ci pomóc?}{}{}{}{ }
+{184}{Czyj to dom?}{}{5}{lf1 0}{19}{lf1 1 }
+{185}{Pragnę prosić o audiencję u pana Batesa.}{}{5}{lf1 1, gf1007 0, qu1040 0}{27}{ }
+{186}{Mam sprawę wielkiej wagi do omówienia z panem Batesem.}{}{5}{qa1039 1, gf1023 0, gf1007 0}{77}{ }
+{187}{Sabotażyści, którzy was nękali, zostali "usunięci".}{}{5}{gf1023 1, gf 1007 0}{127}{ }
+{189}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qu1014 4, gf1007 1}{152}{ }
+{190}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qb1013 1, gf 1007 1, qb1014 1}{152}{ }
+{191}{Jestem tu, by zobaczyć się z panem Batesem.}{}{5}{qu1040 4, qa1013 2}{299}{ }
+{192}{E:}{}{5}{}{0}{ }
+{193}{Straż! Do ataku!}{Straż! Do ataku!}{}{}{}{ }
+{194}{Myślę, łotrze, że lepiej od ciebie wiem, co mogłoby rozzłościć pana Batesa.}{Myślę, łotrzyco, że lepiej od ciebie wiem, co mogłoby rozzłościć pana Batesa.}{}{}{}{ }
+{195}{Myślę, że nie będzie mu się podobało, że odzywasz się w taki sposób do jego starego przyjaciela.}{}{5}{}{200}{ }
+{196}{Znam się z nim od dawna. Poznaliśmy się na uniwersytecie.}{}{5}{}{267}{lf4 1 }
+{197}{Myślę, że nie będzie mu się podobało, jak zabiję jego straż. Giń!}{}{5}{}{0}{fl 193 ,co}
+{198}{E:}{}{5}{}{0}{ }
+{200}{Jak to "stary przyjaciel"?}{Jak to "stary przyjaciel"?}{}{}{}{ }
+{201}{Nasze matki były bliskimi przyjaciółkami, od kiedy byliśmy dziećmi.}{}{5}{lf4 0}{271}{lf4 1 }
+{202}{Nasze matki były bliskimi przyjaciółkami, od kiedy byliśmy dziećmi.}{}{5}{lf4 1}{258}{ }
+{204}{Znam go od zawsze. Lepiej żebyś mnie wpuścił.}{}{5}{}{212}{ }
+{205}{Dwadzieścia pięć lat temu otrzymał ode mnie dużą pożyczkę.}{}{5}{lf4 1}{258}{ }
+{206}{Dwadzieścia pięć lat temu otrzymał ode mnie dużą pożyczkę.}{}{5}{lf4 0}{277}{lf4 1 }
+{211}{E:}{}{5}{}{0}{ }
+{212}{Uch... Jeśli rzeczywiście jest pan jego przyjacielem... eee... powinien pan był powiadomić telegraficznie pana Batesa tak, by poinformował nas, byśmy pana oczekiwali.}{Uch... Jeśli rzeczywiście jest pani jego przyjaciółką... eee.. powinna pani była powiadomić telegraficznie pana Batesa tak, by poinformował nas, byśmy panią oczekiwali.}{}{}{}{ }
+{213}{Przecież wysłano telegram. Nie został doręczony?}{}{5}{lf4 1}{258}{ }
+{214}{Przecież wysłano telegram. Nie został doręczony?}{}{5}{lf4 0}{281}{lf4 1 }
+{215}{Prześlę mu telegram o twojej opryskliwości wobec jednego z jego najdawniejszych przyjaciół.}{}{5}{}{218}{ }
+{217}{E:}{}{5}{}{0}{ }
+{218}{Och, uch... To nie będzie konieczne, potrzebuję jedynie jakiegoś wytłumaczenia, czy... mmm... czegoś co mnie przekona, że udzieliłby panu audiencji.}{Och, uch... To nie będzie konieczne, potrzebuję jedynie jakiegoś wytłumaczenia, czy... mmm... czegoś co mnie przekona, że udzieliłby pani audiencji.}{}{}{}{ }
+{219}{Mam tego dosyć. Zaprowadź mnie do niego, a on to załatwi.}{}{5}{}{225}{ }
+{220}{Jego matka jest ciężko chora! Muszę go o tym powiadomić!}{}{5}{lf4 0}{287}{lf4 1 }
+{221}{Jego matka jest ciężko chora! Muszę go o tym powiadomić!}{}{5}{lf4 1}{258}{lf5 1 }
+{222}{Byliśmy bardzo bliscy, kiedy zmagaliśmy się, by zdobyć fortunę.}{}{5}{lf4 1}{258}{lf5 1 }
+{223}{Byliśmy bardzo bliscy, kiedy zmagaliśmy się, by zdobyć fortunę.}{}{5}{lf4 0}{277}{lf4 1 }
+{224}{E:}{}{5}{}{0}{ }
+{225}{Proszę mi wybaczyć, że pana zatrzymałem. Po pańskim zachowaniu widzę, że mówi pan prawdę. Rozumie pan, że w takich sprawach musimy mieć pewność. Proszę wejść.}{Proszę mi wybaczyć, że panią zatrzymałem. Po pani zachowaniu widzę, że mówi pani prawdę. Rozumie pani, że w takich sprawach musimy mieć pewność. Proszę wejść.}{}{}{}{gf1024 1, gf1010 1, xp 8 }
+{226}{A:}{}{5}{qu1040 0}{-62}{ }
+{227}{A:}{}{5}{qa1040 1}{-62}{qu1040 6 }
+{228}{Uch, nie, ja... nigdy nie chciałem dać panu do zrozumienia, że wiem wszystko o jego życiu.}{Uch, nie, ja... nigdy nie chciałem dać pani do zrozumienia, że wiem wszystko o jego życiu.}{}{}{}{ }
+{229}{Oczywiście, że nie. Staruszek Bates wszystko mi zawdzięcza.}{}{5}{}{258}{lf5 1 }
+{230}{Ale tak czy inaczej muszę z nim porozmawiać.}{}{5}{qa1041 2}{450}{re-5 }
+{231}{Znam go od zawsze. Nie sądzę, żeby to było mądre, kazać mi tak czekać.}{}{5}{}{235}{ }
+{232}{Ale tak czy inaczej muszę z nim porozmawiać.}{}{5}{qu1040 0, qb1041 1}{37}{ }
+{233}{Co mi możesz powiedzieć o tych waszych sabotażystach?}{}{5}{qu1040 1, qb1041 1}{47}{ }
+{234}{E:}{}{5}{}{0}{ }
+{235}{Może i niemądrze, ale jeśli rzeczywiście jest pan jego przyjacielem, zrozumie pan, że musimy zadbać o bezpieczeństwo. Pan Bates jest znanym człowiekiem, ma równie wielu wrogów co wielbicieli.}{Może i niemądrze, ale jeśli rzeczywiście jest pani jego przyjaciółką, zrozumie pani, że musimy zadbać o bezpieczeństwo. Pan Bates jest znanym człowiekiem, ma równie wielu wrogów co wielbicieli.}{}{}{}{ }
+{236}{Upewnię się, żeby powiedzieć mu jak partolicie swoją robotę.}{}{5}{}{240}{ }
+{237}{Tak, raz dane mi było przyjąć kulę przeznaczoną dla staruszka Gilberta.}{}{5}{}{258}{lf5 1 }
+{238}{E:}{}{5}{}{0}{ }
+{240}{Ja... uhm... Nie jestem pewien co... Nie wiem, czy jest pan tym, za kogo się podaje.}{Ja... hm... nie jestem pewien, co... Nie wiem, czy jest pani tą, za którą się podaje.}{}{}{}{ }
+{241}{Mam tego dosyć! Zaprowadź mnie do niego, a on to załatwi.}{}{5}{}{245}{ }
+{242}{Byliśmy sobie bardzo bliscy, kiedy oboje próbowaliśmy wybić się w interesach.}{}{5}{}{258}{lf5 1 }
+{243}{Muszę poinformować go o stanie jego matki!}{}{5}{}{258}{lf5 1 }
+{244}{E:}{}{5}{}{0}{ }
+{245}{Proszę mi wybaczyć, że pana zatrzymałem. Po pańskim zachowaniu widzę, że mówi pan prawdę. Rozumie pan, że w takich sprawach musimy mieć pewność. Proszę wejść.}{Proszę mi wybaczyć, że panią zatrzymałem. Po pani zachowaniu widzę, że mówi pani prawdę. Rozumie pani, że w takich sprawach musimy mieć pewność. Proszę wejść.}{}{}{}{gf1024 1, xp 8 }
+{246}{Oczywiście. Miłego dnia.}{}{5}{qu1040 0}{-62}{ }
+{247}{Oczywiście. Miłego dnia.}{}{5}{qa1040 1}{-62}{qu1040 6 }
+{258}{Widać, że nie wiesz nic o panu Batesie, "stary przyjacielu".}{Widać, że nie wiesz nic o panu Batesie, "stara przyjaciółko".}{}{}{}{ }
+{259}{Ale tak czy inaczej, muszę z nim porozmawiać.}{}{5}{qu1040 0}{37}{ }
+{260}{Co mi możesz powiedzieć o tych waszych sabotażystach?}{}{5}{qu1040 1}{47}{ }
+{261}{E:}{}{5}{}{0}{ }
+{267}{Pan Bates był cudownym dzieckiem, a w wieku siedemnastu lat był już niezmiernie bogaty. Nie znosi wręcz placówek oświatowych. Może warto dowiedzieć się więcej o panu Batesie, zanim zacznie się wymyślać historie, co?}{Pan Bates był cudownym dzieckiem, a w wieku siedemnastu lat był już niezmiernie bogaty. Nie znosi wręcz placówek oświatowych. Może warto dowiedzieć się więcej o panu Batesie, zanim zacznie się wymyślać historie, co?}{}{}{}{ }
+{268}{Więc pan Bates nigdy nie wykładał na uniwersytecie ani nawet tam nie był?}{}{5}{}{228}{ }
+{269}{Mylisz się... uch... Znamy się z klasy.}{}{5}{}{258}{lf5 1 }
+{270}{E:}{}{5}{}{0}{ }
+{271}{To ciekawe, skoro Pan Bates został osierocony w młodym wieku. Może powinieneś najpierw zgłębić temat, zanim zaczniesz wymyślać historyjki, hę?}{To ciekawe, skoro Pan Bates został osierocony w młodym wieku. Może powinnaś najpierw zgłębić temat, zanim zaczniesz wymyślać historyjki, hę?}{}{}{}{ }
+{272}{Nasze matki nie mogły być blisko, zanim nie został osierocony?}{}{5}{}{228}{ }
+{273}{Moja matka jest nekromantką. Codziennie rozmawia z jego matką.}{}{5}{}{258}{lf5 1 }
+{274}{Ale tak czy inaczej muszę z nim porozmawiać.}{}{5}{qu1040 0}{37}{ }
+{275}{Co mi możesz powiedzieć o tych waszych sabotażystach?}{}{5}{qu1040 1}{47}{ }
+{276}{E:}{}{5}{}{0}{ }
+{277}{Pan Bates był cudownym dzieckiem, a w wieku siedemnastu lat był już niezmiernie bogaty. Może warto dowiedzieć się więcej o panu Batesie, zanim zacznie się wymyślać historie, co?}{Pan Bates był cudownym dzieckiem, a w wieku siedemnastu lat był już niezmiernie bogaty. Nie znosi wręcz placówek oświatowych. Może warto dowiedzieć się więcej o panu Batesie, zanim zacznie się wymyślać historie, co?}{}{}{}{ }
+{278}{Jesteś ekspertem od jego spraw finansowych? Czy on o tym wie?}{}{5}{}{228}{ }
+{279}{Wzbogacił się, bo to ode mnie otrzymał pożyczkę na rozpoczęcie działalności!}{}{5}{}{258}{lf5 1 }
+{280}{E:}{}{5}{}{0}{ }
+{281}{PRZYJACIELE pana Batesa wiedzą, że ma w swoim domu własny telegraf.}{PRZYJACIELE pana Batesa wiedzą, że ma w swoim domu własny telegraf.}{}{}{}{ }
+{282}{Wrócę z tym telegramem i każę cię zwolnić!}{}{5}{}{240}{ }
+{283}{Musiał niedawno zostać założony. Nie było mnie tu od 5 lat.}{}{5}{}{258}{lf5 1 }
+{284}{Ale tak czy inaczej muszę z nim porozmawiać.}{}{5}{qu1040 0}{37}{ }
+{285}{Co mi możesz powiedzieć o tych waszych sabotażystach?}{}{5}{qu1040 1}{47}{ }
+{286}{E:}{}{5}{}{0}{ }
+{287}{To ciekawe, skoro Pan Bates został osierocony w młodym wieku. Może powinieneś najpierw zgłębić temat, zanim zaczniesz wymyślać historyjki, hę?}{To ciekawe, skoro Pan Bates został osierocony w młodym wieku. Może powinnaś najpierw zgłębić temat, zanim zaczniesz wymyślać historyjki, hę?}{}{}{}{ }
+{288}{Więc znasz wszystkie tajemne, wewnętrzne kody pana Batesa, hę?}{}{5}{}{228}{ }
+{289}{Może powinieneś najpierw zgłębić temat zanim będziesz prowokować walkę!}{}{5}{}{0}{fl 193 ,co}
+{290}{Ale tak czy inaczej muszę z nim porozmawiać.}{}{5}{qu1040 0}{37}{ }
+{291}{Co mi możesz powiedzieć o tych waszych sabotażystach?}{}{5}{qu1040 1}{47}{ }
+{292}{E:}{}{5}{}{0}{ }
+{296}{G:}{G:}{}{}{}{ }
+{297}{Przychodzę na zastępstwo do służby.}{}{5}{}{315}{ }
+{298}{Moja sługa.}{}{-4}{}{315}{ }
+{299}{Oczywiście. Wchodź.}{Oczywiście. Wchodź.}{}{}{}{gf1024 1 }
+{300}{A:}{}{5}{}{-62}{ }
+{301}{A:}{}{-4}{}{-62}{ }
+{302}{Pan Bates został zaatakowany w swoim gabinecie przez jakiegoś fanatyka. Dzięki bogom Chukka tam był i skręcił napastnikowi kark, zanim ten zdążył wyrządzić jakąkolwiek krzywdę.}{Pan Bates został zaatakowany w swoim gabinecie przez jakiegoś fanatyka. Dzięki bogom Chukka tam był i skręcił napastnikowi kark, zanim ten zdążył wyrządzić jakąkolwiek krzywdę.}{}{}{}{ }
+{303}{Musi być jakiś sposób, żeby go zobaczyć.}{}{5}{qb1041 1}{37}{lf15 1 }
+{304}{Chukka?}{}{5}{qb1041 1}{307}{ }
+{305}{Musi być jakiś sposób, żeby go zobaczyć.}{}{5}{qa1041 2}{450}{ }
+{306}{}{}{}{}{}{ }
+{307}{Chukka to ochroniarz pana Batesa. W jakiś sposób, wiele lat temu, pan Bates uratował mu życie. Od tej chwili Chukka zawsze jest przy jego boku.}{Chukka to ochroniarz pana Batesa. W jakiś sposób, wiele lat temu, pan Bates uratował mu życie. Od tej chwili Chukka zawsze jest przy jego boku.}{}{}{}{ }
+{308}{Tak czy inaczej muszę go zobaczyć. To bardzo ważne.}{}{5}{}{37}{lf15 1 }
+{309}{Wchodź.}{Wchodź.}{}{}{}{ }
+{315}{Oczywiście. Wchodź.}{Oczywiście. Wchodź.}{}{}{}{gf1101 1 }
+{316}{A:}{}{5}{}{-48}{ }
+{317}{A:}{}{-4}{}{-48}{ }
+{320}{G:}{G:}{}{}{}{ }
+{321}{Nie poznajesz mnie? Pracuję tu w służbie.}{}{5}{gf1023 0}{-46}{ }
+{322}{Ja służba.}{}{-4}{gf1023 0}{-46}{ }
+{323}{To z mojej ręki zginęli sabotażyści, którzy was nękali.}{}{5}{gf1023 1}{127}{ }
+{324}{Ja zabić sa-boty.}{}{-4}{gf1023 1}{127}{ }
+{325}{W takim razie powinieneś znać zasady. Żaden służący nie wchodzi na teren posesji bez stroju służbowego.}{W takim razie powinnaś znać zasady. Żaden służący nie wchodzi na teren posesji bez stroju służbowego.}{}{}{}{ }
+{326}{Oczywiście, jak można było zapomnieć? Zaraz wracam.}{}{5}{}{0}{ }
+{327}{Pójść go założyć, zaraz.}{}{-4}{}{0}{ }
+{328}{Nie jestem już ze służby, ale muszę się zobaczyć z panem Batesem.}{}{5}{}{27}{ }
+{329}{Ja nie sługa, ale mussieć mówić z Bejts.}{}{-4}{}{27}{ }
+{330}{Proszę nie ruszać bramy, panie.}{Proszę nie ruszać bramy, pani.}{}{}{}{ }
+{331}{Jest już późno. Wróć rano.}{Jest już późno. Wróć rano.}{}{}{}{ }
+{332}{[Strażnik warczy na ciebie.] Czego chcesz?}{[Strażnik warczy na ciebie.] Czego chcesz?}{}{}{}{ }
+{333}{W czym problem?}{}{5}{re 30}{340}{ }
+{334}{W czym problem?}{}{5}{re -29}{350}{ }
+{335}{Co jest?}{}{-4}{re 30}{340}{ }
+{336}{Co jest?}{}{-4}{re -29}{350}{ }
+{339}{E:}{}{1}{}{0}{ }
+{340}{Musi mi pan wybaczyć to zachowanie. Wielki człowiek, Gilbert Bates, został zabity.}{Musi mi pani wybaczyć to zachowanie. Wielki człowiek, Gilbert Bates, został zabity.}{}{}{}{ }
+{341}{Jaka szkoda. Miłego dnia.}{}{5}{}{0}{gf1102 1 }
+{342}{Wiem o tym, bo to ja go zabiłem.}{}{5}{}{345}{re -15, gf1102 1 }
+{343}{Szkoda. Pa.}{}{-4}{}{0}{gf1102 1 }
+{344}{Moja go zabić.}{}{-4}{}{345}{re -15, gf1102 1 }
+{345}{[Rzuca ci piorunujące spojrzenie.] Nie ma z czego żartować. Jeśli pomyślałbym, że to prawda, już byś nie żył.}{[Rzuca ci piorunujące spojrzenie.] Nie ma z czego żartować. Jeśli pomyślałbym, że to prawda, już byś nie żyła.}{}{}{}{ }
+{346}{W takim razie przepraszam. Miłego dnia.}{}{5}{}{0}{ }
+{347}{Na widok jego śmierci nie udało mi się powstrzymać śmiechu. To było całkiem zabawne.}{}{5}{}{0}{fl 193 ,co}
+{348}{Ja śmiać się z niego, jak on krwawić. Tera ja ciebie ubić.}{}{-4}{}{0}{fl 193 ,co}
+{349}{E:}{}{-4}{}{0}{ }
+{350}{Nic, co by zrozumiał taki łotr jak ty. Wielki człowiek nie żyje.}{Nic, co by zrozumiała taka łotrzyca jak ty. Wielki człowiek nie żyje.}{}{}{}{ }
+{351}{W takim razie przepraszam. Miłego dnia.}{}{5}{}{0}{ }
+{352}{Na widok jego śmierci nie udało mi się powstrzymać śmiechu. To było całkiem zabawne.}{}{5}{}{0}{fl 193 ,co}
+{353}{Ja śmiać się z niego, jak on krwawić. Tera ja ciebie ubić.}{}{-4}{}{0}{fl 193 ,co}
+{354}{E:}{}{-4}{}{0}{ }
+{360}{[Strażnik warczy na ciebie.] Czego chcesz?}{[Strażnik warczy na ciebie.] Czego chcesz?}{}{}{}{ }
+{361}{W czym problem?}{}{5}{re 30}{369}{ }
+{362}{W czym problem?}{}{5}{re -29}{374}{ }
+{363}{Co jest?}{}{-4}{re 30}{369}{ }
+{364}{Co jest?}{}{-4}{re -29}{374}{ }
+{367}{E:}{}{1}{}{0}{ }
+{369}{Wyrządziłeś szkodę wielkiemu człowiekowi. Pan Bates opuścił miasto i nikomu nie zdradzi dokąd się udał. Gdybym nie był związany obowiązkiem, zabiłbym cię na miejscu za to zło, które wyrządziłeś.}{Wyrządziłaś szkodę wielkiemu człowiekowi. Pan Bates opuścił miasto i nikomu nie zdradzi dokąd się udał. Gdybym nie był związany obowiązkiem, zabiłbym cię na miejscu za to zło, które wyrządziłaś.}{}{}{}{ }
+{370}{Chyba jesteś tchórzem, strażniczku.}{}{5}{}{374}{re -15, gf1103 1 }
+{371}{Widzę, że jestem tu persona non grata. Miłego dnia.}{}{5}{}{0}{gf1103 1 }
+{372}{Ty tchórzliwy strażniku!}{}{-4}{}{374}{re -15, gf1103 1 }
+{373}{E:}{}{-4}{}{0}{gf1103 1 }
+{374}{[Jego nozdrza się rozszerzają. Wygląda na to, że z trudem powstrzymuje się przed atakiem.] Radzę, żebyś odszedł, zanim wydarzy się coś, o czym lepiej nie mówić.}{[Jego nozdrza się rozszerzają. Wygląda na to, że z trudem powstrzymuje się przed atakiem.] Radzę, żebyś odeszła, zanim wydarzy się coś, o czym lepiej nie mówić.}{}{}{}{ }
+{375}{Coś, o czym lepiej nie mówić? Na przykład porządne lanie, które zaraz ci sprawię?}{}{5}{}{0}{fl 193 ,co}
+{376}{Ja cię nie lubić. Ty gupi strażnik. Ty brzydki i gupi.}{}{-4}{}{0}{fl 193 ,co}
+{377}{Widzę, że jestem tu persona non grata. Miłego dnia.}{}{5}{}{0}{ }
+{378}{E:}{}{-4}{}{0}{ }
+{380}{Znikaj stąd.}{Znikaj stąd.}{}{}{}{ }
+{390}{G:}{G:}{}{}{}{ }
+{391}{Czyj to dom?}{}{5}{lf1 0}{395}{lf1 1 }
+{392}{Kto dom?}{}{-4}{lf1 0}{395}{ }
+{393}{Mam dla pana Batesa informacje od Klanu Czarnej Góry.}{}{5}{qb1013 1, gf 1007 1, qb1014 1, gf1024 0}{152}{ }
+{394}{E:}{}{1}{}{0}{ }
+{395}{Tu mieszka pan Bates, przemysłowiec.}{Tu mieszka pan Bates, przemysłowiec.}{}{}{}{ }
+{396}{Ja... uch... muszę porozmawiać z panem Batesem.}{}{5}{}{400}{ }
+{397}{Ja wejść?}{}{-4}{}{400}{ }
+{398}{E:}{}{1}{}{0}{ }
+{400}{[Obserwuje cię podejrzliwie.] A w jakiej sprawie?}{[Obserwuje cię podejrzliwie.] A w jakiej sprawie?}{}{}{}{ }
+{401}{Podziwiam jego pracę.}{}{5}{}{405}{ }
+{402}{Pracuję dla gazety.}{}{5}{}{407}{re -5 }
+{403}{Chcieć pogadać.}{}{-4}{}{405}{ }
+{404}{E:}{}{1}{}{0}{ }
+{405}{Pan Bates nie lubi spotykać się z ludźmi. Względy bezpieczeństwa. Proszę iść...}{Pan Bates nie lubi spotykać się z ludźmi. Względy bezpieczeństwa. Proszę iść...}{}{}{}{ }
+{406}{E:}{}{1}{}{0}{ }
+{407}{Więc powinieneś wiedzieć, że pan Bates nie lubi ludzi prasy. Życzę panu miłego dnia.}{Więc powinnaś wiedzieć, że pan Bates nie lubi ludzi prasy. Życzę pani miłego dnia.}{}{}{}{ }
+{408}{E:}{}{1}{}{0}{ }
+{415}{W takim razie powinieneś znać zasady. Żaden służący nie wchodzi na teren posesji bez stroju służbowego.}{W takim razie powinnaś znać zasady. Żaden służący nie wchodzi na teren posesji bez stroju służbowego.}{}{}{}{ }
+{416}{Ale mam na sobie strój służbowy.}{}{5}{}{425}{ }
+{417}{Ale ja mieć undur służbowy na sobie?}{}{-4}{}{425}{ }
+{425}{Mówię o tej hołocie, która się za tobą ciągnie. Bez stroju służbowego nie ma wstępu.}{Mówię o tej hołocie, która się za tobą ciągnie. Bez stroju służbowego nie ma wstępu.}{}{}{}{ }
+{426}{Oczywiście, jak mogliśmy o tym zapomnieć? Zaraz wrócimy.}{}{5}{}{0}{ }
+{427}{Dobra. Ja iść tera.}{}{-4}{}{0}{ }
+{428}{Tak czy inaczej, muszę zobaczyć się z panem Batesem.}{}{5}{}{27}{ }
+{429}{Ja musieć rozmawiać z Bejts!}{}{-4}{}{27}{ }
+{430}{G:}{G:}{}{}{}{ }
+{431}{Przychodzę na zastępstwo do służby.}{}{5}{}{415}{ }
+{432}{Moja sługa.}{}{-4}{}{415}{ }
+{440}{Wchodź.}{Wchodź.}{}{}{}{ }
+{441}{A:}{}{5}{qu1040 0}{-48}{ }
+{442}{A:}{}{5}{qa1040 1}{-48}{qu1040 6 }
+{443}{A:}{}{-4}{qu1040 0}{-48}{ }
+{444}{A:}{}{-4}{qa1040 1}{-48}{qu1040 6 }
+{450}{Cóż, powinieneś coś wiedzieć, "przyjacielu". Nasi ludzie obserwują Appleby'ego i wiem, że jesteś z nim powiązany. Po prostu się z tobą droczyłem... Teraz proponuję, żebyś zabrał stąd swój żałosny odwłok. Natychmiast.}{Cóż, powinnaś coś wiedzieć, "przyjaciółko". Nasi ludzie obserwują Appleby'ego i wiem, że jesteś z nim powiązana. Po prostu się z tobą droczyłem... Teraz proponuję, żebyś zabrała stąd swój żałosny odwłok. Natychmiast.}{}{}{}{ }
+{451}{Appleby? Próbował mnie zwerbować do sabotażu, ale spotkał się z odmową!}{}{5}{ch10, qb1041 2}{87}{qu1041 6 }
+{452}{Appleby? Próbował mnie zwerbować do sabotażu, ale spotkał się z odmową!}{}{5}{ch-9, qb1041 2}{107}{ }
+{453}{Uch... Nie mam pojęcia o czym mówisz!}{}{5}{qu1041 4}{107}{ }
+{455}{On chcieć by moja zabić silnik Bejtsa, ale moja odmówić!}{}{-4}{qb1041 2}{107}{qu1041 6 }
+{456}{Uch... Ja nie wiedzieć, o czym ty mówić...}{}{-4}{qu1041 4}{107}{ }
+{459}{E:}{}{1}{}{0}{ }
+{460}{Na pewno, "przyjacielu", ale powinieneś coś wiedzieć... Nasi ludzie obserwują Appleby'ego i wiem, że jesteś z nim powiązany.}{Na pewno, "przyjaciółko", ale powinnaś coś wiedzieć... Nasi ludzie obserwują Appleby'ego i wiem, że jesteś z nim powiązana.}{}{}{}{ }
+{461}{Appleby? Próbował mnie zwerbować do sabotażu, ale spotkał się z odmową!}{}{5}{ch10, qb1041 2}{87}{qu1041 6 }
+{462}{Appleby? Próbował mnie zwerbować do sabotażu, ale spotkał się z odmową!}{}{5}{ch-9, qb1041 2}{97}{ }
+{463}{Uch... Nie mam pojęcia, o czym mówisz!}{}{5}{qu1041 4}{107}{ }
+{465}{On chcieć ja zabić silnik Bejtsa, ale ja powiedzieć NIE!}{}{-4}{qb1041 2}{97}{ }
+{466}{Uch... Ja nie wiedzieć, o czym ty mówić...}{}{-4}{qu1041 4}{107}{ }
+{469}{E:}{}{1}{}{0}{ }
+

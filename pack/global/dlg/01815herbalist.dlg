@@ -1,0 +1,68 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{36}{}
+{3}{T:10}{}{1}{}{36}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{43}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{43}{}
+{6}{H:}{}{1}{}{36}{}
+{7}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{8}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{9}{E:}{}{1}{}{0}{}
+{10}{Wyczuwam, że jesteś wielkim czarownikiem. Jestem zaszczycona twoją wizytą, panie. Czym mogę służyć?}{Wyczuwam, że jesteś wielką czarodziejką. Jestem zaszczycona twoją wizytą, pani. Czym mogę służyć?}{}{}{}{re +10}
+{11}{B:}{}{1}{}{36}{}
+{12}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{43}{}
+{13}{Hę... Co ty tu mieć?}{}{-4}{}{43}{}
+{14}{T:10}{}{1}{}{36}{}
+{15}{H:}{}{1}{}{36}{}
+{16}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{17}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{18}{E:}{}{1}{}{0}{}
+{19}{I znów się spotykamy, o wielki. W czym mogę pomóc?}{I znów się spotykamy, o wielka. W czym mogę pomóc?}{}{}{}{}
+{20}{B:}{}{1}{}{36}{}
+{21}{T:10}{}{1}{}{36}{}
+{22}{C:}{}{1}{}{36}{}
+{23}{H:}{}{1}{}{36}{}
+{24}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{25}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{26}{E:}{}{1}{}{0}{}
+{27}{Wyczuwam otaczającą cię aurę technologii, panie. Jestem zaszczycona znajomością z kimś takim jak ty. Czym mogę służyć?}{Wyczuwam otaczającą cię aurę technologii, pani. Jestem zaszczycona znajomością z kimś takim jak ty. Czym mogę służyć?}{}{}{}{re +10}
+{28}{B:}{}{1}{}{36}{}
+{29}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{43}{}
+{30}{Hę... Co ty tu mieć?}{}{-4}{}{43}{}
+{31}{H:}{}{1}{}{36}{}
+{32}{T:10}{}{1}{}{36}{}
+{33}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{34}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{35}{E:}{}{1}{}{0}{}
+{36}{Czy jeszcze czegoś potrzebujesz?}{Czy jeszcze czegoś potrzebujesz?}{}{}{}{}
+{37}{B:}{}{1}{}{36}{}
+{38}{H:}{}{1}{}{36}{}
+{39}{T:10}{}{1}{}{36}{}
+{40}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{41}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{42}{E:}{}{1}{}{0}{}
+{43}{Sprzedaję tylko najlepsze zioła i warzone mikstury. Sama w odpowiednim momencie zbieram wszystkie rośliny, aby zapewnić niezrównaną siłę preparatów, a potem dokładnie suszę je w cieniu. Moje mieszanki sporządzam na podstawie starych rodzinnych przepisów przekazywanych od pokoleń. Czy mogę pomóc panu w czymś konkretnym?}{Sprzedaję tylko najlepsze zioła i warzone mikstury. Sama w odpowiednim momencie zbieram wszystkie rośliny, aby zapewnić niezrównaną siłę preparatów, a potem dokładnie suszę je w cieniu. Moje mieszanki sporządzam na podstawie starych rodzinnych przepisów przekazywanych od pokoleń. Czy mogę pomóc pani w czymś konkretnym?}{}{}{}{}
+{44}{B:}{}{1}{}{36}{}
+{45}{H:}{}{1}{}{36}{}
+{46}{T:10}{}{1}{}{36}{}
+{47}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{48}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{49}{E:}{}{1}{}{0}{}
+{50}{Czego chcesz, "panie"?}{Czego chcesz, "pani"?}{}{}{}{}
+{51}{B:}{}{1}{}{36}{}
+{52}{T:10}{}{1}{}{36}{}
+{53}{H:}{}{1}{}{36}{}
+{54}{C:}{}{1}{}{36}{}
+{55}{Czy możesz mnie wyszkolić na poziomie eksperckim w leczeniu?}{}{5}{tr10 -1}{36}{et10 58}
+{56}{Ja chcieć być eps...kert od leczenie.}{}{-4}{tr10 -1}{36}{et10 58}
+{57}{E:}{}{1}{}{0}{}
+{58}{Tak, panie. Prowadzę szkolenia z leczenia na poziomie eksperckim. Pobieram opłatę w wysokości 500 monet. Czy chcesz rozpocząć naukę?}{Tak, pani. Prowadzę szkolenia z leczenia na poziomie eksperckim. Pobieram opłatę w wysokości 500 monet. Czy chcesz rozpocząć naukę?}{}{}{}{}
+{59}{Tak, proszę.}{}{5}{$$500}{64}{}
+{60}{Najpierw muszę uzbierać trochę pieniędzy.}{}{5}{$$-499}{36}{}
+{61}{Eee... taaa.}{}{-4}{$$500}{64}{}
+{62}{Ja najpierw zdobyć pieniądze.}{}{-4}{$$-499}{36}{}
+{63}{F:}{}{1}{}{0}{}
+{64}{Dziękuję. [Bierze od ciebie pieniądze i tłumaczy ci najnowsze techniki leczenia] Twój trening dobiegł końca. Gratuluję, jesteś teraz ekspertem w leczeniu. Jeśli kiedyś będziesz chciał zostać mistrzem leczenia, będziesz musiał poszukać Fawn. Mieszka w Qintarze.}{Dziękuję. [Bierze od ciebie pieniądze i tłumaczy ci najnowsze techniki leczenia] Twój trening dobiegł końca. Gratuluję, jesteś teraz ekspertką w leczeniu. Jeśli kiedyś będziesz chciała zostać mistrzynią leczenia, będziesz musiała poszukać Fawn. Mieszka w Qintarze.}{}{}{}{$$-500, tr10 2, ru2170}
+{65}{Dziękuję.}{}{5}{}{36}{}
+{66}{Hę... Dzięki.}{}{-4}{}{36}{}
+{67}{E:}{}{-4}{}{0}{}
+

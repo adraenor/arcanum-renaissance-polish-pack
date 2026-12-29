@@ -1,0 +1,111 @@
+// These are class-based PC messages, said to female NPC's based on their
+// class.
+
+// Appreciation (thanks) messages start at 1000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{1000}{Dziękować.}
+
+// priest
+{1050}{Dziękować.}
+
+// wizard
+{1100}{Dziękować, straszna pani.}
+
+// technologist
+{1150}{Dziękować, pani pan.}
+
+// shopkeeper
+{1200}{Dzięki!}
+
+// guard
+{1250}{Dzięki!}
+
+// city_dweller
+{1300}{Dziękować, miła pani.}
+
+// villager
+{1350}{Dzięki, pani.}
+
+// beggar
+{1400}{Dzięki, stara pani.}
+
+// thief
+{1450}{Dzięki!}
+
+// bandit
+{1500}{Dzięki.}
+
+// Asking for rumors messages start at 2000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{2000}{Ty opowiedzieć mi plotka?}
+
+// priest
+{2050}{Ty powiedzieć, co nowego?}
+
+// wizard
+{2100}{Powiedzieć mi, co ludzie gadać?}
+
+// technologist
+{2150}{Co nowego, pani pan?}
+
+// shopkeeper
+{2200}{Co nowe się dziać? Powiedzieć mi?}
+
+// guard
+{2250}{Co za plotka, jakie nowiny?}
+
+// city_dweller
+{2300}{Wielkie miasto! Dużo się dziać! Ty mieć plotka?}
+
+// villager
+{2350}{Opowiedzieć mi plotka?}
+
+// beggar
+{2400}{Opowiedzieć mi plotka?}
+
+// thief
+{2450}{Ty teraz opowiedzieć mi plotka.}
+
+// bandit
+{2500}{Ty teraz opowiedzieć mi plotka?}
+
+
+// Insult messages start at 3000. Each class gets 50 messages starting
+// on multiples of 50
+
+// noble
+{3000}{Ty śmierdząca gęba!}
+
+// priest
+{3050}{Ty śmiesznie wyglądać.}
+
+// wizard
+{3100}{Ty blada gęba!}
+
+// technologist
+{3150}{Ty durna baba.}
+
+// shopkeeper
+{3200}{Ty brzydka, głupia baba.}
+
+// guard
+{3250}{Niedobra, głupia baba!}
+
+// city_dweller
+{3300}{Nie lubić ciebie, ty głupia baba!}
+
+// villager
+{3350}{Ty głupia głowo!}
+
+// beggar
+{3400}{Ty śmierdząca pani!}
+
+// thief
+{3450}{Ty durna orkamorda!}
+
+// bandit
+{3500}{Ty śmierdząca brzydka głowo! Ty głupia!}

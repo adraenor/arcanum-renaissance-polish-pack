@@ -1,0 +1,150 @@
+{1}{G:}{G:}{}{}{}{lf 15 0 , lf 14 0}
+{2}{Witam pana.  Czy mogę zapytać o pańskie imię i zajęcie?}{}{5}{lf1 0, re 41}{48}{}
+{3}{Czy mogę ci zająć chwilę czasu, Danielu?}{}{5}{lf1 1, re 41}{97}{}
+{4}{Panie!  Uważam, że ta obelga nie była wynikiem prowokacji z mojej strony.}{}{5}{lf1 0, re -40}{17}{}
+{5}{Proszę o wybaczenie, jeżeli coś w moim zachowaniu obraziło cię, Danielu.}{}{5}{lf1 1, re -40}{17}{}
+{6}{Postaram się przebrnąć przez twój labirynt pułapek.}{}{5}{qu1099 1}{89}{}
+{7}{Jeszcze nie udało mi się ukończyć twojego podziemnego labiryntu.}{}{5}{qu1099 2}{110}{}
+{8}{Udało mi się przeżyć twój labirynt pułapek i chcę otrzymać status Mistrza!}{}{5}{qu1099 3}{133}{}
+{9}{Kto ty być?}{}{-4}{lf1 0, re 41}{17}{}
+{10}{Oj, oj, @pcname@ zrobić źle?}{}{-4}{lf1 0, re -40}{17}{}
+{11}{Ja cię pytać coś, Daniell?}{}{-4}{lf1 1, re 41}{97}{}
+{12}{Ja przykro Daniell.  Ja nie chcieć złościć.}{}{-4}{lf1 1, re -40}{17}{}
+{13}{Ja chcieć przejść labyrint.}{}{-4}{qu1099 1}{89}{}
+{14}{Ja jeszcze nie przejść labyrint, Daniell.}{}{-4}{qu1099 2}{110}{}
+{15}{Ja przejść labirint Daniell!}{}{-4}{qu1099 3}{133}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Jestem bardzo zajętym człowiekiem.  Nie mam czasu na to, aby ktoś przeszkadzał mi bez celu!}{Jestem bardzo zajętym człowiekiem.  Nie mam czasu na to, aby ktoś mi przeszkadzał bez celu!}{}{}{}{}
+{18}{Ale chcę tylko zadać ci jedno czy dwa pytania. Nie zajmę ci dużo czasu.}{}{5}{lf1 0}{42}{re +5}
+{19}{Zacny panie, proszę tylko o chwilę pańskiego czasu.}{}{5}{lf1 0}{42}{re+15}
+{20}{Wiem, jaki jesteś zajęty, więc będę mówić bardzo zwięźle, Danielu.}{}{5}{lf1 1}{42}{re +5}
+{21}{Rozumiem, jak ważny jest czas, gdy żyje się tak krótko.}{}{5}{ra -1}{28}{re -5}
+{22}{A zdawałoby się, że tylko sobie stoisz, absolutnie nic nie robiąc!}{}{5}{ra 1}{28}{re-10}
+{23}{Eee... co?}{}{-4}{}{38}{re +2}
+{24}{Tak!  Czas!  Ty odpowiadać mi!}{}{-4}{}{28}{re -2}
+{25}{Ja zrobić źle?  Ja przykro.  Eee...  Ja zapytać coś?}{}{-4}{lf1 0}{42}{}
+{26}{Ja wie ty zajęty Daniell.  Ja pytać szybko?}{}{-4}{lf1 1}{42}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Lepiej uważaj na język, gdy ze mną rozmawiasz! Twoje zdrowie może od tego zależeć.}{Lepiej uważaj na język, gdy ze mną rozmawiasz! Twoje zdrowie może od tego zależeć.}{}{}{}{}
+{29}{Nie było moim zamiarem cię obrazić.  Przyjmij moje przeprosiny za to nieporozumienie.}{}{5}{lf1 0}{42}{re +5}
+{30}{Przepraszam za brak manier, Danielu.  Czy udzielisz mi odpowiedzi na moje pytania?}{}{5}{lf1 1}{42}{re +10}
+{31}{Grozisz mi?!  Mam dosyć tego zachowania, ludzka szumowino!}{}{5}{ra -1}{}{co, fl 41}
+{32}{Twój brak manier właśnie kosztował cię życie, głupcze.}{}{5}{ra 1}{}{co, fl 41}
+{33}{Ja przykro.  Ja nie chcieć złościć.  Eee... Ja zapytać coś?}{}{-4}{lf1 0}{42}{re +5}
+{34}{Ja przykro Daniell.  Ja nie chcieć złościć.}{}{-4}{lf1 1}{42}{re +10}
+{35}{Ty nie krzywdzić mój język.... Ja krzywdzić ciebie!}{}{-4}{}{}{co, fl 41}
+{36}{Yyy ...co?}{}{-4}{}{38}{re -5}
+{37}{E:}{}{1}{}{0}{}
+{38}{I jestem absolutnie pewien, że nie mam czasu dla przygłupów.  Zejdź mi z oczu!}{I jestem absolutnie pewien, że nie mam czasu dla przygłupów.  Zejdź mi z oczu!}{}{}{}{}
+{39}{Bardzo zły człowiek.  Zaraz jego zaboleć.}{}{-4}{}{}{co, fl 41}
+{40}{E:}{}{1}{}{0}{}
+{41}{[Wzdycha.]  Niektórzy uczą się tylko na bolesnych pomyłkach...}{[Wzdycha.]  Niektórzy uczą się tylko na bolesnych pomyłkach...}{}{}{}{}
+{42}{Cóż, muszę ci przyznać, że jesteś bardzo wytrwały. Dlaczego tak zawzięcie mi przeszkadzasz?}{Cóż, muszę ci przyznać, że jesteś bardzo wytrwała. Dlaczego tak zawzięcie mi przeszkadzasz?}{}{}{}{}
+{43}{Mam tylko jedno czy dwa pytania.  Po pierwsze, czy mogę zapytać, jak masz na imię?}{}{5}{lf1 0}{48}{re +2}
+{44}{Dziękuję, Danielu.  Mam parę pytań, jeśli łaska.}{}{5}{lf1 1}{97}{}
+{45}{Eee... jak ty mieć na imię?}{}{-4}{lf1 0}{48}{re +2}
+{46}{Dzięki, Daniell.  Ja tylko chcieć się coś zapytać.}{}{-4}{lf1 1}{97}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{To raczej proste.  Jestem Daniel McPherson, mistrz zastawiania i rozbrajania pułapek.  Może słyszałeś już o mojej legendarnej renomie?}{To raczej proste.  Jestem Daniel McPherson, mistrz zastawiania i rozbrajania pułapek.  Może słyszałaś już o mojej legendarnej renomie?}{}{}{}{lf1 1}
+{49}{Eee... ależ oczywiście.  Czym się tu zajmujesz?}{}{5}{}{56}{re -2}
+{50}{Ach, tak.  Twoje umiejętności są legendarne.  Czym się zajmujesz w Kaladonie?}{}{5}{}{56}{re +5}
+{51}{Miło mi cię poznać, Mistrzu Danielu.  Czy mogę jeszcze o coś zapytać?}{}{5}{}{97}{}
+{52}{Sprawdźmy, czy twoje umiejętności we władaniu bronią są coś warte!}{}{5}{}{}{re -10, co, fl 41}
+{53}{Eee... mhm. Eee... Co ty tu robić, Daniell?}{}{-4}{}{56}{}
+{54}{Och.  To dobrze.  Ja zapytać coś więcej?}{}{-4}{}{97}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{Posiadam i prowadzę największą firmę zajmującą się bezpieczeństwem w całym Królestwie. Nawet pałac królewski korzysta z moich usług na mocy umowy. Może słyszałeś o tym osławionym J.T. Morganie, Mistrzu otwierania zamków? Cóż, dzięki jednej z moich pułapek schwytano go, kiedy próbował nielegalnie wejść do pałacu kilka miesięcy temu. Jestem najlepszy w tej branży.}{Posiadam i prowadzę największą firmę zajmującą się bezpieczeństwem w całym Królestwie. Nawet pałac królewski korzysta z moich usług na mocy umowy. Może słyszałaś o tym osławionym J.T. Morganie, Mistrzu otwierania zamków? Cóż, dzięki jednej z moich pułapek schwytano go, kiedy próbował nielegalnie wejść do pałacu kilka miesięcy temu. Jestem najlepszy w tej branży.}{}{}{}{lf2 1}
+{57}{Imponujące. To musi być wielki zaszczyt, że twoje usługi cieszą się takim popytem.}{}{5}{}{64}{re +2}
+{58}{W jaki sposób zdobyłeś swe wielkie umiejętności, jeśli chodzi o pułapki?}{}{5}{}{68}{}
+{59}{Twoje zdolności są zaiste imponujące.  Mam jeszcze jedno pytanie...}{}{5}{}{97}{}
+{60}{Broń się, nadęty oprawco złodziei!}{}{5}{}{}{co, fl 41}
+{61}{Fajno.  A skond ty taki dobry?}{}{-4}{}{68}{}
+{62}{To dobrze.  Ja cię pytać coś więcej?}{}{-4}{}{97}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Tak, moim obowiązkiem jest dopilnować, byśmy pozostali najlepsi. Będąc Mistrzem Pułapek, mogę uczyć naszych pracowników technik nieznanych konkurencji.}{Tak, moim obowiązkiem jest dopilnować, byśmy pozostali najlepsi. Będąc Mistrzem Pułapek, mogę uczyć naszych pracowników technik nieznanych konkurencji.}{}{}{}{}
+{65}{Wyobrażam sobie.  W jaki sposób tak bardzo się wyspecjalizowałeś?}{}{5}{}{68}{}
+{66}{K:}{}{5}{}{97}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Byłem niezłym urwisem, gdy byłem młodszy. Zawsze się gdzieś wkradałem, dostając się do miejsc, w których nie powinno mnie być. Nigdy nic nie kradłem, uwielbiałem tylko dreszcz emocji przy wkradaniu się w zabronione miejsca. W ten sposób nauczyłem się omijać wszelkiego rodzaju pułapki. Posiadam wiedzę o rzeczach, o których większości ekspertów nawet się nie śniło.}{Byłem niezłym urwisem, gdy byłem młodszy. Zawsze się gdzieś wkradałem, dostając się do miejsc, w których nie powinno mnie być. Nigdy nic nie kradłem, uwielbiałem tylko dreszcz emocji przy wkradaniu się w zabronione miejsca. W ten sposób nauczyłem się omijać wszelkiego rodzaju pułapki. Posiadam wiedzę o rzeczach, o których większości ekspertów nawet się nie śniło.}{}{}{}{}
+{69}{Jak udaje ci się utrzymywać świetną formę teraz, kiedy już dorosłeś?}{}{5}{}{73}{}
+{70}{W jaki sposób zdobywasz wiedzę o nowych wynalazkach?}{}{5}{}{73}{}
+{71}{Jak ty to robić, że dalej być najlepszy, Daniell?}{}{-4}{}{73}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Aby utrzymać się w formie i mieć pewność, że moje usługi nadal będą pożądane, skonstruowałem labirynt pułapek w piwnicy pod moim domem.  Jest bardzo pomysłowy.  By był wyjątkowo trudny, wyposażyłem go w każdą technologiczną pułapkę dostępną na rynku i dodałem kilka moich własnych przebiegłych wynalazków.}{Aby utrzymać się w formie i mieć pewność, że moje usługi nadal będą pożądane, skonstruowałem labirynt pułapek w piwnicy pod moim domem.  Jest bardzo pomysłowy.  By był wyjątkowo trudny, wyposażyłem go w każdą technologiczną pułapkę dostępną na rynku i dodałem kilka moich własnych przebiegłych wynalazków.}{}{}{}{lf3 1}
+{74}{Ten twój labirynt jest na pewno bardzo pomocny w szkoleniu pracowników.}{}{5}{}{79}{}
+{75}{To brzmi niebezpiecznie.  Czy wykorzystujesz go do szkoleń?}{}{5}{}{79}{}
+{76}{Och.  To brzmieć niebezpieczny.  Ty tam uczyć pracowniki?}{}{-4}{}{79}{}
+{77}{K:}{}{1}{}{97}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Zazwyczaj nie używam go do szkolenia, gdyż nie ma tam żadnych mechanizmów bezpieczeństwa.  To bardzo śmiercionośne ćwiczenie, chociaż muszę przyznać, że utrzymuje mnie w pierwszorzędnej formie.}{Zazwyczaj nie używam go do szkolenia, gdyż nie ma tam żadnych mechanizmów bezpieczeństwa.  To bardzo śmiercionośne ćwiczenie, chociaż muszę przyznać, że utrzymuje mnie w pierwszorzędnej formie.}{}{}{}{}
+{80}{Rozumiem.  Czego byś potrzebował, by wyszkolić mnie na Mistrza?}{}{5}{tr15 2, tr15 -2}{84}{re +2}
+{81}{Ty mnie szkolić na Mistrz?}{}{-4}{tr15 2, tr15 -2}{84}{re +2}
+{82}{K:}{}{1}{}{97}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Cóż, widzę, że masz już stopień Eksperta. Jeżeli chcesz osiągnąć mistrzostwo w zastawianiu i rozbrajaniu pułapek, wyszkolę cię. Jednak, jak już mówiłem, jestem w tej chwili bardzo zajęty pracą nad nowym systemem zabezpieczeń w pałacu. Normalnie sam bym cię sprawdził, ale z powodu napiętego terminarza jestem zmuszony zaproponować ci inne rozwiązanie.}{Cóż, widzę, że masz już stopień Eksperta. Jeżeli chcesz osiągnąć mistrzostwo w zastawianiu i rozbrajaniu pułapek, wyszkolę cię. Jednak, jak już mówiłem, jestem w tej chwili bardzo zajęty pracą nad nowym systemem zabezpieczeń w pałacu. Normalnie sam bym cię sprawdził, ale z powodu napiętego terminarza jestem zmuszony zaproponować ci inne rozwiązanie.}{}{}{}{}
+{85}{Rozumiem, że nie masz czasu. Co proponujesz w zamian?}{}{5}{}{89}{re +2}
+{86}{Uważam, że skoro jesteś Mistrzem, przede wszystkim powinieneś pomagać uczniom!}{}{5}{}{89}{re -5}
+{87}{Co ja robić?}{}{-4}{}{89}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Jeżeli uda ci się z powodzeniem przemierzyć cały labirynt pułapek, który stworzyłem w swojej piwnicy, przyznam ci tytuł Mistrza.  Ale jeśli chcesz wybrać tę opcję, bądź świadom niebezpieczeństw związanych z tym zadaniem oraz zagrożenia, jakim jest labirynt dla twojego życia.}{Jeżeli uda ci się z powodzeniem przemierzyć cały labirynt pułapek, który stworzyłem w swojej piwnicy, przyznam ci tytuł Mistrza.  Ale jeśli chcesz wybrać tę opcję, bądź świadoma niebezpieczeństw związanych z tym zadaniem oraz zagrożenia, jakim jest labirynt dla twojego życia.}{}{}{}{qu1099 1}
+{90}{Pozwól, że jeszcze nad tym pomyślę...}{}{5}{}{0}{}
+{91}{Podejmę się tego wyzwania.}{}{5}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{92}{Przygotowania mam za sobą, czas przystąpić do wyzwania.}{}{5}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{93}{Ja pomyślić najpierw, Daniell.}{}{-4}{}{0}{}
+{94}{Dobra.  Ja zrobić.}{}{-4}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{95}{Dobra.  Ja zrobić.}{}{-4}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{96}{E:}{}{1}{}{0}{}
+{97}{[Wzdycha.]  Czego sobie życzysz?  I proszę, załatwmy to szybko.}{[Wzdycha.]  Czego sobie życzysz?  I proszę, załatwmy to szybko.}{}{}{}{}
+{98}{C:}{}{1}{}{97}{}
+{99}{Czym się zajmujesz?}{}{5}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{100}{Chcę zostać mistrzem w zastawianiu i rozbrajaniu pułapek.}{}{5}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{101}{Chcę zostać mistrzem w zastawianiu i rozbrajaniu pułapek.}{}{5}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{102}{Chcę zostać mistrzem w zastawianiu i rozbrajaniu pułapek.}{}{5}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{103}{Chcę tylko jeszcze raz ci podziękować za szkolenie.}{}{5}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{104}{Co ty tu robić?}{}{-4}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{105}{Ja chcieć być miszcz w zastawiać i rozbrajać pułapki.}{}{-4}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{106}{Ja chcieć być miszcz w zastawiać i rozbrajać pułapki.}{}{-4}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{107}{Ja chcieć być miszcz w zastawiać i rozbrajać pułapki.}{}{-4}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{108}{Ja chcieć jeszcze raz powiedzieć dziękuję za nauczenie, Daniell.}{}{-4}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{109}{E:}{}{1}{}{0}{}
+{110}{Proszę, nie zawracaj mi głowy, dopóki nie ukończysz labiryntu.  Jak już ci mówiłem, zlecenie w pałacu wymaga całej mojej uwagi!}{Proszę, nie zawracaj mi głowy, dopóki nie ukończysz labiryntu.  Jak już ci mówiłem, zlecenie w pałacu wymaga całej mojej uwagi!}{}{}{}{}
+{111}{K:}{}{1}{}{97}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Jestem, oczywiście, w pełni zdolny cię wyszkolić.  Jednakże jestem bardzo zajęty wykańczaniem zlecenia w pałacu.}{Jestem, oczywiście, w pełni zdolny cię wyszkolić.  Jednakże jestem bardzo zajęty wykańczaniem zlecenia w pałacu.}{}{}{}{}
+{114}{Tylko ty posiadasz takie umiejętności.  Proszę, czy będziesz mnie szkolił?}{}{5}{}{145}{re +2}
+{115}{Nie masz czasu na szkolenie mnie?!  Obawiam się, że pomyliłeś priorytety!}{}{5}{}{121}{re -5}
+{116}{Plosem? Tylko ty móc mnie nauczyć, Daniell...}{}{-4}{}{145}{re +2}
+{117}{Nie ma czas?  To niedobre!  Ty mnie uczyć teraz, Daniell!}{}{-4}{}{121}{re -5}
+{118}{K:}{}{1}{}{97}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Jeśli twoim życzeniem jest śmierć, to niech tak będzie...  Głupie stworzenie.}{Jeśli twoim życzeniem jest śmierć, to niech tak będzie...  Głupie stworzenie.}{}{}{}{}
+{121}{Twoje nastawienie pozostawia wiele do życzenia. Lepiej przemyśl swoje słowa, bo poniesiesz konsekwencje!}{Twoje nastawienie pozostawia wiele do życzenia. Lepiej przemyśl swoje słowa, bo poniesiesz konsekwencje!}{}{}{}{}
+{122}{Przepraszam. To było z mojej strony za wiele. Wybacz mi.}{}{5}{}{89}{re +5}
+{123}{K:}{}{1}{}{97}{}
+{124}{Zmierz się z tymi konsekwencjami!}{}{5}{}{}{co, fl 120}
+{125}{Ja przykro... ja sie tylko zezłościć.  Ja być teraz całkiem miło...}{}{-4}{}{89}{re +5}
+{126}{A ty się z tym zmierzyć, wstręciuch!}{}{-4}{}{}{co, fl 120}
+{127}{E:}{}{1}{}{0}{re -2}
+{128}{Podziwiam twoją żądzę wiedzy.  Jednak zanim będę mógł cię czegoś nauczyć, musisz najpierw zostać Ekspertem w tej dziedzinie, @pcname@.}{Podziwiam twoją żądzę wiedzy.  Jednak zanim będę mógł cię czegoś nauczyć, musisz najpierw zostać Ekspertem w tej dziedzinie, @pcname@.}{}{}{}{}
+{129}{K:}{}{1}{}{97}{}
+{130}{Poszukam kogoś, kto mnie wyszkoli, i wtedy wrócę. Do widzenia, Danielu.}{}{5}{}{0}{}
+{131}{Ja ćwiczyć i potem wrócić.  Pa-pa, Daniell.}{}{-4}{}{0}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{Wspaniała robota! Cieszy mnie, że udało ci się sprostać temu wyzwaniu. Oprócz nadania ci tytułu Mistrza w zastawianiu i rozbrajaniu pułapek, pozwól, że podaruję ci te oto rzadkie Okulary Kłusownika. To mała premia za twoją ciężką pracę. Było mi bardzo przyjemnie, ale teraz muszę wrócić do swoich obowiązków, @pcname@.}{Wspaniała robota! Cieszy mnie, że udało ci się sprostać temu wyzwaniu. Oprócz nadania ci tytułu Mistrzyni w zastawianiu i rozbrajaniu pułapek, pozwól, że podaruję ci te oto rzadkie Okulary Kłusownika. To mała premia za twoją ciężką pracę. Było mi bardzo przyjemnie, ale teraz muszę wrócić do swoich obowiązków, @pcname@.}{}{}{}{qu1099 4, tr15 3, in -2815, rq2174, rp1022}
+{134}{Dziękuję ci, Danielu. }{}{5}{}{0}{}
+{135}{Twój labirynt był prawdziwym wyzwaniem.  Dziękuję.}{}{5}{}{0}{re +5}
+{136}{Myślę, że powinien istnieć tylko jeden Mistrz... JA!}{}{5}{}{}{co, fl 120}
+{137}{Dzięki, Daniell.}{}{-4}{}{0}{}
+{138}{Ja myśleć być tylko jeden Mistrz... JA!}{}{-4}{}{}{co, fl 120}
+{139}{E:}{}{1}{}{0}{}
+{140}{Do labiryntu wchodzi się przez zapadnię koło biblioteczki. Oto klucz.  Kiedy już ukończysz labirynt, drzwi wyjściowe zaprowadzą cię do tego pokoju, a wtedy nagrodzę cię tytułem Mistrza.  Życzę powodzenia, @pcname@.}{Do labiryntu wchodzi się przez zapadnię koło biblioteczki. Kiedy już ukończysz labirynt, drzwi wyjściowe zaprowadzą cię do tego pokoju, a wtedy nagrodzę cię tytułem Mistrzyni. Życzę powodzenia, @pcname@.}{}{}{}{lf 5 1, in -4426}
+{141}{Wrócę niedługo.}{}{5}{}{0}{}
+{142}{Ja tu wrócić.}{}{-4}{}{0}{}
+{143}{K:}{}{1}{}{97}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{Podziwiam twoją żądzę wiedzy. Jesteś już na poziomie Eksperta, to godne pochwały. Jednakże, zanim będziesz mógł rozpocząć szkolenie na Mistrza, musisz poprawić swoje umiejętności. Wróć, gdy już ci się to uda.}{Podziwiam twoją żądzę wiedzy. Jesteś już na poziomie Eksperta, to godne pochwały. Jednakże, zanim będziesz mogła rozpocząć szkolenie na Mistrzynię, musisz poprawić swoje umiejętności. Wróć, gdy już ci się to uda.}{}{}{}{}
+{146}{K:}{}{1}{}{97}{}
+{147}{Poprawię się i wrócę jak najszybciej, Danielu.}{}{5}{}{0}{}
+{148}{Ja się lepszyć i wtedy wrócić.  Dzięki, Daniell.}{}{-4}{}{0}{}
+{149}{E:}{}{1}{}{0}{}
+

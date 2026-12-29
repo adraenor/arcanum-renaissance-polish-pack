@@ -1,0 +1,253 @@
+{1}{CZEGO chcesz?}{CZEGO chcesz?}{}{}{}{}
+{2}{Jak cię zwą, panie?}{}{5}{lf1 0}{21}{}
+{4}{Witaj, Tollo.  Znajdziesz dla mnie chwilę czasu?}{}{5}{lf1 1}{48}{}
+{6}{Eeee... Kto ty?}{}{-4}{lf1 0}{21}{}
+{7}{Cześć Tollo!  Ja móc ci zadać kilka pytań?}{}{-4}{lf1 1}{48}{}
+{8}{E:}{}{1}{}{0}{}
+{21}{Ja?  Jak mi na imię?  Mógłbym zapytać cię dokładnie o to samo, chłopcze!  Powiesz pewnie, że tak sobie tu spacerujesz dla przyjemności, pośród Dernholmskich Lochów, co?  Niech to cholera!  Kogo to obchodzi, jak mnie czy ciebie zwą?  Tu, na dole, nie ma to żadnego znaczenia...}{Ja?  Jak mi na imię?  Mógłbym zapytać cię dokładnie o to samo, panienko!  Powiesz pewnie, że tak sobie tu spacerujesz dla przyjemności, pośród Dernholmskich Lochów, co?  Niech to cholera!  Kogo to obchodzi, jak mnie czy ciebie zwą?  Tu, na dole, nie ma to żadnego znaczenia...}{}{}{}{}
+{22}{Może jednak ma.  Szukam kogoś...}{}{5}{}{58}{}
+{23}{Wygląda na to, że długo już tu przebywasz, panie...}{}{5}{}{30}{}
+{24}{Nie podoba mi się twoja postawa, niziołku...}{}{5}{}{36}{}
+{26}{Uch... Ja musieć ktoś znaleźć!}{}{-4}{}{58}{}
+{27}{Twoje słowa mnie wkurzać, mały człowieczek. Ja cię nie lubić...}{}{-4}{}{36}{re -5}
+{28}{E:}{}{1}{}{0}{}
+{30}{Ja?  Wystarczająco długo.  Tu nawet dziesięć sekund może być wiecznością, jeśli rozumiesz, co mam na myśli, chłopcze.  Muszę jednak przyznać, że... pobyt tu, w porównaniu do wielu innych miejsc, jakie miałem okazję odwiedzić, to wręcz wakacje...  [Jego oczy odbiegają hen, w odległym kierunku.]  Taaa, cholerne letnie wakacje...}{Ja?  Wystarczająco długo.  Tu nawet dziesięć sekund może być wiecznością, jeśli rozumiesz, co mam na myśli, panienko.  Muszę jednak przyznać, że... pobyt tu, w porównaniu do wielu innych miejsc, jakie miałem okazję odwiedzić, to wręcz wakacje...  [Jego oczy odbiegają hen, w odległym kierunku.]  Taaa, cholerne letnie wakacje...}{}{}{}{}
+{31}{To ciekawe.  SZUKAM pewnego niziołka, który był w pewnym miejscu...}{}{5}{}{71}{}
+{33}{Uch... Ja musieć ktoś znaleźć!  Nizioła!}{}{-4}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{36}{No i?  Co masz zamiar w związku z tym ZROBIĆ, chłopcze?  Dawno już bym gryzł ziemię, gdybym nie wiedział, jak sobie radzić w bójce.  Chcesz ze mną zadrzeć, co?}{No i?  Co masz zamiar w związku z tym ZROBIĆ, panienko?  Dawno już bym gryzł ziemię, gdybym nie wiedział, jak sobie radzić w bójce.  Chcesz ze mną zadrzeć, co?}{}{}{}{}
+{37}{Oczywiście, że nie.  Wybacz, jeśli me słowa cię uraziły...}{}{5}{}{44}{re +5}
+{38}{Nie. Mam właśnie zamiar coś ZAKOŃCZYĆ, kurduplu...}{}{5}{}{}{co, fl 103}
+{40}{Uch... nie!  Ja nie chcieć ty być zły...}{}{-4}{}{44}{re +5}
+{41}{Mnie męczyć twoje gadanie.  Ty być mały i ja cię zabić...}{}{-4}{}{}{co, fl 103}
+{42}{E:}{}{1}{}{0}{}
+{44}{Teraz już lepiej, chłopcze.  Bądź dalej taki rozsądny, a może przeżyjesz tu jeszcze parę minut.  A tak w ogóle to co tu robisz?}{Teraz już lepiej, panienko.  Bądź dalej taka rozsądna, a może przeżyjesz tu jeszcze parę minut.  A tak w ogóle to co tu robisz?}{}{}{}{}
+{45}{Szukam kogoś...}{}{5}{}{58}{}
+{46}{Uch... Ja musieć ktoś znaleźć!}{}{-4}{}{58}{}
+{48}{Taa... Tylko się streszczaj...}{Taa... Tylko się streszczaj...}{}{}{}{}
+{49}{Przysłał mnie tu K'an Hua... Mam ci pomóc w ucieczce...}{}{5}{lf1 1}{79}{}
+{50}{K'an Hua chce ci złożyć pewną propozycję... Związaną z Vendigroth...}{}{5}{lf3 1}{121}{}
+{51}{Mógłbyś mi opowiedzieć o swoim pobycie w Vendigroth?}{}{5}{lf4 1}{130}{}
+{53}{Uch... Kan Ha mnie wysłać ja ci pomóc uciec!}{}{-4}{lf1 1}{79}{}
+{54}{Kan Ha chcieć, żeby ja i ty się porozumieć... Ty mi pomóc w Wendigrot... }{}{-4}{lf3 1}{121}{}
+{55}{Czemu ty nie lubieć We-ndi-gro-th...?}{}{-4}{lf4 1}{130}{}
+{56}{E:}{}{1}{}{0}{}
+{58}{No, cholernego czasu na pewno ci nie zabraknie, przyjacielu!  W tym miejscu... tylko czas masz!  Ja, rzecz jasna, większość swojego spędzam na zabijaniu różnych takich... czy to paskudnych stworzeń, czy wścibskich współwięźniów.  [Obrzuca cię surowym spojrzeniem.]  Wszystko mi jedno, byle dali mi spokój...}{No, cholernego czasu na pewno ci nie zabraknie, moja droga!  W tym miejscu... tylko czas masz!  Ja, rzecz jasna, większość swojego spędzam na zabijaniu różnych takich... czy to paskudnych stworzeń, czy wścibskich współwięźniów.  [Obrzuca cię surowym spojrzeniem.]  Wszystko mi jedno, byle dali mi spokój...}{}{}{}{}
+{59}{Hmm.  Osobnik, którego szukam, jest niziołkiem...}{}{5}{}{71}{}
+{60}{Wygląda na to, że długo już tu przebywasz, panie...}{}{5}{}{30}{}
+{61}{Mam nadzieję, że mi teraz nie grozisz, łotrze...}{}{5}{}{66}{re -5}
+{63}{Uch... Ja szukać kogoś, kto się zwać To-l-lo Un-n-der-hil-l...}{}{-4}{}{75}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{A co, jeśli to ja nim jestem, CHŁOPCZE? [Niziołek uśmiecha się złowrogo, w jego oczach pojawia się błysk szaleństwa.]  Myślisz, że łatwo ci przyjdzie pokonać tego niziołka?  Cholera, nim zjadłem dziś śniadanie, zdążyłem zabić kilku łajdaków znacznie groźniejszych od ciebie.  No?  Co ty na to, CHŁOPCZE?}{A co, jeśli to ja nim jestem, panienko? [Niziołek uśmiecha się złowrogo, w jego oczach pojawia się błysk szaleństwa.]  Myślisz, że łatwo ci przyjdzie pokonać tego niziołka?  Cholera, nim zjadłem dziś śniadanie, zdążyłem zabić kilku łajdaków znacznie groźniejszych od ciebie.  No?  Co ty na to, panienko?}{}{}{}{}
+{67}{To były twoje ostatnie słowa, niziołczy śmieciu...}{}{5}{}{}{co, fl 103}
+{68}{Proszę, wybacz mi.  Szukam pewnego niziołka...}{}{5}{}{71}{re +5}
+{69}{E:}{}{5}{}{0}{}
+{71}{[Spogląda na ciebie z rezerwą.]  Niziołka, powiadasz?  A co mężczyzna taki jak ty robi tu na dole, szukając jakiegoś niziołka?  [Cofa się o krok, po czym maca złowrogo wyglądający sztylet u pasa.]  Czyżbyś chciał wyrównać jakieś stare porachunki...?}{[Spogląda na ciebie z rezerwą.]  Niziołka, powiadasz?  A co dziewczyna taka jak ty robi tu na dole, szukając jakiegoś niziołka?  [Cofa się o krok, po czym maca złowrogo wyglądający sztylet u pasa.]  Czyżbyś chciała wyrównać jakieś stare porachunki...?}{}{}{}{}
+{72}{Nie.  Nic z tych rzeczy.  Szukam Tollo Underhilla...}{}{5}{}{75}{}
+{73}{Uch... Ja szukać kogoś, kto się zwać To-l-lo Un-n-der-hil-l...}{}{-4}{}{75}{}
+{75}{[Przygląda ci się uważnie, po czym wyciąga sztylet z pochwy.]  To ja jestem Tollo Underhill, chłopcze.  A kim ty jesteś, żeby mnie szukać?}{[Przygląda ci się uważnie, po czym wyciąga sztylet z pochwy.]  To ja jestem Tollo Underhill, panienko.  A kim ty jesteś, żeby mnie szukać?}{}{}{}{lf1 1}
+{76}{Przysłał mnie tu K'an Hua. Mam cię uwolnić z więzienia...}{}{5}{}{79}{re +5}
+{77}{Uch... Kan Ha mnie wysłać i ja cię stąd wydostać!  Wydostać!}{}{-4}{}{79}{}
+{79}{K'an Hua!  Ten bezlitosny, zdradziecki skurwysyn...! Chwila, powiedziałeś, że przysłał cię tu, żebyś mnie uwolnił?}{K'an Hua!  Ten bezlitosny, zdradziecki skurwysyn...! Chwila, powiedziałaś, że przysłał cię tu, żebyś mnie uwolniła?}{}{}{}{}
+{80}{Tak.}{}{5}{}{84}{re +5}
+{81}{Być może.  I dobrze ci radzę - okaż nieco więcej szacunku...}{}{5}{}{88}{re -5}
+{82}{Taa!}{}{-4}{}{84}{}
+{84}{Cóż, to zmienia postać rzeczy!   Na swój sposób zawsze darzyłem sympatią tego zakręconego cholernika.  Mimo iż to, że jest na wskroś zły, jest jasne jak słońce... Ale... chwila!   Przecież stary K'an Hua nie przysłałby cię tutaj, żebyś mnie uwolnił, z czystej dobroci serca... Zbyt dobrze go znam.  Ile mi przyjdzie za to zapłacić?}{Cóż, to zmienia postać rzeczy!   Na swój sposób zawsze darzyłem sympatią tego zakręconego cholernika.  Mimo iż to, że jest na wskroś zły, jest jasne jak słońce... Ale... chwila!   Przecież stary K'an Hua nie przysłałby cię tutaj, żebyś mnie uwolniła, z czystej dobroci serca... Zbyt dobrze go znam.  Ile mi przyjdzie za to zapłacić?}{}{}{}{}
+{85}{Jesteś jedyną osobą, która przebywała w Vendigroth i wróciła stamtąd żywa...}{}{5}{}{121}{}
+{86}{On mówić ty móc mi pomóc w We-ndi-gro-th...?}{}{-4}{}{121}{}
+{88}{[Tollo spluwa na ziemię, tuż obok twych stóp.]  Taaa?  Tak sądzisz, chłopcze?  Skąd ci to przyszło do głowy, że możesz decydować o tym, co Tollo Underhill, najbardziej bezwzględny złodziej wszech czasów, może mówić, a czego nie?}{[Tollo spluwa na ziemię, tuż obok twych stóp.]  Taaa?  Tak sądzisz, panienko?  Skąd ci to przyszło do głowy, że możesz decydować o tym, co Tollo Underhill, najbardziej bezwzględny złodziej wszech czasów, może mówić, a czego nie?}{}{}{}{}
+{89}{Dlatego, iż lepiej znam się na złodziejskim rzemiośle, niż ty kiedykolwiek będziesz się znać, Underhillu...}{}{5}{}{-14}{}
+{90}{Ponieważ jestem śmiertelnie groźną osobą, Underhillu.  Czyż to nie oczywiste...?}{}{5}{}{-24}{}
+{93}{Ech...  Przepraszam.  Masz przecież prawo do wyrażania własnych opinii...}{}{5}{}{105}{}
+{94}{E:}{}{5}{}{0}{}
+{97}{[Niziołek przysuwa się o krok bliżej, na jego twarzy pojawia się szyderczy uśmiech.]  Chyba nie potrafisz poprzeć swoich przechwałek czynami, chłopcze.  Daję ci jeszcze jedną szansę... Nikt nie będzie mówił Tollowi Underhillowi, co ma robić, a czego nie. Ot co!  Czy to jasne, CHŁOPCZE?}{[Niziołek przysuwa się o krok bliżej, na jego twarzy pojawia się szyderczy uśmiech.]  Chyba nie potrafisz poprzeć swoich przechwałek czynami, PANIENKO?  Daję ci jeszcze jedną szansę... Nikt nie będzie mówił Tollowi Underhillowi, co ma robić, a czego nie. Ot co!  Czy to jasne, PANIENKO?}{}{}{}{}
+{99}{Tak, jasne.  A teraz omówmy warunki twojego uwolnienia...}{}{5}{}{118}{re +5}
+{100}{Z kogoś tak przemądrzałego jak ty nie będzie żadnego pożytku.  Szykuj się na śmierć...}{}{5}{}{}{co, fl 103}
+{101}{E:}{}{5}{}{0}{}
+{103}{Nikt nie będzie się w taki sposób zwracał do Tolla Underhilla, ty świnio!    Szykuj się na śmierć!}{Nikt nie będzie się w taki sposób zwracał do Tolla Underhilla, ty suko!    Szykuj się na śmierć!}{}{}{}{}
+{105}{Taa. I dobrze to sobie zapamiętaj, chłopcze.  Inaczej zamknę ci tę twoją gębę, jeśli jeszcze coś głupiego się z niej wydostanie.  Rozumiemy się, CHŁOPCZE?}{Taa. I dobrze to sobie zapamiętaj, panienko.  Inaczej zamknę ci tę twoją gębę, jeśli jeszcze coś głupiego się z niej wydostanie.  Rozumiemy się, PANIENKO?}{}{}{}{}
+{106}{Tak. Co się zaś tyczy warunków twojego uwolnienia...}{}{5}{}{118}{re +5}
+{108}{[Cofa się nieco. Wygląda na to, że ci wierzy.]  Dobra.  Nawet już słowem nie wspomnę o starym K'an Hua.  Czego chce w zamian za to, że wyzwoli mnie z tego przeklętego piekła?}{[Cofa się nieco. Wygląda na to, że ci wierzy.]  Dobra.  Nawet już słowem nie wspomnę o starym K'an Hua.  Czego chce w zamian za to, że wyzwoli mnie z tego przeklętego piekła?}{}{}{}{lf3 1}
+{109}{Jesteś jedyną osobą, która przebywała w Vendigroth i wróciła stamtąd żywa...}{}{5}{}{121}{}
+{118}{Taa... Czego ten cholerny łajdak oczekuje w zamian?  Za każdą rzecz, w której ten naznaczony złem diabeł macza swoje palce, trzeba słono zapłacić... }{Taa... Czego ten cholerny łajdak oczekuje w zamian?  Za każdą rzecz, w której ten naznaczony złem diabeł macza swoje palce, trzeba słono zapłacić... }{}{}{}{lf3 1}
+{119}{Jesteś jedyną osobą, która przebywała w Vendigroth i wróciła stamtąd żywa...}{}{5}{}{121}{}
+{121}{Vendigroth?  Niech to cholera!  Czyżby ten mroczny elf do szczętu zwariował?  Masz choćby blade pojęcie, ile się z tego powodu wycierpiałem?  Po części właśnie dlatego tu teraz jestem!}{Vendigroth?  Niech to cholera!  Czyżby ten mroczny elf do szczętu zwariował?  Masz choćby blade pojęcie, ile się z tego powodu wycierpiałem?  Po części właśnie dlatego tu teraz jestem!}{}{}{}{lf4 1}
+{122}{Co masz na myśli?  Co się stało?}{}{5}{}{130}{}
+{124}{Słuchaj, Tollo... To już twoja sprawa.  Oto, czego oczekuję...}{}{5}{}{156}{}
+{125}{E:}{}{5}{}{0}{}
+{126}{Uch... Czemu ty nie lubieć Wendigrot...?}{}{-4}{}{130}{}
+{127}{Uch... Ty nie musieć tam iść. Ja potrzebować twoja pomoc...}{}{-4}{}{156}{}
+{130}{Przemierzałem kiedyś Pustkowia Vendigroth z moim dawnym gangiem... Grupką najtwardszych bandziorów, na jakich można się natknąć.  Któregoś dnia natrafiliśmy tam na ruiny starego, bardzo starego miasta.  Do tego ogromnego - większego niż wszystko, co miałem okazję oglądać... Ciągnęło się na wiele mil...  I żadna z map o nim nie wspominała...}{Przemierzałem kiedyś Pustkowia Vendigroth z moim dawnym gangiem... Grupką najtwardszych bandziorów, na jakich można się natknąć.  Któregoś dnia natrafiliśmy tam na ruiny starego, bardzo starego miasta.  Do tego ogromnego - większego niż wszystko, co miałem okazję oglądać... Ciągnęło się na wiele mil...  I żadna z map o nim nie wspominała...}{}{}{}{}
+{131}{No i?  Co się stało?}{}{5}{}{134}{}
+{132}{Uch...}{}{-4}{}{134}{}
+{134}{Pod miastem ciągnął się w nieskończoność labirynt tuneli i jaskiń... Praktycznie drugie miasto.   Zapuściliśmy się głęboko pod ziemię - głębiej, niż w przypadku innych tego typu miejsc, jakie wcześniej odwiedzaliśmy. Po czym, gdy już to dostrzegliśmy, zaczęły się pojawiać... [Wstrząsają nim dreszcze.]}{Pod miastem ciągnął się w nieskończoność labirynt tuneli i jaskiń... Praktycznie drugie miasto.   Zapuściliśmy się głęboko pod ziemię - głębiej, niż w przypadku innych tego typu miejsc, jakie wcześniej odwiedzaliśmy. Po czym, gdy już to dostrzegliśmy, zaczęły się pojawiać... [Wstrząsają nim dreszcze.]}{}{}{}{}
+{138}{Co?  Co dostrzegliście?  Co się zaczęło pojawiać?}{}{5}{}{141}{}
+{139}{Uch... dobra... uch.}{}{-4}{}{141}{}
+{141}{Głęboko, na samym dnie tuneli, znaleźliśmy pewien przedmiot... Wyglądał na coś związanego z technologią, ale przecież tak być nie mogło, czyż nie?  Chodzi mi o to, że przecież te tunele miały TYSIĄCE lat.  I kiedy już go dostrzegliśmy, otoczyły nas rozmaite istoty, wychodzące prosto z tych cholernych ścian... Przepełnione złem stwory, jakich nie spotkałem ani wcześniej, ani później...}{Głęboko, na samym dnie tuneli, znaleźliśmy pewien przedmiot... Wyglądał na coś związanego z technologią, ale przecież tak być nie mogło, czyż nie?  Chodzi mi o to, że przecież te tunele miały TYSIĄCE lat.  I kiedy już go dostrzegliśmy, otoczyły nas rozmaite istoty, wychodzące prosto z tych cholernych ścian... Przepełnione złem stwory, jakich nie spotkałem ani wcześniej, ani później...}{}{}{}{}
+{142}{No i?}{}{5}{}{145}{}
+{143}{Aaaaaa!  Ugggch...}{}{-4}{}{145}{}
+{145}{Jak to co?  Wzięliśmy nogi za pas, ty skończony głupku!  Zaczęliśmy zwiewać, a te ogary piekieł gnały za nami przez całą drogę!  Wszystkich straciłem, chłopcze... Każdego z mych kompanów!  Jedynie mnie udało się wydostać z tej cholernej, śmiertelnej pułapki...}{Jak to co?  Wzięliśmy nogi za pas, głupia babo!  Zaczęliśmy zwiewać, a te ogary piekieł gnały za nami przez całą drogę!  Wszystkich straciłem, panienko... Każdego z mych kompanów!  Jedynie mnie udało się wydostać z tej cholernej, śmiertelnej pułapki...}{}{}{}{}
+{146}{Skąd się więc tu wziąłeś?}{}{5}{}{149}{}
+{147}{To jak ty tu trafić?}{}{-4}{}{149}{}
+{149}{To zdarzenie na zawsze mnie odmieniło, chłopcze.  Chcę przez to powiedzieć, że choć zawsze miałem tu trochę nierówno, [Wskazuje swą głowę.] ...to po tym zawładnęła mną żądza krwi.  Co się skończyło tym, że którejś nocy, w tawernie, zadarłem z czterema dernholmskimi żołnierzami, a trzech z nich zginęło.  W kilka dni później stary Król Pretor kazał mnie wrzucić do Lochów...}{To zdarzenie na zawsze mnie odmieniło, panienko.  Chcę przez to powiedzieć, że choć zawsze miałem tu trochę nierówno, [Wskazuje swą głowę.] ...to po tym zawładnęła mną żądza krwi.  Co się skończyło tym, że którejś nocy, w tawernie, zadarłem z czterema dernholmskimi żołnierzami, a trzech z nich zginęło.  W kilka dni później stary Król Pretor kazał mnie wrzucić do Lochów...}{}{}{}{}
+{150}{Rozumiem. Cóż... Oto, czego od ciebie potrzebuję, Tollo...}{}{5}{}{156}{}
+{153}{Uch... Ty nie musieć tam iść. Ja potrzebować twoja pomoc...}{}{-4}{}{156}{}
+{154}{E:}{}{1}{}{0}{}
+{156}{[Spogląda na ciebie nieco podejrzliwie.]  No, dalej...}{[Spogląda na ciebie nieco podejrzliwie.]  No, dalej...}{}{}{}{}
+{157}{Potrzebuję jedynie mapy miejsca, w którym znalazłeś to urządzenie...}{}{5}{}{163}{}
+{161}{Ja potrzebować mapa Wendigrot...}{}{-4}{}{163}{}
+{163}{To wszystko?  Nie muszę tam z tobą iść?  [Na jego twarzy odmalowuje się uczucie ulgi.]  Dobra.  Jeśli mnie stąd wyciągniesz, dam ci dokładną mapę ruin Vendigroth.}{To wszystko?  Nie muszę tam z tobą iść?  [Na jego twarzy odmalowuje się uczucie ulgi.]  Dobra.  Jeśli mnie stąd wyciągniesz, dam ci dokładną mapę ruin Vendigroth.}{}{}{}{}
+{164}{Umowa stoi.  Zwiewamy stąd...}{}{5}{}{167}{}
+{165}{Dobra!  My iść...}{}{-4}{}{167}{}
+{167}{A... A jak do cholery chcesz tego dokonać?  Strażnicy ci pewnie nie powiedzieli... Nie da się stąd wyjść głównymi drzwiami!  Mam nadzieję, że masz jakiś cholerny pomysł, jak się stąd wydostać!}{A... A jak do cholery chcesz tego dokonać?  Strażnicy ci pewnie nie powiedzieli... Nie da się stąd wyjść głównymi drzwiami!  Mam nadzieję, że masz jakiś cholerny pomysł, jak się stąd wydostać!}{}{}{}{}
+{168}{Ech... A ty nie masz żadnego pomysłu...?}{}{5}{}{173}{}
+{169}{Wiem, jak się stąd wydostać.  Chodźmy...}{}{5}{}{-34}{}
+{170}{Uch... Ja sądzić może to TY znać droga...?}{}{-4}{}{173}{}
+{171}{Ja sądzić ja znaleźć droga!  My iść!}{}{-4}{}{-34}{}
+{173}{Co?  [Niziołek chwyta się za głowę.]  Na bogów, z jakim to idiotą przyszło mi mieć do czynienia?  Eeeeech!  Słuchaj, chłopcze. Być może da się stąd jakoś wydostać, jednak wszyscy, którzy tego próbowali, skończyli w kostnicy... Jasne?}{Co?  [Niziołek chwyta się za głowę.]  Na bogów, z jaką to idiotką przyszło mi mieć do czynienia?  Eeeeech!  Słuchaj, panienko. Być może da się stąd jakoś wydostać, jednak wszyscy, którzy tego próbowali, skończyli w kostnicy... Jasne?}{}{}{}{}
+{174}{Powiedz mi o tym coś więcej...}{}{5}{}{177}{}
+{175}{Uch... O czym ty mówić?}{}{-4}{}{177}{}
+{177}{Jeśli będziesz podążał w głąb jaskiń, po czym skierujesz się na zachód, dojdziesz do miejsca, gdzie powietrze jest zdecydowanie inne.  Znacznie chłodniejsze i czystsze.  Świadczy to o tym, że jest tam gdzieś jakieś przejście, które prowadzi na zewnątrz.  Snuje się tam również i inny zapach... Zapach śmierci... i jeszcze czegoś... Zapach, jakiego nigdy wcześniej nie spotkałem.  Czegoś złego, cholernie złego...}{Jeśli będziesz podążała w głąb jaskiń, po czym skierujesz się na zachód, dojdziesz do miejsca, gdzie powietrze jest zdecydowanie inne.  Znacznie chłodniejsze i czystsze.  Świadczy to o tym, że jest tam gdzieś jakieś przejście, które prowadzi na zewnątrz.  Snuje się tam również i inny zapach... Zapach śmierci... i jeszcze czegoś... Zapach, jakiego nigdy wcześniej nie spotkałem.  Czegoś złego, cholernie złego...}{}{}{}{}
+{178}{Skierujmy się więc niżej, a potem na zachód...}{}{5}{}{181}{}
+{179}{Dobra!  My iść...}{}{-4}{}{181}{}
+{181}{[Niziołek potrząsa powoli głową, kreśląc nad nią jakiś znak.]  Niech to cholera!  Nigdy jeszcze z taką niechęcią nie podchodziłem do tego, że ktoś chce mnie ratować!  Sądzę jednak, że nie mam innego wyjścia.  Ruszajmy więc, chłopcze.  Przypuszczam, że lepiej już chyba umrzeć, niż gnić w tym cholernym miejscu...}{[Niziołek potrząsa powoli głową, kreśląc nad nią jakiś znak.]  Niech to cholera!  Nigdy jeszcze z taką niechęcią nie podchodziłem do tego, że ktoś chce mnie ratować!  Sądzę jednak, że nie mam innego wyjścia.  Ruszajmy więc, panienko.  Przypuszczam, że lepiej już chyba umrzeć, niż gnić w tym cholernym miejscu...}{}{}{}{}
+{182}{Chodźmy więc...}{}{5}{}{-34}{}
+{183}{E:}{}{-4}{}{-34}{}
+{185}{Hmm.  No, całkiem nieźle, chłopcze.  Muszę przyznać, że nie wiedziałem, czy starczy ci odwagi, by nas wydostać z tego miejsca.   Proszę, oto mapa dla ciebie... Zasłużyłeś na nią...}{Hmm.  No, całkiem nieźle, panienko.  Muszę przyznać, że nie wiedziałem, czy starczy ci odwagi, by nas wydostać z tego miejsca.   Proszę, oto mapa dla ciebie... Zasłużyłaś na nią...}{}{}{}{in -5237, qu1050 4, lf5 1}
+{186}{Nie chciałbyś się do mnie czasem przyłączyć?}{}{5}{}{191}{}
+{187}{Dziękuję, Tollo.  Życzę miłego dnia...}{}{5}{}{-37}{}
+{188}{Uch... Ty chcieć iść gdzie my, Tollo?}{}{-4}{}{191}{}
+{189}{E:}{}{-4}{}{-37}{}
+{191}{Co?  Na mózg ci padło?  Chyba sobie nie zdajesz sprawy, jak durny musiałby być niziołek, żeby dobrowolnie wrócić do tego cholernego grobowca?  Przykro mi, chłopcze, ale ruiny Vendigroth więcej już mego cienia nie ujrzą.  Ty również, chłopcze.  Mam zamiar znaleźć jakąś porządną tawernę i nieco się upić.  Życzę ci powodzenia, gdyż będzie ci ono potrzebne.}{Co?  Na mózg ci padło?  Chyba sobie nie zdajesz sprawy, jak durny musiałby być niziołek, żeby dobrowolnie wrócić do tego cholernego grobowca?  Przykro mi, panienko, ale ruiny Vendigroth więcej już mego cienia nie ujrzą.  Ty również.  Mam zamiar znaleźć jakąś porządną tawernę i nieco się upić.  Życzę ci powodzenia, gdyż będzie ci ono potrzebne.}{}{}{}{}
+{192}{To wstyd, że tak trzęsiesz portkami.  Mógłbyś mi się przydać...}{}{5}{}{197}{}
+{193}{Rozumiem.  Życzę miłego dnia, Tollo...}{}{5}{}{-37}{}
+{194}{Ja rozumieć.  Ty się bać.  To źle. Ja potrzebować pomoc...}{}{-4}{}{197}{}
+{195}{E:}{}{-4}{}{-37}{}
+{197}{Sądzisz, że się boję?  A kto niby powiedział, że się boję, chłopcze?  Ja się niczego nie boję!  Po prostu, uch, nie widzę powodu, dla którego miałbym tam wracać - to wszystko.  Cholernie przestraszony, a to dobre!}{Sądzisz, że się boję?  A kto niby powiedział, że się boję, panienko?  Ja się niczego nie boję!  Po prostu, uch, nie widzę powodu, dla którego miałbym tam wracać - to wszystko.  Cholernie przestraszony, a to dobre!}{}{}{}{}
+{198}{Rozumiem.  Sprawiasz po prostu wrażenie, jakbyś cholernie się bał. To wszystko... }{}{5}{}{206}{}
+{202}{Dobra!  Ty po prostu WYGLĄDAĆ jak tchórz...}{}{-4}{}{206}{}
+{203}{E:}{}{1}{}{-37}{}
+{206}{Co?  Myślisz, że dupą ze strachu trzęsę?!  Już ja wejdę prosto w tę paszczę śmierci i pokażę ci, kto tak naprawdę ma stracha!  Raz tego dokonałem i zrobię to ponownie!  Zostawiłem za sobą piętrzące się stosy trupów, o tak!  Wszędzie była krew, ale ani kropla nie była moja!  Tollo Underhill!  Postrach Vendigroth!}{Co?  Myślisz, że dupą ze strachu trzęsę?!  Już ja wejdę prosto w tę paszczę śmierci i pokażę ci, kto tak naprawdę ma stracha!  Raz tego dokonałem i zrobię to ponownie!  Zostawiłem za sobą piętrzące się stosy trupów, o tak!  Wszędzie była krew, ale ani kropla nie była moja!  Tollo Underhill!  Postrach Vendigroth!}{}{}{}{}
+{207}{Wyruszysz więc ze mną?}{}{5}{}{213}{jo 0 219}
+{209}{Ty więc iść tam gdzie ja?}{}{-4}{}{213}{jo 0 219}
+{211}{E:}{}{1}{}{-37}{}
+{213}{Jeszcze ci czegoś trzeba, chłopcze?}{Jeszcze ci czegoś trzeba, panienko?}{}{}{}{}
+{216}{E:}{}{1}{}{0}{lf6 1}
+{219}{Oczywiście, że z tobą wyruszę!  Nie przeżyjesz tam nawet pięciu minut, jeśli ci nie utoruję drogi poprzez tę cholerną hołotę!  Przekonasz się!  Tollo Underhill to nie niziołek, z którym by można sobie było w kulki pogrywać!  Zabiję wszystko, co mi stanie na drodze...}{Oczywiście, że z tobą wyruszę!  Nie przeżyjesz tam nawet pięciu minut, jeśli ci nie utoruję drogi poprzez tę cholerną hołotę!  Przekonasz się!  Tollo Underhill to nie niziołek, z którym by można sobie było w kulki pogrywać!  Zabiję wszystko, co mi stanie na drodze...}{}{}{}{}
+{221}{Dobrze, dobrze.  Ruszajmy...}{}{5}{}{0}{lf5 0}
+{222}{Dobra, Tollo!  Ja rozumieć!  My iść...}{}{-4}{}{0}{lf5 0}
+{225}{Czego TY chcesz ode mnie, chłopcze?}{Czego TY chcesz ode mnie, panienko?}{}{}{}{}
+{226}{Przyszło mi na myśl, że może chciałbyś się do mnie przyłączyć...?}{}{5}{lf6 0}{191}{}
+{227}{Uch... Może ty chcieć iść tam gdzie ja?}{}{-4}{lf6 0}{191}{}
+{228}{Przyszło mi na myśl, że może jednak zmieniłeś zdanie i zechcesz się do mnie przyłączyć?}{}{5}{lf6 1}{213}{jo 0 237}
+{229}{Uch... Może ty się namyśleć i chcieć iść tam gdzie ja...?}{}{-4}{lf6 1}{213}{jo 0 237}
+{230}{E:}{}{1}{}{0}{}
+{237}{Cholernie natrętny z ciebie facet, wiesz?  Taa, chyba jednak wyruszę wraz z tobą.  Lepsze to w każdym razie niż siedzenie tutaj...}{Cholernie natrętna z ciebie dziewka, wiesz?  Taa, chyba jednak wyruszę wraz z tobą.  Lepsze to w każdym razie niż siedzenie tutaj...}{}{}{}{}
+{238}{E:}{}{1}{}{0}{lf5 0}
+{239}{}{}{}{}{}{}
+{240}{Taaa?  Czego ty znowu, do cholery, chcesz?}{Taaa?  Czego ty znowu, do cholery, chcesz?}{}{}{}{}
+{241}{B:}{}{1}{wa 0}{}{}
+{242}{K:}{}{1}{wa 0}{248}{}
+{243}{Chcę, żebyś coś dla mnie zrobił, Tollo...}{}{5}{wa 0}{361}{}
+{244}{Ja chcieć ty coś zrobić, Tollo...}{}{-4}{wa 0}{361}{}
+{245}{Nie musisz już czekać, Tollo...}{}{5}{wa 1}{384}{uw 0 369}
+{246}{Ty nie musieć czekać, Tollo!}{}{-4}{wa 1}{384}{uw 0 369}
+{247}{E:}{}{1}{}{0}{}
+{248}{No?  Wyduś to z siebie!  Czego byś się chciał dowiedzieć?}{No?  Wyduś to z siebie!  Czego byś się chciała dowiedzieć?}{}{}{}{}
+{250}{Mógłbyś powiedzieć mi nieco więcej o sobie, Tollo...}{}{5}{}{}{ce}
+{251}{Chcieć wiedzieć więcej o tobie, Tollo!}{}{-4}{}{}{ce}
+{252}{Co wiesz o tym miejscu?}{}{5}{ia 1}{404}{}
+{253}{Co wiesz o tym miejscu?}{}{5}{ia 21}{408}{}
+{254}{Co wiesz o tym miejscu?}{}{5}{ia 3}{496}{}
+{255}{Co wiesz o tym miejscu?}{}{5}{ia 4}{500}{}
+{256}{Co wiesz o tym miejscu?}{}{5}{ia 5}{504}{}
+{257}{Co wiesz o tym miejscu?}{}{5}{ia 8}{508}{}
+{258}{Co wiesz o tym miejscu?}{}{5}{ia 10}{512}{}
+{259}{Co wiesz o tym miejscu?}{}{5}{ia 11}{516}{}
+{260}{Co wiesz o tym miejscu?}{}{5}{ia 13}{520}{}
+{261}{Co wiesz o tym miejscu?}{}{5}{ia 16}{524}{}
+{262}{Co wiesz o tym miejscu?}{}{5}{ia 19}{528}{}
+{263}{Co wiesz o tym miejscu?}{}{5}{ia 22}{532}{}
+{264}{Co wiesz o tym miejscu?}{}{5}{ia 23}{536}{}
+{265}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 1}{404}{}
+{266}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 21}{408}{}
+{267}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 3}{496}{}
+{268}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 4}{500}{}
+{269}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 5}{504}{}
+{270}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 8}{508}{}
+{271}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 10}{512}{}
+{272}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 11}{516}{}
+{273}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 13}{520}{}
+{274}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 16}{524}{}
+{275}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 19}{528}{}
+{276}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 22}{532}{}
+{277}{Co ty wiedzieć o to miejsce?}{}{-4}{ia 23}{536}{}
+{278}{[Wstecz]}{}{1}{}{240}{}
+{279}{E:}{}{1}{}{0}{}
+{361}{Niech to cholera!  Czego zaś chcesz ode mnie?}{Niech to cholera!  Czego zaś chcesz ode mnie?}{}{}{}{}
+{362}{Cofnij się...}{}{1}{}{0}{so}
+{363}{Przysuń się bliżej...}{}{1}{}{0}{sc}
+{364}{Poczekaj tu...}{}{1}{wa 0}{372}{wa}
+{365}{Nie musisz dłużej czekać...}{}{1}{wa 1}{384}{uw 0 369}
+{366}{Opuść grupę...}{}{1}{}{375}{lv}
+{367}{[Wstecz]}{}{1}{}{240}{}
+{369}{Kazałeś mi czekać na siebie cholernie długo!  Masz szczęście, że jeszcze tu jestem, chłopcze...}{Kazałaś mi czekać na siebie cholernie długo!  Masz szczęście, że jeszcze tu jestem, panienko...}{}{}{}{}
+{370}{E:}{}{1}{}{0}{}
+{372}{Co?  Mam tu czekać, aż przytaszczysz swoją dupę z powrotem?  Lepiej się pospiesz, chłopcze... Tollo Underhill na nikogo nie czeka zbyt długo...}{Co?  Mam tu czekać, aż przytaszczysz swoją dupę z powrotem?  Lepiej się pospiesz, panienko... Tollo Underhill na nikogo nie czeka zbyt długo...}{}{}{}{}
+{373}{E:}{}{1}{}{0}{}
+{375}{Co?  Chcesz się MNIE pozbyć?  Dobra.  Lepiej miej nadzieję, że nie znajdę powodu, by cię szukać, chłopcze...}{Co?  Chcesz się MNIE pozbyć?  Dobra.  Lepiej miej nadzieję, że nie znajdę powodu, by cię szukać, panienko...}{}{}{}{lf31 1}
+{376}{E:}{}{1}{}{0}{}
+{378}{Eee?  Masz czelność odzywać się do Tolla po tym, jak go zostawiłeś na lodzie?  Czego to znowu chcesz?}{Eee?  Masz czelność odzywać się do Tolla po tym, jak go zostawiłaś na lodzie?  Czego to znowu chcesz?}{}{}{}{}
+{379}{Przyłączysz się do mnie ponownie, Tollo?}{}{5}{}{384}{jo 0 387}
+{380}{Uch... Ty chcieć się znowu do mnie przyłączyć, Tollo?}{}{-4}{}{}{}
+{381}{E:}{}{1}{}{0}{}
+{384}{Jeszcze ci czegoś trzeba, chłopcze?}{Jeszcze ci czegoś trzeba, panienko?}{}{}{}{}
+{385}{E:}{}{1}{}{0}{}
+{387}{Hmm.  Taa, chyba jednak wyruszę z tobą.  Muszę przyznać, że masz sporo szczęścia, skoro udało ci się jakoś przeżyć, gdy nie chroniłem twego tyłka...}{Hmm.  Taa, chyba jednak wyruszę z tobą.  Muszę przyznać, że masz sporo szczęścia, skoro udało ci się jakoś przeżyć, gdy nie chroniłem twego tyłka...}{}{}{}{lf31 0}
+{388}{E:}{}{1}{}{0}{}
+{390}{Odważnyś, chłopcze... Skoro się tu pokazujesz po tym, jak kazałeś mi na siebie tak długo czekać.  Masz szczęście, że cię za to nie wypatroszę...}{Odważnaś, dziewko... Skoro się tu pokazujesz po tym, jak kazałaś mi na siebie tak długo czekać.  Masz szczęście, że cię za to nie wypatroszę...}{}{}{}{}
+{391}{Przyszło mi na myśl, czy nie chciałbyś się do mnie ponownie przyłączyć, Tollo...?}{}{5}{}{384}{jo 0 396}
+{392}{Uch... Ty chcieć się znowu do mnie przyłączyć, Tollo?}{}{-4}{}{384}{jo 0 396}
+{393}{E:}{}{1}{}{0}{}
+{396}{Ta, chyba tak.  Potrzeba mi teraz nieco rozrywki... A ratowanie twojego tyłka może mi jej aż nadto dostarczyć.  Spadajmy stąd...}{Ta, chyba tak.  Potrzeba mi teraz nieco rozrywki... A ratowanie twojego tyłka może mi jej aż nadto dostarczyć.  Spadajmy stąd...}{}{}{}{}
+{397}{E:}{}{1}{}{0}{}
+{404}{O tym cholernym mieście?  Zwą je chyba Zamglone Wzgórza.  W sumie nic nadto ciekawego... Wiem jednak, że jest tu gdzieś w okolicy milutki bank, z którego by można było nieco pieniędzy wyciągnąć...}{O tym cholernym mieście?  Zwą je chyba Zamglone Wzgórza.  W sumie nic nadto ciekawego... Wiem jednak, że jest tu gdzieś w okolicy milutki bank, z którego by można było nieco pieniędzy wyciągnąć...}{}{}{}{}
+{405}{K:}{}{1}{}{240}{}
+{406}{E:}{}{1}{}{0}{}
+{408}{Co?  Całkiem cię już zaćmiło, czy co?  To Tarant!  Największe cholerne miasto w całym Arcanum!  Jest tu też ważna filia Gildii Złodziei, jeśli mnie pamięć nie zawodzi...}{Co?  Całkiem cię już zaćmiło, czy co?  To Tarant!  Największe cholerne miasto w całym Arcanum!  Jest tu też ważna filia Gildii Złodziei, jeśli mnie pamięć nie zawodzi...}{}{}{}{}
+{409}{K:}{}{1}{}{240}{}
+{410}{E:}{}{1}{}{0}{}
+{496}{A myślisz, że gdzie jesteśmy, głąbie?  To przecież Czarnokorzeń!  Można się tu zaopatrzyć w łódź, jeśli akurat takiej szukasz.  Ja, kiedy się tu pojawiam, spędzam większość czasu w tawernie Pod Kwaśnym Skorupiakiem.  Chodzą też plotki, że Franklin Payne, cholernie sławny poszukiwacz przygód, również gdzieś tu rezyduje...}{A myślisz, że gdzie jesteśmy, głupia?  To przecież Czarnokorzeń!  Można się tu zaopatrzyć w łódź, jeśli akurat takiej szukasz.  Ja, kiedy się pojawiam, spędzam większość czasu w tawernie Pod Kwaśnym Skorupiakiem.  Chodzą też plotki, że Franklin Payne, cholernie sławny poszukiwacz przygód, również gdzieś tu rezyduje...}{}{}{}{}
+{497}{K:}{}{1}{}{240}{}
+{498}{E:}{}{1}{}{0}{}
+{500}{Wiesz, przyznam szczerze, że jesteś najmniej użytecznym osobnikiem, jakiego kiedykolwiek spotkałem.  Pytasz, co złodziej wie o Kaladonie?  To jakbyś zapytał rybę, co wie o wodzie!  Sporo tu starych fortun... Jest też Pałac Królewski... To istny raj dla złodzieja, jeśli wie, od czego zacząć.  A ty, jak widać, nie wiesz...}{Wiesz, przyznam szczerze, że jesteś najmniej użyteczną osobą, jaką kiedykolwiek spotkałem.  Pytasz, co złodziej wie o Kaladonie?  To jakbyś zapytała rybę, co wie o wodzie!  Sporo tu starych fortun... Jest też Pałac Królewski... To istny raj dla złodzieja, jeśli wie, od czego zacząć.  A ty, jak widać, nie wiesz...}{}{}{}{}
+{501}{K:}{}{1}{}{240}{}
+{502}{E:}{}{1}{}{0}{}
+{504}{Co?  Pytasz, co wiem o tym miejscu?  Byłem tu więźniem przez ostatnie dziesięć lat!  W Dernholmie nie ma zbyt wiele, oprócz tych Lochów i króla Pretora.  Ale to i tak dla mnie aż nadto... Wynośmy się stąd w cholerę...}{Co?  Pytasz, co wiem o tym miejscu?  Byłem tu więźniem przez ostatnie dziesięć lat!  W Dernholmie nie ma zbyt wiele, oprócz tych Lochów i króla Pretora.  Ale to i tak dla mnie aż nadto... Wynośmy się stąd w cholerę...}{}{}{}{}
+{505}{K:}{}{1}{}{240}{}
+{506}{E:}{}{1}{}{0}{}
+{508}{Cholerne Ashbury.  A co tu można o nim wiedzieć?  Całkiem miły port, choć taki typ jak ja nie znajdzie tu dla siebie nic ciekawego. Lepiej by chyba było, jakbyśmy zajęli się naszymi sprawami i ruszyli w dalszą drogę, jeśli nie masz nic przeciwko temu...}{Cholerne Ashbury.  A co tu można o nim wiedzieć?  Całkiem miły port, choć taki typ jak ja nie znajdzie tu dla siebie nic ciekawego. Lepiej by chyba było, jakbyśmy zajęli się naszymi sprawami i ruszyli w dalszą drogę, jeśli nie masz nic przeciwko temu...}{}{}{}{}
+{509}{K:}{}{1}{}{240}{}
+{510}{E:}{}{1}{}{0}{}
+{512}{Hmm.  To mi wygląda na Stillwater.  Hej!  Jest tu gdzieś świątynia kultu Geshtianny, czyż nie?  [Tollo szczerzy zęby w ponurym uśmiechu.]  Spędziłem zbyt dużo czasu w tamtych lochach...}{Hmm.  To mi wygląda na Stillwater.  Hej!  Jest tu gdzieś świątynia kultu Geshtianny, czyż nie?  [Tollo szczerzy zęby w ponurym uśmiechu.]  Spędziłem zbyt dużo czasu w tamtych lochach...}{}{}{}{}
+{513}{K:}{}{1}{}{240}{}
+{514}{E:}{}{1}{}{0}{}
+{516}{[Tollo mówi ściszonym głosem.]  Wydaje mi się, że to Tulia, Miasto Magów.  Ci cholerni magicy zawsze mi działali na nerwy.  A z racji tego, że jest to najtajniejsze miejsce w całym Arcanum, nic o nim nie wiem, więc się mnie o nie nie pytaj...}{[Tollo mówi ściszonym głosem.]  Wydaje mi się, że to Tulia, Miasto Magów.  Ci cholerni magicy zawsze mi działali na nerwy.  A z racji tego, że jest to najtajniejsze miejsce w całym Arcanum, nic o nim nie wiem, więc się mnie o nie nie pytaj...}{}{}{}{}
+{517}{K:}{}{1}{}{240}{}
+{518}{E:}{}{1}{}{0}{}
+{520}{Roseburg?  Wiem jedynie, że leży niedaleko Pierścienia Brodgara.  Aha! Jeśli przyjdzie mi tu zostać choćby chwilę dłużej, zacznę sobie - tak dla przyjemności - nadziewać na mój sztylet tutejszych mieszkańców.  I nie myśl, że ciebie potem oszczędzę... Rozumiemy się?}{Roseburg?  Wiem jedynie, że leży niedaleko Pierścienia Brodgara.  Aha! Jeśli przyjdzie mi tu zostać choćby chwilę dłużej, zacznę sobie - tak dla przyjemności - nadziewać na mój sztylet tutejszych mieszkańców.  I nie myśl, że ciebie potem oszczędzę... Rozumiemy się?}{}{}{}{}
+{521}{K:}{}{1}{}{240}{}
+{522}{E:}{}{1}{}{0}{}
+{524}{[Tollo uśmiecha się szeroko.]  To T'sen-Ang, dom mrocznych elfów.  No, TAKICH to ja lubię...}{[Tollo uśmiecha się szeroko.]  To T'sen-Ang, dom mrocznych elfów.  No, TAKICH to ja lubię...}{}{}{}{}
+{525}{K:}{}{1}{}{240}{}
+{526}{E:}{}{1}{}{0}{}
+{528}{[Tollo sprawia wrażenie zmartwionego.]  No świetnie! Wyspa Rozpaczy.  Dopiero co się wygramoliłem z jednego więzienia, a już mnie ciągniesz do kolejnego!   Czasami sam nie wiem, czemu w ogóle się na to zgodziłem...}{[Tollo sprawia wrażenie zmartwionego.]  No świetnie! Wyspa Rozpaczy.  Dopiero co się wygramoliłem z jednego więzienia, a już mnie ciągniesz do kolejnego!   Czasami sam nie wiem, czemu w ogóle się na to zgodziłem...}{}{}{}{}
+{529}{K:}{}{1}{}{240}{}
+{530}{E:}{}{1}{}{0}{}
+{532}{[Ogarnia go kompletne przerażenie.]  T-t-to?  T-to te cholerne ruiny Vendigroth, głupcze, najgorsze miejsce, w jakim dane mi było przebywać!   Zajmijmy się tym, po co tu przyszliśmy, i zwiewajmy stąd do cholery!}{[Ogarnia go kompletne przerażenie.]  T-t-to?  T-to te cholerne ruiny Vendigroth, głupia babo, najgorsze miejsce, w jakim dane mi było przebywać!   Zajmijmy się tym, po co tu przyszliśmy, i zwiewajmy stąd do cholery!}{}{}{}{}
+{533}{K:}{}{1}{}{240}{}
+{534}{E:}{}{1}{}{0}{}
+{536}{To chyba Wyspa Potworów, chłopcze... Wyspa Thanatos.  Miejmy się lepiej na baczności...}{To chyba Wyspa Potworów, panienko... Wyspa Thanatos.  Miejmy się lepiej na baczności...}{}{}{}{}
+{537}{K:}{}{1}{}{240}{}
+{538}{E:}{}{1}{}{0}{}
+

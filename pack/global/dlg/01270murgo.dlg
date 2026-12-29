@@ -1,0 +1,96 @@
+{1}{Eee... cześć! Ja Murgo!}{Eee... cześć! Ja Murgo!}{}{}{}{}
+{2}{Eee, tak... witaj, Murgo. Czy mogę z tobą chwilę porozmawiać?}{}{5}{}{18}{}
+{3}{Cześć, Murgo! Ja @PCNAME@}{}{-4}{me 0}{7}{}
+{4}{Cześć, Murgo! Ja ci zadać kilka pytań?}{}{-4}{me 1}{18}{}
+{5}{E:}{}{1}{}{0}{}
+{7}{Hej! Ty głupi jak ja! Ja lubić @PCNAME@!}{Hej! Ty głupia jak ja! Ja lubić @PCNAME@!}{}{}{}{}
+{8}{Ja też cię lubić, Murgo! Ja ci zadać kilka pytań?}{}{-4}{}{18}{}
+{9}{Ja nie lubić durnie jak ty...}{}{-4}{}{12}{}
+{10}{E:}{}{-4}{}{0}{}
+{12}{Co? Ty mówić brzydkie rzeczy do Murgo! Zranić uczucia Murgo!}{Co? Ty mówić brzydkie rzeczy do Murgo! Zranić uczucia Murgo!}{}{}{}{}
+{13}{Tylko żartować, Murgo! Ja ci zadać kilka pytań?}{}{-4}{}{18}{}
+{14}{Ty NAPRAWDĘ głupi! I płakać jak wielki dzidziuś!}{}{-4}{}{}{lf2 1, re -5, fl 16}
+{16}{[Chlip.] Murgo nigdy już do ciebie nie mówić, @PCNAME@! Ty mnie zostawić w spokój!}{[Chlip.] Murgo nigdy już do ciebie nie mówić, @PCNAME@! Ty mnie zostawić w spokój!}{}{}{}{}
+{18}{Pewnie! Murgo lubić mówić!}{Pewnie! Murgo lubić mówić!}{}{}{}{}
+{19}{Co tu robisz, Murgo?}{}{5}{}{27}{}
+{20}{Pan Wallows mówił mi, że być może będziesz mógł mi pomóc?}{}{5}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{21}{Chciałbyś się do mnie przyłączyć, żeby pomóc mi przenieść kamień ołtarza?}{}{5}{lf1 1, gf2435 0}{39}{jo 1 42}
+{22}{Co ty tu robić, Murgo?}{}{-4}{}{27}{}
+{23}{Uch... Wallows mówić, że ty mi móc pomóc?}{}{-4}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{24}{Może ty chcieć iść ze mną i nieść kamień na oł-tarz, Murgo?}{}{-4}{lf1 1, gf2435 0}{39}{jo 1 42}
+{25}{E:}{}{1}{}{0}{}
+{27}{Eee... Ja pomagać kapłanom! Jak oni potrzebować, żeby Murgo coś zrobić, to ja to robić! Na przykład podnosić ciężkie rzeczy i psuć rzeczy, i takie tam! A oni mi dawać jedzenie i dobre łóżko! Dobre kapłany!}{Eee... Ja pomagać kapłanom! Jak oni potrzebować, żeby Murgo coś zrobić, to ja to robić! Na przykład podnosić ciężkie rzeczy i psuć rzeczy, i takie tam! A oni mi dawać jedzenie i dobre łóżko! Dobre kapłany!}{}{}{}{}
+{28}{Rozumiem. Czy mogę zadać jeszcze kilka pytań?}{}{5}{}{18}{}
+{29}{Eee... Dobra. Więcej pytań?}{}{-4}{}{18}{}
+{31}{Jak pan Wallows mówić dobra, to ja ci może pomóc... w czym ja ci mieć pomóc?}{Jak pan Wallows mówić dobra, to ja ci może pomóc... w czym ja ci mieć pomóc?}{}{}{}{}
+{32}{Chcę, abyś coś dla mnie przeniósł... [Powiedz mu.]}{}{5}{}{35}{}
+{33}{Potrzebować twoja pomóc coś nieść! [Powiedz mu.]}{}{-4}{}{35}{}
+{35}{Eee... Dobra. Ja chyba rozumieć.}{Eee... Dobra. Ja chyba rozumieć.}{}{}{}{}
+{36}{A więc... przyłączysz się?}{}{5}{}{39}{lf1 1, jo 1 42}
+{37}{Więc ty iść ze mną?}{}{-4}{}{39}{lf1 1, jo 1 42}
+{39}{Eee... chcesz coś jeszcze?}{Eee... chcesz coś jeszcze?}{}{}{}{}
+{40}{E:}{}{1}{}{0}{}
+{42}{Dobra! Ja pomóc tobie! Ale my musieć tam zaraz iść! Ja musieć wrócić tu i znowu pomóc kapłanom!}{Dobra! Ja pomóc tobie! Ale my musieć tam zaraz iść! Ja musieć wrócić tu i znowu pomóc kapłanom!}{}{}{}{gf2745 1}
+{43}{Dobrze. Pójdziemy prosto do kamieniołomu...}{}{5}{}{0}{}
+{44}{Muszę najpierw odwiedzić parę miejsc. Może wrócę później...}{}{5}{}{0}{lv}
+{45}{Dobra! My zaraz iść do ka-mie-nio-łomu!}{}{-4}{}{0}{}
+{46}{Eee... Ja musieć najpierw iść gdzie indziej. Ja wrócić później...}{}{-4}{}{0}{lv}
+{48}{Eee... Co ty potrzebować?}{Eee... Co ty potrzebować?}{}{}{}{}
+{49}{B:}{}{1}{wa 0}{}{}
+{50}{K:}{}{1}{wa 0}{58}{}
+{51}{Chcę, żebyś coś dla mnie zrobił, Murgo...}{}{5}{wa 0}{70}{}
+{52}{Ja potrzebować, żeby ty coś zrobić, Murgo.}{}{-4}{wa 0}{70}{}
+{53}{Możesz już przestać czekać, Murgo.}{}{5}{wa 1}{97}{uw 1 84}
+{54}{Przestać czekać, Murgo!}{}{-4}{wa 1}{97}{uw 1 84}
+{55}{E:}{}{1}{}{0}{}
+{58}{Co ty chcieć wiedzieć?}{Co ty chcieć wiedzieć?}{}{}{}{}
+{59}{Opowiedz mi parę rzeczy o sobie...}{}{5}{}{}{ce}
+{60}{Co powinniśmy robić?}{}{5}{}{107}{}
+{61}{Co wiesz o tym miejscu?}{}{5}{ia 28}{114}{}
+{62}{Co wiesz o tym miejscu?}{}{5}{ia -28}{111}{}
+{63}{Chcem się o tobie dowiedzieć, Murgo!}{}{-4}{}{}{ce}
+{64}{Co ty myśleć, że my teraz powinni robić, Murgo?}{}{-4}{}{107}{}
+{65}{Co wiedzieć o to miejsce?}{}{-4}{ia 28}{114}{}
+{66}{Co wiedzieć o to miejsce?}{}{-4}{ia -28}{111}{}
+{67}{[Wróć.]}{}{1}{}{48}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{Eee... Co ty chcieć, żeby ja zrobił?}{Eee... Co ty chcieć, żeby ja zrobił?}{}{}{}{}
+{71}{Odsuń się, Murgo.}{}{5}{}{0}{so}
+{72}{Odsunąć się, Murgo!}{}{-4}{}{0}{so}
+{73}{Przysuń się, Murgo.}{}{5}{}{0}{sc}
+{74}{Chodź tu, Murgo!}{}{-4}{}{0}{sc}
+{75}{Poczekaj tu chwilę...}{}{5}{}{86}{wa}
+{76}{Eee... ty tu chwilę czekać...}{}{-4}{}{86}{wa}
+{81}{Najlepiej będzie, jak odłączysz się od drużyny.}{}{5}{}{89}{lv}
+{82}{Nie chcieć cię już w drużyna...}{}{-4}{}{89}{lv}
+{83}{[Wróć]}{}{1}{}{48}{}
+{84}{Się robi! Ja gotów, jak ty gotów...!}{Się robi! Ja gotów, jak ty gotowa...!}{}{}{}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Dobra... Ja tu czekać!}{Dobra... Ja tu czekać!}{}{}{}{}
+{87}{E:}{}{1}{}{0}{}
+{89}{Eee... Dobra. Cześć!}{Eee... Dobra. Cześć!}{}{}{}{lf31 1}
+{90}{E:}{}{1}{}{0}{}
+{92}{Znowu cześć! Czego ty chcieć?}{Znowu cześć! Czego ty chcieć?}{}{}{}{}
+{93}{Może zechciałbyś się znów do mnie przyłączyć, Murgo?}{}{5}{}{97}{jo 1 100}
+{94}{Ty chcieć się jeszcze raz przyłączyć, Murgo?}{}{-4}{}{97}{jo 1 100}
+{95}{E:}{}{1}{}{0}{}
+{97}{Eee... chcesz coś jeszcze?}{Eee... chcesz coś jeszcze?}{}{}{}{}
+{98}{E:}{}{1}{}{0}{}
+{100}{Pewnie, ja iść z tobą! Ale my musieć zaraz wziąć duży kamień!}{Pewnie, ja iść z tobą! Ale my musieć zaraz wziąć duży kamień!}{}{}{}{lf31 0}
+{101}{E:}{}{1}{}{0}{}
+{103}{Hej! Ty mnie kazać długo czekać!}{Hej! Ty mnie kazać długo czekać!}{}{}{}{}
+{104}{Chcesz się jeszcze raz przyłączyć, Murgo?}{}{5}{}{97}{jo 1 100}
+{105}{Ty przyłączyć się znów!}{}{-4}{}{97}{jo 1 100}
+{107}{Eee... Ja myśleć, że my musieć zaraz wziąć duży kamień! Ja niedługo musieć wrócić i pomóc kapłanom!}{Eee... Ja myśleć, że my musieć zaraz wziąć duży kamień! Ja niedługo musieć wrócić i pomóc kapłanom!}{}{}{}{}
+{108}{K:}{}{1}{}{48}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{Eee... Ja nic nie wiedzieć, tylko że my nie tam, gdzie my mieli iść! My musieć tam zaraz iść!}{Eee... Ja nic nie wiedzieć, tylko że my nie tam, gdzie my mieli iść! My musieć tam zaraz iść!}{}{}{}{}
+{112}{K:}{}{1}{}{48}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{To jest miejsce, gdzie my wziąć duży kamień! Teraz my go brać i iść do domu!}{To jest miejsce, gdzie my wziąć duży kamień! Teraz my go brać i iść do domu!}{}{}{}{}
+{115}{K:}{}{1}{}{48}{}
+{116}{E:}{}{1}{}{0}{}
+{120}{Murgo skończyć robotę! Teraz ja iść pomóc kapłanom! Pa-pa!}{Murgo skończyć robotę! Teraz ja iść pomóc kapłanom! Pa-pa!}{}{}{}{}
+{121}{Ty za długo zwlekać! Przepraszać! Murgo teraz iść do praca!}{Ty za długo zwlekać! Przepraszać! Murgo teraz iść do praca!}{}{}{}{}
+{122}{Cześć! Ja Murgo! Ja pomagać kapłanom!}{Cześć! Ja Murgo! Ja pomagać kapłanom!}{}{}{}{}
+

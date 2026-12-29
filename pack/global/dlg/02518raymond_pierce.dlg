@@ -1,0 +1,121 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{71}{}
+{3}{T:9, 11, 12}{}{1}{ta -69, ma -69}{71}{}
+{4}{Jakie towary masz w sprzedaży?}{}{5}{re 41}{86}{}
+{5}{Co ty mieć, żeby ja kupić?}{}{-4}{re 41}{86}{}
+{6}{To było niepotrzebne.}{}{5}{re -40, ta -69, ma -69}{80}{}
+{7}{Witam pana.}{}{5}{re 41, me0, ma 70}{29}{}
+{8}{To było nieuprzejme!}{}{5}{re -40, me0, ma 70}{40}{}
+{9}{Witam, panie Pierce.}{}{5}{re 41, me1, ma 70}{35}{}
+{10}{Panie Pierce, czy "zawsze" jest pan nieuprzejmy, kiedy przychodzą klienci?}{}{5}{re -40, me1, ma 70}{46}{}
+{11}{Witam pana.}{}{5}{re 41, me0, ta 70}{50}{}
+{12}{To było nieuprzejme!}{}{5}{re -40, me0, ta 70}{56}{}
+{13}{Witam pana, panie Pierce.}{}{5}{re 41, me1, ta 70}{61}{}
+{14}{Panie Pierce, czy "zawsze" jest pan nieuprzejmy, kiedy przychodzą klienci?}{}{5}{re -40, me1, ta 70}{67}{}
+{15}{Panie Pierce, czy mógłby pan zrobić dla mnie okulary na zamówienie?}{}{5}{lf1 1, gf1035 1}{100}{}
+{16}{Uch... ja chcieć, ty zrobić coś na oczy.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{17}{Przychodzę po okulary, panie Pierce.}{}{5}{lf2 1}{118}{}
+{18}{Uch... być gotowe?}{}{-4}{lf2 1}{118}{}
+{19}{To być złośliwe.}{}{-4}{re -40, ta -69, ma -69}{80}{}
+{20}{Uch... cześć.}{}{-4}{re 41, me0, ma 70}{29}{}
+{21}{To być złośliwe.}{}{-4}{re -40, me0, ma 70}{40}{}
+{22}{Uch... cześć, pan Piers.}{}{-4}{re 41, me1, ma 70}{35}{}
+{23}{Uch... pan Piers zawsze być taki niemiły?}{}{-4}{re -40, me1, ma 70}{46}{}
+{24}{Uch... cześć.}{}{-4}{re 41, me0, ta 70}{50}{}
+{25}{To być złośliwe.}{}{-4}{re -40, me0, ta 70}{56}{}
+{26}{Uch... cześć, pan Piers.}{}{-4}{re 41, me1, ta 70}{61}{}
+{27}{Uch... pan Piers zawsze być taki niemiły?}{}{-4}{re -40, me1, ta 70}{67}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Ach... Potężny mag. Miło mi pana poznać. W czym mogę pomóc w ten piękny dzień?}{Ach... Potężna czarodziejka. Miło mi panią poznać. W czym mogę pomóc w ten piękny dzień?}{}{}{}{}
+{30}{T:9, 11, 12}{}{1}{}{71}{}
+{31}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{86}{}
+{32}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{86}{}
+{33}{B:}{}{1}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{W czym mogę ci dzisiaj pomóc, @pcname@?}{W czym mogę ci dzisiaj pomóc, @pcname@?}{}{}{}{}
+{36}{T:9, 11, 12}{}{1}{}{71}{}
+{37}{B:}{}{1}{}{71}{}
+{38}{C:}{}{1}{}{71}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{O rety! Wybacz moją nieuprzejmość, potężny magu. Z początku nie wyczułem twojej mocy. W czym mogę ci pomóc w ten piękny dzień?}{O rety! Wybacz moją nieuprzejmość, potężna czarodziejko. Z początku nie wyczułem twojej mocy. W czym mogę ci pomóc w ten piękny dzień?}{}{}{}{}
+{41}{T:9, 11, 12}{}{1}{}{71}{}
+{42}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{86}{}
+{43}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{86}{}
+{44}{B:}{}{1}{}{71}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Och! Przepraszam. Czasem daję się ponieść swoim uprzedzeniom. Wybacz, proszę, moją nieuprzejmość, @pcname@. Czy przychodzisz dziś po coś specjalnego?}{Och! Przepraszam. Czasem daję się ponieść swoim uprzedzeniom. Wybacz, proszę, moją nieuprzejmość, @pcname@. Czy przychodzisz dziś po coś specjalnego?}{}{}{}{}
+{47}{T:9, 11, 12}{}{1}{}{71}{}
+{48}{B:}{}{1}{}{71}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{Ach... Wygląda pan na znakomitego technologa. Miło mi pana poznać. W czym mogę pomóc w ten piękny dzień?}{Ach... Wygląda pani na znakomitą technolożkę. Miło mi panią poznać. W czym mogę pomóc w ten piękny dzień?}{}{}{}{}
+{51}{T:9, 11, 12}{}{1}{}{71}{}
+{52}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{86}{}
+{53}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{86}{}
+{54}{B:}{}{1}{}{71}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{W czym mogę ci dzisiaj pomóc, @pcname@?}{W czym mogę ci dzisiaj pomóc, @pcname@?}{}{}{}{}
+{57}{T:9, 11, 12}{}{1}{}{71}{}
+{58}{B:}{}{1}{}{71}{}
+{59}{C:}{}{1}{}{71}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Och! Wybacz moją nieuprzejmość... Hmm. Wyglądasz na bardzo biegłego w technologii człowieka. Miło mi cię poznać. W czym mogę ci pomóc w ten piękny dzień?}{Och! Wybacz moją nieuprzejmość... Hmm. Wyglądasz na bardzo biegłą w technologii osobę. Miło mi cię poznać. W czym mogę ci pomóc w ten piękny dzień?}{}{}{}{}
+{62}{T:9, 11, 12}{}{1}{}{71}{}
+{63}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{86}{}
+{64}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{86}{}
+{65}{B:}{}{1}{}{71}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{Och! Czasem daję się ponieść swoim uprzedzeniom. Wybacz, proszę, moją nieuprzejmość, @pcname@. Czy przychodzisz dziś po coś specjalnego?}{Och! Czasem daję się ponieść swoim uprzedzeniom. Wybacz, proszę, moją nieuprzejmość, @pcname@. Czy przychodzisz dziś po coś specjalnego?}{}{}{}{}
+{68}{T:9, 11, 12}{}{1}{}{71}{}
+{69}{B:}{}{1}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{}
+{72}{T:9, 11, 12}{}{1}{}{71}{}
+{73}{C:}{}{1}{}{71}{}
+{74}{B:}{}{1}{}{71}{}
+{75}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{93}{}
+{76}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{93}{}
+{77}{Panie Pierce, czy mógłby pan zrobić dla mnie okulary na zamówienie?}{}{5}{lf1 1, gf1035 1}{100}{}
+{78}{Uch... ja chcieć, ty zrobić coś na oczy.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Czego chcesz?}{Czego chcesz?}{}{}{}{}
+{81}{T:9, 11, 12}{}{1}{}{71}{}
+{82}{B:}{}{1}{}{71}{}
+{83}{Jakie towary masz w sprzedaży?}{}{5}{lf1 0}{93}{}
+{84}{Co ty mieć, żeby ja kupić?}{}{-4}{lf1 0}{93}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Och, zajmuję się dość szczególnym fachem, proszę pana! Wyrabiam wysokiej jakości przyrządy optyczne poprawiające wzrok. Mam w tej chwili kilka par gotowych okularów. Proszę je śmiało przejrzeć. Sam pan zobaczy, że są najwyższej jakości. Proszę też pamiętać, że w razie potrzeby mogę wykonać okulary na zamówienie.}{Och, zajmuję się dość szczególnym fachem, proszę pani! Wyrabiam wysokiej jakości przyrządy optyczne poprawiające wzrok. Mam w tej chwili kilka par gotowych okularów. Proszę je śmiało przejrzeć. Sama pani zobaczy, że są najwyższej jakości. Proszę też pamiętać, że w razie potrzeby mogę wykonać okulary na zamówienie.}{}{}{}{lf1 1}
+{87}{T:9, 11, 12}{}{1}{}{71}{}
+{88}{C:}{}{1}{}{71}{}
+{89}{B:}{}{1}{}{71}{}
+{90}{Panie Pierce, czy mógłby pan zrobić dla mnie okulary na zamówienie?}{}{5}{lf1 1, gf1035 1}{100}{}
+{91}{Uch... ja chcieć, ty zrobić coś na oczy.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Och, zajmuję się dość szczególnym fachem, proszę pana! Wyrabiam wysokiej jakości przyrządy optyczne poprawiające wzrok. W razie potrzeby potrafię nawet wykonać okulary na zamówienie. Mam w tej chwili kilka par gotowych okularów. Może je pan obejrzeć, ale proszę nie dotykać! Jestem pewien, że nie stać pana na tak wyszukany towar!}{Och, zajmuję się dość szczególnym fachem, proszę pani! Wyrabiam wysokiej jakości przyrządy optyczne poprawiające wzrok. W razie potrzeby potrafię nawet wykonać okulary na zamówienie. Mam w tej chwili kilka par gotowych okularów. Może je pani obejrzeć, ale proszę nie dotykać! Jestem pewien, że nie stać pani na tak wyszukany towar!}{}{}{}{lf1 1}
+{94}{T:9, 11, 12}{}{1}{}{71}{}
+{95}{C:}{}{1}{}{71}{}
+{96}{B:}{}{1}{}{71}{}
+{97}{Panie Pierce, czy mógłby pan zrobić dla mnie okulary na zamówienie?}{}{5}{lf1 1, gf1035 1}{100}{}
+{98}{Uch... ja chcieć, ty zrobić coś na oczy.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Okulary na zamówienie? Och, tak, proszę pana! Mogę bez problemu zrobić coś takiego. Czego pan potrzebuje, jeśli wolno spytać?}{Okulary na zamówienie? Och, tak, proszę pani! Mogę bez problemu zrobić coś takiego. Czego pani potrzebuje, jeśli wolno spytać?}{}{}{}{}
+{101}{Potrzebuję pary okularów z kryształu kathorn.}{}{5}{}{104}{}
+{102}{Uch... potrzebować szkła z kriształ kathorn.}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Cóż. Rzadko zamawia się u mnie takie okulary... Ale tak, mogę je wykonać. Obróbka kryształu kathorn wymaga jednak wielkiej precyzji. Za taką parę policzę panu 1000 monet, a kryształ oczywiście musi pan dostarczyć. Ponadto zatrzymam wszystkie pozostałe odłamki kryształu. Czy odpowiadają panu te warunki?}{Cóż. Rzadko zamawia się u mnie takie okulary... Ale tak, mogę je wykonać. Obróbka kryształu kathorn wymaga jednak wielkiej precyzji. Za taką parę policzę pani 1000 monet, a kryształ oczywiście musi pani dostarczyć. Ponadto zatrzymam wszystkie pozostałe odłamki kryształu. Czy odpowiadają pani te warunki?}{}{}{}{}
+{105}{Przyjmuję te warunki. Oto pieniądze i kryształ.}{}{5}{$$1000, in5693}{112}{$$-1000, in5693}
+{106}{Uch... dobra. Masz. Ja mieć piniondz. I mieć też kriształ.}{}{-4}{$$1000, in5693}{112}{$$-1000, in5693}
+{107}{Wrócę później z pieniędzmi.}{}{5}{$$-999}{0}{}
+{108}{Eee... ja iść po piniondz. Wrócić.}{}{-4}{$$-999}{0}{}
+{109}{Wrócę niedługo z kryształem. Dziękuję.}{}{5}{in-5693}{0}{}
+{110}{Eee... ja iść po kriształ. Ja wrócić.}{}{-4}{in-5693}{0}{}
+{111}{F:}{}{1}{}{0}{}
+{112}{Bardzo dobrze. Bardzo dobrze... [Zastanawia się przez chwilę.] To nie powinno zająć dużo czasu. Proszę tutaj zaczekać na okulary.}{Bardzo dobrze. Bardzo dobrze... [Zastanawia się przez chwilę.] To nie powinno zająć dużo czasu. Proszę tutaj zaczekać na okulary.}{}{}{}{}
+{113}{[Czekasz]}{}{1}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf2 1}
+{115}{[Bierze się do pracy. Ostrożnie szlifuje kryształ, stopniowo nadając mu kształt dwóch soczewek, po czym osadza je w oprawkach, które miał na składzie.]}{[Bierze się do pracy. Ostrożnie szlifuje kryształ, stopniowo nadając mu kształt dwóch soczewek, po czym osadza je w oprawkach, które miał na składzie.]}{}{}{}{}
+{116}{[Czekasz]}{}{1}{}{118}{}
+{117}{E:}{}{1}{}{0}{lf2 1}
+{118}{Ach, tak. Oto one. Bardzo udana para, jeśli mogę tak powiedzieć.}{Ach, tak. Oto one. Bardzo udana para, jeśli mogę tak powiedzieć.}{}{}{}{}
+{119}{Dziękuję panu, panie Pierce.}{}{5}{}{-2}{}
+{120}{Dzięki, pan Piers.}{}{-4}{}{-2}{}
+

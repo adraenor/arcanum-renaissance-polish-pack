@@ -1,0 +1,118 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{W jakiej szkole jesteś mistrzem, wielki magu?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Wybacz, jeśli poczułeś się urażony, wielki magu. Czy mogę spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię, panie?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Dość nieuprzejmy jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Terrinie? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Addo, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Wybacz, że przerywam, Addo.  Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Addo, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Eee... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Eee... Jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Eee... Ja o coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Eee... Ja o coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Terrinie, moje umiejętności w Szkole Ziemi się poprawiły.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{19}{Mistrzu Terrinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Ziemi.}{}{5}{gf2411 0, ma30, lf1 1, sc3 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, Addo.}{}{5}{LF7 1, gf2415 0}{115}{}
+{22}{Test ukończony! Mistrzostwo w Szkole Ziemi zdobyte!}{}{5}{gf2415 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Nazywam się Addo Terrin, Mistrz Ziemi. W czym mogę ci pomóc?}{Nazywam się Addo Terrin, Mistrz Ziemi. W czym mogę ci pomóc?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt móc cię poznać, panie.}{}{5}{sc3 1, sc3 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt móc cię poznać, panie.}{}{5}{sc3 5, lf5 0}{78}{}
+{31}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{sc3 0, lf3 0}{65}{}
+{32}{Proszę, objaśnij mi arkana Szkoły Ziemi.}{}{5}{sc3 0, lf2 0}{57}{}
+{33}{Co być ziemia?}{}{-4}{sc3 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika szkodzić Tulia?}{}{-4}{sc3 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc3 0}{0}{}
+{36}{Tak, oczywiście. Jak mogę ci pomóc?}{Oczywiście. Jak mogę cię oświecić?}{}{}{}{}
+{37}{Mistrzu Terrinie, moje umiejętności w Szkole Ziemi się poprawiły.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{38}{Mistrzu Terrinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Ziemi.}{}{5}{gf2411 0, ma30, sc3 5}{101}{}
+{40}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, objaśnij mi arkana Szkoły Ziemi.}{}{5}{lf2 0}{57}{}
+{42}{Co być ziemia?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika szkodzić Tulia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{47}{Mistrzu Terrinie, moje umiejętności w Szkole Ziemi się poprawiły.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{48}{Mistrzu Terrinie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Ziemi.}{}{5}{gf2411 0, ma30, sc3 5}{101}{}
+{50}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, objaśnij mi arkana Szkoły Ziemi.}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co być ziemia?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika szkodzić Tulia?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Szkoła Ziemi zajmuje się życiową siłą, która emanuje z ziemi pod naszymi stopami. Gromadzimy tę siłę w sobie, naginając ją do naszej woli i każąc jej działać wedle naszych rozkazów. Na skinienie tych, którzy wyróżniają się w nauce, nawet kamienie ożywają.}{Szkoła Ziemi zajmuje się życiową siłą, która emanuje z ziemi pod naszymi stopami. Gromadzimy tę siłę w sobie, naginając ją do naszej woli i każąc jej działać wedle naszych rozkazów. Na skinienie tych, którzy wyróżniają się w nauce, nawet kamienie ożywają.}{}{}{}{lf2 1}
+{58}{Niezwykle zdumiewająca forma magii, panie!}{}{5}{}{46}{re+2}
+{59}{Całkiem intrygujące...}{}{5}{}{46}{}
+{60}{To nic takiego. Na własne oczy udało mi się zobaczyć, jak pistolet ożywa na "mój" rozkaz.}{}{5}{ma-29}{46}{re-2}
+{61}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika szkodzić Tulia?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{[Wyraźnie zaskoczony] Zagrożeniem? Coś tak nieznaczącego jak technika nigdy nie będzie w stanie zagrozić wielkiemu Miastu Magów. Nie, @pcname@, nie ma tutaj lęku przed przelotnymi modami.}{[Wyraźnie zaskoczony] Zagrożeniem? Coś tak nieznaczącego jak technika nigdy nie będzie w stanie zagrozić wielkiemu Miastu Magów. Nie, @pcname@, nie ma tutaj lęku przed przelotnymi modami. }{}{}{}{lf3 1}
+{66}{Tak. Jesteś bardzo mądry, Mistrzu Terrinie, skoro dostrzegasz taką prawdę.}{}{5}{}{46}{re+3}
+{67}{Jeśli właśnie w to wierzysz, magu, jesteś niezwykle naiwny.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Proszę, objaśnij mi arkana Szkoły Ziemi.}{}{5}{lf2 0}{57}{}
+{70}{Co być ziemia?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Wyczuwam, że pan studiował magię ziemi. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycony, że mogę pana poznać.}{Ach... Wyczuwam, że pani studiowała magię ziemi. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycony, że mogę panią poznać.}{}{}{}{lf4 1}
+{74}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję ci, panie. Czy mógłbyś mi jeszcze trochę objaśnić sztukę Ziemi?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, mistrzu.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że opanowałeś wszystkie czary Ziemi. Pozwól, niech ci pogratuluję. Wiem, że ciężko pracowałeś, by uzyskać kontrolę nad taką mocą. Czy sprawiło ci trudność opanowanie przyzywania Żywiołaka Ziemi?}{Widzę, że opanowałaś wszystkie czary Ziemi.  Pozwól, niech ci pogratuluję. Wiem, że ciężko pracowałaś, by uzyskać kontrolę nad taką mocą. Czy sprawiło ci trudność opanowanie przyzywania Żywiołaka Ziemi?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Choć opanowałeś wszystkie poziomy w Szkole Ziemi, to wyczuwam, iż twoja aura magiczna jest nadal słaba. Być może zbyt długo przebywałeś wśród techników... Gdybyś kiedyś podniósł swoje umiejętności magiczne, wróć do Tulii. Zawsze jest coś, czego można się nauczyć...}{Choć opanowałaś wszystkie poziomy w Szkole Ziemi, to wyczuwam, iż twoja aura magiczna jest nadal słaba. Być może zbyt długo przebywałaś wśród techników... Gdybyś kiedyś podniosła swoje umiejętności magiczne, wróć do Tulii. Zawsze jest coś, czego można się nauczyć...}{}{}{}{lf8 1}
+{90}{Czy uważasz, że rozprzestrzenianie się technologii zagraża Tulii?}{}{5}{lf3 0}{65}{}
+{91}{Wolę zachować równowagę między magią a technologią.}{}{5}{}{46}{re-2}
+{92}{Sądzę, że z czasem technologia stanie się podstawą naszego życia.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłbyś zainteresowany tym, by zostać Mistrzem Ziemi?}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłabyś zainteresowana tym, by zostać Mistrzynią Ziemi?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowany przystąpieniem do tej próby?}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowana przystąpieniem do tej próby?}{}{}{}{}
+{102}{Tak, proszę pana.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Ziemi ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Ziemi ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, tego chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Proszę. [Zdejmuje wiszący na jego szyi medalion.] Weź ten medalion. Kiedy będziesz gotów, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku naszego hallu. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{Doskonały wybór. Proszę. [Zdejmuje wiszący na jego szyi medalion.] Weź ten medalion. Kiedy będziesz gotowa, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku naszego hallu. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{}{}{}{in-2835, lf7 1, gf2411 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i przystąpię do próby. Do widzenia.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Tylko niewielu mogłem pogratulować takiego sukcesu. Poczujesz niedługo, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Kiedy będziesz rzucać czary Ziemi, ubytek sił będzie o połowę mniejszy. Niech pogratuluję ci raz jeszcze.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Tylko niewielu mogłem pogratulować takiego sukcesu. Poczujesz niedługo, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Kiedy będziesz rzucać czary Ziemi, ubytek sił będzie o połowę mniejszy. Niech pogratuluję ci raz jeszcze.}{}{}{}{lf9 1}
+{120}{Dziękuję ci, mistrzu.}{}{5}{}{0}{}
+{121}{Dziękuję ci, Addo. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+

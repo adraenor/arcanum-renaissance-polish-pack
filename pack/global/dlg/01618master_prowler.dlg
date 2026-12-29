@@ -1,0 +1,133 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana.  Kim pan jest?}{}{5}{lf1 0, re 41,lf 3 0}{126}{}
+{3}{Witaj znowu, A. L. Mogę ci zabrać trochę czasu?}{}{5}{lf1 1, lf2 1,re 41, lf 3 0}{46}{}
+{4}{To było niegrzeczne.}{}{5}{lf1 0, re -40, lf 3 0}{29}{}
+{5}{Co spowodowało tę uwagę, A. L.?}{}{5}{lf1 1, lf2 0, re -40,lf 3 0}{40}{}
+{6}{Co spowodowało tę uwagę, A. L.?}{}{5}{lf1 1, lf2 1, re -40, lf 3 0}{37}{}
+{7}{Przykro mi, ale kręci mi się w głowie.  Może pójdę odpocząć...}{}{5}{lf 3 1}{0}{}
+{8}{Miło cię znów "zobaczyć". Jestem tu w sprawie treningu.}{}{5}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 18}{71}{}
+{9}{Miło cię znów "zobaczyć". Jestem tu w sprawie treningu.}{}{5}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 -17}{138}{}
+{10}{E:}{}{5}{lf 3 0}{0}{}
+{11}{Cześć pan.  Jak pan się nazywać?}{}{-4}{lf1 0, re 41,lf 3 0}{126}{}
+{12}{To być wredne...}{}{-4}{lf1 0, re -40, lf 3 0}{29}{}
+{13}{Cześć Al.  Ja cię o coś spytać?}{}{-4}{lf1 1, lf2 0, re -40,lf 3 0}{40}{}
+{14}{Cześć Al.  Ja cię o coś spytać?}{}{-4}{lf1 1, lf2 1,lf 3 0}{46}{}
+{15}{Eee... Ja chcieć spać.  Ja iść.  Cześć... }{}{-4}{lf 3 1}{0}{}
+{16}{Eee... Ja wrócić. Chcieć się teraz uczyć...}{}{-4}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 18}{71}{}
+{17}{Eee... Ja wrócić. Chcieć się teraz uczyć...}{}{-4}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 -17}{138}{}
+{18}{E:}{}{-4}{}{0}{}
+{22}{No cóż.  Z pewnością twoje maniery pozostawiają wiele do życzenia, prawda, chłopcze?}{No cóż.  Z pewnością twoje maniery pozostawiają wiele do życzenia, prawda, panienko?}{}{}{}{}
+{23}{To było niegrzeczne.  Przepraszam.  Nazywam się @pcname@.}{}{5}{}{46}{re+5}
+{24}{Tak. Lubię się zachowywać niegrzecznie. Ale wprost uwielbiam przemoc!}{}{5}{}{}{co, fl 36}
+{25}{E:}{}{5}{}{0}{}
+{26}{Przepraszać.  Ja źle robić.  Nazywać się @pcname@.}{}{-4}{}{46}{re+5, lf2 1}
+{27}{Ty zaraz stracić głowa...}{}{-4}{}{}{co, fl 36}
+{28}{E:}{}{-4}{}{0}{}
+{29}{Tak. Chyba tak. Ale chyba nie powinienem cię winić za okoliczności twoich narodzin. Czego chcesz?}{Tak. Chyba tak. Ale chyba nie powinienem cię winić za okoliczności twoich narodzin. Czego chcesz?}{}{}{}{}
+{30}{Czy mogę się spytać o pańskie imię?}{}{5}{}{126}{}
+{31}{Dość tego! Mam dość tych obelg! Broń się!}{}{5}{}{}{co, fl 36}
+{32}{E:}{}{5}{}{0}{}
+{33}{Jak pan się nazywać?}{}{-4}{}{126}{}
+{34}{Ty być bardzo zły!  Ja cię teraz dorwać!}{}{-4}{}{}{co, fl 36}
+{35}{E:}{}{-4}{}{0}{}
+{36}{Zdecydowanie brakuje ci dobrych manier. Pozwól, że cię trochę nauczę...}{Zdecydowanie brakuje ci dobrych manier. Pozwól, że cię trochę nauczę...}{}{}{}{}
+{37}{Przepraszam.  Nie rozpoznałem cię, @pcname@.}{Przepraszam.  Nie rozpoznałem cię, @pcname@.}{}{}{}{}
+{38}{Przeprosiny przyjęte. }{}{5}{}{46}{}
+{39}{E:}{}{5}{}{0}{}
+{40}{Jeszcze sam nie dałeś dowodu swych dobrych manier, choćby przedstawiając się.  Nawet mimo tego, że ja nie miałem przed tym oporów.}{Jeszcze sama nie dałaś dowodu swych dobrych manier, choćby przedstawiając się.  Nawet mimo tego, że ja nie miałem przed tym oporów.}{}{}{}{}
+{41}{Masz rację.  Proszę o wybaczenie. Nazywam się @pcname@.}{}{5}{}{46}{lf2 1}
+{42}{Może po prostu przewyższam cię mądrością...}{}{5}{}{22}{re-5}
+{43}{E:}{}{5}{}{0}{}
+{44}{Ja przepraszać.  Nazywać się @pcname@.}{}{-4}{}{46}{lf2 1}
+{45}{E:}{}{-4}{}{0}{}
+{46}{No cóż, @pcname@.  Co mogę dla ciebie zrobić?}{No cóż, @pcname@.  Co mogę dla ciebie zrobić?}{}{}{}{}
+{47}{R:($0, 1155-1165)}{}{1}{}{46}{}
+{50}{Może byś tak postawił drinka koledze?}{1}{5}{re 41}{-2}{}
+{51}{Może byś tak postawił drinka damie?}{0}{5}{re 41}{-2}{}
+{52}{Może byś tak postawił drinka koledze?}{1}{5}{re -40}{103}{}
+{53}{Może byś tak postawił drinka damie?}{0}{5}{re -40}{103}{}
+{54}{Czy A. L. przypadkiem nie oznacza Alberta Leeka, Mistrza Skradania się?}{}{5}{tr6 2, tr6 -2, gf2267 1}{147}{re +20}
+{55}{E:}{}{5}{}{0}{}
+{59}{Ty mi stawić drink?}{}{-4}{re 41}{-2}{}
+{60}{Ty mi stawić drink?}{}{-4}{re -40}{103}{}
+{61}{Ty być Albert Leek, Mistrzu?}{}{-4}{tr6 2, tr6 -2, gf2267 1}{147}{}
+{62}{E:}{}{-4}{}{0}{}
+{71}{Jestem pod wrażeniem, że podołałeś wyzwaniu. Chciałem ci przekazać, że często najlepiej ukryć się na widoku.}{Jestem pod wrażeniem, że podołałaś wyzwaniu. Chciałem ci przekazać, że często najlepiej ukryć się na widoku.}{}{}{}{}
+{72}{To mądre słowa.  Wracając do kwestii treningu...}{}{5}{}{79}{}
+{73}{I TO był twój wielki sekret!?!   Hmpf...  Możesz mnie już zacząć trenować?}{}{5}{}{79}{re -5}
+{74}{Co za bzdura! Po prostu mnie wyszkol, a zmyję się stąd...}{}{5}{}{89}{re -15}
+{75}{E:}{}{5}{}{0}{}
+{76}{Oooo... To być mądre.  Ja teraz trenować?}{}{-4}{}{79}{}
+{77}{Ha!  To gupie.  Ty nie być mądry!  Zdołać mnie wytrenować?}{}{-4}{}{89}{}
+{78}{E:}{}{-4}{}{0}{}
+{79}{Znajdując mnie, udowodniłeś, że jesteś prawdziwym mistrzem sztuki skradania się. Niniejszym nadaję ci tytuł Mistrza Skradania się. Dodatkowo... Mam tu coś, co pomoże ci w twoich poczynaniach...}{Znajdując mnie, udowodniłaś, że jesteś prawdziwą mistrzynią sztuki skradania się. Niniejszym nadaję ci tytuł Mistrzyni Skradania się. Dodatkowo... Mam tu coś, co pomoże ci w twoich poczynaniach...}{}{}{}{tr6 3, rq2161, qu1110 4}
+{80}{Co to?}{}{5}{}{83}{}
+{81}{Tak...}{}{5}{}{83}{}
+{82}{Co ty mi dać?}{}{-4}{}{83}{}
+{83}{To magiczny pierścień.  Nosząc go, będziesz w stanie poruszać się ciszej.  Dobrze go wykorzystaj.  Życzę szczęścia w podróżach, Mistrzu.}{To magiczny pierścień.  Nosząc go, będziesz w stanie poruszać się ciszej.  Dobrze go wykorzystaj.  Życzę szczęścia w podróżach, Mistrzyni.}{}{}{}{in -2819}
+{84}{Dziękuję ci, Albercie!  Jesteś prawdziwie wielkim Mistrzem.}{}{5}{}{0}{}
+{85}{Jesteś niezwykle łaskawy.}{}{5}{}{0}{}
+{86}{Obawiam się, że nie chcę, żeby poza mną był jeszcze jakiś Mistrz. Przepraszam...}{}{5}{}{}{co, fl 36}
+{87}{Dzięki, Al. Ty dobry gość.}{}{-4}{}{0}{}
+{88}{O, fajnie! Ja być teraz Mistrz! Może być tylko jeden. To ty zginąć!...}{}{-4}{}{}{co, fl 36}
+{89}{Skoro tego chcesz... Idź do diab... Chwila... [Mamrocze coś pod nosem przez chwilę, po czym głośno wzdycha] Choć wolałbym, żeby było inaczej, udało ci się mnie znaleźć. Niniejszym nadaję ci, niegrzeczna istoto, tytuł Mistrza Skradania się. A teraz proszę, wynoś się jak najdalej ode mnie, nieznośna istoto....}{Skoro tego chcesz... Idź do diab... Chwila... [Mamrocze coś pod nosem przez chwilę, po czym głośno wzdycha] Choć wolałbym, żeby było inaczej, udało ci się mnie znaleźć. Niniejszym nadaję ci, niegrzeczna istoto, tytuł Mistrzyni Skradania się. A teraz proszę, wynoś się jak najdalej ode mnie, nieznośna istoto....}{}{}{}{tr6 3, rq2161, qu1110 4}
+{90}{Jak sobie tam chcesz. Co za strata czasu...}{}{5}{}{0}{}
+{91}{Brak mi manier, co? To jeszcze nic! Ciekawe, co powiesz o TYM...}{}{5}{}{}{co, fl 36}
+{92}{E:}{}{5}{}{0}{}
+{93}{Phi!  Gupi gość.  Ja teraz iść.}{}{-4}{}{0}{}
+{94}{Ja przynajmniej nie być gupi jak ty! Może ty chcieć, ja ci pokazać ból...}{}{-4}{}{}{co, fl 36}
+{95}{E:}{}{-4}{}{0}{}
+{96}{[Wygląda na zdenerwowanego] Przykro mi, że nie uznałeś mojego małego sprawdzianu za odpowiedni. Chciałem ci przekazać, że często najlepiej ukryć się na widoku.}{[Wygląda na zdenerwowanego] Przykro mi, że nie uznałaś mojego małego sprawdzianu za odpowiedni. Chciałem ci przekazać, że często najlepiej ukryć się na widoku.}{}{}{}{}
+{97}{I TO był twój wielki sekret!?!   A co mi tam...  Możesz mnie już zacząć trenować?}{}{5}{}{79}{re -5}
+{98}{Co za bzdura! Po prostu mnie wyszkol, a zmyję się stąd...}{}{5}{}{89}{re -15}
+{99}{E:}{}{5}{}{0}{}
+{100}{Hmmm. Dobra. Może ty mnie po prostu wyszkolić, a ja iść, co?}{}{-4}{}{79}{}
+{101}{Ha!  To gupie.  Ty nie bardzo mądry jak na półelfa!  Ty nic więcej nie umieć?}{}{-4}{}{89}{}
+{102}{E:}{}{-4}{}{0}{}
+{103}{Przykro mi, stary.  Kiepsko u mnie dziś z gotówką...}{Przykro mi, moja pani.  Dziwnym trafem nie posiadam dziś ze sobą odpowiednich funduszy...}{}{}{}{}
+{104}{Chyba warto było spróbować. Mogę spytać o coś innego?}{}{5}{}{46}{}
+{105}{Za swą niedostateczną gościnność zapłacisz życiem, A. L.}{}{5}{}{}{co, fl 36}
+{106}{E:}{}{5}{}{0}{}
+{107}{Cóż, ja próbować. [Westchnienie] Ja pytać więcej?}{}{-4}{}{46}{}
+{108}{Ty się nie dzielić... to ja cię zabić!}{}{-4}{}{}{co, fl 36}
+{109}{E:}{}{-4}{}{0}{}
+{110}{Wiesz, bardzo cię lubię, @pcname@.  Karczmarzu!... Podaj temu panu drinka!  I zapisz na mój rachunek!}{Wiesz, bardzo cię lubię, @pcname@.  Karczmarzu!... Podaj tej pani drinka!  I zapisz na mój rachunek!}{}{}{}{}
+{111}{Jesteś zbyt uprzejmy, A. L.}{}{5}{}{46}{}
+{112}{E:}{}{5}{}{0}{}
+{113}{Ty być najlepszy, Al!}{}{-4}{}{46}{}
+{114}{E:}{}{-4}{}{0}{}
+{115}{Na dziś już ci chyba wystarczy, @pcname@.  Może powinieneś pójść do domu, odpocząć trochę...}{Na dziś już ci chyba wystarczy, @pcname@.  Może powinnaś pójść do domu, odpocząć trochę...}{}{}{}{}
+{116}{Eee...  Taa.  Może  i masz rację...}{}{1}{}{0}{}
+{117}{Zamknij się!  Nie masz pojęcia, o czym gadasz...}{}{1}{}{119}{}
+{118}{Takie słowa proszą się o bójkę... [Czkawka] Broń się...}{}{1}{}{}{co, fl 36}
+{119}{To bardziej niż oczywiste, że wiem, o czym mówię. Do domu!}{To bardziej niż oczywiste, że wiem, o czym mówię. Do domu!}{}{}{}{}
+{120}{Nie złość się...  [Czkawka] Ja już sobie idę...}{}{1}{}{0}{}
+{121}{Starczy tego!  Ja cię [czkawka] rozwalę jak śmiecia...}{}{1}{}{}{co, fl 36}
+{126}{Ojciec nadał mi elfie imię, ale jego wymowa jest zbyt trudna dla przedstawicieli innych ras tego pięknego miasta. Dlatego posługuję się po prostu imieniem A. L. A jak ty się nazywasz?}{Ojciec nadał mi elfie imię, ale jego wymowa jest zbyt trudna dla przedstawicieli innych ras tego pięknego miasta. Dlatego posługuję się po prostu imieniem A. L. A jak ty się nazywasz?}{}{}{}{lf1 1}
+{127}{Oczywiście, A. L. Nazywam się @pcname@.}{}{5}{}{46}{lf2 1}
+{128}{Nazywam się @pcname@.}{}{5}{}{46}{lf2 1}
+{129}{To nie twoja sprawa.}{}{5}{}{22}{re-10}
+{130}{Nieszczególnie lubię mieszańców, tę hołotę...}{}{5}{ra-4}{22}{re-15}
+{131}{Zwykle nie zadaję się z szumowinami...}{}{5}{ra 4}{22}{re-15}
+{132}{Nazywać się @pcname@.}{}{-4}{}{46}{lf2 1}
+{133}{Nie.}{}{-4}{ra-4}{22}{re-10}
+{134}{Ja cię nie lubić.}{}{-4}{ra 4}{22}{re-15}
+{138}{Rozwiązałeś moją zagadkę, niesamowite...  Wydaje mi się jednak, że wciąż musisz zdobyć trochę doświadczenia, zanim będziesz mógł zostać Mistrzem.  Wróć do mnie, gdy będziesz gotowy, a przeszkolę cię, @pcname@.}{Rozwiązałaś moją zagadkę, niesamowite...  Wydaje mi się jednak, że wciąż musisz zdobyć trochę doświadczenia, zanim będziesz mogła zostać Mistrzynią.  Wróć do mnie, gdy będziesz gotowa, a przeszkolę cię, @pcname@.}{}{}{}{lf 4 1}
+{139}{Dziękuję.  Wrócę wkrótce.}{}{5}{}{0}{}
+{140}{Wrócę tu.}{}{5}{}{0}{}
+{141}{Pozwól, że cię wyszkolę... na Mistrza śmierci!}{}{5}{}{}{co, fl 36}
+{142}{K:}{}{5}{}{46}{}
+{143}{Eee...  Ja wrócić.}{}{-4}{}{0}{}
+{144}{Ty mnie nie wyszkolić... to ty zginąć!}{}{-4}{}{}{co, fl 36}
+{147}{No cóż... [uśmiecha się szeroko] Tak, to ja!  Nieźle!  Zdajesz sobie sprawę, że jesteś pierwszą osobą, która dotarła do mnie?  Mam nadzieję, że to małe zadanie nie było zbyt trudne?}{No cóż [uśmiecha się szeroko] ...Tak, to ja!  Nieźle!  Zdajesz sobie sprawę, że jesteś pierwszą osobą, która dotarła do mnie?  Mam nadzieję, że to małe zadanie nie było zbyt trudne?}{}{}{}{}
+{148}{Prawdę mówiąc, było to porządne wyzwanie.}{}{5}{sk6 18}{71}{}
+{149}{Nie było zbyt trudne.}{}{5}{sk6 18}{71}{}
+{150}{Każdy głupiec rozgryzłby twoje nędzne rymy.}{}{5}{sk6 18}{96}{re-5}
+{151}{Prawdę mówiąc, było to porządne wyzwanie.  Wracając do sprawy treningu...}{}{5}{sk6 -17}{138}{re +5}
+{152}{Nie było zbyt trudne.  Wracając do sprawy treningu...}{}{5}{sk6 -17}{138}{}
+{155}{Ciebie trudno znaleźć.  Ja się cieszyć, że mi się udać.}{}{-4}{sk6 18}{71}{}
+{156}{Eee... Nie trudne. Ciebie łatwo znaleźć. Te inne musieć być bardzo gupie.}{}{-4}{sk6 18}{96}{re-5}
+{157}{Ciebie trudno znaleźć.  Ja się cieszyć, że mi się udać.  Ja teraz trenować?}{}{-4}{sk6 -17}{138}{}
+{158}{E tam. Nie trudne. Ciebie łatwo znaleźć. Ja teraz trenować?}{}{-4}{sk6 -17}{138}{re -10}
+{159}{E:}{}{1}{}{0}{}
+

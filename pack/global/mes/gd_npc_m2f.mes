@@ -1,0 +1,1022 @@
+// These are general NPC messages, said by male NPC's to female PC's
+
+// Offer directions messages start at 100 and end at 199
+
+{100}{Dokąd chcesz dojść?}
+{101}{Gdzie chcesz dotrzeć?}
+{102}{Jakiego miejsca szukasz?}
+
+
+
+// Nearby directions start at 200. There are 8 rotations, rotation 0
+// is north, 1 is north-east, clockwise to 7 which is north-west. Each
+// rotation starts at a multiple of 10.
+
+{200}{To parę kroków na północ stąd.}
+{201}{To niedaleko stąd, po prostu idź na północ.}
+{202}{Jesteś już bardzo blisko. Skieruj się tylko nieco na północ.}
+{203}{To niezbyt daleko, idź po prostu na północ.}
+
+
+{210}{Skieruj się na północny wschód. Jesteś prawie na miejscu.}
+{211}{To niedaleko stąd. Po prostu pójdź na północny wschód.}
+{212}{Pójdź jeszcze kawałek na północny wschód. Jesteś już prawie na miejscu.}
+{213}{To bardzo niedaleko stąd. Tam, na północnym wschodzie.}
+
+
+{220}{To parę kroków na wschód stąd.}
+{221}{Musisz się skierować na wschód. To niedaleko stąd.}
+{222}{Jesteś już bardzo blisko, pójdź tylko nieco na wschód.}
+{223}{To tam, na wschód stąd. Jesteś już bardzo blisko.}
+
+
+{230}{To parę kroków na południowy wschód stąd.}
+{231}{To niedaleko stąd. Po prostu skieruj się na południowy wschód.}
+{232}{Idź jeszcze kawałek na południowy wschód. Jesteś już prawie na miejscu.}
+{233}{To bardzo blisko, tam, na południowym wschodzie.}
+
+
+{240}{Idź na południowy wschód. To naprawdę blisko.}
+{241}{Udaj się na południowy wschód. To niedaleko stąd.}
+{242}{Jesteś już prawie na miejscu. Pójdź nieco na południowy wschód.}
+{243}{To bardzo blisko stąd, tam, na południowym wschodzie.}
+
+
+{250}{To bliziutko, idź tylko na południowy wschód.}
+{251}{To niedaleko stąd. Po prostu skieruj się na południowy wschód.}
+{252}{Jesteś już prawie na miejscu. Idź jeszcze kawałek na południowy wschód.}
+{253}{To bardzo blisko stąd. Tam, na południowym wschodzie.}
+{254}{To kawałeczek na południowy wschód stąd. Jesteś prawie na miejscu.}
+
+
+{260}{To parę kroków na zachód stąd.}
+{261}{Idź po prostu na zachód. To niedaleko stąd.}
+{262}{Jesteś już prawie na miejscu. Pójdź jeszcze trochę na zachód.}
+{263}{To bardzo blisko stąd. Tam, na wschodzie.}
+
+
+{270}{To bardzo blisko stąd. Rzut kamieniem na północny zachód.}
+{271}{To niedaleko stąd, idź po prostu na północny zachód.}
+{272}{Jesteś już prawie na miejscu. Musisz się przejść kawałek na północny zachód.}
+{273}{To tuż-tuż, na północny zachód stąd.}
+
+
+
+// Medium directions start at 300. There are 8 rotations, rotation 0
+// is north, 1 is north-east, clockwise to 7 which is north-west. Each
+// rotation starts at a multiple of 10.
+
+{300}{To spory kawałek drogi stąd, na północ.}
+{301}{Hmm. To może być jeszcze kilka dni drogi na północ.}
+{302}{To będzie spory kawał drogi na północ.}
+{303}{Hmm. To będzie niezły kawał drogi stąd, na północ.}
+
+
+{310}{To spory kawałek drogi stąd, na północny wschód.}
+{311}{Idź na północny wschód. Będzie z parę dni drogi, jak sądzę.}
+{312}{To będzie spory kawał drogi na północny wschód.}
+{313}{Hmm. To będzie niezły kawał drogi stąd, na północny wschód.}
+
+
+{320}{To spory kawałek drogi stąd, na wschód.}
+{321}{Udaj się na wschód. Stąd będzie parę dni drogi, jak sądzę.}
+{322}{To będzie spory kawał drogi na wschód.}
+{323}{Hmm. To dość daleko stąd, na wschód.}
+
+
+{330}{To spory kawałek drogi stąd, na południowy wschód.}
+{331}{Idź na południowy wschód. To kilka dni drogi.}
+{332}{To będzie spory kawał drogi na południowy wschód.}
+{333}{Hmm. To będzie niezły kawał drogi stąd, na południowy wschód.}
+
+
+{340}{To nawet spory kawałek drogi stąd, na południe.}
+{341}{To kilka dni drogi stąd. Idź na południe.}
+{342}{To spory kawał drogi na południe.}
+{343}{Hmm. To będzie spory kawałek drogi stąd, na południe.}
+
+
+{350}{To na południowy zachód stąd. W zasadzie ani za blisko, ani za daleko.}
+{351}{Udaj się na południowy zachód. To parę dni drogi stąd.}
+{352}{To spory kawał drogi na południowy zachód.}
+{353}{Mam tam krewnych. To dość daleko na południowy zachód.}
+
+
+{360}{To porządny kawał drogi stąd, na zachód.}
+{361}{Skieruj się na zachód. Stąd to parę dni drogi.}
+{362}{To spory kawał drogi na zachód.}
+{363}{Hmm. To dość daleko na zachód.}
+
+
+{370}{To nawet spory kawałek drogi stąd, na północny zachód.}
+{371}{Prosto na północny zachód, jak sądzę. To kilka dni drogi.}
+{372}{To spory kawał drogi na północny zachód.}
+{373}{Hmm. To dość daleko na północny zachód.}
+
+
+
+// Far directions start at 400. There are 8 rotations, rotation 0
+// is north, 1 is north-east, clockwise to 7 which is north-west. Each
+// rotation starts at a multiple of 10.
+
+{400}{Trzeba się wybrać w długą drogę na północ. Naprawdę długą.}
+{401}{Jesteś od tego miejsca bardzo, ale to bardzo daleko. Musisz się udać na północ.}
+{402}{To szmat drogi stąd, na północ.}
+{403}{To daleko na północ, gdzieś za tymi wzgórzami.}
+
+
+{410}{O, to długa droga na północny wschód. Naprawdę długa.}
+{411}{To wiele, wiele mil na północny wschód.}
+{412}{To szmat drogi stąd, na północny wschód.}
+{413}{To daleko na północnym wschodzie, hen, za tymi wzgórzami.}
+
+
+{420}{Sporo jeszcze przed tobą. Idź na wschód. To strasznie daleko stąd.}
+{421}{To wiele, wiele mil na wschód.}
+{422}{To szmat drogi stąd, na wschód.}
+{423}{To gdzieś za tymi wzgórzami, z pół świata na wschód.}
+
+
+{430}{Idź na południowy wschód. Jesteś dość daleko. Strasznie daleko.}
+{431}{To wiele, wiele mil na południowy wschód.}
+{432}{To szmat drogi stąd, na południowy wschód.}
+{433}{Doprawdy, to daleko stąd, gdzieś za tymi wzgórzami, na południowym wschodzie.}
+
+
+{440}{Kieruj się na południe. To bardzo daleko stąd.}
+{441}{To wiele, wiele mil na południe.}
+{442}{To szmat drogi stąd na południe.}
+{443}{To gdzieś za tymi wzgórzami, kawał świata na południe.}
+
+
+{450}{To więcej mil na południowy zachód, niż chce mi się liczyć.}
+{451}{To wiele, wiele mil na południowy zachód.}
+{452}{To naprawdę daleko stąd, na południowym zachodzie.}
+{453}{Doprawdy, to gdzieś za wzgórzami, daleko na południowy zachód.}
+
+
+{460}{To więcej mil na zachód, niż chce mi się liczyć.}
+{461}{To wiele, wiele mil na zachód.}
+{462}{To szmat drogi stąd, na zachód.}
+{463}{To będzie daleko, daleko na zachód, za tymi wzgórzami i dalej.}
+
+
+{470}{To więcej mil na północny zachód, niż chce mi się liczyć.}
+{471}{To wiele, wiele mil stąd, na północnym zachodzie.}
+{472}{Cieszę się, że nie muszę tak daleko podróżować! Idź na północny zachód.}
+{473}{Doprawdy, to gdzieś za wzgórzami, daleko na północny zachód.}
+
+
+
+// Offer to mark map messages start at 500 and end at 599
+
+{500}{Które miejsce wskazać ci na mapie?}
+{501}{Jaki punkt mam zaznaczyć na twojej mapie geograficznej?}
+{502}{Co ci wskazać na mapie?}
+{503}{Jakie miejsce zaznaczyć na mapie?}
+{504}{Mogę zaznaczyć ci określone miejsce na mapie.}
+
+
+// Nearby map marking messages start at 600. There are 8 rotations,
+// rotation 0 is north, 1 is north-east, clockwise to 7 which is
+// north-west. Each rotation starts at a multiple of 10.
+
+{600}{To bardzo blisko. Zaznaczyłem to tuż na północ stąd.}
+{601}{Jesteś już bardzo blisko. Skieruj się na północ. Masz to już zaznaczone na mapie.}
+{602}{Jesteś już tuż-tuż. Idź nieco na północ, do miejsca zaznaczonego na mapie.}
+{603}{To rzut kamieniem stąd na północ. Masz to zaznaczone.}
+
+{610}{To naprawdę blisko. Zaznaczyłem to tuż na północny wschód.}
+{611}{Jesteś już niedaleko. Udaj się na północny wschód. Masz to miejsce zaznaczone na mapie.}
+{612}{Prawie już jesteś na miejscu. Musisz pójść nieco na północny wschód. Masz to zaznaczone na mapie.}
+{613}{To bardzo blisko stąd. Tam, na północnym wschodzie. Widzisz to miejsce, które zaznaczyłem?}
+
+
+{620}{To naprawdę blisko. Zaznaczyłem to tuż na wschód.}
+{621}{Jesteś już bardzo blisko. Pójdź na wschód, masz to miejsce zaznaczone na mapie.}
+{622}{Jesteś już prawie na miejscu. Skieruj się nieco na wschód, do miejsca zaznaczonego na mapie.}
+{623}{To całkiem blisko. Pójdź na wschód, masz to już zaznaczone na mapie.}
+
+
+{630}{To niedaleko stąd. Zaznaczyłem to tuż na południowy wschód.}
+{631}{Jesteś już bardzo blisko, pójdź tylko na południowy wschód. Masz to miejsce zaznaczone na mapie.}
+{632}{Jesteś już prawie na miejscu. Zaznaczyłem ci to. Pójdź jeszcze trochę na południowy wschód.}
+{633}{To bardzo blisko stąd. Widzisz to miejsce, które zaznaczyłem na mapie? To tam, na południowym wschodzie.}
+
+
+{640}{To bardzo blisko. Zaznaczyłem to tuż na południe.}
+{641}{Jesteś już blisko. Idź na południe, masz to miejsce zaznaczone na mapie.}
+{642}{To niedaleko stąd. Idź na południowy wschód, do miejsca, które zaznaczyłem.}
+{643}{To bardzo blisko stąd. Zaznaczyłem to. Tam, na południowym wschodzie.}
+{644}{Jesteś już tuż-tuż. To parę kroków na południowy wschód. Widzisz oznaczenie?}
+
+
+{650}{To naprawdę blisko, idź tylko na południowy wschód. Zaznaczyłem to.}
+{651}{To niedaleko stąd. Idź na południowy wschód, do miejsca, które zaznaczyłem.}
+{652}{Jesteś już tuż-tuż. Zaznaczyłem to na twojej mapie. Pójdź nieco dalej na południowy wschód.}
+{653}{To bardzo blisko stąd. Tam, na południowym wschodzie. Widzisz oznaczenie na swojej mapie?}
+
+
+{660}{To dość blisko. Zaznaczyłem to tuż na zachód.}
+{661}{Jesteś już bardzo blisko. Udaj się na zachód. Masz to miejsce zaznaczone na mapie.}
+{662}{Jesteś już tuż-tuż. Skieruj się nieco na zachód, zgodnie z tym, co zaznaczyłem.}
+{663}{To bardzo blisko stąd. Tam, na wschodzie. Widzisz to miejsce, które zaznaczyłem?}
+
+{670}{To niedaleko stąd. Na północnym zachodzie. Zaznaczyłem ci na mapie.}
+{671}{Zaznaczyłem ci to miejsce na mapie. To niedaleko stąd. Pójdź kawałek na północny zachód.}
+{672}{Jesteś już prawie na miejscu. Widzisz ten punkt na mapie? Musisz się przejść kawałek na północny zachód.}
+{673}{To bardzo blisko stąd. Tam, na północnym zachodzie. Zaznaczyłem ci to miejsce na mapie.}
+
+
+
+// Non-nearby map marking messages start at 700. There are 8 rotations,
+// rotation 0 is north, 1 is north-east, clockwise to 7 which is
+// north-west. Each rotation starts at a multiple of 10 and includes
+// a distance %d which will be replaced with the number 2 or higher.
+
+{700}{Masz to zaznaczone na mapie. Nie więcej niż %d mil na północ.}
+{701}{Udaj się na północ, to będzie około %d mil stąd. Zaznaczyłem ci to miejsce na mapie.}
+{702}{Och, to około %d mil na północ. Widzisz to miejsce, które zaznaczyłem na mapie?}
+{703}{Doprawdy, to %d mil na północ. Zaznaczyłem to na twojej mapie.}
+
+
+{710}{To %d mil na północny wschód. Masz to zaznaczone na mapie.}
+{711}{To około %d mil na północny wschód stąd. Zaznaczyłem ci to miejsce na mapie.}
+{712}{Och, to około %d mil na północny wschód. Widzisz to miejsce, które zaznaczyłem na mapie?}
+
+
+
+{720}{To %d mil na wschód. Masz to zaznaczone na mapie.}
+{721}{To będzie około %d mil na wschód. Zaznaczyłem ci to miejsce na mapie.}
+{722}{Och, to około %d mil na wschód. Widzisz to miejsce, które zaznaczyłem na mapie?}
+{723}{Ano! To %d mil na wschód. Zaznaczyłem to na twojej mapie.}
+
+
+{730}{Hmm. To %d mil na południowy wschód, jak sądzę. Zaznaczyłem to już na twojej mapie.}
+{731}{To coś około %d mil na południowy wschód. Zaznaczyłem ci to miejsce na mapie.}
+{732}{Widzisz to miejsce, które zaznaczyłem na mapie? To będzie około %d mil na południowy wschód.}
+{733}{To %d mil na południowy wschód, dziewczyno. Zaznaczyłem to na twojej mapie.}
+{734}{To będzie około %d mil na południowy wschód, jak sądzę. Zaznaczyłem ci to miejsce na mapie.}
+
+
+{740}{Hmm. %d mil na południe, jak sądzę. Zaznaczyłem to już na twojej mapie.}
+{741}{Powiedziałbym, że to będzie około %d mil na południe. Zaznaczyłem ci to miejsce na mapie.}
+{742}{Tak, to około %d mil na południe. Widzisz to miejsce, które zaznaczyłem na mapie?}
+{743}{To %d mil na południe. Zaznaczyłem to na twojej mapie.}
+
+
+{750}{Zaznaczyłem ci to miejsce na mapie. Około %d mil na południowy zachód, jak sądzę.}
+{751}{Zaznaczyłem ci to miejsce na mapie. Dam głowę, że to będzie około %d mil na południowy zachód.}
+{752}{To będzie około %d mil na południowy zachód. Widzisz to miejsce, które zaznaczyłem na mapie?}
+{753}{To %d mil na południowy zachód. Zaznaczyłem to na twojej mapie.}
+
+
+{760}{Zaznaczyłem ci to miejsce na mapie. To będzie około %d mil na zachód, jak sądzę.}
+{761}{Zaznaczyłem ci to miejsce na mapie. To będzie około %d mil na zachód.}
+{762}{To będzie około %d mil na zachód. Widzisz to miejsce, które zaznaczyłem na mapie?}
+{763}{Zaznaczyłem to na twojej mapie. Idź tamtędy, dziewczyno, około %d mil na zachód.}
+{764}{Zaznaczyłem ci to na mapie. To będzie około %d mil na zachód, jak sądzę.}
+
+
+{770}{Zaznaczyłem ci to miejsce na mapie. To będzie około %d mil na północny zachód, jak mniemam.}
+{771}{Zaznaczyłem ci to miejsce na mapie. Dam głowę, że to będzie około %d mil na północny zachód.}
+{772}{Widzisz to miejsce, które zaznaczyłem na mapie? To będzie około %d mil na północny zachód.}
+{773}{Zaznaczyłem ci to na mapie. Idź na północny zachód. To będzie około %d mil.}
+{774}{Zaznaczyłem ci to na mapie. To będzie około %d mil na północny zachód, jak sądzę.}
+
+
+// Sell messages start at 800 and end at 899
+
+{800}{Sprzedam to za %d monet.}
+{801}{Sprzedam to za %d monet.}
+{802}{To kosztuje %d monet.}
+{803}{Oddam to za %d monet.}
+{804}{Jedyne %d monet i będzie twoje!}
+{805}{Będzie twoje za niewielką sumę %d monet.}
+{806}{Żądam za to jedynie marnej sumy %d monet.}
+{807}{Będzie twoje za skromną sumę %d monet.}
+{808}{Od ciebie chcę tylko %d monet.}
+{809}{Za %d monet, czyli za bezcen, możesz uznać to za swoje.}
+{810}{To? Och, za to chcę jedynie %d monet.}
+{811}{Ten przedmiot kosztuje marne %d monet.}
+{812}{Będzie twoje za śmieszną kwotę %d monet.}
+{813}{Chcę za to marne %d monet.}
+{814}{Można by mnie przekonać, żebym sprzedał to za %d monet.}
+
+
+
+// Will not sell messages start at 900 and end at 999
+
+{900}{Nie chcę tego sprzedawać.}
+{901}{Przykro mi. Nie chcę się tego pozbywać.}
+{902}{To nie jest na sprzedaż.}
+{903}{To nie jest na sprzedaż, proszę pani.}
+{904}{Nie sprzedam tego.}
+{905}{Nie sprzedam tego, proszę pani.}
+{906}{Nie sprzedam tego.}
+{907}{Nie sprzedam tego, proszę pani.}
+{908}{Nie. Chcę to zatrzymać.}
+{909}{Nie, proszę pani. Chcę to zatrzymać.}
+{910}{Nie. To zbyt cenna dla mnie rzecz, by się jej pozbywać.}
+{911}{To zbyt cenna rzecz, bym mógł się jej pozbyć.}
+{912}{To nie jest na sprzedaż.}
+
+
+
+// Normally will not sell messages start at 1000 and end at 1099
+
+{1000}{Normalnie bym tego nie sprzedał.}
+{1001}{Zazwyczaj nie jest to na sprzedaż.}
+{1002}{Normalnie bym tego nie sprzedał, ale dla ciebie zrobię wyjątek.}
+{1003}{Sprzedam to tylko dlatego, że to ty prosisz.}
+{1004}{Zwykle powiedziałbym nie. Ale tobie to sprzedam.}
+{1005}{Normalnie bym tego nie sprzedał. Ale cię lubię.}
+{1006}{Hmm. Skoro to ty, dobrze. Sprzedam ci to.}
+{1007}{Komu innemu bym odmówił. Ale tobie? Z przyjemnością.}
+{1008}{Nikt poza tobą nie zdołałby mnie przekonać do sprzedaży tego.}
+{1009}{Komukolwiek innemu odmówiłbym. Ale tobie się zgodzę.}
+{1010}{Nikomu tego nie sprzedam... prócz ciebie.}
+{1011}{Nikomu poza tobą bym tego nie sprzedał.}
+{1012}{Zwykle tego nie sprzedaję. Jednak...}
+{1013}{Zwykle nie jest to na sprzedaż... Ale tobie to sprzedam.}
+{1014}{Zwykle tego nie sprzedaję. Ale dla ciebie zrobię wyjątek.}
+{1015}{Mam do ciebie sympatię, inaczej bym tego nie sprzedał.}
+{1016}{Nikt inny nie zdołałby mnie przekonać, żebym się z tym rozstał.}
+
+
+// Buy messages start at 1100 and end at 1199
+
+{1100}{Kupię to za %d monet.}
+{1101}{Dam ci za to %d monet.}
+{1102}{Sprzedasz mi to za %d monet?}
+{1103}{Nie sprzedałabyś tego za %d monet?}
+{1104}{Co powiesz na %d monet za coś takiego?}
+{1105}{%d monet i dobijamy targu.}
+{1106}{Moim zdaniem to jest warte %d monet.}
+{1107}{Sądzę, że to jest warte nie więcej niż %d monet.}
+{1108}{Mogę to wziąć od ciebie za %d monet.}
+{1109}{Mogę ci za to dać %d monet.}
+{1110}{Mogę ci za to zaoferować %d monet.}
+{1111}{Powiedzmy... %d monet. Taka jest moja oferta.}
+{1112}{%d monet i ani grosza więcej.}
+{1113}{Mogę ci zapłacić %d monet.}
+{1114}{To jest warte %d monet. Dobijemy targu?}
+{1115}{Dam ci za to %d monet.}
+{1116}{Odkupię to od ciebie za %d monet.}
+{1117}{Zapłacę za to %d monet.}
+
+
+
+// Will not buy messages start at 1200 and end at 1299
+
+{1200}{Nie chcę tego.}
+{1201}{Nie kupię tego.}
+{1202}{Nie kupię tego od ciebie.}
+{1203}{To mnie nie interesuje.}
+{1204}{Nie. Nie interesuje mnie to.}
+{1205}{To mi się na nic nie przyda.}
+{1206}{Nie. To mi niepotrzebne.}
+{1207}{Nie. Nie potrzebuję tego.}
+{1208}{Nie potrzebuję czegoś takiego.}
+{1209}{Nie kupię tego.}
+{1210}{Przykro mi. Nie potrzebuję czegoś takiego.}
+{1211}{Przykro mi. Nie wiem, po co by mi to było.}
+{1212}{To niewątpliwie świetna rzecz, ale na nic mi się nie przyda.}
+{1213}{To całkiem ładny przedmiot, ale nie jest mi potrzebny.}
+{1214}{Ktoś pewnie mógłby za to coś dać, ale nie ja.}
+
+
+
+// Normally will not buy messages start at 1300 and end at 1399
+
+{1300}{Normalnie bym tego nie kupił, ale dla ciebie...}
+{1301}{Zwykle tego nie kupuję. Ale jesteś bardzo przekonująca.}
+{1302}{Nie mam w zwyczaju kupować takich rzeczy.}
+{1303}{Nie interesują mnie raczej tego typu rzeczy, jednak...}
+{1304}{Dziwne. Zwykle nie interesują mnie takie rzeczy. Ale tę chcę.}
+{1305}{Nie mam w zwyczaju kupować takich rzeczy. Zazwyczaj nie.}
+{1306}{Niechętnie biorę takie rzeczy, tym razem jednak...}
+{1307}{Wiesz, rzadko kupuję takie rzeczy. Jednak...}
+{1308}{Mogę ci zaufać, inaczej bym tego nie wziął.}
+{1309}{Nie potrzebuję takich rzeczy, ale kupię to, żeby ci pomóc.}
+{1310}{Chyba mi to wcale niepotrzebne, ale dla ciebie to kupię.}
+{1311}{Nie mam pojęcia, po co mi to, ale niech będzie.}
+{1312}{Nie mam w zwyczaju kupować takich rzeczy, ale tym razem...}
+{1313}{Dobrze, kupię to. Ale tylko po to, by cię wspomóc.}
+{1314}{Uczynię ci tę przysługę i kupię to od ciebie.}
+{1315}{Kupię to od ciebie w ramach przysługi.} 
+{1316}{Zwykle nie. Ale dla ciebie to kupię.}
+{1317}{Zwykle bym tego nie kupił, ale dla ciebie kupię.}
+
+
+
+
+// Buy for less messages start at 1400 and end at 1499
+
+{1400}{To jest warte %d monet, ale mogę ci dać jedynie %d, bo na więcej mnie nie stać.}
+{1401}{To może być warte %d monet, ale mogę ci dać tylko %d. Więcej nie mam.}
+{1402}{To jest warte %d monet. Zgodzisz się wziąć %d?}
+{1403}{To jest warte %d, ale na więcej niż %d po prostu mnie nie stać.}
+{1404}{Tak, to jest warte %d monet. Zapłacę %d.}
+{1405}{Widzę, że to warte około %d monet. Mam tylko %d.}
+{1406}{To niewątpliwie warte %d monet, ale niestety mam tylko %d.}
+{1407}{To pewnie warte %d monet. Mogę wyłożyć tylko %d.}
+{1408}{O, tak. To bez wątpienia warte %d monet. Tyle że mam jedynie %d.}
+{1409}{Ktoś może zapłacić za to nawet ponad %d monet. Ja mogę ci dać tylko %d.}
+{1410}{Gdzie indziej dostałabyś pewnie %d monet. Ja jednak nie mogę dać więcej niż %d.}
+{1411}{Gdybyś popytała, dostałabyś za to pewnie %d monet. Ja oferuję ci z miejsca %d.}
+{1412}{Być może gdzie indziej dostałabyś za to %d. Ja mogę ci dać %d.}
+{1413}{Inni zapłaciliby za to może %d monet. Mnie stać na %d.}
+{1414}{Być może znajdziesz kogoś, kto zapłaci %d monet. Ja wezmę to od ręki za %d.}
+{1415}{Być może dla niektórych to jest warte %d, ale aż tak tego nie potrzebuję. %d monet?}
+{1416}{Gdybyś się rozejrzała, dostałabyś za to %d monet. Zgodzisz się na %d?}
+{1417}{Poszukawszy nieco, dostałabyś za to pewnie %d monet. Ja daję %d, co ty na to?}
+{1418}{Jeśli dopisze ci szczęście, może ktoś ci za to da %d monet. Ja daję %d.}
+
+
+// The NPC is dead and has Speak With Dead cast upon it. These messages
+// start at 1500 and end at 1599
+
+{1500}{O bogini! Nie żyję!}
+{1501}{O rozpaczy...}
+{1502}{Dlaczego zakłócasz mój wieczny odpoczynek?}
+{1503}{Niedobrze.}
+{1504}{Gdzie jestem?}
+{1505}{Co się ze mną stało?}
+{1506}{Jestem... martwy?}
+{1507}{Nie zostawiaj mnie tu samego!}
+{1508}{Nie! Nie! Nie!}
+{1509}{Aaaaa!}
+{1510}{Aaaach!}
+{1511}{Ooooo!}
+{1512}{A więc to tak wygląda Śmierć.}
+{1513}{Ten ból! Uwolnij mnie, proszę!}
+{1514}{Pomóż mi.}
+{1515}{Pomóż mi, proszę.}
+{1516}{Błagam, pomóż mi.}
+{1517}{Co się dzieje?}
+{1518}{Nic nie widzę.}
+{1519}{Wszystko, wszystko widzę!}
+{1520}{To straszne!}
+{1521}{Odejdź stąd.}
+{1522}{Zostaw mnie w spokoju.}
+{1523}{Widzę... pustkę.}
+{1524}{Widzę... śmierć.}
+{1525}{Błagam.}
+{1526}{Dlaczego?}
+{1527}{Dlaczego ja?}
+{1528}{Nie!}
+{1529}{Daj mi spokój!}
+{1530}{Przykro mi.}
+{1531}{Nie wiedziałem!}
+{1532}{Wybacz mi, proszę!}
+{1533}{Wybacz mi.}
+{1534}{Uwierz mi, bardzo mi przykro.}
+{1535}{Nie zrobię ci krzywdy.}
+{1536}{O nie! Demony!}
+{1537}{Aaach! Ten ból! Uwolnij mnie, proszę!}
+{1538}{Dlaczego zakłócasz mój spokój?}
+
+
+
+// The NPC will not follow the PC because the PC is too good
+
+{1600}{Nie wyruszę z tobą. Przeszkadza mi twoja przesadna prawość.}
+{1601}{Czy wyglądam na otępiałego świętoszka? Jesteś jak na mój gust zbyt łagodna.}
+{1602}{Nie masz cech potrzebnych przywódczyni. Jesteś zbyt grzeczna i ułożona.}
+{1603}{Nic nas w zasadzie nie łączy. Ja się na przykład lubię zabawić, jeśli wiesz, co mam na myśli.}
+{1604}{Ja? Miałbym podążyć za świątobliwą @pcname@? Śmiechu warte!}
+{1605}{Nie należę do tych, co to pędzą ratować damy z opresji i zajmują się podobnymi sprawami.}
+{1606}{Zamienić mój przybytek nieprawości na twoje sanktuarium świętości? Prędzej diabli mnie wezmą.}
+{1607}{A niby co będziemy robić? Ryzykować głową, żeby ratować innych? Ja się na to nie piszę.}
+{1608}{To mi dopiero ubaw. Ja miałbym podążyć za anielską @pcname@?}
+{1609}{Słuchaj, dziewczyno. Nic do ciebie nie mam, ale brakuje ci, no, temperamentu.}
+{1610}{I co byśmy robili? Byli tacy święci i dobrzy? Nie, dziękuję.}
+{1611}{Żartujesz, prawda? Taki stary niegodziwy łotr jak ja? Z takim niewinnym młodym aniołkiem jak ty?}
+{1612}{Co? I porzucić życie przestępcy? Nie ma mowy.}
+{1613}{Słuchaj. Dobrze mi idą moje szemrane interesy. Noszenie aureoli takiej jak twoja do nich nie należy.}
+{1614}{Nie moglibyśmy sobie ufać.}
+{1615}{Nie. Stoimy po przeciwnych stronach barykady. Tacy jak ty ścigają takich jak ja.}
+{1616}{Nie. Potrzebuję więcej wolności, niż mógłbym mieć przy tobie. Ja nie podążam ścieżką wzniosłych ideałów.}
+{1617}{Ha! To chyba najlepszy dowcip, jaki kiedykolwiek słyszałem. My razem? Łotr i świątobliwa panienka?}
+{1618}{Zostaw mnie wśród mi podobnych, a ja zostawię cię z twoją prawością i twoimi zasadami.}
+{1619}{Nie potrzebuję twojej moralności ani marzeń o prawości.}
+
+
+// The NPC will not follow the PC because the PC is too evil
+
+{1700}{Jesteś czystym złem. Nie chcę mieć z tobą nic wspólnego.}
+{1701}{Pluję na ciebie i tobie podobnych.}
+{1702}{Nie hańb mnie i nie pytaj o to ponownie.}
+{1703}{Plamisz mój honor, wysuwając przypuszczenie, iż mógłbym z tobą wyruszyć.}
+{1704}{Masz szczęście, że nie mam dowodów, by skazać cię za twe niecne czyny.}
+{1705}{Naprawdę sądzisz, że mógłbym wyruszyć z degeneratką?}
+{1706}{Nie. Wierzę w Prawo i Prawość - wartości, od których uciekasz.}
+{1707}{Nie. Śpieszę innym z pomocą. Nie jestem zły, tak jak ty.}
+{1708}{Nie. Jesteś na wskroś przesiąknięta złem! Nie chcę się tym zarazić.}
+{1709}{Nie. Jesteś pospolitą wandalką. Nie przyłączę się do ciebie.}
+{1710}{Nie. Jesteś wściekłą bestią! Nie przyłączę się do ciebie.}
+{1711}{Nie. Ty uwielbiasz siać terror. Nie chcę mieć z tym nic wspólnego.}
+{1712}{Nie. Jesteś pospolitą chuliganką. Nie będę się z tobą zadawał.}
+{1713}{Nie. Jesteś podłą chuliganką! Nie przyłączę się do ciebie.}
+{1714}{Nie. Jesteś nikczemną szumowiną! Nie wyruszę z tobą.}
+{1715}{Nie. Jesteś oszustką, a nawet gorzej. Nie będę cię słuchał.}
+{1716}{Nie. Jesteś rozpustną, okrutną kobietą! Nie zamierzam się z tobą zadawać.}
+{1717}{Nie. Jesteś piekielną anarchistką! Nie chcę mieć w tym udziału.}
+{1718}{Nie. Jesteś okrutną ciemiężycielką! Nie przyłączę się do ciebie.}
+{1719}{Nie. Jesteś marną łotrzycą i pospolitą sekutnicą!}
+{1720}{Nie. Jesteś diabelską zdrajczynią! Nie ufam ci.}
+{1721}{Nie. Nie zniżę się do twego poziomu.}
+{1722}{Nie. Jesteś żałosnym, ropiejącym wrzodem!}
+{1723}{Nie. Jesteś płytką, żałosną szumowiną!}
+{1724}{Nie. Jesteś niepoprawną wszą!}
+{1725}{Nie. Jesteś zwykłą, żałosną przestępczynią!}
+{1726}{Nie. Jesteś tak zła, że przekroczyłaś dawno granicę łaski i wybaczenia!}
+{1727}{Nie. Sprowadzasz nieodwracalną klątwę na każdego, kogo spotkasz.}
+{1728}{Nie. Jesteś nietaktowna, bezmyślna i nie liczysz się z innymi!}
+{1729}{Nie. Jesteś wiarołomną, obłudną i skąpą niewdzięcznicą!}
+
+
+
+// The NPC will not follow the PC because the NPC dislikes the PC
+
+{1800}{Nie lubię cię.}
+{1801}{W zasadzie to chyba cię nie cierpię.}
+{1802}{Nie podoba mi się sposób, w jaki postępujesz.}
+{1803}{Nie chcę mieć z tobą nic wspólnego.}
+{1804}{Nie mam ochoty być z tobą kojarzony.}
+{1805}{Zupełnie nie robisz na mnie wrażenia.}
+{1806}{Daj spokój! Naprawdę sądzisz, że chciałbym się do ciebie przyłączyć?}
+{1807}{Nie. Współpraca z tobą w ogóle mnie nie interesuje.}
+{1808}{Nie mam ochoty na przyjaźnienie się z tobą.}
+{1809}{Nie. Nic nas nie łączy.}
+{1810}{Powiedzmy, że cię nie lubię. I niech tak zostanie.}
+{1811}{Nie. Nie popieram twoich metod postępowania.}
+{1812}{Oczywiście, że nie! Zbrukałbym swój honor, zadając się z kimś o takiej reputacji.}
+{1813}{Wolałbym nie przebywać zbyt długo w twoim towarzystwie.}
+{1814}{Nie powierzę ci mojego życia.}
+{1815}{Nie wierzę, że dochowasz przysięgi wierności, którą mi złożyłaś jako towarzyszka.}
+{1816}{Dlaczego sądzisz, że lubię cię na tyle, by się do ciebie przyłączyć?}
+
+
+// Good farewells (the NPC is neutral or happy with the PC)
+
+{1900}{Żegnaj, @pcname@.}
+{1901}{Mam nadzieję, że się jeszcze kiedyś spotkamy.}
+{1902}{Możesz mnie odwiedzać, kiedy tylko zechcesz.}
+{1903}{W razie czego wiesz, gdzie mnie szukać.}
+{1904}{Wiesz, gdzie możesz mnie znaleźć.}
+{1905}{Strzeż się.}
+{1906}{Miej oczy szeroko otwarte.}
+{1907}{Cóż, pójdę już.}
+{1908}{Przypomnij sobie imię @npcname@, gdy będziesz w potrzebie.}
+{1909}{Będę o tobie pamiętał, @pcname@.}
+{1910}{Jeśli będziesz potrzebowała mojej pomocy, wiesz, gdzie mnie szukać.}
+{1911}{Miło byłoby dalej z tobą wędrować, lecz Los ma inne plany.}
+{1912}{Jakiż niepowtarzalny masz temperament! Będzie mi ciebie brakowało.}
+{1913}{Bardzo będzie mi brak twojego błyskotliwego dowcipu, przyjaciółko.}
+{1914}{Postępuj dobrze i nie podejmuj niepotrzebnie żadnego ryzyka.}
+{1915}{Trzymaj się.}
+{1916}{Będę cię dobrze wspominać.}
+
+
+// Bad farewells (the NPC is suspicious or worse of the NPC)
+
+{2000}{W końcu będę miał spokój!}
+{2001}{Mam nadzieję, że już się więcej nie spotkamy.}
+{2002}{Kiedy się do ciebie przyłączałem, nie sądziłem, że tak mnie ucieszy rozstanie.}
+{2003}{Nareszcie! W końcu się od ciebie uwolnię.}
+{2004}{Jesteś cokolwiek zbyt zadufana w sobie.}
+{2005}{Czas spędzony z tobą był nader nieprzyjemny.}
+{2006}{Doprawdy, to było nędzne doświadczenie. Cieszę się, że dobiegło końca.}
+{2007}{W samą porę się ciebie pozbywam.}
+{2008}{Twoje czyny są godne pogardy, a twoja moralność odrażająca. Krzyżyk na drogę!}
+{2009}{Nie ma końca nieszczęściom, jakich ci życzę.}
+{2010}{Cieszę się, że się ciebie pozbywam.}
+{2011}{Nigdy więcej, @pcname@. Nigdy więcej.}
+{2012}{Lepiej stąd zniknę, nim dojdzie między nami do rękoczynów.}
+{2013}{Lepiej stąd pójdę, bo jeszcze zaczniemy się bić.}
+{2014}{Nie wiem, jak wytrzymałem z tobą tak długo. Cieszę się, że odchodzę.}
+{2015}{Już samo przyłączenie się do ciebie było dla mnie nieszczęściem.}
+{2016}{Zawsze byłaś solą w moim oku. Cieszę się, że się ciebie pozbywam.}
+{2017}{Klątwa niech spadnie na ciebie i twój ród za to, jak mnie traktowałaś.}
+{2018}{Następnym razem, gdy będziesz w potrzebie, zwróć się do kogoś innego. Drugi raz cię nie zniosę.}
+{2019}{Cieszę się, że w ogóle uszedłem z tego z życiem. Trzymaj się ode mnie z daleka.}
+{2020}{Tfu! Zejdź mi z oczu!}
+{2021}{Tak, wiesz, ja ciebie też mam już dosyć.}
+{2022}{To było istne piekło. Już myślałem, że się nigdy nie skończy.}
+{2023}{Bierz lepiej nogi za pas, nim dam dojść do głosu mroczniejszej stronie mej natury i udzielę ci takiej lekcji, że popamiętasz.}
+{2024}{Na pani miejscu odszedłbym, póki jeszcze dopisuje mi humor.}
+{2025}{Opuszczę cię z wielką przyjemnością i raz na zawsze.}
+{2026}{Skończyłem z tobą i bardzo się z tego cieszę.}
+{2027}{Dziwna z ciebie kobieta. Cieszę się, że się ciebie pozbędę.}
+{2028}{A to mi dopiero maniery! To tak mi odpłacasz? Tfu!}
+{2029}{Ryzykowałem dla ciebie życiem, a ty mi tak odpłacasz? Tfu!}
+
+
+// NPC is acknowledging an order from the PC
+
+{2100}{Dobrze.}
+{2101}{Dobrze, @pcname@.}
+{2102}{Jak sobie życzysz.}
+{2103}{Jak sobie życzysz, @pcname@.}
+{2104}{Już się robi.}
+{2105}{Już się robi, @pcname@.}
+{2106}{W porządku.}
+{2107}{W porządku, @pcname@.}
+{2108}{Oczywiście.}
+{2109}{Oczywiście, @pcname@.}
+{2110}{Tak.}
+{2111}{Już zrobione.}
+{2112}{Coś jeszcze?}
+{2113}{To wszystko?}
+
+
+// NPC cannot acknowledge an order from the PC
+
+{2200}{Nie mogę.}
+{2201}{Chyba sobie kpisz. Nie zrobię tego.}
+{2202}{O, nie.}
+{2203}{Zdecydowanie nie.}
+{2204}{Obawiam się, że nie mogę.}
+{2205}{Za żadne skarby.}
+{2206}{Raczej nie.}
+{2207}{Nie mam zamiaru.}
+{2208}{Sama się tym zajmij.}
+{2209}{Nie chcę tego robić.}
+{2210}{Nie ma mowy.}
+{2211}{Nie podoba mi się to.}
+{2212}{Są pewne rzeczy, których nie zrobię.}
+{2213}{Nie po to się tutaj zaciągnąłem.}
+{2214}{To nie moje zadanie.}
+{2215}{Jestem zmuszony odmówić.}
+{2216}{Nie możesz kazać mi tego zrobić.}
+{2217}{Znajdź kogoś innego do brudnej roboty.}
+{2218}{Nie zmusisz mnie do tego.}
+
+
+
+// NPC was accidentally hit by the PC
+
+{2300}{Hej! Ostrożnie!}
+{2301}{Trafiłaś mnie!}
+{2302}{Uważaj, gdzie celujesz!}
+{2303}{Lepiej, żeby się to nie powtórzyło!}
+{2304}{To z kim w końcu walczymy?}
+{2305}{Wybacz, szanowna pani, ale wróg jest TAM!}
+{2306}{MUSIAŁAŚ to zrobić?}
+{2307}{Jeśli to wszystko, na co cię stać, mam NAPRAWDĘ złe przeczucia.}
+{2308}{Całe szczęście, że cię lubię, przyjaciółko.}
+{2309}{Au!}
+{2310}{Hej! Spokojnie! Jestem po twojej stronie. Pamiętasz?}
+{2311}{Hej! Patrz, gdzie celujesz!}
+{2312}{Czy ty wiesz, co robisz?}
+
+
+
+// NPC witnesses PC critical hit
+
+{2400}{Ładnie!}
+{2401}{To im da do myślenia!}
+{2402}{Godne podziwu!}
+{2403}{Świetne trafienie!}
+{2404}{Porywasz się z motyką na słońce, idiotko!}
+{2405}{Ha, czas umierać!}
+{2406}{To ich nauczy szacunku, @pcname@!}
+{2407}{Naprawdę potrafisz zadawać obrażenia, @pcname@!}
+{2408}{I tak się powinno walczyć, @pcname@!}
+{2409}{To musiało zaboleć, @pcname@. Jestem pod wrażeniem!}
+{2410}{Doprawdy imponujące, szanowna pani!}
+{2411}{Twoje umiejętności bojowe są nader skuteczne, szanowna pani.}
+
+
+// NPC witnesses PC critical miss
+{2500}{Na pewno wiesz, co robisz?}
+{2501}{Muszę przyznać, że to było cholernie żałosne.}
+{2502}{Czy jesteś już gotowa potraktować sprawę poważnie, @pcname@?}
+{2503}{To poważna sytuacja, szanowna pani, nie czas na żarty.}
+{2504}{To się chyba robi nieco inaczej, szefowo.}
+{2505}{Tak się tego nie robi, @pcname@.}
+{2506}{Żywię nadzieję, że to nie wszystko, na co cię stać.}
+
+
+// The NPC will not follow the PC because the NPC is already grouped
+// with another PC who is at least as charismatic
+{2600}{Obecna drużyna znacznie bardziej mi się podoba.}
+{2601}{Zostanę jednak w obecnej kompanii.}
+{2602}{Dałem słowo i nie mogę odejść.}
+{2603}{Nie bierz sobie tego do serca, ale dobrze mi tak, jak jest.}
+{2604}{Nie mogę porzucić drużyny, by się do ciebie przyłączyć.}
+{2605}{Hmm. Raczej nie. Dobrze mi z obecną kompanią.}
+{2606}{Dobrze mi tu, gdzie jestem, proszę pani.}
+{2607}{Chyba lepiej zostanę tu, gdzie jestem, przyjaciółko.}
+{2608}{Będę o tym pamiętał. Na razie jednak nie widzę powodów, dla których miałbym zmieniać towarzystwo.}
+{2609}{To niewątpliwie kusząca propozycja, ale dałem słowo obecnym towarzyszom.}
+{2610}{Nie mogę tak po prostu porzucić moich kompanów.}
+{2611}{Miło wiedzieć, że cenisz me talenty, jestem jednak już zajęty i nie mogę wyruszyć z tobą.}
+
+
+// The NPC will not follow the PC because the PC is at his charisma
+// limit (which is greater zero)
+{2700}{Twoja drużyna wydaje mi się zbyt liczna.}
+{2701}{Wolę podróże z mniej liczną grupą.}
+{2702}{Nie wiem, czy podoba mi się twoja drużyna.}
+{2703}{Wygląda na to, że macie już odpowiedni skład.}
+{2704}{Wydaje mi się, że masz pod dowództwem aż nadto osób.}
+{2705}{Nie. Za tłoczno wokół ciebie.}
+{2706}{Naprawdę cię lubię, ale wolę mniej liczne drużyny.}
+{2707}{Prowadzisz ze sobą o jedną osobę za dużo. Zgłoś się do mnie ponownie, jeśli któraś odejdzie.}
+{2708}{Wygląda na to, że masz już wystarczające wsparcie. Jeśli któryś z twych towarzyszy cię opuści, możesz po mnie wrócić.}
+{2709}{Nie. Chyba masz już tylu ludzi, ilu zdołasz poprowadzić.}
+{2710}{Bardzo chętnie, ale zbyt duży tłok wokół ciebie.}
+{2711}{Chętnie, gdyby twoja kompania nie była aż tak liczna.}
+{2712}{Jeśli, hm, stracisz któregoś ze swych ludzi, zgłoś się do mnie ponownie.}
+
+
+// The NPC will not follow the PC because the PC's charisma does not
+// allow for followers
+{2800}{Wolę jednak nie.}
+{2801}{Nikt zdrowy na umyśle nie przyłączyłby się do ciebie!}
+{2802}{Nie mógłbym powierzyć swojego życia komuś takiemu.}
+{2803}{Daj spokój! Roześmiałbym się, gdyby to nie było tak niedorzeczne.}
+{2804}{Ciężko by mi było znaleźć jakiś powód, który by mnie skłonił do powiedzenia "tak".}
+{2805}{Nie ma pani cech potrzebnych przywódczyni.}
+{2806}{Nie dosyć już razy ci odmówiono?}
+{2807}{Nie sądzę, żebyś miała cechy, których oczekuję od przywódcy.}
+{2808}{Zbyt mało cię lubię, by gdzieś z tobą wyruszyć.}
+{2809}{Wierz mi, nie widzę powodów, dla których miałbym się do ciebie przyłączyć.}
+
+
+
+
+// The NPC is too high level for the PC to be a follower
+{2900}{Jesteś dla mnie zbyt niedoświadczona.}
+{2901}{Wróć, gdy nabędziesz nieco więcej doświadczenia.}
+{2902}{Moim zdaniem jeszcze nie obeschło ci mleko pod nosem.}
+{2903}{Zbyt wielkie ryzyko. Musisz wpierw trochę dojrzeć.}
+{2904}{Może później, gdy już pokażesz, na co cię stać.}
+{2905}{Zbyt mało jeszcze przeszłaś, bym zgodził się wyruszyć wraz z tobą.}
+{2906}{Przykro mi. Byłabyś mi jedynie kulą u nogi.}
+{2907}{Wróć do mnie ponownie, gdy zyskasz nieco większy rozgłos.}
+{2908}{Na razie bez ciebie będzie mi lepiej. Może później.}
+{2909}{Wręcz przeciwnie, to ja powinienem cię o to prosić.}
+{2910}{Wybacz, panienko, ale przez twoje niedoświadczenie mógłbym stracić życie.}
+{2911}{Nie dorównujesz mi nawet, a chcesz mi przewodzić?}
+
+
+// The NPC is fleeing from a combatant
+{3000}{Pomocy!}
+{3001}{Na pomoc! Ratunku! Niech mi ktoś pomoże!}
+{3002}{Muszę stąd zniknąć jak najszybciej!}
+{3003}{O, nie!}
+{3004}{Straż! Straż!}
+{3005}{Błagam, co za ból! Okaż litość!}
+{3006}{Poddaję się!}
+{3007}{AAAAAAA!}
+{3008}{Mam już dość!}
+{3009}{Oszczędź mnie, proszę!}
+{3010}{Aaaa!}
+{3011}{Wygrałaś!}
+{3012}{Okaż litość, na bogów!}
+{3013}{Błagam, okaż miłosierdzie!}
+{3014}{Odwrót! Odwrót!}
+{3015}{Puść mnie! Proszę!}
+{3016}{Proszę, nie krzywdź mnie więcej!}
+{3017}{Zostaw mnie!}
+{3018}{Zostaw mnie!}
+{3019}{Nie będę ci się już naprzykrzał! Tylko pozwól mi odejść!}
+
+
+ // gamble win messages
+{3100}{Wygrałaś. Możesz to zabrać.}
+{3101}{Wygrałaś!}
+{3102}{Niech to! Przegrałem. No, możesz zabrać wygraną.}
+{3103}{Nie! Dziś nie mam szczęścia. To twoja wygrana.}
+{3104}{Masz niewątpliwe szczęście. No, bierz, co wygrałaś.}
+{3105}{Wygrałaś. Lepiej by mi było z tobą nie grać!}
+{3106}{Ach! Wygrałaś. Wygląda na to, że Fortuna jest twoją przyjaciółką.}
+{3107}{[mamrocze] Ty wygrywasz, ja przegrywam.}
+{3108}{Wygrałaś.}
+{3109}{Wygrałaś.}
+{3110}{Wygrałaś.}
+{3111}{Wygrałaś.}
+{3112}{Wygrałaś.}
+{3113}{Przegrałem.}
+{3114}{Przegrałem.} 
+{3115}{Przegrałem.} 
+{3116}{Przegrałem.} 
+{3117}{Przegrałem.} 
+
+
+// gamble lose messages
+{3200}{Przegrałaś! %d monet należy już do mnie.}
+{3201}{Przegrałaś! Biorę %d monet.}
+{3202}{Wygrałem! %d monet należy teraz do mnie.}
+{3203}{Wygrałem. Zabieram %d monet.}
+{3204}{Coraz lepiej mi idzie, nie? %d monet należy już do mnie.}
+{3205}{Fortuna wreszcie się do mnie uśmiechnęła! Zabieram %d monet.}
+{3206}{No dobrze, wygrałem. Dziękuję bardzo. Wezmę %d monet.}
+{3207}{Ha, przegrałaś. Zabieram %d monet.}
+{3208}{Wygrałem. %d monet.}
+{3209}{No proszę! Wygrałem! Poproszę o %d monet.}
+{3210}{Wygrałem %d monet.}
+{3211}{Wygrałem %d monet.}
+{3212}{Wygrałem %d monet.}
+{3213}{Wygrałem %d monet.}
+{3214}{Wygrałem %d monet.}
+{3215}{Przegrałaś %d monet.}
+{3216}{Przegrałaś %d monet.}
+{3217}{Przegrałaś %d monet.}
+{3218}{Przegrałaś %d monet.}
+{3219}{Przegrałaś %d monet.}
+
+
+// gambling pc things
+{3300}{Nie chcę grać o twoje rzeczy.}
+{3301}{Wolałbym nie grać o twoje rzeczy.}
+{3302}{Nie mam potrzeby grać o twoje rzeczy.}
+{3303}{Nie sądzę, żeby warto było grać o twoje rzeczy.}
+{3304}{Nie chcę grać o to, co posiadasz.}
+{3305}{Wolę nie grać o to, co posiadasz.}
+{3306}{Nie. Nie będę grać o twoje rzeczy.}
+{3307}{Hmm. Nie, nie chcę grać o żadną z twoich rzeczy.}
+{3308}{Nic, co masz, nie interesuje mnie na tyle, żebym o to zagrał.}
+{3309}{Raczej marny wybór. Nie masz nic, o co mógłbym zagrać.}
+{3310}{Nie. Nie masz nic, o co mógłbym zagrać.}
+{3311}{Nie. Nie interesuje mnie żadna z rzeczy, które mogłabyś postawić.}
+{3312}{Nie. Nic z tego mnie nie pociąga. Znajdź sobie do gry kogoś innego.}
+
+
+// gambling with low rank or training
+{3400}{Nie sądzę, żebyś miała dość doświadczenia w hazardzie, by o to zagrać.}
+{3401}{Hmm. Myślę, że to dla ciebie za wysoka stawka.}
+{3402}{Lepiej zrobisz, jeśli nie będziesz jeszcze grać o tak wysokie stawki.}
+{3403}{To dla ciebie zbyt wysoka stawka.}
+{3404}{Co prawda odwagi ci nie brakuje, ale z umiejętnościami już gorzej.}
+{3405}{Przeceniasz swoje możliwości.}
+{3406}{Brak ci umiejętności, by grać o takie stawki.}
+{3407}{To nie byłaby uczciwa gra. Za mało umiesz.}
+{3408}{To byłoby jak zabranie dziecku cukierka. Brak ci jeszcze wprawy.}
+{3409}{Wróć, gdy się bardziej podszkolisz w tajnikach hazardu.}
+
+
+// gambling without enough money
+{3500}{Masz za mało pieniędzy. Jeśli przegrasz, chcę od ciebie %d monet.}
+{3501}{Masz zbyt mało funduszy. Jeśli przegrasz, chcę od ciebie %d monet.}
+{3502}{Przegrana kosztowałaby cię %d monet, a nie masz tyle.}
+{3503}{Masz za mało pieniędzy. Jeśli przegrasz, chcę od ciebie %d monet.}
+{3504}{Nie stać cię. Jeśli przegrasz, chcę od ciebie %d monet.}
+{3505}{Masz pustki w kieszeni, a jeśli przegrasz, chcę od ciebie %d monet.}
+{3506}{Nie stać cię na stawkę. Jeśli przegrasz, chcę od ciebie %d monet.}
+
+
+// gambling for what NPC is wearing
+{3600}{Mam to na sobie. Nie będę o to grał.}
+{3601}{Jeśli przegram, co na siebie włożę? Nie, szanowna pani. Nie będę o to grał.}
+{3602}{Podoba ci się to, prawda? Mnie też i dlatego o to nie zagram.}
+{3603}{Chyba uchronię to przed twoimi hazardowymi zapędami.}
+{3604}{To byłaby świetna zdobycz. Dlatego też wolę ją sobie zostawić.}
+{3605}{Nie grywam o rzeczy, które noszę.}
+{3606}{Nie będę grać o rzeczy, które noszę na grzbiecie.}
+{3607}{Uważasz mnie za jakiegoś głupka? Nie gram o rzeczy, które noszę na sobie.}
+{3608}{Nie zagram z tobą o rzeczy, które noszę na sobie.}
+{3609}{Zwariowałaś? Nie zamierzam ryzykować, że przegram ubranie, które mam na sobie, dziękuję bardzo.}
+
+// gambling for something the NPC really wants to keep
+{3700}{Nie chcę o to grać.}
+{3701}{Postanowiłem to zatrzymać, jeśli nie masz nic przeciwko.}
+{3702}{Nie chcę ryzykować, że to stracę.}
+{3703}{Ciężko sobie na to zapracowałem i nie chcę tego stracić.}
+{3704}{Nie. To dla mnie coś szczególnego. Nie chciałbym tego stracić.}
+{3705}{Byłoby mi bardzo przykro, gdybym to stracił.}
+{3706}{Byłoby raczej głupio stracić to w grze losowej.}
+{3707}{Bardzo chciałbym to zatrzymać, dziękuję.}
+{3708}{Nie sądzę, żeby postawienie tego w grze losowej było rozsądne.}
+{3709}{Nie postawię tego.}
+{3710}{Wolę o to nie grać, jeśli można.}
+{3711}{Wolałbym nie. To dla mnie ważne.}
+{3712}{Postanowiłem. Zatrzymam to. Zakładu nie będzie.}
+
+
+// the NPC will not normally gamble, but is making an exception
+{3800}{Zazwyczaj nie grywam o tego typu rzeczy...}
+{3801}{Hmm. Nie chciałbym przegrać tego zakładu, ale... dobrze.}
+{3802}{Zwykle bym tego nie zrobił, rozumiesz? Ale w tym konkretnym przypadku zrobię to.}
+{3803}{Udało ci się mnie przekonać, podejmę ryzyko!}
+{3804}{Zazwyczaj wolę nie ryzykować utraty własności... Ale czuję, że dopisze mi szczęście.}
+{3805}{Zrobię dla ciebie wyjątek i zagram.}
+{3806}{Tym razem zrobię dla ciebie wyjątek i zagram.}
+{3807}{Tym razem zrobię wyjątek i zagram z tobą.}
+{3808}{Zrobię dla ciebie wyjątek i zagram ten jeden raz.}
+{3809}{W tym przypadku zrobię dla ciebie wyjątek i zagram.}
+
+
+// the NPC makes a gamble offer
+{3900}{Możemy o to zagrać, jeśli postawisz %d monet.}
+{3901}{Dobra. Zagramy o to, jeśli postawisz %d monet.}
+{3902}{Możesz o to zagrać, jeśli postawisz %d monet.}
+{3903}{Wyłóż %d monet i możemy o to zagrać.}
+{3904}{Może o to zagramy? Za, powiedzmy, %d monet?}
+{3905}{Postawisz na to %d monet? Jeśli tak, wyłóż je i możemy zaczynać.}
+{3906}{Wyłóż %d monet i możemy zaczynać.}
+{3907}{Udowodnij, że nie rzucasz słów na wiatr, powiadam. %d monet i zakład stoi.}
+{3908}{Jasne. Wyłóż %d monet, a stawki będą wyrównane.}
+{3909}{Mogę to postawić, jeśli wyłożysz %d monet.}
+
+// the NPC is warning the listener to stop what they are doing
+{4000}{Przestań!}
+{4001}{Zostaw to!}
+{4002}{Odejdź stamtąd!}
+{4003}{Ostrzegam cię, przestań!}
+
+// the NPC is shouting about a newspaper he is selling
+{4100}{Przeczytacie tu o wszystkim!}
+{4101}{Przeczytacie o tym tutaj!}
+{4102}{Kupcie tu gazetę!}
+
+// the NPC is asking the PC about buying newspapers
+{4200}{O jaką gazetę chodzi?}
+{4201}{Czego dokładnie szukasz?}
+
+// the NPC wants to sell a particular newspaper
+{4300}{Chcesz kupić tę gazetę?}
+{4301}{Chcesz to kupić?}
+
+// the NPC has no older newspapers for sale
+{4400}{Przykro mi. Nie mam żadnych starszych gazet.}
+{4401}{W chwili obecnej nie mam żadnych starszych gazet.}
+
+// the NPC is offer older newspapers for sale
+{4500}{Mam na sprzedaż następujące starsze numery gazet...}
+{4501}{Oto starsze numery gazet, jakie mam na sprzedaż...}
+
+// the NPC is refusing to buy stolen goods
+{4600}{Nie kupię tego! Na pierwszy rzut oka widać, że kradzione!}
+{4601}{Nie kupuję kradzionych towarów, proszę pani.}
+{4602}{Czy ja wyglądam na pasera? Oczywiście, że tego nie kupię!}
+
+// the NPC is offering to use his skill and do the task for the PC leader
+{4700}{Ja się tym zajmę.}
+{4701}{Pozwól, że ja to zrobię.}
+
+// the NPC is upset that the PC is attacking party members
+{4800}{Przestań atakować własnych towarzyszy!}
+{4801}{Przestań atakować! To nasz przyjaciel!}
+
+// the NPC is upset the PC is attacking good creatures
+{4900}{To dobre istoty, nie atakuj ich!}
+{4901}{Martwi mnie, że atakujesz istoty o dobrych duszach.}
+
+// the NPC is upset the PC is attacking townspeople from NPC's origin
+{5000}{Nie atakuj tych ludzi! Wychowałem się wśród nich!}
+{5001}{Wstrzymaj atak! To mój dom!}
+
+// the NPC is upset the PC is attacking faction buddies
+{5100}{Nie atakuj moich dawnych znajomków!}
+{5101}{Nie atakuj moich przyjaciół!}
+
+// the NPC is warning the PC he is becoming too good
+{5200}{Chyba stajesz się zbyt prawa.}
+{5201}{Jesteś zbyt dobra. Nienawidzę tego.}
+
+// the NPC is warning the PC he is becoming too evil
+{5300}{Twoje postępowanie budzi we mnie coraz więcej wątpliwości.}
+{5301}{Twoja moralność pozostawia coraz więcej do życzenia.}
+
+// the NPC is warning the PC of low reaction to him
+{5400}{Powoli przestaję cię lubić.}
+{5401}{Twoje czyny sprawiają, że zaczynam wątpić w tę wyprawę.}
+
+// the NPC follower is nearing death
+{5500}{To nie wygląda dobrze.}
+{5501}{Powinniśmy uciekać!}
+{5502}{Zaraz umrę!}
+{5503}{Jestem poważnie ranny!}
+{5504}{Pomóż mi!}
+{5505}{Przerasta mnie to!}
+
+// the NPC is not skilled in gambling
+{5600}{Nie jestem hazardzistą.}
+{5601}{Nie lubię hazardu.}
+{5602}{Nie, nie mam ochoty na hazard.}
+
+// the NPC does not need to identify an item (as it is already identified)
+{5700}{Ten przedmiot jest już zidentyfikowany.}
+
+// the NPC wants money for identifying an item
+{5800}{Zidentyfikuję ten przedmiot za %d monet.}
+
+// the NPC cannot repair broken items
+{5900}{Nie mogę naprawiać zepsutych przedmiotów.}
+
+// the NPC does not need to repair the item (it is not damaged)
+{6000}{Ten przedmiot nie jest uszkodzony i nie wymaga naprawy.}
+
+// the NPC wants money for repairing the item
+{6100}{Naprawię ten przedmiot za %d monet.}
+
+// PC doesn't have enough skill points to be trained as expert
+{6200}{Nie masz umiejętności potrzebnych do szkolenia na stopień eksperta.}
+
+// PC doesn't have beginner training
+{6300}{Musisz najpierw ukończyć szkolenie na stopień ucznia, zanim zaczniesz szkolić się na stopień eksperta.}

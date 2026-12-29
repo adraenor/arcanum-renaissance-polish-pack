@@ -1,0 +1,248 @@
+// need a gang of thieves on outskirts of Black Root
+// need a silver dagger with name 2002 on a thief above
+// need a case of 5 gold bars with name 5601 on Mayor
+// newspaper with name 5201 must be available somewhere (perhaps in Tarant)
+// in all 10 Tarant Black Root guards' death scripts: increment global 1003
+
+// lines 120,260,350 and 390 need a global FLAG added to say that Black root has rejoined Cumbria
+
+//lf1 1 - already asked Mayor for taxes
+
+//lf2 1 - talked to Mayor before
+
+
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+{1}{G:}{G:}{}{}{}{}
+	{2}{Jestem tutaj w imieniu Króla Pretora.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{3}{Postanawiam odnaleźć dla ciebie sztylet.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{4}{Udało mi się odzyskać twój sztylet.}{}{5}{qb 1005 3, in 2002}{100}{}
+	{5}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{6}{Proszę, mój panie, nie zamierzam cię obrazić.}{}{5}{ch-9, re-40}{470}{re41}	
+	{7}{Pry-tor. Pudatki.}{}{-4}{qu 1000 2}{360}{lf2 1}
+	{8}{Yyyy.}{}{-4}{}{0}{}
+	{9}{Kim jesteś?}{}{5}{re41, lf2 0}{400}{lf2 1}
+	{10}{Burmistrzu, Tarant już cię nie chroni.}{}{5}{qb1000 3, gv 1003 6}{200}{}
+	{11}{Nie udało mi się jeszcze znaleźć sztyletu.}{}{5}{qu 1005 2, ni2002}{20}{}
+	{12}{Chcę ci oznajmić, że mam twoje podatki.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+	{13}{Chyba nie dosłyszałem, panie.}{}{5}{ch10, re-40}{490}{re50}
+	{14}{E:}{}{5}{}{0}{}
+	
+{20}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{}
+	{21}{N:}{}{5}{}{0}{}
+	{23}{Czy zastanowiłeś się jeszcze nad oddaniem mi podatków?}{}{5}{}{420}{re +5}
+
+{30}{Czego chcesz?}{Czego chcesz?}{}{}{}{}
+	{31}{Przybywam pobrać podatki należne od Czarnokorzenia.}{}{5}{}{40}{lf 1 1}
+	{32}{Burmistrzu, nie znajdujesz się już pod ochroną Tarantu.}{}{5}{gv 1003 6}{200}{}
+	{33}{Sądzę, że ten artykuł redakcyjny w gazecie cię zainteresuje.}{}{5}{gv 1001 1, in 5201}{150}{}
+	{34}{Niech ci będzie wiadomo, że mam twoje podatki.}{}{5}{in 5601}{140}{re -15}
+	{35}{F:}{}{5}{}{0}{}
+
+{40}{Czarnokorzeń jest teraz sprzymierzony ze Zjednoczonym Królestwem. Zbieram podatki jedynie dla Tarantu.}{Czarnokorzeń jest teraz sprzymierzony ze Zjednoczonym Królestwem. Zbieram podatki jedynie dla Tarantu.}{}{}{}{gv 1001 1}
+	{41}{Król Pretor ma odmienne zdanie.}{}{5}{}{50}{}
+	{42}{Ściągnę te podatki wszelkimi koniecznymi środkami.}{}{5}{}{50}{re -15}
+
+{50}{Nie obchodzi mnie ani Pretor, ani ty, mój panie. Kambria zbyt długo pozostawiała nas samym sobie. Teraz jesteśmy pod ochroną Tarantu.}{Nie obchodzi mnie ani Pretor, ani ty, moja droga. Kambria zbyt długo pozostawiała nas samym sobie. Teraz jesteśmy pod ochroną Tarantu.}{}{}{}{}
+	{51}{Z całym szacunkiem, nie zgodzę się.}{}{5}{}{300}{re -10}
+	{52}{A więc strażnicy z Tarantu dbają o bezpieczeństwo Czarnokorzenia?}{}{5}{}{60}{}
+	{53}{Jakie to uczucie być sługusem Tarantu?}{}{5}{ps -7}{300}{re -15}
+      {54}{Jakie to uczucie być sługusem Tarantu?}{}{5}{ps 8}{290}{re +10}
+
+{60}{Oczywiście. Mają swoje własne procedury, ale w miarę możliwości skutecznie ochraniają nasze miasto.}{Oczywiście. Mają swoje własne procedury, ale w miarę możliwości skutecznie ochraniają nasze miasto.}{}{}{}{}
+	{61}{W miarę możliwości? Co to znaczy?}{}{5}{}{210}{}
+	{62}{Wyglądają na słabych, bez hartu ducha.}{}{5}{ps 8}{70}{}
+
+{70}{Strażnicy nie mogą nikogo aresztować bez dowodów, a przynajmniej tak twierdzą.}{Strażnicy nie mogą nikogo aresztować bez dowodów, a przynajmniej tak twierdzą.}{}{}{}{}
+	{71}{Jakich dowodów?}{}{5}{}{80}{}
+	{72}{Nie interesują mnie twoje lamenty, panie. A podatki?}{}{5}{}{310}{re -15}
+	{73}{Jakich dowodów chcą te tępaki?}{}{5}{ps 8}{80}{}
+
+{80}{Złodzieje ukradli mi oznakę urzędu, ceremonialny srebrny sztylet. Jeśli uda ci się go od nich odzyskać, będzie to wystarczający dowód, bym mógł doprowadzić do ich aresztowania.}{Złodzieje ukradli mi oznakę urzędu, ceremonialny srebrny sztylet. Jeśli uda ci się go od nich odzyskać, będzie to wystarczający dowód, bym mógł doprowadzić do ich aresztowania.}{}{}{}{qu 1005 1}
+	{81}{Podejmuję się tego zadania, mój drogi.}{}{5}{}{90}{qu 1005 2}
+	{82}{Nie interesują mnie twoje drobne troski.}{}{5}{}{0}{re -10, fl 1020}
+	{83}{Muszę się nad tym długo zastanowić. Dobrego dnia.}{}{5}{}{0}{}
+        {84}{Tak się składa, że już udało mi się odzyskać twój sztylet.}{}{5}{in 2002}{100}{}
+
+{90}{Złodzieje podobno czają się gdzieś na obrzeżach miasta. Ich przywódcą jest chyba elf imieniem D'ak Taan. Niech los ci sprzyja, proszę pana.}{Złodzieje podobno czają się gdzieś na obrzeżach miasta. Ich przywódcą jest chyba elf imieniem D'ak Taan. Niech los ci sprzyja, proszę pani.}{}{}{}{}
+	{91}{E:}{}{5}{}{0}{}
+
+{100}{Doskonale. Daj mi go, a natychmiast każę aresztować złodziei.}{Doskonale. Daj mi go, a natychmiast każę aresztować złodziei.}{}{}{}{}
+	{101}{Twoi strażnicy nie potrafią cię nawet ochronić przed drobnymi złodziejaszkami.}{}{5}{}{110}{}
+	{102}{Oto on.}{}{5}{}{430}{qu 1005 4, in 2002}
+	{103}{Nie, dopóki nie przemyślisz, komu powinieneś być lojalny.}{}{5}{ch 13}{340}{}
+
+{110}{Masz słuszność, ale co powinienem zrobić?}{Masz słuszność, ale co powinienem zrobić?}{}{}{}{}
+	{111}{Oddaj mi podatki i stań po stronie Kambrii.}{}{5}{}{120}{}
+	{112}{Czy zawsze zachowujesz się jak nieudolny tępak, głupcze?}{}{5}{}{0}{fl 1010, co} 
+
+{120}{Przyjmuję twoją propozycję, jeśli zwrócisz mi ceremonialny sztylet.}{Przyjmuję twoją propozycję, jeśli zwrócisz mi ceremonialny sztylet.}{}{}{}{}
+	{121}{Oto pański sztylet.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002, lf5 1}
+	{122}{Czy potrafisz myśleć tylko o tym przeklętym sztylecie?}{}{5}{ch 13}{350}{re - 5}
+
+{130}{Dzięki ci, @pcname@. Twoja zaradność mnie zdumiewa.}{Dzięki ci, @pcname@. Twoja zaradność mnie zdumiewa.}{}{}{}{}
+	{131}{A:}{}{5}{}{0}{}
+	{132}{E:}{}{5}{}{0}{}
+
+{140}{Co?! Złodziej!}{Co?! Złodziejka!}{}{}{}{}
+	{141}{Opanuj się, mam dla ciebie propozycję.}{}{5}{}{230}{}
+	{142}{Chyba za chwilę zginiesz.}{}{5}{}{0}{co}
+
+{150}{Dlaczego uważasz, że mnie to zainteresuje?}{Dlaczego uważasz, że mnie to zainteresuje?}{}{}{}{}
+	{151}{Opisuje obecne trudności między Kaladonem a Tarantem.}{}{5}{}{160}{}
+	{152}{Moja pomyłka. Życzę miłego dnia.}{}{5}{}{0}{}
+
+{160}{Rozumiem.}{Rozumiem.}{}{}{}{}
+	{161}{Nakłania Tarant do wypowiedzenia wojny Kaladonowi.}{}{5}{}{170}{}
+
+{170}{Co? Zjednoczone Królestwo miałoby napaść na Kaladon, żeby go zaanektować?}{Co? Zjednoczone Królestwo miałoby napaść na Kaladon, żeby go zaanektować?}{}{}{}{}
+	{171}{Najwyraźniej nie chcesz mieć nic wspólnego z nadchodzącym konfliktem.}{}{5}{ps -6}{0}{fl 1000, re -10}
+	{172}{Najwyraźniej nie chcesz mieć nic wspólnego z nadchodzącym konfliktem.}{}{5}{ps 8}{180}{}
+	{173}{Ten artykuł napisał szanowany dziennikarz.}{}{5}{ps -7}{280}{}
+
+{180}{To katastrofa! Nigdy nie powinniśmy byli rezygnować z ochrony Kambrii!}{To katastrofa! Nigdy nie powinniśmy byli rezygnować z ochrony Kambrii!}{}{}{}{}
+	{181}{Oddaj mi podatki, a znów zyskasz ochronę Kambrii.}{}{5}{}{190}{}
+
+{190}{Ależ naturalnie! Przekaż, proszę, wraz z podatkami moje pozdrowienia... i może stary Pretor nie musi wiedzieć o całej tej sprawie z Tarantem?}{Ależ naturalnie! Przekaż, proszę, wraz z podatkami moje pozdrowienia... i może stary Pretor nie musi wiedzieć o całej tej sprawie z Tarantem?}{}{}{}{qu 1000 3, in -5601}
+	{191}{Oczywiście. Miło było robić z tobą interesy. Życzę miłego dnia.}{}{5}{}{0}{}
+
+{200}{Co masz na myśli?}{Co masz na myśli?}{}{}{}{}
+	{201}{Wszyscy strażnicy są martwi. Podatki mają zostać zapłacone. Teraz.}{}{5}{}{190}{}
+
+{210}{Cóż, istnieją pewne zasady postępowania: uzasadnione podejrzenie i dowody bezprawnego działania, że tak powiem.}{Cóż, istnieją pewne zasady postępowania: uzasadnione podejrzenie i dowody bezprawnego działania, że tak powiem.}{}{}{}{}
+	{211}{Czy jest jakiś problem, z którym nie potrafią sobie poradzić?}{}{5}{}{220}{}
+	{212}{E:}{}{5}{}{0}{}
+
+{220}{Z pewnością w swoim czasie zajmą się naszym problemem z kradzieżami.}{Z pewnością w swoim czasie zajmą się naszym problemem z kradzieżami.}{}{}{}{}
+	{221}{Dlaczego nie teraz?}{}{5}{}{70}{}
+	{222}{Rozwiążę twój problem z kradzieżami.}{}{5}{}{80}{}
+	{223}{E:}{}{5}{}{0}{} 
+
+{230}{Jakaż to twoja propozycja mogłaby mnie zainteresować?}{Jakaż to twoja propozycja mogłaby mnie zainteresować?}{}{}{}{}
+	{231}{Mogę co roku kraść podatki albo możesz płacić je dobrowolnie.}{}{5}{}{240}{}
+
+{240}{Psie! Powinienem kazać strażnikom cię przebić mieczem!}{Suko! Powinienem kazać strażnikom cię przebić mieczem!}{}{}{}{}
+	{241}{Twoi strażnicy nie potrafią cię ochronić nawet przed drobnymi złodziejaszkami.}{}{5}{}{250}{}
+
+{250}{Jest w twoim rozumowaniu trochę prawdy, łajdaku. Co proponujesz zrobić?}{Jest w twoim rozumowaniu trochę prawdy, łajdaczko. Co proponujesz zrobić?}{}{}{}{}
+	{251}{Powinieneś ponownie stanąć po stronie Kambrii.}{}{5}{}{260}{}
+
+{260}{Na Jowisza, chyba ma pan rację. Do diabła z tymi taranckimi obibokami, prawda?}{Na Jowisza, chyba ma pani rację. Do diabła z tymi taranckimi obibokami, prawda?}{}{}{}{gf 1000 1}
+	{261}{Zgadzam się w całej rozciągłości.}{}{5}{}{270}{}
+
+{270}{Przekaż proszę moje pozdrowienia wraz z podatkami... a może stary Pretor nie musi wiedzieć o całej tej sytuacji z Tarantem?}{Przekaż proszę moje pozdrowienia wraz z podatkami... a może stary Pretor nie musi wiedzieć o całej tej sytuacji z Tarantem?}{}{}{}{}
+	{271}{Oczywiście. Miło było robić z tobą interesy. Życzę miłego dnia.}{}{5}{}{0}{}
+
+{280}{Uważasz mnie za głupca? To brednie dziennikarza szukającego skandali!}{Uważasz mnie za głupca? To brednie dziennikarza szukającego skandali!}{}{}{}{}
+	{281}{Właśnie przybywam z Tarantu, gdzie przygotowują się do wojny.}{}{5}{}{180}{}
+	{282}{Masz rację. Przepraszam za kłopot.}{}{5}{}{0}{}
+
+{290}{Sprytu ci nie brakuje, mój drogi. Twój podstęp jednak nie zadziała, bo jesteśmy zadowoleni z obecnego układu z Tarantem.}{Sprytu ci nie brakuje, szanowna pani. Twój podstęp jednak nie zadziała, bo jesteśmy zadowoleni z obecnego układu z Tarantem.}{}{}{}{}
+	{291}{A więc nie narzekasz na taranckich strażników?}{}{5}{}{60}{}
+	{292}{E:}{}{5}{}{0}{}
+
+{300}{Lepiej pilnuj języka. Nie mam cierpliwości do gdakania głupców.}{Lepiej pilnuj języka. Nie mam cierpliwości do gdakania głupców.}{}{}{}{}
+	{301}{A więc nie narzekasz na taranckich strażników?}{}{5}{}{60}{}
+	{302}{Nie mam wielkiej cierpliwości do zostawiania głupców przy życiu, głupcze.}{}{5}{}{0}{fl 1010, co}
+	{303}{E:}{}{5}{}{0}{}
+
+{310}{Ty synu kozy, która matki nie miała!}{Ty nędzna ladacznico!}{}{}{}{}
+	{311}{Proszę mi wybaczyć moje przewinienie, panie.}{}{5}{}{320}{re +5}
+	{312}{Żądam satysfakcji, panie! [Spoliczkuj go.]}{}{5}{}{0}{}
+
+{320}{Zachowuj się uprzejmie, szanowny panie. A Pretorowi możesz powiedzieć, że podatki trafiają teraz i będą trafiać do Tarantu.}{Zachowuj się uprzejmie, szanowna pani. A Pretorowi możesz powiedzieć, że podatki trafiają teraz i będą trafiać do Tarantu.}{}{}{}{}
+	{321}{Czyli nie przeszkadza ci, że porządku pilnują tu straże Tarantu?}{}{5}{}{330}{}
+	{322}{Jeśli będzie trzeba, wydrę te podatki z twoich wypatroszonych zwłok.}{}{5}{}{0}{fl 1010, co}
+
+{330}{Jestem pewien, że w swoim czasie uporają się z naszym problemem kradzieży.}{Jestem pewien, że w swoim czasie uporają się z naszym problemem kradzieży.}{}{}{}{}
+	{331}{Rozwiążę każdy twój problem z kradzieżami.}{}{5}{}{80}{}
+	{332}{E:}{}{5}{}{0}{}
+
+{340}{Dlaczego miałbym to zrobić?}{Dlaczego miałbym to zrobić?}{}{}{}{}
+	{341}{Strażnicy nawet nie chcieli odzyskać dla ciebie sztyletu.}{}{5}{}{110}{} 
+	{342}{F:}{}{5}{}{0}{}
+
+{350}{To symbol mojego urzędu, proszę pana. I uważaj, bo twoje dowcipy zaczynają mnie drażnić.}{To symbol mojego urzędu, proszę pani. I uważaj, bo twoje dowcipy zaczynają mnie drażnić.}{}{}{}{} 
+	{351}{Oto twój sztylet, panie.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002}
+	{352}{E:}{}{5}{}{0}{}
+	{353}{A więc niech ostrze przemówi za mnie!}{}{5}{}{0}{co}
+
+{360}{Widzę, że Pretor wysłał jednego ze swoich doradców. Ale Czarnokorzeń jest teraz sprzymierzony ze Zjednoczonym Królestwem. Zbieram podatki wyłącznie dla Tarantu.}{Widzę, że Pretor wysłał jednego ze swoich doradców. Ale Czarnokorzeń jest teraz sprzymierzony ze Zjednoczonym Królestwem. Zbieram podatki wyłącznie dla Tarantu.}{}{}{}{}
+	{361}{Ja brać pudatki.}{}{-4}{}{}{re -10, fl 370}
+	{362}{[Smarknięcie]}{}{-4}{}{0}{}
+      {363}{Straża nieżywa. Dawać podatek.}{}{-4}{gv 1003 6}{380}{}
+
+{370}{Tak, z pewnością. Ruszaj stąd, imbecylu.}{Tak, z pewnością. Ruszaj stąd, imbecylko.}{}{}{}{}
+
+{380}{Na bogów! Masz, weź je. Proszę, nie rób mi krzywdy, zrobię wszystko, czego chcesz.}{Na bogów! Masz, weź je. Proszę, nie rób mi krzywdy, zrobię wszystko, czego chcesz.}{}{}{}{}
+	{381}{Dziękować. Być z Kambria znowu, tak?}{}{-4}{}{0}{fl 390}
+	{382}{Ty trup. Teraz.}{}{-4}{}{0}{co}
+
+{390}{Tak, tak, cokolwiek chcesz. Tylko proszę, odejdź.}{Tak, tak, cokolwiek chcesz. Tylko proszę, odejdź.}{}{}{}{gf 1000 1}
+
+{400}{Jestem burmistrzem Czarnokorzenia. A kim, jeśli można wiedzieć, jesteś ty?}{Jestem burmistrzem Czarnokorzenia. A kim, jeśli można wiedzieć, jesteś ty?}{}{}{}{lf2 1}
+	{401}{Jestem @pcname@. Czy znajdzie się dla mnie jakaś praca?}{}{5}{qu 1000 0}{410}{}
+	{402}{Jestem @pcname@. Czy znajdzie się dla mnie jakaś praca?}{}{5}{qu 1000 1}{410}{}
+	{403}{Jestem tu w imieniu króla Pretora.}{}{5}{qu 1000 2, lf1 0}{30}{lf2 1}
+	{404}{Postanawiam odnaleźć dla ciebie sztylet.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{405}{Udało mi się odzyskać twój sztylet.}{}{5}{qu 1005 2, in 2002}{100}{}
+	{406}{E:}{}{5}{}{0}{}
+	{407}{Jestem ostatnią osobą, jaką zobaczysz, ty głupcze.}{}{5}{}{0}{fl 1010, co}
+
+{410}{Nie teraz. Może odwiedź mnie kiedy indziej.}{Nie teraz. Może odwiedź mnie kiedy indziej.}{}{}{}{}
+	{411}{E:}{}{5}{}{0}{} 
+
+{420}{Ha, ha! Zabawny z ciebie człowiek. Ale odpowiedź nadal brzmi: nie.}{Ha, ha! Zabawna z ciebie kobieta. Ale odpowiedź nadal brzmi: nie.}{}{}{}{}
+	{421}{W takim razie dobrego dnia.}{}{5}{}{0}{}
+	{422}{Trudno, muszę cię teraz zaszlachtować.}{}{5}{}{0}{fl 1010, co}
+
+{430}{Wielkie dzięki, proszę pana. Pozwól, że wynagrodzę ci twój trud.}{Wielkie dzięki, proszę pani. Pozwól, że wynagrodzę ci twój trud.}{}{}{}{}
+	{431}{Zapłacenie podatków to wystarczająca nagroda.}{}{5}{}{440}{}
+	{432}{200 monet byłoby w sam raz.}{}{5}{ha 13}{460}{}
+
+{440}{Obawiam się, że nie mogę spełnić twej prośby. Podatki trafią do Tarantu, ale oto 100 monet dla ciebie.}{Obawiam się, że nie mogę spełnić twej prośby. Podatki trafią do Tarantu, ale oto 100 monet dla ciebie.}{}{}{}{$$100}
+	{441}{Bez strażników nie odmówiłbyś mi wydania podatków.}{}{5}{}{450}{re -15}
+	{442}{Twoi strażnicy nie powstrzymają mnie przed wykradnięciem tych podatków.}{}{5}{}{450}{re -15}
+	{443}{Dziękuję, dobrego dnia.}{}{5}{}{0}{}
+
+{450}{Być może, ale brak ci zdolności, by poprzeć swe groźby czynem, więc nigdy się nie przekonamy, prawda? A teraz zabieraj stąd swoją plugawą osobę.}{Być może, ale brak ci zdolności, by poprzeć swe groźby czynem, więc nigdy się nie przekonamy, prawda? A teraz zabieraj stąd swoją plugawą osobę.}{}{}{}{}
+	{451}{Możesz więc chyba być spokojny. Pozdrawiam.}{}{5}{}{0}{}
+
+{460}{Niech będzie 200 monet. Dziękuję za pomoc, proszę pana.}{Niech będzie 200 monet. Dziękuję za pomoc, proszę pani.}{}{}{}{$$200}
+	{461}{A:}{}{5}{}{0}{}
+
+{470}{Tak, tak, przypuszczam, że nic nie poradzisz na to, kim jesteś. Co mogę dla ciebie zrobić?}{Tak, tak, przypuszczam, że nic nie poradzisz na to, kim jesteś. Co mogę dla ciebie zrobić?}{}{}{}{}
+	{471}{Jestem tu w imieniu króla Pretora.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{472}{Postanawiam odnaleźć dla ciebie sztylet.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{473}{Udało mi się odzyskać twój sztylet.}{}{5}{qu 1005 3, in 2002}{100}{}
+	{474}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{476}{Pry-tor. Pudatki.}{}{-4}{qu 1000 2}{360}{}
+	{477}{Eee...}{}{-4}{}{0}{}
+	{478}{Kim jesteś?}{}{5}{lf2 0}{400}{lf2 1}
+	{479}{Burmistrzu, nie znajdujesz się już pod ochroną Tarantu.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+	{480}{Nie udało mi się jeszcze znaleźć sztyletu.}{}{5}{qu 1005 2}{20}{}
+	{481}{Niech ci będzie wiadomo, że mam twoje podatki.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+	{482}{E:}{}{5}{}{0}{}
+
+{490}{Tak, tak, przypuszczam, że nic nie poradzisz na to, kim jesteś. Co mogę dla ciebie zrobić?}{Tak, tak, przypuszczam, że nic nie poradzisz na to, kim jesteś. Co mogę dla ciebie zrobić?}{}{}{}{}
+	{491}{Jestem tu w imieniu króla Pretora.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+	{492}{Postanawiam odnaleźć dla ciebie sztylet.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+	{493}{Udało mi się odzyskać twój sztylet.}{}{5}{qu 1005 3, in 2002}{100}{}
+	{494}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+	{496}{Pry-tor. Pudatki.}{}{-4}{qu 1000 2}{360}{}
+	{497}{Yyy...}{}{-4}{}{0}{}
+	{498}{Kim jesteś?}{}{5}{lf2 0}{400}{lf2 1}
+	{499}{Burmistrzu, nie znajdujesz się już pod ochroną Tarantu.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+	{500}{Nie udało mi się jeszcze znaleźć sztyletu.}{}{5}{qu 1005 2}{20}{}
+	{501}{Niech ci będzie wiadomo, że mam twoje podatki.}{}{5}{qb1000 3, in 5601}{140}{re -15}
+	{502}{E:}{}{5}{}{0}{}
+
+
+
+//npc floats
+
+{1000}{Uważasz mnie za głupca? To brednie dziennikarza szukającego skandali! Zostaw mnie w spokoju.}{Uważasz mnie za głupca? To brednie dziennikarza szukającego skandali! Zostaw mnie w spokoju.}{}{}{}{}
+
+{1010}{Kambryjski psie! Giń!}{Kambryjska ladacznico! Giń!}{}{}{}{}
+
+{1020}{Precz stąd, idioto!}{Precz stąd, idiotko!}{}{}{}{}

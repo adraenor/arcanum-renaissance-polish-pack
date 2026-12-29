@@ -1,0 +1,121 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Kim jesteś?}{}{5}{ra -6, me 0, re 41}{26}{}
+{3}{Kim jesteś?}{}{5}{ra 6, me 0, re 41}{30}{}
+{4}{To było bardzo niegrzeczne, proszę pana. Może dałoby się porozmawiać w bardziej cywilizowany sposób?}{}{5}{re -40}{12}{re +5}
+{5}{Raczej nie podoba mi się pański ton.}{}{5}{re -40}{19}{re -5}
+{6}{Dzień dobry, Jongle Dunne. Masz chwilę?}{}{5}{me 1, re 41}{46}{}
+{8}{Cześć! Ja przygłup! Kto ty?}{}{-4}{me 0, ra 6}{30}{}
+{9}{Cześć! Ja przygłup! Kto ty?}{}{-4}{me 0, ra -6}{26}{}
+{10}{Cześć, Jongel Dun! Pytania!}{}{-4}{me 1}{46}{}
+{11}{E:}{}{1}{}{0}{}
+{12}{[Stojący przed tobą niziołek przygląda ci się chłodno. Potem lekko się uśmiecha...] Widzę, że jesteś rozsądnym mężczyzną. Może odezwałem się zbyt pochopnie...}{[Stojący przed tobą niziołek przygląda ci się chłodno. Potem lekko się uśmiecha...] Widzę, że jesteś rozsądną kobietą. Może odezwałem się zbyt pochopnie...}{}{}{}{}
+{13}{Miło mi, że tak sądzisz... a ty kim jesteś?}{}{5}{ra 6, me 0}{30}{}
+{14}{Miło mi, że tak sądzisz... a ty kim jesteś?}{}{5}{ra -6, me 0}{26}{}
+{15}{Dzień dobry, Jongle Dunne. Masz chwilę?}{}{5}{me 1}{46}{}
+{16}{E:}{}{5}{}{0}{}
+{19}{To niedobrze. Sugeruję, abyś natychmiast stąd wyszedł...}{To niedobrze. Sugeruję, abyś natychmiast stąd wyszła...}{}{}{}{}
+{20}{Odejdę. Zaraz po tym, jak rozłupię ci czaszkę.}{}{5}{}{}{co, fl 24}
+{21}{Proszę. BARDZO mi przykro. Nie możemy się jakoś dogadać?}{}{5}{}{12}{re +10}
+{22}{E:}{}{5}{}{0}{}
+{24}{Co? Nikt mi nie będzie groził w moim własnym domu! Broń się!}{Co? Nikt mi nie będzie groził w moim własnym domu! Broń się!}{}{}{}{}
+{26}{Nazywam się Jongle Dunne, jestem uczonym czarodziejem i alchemikiem. Jeśli masz w Zamglonych Wzgórzach jakiś problem natury magicznej, to powinieneś zgłosić się z nim do mnie. Trafiłeś jednak na zły moment, przyjacielu. Może pomówimy później...}{Nazywam się Jongle Dunne, jestem uczonym czarodziejem i alchemikiem. Jeśli masz w Zamglonych Wzgórzach jakiś problem natury magicznej, to powinnaś zgłosić się z nim do mnie. Trafiłaś jednak na zły moment, przyjaciółko. Może pomówimy później...}{}{}{}{}
+{27}{Poznanie cię jest wielką przyjemnością. Czy mogę w czymś pomóc?}{}{5}{}{36}{}
+{28}{Eee... cześć! Ty potrzebować pomoc, Jongel?}{}{-4}{}{36}{}
+{30}{Nazywam się Jongle Dunne i jestem uczonym czarodziejem i alchemikiem. Jeśli masz w Zamglonych Wzgórzach jakiś problem natury magicznej, to do mnie powinieneś się z nim zgłosić. Zawsze miło spotkać w tych stronach innego niziołka, ale obawiam się, że trafiłeś na zły moment, bracie. Może pomówimy później...}{Nazywam się Jongle Dunne i jestem uczonym czarodziejem i alchemikiem. Jeśli masz w Zamglonych Wzgórzach jakiś problem natury magicznej, to do mnie powinnaś się z nim zgłosić. Zawsze miło spotkać w tych stronach inną niziołkę, ale obawiam się, że trafiłaś na zły moment, siostro. Może pomówimy później...}{}{}{}{}
+{31}{Poznanie cię jest wielką przyjemnością. Czy mogę w czymś pomóc?}{}{5}{}{36}{}
+{32}{Eee... cześć! Ty potrzebować pomoc, Jongel?}{}{-4}{}{36}{}
+{36}{No cóż... być może. Mam tu w Zamglonych Wzgórzach na głowie bardzo delikatną sprawę. Ściśle poufną, jeśli wiesz, o czym mówię...}{No cóż... być może. Mam tu w Zamglonych Wzgórzach na głowie bardzo delikatną sprawę. Ściśle poufną, jeśli wiesz, o czym mówię...}{}{}{}{}
+{37}{Oczywiście... mogę zadać w tej sprawie kilka pytań?}{}{5}{}{46}{}
+{38}{Raczej nie jest to coś, w co chcę dać się wplątać. Do widzenia.}{}{5}{}{0}{re -5}
+{39}{Ja pomóc!}{}{-4}{}{152}{}
+{40}{E:}{}{-4}{}{0}{}
+{46}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{47}{T: 10, 11}{}{5}{}{64}{}
+{48}{Na czym polega pański problem, panie Dunne?}{}{5}{qu1034 0}{75}{}
+{49}{Mówił pan, że jest alchemikiem... Co to oznacza?}{}{5}{lf3 0}{70}{}
+{50}{Chcę pomówić o silniku posterunkowego...}{}{5}{qu1034 1, lf3 0}{104}{}
+{51}{Wciąż pracuję nad rozwiązaniem twojego problemu z silnikiem...}{}{5}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{52}{Sprawa silnika załatwiona pomyślnie!}{}{5}{qu1034 2, gf1017 1, lf3 0}{121}{}
+{53}{Wspominałeś, że być może będziesz potrzebował pomocy jeszcze z czymś?}{}{5}{lf5 1, qu1058 0, lf3 0}{125}{}
+{54}{Chcę pomówić o odebraniu tej paczki...}{}{5}{qu1058 1, lf3 0}{146}{}
+{55}{Jeszcze nie mam tej paczki...}{}{5}{qu1058 2, ni 5623, lf3 0}{115}{}
+{56}{Przynoszę twoją paczkę.}{}{5}{qu1058 2, in 5623, lf3 0}{139}{in 5623}
+{58}{T: 10, 11}{}{-4}{}{64}{}
+{59}{Eee... Ja potrzebować robota, Jongel!}{}{-4}{qu1034 0, lf3 0}{152}{}
+{60}{Czy ja wciąż móc rozwalić silnik, Jongel?}{}{-4}{qu1034 1, lf3 0}{152}{}
+{61}{Cześć Jongel! Ja wciąż próbować rozwalić silnik!}{}{-4}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{62}{Ja rozwalić silnik, Jongel Głupku!}{}{-4}{qu1034 2, gf1017 1, lf3 0}{158}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{W czym jeszcze mogę ci pomóc?}{W czym jeszcze mogę ci pomóc?}{}{}{}{}
+{65}{K:}{}{1}{}{46}{}
+{66}{E:}{}{1}{}{0}{}
+{70}{Alchemik to ktoś, kto bada właściwości przedmiotów i sprawdza ich wzajemne reakcje. Nie jest to w zasadzie ani magia, ani nauka, ale posiada cechy obydwu tych dyscyplin. Zna się po trochu na wszystkim, lecz w niczym nie jest mistrzem. Rozumiesz?}{Alchemik to ktoś, kto bada właściwości przedmiotów i sprawdza ich wzajemne reakcje. Nie jest to w zasadzie ani magia, ani nauka, ale posiada cechy obydwu tych dyscyplin. Zna się po trochu na wszystkim, lecz w niczym nie jest mistrzem. Rozumiesz?}{}{}{}{}
+{71}{Oczywiście. Czy mogę zadać jeszcze kilka pytań?}{}{5}{}{46}{}
+{72}{E:}{}{5}{}{0}{}
+{75}{No cóż... [Pochyla się ku tobie, rozglądając się ukradkiem]... tu, w Zamglonych Wzgórzach, istnieje spisek, mroczny plan pełen tajemnic i intryg...}{No cóż... [Pochyla się ku tobie, rozglądając się ukradkiem]... tu, w Zamglonych Wzgórzach, istnieje spisek, mroczny plan pełen tajemnic i intryg...}{}{}{}{}
+{76}{Interesujące. A tak konkretnie, to co się dzieje...?}{}{5}{}{80}{}
+{77}{E:}{}{5}{}{0}{}
+{80}{Całe miasto chce się mnie pozbyć. Ten posterunkowy Owens wyprał im mózgi, a teraz to tylko kwestia czasu, zanim zmuszą mnie do odejścia...}{Całe miasto chce się mnie pozbyć. Ten posterunkowy Owens wyprał im mózgi, a teraz to tylko kwestia czasu, zanim zmuszą mnie do odejścia...}{}{}{}{}
+{81}{Rozumiem. Co ci zrobił posterunkowy Owens?}{}{5}{}{85}{}
+{82}{E:}{}{5}{}{0}{}
+{85}{Co on mi zrobił? Ten człowiek zagroził naturalnej równowadze, która pozwala mi na zdobycie chleba na mój stół! Czy masz choć blade pojęcie, jak obecność tego cholernego silnika parowego wpływa na moje zdolności magiczne?}{Co on mi zrobił? Ten człowiek zagroził naturalnej równowadze, która pozwala mi na zdobycie chleba na mój stół! Czy masz choć blade pojęcie, jak obecność tego cholernego silnika parowego wpływa na moje zdolności magiczne?}{}{}{}{}
+{86}{Nie... O czym ty mówisz?}{}{5}{}{92}{}
+{87}{Rozumiem. Mówisz o naturze magii i technologii...}{}{5}{}{96}{}
+{88}{E:}{}{5}{}{0}{}
+{92}{Te przeklęte technologiczne ustrojstwa! Zakłócają przepływ mocy, dzięki któremu czynię moje cuda magii i alchemii! Magia i technologia bardzo się od siebie różnią... Magia działa przeciw prawom natury, podczas gdy technologia bardzo na nich polega. WIĘC! Ta maszyna utrudnia mi rzucanie zaklęć i robienie eksperymentów... Interesy kiepsko idą...}{Te przeklęte technologiczne ustrojstwa! Zakłócają przepływ mocy, dzięki któremu czynię moje cuda magii i alchemii! Magia i technologia bardzo się od siebie różnią... Magia działa przeciw prawom natury, podczas gdy technologia bardzo na nich polega. WIĘC! Ta maszyna utrudnia mi rzucanie zaklęć i robienie eksperymentów... Interesy kiepsko idą...}{}{}{}{}
+{93}{Szkoda, zwłaszcza w tak dużym mieście jak Zamglone Wzgórza...}{}{5}{}{100}{re +5}
+{94}{E:}{}{5}{}{0}{}
+{96}{Oczywiście. A ten posterunkowy Owens osłabia me moce. Swego czasu byłem najpotężniejszą osobą w całych Zamglonych Wzgórzach...}{Oczywiście. A ten posterunkowy Owens osłabia me moce. Swego czasu byłem najpotężniejszą osobą w całych Zamglonych Wzgórzach...}{}{}{}{}
+{97}{Rety! W takim wielkim miejscu!}{}{5}{}{100}{re +5}
+{98}{E:}{}{5}{}{0}{}
+{100}{[Twój sarkazm do niego nie dociera.] Tak! Gdyby tylko znalazł się ktoś, kto mógłby coś z tym zrobić... [rzuca ci ukradkowe spojrzenie.]}{[Twój sarkazm do niego nie dociera.] Tak! Gdyby tylko znalazł się ktoś, kto mógłby coś z tym zrobić... [rzuca ci ukradkowe spojrzenie.]}{}{}{}{}
+{101}{Co konkretnie proponujesz?}{}{5}{}{104}{}
+{102}{E:}{}{5}{}{0}{}
+{104}{[Zniża głos.] Gdybyś znalazł sposób na unieruchomienie tej piekielnej machiny, być może mógłbym odstąpić ci parę mikstur leczniczych. Co ty na to?}{[Zniża głos.] Gdybyś znalazła sposób na unieruchomienie tej piekielnej machiny, być może mógłbym odstąpić ci parę mikstur leczniczych. Co ty na to?}{}{}{}{qu1034 1}
+{105}{Umowa stoi!}{}{5}{gf1017 0}{108}{qu1034 2}
+{106}{Mam to już za sobą...}{}{5}{gf1017 1}{121}{re +5, qu1034 2}
+{107}{Przykro mi, panie Dunne. Wolę nie łamać prawa...}{}{5}{}{111}{re -5}
+{108}{Świetnie! Z niecierpliwością będę czekał na wieści od ciebie...}{Świetnie! Z niecierpliwością będę czekał na wieści od ciebie...}{}{}{}{}
+{109}{A więc do widzenia.}{}{5}{}{0}{}
+{111}{Rozumiem. Cóż, wybór należy do ciebie. Może innym razem...}{Rozumiem. Cóż, wybór należy do ciebie. Może innym razem...}{}{}{}{}
+{112}{Może. Miłego dnia...}{}{5}{}{0}{}
+{115}{A więc wróć tu, gdy już to zrobisz...}{A więc wróć tu, gdy już to zrobisz...}{}{}{}{}
+{116}{K:}{}{1}{}{46}{}
+{117}{E:}{}{1}{}{0}{}
+{121}{Naprawdę? To wspaniale! Oto zapłata... [Wręcza ci kilka mikstur.] Jesteś wyjątkowo zaradnym młodym mężczyzną... Może zechciałbyś zrobić dla mnie coś jeszcze?}{Naprawdę? To wspaniale! Oto zapłata... [Wręcza ci kilka mikstur.] Jesteś wyjątkowo zaradną młodą kobietą... Może zechciałabyś zrobić dla mnie coś jeszcze?}{}{}{}{in -3601, in -3601, qu1034 4, lf5 1}
+{122}{Oczywiście... Jestem do usług...}{}{5}{}{125}{}
+{123}{Może pomówimy o tym innym razem. Do widzenia.}{}{5}{}{0}{}
+{125}{Jak już wspomniałem, jestem alchemikiem. Długo i dokładnie badałem chemiczne właściwości ołowiu i złota... Wygląda na to, że wreszcie odkryłem sekret zamiany tego pierwszego w to drugie. Potrzebuję już tylko ostatniego, tajnego składnika...}{Jak już wspomniałem, jestem alchemikiem. Długo i dokładnie badałem chemiczne właściwości ołowiu i złota... Wygląda na to, że wreszcie odkryłem sekret zamiany tego pierwszego w to drugie. Potrzebuję już tylko ostatniego, tajnego składnika...}{}{}{}{}
+{126}{A składnikiem tym jest?}{}{5}{}{128}{}
+{128}{Eee... Przepraszam, ale to już moja sprawa. Niestety, nie mam do niego dostępu tu, w Zamglonych Wzgórzach, a jedyna osoba, która go sprzedaje, mieszka w Dernholmie na wschodzie. Oznaczę to na twojej mapie. [Tak robi.] Osoba ta nazywa się Charles Dolan i jest właścicielem sklepu w Dernholmie.}{Eee... Przepraszam, ale to już moja sprawa. Niestety, nie mam do niego dostępu tu, w Zamglonych Wzgórzach, a jedyna osoba, która go sprzedaje, mieszka w Dernholmie na wschodzie. Oznaczę to na twojej mapie. [Tak robi.] Osoba ta nazywa się Charles Dolan i jest właścicielem sklepu w Dernholmie.}{}{}{}{mm 5}
+{129}{Co mam zrobić?}{}{5}{}{132}{}
+{132}{Po prostu pomów z panem Dolanem i powiedz mu, że przyszedłeś po paczkę dla Jongle'a Dunne'a. Zatelegrafuję do niego wcześniej, żeby się ciebie spodziewał. Za usługę zapłacę ci 70 sztuk złota. Co ty na to?}{Po prostu pomów z panem Dolanem i powiedz mu, że przyszłaś po paczkę dla Jongle'a Dunne'a. Zatelegrafuję do niego wcześniej, żeby się ciebie spodziewał. Za usługę zapłacę ci 70 sztuk złota. Co ty na to?}{}{}{}{qu1058 1}
+{133}{Brzmi nieźle. Zrobię to.}{}{5}{}{136}{qu1058 2}
+{134}{Może. Wrócę później.}{}{5}{}{0}{}
+{136}{Wspaniale! Zatelegrafuję do pana Dolana, żeby się ciebie spodziewał... Do zobaczenia po powrocie.}{Wspaniale! Zatelegrafuję do pana Dolana, żeby się ciebie spodziewał... Do zobaczenia po powrocie.}{}{}{}{}
+{137}{E:}{}{5}{}{0}{}
+{139}{Bardzo ci dziękuję! Naprawdę jestem ci wdzięczny! Pewnego dnia będziesz mógł wspomnieć, że pomogłeś człowiekowi, który zmienił bieg historii ludzkości...! Oto twoja zapłata...}{Bardzo ci dziękuję! Naprawdę jestem ci wdzięczny! Pewnego dnia będziesz mogła wspomnieć, że pomogłaś człowiekowi, który zmienił bieg historii ludzkości...!}{}{}{}{$$70, qu1058 4, lf3 1}
+{140}{Fascynujące. A może mógłbyś się ze mną podzielić tajemnicą?}{}{5}{}{143}{}
+{141}{E:}{}{5}{}{0}{}
+{143}{Przepraszam, dobry panie, ale zachowam ten sekret dla siebie. Bardzo ci jednak dziękuję i życzę wszelkiej pomyślności w podróżach...}{Przepraszam, szanowna pani, ale zachowam ten sekret dla siebie. Bardzo ci jednak dziękuję i życzę wszelkiej pomyślności w podróżach...}{}{}{}{}
+{144}{E:}{}{5}{}{0}{}
+{146}{A więc postanowiłeś odebrać paczkę od pana Charlesa Dolana w Dernholmie i przynieść ją z powrotem do mnie? Oferowałem 70 sztuk złota. Uczciwa stawka?}{A więc postanowiłaś odebrać paczkę od pana Charlesa Dolana w Dernholmie i przynieść ją z powrotem do mnie? Oferowałem 70 sztuk złota. Uczciwa stawka?}{}{}{}{}
+{147}{Tak. Zrobię to...}{}{5}{}{136}{}
+{148}{Nie sądzę. Może innym razem...}{}{5}{}{0}{}
+{150}{Bardzo przyjemnie robi się z tobą interesy.}{Bardzo przyjemnie robi się z tobą interesy.}{}{}{}{}
+{152}{Eee... pewnie. (Ten facet to kompletny idiota!) Posłuchaj, przyjacielu. Miejscowy posterunkowy ma silnik parowy. Niedobry silnik parowy! Potrzebuję kogoś, kto by go... eee... rozbił! Dobra? Jeśli to zrobisz, dam ci całą miksturę leczniczą!}{Eee... pewnie. (Ta baba to kompletna idiotka!) Posłuchaj, przyjaciółko. Miejscowy posterunkowy ma silnik parowy. Niedobry silnik parowy! Potrzebuję kogoś, kto by go... eee... rozbił! Dobra? Jeśli to zrobisz, dam ci całą miksturę leczniczą!}{}{}{}{qu1034 1}
+{153}{Pewnie! Ja rozbić!}{}{-4}{}{156}{qu1034 2}
+{154}{Ja już rozbić silnik!}{}{-4}{gf1017 1}{158}{qu1034 2}
+{155}{Eee... nie. Ja sobie iść.}{}{-4}{}{0}{}
+{156}{Wspaniale! Wróć, gdy już to zrobisz!}{Wspaniale! Wróć, gdy już to zrobisz!}{}{}{}{}
+{158}{Bardzo dobrze, mój tępy przyjacielu! Oto twoja mikstura. Bardzo dziękuję za pomoc...}{Bardzo dobrze, moja tępa przyjaciółko! Oto twoja mikstura. Bardzo dziękuję za pomoc...}{}{}{}{in -3601, qu1034 4, lf3 1}
+{159}{Papa, Jongel!}{}{-4}{}{0}{}
+{161}{Ty! Śmiesz tu wracać po tym, co powiedziałeś temu tchórzliwemu posterunkowemu! Wynoś się, zanim będę musiał użyć swych niemałych mocy!}{Ty! Śmiesz tu wracać po tym, co powiedziałaś temu tchórzliwemu posterunkowemu! Wynoś się, zanim będę musiał użyć swych niemałych mocy!}{}{}{}{qu1034 6}
+{162}{Przepraszam, Jongle. W tej sytuacji nie było innego wyboru niż postąpić uczciwie...}{}{5}{}{}{lf4 1, fl 166}
+{163}{Naprawdę mało mnie obchodzi, co myślisz, Jongle...}{}{5}{}{}{lf4 1, fl 166}
+{164}{Odezwij się tak jeszcze raz, a jesteś trup...}{}{5}{}{}{co, fl 24}
+{166}{Nie będę już cię słuchał, zdrajco! Wynoś się z mojego domu!}{Nie będę już cię słuchał, zdrajczyni! Wynoś się z mojego domu!}{}{}{}{}
+{170}{[Mruży oczy. Najwyraźniej jest na ciebie ogromnie wściekły.] Jak rozumiem, pomogłeś posterunkowemu naprawić jego silnik parowy. Obawiam się, że nie mamy już sobie nic do powiedzenia, przyjacielu. Żegnam.}{[Mruży oczy. Najwyraźniej jest na ciebie ogromnie wściekły.] Jak rozumiem, pomogłaś posterunkowemu naprawić jego silnik parowy. Obawiam się, że nie mamy już sobie nic do powiedzenia, przyjaciółko. Żegnam.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
+{171}{E:}{}{1}{}{0}{}
+{175}{Wolałbym, abyś mnie zostawił w spokoju.}{Wolałbym, abyś mnie zostawiła w spokoju.}{}{}{}{}
+

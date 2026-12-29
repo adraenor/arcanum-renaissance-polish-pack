@@ -1,0 +1,156 @@
+{1}{Witaj, podróżniku. Cóż dziś mogę pomóc ci ujrzeć?}{Witaj, podróżniczko. Cóż dziś mogę pomóc ci ujrzeć?}{}{}{}{}
+{2}{Hmm. Może najpierw mi powiesz, kim jesteś?}{}{5}{me 0}{10}{}
+{3}{Witam, Madame Toussaude. Masz chwilę?}{}{5}{me 1}{15}{}
+{4}{E:}{}{5}{}{0}{}
+{5}{Eee... kto ty?}{}{-4}{me 0}{10}{}
+{6}{Cześć, dziwna pani! Ja z tobą pogadać o czymś?}{}{-4}{me 1}{15}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[Kobieta przed tobą ma ciemną karnację skóry i czarne oczy. Ma na sobie dziwną biżuterię i chusty.] Nazywam się Madame Toussaude, zaglądam w świat duchów i prowadzę tych, którzy pragną znaleźć odpowiedzi po drugiej stronie...}{[Kobieta przed tobą ma ciemną karnację skóry i czarne oczy. Ma na sobie dziwną biżuterię i chusty.] Nazywam się Madame Toussaude, zaglądam w świat duchów i prowadzę tych, którzy pragną znaleźć odpowiedzi po drugiej stronie...}{}{}{}{}
+{11}{Rozumiem. Madame, czy mogę ci zadać kilka pytań?}{}{5}{}{15}{}
+{12}{Cześć, dziwna pani! Ja ci zadać kilka pytań?}{}{-4}{}{15}{}
+{15}{Oczywiście... Jestem tu po to, by znaleźć odpowiedzi na WSZYSTKIE twoje pytania...}{Oczywiście... Jestem tu po to, by znaleźć odpowiedzi na WSZYSTKIE twoje pytania...}{}{}{}{}
+{16}{Czym się tu zajmujesz, Madame?}{}{5}{lf2 0}{63}{lf2 1}
+{17}{Czy możesz zajrzeć w MOJĄ przyszłość?}{}{5}{lf2 1}{71}{}
+{18}{Obecnie badam sprawę napadu na Garringsburgów...}{}{5}{qa1063 1, qb1063 3, lf5 0, qu1065 0}{36}{}
+{19}{Jestem tu, by pomówić o twojej wcześniejszej propozycji...}{}{5}{qu1065 1, lf4 0}{51}{}
+{20}{Jestem tu, by pomówić o twojej wcześniejszej propozycji...}{}{5}{qu1065 1, lf4 1}{46}{}
+{21}{Mam jeszcze do dostarczenia tę kryształową kulę...}{}{5}{qu1065 2}{80}{}
+{22}{Udało mi się dostarczyć kryształową kulę... straszna sprawa...}{}{5}{qu1065 4, lf3 0, lf4 0}{85}{}
+{23}{Udało mi się dostarczyć kryształową kulę... straszna sprawa...}{}{5}{qu1065 4, lf3 0, lf4 1}{91}{}
+{24}{E:}{}{5}{}{0}{}
+{25}{Co ty tu robić?}{}{-4}{lf2 0}{63}{lf2 1}
+{26}{Ty MOJĄ przyszłość przepowiedzieć, pani?}{}{-4}{lf2 1}{71}{}
+{27}{Ja musieć pomówić o Ga-r-r-ing-s-bur-g...}{}{-4}{gf2114 1, lf5 0, qb1063 3, qu1065 0}{36}{}
+{28}{Może ja do-sta-a-rczyć krzyształowa kula dla ciebie...?}{}{-4}{qu1065 1, lf4 0}{51}{}
+{29}{Może ja do-sta-a-rczyć krzyształowa kula dla ciebie...?}{}{-4}{qu1065 1, lf4 1}{46}{}
+{30}{Ja jeszcze nie do-sta-a-rczyć krzyształowa kula...}{}{-4}{qu1065 2}{80}{}
+{31}{Ja dać pani krzyształowa kula... źle! Źle! Źle!}{}{-4}{qu1065 4, lf3 0, lf4 0}{85}{}
+{32}{Ja dać pani krzyształowa kula... źle! Źle! Źle!}{}{-4}{qu1065 4, lf3 0, lf4 1}{91}{}
+{33}{E:}{}{-4}{}{0}{}
+{36}{Tak... Widziałam również te rzeczy. Dziwne rzeczy, ukryte. Co chciałbyś wiedzieć?}{Tak... Widziałam również te rzeczy. Dziwne rzeczy, ukryte. Co chciałabyś wiedzieć?}{}{}{}{}
+{37}{Gdzie jest obraz?}{}{5}{}{40}{}
+{38}{Gdzie obraz?}{}{-4}{}{40}{}
+{40}{Ach... Bardzo ważna informacja, hę? Ale najpierw TY musisz zrobić coś dla mnie. Musisz dostarczyć podarunek...}{Ach... Bardzo ważna informacja, hę? Ale najpierw TY musisz zrobić coś dla mnie. Musisz dostarczyć podarunek...}{}{}{}{}
+{41}{Oczywiście. Co mam zrobić?}{}{5}{}{51}{}
+{42}{Raczej nie. Może jeszcze kilka pytań?}{}{5}{}{15}{}
+{43}{Eee... Dobra! Co ja mieć zrobić?}{}{-4}{}{51}{}
+{44}{Mi się to nie podobać! Więcej pytań?}{}{-4}{}{15}{}
+{46}{Tak... Chcę, abyś dostarczył moją kryształową kulę Delores Beston. Jeśli tak zrobisz, otrzymasz wybrany przeze mnie dar... Zrobisz to?}{Tak... Chcę, abyś dostarczyła moją kryształową kulę Delores Beston. Jeśli tak zrobisz, otrzymasz wybrany przeze mnie dar... Zrobisz to?}{}{}{}{}
+{47}{Tak.}{}{5}{}{-10}{gf2528 1}
+{48}{Może. Wrócę później.}{}{5}{}{0}{}
+{49}{Taaa! Zrobię to!}{}{-4}{}{-10}{gf2528 1}
+{50}{Może. Ja wrócić później.}{}{-4}{}{0}{}
+{51}{Chciałabym, abyś zaniósł komuś moją kryształową kulę, komuś bardzo wyjątkowemu - jej sklep znajduje się przy ulicy Polton. Nazywa się Delores Beston i myślę, że bardzo się ucieszy, gdy przyniesiesz jej tę kulę. Jeśli to zrobisz, udzielę ci odpowiedzi, których szukasz w sprawie obrazu.}{Chciałabym, abyś zaniosła komuś moją kryształową kulę, komuś bardzo wyjątkowemu - jej sklep znajduje się przy ulicy Polton. Nazywa się Delores Beston i myślę, że bardzo się ucieszy, gdy przyniesiesz jej tę kulę. Jeśli to zrobisz, udzielę ci odpowiedzi, których szukasz w sprawie obrazu.}{}{}{}{qu1065 1}
+{52}{Zgoda.}{}{5}{}{-20}{gf2528 1}
+{53}{Przemyślę to.  Może jeszcze kilka pytań?}{}{5}{}{15}{}
+{54}{Dobra! }{}{-4}{}{-20}{gf2528 1}
+{55}{Eee... może. Więcej pytań...?}{}{-4}{}{15}{}
+{57}{Tak, bardzo dobrze. [Wręcza ci kryształową kulę, po czym uśmiecha się wolno rozchylając dłonie.] Czy mogę ci jeszcze w czymś pomóc? }{Tak, bardzo dobrze. [Wręcza ci kryształową kulę, po czym uśmiecha się wolno rozchylając dłonie.] Czy mogę ci jeszcze w czymś pomóc? }{}{}{}{}
+{58}{Jeszcze kilka pytań, jeśli nie masz nic przeciw...}{}{5}{}{15}{}
+{59}{E:}{}{5}{}{0}{}
+{60}{Więcej pytań! }{}{-4}{}{15}{}
+{61}{E:}{}{-4}{}{0}{}
+{63}{[Szepcze, prawie syczy.] Jak już mówiłam, jestem wróżką. Ludzie przychodzą do mnie, gdy mają jakieś pytania, a ja robię wszystko, co w mej mocy, aby na nie odpowiedzieć. Czasami [pochyla się w twoją stronę by podkreślić wagę swoich słów...] Muszę szukać odpowiedzi w krainie umarłych.}{[Szepcze, prawie syczy.] Jak już mówiłam, jestem wróżką. Ludzie przychodzą do mnie, gdy mają jakieś pytania, a ja robię wszystko, co w mej mocy, aby na nie odpowiedzieć. Czasami [pochyla się w twoją stronę by podkreślić wagę swoich słów...] Muszę szukać odpowiedzi w krainie umarłych.}{}{}{}{}
+{64}{Rozumiem. Czy możesz zajrzeć w MOJĄ przyszłość?}{}{5}{}{71}{}
+{65}{Czy mogę zadać jeszcze kilka pytań?}{}{5}{}{15}{}
+{66}{E:}{}{5}{}{0}{}
+{67}{Eee... ty MOJĄ przyszłość przepowiedzieć, pani?}{}{-4}{}{71}{}
+{68}{Ja ci zadać kilka pytań?}{}{-4}{}{15}{}
+{69}{E:}{}{-4}{}{0}{}
+{71}{[Patrzy na ciebie z dziwnym uśmiechem.] Już widziałam twoją przyszłość, podróżniku. A dziwna to przyszłość, oj dziwna...}{[Patrzy na ciebie z dziwnym uśmiechem.] Już widziałam twoją przyszłość, podróżniczko. A dziwna to przyszłość, oj dziwna...}{}{}{}{}
+{72}{Co? Co masz na myśli?}{}{5}{}{75}{}
+{73}{Hę? Ja nigdy wcześniej ciebie nie widzieć...}{}{-4}{}{75}{}
+{75}{[Szepcze mrocznym głosem.] Nie przejmuj się tym. Przyszłość jest nieznana, ale nieuchronna. W końcu i tak się sprawdza.}{[Szepcze mrocznym głosem.] Nie przejmuj się tym. Przyszłość jest nieznana, ale nieuchronna. W końcu i tak się sprawdza.}{}{}{}{}
+{76}{Skoro tak twierdzisz. Może jeszcze kilka pytań... }{}{5}{}{15}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{Eee... Dobra. Więcej pytań!}{}{-4}{}{15}{}
+{79}{E:}{}{-4}{}{0}{}
+{80}{[Patrzy na ciebie przenikliwie ciemnymi oczami spod gęstych rzęs.] A więc tak właśnie zrób i wróć tutaj. Coś jeszcze?}{[Patrzy na ciebie przenikliwie ciemnymi oczami spod gęstych rzęs.] A więc tak właśnie zrób i wróć tutaj. Coś jeszcze?}{}{}{}{}
+{81}{Tak... jeszcze kilka pytań...}{}{5}{}{15}{}
+{82}{E:}{}{5}{}{0}{}
+{83}{Eee... więcej pytań!}{}{-4}{}{15}{}
+{84}{E:}{}{-4}{}{0}{}
+{85}{Tak... Delores Beston próbowała uciec przed swym losem. Stało się tak, jak zawsze powtarzam - przyszłość jest nieuchronna. Umawialiśmy się, prawda? Chciałeś dowiedzieć się czegoś o napadzie, tak?}{Tak... Delores Beston próbowała uciec przed swym losem. Stało się tak, jak zawsze powtarzam - przyszłość jest nieuchronna. Umawiałyśmy się, prawda? Chciałaś dowiedzieć się czegoś o napadzie, tak?}{}{}{}{lf3 1}
+{86}{Tak... Możesz mi powiedzieć, gdzie jest obraz?}{}{5}{gf2123 0}{95}{}
+{87}{Tak naprawdę to... udało mi się już znaleźć obraz...}{}{5}{gf2123 1}{103}{}
+{88}{Taaa! Gdzie obraz?}{}{-4}{gf2123 0}{95}{}
+{89}{Eee... ja już znaleźć!}{}{-4}{gf2123 1}{103}{}
+{91}{Tak... Delores Beston próbowała uciec przed swym losem. Stało się tak, jak zawsze powtarzam - przyszłość jest nieuchronna. Umawialiśmy się, prawda?}{Tak... Delores Beston próbowała uciec przed swym losem. Stało się tak, jak zawsze powtarzam - przyszłość jest nieuchronna. Umawiałyśmy się, prawda?}{}{}{}{lf3 1}
+{92}{Tak... zapłata nie zaszkodzi...}{}{5}{}{103}{}
+{93}{Eee... Taa! Lubić pieniądze!}{}{-4}{}{103}{}
+{94}{}{}{}{}{}{}
+{95}{[Zniża głowę, potem ją podnosi... jej oczy są wywrócone białkami na wierzch, a wykrzywione palce ślepo macają powietrze.] Wzywam teraz duchy umarłych, którzy znają wszystkie tajemnice tego świata... proszę... przemówcie do mnie... [Wydaje z siebie wrzask, który stawia twoje włosy dęba i odbija się echem w małym pomieszczeniu. Potem milknie.]}{[Zniża głowę, potem ją podnosi... jej oczy są wywrócone białkami na wierzch, a wykrzywione palce ślepo macają powietrze.] Wzywam teraz duchy umarłych, którzy znają wszystkie tajemnice tego świata... proszę... przemówcie do mnie... [Wydaje z siebie wrzask, który stawia twoje włosy dęba i odbija się echem w małym pomieszczeniu. Potem milknie.]}{}{}{}{ru2197}
+{96}{Madame? Wszystko w porządku?}{}{5}{}{99}{}
+{97}{Eee... Dziwna pani? Ty być w porządku?}{}{-4}{}{99}{}
+{99}{Tak, wszystko w porządku. [Spogląda na ciebie, promiennie się uśmiechając.] Otrzymałam odpowiedź. Ulica Mulligan Bone 57. Tak powiedziały duchy.}{Tak, wszystko w porządku. [Spogląda na ciebie, promiennie się uśmiechając.] Otrzymałam odpowiedź. Ulica Mulligan Bone 57. Tak powiedziały duchy.}{}{}{}{}
+{100}{Dziękuję pani. Do widzenia.}{}{5}{}{0}{}
+{101}{Dzięki, pani! Na razie.}{}{-4}{}{0}{}
+{103}{Rozumiem. Może mogę zrobić dla ciebie coś jeszcze... [Zamyka oczy, machając ręką przed twoją twarzą. Czujesz w powietrzu coś dziwnego, ale poza tym nic.] Już.}{Rozumiem. Może mogę zrobić dla ciebie coś jeszcze... [Zamyka oczy, machając ręką przed twoją twarzą. Czujesz w powietrzu coś dziwnego, ale poza tym nic.] Już.}{}{}{}{}
+{104}{Co? Co zrobiłaś?}{}{5}{}{-7}{}
+{105}{Co się stać?}{}{-4}{}{-7}{}
+{107}{Dowiesz się w swoim czasie. Zaufaj mi, ucieszysz się...}{Dowiesz się w swoim czasie. Zaufaj mi, ucieszysz się...}{}{}{}{}
+{108}{Z góry dziękuję. Życzę miłego dnia... }{}{5}{}{0}{}
+{109}{Dobra!  Cześć, pani!}{}{-4}{}{0}{}
+{113}{Dzień dobry. Spodziewałam się ciebie, podróżniku.}{Dzień dobry. Spodziewałam się ciebie, podróżniczko.}{}{}{}{}
+{114}{Naprawdę? A z jakiegoż to powodu?}{}{5}{}{123}{}
+{115}{Madame, jestem tu po kryształową kulę.}{}{5}{}{138}{}
+{116}{Może lepiej już pójdę...}{}{5}{}{}{fl 121}
+{117}{Eeee... dlaczego? }{}{-4}{}{123}{}
+{118}{Ja tylko chcieć kula...}{}{-4}{}{138}{}
+{119}{Może ja lepiej iść...}{}{-4}{}{}{fl 121}
+{121}{Dobrze, podróżniku. Ale będziemy musieli wkrótce porozmawiać. BARDZO wkrótce...}{Dobrze, podróżniczko. Ale będziemy musiały wkrótce porozmawiać. BARDZO wkrótce...}{}{}{}{}
+{123}{Chyba wiesz, dlaczego. [Patrzy na ciebie, a jej ciemne oczy błyszczą w świetle świec.] Rozmawiałeś z Delores Beston. Znam prawdziwą przyczynę twojej wizyty, ale TY chyba nie...}{Chyba wiesz, dlaczego. [Patrzy na ciebie, a jej ciemne oczy błyszczą w świetle świec.] Rozmawiałaś z Delores Beston. Znam prawdziwą przyczynę twojej wizyty, ale TY chyba nie...}{}{}{}{}
+{124}{Chyba nie rozumiesz, Madame... Jeszcze nie wiem, co zrobię...}{}{5}{qu1064 1}{133}{}
+{125}{Wszystko pójdzie gładko, jeśli po prostu dasz mi kulę...}{}{5}{qu1064 2}{138}{}
+{126}{Co masz na myśli? Ona tylko chce twojej kryształowej kuli...}{}{5}{qu1064 2}{138}{}
+{127}{Może lepiej pójdę...}{}{5}{}{}{fl 121}
+{128}{Ja nie mówić, że ja coś chcieć od ciebie...}{}{-4}{}{133}{}
+{129}{Ty mi zaraz dać kula...}{}{-4}{}{138}{}
+{130}{O czym ty mówić?}{}{-4}{}{138}{}
+{131}{E:}{}{-4}{}{}{fl 121}
+{133}{Nie, ale musisz wybrać. Tutaj i teraz. [Syczy przez zęby.] Musisz wybrać...}{Nie, ale musisz wybrać. Tutaj i teraz. [Syczy przez zęby.] Musisz wybrać...}{}{}{}{}
+{134}{Proszę... po prostu wyjaśnij mi...}{}{5}{}{138}{}
+{135}{Ja nie rozumieć...}{}{-4}{}{138}{}
+{138}{[Uśmiecha się ponuro.] Posłuchaj. Nie minęły trzy dni, odkąd Delores Beston przyszła do mojego sklepu z prośbą o przepowiednię. Przepowiedziałam jej, podróżniku... i oto jesteśmy. Wszyscy jesteśmy częścią tego, co ma nadejść, i to TY musisz wybrać...}{[Uśmiecha się ponuro.] Posłuchaj. Nie minęły trzy dni, odkąd Delores Beston przyszła do mojego sklepu z prośbą o przepowiednię. Przepowiedziałam jej, podróżniczko... i oto jesteśmy. Wszyscy jesteśmy częścią tego, co ma nadejść, i to TY musisz wybrać...}{}{}{}{}
+{139}{Decyzja już zapadła, Cyganko. Zabieram kulę...}{}{5}{}{}{co, fl 152}
+{140}{Powiedz mi po prostu, co się dzieje...}{}{5}{}{144}{}
+{141}{Ja nie musieć wybierać, ja już to zrobić. JA ZABIERAĆ KULA!}{}{-4}{}{}{co, fl 152}
+{142}{Chwila! Co ty mieć na myśli...?}{}{-4}{}{144}{}
+{144}{WYBIERAJ, TCHÓRZU, ALBO WYBIORĘ ZA CIEBIE! Po której stronie staniesz? Mojej czy Delores Beston?}{WYBIERAJ, TCHÓRZU, ALBO WYBIORĘ ZA CIEBIE! Po której stronie staniesz? Mojej czy Delores Beston?}{}{}{}{}
+{145}{Wybieram panią Beston...}{}{5}{}{}{co, fl 152}
+{146}{Wybieram ciebie.}{}{5}{}{155}{lf5 1}
+{147}{Cholera! Nie mam zamiaru wybierać! Nie wplączecie mnie w to!}{}{5}{}{}{co, fl 153}
+{148}{Eee... pani Beston!}{}{-4}{}{}{co, fl 152}
+{149}{Ty! Ja wybierać ty!}{}{-4}{}{155}{lf5 1}
+{150}{Nikt! Ja nie chcieć wybierać!}{}{-4}{}{}{co, fl 153}
+{152}{Dobrze. Niech decyduje los!}{Dobrze. Niech decyduje los!}{}{}{}{}
+{153}{Ostrzegałam cię! Wybiorę za nas wszystkich!!!}{Ostrzegałam cię! Wybiorę za nas wszystkich!!!}{}{}{}{}
+{155}{[Ogień w jej oczach przygasa. Szepcze...] Bardzo dobrze. Wybrałeś mądrze, podróżniku. Proszę, oto kryształowa kula. Możesz ją sobie wziąć. Proszę tylko, abyś dał ją Delores Beston...}{[Ogień w jej oczach przygasa. Szepcze...] Bardzo dobrze. Wybrałaś mądrze, podróżniczko. Proszę, oto kryształowa kula. Możesz ją sobie wziąć. Proszę tylko, abyś dała ją Delores Beston...}{}{}{}{qu1065 1}
+{156}{Co? Ale ja myśla...}{}{5}{}{161}{}
+{157}{HĘ? Ja teraz już całkiem nie wiedzieć...}{}{-4}{}{161}{}
+{161}{Nie wszystko jest tym, na co wygląda, podróżniku. Proszę cię o tę jedną rzecz... zrobisz to?}{Nie wszystko jest tym, na co wygląda, podróżniczko. Proszę cię o tę jedną rzecz... zrobisz to?}{}{}{}{}
+{162}{Co dostanę w zamian?}{}{5}{qb1063 3}{170}{}
+{163}{Co dostanę w zamian?}{}{5}{qa1063 4}{187}{lf4 1}
+{164}{Co ja dostać, jak ja to zrobić?}{}{-4}{qb1063 3}{170}{}
+{165}{Co ja dostać, jak ja to zrobić?}{}{-4}{qa1063 4}{187}{lf4 1}
+{170}{Gdy zrobisz tę małą rzecz, podam ci informacje dotyczące napadu na Garringsburgów...}{Gdy zrobisz tę małą rzecz, podam ci informacje dotyczące napadu na Garringsburgów...}{}{}{}{}
+{171}{Co? Nie wiem nic o żadnym napadzie...}{}{5}{gf2110 0}{178}{}
+{172}{Hmm. Brzmi nieźle. Zrobię to.}{}{5}{gf2110 1}{-10}{gf2528 1 }
+{173}{Nie wiem. Wrócę później... }{}{5}{}{0}{}
+{174}{Jaki na-pad? Ja nie wiedzieć, o czym ty mówić...}{}{-4}{gf2110 0}{178}{}
+{175}{Dobra! Ja to zrobić!}{}{-4}{gf2110 1}{-10}{gf2528 1 }
+{176}{Może. Ja wrócić później...}{}{-4}{}{0}{}
+{178}{Dowiesz się, podróżniku. Dowiesz się. Co ty na to? Zrobisz to dla mnie...?}{Dowiesz się, podróżniczko. Dowiesz się. Co ty na to? Zrobisz to dla mnie...?}{}{}{}{}
+{179}{Tak.}{}{5}{}{-10}{gf2528 1 }
+{180}{Przemyślę to. Może wrócę później...}{}{5}{}{0}{}
+{181}{Dobra!}{}{-4}{}{-10}{gf2528 1 }
+{182}{Może. Ja wrócić później...}{}{-4}{}{0}{}
+{184}{Dobrze. [Wręcza ci kulę.] Będę oczekiwać twojego powrotu...}{Dobrze. [Wręcza ci kulę.] Będę oczekiwać twojego powrotu...}{}{}{}{}
+{185}{E:}{}{5}{}{0}{}
+{186}{E:}{}{-4}{}{0}{}
+{187}{[Zniżywszy głos, szepcze na granicy słyszalności...] Mogę obdarzyć cię darami wykraczającymi poza świat materialny. Będziesz mi musiał zaufać, podróżniku. Otrzymasz sprawiedliwą zapłatę...}{[Zniżywszy głos, szepcze na granicy słyszalności...] Mogę obdarzyć cię darami wykraczającymi poza świat materialny. Będziesz mi musiała zaufać, podróżniczko. Otrzymasz sprawiedliwą zapłatę...}{}{}{}{}
+{188}{Zrobię to.}{}{5}{}{-10}{gf2528 1 }
+{189}{Może...Wrócę tu...}{}{5}{}{0}{}
+{190}{Dobra! }{}{-4}{}{-10}{gf2528 1 }
+{191}{Może. Ja wrócić później...}{}{-4}{}{0}{}
+

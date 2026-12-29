@@ -1,0 +1,10 @@
+{1}{Stój! Jakie sprawy sprowadzają cię do jaskiń Klanu Koła? Mów!}{Stój! Jakie sprawy sprowadzają cię do jaskiń Klanu Koła? Mów!}{}{}{}{}
+{2}{Przybywam ze złymi nowinami... [Opowiedz strażnikowi swoją historię.]}{}{5}{}{7}{}
+{4}{Złe wiadomości! [Opowiedz strażnikowi swoją historię.]}{}{-4}{}{7}{}
+{7}{Rozumiem. To rzeczywiście poważne wieści. Musisz porozmawiać z królem Grzmiącym Kamieniem. Jego dom znajduje się dokładnie na północny wschód stąd, tuż za środkowym przejściem. Porozmawiaj z nim, a będzie wiedział, co robić...}{Rozumiem. To rzeczywiście poważne wieści. Musisz porozmawiać z królem Grzmiącym Kamieniem. Jego dom znajduje się dokładnie na północny wschód stąd, tuż za środkowym przejściem. Porozmawiaj z nim, a będzie wiedział, co robić...}{}{}{}{}
+{8}{Dziękuję... Tak zrobię.}{}{5}{pa 6410}{-5}{lf1 1}
+{9}{Dziękuję... Tak zrobię.}{}{5}{pa -6410}{0}{lf1 1}
+{10}{Dobra!}{}{-4}{pa 6410}{-5}{lf1 1}
+{11}{Dobra!}{}{-4}{pa -6410}{0}{lf1 1}
+{13}{Możesz swobodnie poruszać się po jaskiniach. Jesteś tu mile widziany wśród krasnoludów Klanu Koła.}{Możesz swobodnie poruszać się po jaskiniach. Jesteś tu mile widziana wśród krasnoludów Klanu Koła.}{}{}{}{}
+

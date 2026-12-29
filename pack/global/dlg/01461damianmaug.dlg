@@ -1,0 +1,110 @@
+{1}{[Przed tobą stoi wyjątkowo przystojny, nienagannie ubrany mężczyzna. Mimo że ma szczupłą budowę, wydaje się go otaczać aura groźnej siły.] Aaa, nowy pracownik. Proszę, wejdź, wejdź. Słyszałem, jak sobie poradziłeś z Treatem. To musiała być trudna robota. Istoty jego... "rodzaju" słyną z tego, że są przebiegłymi przeciwnikami.}{[Przed tobą stoi wyjątkowo przystojny, nienagannie ubrany mężczyzna. Mimo że ma szczupłą budowę, wydaje się go otaczać aura groźnej siły.] Aaa, nowa pracownica. Proszę, wejdź, wejdź. Słyszałem, jak sobie poradziłaś z Treatem. To musiała być trudna robota. Istoty jego... "rodzaju" słyną z tego, że są przebiegłymi przeciwnikami.}{}{}{}{}
+{2}{Jego "rodzaju"? Czym dokładnie był?}{}{5}{}{15}{lf0 0, lf6 1}
+{3}{On wąż koleś. Ja takiego wcześniej nie widzieć.}{}{-4}{}{15}{lf0 0, lf6 1}
+{4}{Wcale nie było tak trudno się go pozbyć.}{}{5}{ch15, lf4 0}{95}{re+10, lf0 0}
+{5}{Podobno możesz mieć dla mnie robotę.}{}{5}{}{25}{lf0 0, re+5}
+{6}{Ty mieć piniondz praca?}{}{-4}{}{25}{}
+{14}{E:}{}{1}{}{0}{lf0 1}
+{15}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{}{}{}{ru2134}
+{16}{Ty wykazałeś się niezwykłą pomysłowością, tworząc tu swoje imperium.}{}{5}{ch15, lf5 0}{115}{re+5}
+{17}{Zgadzam się. Jest zbyt wielu naśladowców i za mało oryginalnych pomysłów.}{}{5}{ch15, lf5 0}{115}{re+10}
+{18}{Podobno możesz mieć dla mnie robotę.}{}{5}{lf5 0}{25}{re+5}
+{19}{Ty mieć piniondz praca?}{}{-4}{}{25}{}
+{20}{Podobno możesz mieć dla mnie robotę.}{}{5}{lf5 1}{105}{}
+{24}{E:}{}{1}{}{0}{lf1 1}
+{25}{Prosto do rzeczy, hę? Podoba mi się twój bezpośredni styl, drogi panie. Cóż, słyszałeś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{Prosto do rzeczy, hę? Podoba mi się twój bezpośredni styl, droga pani. Cóż, słyszałaś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{}{}{}{qu1090 1}
+{26}{Oczywiście. Chciałbyś, żeby ktoś się nim "zajął".}{}{5}{}{35}{}
+{27}{Na-dą-żasz? My gdzieś iść? Ja lubić chodzić w miejsca.}{}{-4}{}{135}{}
+{35}{Dokładnie. Za tę robotę dostaniesz 1500 monet. Interesuje cię to?}{Dokładnie. Za tę robotę dostaniesz 1500 monet. Interesuje cię to?}{}{}{}{}
+{36}{Spróbuję. Masz dla mnie jeszcze jakieś szczegóły?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{37}{Tak niebezpieczna praca będzie cię kosztowała 1600 i to co najmniej.}{}{5}{ha15, gf2187 0}{65}{}
+{38}{Może dasz się namówić na zaopatrzenie mnie w jakąś broń?}{}{5}{ps12, gf2187 0}{-15}{}
+{39}{Pan Pollock już padł z mojej ręki.}{}{5}{gf2187 1}{155}{}
+{40}{Tak niebezpieczna praca będzie cię kosztowała 1600 i to co najmniej.}{}{5}{ha-14, gf2187 0}{210}{}
+{44}{Raczej nie, ale dzięki za propozycję. Do widzenia.}{}{5}{}{0}{lf2 1}
+{45}{Przeklęty brakiem stylu, ten kretyn woli zamykać się w swoim domu. Ale czego spodziewać się po półogrze? Nasi agenci godzinami obserwowali jego dom i nigdy nie widzieli, żeby wyszedł za próg, a jednak w tym samym czasie widziano go na mieście. Bardzo ciekawe. Jego dom znajduje się w południowej części Kotła, ale nie polecałbym bezpośredniego szturmu.}{Przeklęty brakiem stylu, ten kretyn woli zamykać się w swoim domu. Ale czego spodziewać się po półogrze? Nasi agenci godzinami obserwowali jego dom i nigdy nie widzieli, żeby wyszedł za próg, a jednak w tym samym czasie widziano go na mieście. Bardzo ciekawe. Jego dom znajduje się w południowej części Kotła, ale nie polecałbym bezpośredniego szturmu.}{}{}{}{}
+{47}{Więc jak mam się dostać do środka?}{}{5}{}{55}{}
+{55}{Może powinieneś użyć tego samego wejścia, którego on używa do wymykania się ze swojej nory i wracania do niej. Nie mam jednak pojęcia, jakie to wejście.}{Może powinnaś użyć tego samego wejścia, którego on używa do wymykania się ze swojej nory i wracania do niej. Nie mam jednak pojęcia, jakie to wejście.}{}{}{}{ru2135}
+{56}{Wrócę, gdy nasz przyjaciel, pan Pollock, przestanie istnieć.}{}{5}{}{-18}{}
+{57}{Zanim pójdę, chcę cię jeszcze spytać o Treata.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{65}{[Na jego twarzy pojawia się niemal złowieszczy uśmiech.] Przenikliwe negocjacje przyniosą ci tylko mój szacunek, przyjacielu. [Zastanawia się przez chwilę.] 1600 to uczciwa cena za pozbycie się tego pasożyta, zgoda.}{[Na jego twarzy pojawia się niemal złowieszczy uśmiech.] Przenikliwe negocjacje przyniosą ci tylko mój szacunek, przyjaciółko. [Zastanawia się przez chwilę.] 1600 to uczciwa cena za pozbycie się tego pasożyta, zgoda.}{}{}{}{}
+{66}{Wrócę, gdy nasz przyjaciel, pan Pollock, przestanie istnieć.}{}{5}{}{-18}{lf3 1, qu1090 2}
+{67}{Zanim pójdę, chcę cię jeszcze spytać o Treata.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{75}{Normalnie bym tego nie zrobił, ale z jakiegoś powodu czuję się zobowiązany ci pomóc. Oto pewne wymyślne urządzenie, które ostatnio nabyłem. Nazywa się to karabin samopowtarzalny - ma taką samą siłę ognia jak zwykły karabin, ale przy niezwykle wysokiej szybkości strzałów.}{Normalnie bym tego nie zrobił, ale z jakiegoś powodu czuję się zobowiązany ci pomóc. Oto pewne wymyślne urządzenie, które ostatnio nabyłem. Nazywa się to karabin samopowtarzalny - ma taką samą siłę ognia jak zwykły karabin, ale przy niezwykle wysokiej szybkości strzałów.}{}{}{}{}
+{76}{Bardzo ci za to dziękuję, ale nie mam technologicznych uzdolnień.}{}{5}{ta-30}{85}{}
+{77}{Wrócę, gdy nasz przyjaciel, pan Pollock, przestanie istnieć.}{}{5}{}{-18}{qu1090 2}
+{78}{Zanim pójdę, chcę jeszcze zapytać cię o Treata.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{85}{Cóż, w takim razie powinieneś bez większych kłopotów zabrać go do właściwego Tarantu i tam sprzedać. To cenna broń, dostaniesz za nią ładną sumkę.}{Cóż, w takim razie powinnaś bez większych kłopotów zabrać go do właściwego Tarantu i tam sprzedać. To cenna broń, dostaniesz za nią ładną sumkę.}{}{}{}{}
+{86}{Wrócę, gdy nasz przyjaciel, pan Pollock, przestanie istnieć.}{}{5}{}{-18}{qu1090 2}
+{95}{Brawura! Wspaniale! Podoba mi się twój styl, drogi panie. Tak rzadko mam okazję spotkać kogoś z ikrą.}{Brawura! Wspaniale! Podoba mi się twój styl, droga pani. Tak rzadko mam okazję spotkać kogoś z ikrą.}{}{}{}{}
+{96}{Podobno możesz mieć dla mnie robotę.}{}{5}{}{105}{}
+{97}{Dziwny z niego był ptaszek. Żeby tak zmienić się w węża...}{}{5}{}{15}{lf5 1}
+{104}{Dziękuję ci za poświęcony czas, muszę już iść.}{}{5}{}{0}{lf4 1}
+{105}{Prosto do rzeczy, hę? Po kimś o twojej fantazji nie spodziewałbym się niczego innego. Cóż, słyszałeś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{Prosto do rzeczy, hę? Po kimś o twojej fantazji nie spodziewałbym się niczego innego. Cóż, słyszałaś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{}{}{}{}
+{106}{Oczywiście. Chciałbyś, żeby ktoś się nim "zajął".}{}{5}{}{35}{}
+{115}{Brawura! Wspaniale! Podoba mi się twój styl, drogi panie. Tak rzadko mam okazję spotkać kogoś z ikrą.}{Brawura! Wspaniale! Podoba mi się twój styl, droga pani. Tak rzadko mam okazję spotkać kogoś z ikrą.}{}{}{}{}
+{116}{Podobno możesz mieć dla mnie robotę.}{}{5}{}{125}{}
+{124}{Dziękuję, muszę już iść.}{}{5}{}{0}{lf4 1}
+{125}{Prosto do rzeczy, hę? Po kimś o twojej fantazji nie spodziewałbym się niczego innego. Cóż, słyszałeś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{Prosto do rzeczy, hę? Po kimś o twojej fantazji nie spodziewałbym się niczego innego. Cóż, słyszałaś może o moim rywalu, Pollocku? Żałosne indywiduum. Ani stylu, ani oryginalności. Bardzo prostacki. Cóż, mam już dosyć tego, że jest mi solą w oku, nadążasz?}{}{}{}{}
+{126}{Oczywiście. Chciałbyś, żeby ktoś się nim "zajął".}{}{5}{}{35}{}
+{135}{Myślałem, że może masz jakieś zaburzenie mowy, ale teraz widzę, że moje pierwsze podejrzenie było słuszne. Jesteś kompletnym imbecylem. [Wzdycha.] TY CHCIEĆ ZABIĆ DLA MNIE ZŁY CZŁOWIEK?}{Myślałem, że może masz jakieś zaburzenie mowy, ale teraz widzę, że moje pierwsze podejrzenie było słuszne. Jesteś kompletną imbecylką. [Wzdycha.] TY CHCIEĆ ZABIĆ DLA MNIE ZŁY CZŁOWIEK?}{}{}{}{}
+{136}{Taaa.}{}{-4}{gf2187 0}{145}{qu1090 2}
+{137}{Nie.}{}{-4}{gf2187 0}{0}{lf2 1}
+{138}{Ja już koleś zabić.}{}{-4}{gf2187 1}{165}{}
+{145}{Zapłacę ci 1000 monet za zabicie Pollocka. Musisz znaleźć sposób na dostanie się do jego domu w południowym Kotle, jako że on nigdy go nie opuszcza... [Patrzy na ciebie.] ...Zapomnij, pewnie i tak po prostu wyłamiesz frontowe drzwi. Wróć, kiedy będzie martwy. Do widzenia.}{Zapłacę ci 1000 monet za zabicie Pollocka. Musisz znaleźć sposób na dostanie się do jego domu w południowym Kotle, jako że on nigdy go nie opuszcza... [Patrzy na ciebie.] ...Zapomnij, pewnie i tak po prostu wyłamiesz frontowe drzwi. Wróć, kiedy będzie martwy. Do widzenia.}{}{}{}{}
+{146}{Hrghle.}{}{-4}{}{-18}{}
+{155}{Coraz bardziej mi się podobasz. Oto twoje 1500 monet. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{Coraz bardziej mi się podobasz. Oto twoje 1500 monet. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{}{}{}{$$1500, qu1090 4}
+{156}{Dziękuję i do widzenia.}{}{5}{}{0}{}
+{165}{Coraz bardziej mi się podobasz. Oto twoje 1000 monet. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{Coraz bardziej mi się podobasz. Oto twoje 1000 monet. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{}{}{}{$$1000, qu1090 4}
+{166}{E:}{}{-4}{}{0}{}
+{175}{Co ty tutaj robisz? Popełniłeś poważny błąd i zapłacisz za niego swoim życiem.}{Co ty tutaj robisz? Popełniłaś poważny błąd i zapłacisz za niego swoim życiem.}{}{}{}{}
+{180}{Widzę, że wróciłeś.}{Widzę, że wróciłaś.}{}{}{}{}
+{181}{Podobno możesz mieć dla mnie robotę.}{}{5}{qu1090 1}{35}{}
+{182}{Podobno możesz mieć dla mnie robotę.}{}{5}{qu1090 0}{25}{}
+{183}{Ty mieć piniondz praca?}{}{-4}{qu1090 1}{35}{}
+{184}{Ty mieć piniondz praca?}{}{-4}{qu1090 0}{25}{}
+{185}{Pollock nie będzie cię już niepokoił.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{186}{Zły gość nieżywy.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{187}{Po namyśle zmieniam zdanie co do twojej oferty.}{}{5}{lf2 1, qu1090 1}{200}{}
+{188}{Ja zabić zły człowiek.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{189}{Chcę zapytać o przemianę Treata.}{}{5}{lf6 0, gf2186 1}{250}{lf6 1}
+{199}{E:}{}{1}{}{0}{}
+{200}{Za robotę dostaniesz 1500, zgadzasz się?}{Za robotę dostaniesz 1500, zgadzasz się?}{}{}{}{}
+{201}{Spróbuję. Masz dla mnie jeszcze jakieś szczegóły?}{}{5}{ha-14, gf2187 0}{45}{}
+{202}{Tak niebezpieczna praca będzie cię kosztowała 1600 i to co najmniej.}{}{5}{ha15, gf2187 0}{65}{}
+{203}{Może dasz się namówić na zaopatrzenie mnie w jakąś broń?}{}{5}{ps12, gf2187 0}{-15}{}
+{204}{Pan Pollock już padł z mojej ręki.}{}{5}{gf2187 1}{155}{}
+{205}{Tak niebezpieczna praca będzie cię kosztowała 1600 i to co najmniej.}{}{5}{ha-14, gf2187 0}{210}{}
+{209}{Raczej nie, ale dzięki za propozycję. Do widzenia.}{}{5}{}{0}{lf2 1}
+{210}{Nie wydaje mi się. Moja oferta nie podlega zmianom.}{Nie wydaje mi się. Moja oferta nie podlega zmianom.}{}{}{}{}
+{211}{Spróbuję. Masz dla mnie jeszcze jakieś szczegóły?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{212}{To nieważne, on już jest martwy.}{}{5}{gf2187 1}{155}{}
+{213}{Może dasz się namówić na zaopatrzenie mnie w jakąś broń?}{}{5}{ps12, gf2187 0}{-15}{}
+{219}{Muszę to jeszcze przemyśleć. Do widzenia.}{}{5}{}{0}{}
+{220}{Coraz bardziej mi się podobasz. Oto umówiona zapłata. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{Coraz bardziej mi się podobasz. Oto umówiona zapłata. A teraz wybacz, jestem bardzo zajętym człowiekiem i muszę już wracać do pracy.}{}{}{}{qu1090 4}
+{221}{E:}{}{-4}{}{0}{$$1000}
+{222}{Dziękuję i do widzenia.}{}{5}{lf3 1}{0}{$$1600}
+{223}{Dziękuję i do widzenia.}{}{5}{lf3 0}{0}{$$1500}
+{224}{Zanim pójdę, chcę jeszcze zapytać cię o Treata.}{}{5}{lf6 0, gf2186 1}{265}{lf6 1}
+{230}{Jak się dziś miewa mój ulubiony zabójca?}{Jak się dziś miewa moja ulubiona zabójczyni?}{}{}{}{}
+{240}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{}{}{}{ru2134}
+{241}{Zgoda. Niedługo na świecie będzie brakować jednego pana Pollocka.}{}{5}{}{-18}{}
+{250}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{}{}{}{ru2134}
+{251}{Podobno możesz mieć dla mnie robotę.}{}{5}{qu1090 1}{35}{}
+{252}{Podobno możesz mieć dla mnie robotę.}{}{5}{qu1090 0}{25}{}
+{253}{Ty mieć piniondz praca?}{}{-4}{qu1090 1}{35}{}
+{254}{Ty mieć piniondz praca?}{}{-4}{qu1090 0}{25}{}
+{255}{Pollock nie będzie cię już niepokoił.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{256}{Zły gość nieżywy.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{257}{Po namyśle zmieniam zdanie co do twojej oferty.}{}{5}{lf2 1, qu1090 1}{200}{}
+{258}{Ja zabić zły człowiek.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{259}{E:}{}{1}{}{0}{}
+{265}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{Był potomkiem członków Czarnego Legionu. Dawno temu, podczas Ery Legend, Zalakar Śmiały stworzył Czarny Legion. Był bardzo utalentowanym magiem. Żeby wziąć bezwartościową grupę orków i obdarzyć ich umiejętnością transformacji w tak straszliwe stworzenia! Wspaniałe! [Potrząsa smutno głową.] Światu brakuje dziś takiej pomysłowości.}{}{}{}{ru2134}
+{266}{To bardzo ciekawe. Miło było robić z panem interesy.}{}{5}{}{0}{}
+{267}{}{}{}{}{}{}
+{268}{}{}{}{}{}{}
+{269}{}{}{}{}{}{}
+{270}{Ach, jak miło cię znów widzieć, Virgil. [Uśmiecha się sarkastycznie.] Dawno już nie pokazywałeś się w Kotle.}{Ach, jak miło cię znów widzieć, Virgil. [Uśmiecha się sarkastycznie.] Dawno już nie pokazywałeś się w Kotle.}{}{}{}{lf10 1}
+{271}{Virgil? O czym on mówi? Znasz go?}{}{5}{}{-22}{}
+{272}{O co on mówić, Virgul?}{}{-4}{}{-22}{}
+

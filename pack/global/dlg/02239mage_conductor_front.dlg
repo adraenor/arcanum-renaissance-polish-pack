@@ -1,0 +1,22 @@
+{1}{[Ogłasza.] Pasażerowie, proszę zająć miejsca w przedziałach! Proszę wsiadać! Wszyscy do pociągu!}{[Ogłasza.] Pasażerowie, proszę zająć miejsca w przedziałach! Proszę wsiadać! Wszyscy do pociągu!}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
+{2}{Dzień dobry. Czy to pan jest konduktorem?}{}{5}{me 0}{7}{}
+{3}{Czy mógłby pan mnie skierować do mojego pociągu?}{}{5}{me 1}{11}{}
+{4}{Eee, pan być od ciuchci?}{}{-4}{me 0}{7}{}
+{5}{Gdzie moja pociąg?}{}{-4}{me 1}{11}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{Tak, proszę pana, rzeczywiście jestem konduktorem. Ale na tym końcu pociągu obsługujemy pasażerów o magicznych predyspozycjach, dlatego nazywa się mnie konduktorem Kabuzy Magów... Żeby wszystko było jasne. W czym mogę panu pomóc?}{Tak, proszę pani, rzeczywiście jestem konduktorem. Ale na tym końcu pociągu obsługujemy pasażerów o magicznych predyspozycjach, dlatego nazywa się mnie konduktorem Kabuzy Magów... Żeby wszystko było jasne. W czym mogę pani pomóc?}{}{}{}{}
+{8}{Chcę wsiąść do pociągu.}{}{5}{}{11}{}
+{9}{Ja chcieć jechać ciuchcią.}{}{-4}{}{11}{}
+{10}{}{}{}{}{}{}
+{11}{Naturalnie, którego pociągu pan szuka?}{Naturalnie, którego pociągu pani szuka?}{}{}{}{}
+{12}{Pociągu do Ashbury.}{}{5}{lf 5 0}{-14}{}
+{13}{Pociągu do Czarnokorzenia.}{}{5}{lf 6 0}{-17}{}
+{14}{Pociągu do Tarantu.}{}{5}{lf 7 0}{-20}{}
+{15}{E:}{}{5}{}{0}{}
+{16}{Ja jechać do Ashburiii!}{}{-4}{lf 5 0}{-14}{}
+{17}{Ja jechać do Czarnykorzeniaaa!}{}{-4}{lf 6 0}{-17}{}
+{18}{Ja jechać do Taraaantu!}{}{-4}{lf 7 0}{-20}{}
+{19}{E:}{}{-4}{}{0}{}
+{20}{G:}{}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+

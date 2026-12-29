@@ -1,0 +1,45 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witam pana. Czy mogę zadać kilka pytań?}{}{5}{re 41, lf1 0}{13}{}
+{3}{Witaj. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{24}{}
+{4}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{13}{}
+{5}{Uch... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{24}{}
+{6}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{13}{}
+{7}{Uch... ja jeszcze o coś zapytać?}{}{-4}{re 41, lf1 1}{24}{}
+{8}{Hej! To nie było miłe... Uch... ja o coś zapytać?}{}{-4}{re -40, lf1 0}{13}{}
+{9}{Uch... ja jeszcze o coś zapytać?}{}{-4}{re -40, lf1 1}{24}{}
+{10}{Hej! To ty jesteś Dudley Crosston?}{}{5}{ru2216, lf9 0}{33}{}
+{11}{Uch... Hej! Ty być Dudli Krostun?}{}{-4}{ru2216, lf9 0}{33}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{Oczywiście. Czego potrzebujesz?}{Oczywiście. Czego potrzebujesz?}{}{}{}{lf1 1}
+{14}{T:0, 6, 4}{}{1}{}{19}{}
+{15}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{16}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{17}{R:$0, 1110-1117}{}{1}{}{19}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Czy jest jeszcze coś?}{Czy jest jeszcze coś?}{}{}{}{}
+{20}{T:0, 6, 4}{}{1}{}{19}{}
+{21}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{22}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Oczywiście, @pcname@.}{Oczywiście, @pcname@.}{}{}{}{}
+{25}{T:0, 6, 4}{}{1}{}{19}{}
+{26}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{27}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{28}{R:$0, 1110-1117}{}{1}{}{19}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Powinieneś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{Powinnaś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{}{}{}{lf3 1}
+{31}{K:}{}{1}{}{19}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Ależ... tak, to ja. Czy my się znamy? O co chodzi?}{Ależ... tak, to ja. Czy my się znamy? O co chodzi?}{}{}{}{}
+{34}{Kietzel Pierce poprosił mnie, aby cię odszukać.}{}{5}{}{36}{}
+{35}{Kiicel chcieć ja cię znaleźć!}{}{-4}{}{36}{}
+{36}{Phi! Co za arogancki sztywniak! [Mruczy coś pod nosem.] Myśli, że może mnie traktować jak jakiegoś przeklętego chłopca na posyłki, co?! [Mówi głośniej.] Czego ON właściwie chce?}{Phi! Co za arogancki sztywniak! [Mruczy coś pod nosem.] Myśli, że może mnie traktować jak jakiegoś przeklętego chłopca na posyłki, co?! [Mówi głośniej.] Czego ON właściwie chce?}{}{}{}{}
+{37}{Martwił się. Wysłał cię, a ty już nie wróciłeś.}{}{5}{}{39}{}
+{38}{On cię nie znaleźć... On mówić ty iść... ty nie wrócić...}{}{-4}{}{39}{}
+{39}{Powiedz mu, że wstąpiłem do straży Dernholmu... to prawdziwie elitarna formacja! Tu się wyszkolę, a nie uganiając się za jego mrzonkami! A teraz mam obowiązki. Czy masz do mnie jakąś urzędową sprawę?}{Powiedz mu, że wstąpiłem do straży Dernholmu... to prawdziwie elitarna formacja! Tu się wyszkolę, a nie uganiając się za jego mrzonkami! A teraz mam obowiązki. Czy masz do mnie jakąś urzędową sprawę?}{}{}{}{lf9 1, gf2658 1}
+{40}{T:0, 6, 4}{}{1}{}{19}{}
+{41}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{42}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{43}{R:$0, 1110-1117}{}{1}{}{19}{}
+{44}{E:}{}{1}{}{0}{}
+

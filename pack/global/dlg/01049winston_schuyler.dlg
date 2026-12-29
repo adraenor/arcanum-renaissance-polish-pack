@@ -1,0 +1,208 @@
+{1}{Co? Kim jesteś, by wkraczać do naszej firmy? Przedstaw się natychmiast!}{Co? Kim jesteś, by wkraczać do naszej firmy? Przedstaw się natychmiast!}{}{}{}{}
+{2}{Wybacz to wtargnięcie, ale wielce potrzebuję informacji.}{}{5}{lf7 0}{10}{lf7 1}
+{3}{Firma? To dom strachów!}{}{5}{lf1 0}{118}{re -5, lf1 1}
+{4}{Po tym, co udało mi się tu zobaczyć, sądzę, że to TY powinieneś się przedstawić.}{}{5}{lf2 0}{127}{lf2 1}
+{5}{Lepiej uważaj na słowa, czarowniku.}{}{5}{}{223}{lc2 1}
+{6}{Przepraszam, dobry człowieku. Po prostu skieruję się do drzwi...}{}{5}{}{146}{}
+{7}{Uchh... Kim ty? Mądrość nie ja...}{}{-4}{}{}{co, fl 273}
+{10}{Informacji? Wtargnąłeś do naszego domu i zakłóciłeś naszą działalność tylko po to, żeby zdobyć informacje? To zupełnie niedorzeczne!}{Informacji? Wtargnęłaś do naszego domu i zakłóciłaś naszą działalność tylko po to, żeby zdobyć informacje? To zupełnie niedorzeczne!}{}{}{}{lc1 1}
+{11}{Tak, i pożałujesz, jeśli nie będziesz skłonny mi wszystkiego wyjawić.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{12}{Jeszcze raz tak się odezwij, a będziesz miał do czynienia z tym oto Magnusem.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{13}{Tak, i pożałujesz, jeśli nie będziesz skłonny mi wszystkiego wyjawić.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{14}{Jeszcze raz tak się odezwij, a będziesz miał do czynienia z tym oto Magnusem.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{15}{Mogę cię zapewnić, że to sprawa największej wagi.}{}{5}{}{20}{}
+{16}{To jest też twój dom? Boże, człowieku! To krypta!}{}{5}{lf1 0}{118}{re -5, lf1 1}
+{17}{Może masz rację. Pójdę sobie...}{}{5}{}{146}{}
+{20}{Ja będę osądzać to, co jest ważne w moim własnym domu! Co mógłbyś chcieć wiedzieć, co mogłoby usprawiedliwić to pogwałcenie!}{Ja będę osądzać to, co jest ważne w moim własnym domu! Co mogłabyś chcieć wiedzieć, co mogłoby usprawiedliwić to pogwałcenie!}{}{}{}{}
+{21}{Twoje zachowanie, czarodzieju, pozostawia wiele do życzenia.}{}{5}{lc2 0}{223}{lc2 1}
+{22}{Twoje zachowanie, czarodzieju, pozostawia wiele do życzenia.}{}{5}{lc2 1}{}{co, fl 238}
+{23}{Co dokładnie się tu dzieje?}{}{5}{lf2 0}{127}{lf2 1}
+{24}{Muszę poznać tożsamość jednego z waszych klientów...}{}{5}{}{28}{}
+{25}{Może masz rację. Pójdę sobie...}{}{5}{}{146}{}
+{28}{Niemożliwe! Nawet jeśli byłbyś tu w uczciwych zamiarach, firma P.Schuyler i Synowie nigdy nie zdradziłaby zaufania naszych klientów! Samo myślenie o tym...}{Niemożliwe! Nawet jeśli byłabyś tu w uczciwych zamiarach, firma P.Schuyler i Synowie nigdy nie zdradziłaby zaufania naszych klientów! Samo myślenie o tym...}{}{}{}{}
+{29}{Jakby to wasze widowisko dziwolągów miało cokolwiek wspólnego z legalną działalnością...}{}{5}{lf1 0}{118}{lf1 1}
+{30}{Na czym właściwie POLEGA wasz interes, panie?}{}{5}{lf2 0}{127}{lf2 1}
+{31}{Jestem blisko zamknięcia waszego interesu.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{32}{Mój przyjaciel Magnus i ja jesteśmy tu, by zamknąć wasz interes.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{33}{Jestem blisko zamknięcia waszego interesu.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{34}{Mój przyjaciel Magnus i ja jesteśmy tu, by zamknąć wasz interes.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{35}{Posłuchaj, nie chcę robić kłopotów, ale udało mi się tu naprawdę WIELE zobaczyć...}{}{5}{}{38}{}
+{36}{Myślę, że to najwyższy czas, żeby sobie iść.}{}{5}{}{146}{}
+{38}{Taaak, wiele widziałeś, prawda? Postawiłeś mnie w bardzo kłopotliwej sytuacji. Chyba trzeba jakoś wyciągnąć z niej, co się da. Przyznaję, jesteś wytrwały...}{Taaak, wiele widziałaś, prawda? Postawiłaś mnie w bardzo kłopotliwej sytuacji. Chyba trzeba jakoś wyciągnąć z niej, co się da. Przyznaję, jesteś wytrwała...}{}{}{}{}
+{39}{Prawdziwie kłopotliwa sytuacja, tak. Taka, która może cię kosztować...}{}{5}{lf3 0}{163}{lf3 1}
+{40}{Mowa godna prawdziwego lizusa, którym jesteś, mój panie.}{}{5}{pa -6411, lc2 0}{223}{lc2 1}
+{41}{Czarowniku, ja i Magnus przypuszczaliśmy, że jesteś lizusem.}{}{5}{pa 6411, lc2 1}{}{co, fl 238}
+{42}{Docenię każdą informację dotyczącą pierścienia, której mógłbyś mi udzielić.}{}{5}{in 2804}{46}{}
+{43}{Ja tylko proszę o udzielenie mi informacji o pierścieniu, który kiedyś był w moim posiadaniu.}{}{5}{ni 2804}{46}{}
+{44}{Po prostu udam się do drzwi...}{}{5}{}{146}{}
+{46}{Pierścień? Skąd ten pomysł, że wiem coś o czymś takim? Sprzedaliśmy tysiące pierścieni... Co odróżnia go od innych?}{Pierścień? Skąd ten pomysł, że wiem coś o takiej rzeczy? Sprzedaliśmy tysiące pierścieni... Co odróżnia go od innych?}{}{}{}{}
+{47}{Proszę pana. Niech pan chociaż popatrzy. [Pokaż mu pierścień.]}{}{5}{in 2804}{50}{}
+{48}{Czy zechce pan chociaż posłuchać przez chwilę? [Opisz pierścień.]}{}{5}{ni 2804}{50}{}
+{50}{Ach, tak. Rozumiem, sygnet. A te inicjały... G.B... To bardziej niż pewne, że należały do osoby, która zakupiła od nas ten pierścień.}{Ach, tak. Rozumiem, sygnet. A te inicjały... G.B... To bardziej niż pewne, że należały do osoby, która zakupiła od nas ten pierścień.}{}{}{}{lc1 2}
+{51}{Przestańmy mówić oczywistości! Dalej! Nazwisko właściciela!}{}{5}{}{168}{}
+{52}{Tego łatwo było się domyślić. Czy może pan zdradzić mi tożsamość właściciela?}{}{5}{}{56}{}
+{53}{Mam dość twoich pompatycznych bzdur.}{}{5}{lc2 0}{223}{lc2 1}
+{54}{Mam dość twoich pompatycznych bzdur.}{}{5}{lc2 1}{}{co, fl 238}
+{56}{Cóż, mój drogi, zdaje się, że znaleźliśmy się na rozdrożu. My, rodzina Schuylerów, prowadzimy interesy od ponad 400 lat. Przez cały ten czas ani razu nie zawiedliśmy zaufania klienta. A tu zjawiasz się ty, który tyle już widziałeś!}{Cóż, moja droga, zdaje się, że znaleźliśmy się na rozdrożu. My, rodzina Schuylerów, prowadzimy interesy od ponad 400 lat. Przez cały ten czas ani razu nie zawiedliśmy zaufania klienta. A tu zjawiasz się ty, która tyle już widziałaś!}{}{}{}{lc1 3}
+{57}{Ale tak dokładnie to CO mi się udało zobaczyć? Co się tu dzieje?}{}{5}{}{65}{}
+{58}{W twoim najlepszym interesie leży dać mi to, czego chcę.}{}{5}{lf3 0}{163}{lf3 1}
+{59}{Znam trwałe rozwiązanie twojego spaczenia, Schuyler.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{60}{Magnus i ja oferujemy trwałe rozwiązanie twojego spaczenia.}{}{5}{lc2 0, pa 6411}{223}{lc21}
+{61}{Znam trwałe rozwiązanie twojego spaczenia, Schuyler.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{62}{Magnus i ja oferujemy trwałe rozwiązanie twojego spaczenia.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{63}{Naprawdę muszę już ruszać...}{}{5}{}{146}{}
+{65}{Przypuszczam, że teraz nie zaszkodzi ci powiedzieć. Jestem Winston Schuyler, a to moi bracia, Edward i Niles. Schuyler to stare nazwisko... należymy do jednego z najstarszych rodów w całym Arcanum. Prześledziliśmy nasze pochodzenie aż po Erę Legend, a nawet wcześniejsze czasy. I zawsze, od samego początku, praktykowaliśmy mroczne sztuki...}{Przypuszczam, że teraz nie zaszkodzi ci powiedzieć. Jestem Winston Schuyler, a to moi bracia, Edward i Niles. Schuyler to stare nazwisko... należymy do jednego z najstarszych rodów w całym Arcanum. Prześledziliśmy nasze pochodzenie aż po Erę Legend, a nawet wcześniejsze czasy. I zawsze, od samego początku, praktykowaliśmy mroczne sztuki...}{}{}{}{lc1 4}
+{66}{Co, dokładnie, rozumiesz przez "mroczne sztuki"?}{}{5}{}{74}{}
+{67}{W końcu każdy stary ród musi wygasnąć, Winstonie.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{68}{Magnus i ja zakończymy ród Schuylerów, tu i teraz.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{69}{W końcu każdy stary ród musi wygasnąć, Winstonie.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{70}{Magnus i ja zakończymy ród Schuylerów, tu i teraz.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{71}{Chyba już sobie pójdę...}{}{5}{}{146}{}
+{74}{Nekromancja, mój ciekawski przyjacielu. Przyzywanie dusz, rozmowy z duchami, ożywianie nieuleczalnie martwych. Schuylerowie spędzają swe żywoty w krainach mroku, osłonięci śmiercią i cieniem...}{Nekromancja, moja ciekawska przyjaciółko. Przyzywanie dusz, rozmowy z duchami, ożywianie nieuleczalnie martwych. Schuylerowie spędzają swe żywoty w krainach mroku, osłonięci śmiercią i cieniem...}{}{}{}{lc1 5, lf8 1}
+{75}{Rozumiem. To wyjaśnia te krasnoludzkie zombie. To wasza sprawka.}{}{5}{}{83}{}
+{76}{Nekromancja? Czy tym zawsze zajmowała się wasza rodzina?}{}{5}{lf6 0}{173}{}
+{77}{Ach! Co powiesz na to, że raz na zawsze wyślę was do krain mroku?}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{78}{Co powiesz na to, że Magnus i ja raz na zawsze wyślemy was do krain mroku?}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{79}{Ach! Co powiesz na to, że raz na zawsze wyślę was do krain mroku?}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{80}{Co powiesz na to, że Magnus i ja raz na zawsze wyślemy was do krain mroku?}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{81}{No cóż! Która to już godzina?! Czas lecieć.}{}{5}{}{146}{}
+{83}{Tak. To nie takie okrutne, jak myślisz... Te ciała już od dawna nikomu by się nie przydały. Są pozbawione dusz i nadają się do kopania. A przy skarbach, jakie odkryliśmy w tym krasnoludzkim grobowcu, okazały się niezwykle użyteczne...}{Tak. To nie takie okrutne, jak myślisz... Te ciała już od dawna nikomu by się nie przydały. Są pozbawione dusz i nadają się do kopania. A przy skarbach, jakie odkryliśmy w tym krasnoludzkim grobowcu, okazały się niezwykle użyteczne...}{}{}{}{lc1 6}
+{84}{A więc uważasz, że profanacja krasnoludzkich zmarłych jest czymś dobrym?}{}{5}{lf4 0}{208}{lf4 0}
+{85}{A czy twoja rodzina zawsze zajmowała się nekromancją?}{}{5}{lf8 0}{173}{}
+{86}{I wybudowaliście wasz sklep ponad tym krasnoludzkim grobowcem?}{}{5}{}{90}{}
+{87}{Właśnie muszę iść...}{}{5}{}{146}{}
+{90}{Tak... Odkryliśmy ten grobowiec ponad 150 lat temu, zanim jeszcze Tarant stał się takim wielkim miastem. Więc nasza rodzina opuściła nasz dom w Kaladonie i przeniosła się tu. Nie zasmuciła nas ta przeprowadzka... Niektórzy mieszkańcy zaczynali coś podejrzewać.}{Tak... Odkryliśmy ten grobowiec ponad 150 lat temu, zanim jeszcze Tarant stał się takim wielkim miastem. Więc nasza rodzina opuściła nasz dom w Kaladonie i przeniosła się tu. Nie zasmuciła nas ta przeprowadzka... Niektórzy mieszkańcy zaczynali coś podejrzewać.}{}{}{}{lc1 7}
+{91}{Nie obraź się, ale rozumiem, dlaczego mogli być odrobinę podejrzliwi...}{}{5}{}{94}{}
+{92}{Podejrzewać? Jesteście potworami! Oczywiście, że byli podejrzliwi!}{}{5}{lf4 0}{200}{lf4 1}
+{94}{Niestety, rozumiem, o co ci chodzi. Świat robi się coraz mniejszy dla takich jak my. Tak niewielu dziś pamięta stare obyczaje, gdy magia była częścią wszystkiego i wszystkich. Był czas, gdy prowadziliśmy legalną działalność i nikt nie dziwił się naszym interesom...}{Niestety, rozumiem, o co ci chodzi. Świat robi się coraz mniejszy dla takich jak my. Tak niewielu dziś pamięta stare obyczaje, gdy magia była częścią wszystkiego i wszystkich. Był czas, gdy prowadziliśmy legalną działalność i nikt nie dziwił się naszym interesom...}{}{}{}{lc1 8}
+{95}{Niestety nie mogę zignorować tego, do czego się tu dopuściliście.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{96}{Magnus i ja przybyliśmy naprawić krzywdę wyrządzoną krasnoludom.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{97}{Niestety nie mogę zignorować tego, do czego się tu dopuściliście.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{98}{Magnus i ja przybyliśmy naprawić krzywdę wyrządzoną krasnoludom.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{99}{Wygląda na to, że, jak mówiłeś, jesteśmy na rozdrożu. Którędy się udać?}{}{5}{}{103}{}
+{100}{Pozostawiam cię, panie, twojemu światu. Czas się pożegnać...}{}{5}{}{146}{}
+{103}{Tak, dokąd? Zdaje się, że mam coś, czego potrzebujesz, a w twoich rękach jest coś naszego... nasza anonimowość. Nikogo tu nie krzywdzimy... Duchy tych krasnoludów już dawno odeszły, a ziemia, na której stoi ten grobowiec, należy do nas...}{Tak, dokąd? Zdaje się, że mam coś, czego potrzebujesz, a w twoich rękach jest coś naszego... nasza anonimowość. Nikogo tu nie krzywdzimy... Duchy tych krasnoludów już dawno odeszły, a ziemia, na której stoi ten grobowiec, należy do nas...}{}{}{}{lc1 9}
+{104}{Nie sądzisz, że krasnoludy mogłyby uznać to za ohydne?}{}{5}{}{208}{}
+{105}{Jak mogłeś myśleć, że przymknę oko na wasze zbrodnie?}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{106}{Magnus i ja nie jesteśmy w nastroju na negocjacje. Zaprzestańcie natychmiast.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{107}{Jak mogłeś myśleć, że przymknę oko na wasze zbrodnie?}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
+{108}{Magnus i ja nie jesteśmy w nastroju na negocjacje. Zaprzestańcie natychmiast.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{110}{Tak, wydaje mi się, że to mogłoby być możliwe. Jeśli zgodzisz się nie mówić nikomu o naszej działalności, dowiem się dla ciebie, kto jest właścicielem tego pierścienia. Zgoda?}{Tak, wydaje mi się, że to mogłoby być możliwe. Jeśli zgodzisz się nie mówić nikomu o naszej działalności, dowiem się dla ciebie, kto jest właścicielem tego pierścienia. Zgoda?}{}{}{}{}
+{111}{Zgoda.}{}{5}{pa -6411}{274}{ru 2036, gf2345 1}
+{112}{Zgoda.}{}{5}{pa 6411}{-10}{}
+{113}{Przykro mi, ale nie mogę pozwolić, żeby to nadal miało miejsce.}{}{5}{ pa -6411}{}{co, fl 238}
+{114}{Głupiec! Myślisz, że zdradzę Magnusa i jego lud!}{}{5}{pa 6411}{}{co, fl 238}
+{118}{Włamujesz się do mojego domu, a potem masz czelność mnie obrażać? Czy masz pojęcie, nieznajomy, jakie moce mogę skierować przeciwko tobie? Mroczne rzeki zniekształconych obrazów i snów, fragmenty nocnych lęków, postrzępione krzyki zrozpaczonych i potępionych...!}{Włamujesz się do mojego domu, a potem masz czelność mnie obrażać? Czy masz pojęcie, nieznajoma, jakie moce mogę skierować przeciwko tobie? Mroczne rzeki zniekształconych obrazów i snów, fragmenty nocnych lęków, postrzępione krzyki zrozpaczonych i potępionych...!}{}{}{}{}
+{119}{Wybacz. Potrzebuję tylko nazwiska jednego z waszych klientów...}{}{5}{}{28}{}
+{120}{Jeszcze raz mi zagroź, czarodzieju, a będzie po tobie.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{121}{Magnus i ja nie przejmujemy się twoimi groźbami, czarodzieju.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{122}{Jeszcze raz mi zagroź, czarodzieju, a będzie po tobie.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{123}{Magnus i ja nie przejmujemy się twoimi groźbami, czarodzieju.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{124}{Rozumiem. Może powinieneś mi powiedzieć, kim jesteś...}{}{5}{}{127}{}
+{125}{Myślę, że to najwyższy czas, żeby sobie pójść...}{}{5}{}{146}{}
+{127}{To ja tu będę żądał odpowiedzi. Najwyraźniej nie masz BLADEGO pojęcia, w co wdepnąłeś... a twoja sytuacja tylko się pogarsza. Nie zapytam ponownie. CZEMU TU JESTEŚ?}{To ja tu będę żądał odpowiedzi. Najwyraźniej nie masz BLADEGO pojęcia, w co wdepnęłaś... a twoja sytuacja tylko się pogarsza. Nie zapytam ponownie. CZEMU TU JESTEŚ?}{}{}{}{}
+{128}{Dobra, dobra. Straszliwie potrzebuję informacji...}{}{5}{lf7 0}{10}{lf7 1}
+{129}{Dobrze. Proszę, spójrz na ten pierścień...[Pokaż mu pierścień.]}{}{5}{in 2804, lc1 1}{50}{}
+{130}{Dobrze. Posłuchaj o tym pierścieniu, który był kiedyś w moim posiadaniu...[Opisz pierścień.]}{}{5}{ni 2804, lc1 1}{50}{}
+{131}{Proszę, chcę tylko wiedzieć, do kogo należy ten pierścień...}{}{5}{lc1 2}{56}{}
+{132}{Dobrze, ale chcę wiedzieć, co się tu dzieje.}{}{5}{lc1 3}{65}{}
+{133}{Jasne. Ale powiedziałeś coś o mrocznych sztukach?}{}{5}{lc1 4}{74}{}
+{134}{Dobra. Te zombie... To twoja sprawka?}{}{5}{lc1 5}{83}{}
+{135}{Dobra... Ale ten sklep! Wybudowaliście go ponad krasnoludzkim grobowcem?}{}{5}{lc1 6}{90}{}
+{136}{Dobrze. Ale widzisz, dlaczego ludzie mogliby postrzegać cię jako dziwaka?}{}{5}{lc1 7}{103}{}
+{137}{Dobrze. Wygląda na to, że jesteśmy w impasie. Co robimy?}{}{5}{lc1 8}{110}{}
+{138}{Dobrze, że jesteśmy w grobowcu. Tobie się taki przyda.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{139}{Magnus i ja pochowamy cię tu, bufonie.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{140}{Dobrze, że jesteśmy w grobowcu. Tobie się taki przyda.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{141}{Magnus i ja pochowamy cię tu, bufonie.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{142}{Nie potrafimy się zrozumieć. Może lepiej pójdę sobie...}{}{5}{}{146}{}
+{146}{Tu się mylisz, nieznajomy. NIGDZIE nie pójdziesz, dopóki nie powiesz mi dokładnie, po co tu jesteś. Każda wcześniejsza próba odejścia spotka się z NAJSILNIEJSZYM oporem.}{Tu się mylisz, nieznajoma. NIGDZIE nie pójdziesz, dopóki nie powiesz mi dokładnie, po co tu jesteś. Każda wcześniejsza próba odejścia spotka się z NAJSILNIEJSZYM oporem.}{}{}{}{}
+{147}{Dobra, dobra. Straszliwie potrzebuję informacji...}{}{5}{lf7 0}{10}{lf7 1}
+{148}{Dobrze. Proszę, spójrz na ten pierścień...[Pokaż mu pierścień.]}{}{5}{in 2804, lc1 1}{50}{}
+{149}{Dobrze. Posłuchaj o tym pierścieniu, który był kiedyś w moim posiadaniu... [Opisz pierścień.]}{}{5}{ni 2804, lc1 1}{50}{}
+{150}{Proszę, chcę tylko wiedzieć, do kogo należy ten pierścień...}{}{5}{lc1 2}{56}{}
+{151}{Dobrze, ale chcę wiedzieć, co się tu dzieje.}{}{5}{lc1 3}{65}{}
+{152}{Jasne. Ale powiedziałeś coś o mrocznych sztukach?}{}{5}{lc1 4}{74}{}
+{153}{Dobra. Te zombie... To twoja sprawka?}{}{5}{lc1 5}{83}{}
+{154}{Dobra... Ale ten sklep! Wybudowaliście go ponad krasnoludzkim grobowcem?}{}{5}{lc1 6}{90}{}
+{155}{Dobrze. Ale widzisz, dlaczego ludzie mogliby postrzegać cię jako dziwaka?}{}{5}{lc1 7}{94}{}
+{156}{Dobrze. Wygląda na to, że jesteśmy w impasie. Co robimy?}{}{5}{lc1 8}{103}{}
+{157}{Dobrze. Może jakoś dojdziemy do ugody?}{}{5}{lc1 9}{110}{}
+{158}{Obawiam się, że to TY popełniłeś straszliwy błąd...}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
+{159}{Myślę, głupcze, że mamy cię dosyć.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
+{160}{Obawiam się, że to TY popełniłeś straszliwy błąd...}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{161}{Myślę, głupcze, że mamy cię dosyć.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
+{163}{A teraz wymuszenie, czyż nie? Moja cierpliwość się kończy. Może już dawno minął czas na słowa...}{A teraz wymuszenie, czyż nie? Moja cierpliwość się kończy. Może już dawno minął czas na słowa...}{}{}{}{}
+{164}{Ja tylko pragnę odpowiedzi...}{}{5}{}{127}{}
+{165}{Powiem wręcz, że ten czas minął już dawno temu. A także TWÓJ czas.}{}{5}{lc2 0}{223}{}
+{166}{Powiem wręcz, że ten czas minął już dawno temu. A także TWÓJ czas.}{}{5}{lc2 1}{}{co, fl 238}
+{168}{Nie jesteś w położeniu, by czegokolwiek wymagać, głupcze. Uspokój się, albo ja cię uspokoję.}{Nie jesteś w położeniu, by czegokolwiek wymagać, głupia. Uspokój się, albo ja cię uspokoję.}{}{}{}{}
+{169}{Proszę, wybacz mi moją zuchwałość. Bardzo chcę to rozwiązać...}{}{5}{}{56}{}
+{170}{To jest bezcelowe. Tacy jak ty nie będą mi rozkazywać...}{}{5}{lc2 0}{223}{}
+{171}{To jest bezcelowe. Tacy jak ty nie będą mi rozkazywać...}{}{5}{lc2 1}{}{co, fl 238}
+{173}{Tak... Przez wszystkie pokolenia, jakie zapisano w naszej rodzinnej księdze, Schuylerowie kroczyli wśród duchów zmarłych. Mój praprapradziadek był Magiem-Świadkiem wodzów podczas Wojen Klanowych, kiedy wielkie machiny krasnoludów zrównywały z ziemią miasta i góry...}{Tak... Przez wszystkie pokolenia, jakie zapisano w naszej rodzinnej księdze, Schuylerowie kroczyli wśród duchów zmarłych. Mój praprapradziadek był Magiem-Świadkiem wodzów podczas Wojen Klanowych, kiedy wielkie machiny krasnoludów zrównywały z ziemią miasta i góry...}{}{}{}{}
+{174}{Interesujące... Proszę, mów dalej...}{}{5}{}{177}{}
+{175}{Rozumiem. Porozmawiajmy o tych zombie. To wasza sprawka?}{}{5}{}{83}{}
+{177}{Jak już ci mówiłem, jesteśmy w stanie wyśledzić historię naszej rodziny do Ery Legend, kiedy wielcy Nekromanci rządzili wraz z Radą Elfów. Do dni, gdy Kerghan, być może pierwszy z Nekromantów, walczył z Zagładą Kree w Martwych Pustkowiach, a same kamienie płonęły przez trzy dni po ich przejściu...}{Jak już ci mówiłem, jesteśmy w stanie wyśledzić historię naszej rodziny do Ery Legend, kiedy wielcy Nekromanci rządzili wraz z Radą Elfów. Do dni, gdy Kerghan, być może pierwszy z Nekromantów, walczył z Zagładą Kree w Martwych Pustkowiach, a same kamienie płonęły przez trzy dni po ich przejściu...}{}{}{}{}
+{178}{To fascynujące. Jak rozpoczęliście interes?}{}{5}{}{181}{}
+{179}{A te zombie? To wasza sprawka?}{}{5}{}{83}{}
+{181}{Tak się po prostu dzieje. Mój dziadek, Basil Schuyler, stwierdził, że ma już dosyć piętna, które powstało wokół naszej rodziny. Wiesz, większość ludzi dla zasady trzyma się z dala od Nekromantów...}{Tak się po prostu dzieje. Mój dziadek, Basil Schuyler, stwierdził, że ma już dosyć piętna, które powstało wokół naszej rodziny. Wiesz, większość ludzi dla zasady trzyma się z dala od Nekromantów...}{}{}{}{}
+{182}{Tak, rozumiem, dlaczego. I co...?}{}{5}{}{184}{}
+{184}{Cóż, przeprowadził się do Kaladonu i otworzył tam małą firmę: P. Schuyler i Synowie. Mój ojciec i wuj byli jeszcze dość młodzi, ale biegle władali magią. Używali swych mocy, by odnajdywać zaginione artefakty, i zajęli się sprzedażą rzadkiej, unikatowej biżuterii. Jak widzisz, interes całkiem dobrze prosperuje.}{Cóż, przeprowadził się do Kaladonu i otworzył tam małą firmę: P. Schuyler i Synowie. Mój ojciec i wuj byli jeszcze dość młodzi, ale biegle władali magią. Używali swych mocy, by odnajdywać zaginione artefakty, i zajęli się sprzedażą rzadkiej, unikatowej biżuterii. Jak widzisz, interes całkiem dobrze prosperuje.}{}{}{}{ru 2035}
+{185}{Przyznaję. Twoja rodzina wybudowała ten sklep ponad grobowcem?}{}{5}{}{90}{}
+{186}{A co z tą całą Bezoką Piątką?}{}{5}{gf1025 1, lf9 0}{189}{lf9 1}
+{187}{Krążą plotki o handlarzu szlachetnymi kamieniami z Arlandu...}{}{5}{gf1025 1, lf10 0}{193}{lf10 1}
+{189}{Bezoka Piątka to dziwna sprawa... Władze nigdy jej nie rozwiązały, a nas powiązano z nią tylko przez sprzedaż rubinowych naszyjników. Nie mieliśmy absolutnie nic wspólnego z morderstwami. Może dokonano ich jedynie po to, by ściągnąć na nas niechcianą uwagę... Czasami ludzie interesu są gorsi od najbardziej zatwardziałych przestępców...}{Bezoka Piątka to dziwna sprawa... Władze nigdy jej nie rozwiązały, a nas powiązano z nią tylko przez sprzedaż rubinowych naszyjników. Nie mieliśmy absolutnie nic wspólnego z morderstwami. Może dokonano ich jedynie po to, by ściągnąć na nas niechcianą uwagę... Czasami ludzie interesu są gorsi od najbardziej zatwardziałych przestępców...}{}{}{}{}
+{190}{Rozumiem. A ten handlarz z Arlandu?}{}{5}{lf10 0}{193}{lf10 1}
+{191}{Dziwne, muszę przyznać. Twoja rodzina wybudowała ten sklep ponad grobowcem?}{}{5}{}{90}{}
+{193}{Ten człowiek był chory, zanim go poznaliśmy. Nasze spotkanie było legalną transakcją. Jego późniejsza śmierć była niestety nieunikniona ze względu na jego wątłe zdrowie.}{Ten człowiek był chory, zanim go poznaliśmy. Nasze spotkanie było legalną transakcją. Jego późniejsza śmierć była niestety nieunikniona ze względu na jego wątłe zdrowie.}{}{}{}{}
+{194}{A Bezoka Piątka?}{}{5}{lf9 0}{189}{lf9 1}
+{195}{Rozumiem. Więc twoja rodzina wybudowała ten sklep nad krasnoludzkim grobowcem?}{}{5}{}{90}{}
+{200}{Naprawdę? Czy bardziej potworni od drwali, którzy wycinają drzewa zamieszkane przez duchy elfich świętych? Albo wielkich przemysłowców, którzy wysadzają tunele kolejowe przez święte krwawe kamienie dawnych plemion ogrów? Nasze małe przedsiębiorstwo trudno nazwać potwornym...}{Naprawdę? Czy bardziej potworni od drwali, którzy wycinają drzewa zamieszkane przez duchy elfich świętych? Albo wielkich przemysłowców, którzy wysadzają tunele kolejowe przez święte krwawe kamienie dawnych plemion ogrów? Nasze małe przedsiębiorstwo trudno nazwać potwornym...}{}{}{}{}
+{201}{Prawda. Prawda. Tak czy inaczej, wasza firma jest trochę dziwna.}{}{5}{}{94}{}
+{202}{Twoje usprawiedliwienia są słabe. Pewnie tak jak twoja odwaga.}{}{5}{lc2 0}{223}{}
+{203}{Twoje usprawiedliwienia są błahe. Pewnie tak jak twoja odwaga.}{}{5}{lc2 1}{}{co, fl 238}
+{208}{Ten grobowiec należy do dawno zapomnianego klanu... Sam fakt, że znajduje się on tu, na nizinach, a nie w górach, świadczy o tym, że najprawdopodobniej byli uznawani za gorszy lud krasnoludzki. Prawdopodobnie byli wręcz wygnańcami, banitami... Wiesz, prawdziwy dom krasnoluda ZAWSZE leży w ręcznie wykutych górskich jaskiniach...}{Ten grobowiec należy do dawno zapomnianego klanu... Sam fakt, że znajduje się on tu, na nizinach, a nie w górach, świadczy o tym, że najprawdopodobniej byli uznawani za gorszy lud krasnoludzki. Prawdopodobnie byli wręcz wygnańcami, banitami... Wiesz, prawdziwy dom krasnoluda ZAWSZE leży w ręcznie wykutych górskich jaskiniach...}{}{}{}{}
+{209}{Cóż, przekonałeś mnie. Może jakoś dojdziemy do porozumienia?}{}{5}{}{110}{}
+{210}{Nie kupuję tego. Jak możesz być pewny?}{}{5}{pa -6411}{213}{}
+{211}{Mój przyjaciel, Magnus, mógłby czuć się urażony twoimi słowami.}{}{5}{pa 6411}{213}{}
+{213}{Przykro mi, ale spójrz na dowody. Kamieniarka jest tutaj kiepskiej jakości, większość wydobywanej stąd biżuterii wykonano tak niedbale, że musimy ją przetapiać na własny użytek, a spójrz!... Na ścianach nie ma żadnych napisów... Te krasnoludy mogły być wręcz niepiśmienne...}{Przykro mi, ale spójrz na dowody. Kamieniarka jest tutaj kiepskiej jakości, większość wydobywanej stąd biżuterii wykonano tak niedbale, że musimy ją przetapiać na własny użytek, a spójrz!... Na ścianach nie ma żadnych napisów... Te krasnoludy mogły być wręcz niepiśmienne...}{}{}{}{}
+{214}{To mocny argument. Może dojdziemy do jakiegoś porozumienia?}{}{5}{}{110}{}
+{215}{Czekaj! Mówisz o starym, dumnym ludzie!}{}{5}{pa -6411}{218}{}
+{216}{Czekaj! To byli przodkowie Magnusa! }{}{5}{pa 6411}{218}{}
+{218}{Przykro mi, ale dowód jest niepodważalny! Spójrz na te krasnoludzkie zombie... Wszystkie mają spadziste czoła, wiele z nich ma wady fizyczne, na przykład dodatkowe palce u stóp, a ich oczy są bardzo blisko siebie. Żaden krasnolud nie uznałby tych wybryków natury za członków swego ludu!}{Przykro mi, ale dowód jest niepodważalny! Spójrz na te krasnoludzkie zombie... Wszystkie mają spadziste czoła, wiele z nich ma wady fizyczne, na przykład dodatkowe palce u stóp, a ich oczy są bardzo blisko siebie. Żaden krasnolud nie uznałby tych wybryków natury za członków swego ludu!}{}{}{}{}
+{219}{Przekonałeś mnie. Może dojdziemy do porozumienia?}{}{5}{}{110}{}
+{220}{Bogowie! Człowieku, nie będę tego dłużej słuchać! Przygotuj się na śmierć!}{}{5}{pa -6411}{}{co, fl 207}
+{221}{Co? Magnus i ja pomścimy te krasnoludy! Do ataku!}{}{5}{pa 6411}{}{co, fl 207}
+{223}{Nie wystawiaj mnie na próbę, nieznajomy. Wszystko ma swoje granice i pewnej dawki bezczelności po prostu nie będę tolerować. Jeśli jeszcze raz będziesz mi grozić lub mnie obrażać, to po prostu cię zniszczę...}{Nie wystawiaj mnie na próbę, nieznajoma. Wszystko ma swoje granice i pewnej dawki bezczelności po prostu nie będę tolerować. Jeśli jeszcze raz będziesz mi grozić lub mnie obrażać, to po prostu cię zniszczę...}{}{}{}{}
+{224}{Dobra, dobra. Straszliwie potrzebuję informacji...}{}{5}{lf7 0}{10}{lf7 1}
+{225}{Dobrze. Proszę, spójrz na ten pierścień... [Pokaż mu pierścień.]}{}{5}{lc1 1, in 2804}{50}{}
+{226}{Dobrze. Posłuchaj o tym pierścieniu, który był kiedyś w moim posiadaniu... [Opisz pierścień.]}{}{5}{lc1 1, ni 2804}{50}{}
+{227}{Proszę, chcę tylko wiedzieć, do kogo należy ten pierścień...}{}{5}{lc1 2}{56}{}
+{228}{Dobrze, ale chcę wiedzieć, co się tu dzieje.}{}{5}{lc1 3}{65}{}
+{229}{Jasne. Ale powiedziałeś coś o mrocznych sztukach?}{}{5}{lc1 4}{74}{}
+{230}{Dobra. Te zombie... To twoja sprawka?}{}{5}{lc1 5}{83}{}
+{231}{Dobra... Ale ten sklep! Wybudowaliście go ponad krasnoludzkim grobowcem?}{}{5}{lc1 6}{90}{}
+{232}{Dobrze. Ale widzisz, dlaczego ludzie mogliby postrzegać cię jako dziwaka?}{}{5}{lc1 7}{94}{}
+{233}{Dobrze. Wygląda na to, że jesteśmy w impasie. Co robimy?}{}{5}{lc1 8}{103}{}
+{234}{Dobrze. Może jakoś dojdziemy do ugody?}{}{5}{lc1 9}{110}{}
+{235}{Może nie wyrażam się zbyt jasno. Ty mnie nie obchodzisz.}{}{5}{pa -6411}{}{co, fl 237}
+{236}{Może nie wyrażam się zbyt jasno. Ty nas nie obchodzisz.}{}{5}{pa 6411}{}{co, fl 237}
+{238}{Wystarczy! Sam o to prosiłeś! Poddaj się ciemności...!}{Wystarczy! Sama o to prosiłaś! Poddaj się ciemności...!}{}{}{}{}
+{244}{Bardzo mi przykro z powodu twojego przyjaciela, ale takie są koszty prowadzenia interesów. A teraz co do informacji, której szukasz. Nasze kartoteki są bardzo obszerne, ale odnalezienie tego, czego szukamy, może zająć wiele godzin. Mam lepszy pomysł. Zapytamy mojego ojca, Peloniusa Schuylera.}{Bardzo mi przykro z powodu twojego przyjaciela, ale takie są koszty prowadzenia interesów. A teraz co do informacji, której szukasz. Nasze kartoteki są bardzo obszerne, ale odnalezienie tego, czego szukamy, może zająć wiele godzin. Mam lepszy pomysł. Zapytamy mojego ojca, Peloniusa Schuylera.}{}{}{}{ru 2037, gf2345 1}
+{245}{Twojego ojca? A gdzie on jest?}{}{5}{}{247}{}
+{247}{Cóż, jest tutaj i jednocześnie go tutaj nie ma. Jak widzisz, zachowaliśmy tu jego ziemską powłokę... Jego ciało siedzi tam przy ścianie w ulubionym tapicerowanym fotelu.}{Cóż, jest tutaj i jednocześnie go tutaj nie ma. Jak widzisz, zachowaliśmy tu jego ziemską powłokę... Jego ciało siedzi tam przy ścianie w ulubionym tapicerowanym fotelu.}{}{}{}{}
+{248}{Hmm. Cóż... Nie wiem, co o tym sądzić... Czy to zwyczajowa praktyka nekromantów?}{}{5}{}{250}{}
+{250}{Niezupełnie. Ale w testamencie ojciec nalegał, żebyśmy go... eee... wystawili właśnie w ten sposób. Zawsze bardzo dbał o firmę i tak przypominał nam o standardach Schuylerów...}{Niezupełnie. Ale w testamencie ojciec nalegał, żebyśmy go... eee... wystawili właśnie w ten sposób. Zawsze bardzo dbał o firmę i tak przypominał nam o standardach Schuylerów...}{}{}{}{}
+{251}{Nie obraź się, ale jak gadatliwy może być... uch... gnijący trup?}{}{5}{}{253}{}
+{253}{Poza reanimacją, nekromanci rzadko zajmują się ciałem... To z duszami rozmawiamy. Ta skorupa jest tylko medium dla naszej zbliżającej się rozmowy. Nasz ojciec ma niewiele wspólnego z tym ciałem, tak jak twój duch z ubraniami, które właśnie nosisz. Rozumiesz?}{Poza reanimacją, nekromanci rzadko zajmują się ciałem... To z duszami rozmawiamy. Ta skorupa jest tylko medium dla naszej zbliżającej się rozmowy. Nasz ojciec ma niewiele wspólnego z tym ciałem, tak jak twój duch z ubraniami, które właśnie nosisz. Rozumiesz?}{}{}{}{}
+{254}{Oczywiście. To trochę niepokojące, ale myślę, że sobie poradzę.}{}{5}{}{256}{}
+{256}{Dobrze. Przystąpmy do dzieła. Wzywam teraz drugą stronę, krainę zjaw i cieni... Wzywamy cię, duchu Peloniusa Schuylera, który kroczysz teraz tam, gdzie my możemy tylko spojrzeć. Czy nas słyszysz...?}{Dobrze. Przystąpmy do dzieła. Wzywam teraz drugą stronę, krainę zjaw i cieni... Wzywamy cię, duchu Peloniusa Schuylera, który kroczysz teraz tam, gdzie my możemy tylko spojrzeć. Czy nas słyszysz...?}{}{}{}{}
+{257}{Tak, tak... Jazda z tym...}{}{5}{}{-15}{}
+{263}{Miło mi było robić z tobą interesy. Powodzenia, dokądkolwiek zawiodą cię twoje podróże.}{Miło mi było robić z tobą interesy. Powodzenia, dokądkolwiek zawiodą cię twoje podróże.}{}{}{}{}
+{273}{Na bogów! Kompletny tępak naruszył nasze wewnętrzne sanktuarium, moi bracia! Tak nie może być! Zabijcie go natychmiast!}{Na bogów! Kompletna idiotka naruszyła nasze wewnętrzne sanktuarium, moi bracia! Tak nie może być! Zabijcie ją natychmiast!}{}{}{}{}
+{274}{Bardzo dobrze! A teraz co do informacji, której szukasz. Nasze kartoteki są bardzo obszerne, ale odnalezienie tego, czego szukamy, może zająć wiele godzin. Mam lepszy pomysł. Zapytamy mojego ojca, Peloniusa Schuylera.}{Bardzo dobrze! A teraz co do informacji, której szukasz. Nasze kartoteki są bardzo obszerne, ale odnalezienie tego, czego szukamy, może zająć wiele godzin. Mam lepszy pomysł. Zapytamy mojego ojca, Peloniusa Schuylera.}{}{}{}{}
+{275}{Twojego ojca? A gdzie on jest?}{}{5}{}{247}{}
+{276}{Obawiam się, mój drogi, że zanim będziemy mogli dalej rozmawiać, musisz zająć się swoim przyjacielem Magnusem...}{Obawiam się, moja droga, że zanim będziemy mogli dalej rozmawiać, musisz zająć się swoim przyjacielem Magnusem...}{}{}{}{}
+{277}{Proszę, możesz rozmawiać z moim ojcem... On czeka na ciebie...}{Proszę, możesz rozmawiać z moim ojcem... On czeka na ciebie...}{}{}{}{}
+

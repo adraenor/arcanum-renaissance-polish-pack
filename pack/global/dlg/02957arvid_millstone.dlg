@@ -1,0 +1,75 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Dzień dobry, proszę pana. Mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{32}{}
+{3}{Witaj, Arvidzie. Czy mogę z tobą chwilę porozmawiać?}{}{5}{me 1, re 41}{69}{}
+{4}{Proszę pana! Dlaczego tak do mnie mówisz?}{}{5}{me 0, re -40}{11}{}
+{5}{Arvidzie! Cóż takiego uraziło cię w moich czynach?}{}{5}{me 1, re -40}{11}{}
+{7}{Hej! Kto ty?}{}{-4}{me 0}{32}{}
+{8}{Hej Arvid! Ty pogadać ze mną...?}{}{-4}{me 1}{69}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Krasnolud widuje tu, w kopalniach, wiele rzeczy, ale jeszcze nigdy nie zdarzyło mi się widzieć bardziej odpychającej istoty niż ty! Precz ode mnie!}{Krasnolud widuje tu, w kopalniach, wiele rzeczy, ale jeszcze nigdy nie zdarzyło mi się widzieć bardziej odpychającej istoty niż ty! Precz ode mnie!}{}{}{}{}
+{12}{Czy jest pan zupełnie pewien swojej opinii?}{}{5}{ch 13}{18}{}
+{13}{Dobry krasnoludzie! Czy nie możemy wznieść się ponad te drobne różnice?}{}{5}{me 0}{28}{re +10}
+{14}{Proszę, Arvidzie. Było już między nami porozumienie...}{}{5}{me 1}{28}{re +10}
+{15}{Powiedz to jeszcze raz, a ta kopalnia stanie się twoim grobem...}{}{5}{}{22}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[Krasnolud wygląda na nieco zaskoczonego, a potem uśmiecha się szeroko.] Cóż! Niechże krasnolud nie uchyla się od przyznania do błędu! Gdybym wiedział, że taki z pana porządny człowiek, nie wypowiedziałbym tak głupich słów. Niech mi pan wybaczy...}{[Krasnolud wygląda na nieco zaskoczonego, a potem uśmiecha się szeroko.] Cóż! Niechże krasnolud nie uchyla się od przyznania do błędu! Gdybym wiedział, że taka z pani porządna dama, nie wypowiedziałbym tak głupich słów. Niech mi pani wybaczy...}{}{}{}{}
+{19}{Wszystko wybaczone, proszę pana. Mogę zapytać, kim pan jest?}{}{5}{me 0}{32}{}
+{20}{Oczywiście, Arvidzie. Czy mogę z tobą chwilę porozmawiać?}{}{5}{me 1}{69}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Słucham? Grozi pan krasnoludowi w jego własnym domu? Na pańskim miejscu bym tego nie robił. Mógłbym coś z tym zrobić... ja i moja brygada...}{Słucham? Grozi pani krasnoludowi w jego własnym domu? Na pani miejscu bym tego nie robił. Mógłbym coś z tym zrobić... ja i moja brygada...}{}{}{}{}
+{23}{Oczywiście, proszę pana. Proszę wybaczyć mi mój niewyparzony język...}{}{5}{}{28}{re +10}
+{24}{Skłamię przed twoją rodziną i powiem, że spotkała cię godna śmierć...}{}{5}{}{}{co, fl 26}
+{25}{E:}{}{5}{}{0}{}
+{26}{Chłopcze, nikt tak nie mówi do krasnoluda i żyje dalej, żeby o tym opowiadać...}{Dziewczynko, nikt tak nie mówi do krasnoluda i żyje dalej, żeby o tym opowiadać...}{}{}{}{}
+{28}{[Krasnolud rozważa twoje słowa, a na jego ustach pojawia się nikły uśmieszek.] Myślę, że komuś takiemu jak ty mogę okazać trochę miłosierdzia. Przynajmniej na razie. W czym mogę ci pomóc?}{[Krasnolud rozważa twoje słowa, a na jego ustach pojawia się nikły uśmieszek.] Myślę, że komuś takiemu jak ty mogę okazać trochę miłosierdzia. Przynajmniej na razie. W czym mogę ci pomóc?}{}{}{}{}
+{29}{Dziękuję za wyrozumiałość. Mogę zapytać, kim jesteś?}{}{5}{me 0}{32}{re +5}
+{30}{Doceniam to, Arvidzie. Masz chwilkę?}{}{5}{me 1}{69}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{[Stojący przed tobą krasnolud jest masywny, pokryty sadzą. Na jego przedramionach widnieją tatuaże.] Nazywam się Arvid Millstone i jestem brygadzistą w kopalniach Klanu Koła...}{[Stojący przed tobą krasnolud jest masywny, pokryty sadzą. Na jego przedramionach widnieją tatuaże.] Nazywam się Arvid Millstone i jestem brygadzistą w kopalniach Klanu Koła...}{}{}{}{}
+{33}{Miło cię poznać, Arvidzie. Dlaczego ci wszyscy górnicy tu stoją?}{}{5}{}{38}{}
+{35}{Witaj, Arvidzie! Co wy wszyscy tu robić?}{}{-4}{}{38}{}
+{36}{E:}{}{-4}{}{0}{}
+{38}{Cóż, proszę pana, ostatnio mieliśmy w kopalni trochę kłopotów. Kilka dni temu wysadziliśmy skałę, by otworzyć nowy tunel, i od tamtego czasu giną górnicy. [Stary krasnolud wzdryga się nieświadomie.] Kiedy kopie się tak głęboko, można czasem znaleźć coś, co nigdy nie powinno zostać odkryte. Uważam, że tam w głębi coś jest, coś niedobrego, coś złowrogiego...}{Cóż, proszę pani, ostatnio mieliśmy w kopalni trochę kłopotów. Kilka dni temu wysadziliśmy skałę, by otworzyć nowy tunel, i od tamtego czasu giną górnicy. [Stary krasnolud wzdryga się nieświadomie.] Kiedy kopie się tak głęboko, można czasem znaleźć coś, co nigdy nie powinno zostać odkryte. Uważam, że tam w głębi coś jest, coś niedobrego, coś złowrogiego...}{}{}{}{}
+{39}{Już mi się udało rozwiązać problem z potworem...}{}{5}{gf2614 1}{90}{}
+{40}{Już mi się udało zabić tę bestię!}{}{-4}{gf2614 1}{90}{}
+{41}{Arvidzie, wygląda na to, że przydałaby ci się pomoc...}{}{5}{gf2614 0}{46}{}
+{42}{Mogie ja wam pomóc, Arvidzie? Ja zabijać!}{}{-4}{gf2614 0}{46}{}
+{43}{Brzmi naprawdę kiepsko. Postaram się unikać tego obszaru. Życzę ci dobrego dnia...}{}{5}{gf2614 0}{0}{}
+{44}{Brzmi strasznie! Ja trzymać się z daleka! Pa-pa!}{}{-4}{gf2614 0}{0}{}
+{46}{Hmm. Masz w sobie więcej odwagi niż ja. Tu, na dole, widziałem rzeczy, w które by ci się nie chciało wierzyć, ale cokolwiek tam się czai, przeraża mnie do szpiku kości. Twoja pomoc byłaby nieoceniona, nieznajomy, ale nie wiem, czy KTOKOLWIEK powinien tam schodzić...}{Hmm. Masz w sobie więcej odwagi niż ja. Tu, na dole, widziałem rzeczy, w które by ci się nie chciało wierzyć, ale cokolwiek tam się czai, przeraża mnie do szpiku kości. Twoja pomoc byłaby nieoceniona, nieznajoma, ale nie wiem, czy KTOKOLWIEK powinien tam schodzić...}{}{}{}{}
+{47}{Arvidzie, ja nie mam wątpliwości, że sprostam zadaniu...}{}{5}{}{52}{}
+{48}{Ja zabić bez żaden problem! Ja siem nie bać!}{}{-4}{}{52}{}
+{49}{Rozumiem. Może masz rację. Lepiej cię zostawię...}{}{5}{}{90}{}
+{50}{Uch... tym źlej dla ciebie. Pa-pa!}{}{-4}{}{90}{}
+{52}{[Ogląda cię od stóp do głów, kiwając głową.] Faktycznie, może zdołasz nam pomóc. Nie mogę ci nic zaoferować, ale wiem, że krasnoludy z Klanu Koła byłyby niezmiernie wdzięczne za zniszczenie tego, co zabija naszych górników...}{[Ogląda cię od stóp do głów, kiwając głową.] Faktycznie, może zdołasz nam pomóc. Nie mogę ci nic zaoferować, ale wiem, że krasnoludy z Klanu Koła byłyby niezmiernie wdzięczne za zniszczenie tego, co zabija naszych górników...}{}{}{}{qu1156 1}
+{53}{Ich szacunek to wszystko, czego mi trzeba. Zajmę się tym potworem...}{}{5}{}{60}{re +10, qu1156 2}
+{54}{Pewnie! Ja zrobić to dla nich! Ja zabić! Ja zabić!}{}{-4}{}{60}{re +10, qu1156 2}
+{56}{Hmm. To za mała zapłata w stosunku do ryzyka. Do widzenia.}{}{5}{}{0}{re -5}
+{57}{Ja nie pracujem za darmo. Pa-pa!}{}{-4}{}{0}{re -5}
+{58}{Może później. Do widzenia.}{}{5}{}{0}{}
+{59}{Uch... mogie później. Pa-pa!}{}{-4}{}{0}{}
+{60}{[Arvid kiwa do ciebie głową i wyciąga dłoń.] Dziękuję panu. Jestem panu niezmiernie wdzięczny... ja i cała moja brygada...}{[Arvid kiwa do ciebie głową i wyciąga dłoń.] Dziękuję pani. Jestem pani niezmiernie wdzięczny... ja i cała moja brygada...}{}{}{}{}
+{61}{Cała przyjemność po mojej stronie, Arvidzie. Wrócę, jak już załatwię potwora...}{}{5}{}{65}{}
+{62}{Pewnie, Arvid! Ja wrócić, jak to zabić!}{}{-4}{}{65}{}
+{65}{Jeszcze raz dziękuję. Poczekamy tu na ciebie...}{Jeszcze raz dziękuję. Poczekamy tu na ciebie...}{}{}{}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{70}{Arvidzie, dlaczego wszyscy tu stoicie?}{}{5}{qu1156 0}{38}{}
+{71}{Arvidzie, może będę w stanie rozwiązać problem z potworem...}{}{5}{qu1156 1, gf2614 0}{46}{}
+{72}{Arvidzie, jeszcze nie udało mi się zabić potwora...}{}{5}{qu1156 2, gf2614 0}{82}{}
+{73}{Arvidzie, udało mi się zabić te stwory...}{}{5}{qa1156 1, gf2614 1}{90}{}
+{76}{Dlaczego wy wszyscy tu stać?}{}{-4}{qu1156 0}{38}{}
+{77}{Uch... mogie dla was zabić tego stwora!}{}{-4}{qu1156 1, gf2614 0}{46}{}
+{78}{Ja jeszcze nie zabić potwora, Arvid...}{}{-4}{qu1156 2, gf2614 0}{82}{}
+{79}{Ja zabić potwory! Ja zabić potwora!}{}{-4}{qa1156 1, gf2614 1}{90}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Lepiej tam uważaj. Życzę ci powodzenia...}{Lepiej tam uważaj. Życzę ci powodzenia...}{}{}{}{}
+{83}{K:}{}{1}{}{69}{}
+{84}{E:}{}{1}{}{0}{}
+{90}{Udało się panu! Jestem pod wrażeniem! Co to właściwie były za stwory?}{Udało się pani! Jestem pod wrażeniem! Co to właściwie były za stwory?}{}{}{}{}
+{91}{Wyglądały na rodzinę kryształowych pająków. Straszliwe stwory...}{}{5}{}{96}{}
+{92}{Wyglądać jak kry-szta-łowe pająki! Straszne!}{}{-4}{}{96}{}
+{96}{Słyszałem legendy o Straszliwych Kryształowych Pająkach... może to były one. Nigdy nie myślałem, że one naprawdę istnieją... [Znowu się wzdryga.] Dziękuję ci, przyjacielu... Klan Koła jest twoim dłużnikiem...}{Słyszałem legendy o Straszliwych Kryształowych Pająkach... może to były one. Nigdy nie myślałem, że one naprawdę istnieją... [Znowu się wzdryga.] Dziękuję ci, przyjaciółko... Klan Koła jest twoim dłużnikiem...}{}{}{}{qu1156 4, rp 1048, lf1 1}
+{97}{E:}{}{1}{}{0}{}
+{99}{Wszyscy członkowie Klanu Koła dowiedzą się o pańskiej odwadze...}{Wszyscy członkowie Klanu Koła dowiedzą się o pani odwadze...}{}{}{}{}
+

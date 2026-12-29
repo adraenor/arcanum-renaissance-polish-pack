@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{J.T. Morgan?}{}{5}{qu1112 2, re 41}{11}{}
+{3}{Nie tak się mówi do kogoś, kto zaraz cię uwolni...}{}{5}{qu1112 2, re -40}{18}{}
+{4}{Kim jesteś?}{}{5}{qu1112 0}{51}{}
+{5}{Pan Morgan?}{}{5}{qu1112 4}{69}{}
+{6}{Jot Te Morgan?}{}{-4}{qu1112 2, re 41}{11}{}
+{7}{To nie być miłe! Ja cię stąd wyciągać!}{}{-4}{qu1112 2, re -40}{18}{}
+{8}{Kto ty być?}{}{-4}{qu1112 0}{51}{}
+{9}{Jot Te?}{}{-4}{qu1112 4}{69}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{To ja. W czym mogę ci pomóc?}{To ja. W czym mogę ci pomóc?}{}{}{}{}
+{12}{Przysłała mnie twoja matka. Mam twoje narzędzia.}{}{5}{}{22}{}
+{13}{Matka ci nie mówiła, że mam się pojawić?}{}{5}{}{22}{}
+{14}{Wierzę, że jestem w stanie ci pomóc...}{}{5}{}{45}{}
+{15}{Twoja matka dać mi narzędzia ty używać...}{}{-4}{}{22}{}
+{16}{Ja myśleć ja móc ci pomóc...}{}{-4}{}{45}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{Och! Musisz być tym, o kim wspominała mi matka. Wybacz mi, proszę. Będzie to dla mnie lekcją, by przy następnej sposobności, gdy spotkam kogoś po raz pierwszy, zachowywać się nieco uprzejmiej. No... Jestem pod wrażeniem. Dysponujesz wręcz świetnymi umiejętnościami, skoro udało ci się tu dostać...}{Och! Musisz być tą, o której wspominała mi matka. Wybacz mi, proszę. Będzie to dla mnie lekcją, by przy następnej sposobności, gdy spotkam kogoś po raz pierwszy, zachowywać się nieco uprzejmiej. No... Jestem pod wrażeniem. Dysponujesz wręcz świetnymi umiejętnościami, skoro udało ci się tu dostać...}{}{}{}{}
+{19}{Matka poinformowała cię o umowie, którą zawarliśmy?}{}{5}{}{27}{}
+{20}{Ona ci powiedzieć co ja chcieć?}{}{-4}{}{27}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{Och! Tak. Uprzedziła mnie, że się pojawisz. Dysponujesz godnymi pozazdroszczenia umiejętnościami, skoro udało ci się tu dostać...}{Och! Tak. Uprzedziła mnie, że się pojawisz. Dysponujesz godnymi pozazdroszczenia umiejętnościami, skoro udało ci się tu dostać...}{}{}{}{}
+{23}{Matka poinformowała cię o umowie, jaką zawarliśmy?}{}{5}{}{27}{}
+{24}{Ona ci powiedzieć co ja chcieć?}{}{-4}{}{27}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{Ratunku! Na pomoc! STRAŻ!}{Ratunku! Na pomoc! STRAŻ!}{}{}{}{}
+{27}{Tak. W zamian za mój zestaw narzędzi ślusarskich wyszkolę cię na Mistrza w tym fachu. Tyle przynajmniej mogę zrobić.}{Tak. W zamian za mój zestaw narzędzi ślusarskich wyszkolę cię na Mistrzynię w tym fachu. Tyle przynajmniej mogę zrobić.}{}{}{}{}
+{28}{Świetnie. Proszę, oto twoje narzędzia.}{}{5}{}{31}{in 5659}
+{29}{Taaa. Tu być twoje narzędzia.}{}{-4}{}{31}{in 5659}
+{30}{E:}{}{1}{}{0}{}
+{31}{Dziękuję. [Przegląda je przez chwilę.] Taaak. Wszystkie, co do jednego. Świetnie. A co się tyczy twego szkolenia...}{Dziękuję. [Przegląda je przez chwilę.] Taaak. Wszystkie, co do jednego. Świetnie. A co się tyczy twego szkolenia...}{}{}{}{qu1112 4, gf2277 1}
+{32}{Tak?}{}{5}{}{35}{}
+{33}{Taaa?}{}{-4}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{To, że udało ci się dostarczyć mi te narzędzia, świadczy wyraźnie o tym, iż opanowałeś już ślusarstwo w stopniu mistrzowskim. Posiadasz godne pozazdroszczenia umiejętności. Kto wie - może nawet wyższe od moich? Pozwól więc, że nadam ci teraz oficjalny tytuł Mistrza Ślusarstwa. W pełni na niego zasłużyłeś.}{To, że udało ci się dostarczyć mi te narzędzia, świadczy wyraźnie o tym, iż opanowałaś już ślusarstwo w stopniu mistrzowskim. Posiadasz godne pozazdroszczenia umiejętności. Kto wie - może nawet wyższe od moich? Pozwól więc, że nadam ci teraz oficjalny tytuł Mistrzyni Ślusarstwa. W pełni na niego zasłużyłaś.}{}{}{}{tr14 3, rq2173, rp1021}
+{36}{Dziękuję. Może byśmy już opuścili to koszmarne miejsce?}{}{5}{}{39}{}
+{37}{Dzięki. Ty gotowy my iść?}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Musisz wrócić tą samą drogą, którą tu przyszedłeś. Samemu. Odczekam chwilę, by się upewnić, że nic ci nie przeszkodzi. Kiedy już będę miał pewność, że ci się udało, jakoś się stąd wydostanę. Głupio by było, gdybyśmy obaj dali się złapać, jeśli ktoś podniesie alarm. Miej oczy dookoła głowy. Teraz ruszaj!}{Musisz wrócić tą samą drogą, którą tu przyszłaś. Sama. Odczekam chwilę, by się upewnić, że nic ci nie przeszkodzi. Kiedy już będę miał pewność, że ci się udało, jakoś się stąd wydostanę. Głupio by było, gdybyśmy oboje dali się złapać, jeśli ktoś podniesie alarm. Miej oczy dookoła głowy. Teraz ruszaj!}{}{}{}{}
+{40}{Już idę. Miło było cię poznać, panie. Żegnaj.}{}{5}{}{0}{}
+{41}{Sądzę, że tytuł mistrzowski powinna nosić tylko jedna osoba... Ja. Bardzo mi przykro...}{}{5}{}{}{co, fl 26}
+{42}{Ja iść. Dzięki. Pa, pa.}{}{-4}{}{0}{}
+{43}{Ja myśleć, że tylko jeden Mistrz być powinien. Pa-pa...}{}{-4}{}{}{co, fl 26}
+{44}{E:}{}{1}{}{0}{}
+{45}{Co przez to rozumiesz? Kim jesteś?!}{Co przez to rozumiesz? Kim jesteś?!}{}{}{}{}
+{46}{Matka ci nie mówiła, że mam się pojawić?}{}{5}{}{22}{}
+{47}{Przysłała mnie twoja matka. Mam twoje narzędzia.}{}{5}{}{22}{}
+{48}{Twoja matka nie mówić ja tu przyjść?}{}{-4}{}{22}{}
+{49}{Twoja matka dać mi narzędzia ty używać...}{}{-4}{}{22}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Ach! Nazywam się J.T. Morgan, Mistrz Ślusarstwa.}{Ach! Nazywam się J.T. Morgan, Mistrz Ślusarstwa.}{}{}{}{}
+{52}{Mistrz, taaak? Jak się tu dostałeś?}{}{5}{}{59}{}
+{53}{Mistrz, tak? Jestem tu po to, żeby cię uwolnić. Chodź ze mną...}{}{5}{}{63}{}
+{54}{A ja jestem twoim najgorszym koszmarem...}{}{5}{}{}{co, fl 26}
+{55}{Mistrzu, co? Czemu ty tu być?}{}{-4}{}{59}{}
+{56}{Mistrzu, co? Ja cię stąd wyciągnąć. Ty iść gdzie ja...}{}{-4}{}{63}{}
+{57}{Ja być twoja śmierć...}{}{-4}{}{}{co, fl 26}
+{58}{E:}{}{1}{}{0}{}
+{59}{Złapano mnie na gorącym uczynku, gdy okradałem pałac królewski. Jakiś cholerny nowy wynalazek techniczny skutecznie mnie schwytał! Od tego czasu siedzę tutaj.}{Złapano mnie na gorącym uczynku, gdy okradałem pałac królewski. Jakiś cholerny nowy wynalazek techniczny skutecznie mnie schwytał! Od tego czasu siedzę tutaj.}{}{}{}{}
+{60}{Przykro mi. Może się do mnie przyłączysz?}{}{5}{}{63}{}
+{61}{To źleee. Ty iść gdzie ja?}{}{-4}{}{63}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{Nie mogę. Zabezpieczenia, które wprowadzono, żeby mnie tu zatrzymać, są nie do pokonania. Wypróbowałem już wszystko, co umiem. Nic nie działa.}{Nie mogę. Zabezpieczenia, które wprowadzono, żeby mnie tu zatrzymać, są nie do pokonania. Wypróbowałem już wszystko, co umiem. Nic nie działa.}{}{}{}{}
+{64}{Spokojnie. Jakoś cię stąd wyciągnę...}{}{5}{}{0}{}
+{65}{Hmm. Chyba po prostu pozostanie mi zabić cię przez te kraty...}{}{5}{}{}{co, fl 26}
+{66}{Dobra. Ja cię stąd wyciągnąć.}{}{-4}{}{0}{}
+{67}{Niedobrze. Ja cię zabić przez te kraty...}{}{-4}{}{}{co, fl 26}
+{68}{E:}{}{1}{}{0}{}
+{69}{Tak?}{Tak?}{}{}{}{}
+{70}{Jeszcze raz dziękuję za szkolenie. Mam nadzieję, że uda ci się wydostać.}{}{5}{}{0}{}
+{71}{Dzięki. Ja mieć nadzieja ty uciec. Pa, pa.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+

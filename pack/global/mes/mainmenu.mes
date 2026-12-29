@@ -1,0 +1,580 @@
+//
+// MainMenu
+//
+
+
+// Main SplashScreen msg
+{1}{Wczytywanie Arcanum...}
+
+
+// Loading Save Game
+{5}{Wczytywanie Stanu Gry...}
+
+
+// Main Menu
+{10}{Gra jednoosobowa}
+{11}{Gra wieloosobowa}
+{12}{Opcje}
+{13}{Autorzy}
+{14}{Wyjdź z gry}
+// Main Menu -- Hotkeys
+{20}{S}
+{21}{M}
+{22}{O}
+{23}{C}
+{24}{E}
+
+
+// Main Menu In Play
+{30}{Zapisz Grę}
+{31}{Wczytaj Grę}
+{32}{Opcje}
+{33}{Zakończ grę}
+{34}{Kontynuuj}
+// Main Menu -- Hotkeys
+{40}{S}
+{41}{L}
+{42}{O}
+{43}{Q}
+{44}{C}
+
+// Single Player Menu
+{50}{Nowa Gra}
+{51}{Wczytaj Grę}
+{52}{Ostatni Zapis}
+{53}{Obejrzyj Wstęp}
+{54}{Anuluj}
+// Single Player Menu -- Hotkeys
+{60}{N}
+{61}{L}
+{62}{S}
+{63}{V}
+{64}{C}
+
+// Main Menu In Play Locked
+{70}{Opcje}
+{71}{Zakończ grę}
+{72}{Kontynuuj}
+// Main Menu -- Hotkeys
+{80}{O}
+{81}{Q}
+{82}{C}
+
+// New Game Menu
+// WIP! JLR! THIS IS WRONG!
+{100}{Wybierz Postać}
+{101}{Stwórz Postać}
+{102}{Anuluj}
+// New Game Menu
+// WIP! JLR! THIS IS WRONG!
+{110}{P}
+{111}{C}
+{112}{X}
+
+
+// Multiplayer Main Menu
+{200}{Sieć}
+{201}{Internet}
+{202}{Ustawienia}
+{203}{Anuluj}
+// Multiplayer Main Menu -- Hotkeys
+{210}{N}
+{211}{I}
+{212}{S}
+{213}{C}
+
+// Multiplayer Choose Server/Client
+{220}{Dołącz do gry}
+{221}{Serwer}
+// Multiplayer Choose Server/Client -- Hotkeys
+{230}{J}
+{231}{S}
+
+// Multiplayer HUB
+{240}{Menu Główne}
+{241}{Znajdź Grę}
+{242}{Załóż Grę}
+{243}{Czat}
+{244}{Postać}
+{245}{Nowości}
+{246}{Społeczność}
+// Multiplayer HUB -- Hotkeys
+{250}{M}
+{251}{F}
+{252}{H}
+{253}{C}
+{254}{S}
+{255}{N}
+{256}{O}
+
+// Multiplayer Select Char
+{260}{Akceptuj}
+{261}{Nowa Postać}
+{270}{A}
+{271}{N}
+
+// WIP! JLR! REMOVE!
+// Multiplayer Join Start
+{280}{Dołącz}
+{281}{Anuluj}
+// Multiplayer Join Start
+{290}{J}
+{291}{C}
+
+
+
+// Multiplayer Server options Start
+{400}{Menu Główne}
+{401}{Znajdź Grę}
+{402}{Czat}
+{403}{Wczytaj Grę}
+// Multiplayer Server options Start -- Hotkeys
+{410}{M}
+{411}{F}
+{412}{C}
+{413}{L}
+
+
+// Pick New or Pregen
+{420}{Wybierz Postać}
+{421}{Nowa postać}
+{422}{Anuluj}
+// Pick New or Pregen -- Hotkeys
+{430}{P}
+{431}{N}
+{432}{X}
+
+// Multiplayer Chat
+{440}{Menu Główne}
+{441}{Znajdź Grę}
+{442}{Załóż Grę}
+{450}{M}
+{451}{F}
+{452}{H}
+
+
+
+// Main Menu
+{460}{Gra jednoosobowa}
+{461}{Opcje}
+{462}{Autorzy}
+{463}{Wyjdź z gry}
+// Main Menu -- Hotkeys
+{470}{S}
+{471}{O}
+{472}{C}
+{473}{E}
+
+
+
+
+// Base, starting player name
+{500}{Nadaj Imię} // Player
+{505}{Musisz wybrać portret.}
+{506}{Musisz nadać imię.}
+
+
+
+// Pregenerated characters -- Global Script flag to set when picked (-1 means none)
+{550}{-1}
+{551}{2350}
+{552}{2351}
+{553}{2352}
+{554}{2353}
+{555}{2354}
+{556}{2355}
+{557}{2356}
+{558}{2357}
+{559}{2358}
+{560}{2359}
+{561}{2360}
+{562}{2361}
+
+
+// Used with pregenerated characters
+{610}{Stwórz Postać}
+
+// Pregenerated character descriptions
+// NOTE: The character-combinations "\t" and "\n" are used for formatting the text.
+//  In standard format, "\t" means TAB and "\n" means carriage-return and line-feed.
+{650}{\tStwórz własną postać.}
+
+
+
+// NO LONGER IN USE!
+// Race/Gender Combos -- Note: These lookup to values in Rules/MainMenu.mes
+{700}{Człowiek/Mężczyzna}
+{701}{Człowiek/Kobieta}
+{702}{Elf/Mężczyzna}
+{703}{Elf/Kobieta}
+{704}{Krasnolud/Mężczyzna}
+{705}{Gnom/Mężczyzna}
+{706}{Niziołek/Mężczyzna}
+{707}{Półelf/Mężczyzna}
+{708}{Półelf/Kobieta}
+{709}{Półork/Mężczyzna}
+{710}{Półork/Kobieta}
+{711}{Półogr/Mężczyzna}
+
+// Basic Races
+{720}{Człowiek}
+{721}{Krasnolud}
+{722}{Elf}
+{723}{Półelf}
+{724}{Gnom}
+{725}{Niziołek}
+{726}{Półork}
+{727}{Półogr}
+{728}{Mroczny Elf}
+{729}{Ogr}
+{730}{Ork}
+
+{739}{Cechy początkowe}
+
+{740}{Kobieta}
+{741}{Mężczyzna}
+{742}{Jesteś kobietą. Lepiej znosisz ból, zmęczenie i toksyny niż mężczyźni i otrzymujesz +1 do Kondycji. Jesteś za to trochę słabsza, więc masz modyfikator -1 do Siły. }
+{743}{Jesteś mężczyzną. Jesteś silniejszy niż kobiety, ale twoja Kondycja jest nieco gorsza.}
+
+{745}{Rasa}
+
+
+// NO LONGER IN USE!  -- SEE BELOW!!!
+// Race/Gender Combo Descriptions
+{750}{Ludzie nie otrzymują specjalnych modyfikatorów do cech i zdolności. To zdecydowanie najliczniejsza i najszerzej rozprzestrzeniona rasa w Arcanum. Ludzkie miasta i królestwa są liczne na całym świecie. Z innymi rasami ludzie utrzymują równie wiele kontaktów, co gnomy i są w stanie krzyżować się z każdą z pozostałych ras (stąd półelfy, półogry i półorki). Nie mając wrodzonych predyspozycji w kierunku magii ani technologii, przodują jednak w wyścigu technologicznym. Żyjąc krócej niż większość ras i mając zacięcie do majsterkowania, ludzie prawdopodobnie liczą najbardziej na szybki zwrot z inwestycji, jaki obiecuje technologia.}
+{751}{Ludzie nie otrzymują specjalnych modyfikatorów do cech i zdolności. To zdecydowanie najliczniejsza i najszerzej rozprzestrzeniona rasa w Arcanum; ludzkie miasta i królestwa są liczne na całym świecie. Z innymi rasami ludzie utrzymują równie wiele kontaktów, co gnomy i są w stanie krzyżować się z każdą z pozostałych ras (stąd półelfy, półogry i półorki). Nie mając wrodzonych predyspozycji w kierunku magii ani technologii, przodują jednak w wyścigu technologicznym. Żyjąc krócej niż większość ras i mając zacięcie do majsterkowania, ludzie prawdopodobnie liczą najbardziej na szybki zwrot z inwestycji, jaki obiecuje technologia.}
+{752}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 punkty kondycji, 1 punkt siły i 2 stopnie wszystkich umiejętności technicznych.  Elfy są smukłe i blade. Posiadają naturalną, egzotyczną urodę, która jest przedmiotem zawiści pośród innych ras.  Elfy są urodzonymi filozofami, marzycielami i poetami Arcanum. Najchętniej żyją blisko lasów i rzek, spędzając czas na zabawach, śpiewach i dyskusjach. Elfy bywają aroganckie w stosunku do innych ras, ale szczególnie nie trawią krasnoludów.}
+{753}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 punkty kondycji, 1 punkt siły i 2 stopnie wszystkich umiejętności technicznych.  Elfy są smukłe i blade. Posiadają naturalną, egzotyczną urodę, która jest przedmiotem zawiści pośród innych ras.  Elfy są urodzonymi filozofami, marzycielami i poetami Arcanum. Najchętniej żyją blisko lasów i rzek, spędzając czas na zabawach, śpiewach i dyskusjach. Elfy bywają aroganckie w stosunku do innych ras, ale szczególnie nie trawią krasnoludów.}
+{754}{Postać otrzymuje +1 do siły, +1 do kondycji, 15% do zdolności technologicznych oraz +2 do wszystkich umiejętności technicznych.  Traci za to 1 punkt charyzmy i zręczności, a także jest poszkodowana, jeżeli chodzi o magię - jej czary kosztują dwa razy więcej.  Krasnoludzcy mężczyźni są niscy, krępi i brodaci, choć bardzo szerocy i tędzy jak na swój wzrost, zazwyczaj są muskularni, nie tłuści. Krasnoludy to ciężko pracujące, dumne istoty, które wydają się być całkowicie pozbawione poczucia humoru - pomimo tego, większość z nich lubi napić się dobrego miodu.  Krasnoludy szybko wydają sądy i szybko wpadają w gniew. Nie lubią elfów, lecz szanują ludzi i gnomy.}
+{755}{Postać otrzymuje +2 do siły woli, 2 stopnie Targowania się oraz +10 do każdej negatywnej reakcji, lecz otrzymuje karę -2 do kondycji.  Gnomy mają niski wzrost i bardzo duże nosy. Chociaż zazwyczaj nie mają nadwagi, w dojrzałym wieku często zyskują okrągły brzuszek.  Gnomy to pracowita rasa, czująca się jak w domu zarówno w miastach, jak i pod ziemią czy w lasach.  Ponieważ dobrze dogadują się z większością innych ras i ponadto uwielbiają złoto, zazwyczaj zostają kupcami i handlarzami. Podobnie jak ludzie, nie mają żadnych szczególnych predyspozycji do magii czy technologii. Mogą używać obu, lecz najczęściej od obu stronią.}
+{756}{Postać otrzymuje +2 do zręczności, 2 stopnie Skradania się, 1 stopień Uników i +5% do szansy na trafienie krytyczne, kosztem -3 do siły.  Niziołki to niski lud, niższy nawet od gnomów i krasnoludów. Uwielbiają gotować i jeść, przez co mają skłonności do nadwagi. Nie noszą butów, gdyż ich owłosione stopy mają twardą podeszwę - co oznacza także, że potrafią być bardzo ciche, jeśli sobie tego życzą.  Niziołki są spokojnym, wiejskim ludem, który raczej nie para się ani magią, ani technologią, choć nic nie zabrania im się tym zajmować. Inne rasy uważają je za leniwe, ale pomimo tego są ogólnie lubiane.}
+{757}{Postać zyskuje +1 do zręczności i urody, a także +5% do zdolności magicznych, ale traci 1 punkt kondycji i 1 stopień wszystkich umiejętności technicznych. Budową i wyglądem półelfy przypominają bardziej swoich ludzkich rodziców, chociaż niektóre mają spiczaste uszy i blade, delikatne elfie rysy. Niektóre półelfy zachowują się jak ludzie, inne jak elfy, lecz większość z nich ma małą słabość - uwielbiają spędzać czas na świeżym powietrzu. Półelfy z reguły nie bywają aroganckie jak elfy, przez co zazwyczaj są lubiane.}
+{758}{Postać zyskuje +1 do zręczności i urody, a także +5% do zdolności magicznych, ale traci 1 punkt kondycji i 1 stopień wszystkich umiejętności technicznych. Budową i wyglądem półelfy przypominają bardziej swoich ludzkich rodziców, chociaż niektóre mają spiczaste uszy i blade, delikatne elfie rysy. Niektóre półelfy zachowują się jak ludzie, inne jak elfy, lecz większość z nich ma małą słabość - uwielbiają spędzać czas na świeżym powietrzu. Półelfy z reguły nie bywają aroganckie jak elfy, przez co zazwyczaj są lubiane.}
+{759}{Postać zyskuje +1 do kondycji, +1 do siły, 2 stopnie do umiejętności Walka i Uniki oraz dodatkowe +10% do odporności na zatrucia, lecz traci 2 punkty urody i charyzmy.  Półorki są zazwyczaj owocem bardzo krótkiego związku między chętnym, orkowym ojcem i niechętną, ludzką matką.  To sprawia, że półorki są pogardzanym elementem ludzkiej populacji. Większość półorków mogłaby uchodzić za ludzi (chociaż okropnie brzydkich), ale zazwyczaj mają jakąś cechę, która zdradza ich orkowe pochodzenie (zadarty nos, nadmierne owłosienie, okropny charakter) czujnemu obserwatorowi. Są często dyskryminowane przez ludzi, którzy odkryją ich pochodzenie. Półorki są porywcze i okrutne jak ich orkowi rodzice. Niektóre nauczyły się kontrolować złość, ale to zazwyczaj oznacza, że zamiast zaatakować od razu, uknują plan zemsty.}
+{760}{Postać zyskuje +1 do kondycji, +1 do siły, 2 stopnie do umiejętności Walka i Uniki oraz dodatkowe +10% do odporności na zatrucia, lecz traci 2 punkty urody i charyzmy.  Półorki są zazwyczaj owocem bardzo krótkiego związku między chętnym, orkowym ojcem i niechętną, ludzką matką.  To sprawia, że półorki są pogardzanym elementem ludzkiej populacji. Większość półorków mogłaby uchodzić za ludzi (chociaż okropnie brzydkich), ale zazwyczaj mają jakąś cechę, która zdradza ich orkowe pochodzenie (zadarty nos, nadmierne owłosienie, okropny charakter) czujnemu obserwatorowi. Są często dyskryminowane przez ludzi, którzy odkryją ich pochodzenie. Półorki są porywcze i okrutne jak ich orkowi rodzice. Niektóre nauczyły się kontrolować złość, ale to zazwyczaj oznacza, że zamiast zaatakować od razu, uknują plan zemsty.}
+{761}{Postać zyskuje +4 do siły i 10% do odporności na obrażenia, lecz za to traci 1 punkt urody, 4 punkty inteligencji i 2 stopnie Skradania się.  Półogry są na pół ludźmi, na pół ogrami, co jest raczej rzadką kombinacją. Są olbrzymie i ciężkie, dlatego też nie mogą nosić większości zbroi ani używać niektórych przedmiotów technologicznych. Z wyglądu przypominają swych ogrzych rodziców, lecz nie są aż tak brutalne. Trudno je rozzłościć i zdają się być łagodne w stosunku do mniejszych od siebie. Jako ochroniarze bronią podopiecznych aż do śmierci. Ze względu na ich rozmiary rzadko spotykają się z jawną dyskryminacją w ludzkich miastach.}
+
+
+// Human
+{770}{Ludzie nie otrzymują specjalnych modyfikatorów do cech i zdolności. To zdecydowanie najliczniejsza i najszerzej rozprzestrzeniona rasa w Arcanum; ludzkie miasta i królestwa są liczne na całym świecie. Z innymi rasami ludzie utrzymują równie wiele kontaktów, co gnomy i są w stanie krzyżować się z każdą z pozostałych ras (stąd półelfy, półogry i półorki). Nie mając wrodzonych predyspozycji w kierunku magii ani technologii, przodują jednak w wyścigu technologicznym. Żyjąc krócej niż większość ras i mając zacięcie do majsterkowania, ludzie prawdopodobnie liczą najbardziej na szybki zwrot z inwestycji, jaki obiecuje technologia.}
+{771}{Ludzie nie otrzymują specjalnych modyfikatorów do cech i zdolności. To zdecydowanie najliczniejsza i najszerzej rozprzestrzeniona rasa w Arcanum; ludzkie miasta i królestwa są liczne na całym świecie. Z innymi rasami ludzie utrzymują równie wiele kontaktów, co gnomy i są w stanie krzyżować się z każdą z pozostałych ras (stąd półelfy, półogry i półorki). Nie mając wrodzonych predyspozycji w kierunku magii ani technologii, przodują jednak w wyścigu technologicznym. Żyjąc krócej niż większość ras i mając zacięcie do majsterkowania, ludzie prawdopodobnie liczą najbardziej na szybki zwrot z inwestycji, jaki obiecuje technologia.}
+// Dwarves
+{772}{}
+{773}{Postać otrzymuje +1 do siły, +1 do kondycji, 15% do zdolności technologicznych oraz +2 do wszystkich umiejętności technicznych.  Traci za to 1 punkt charyzmy i zręczności, a także jest poszkodowana, jeżeli chodzi o magię - jej czary kosztują dwa razy więcej.  Krasnoludzcy mężczyźni są niscy, krępi i brodaci, choć bardzo szerocy i tędzy jak na swój wzrost, zazwyczaj są muskularni, nie tłuści. Krasnoludy to ciężko pracujące, dumne istoty, które wydają się być całkowicie pozbawione poczucia humoru - pomimo tego, większość z nich lubi napić się dobrego miodu.  Krasnoludy szybko wydają sądy i szybko wpadają w gniew. Nie lubią elfów, lecz szanują ludzi i gnomy.}
+// Elves
+{774}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 punkty kondycji, 1 punkt siły i 2 stopnie wszystkich umiejętności technicznych.  Elfy są smukłe i blade. Posiadają naturalną, egzotyczną urodę, która jest przedmiotem zawiści pośród innych ras.  Elfy są urodzonymi filozofami, marzycielami i poetami Arcanum. Najchętniej żyją blisko lasów i rzek, spędzając czas na zabawach, śpiewach i dyskusjach. Elfy bywają aroganckie w stosunku do innych ras, ale szczególnie nie trawią krasnoludów.}
+{775}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 punkty kondycji, 1 punkt siły i 2 stopnie wszystkich umiejętności technicznych.  Elfy są smukłe i blade. Posiadają naturalną, egzotyczną urodę, która jest przedmiotem zawiści pośród innych ras.  Elfy są urodzonymi filozofami, marzycielami i poetami Arcanum. Najchętniej żyją blisko lasów i rzek, spędzając czas na zabawach, śpiewach i dyskusjach. Elfy bywają aroganckie w stosunku do innych ras, ale szczególnie nie trawią krasnoludów.}
+// Half-Elves
+{776}{Postać zyskuje +1 do zręczności i urody, a także +5% do zdolności magicznych, ale traci 1 punkt kondycji i 1 stopień wszystkich umiejętności technicznych. Budową i wyglądem półelfy przypominają bardziej swoich ludzkich rodziców, chociaż niektóre mają spiczaste uszy i blade, delikatne elfie rysy. Niektóre półelfy zachowują się jak ludzie, inne jak elfy, lecz większość z nich ma małą słabość - uwielbiają spędzać czas na świeżym powietrzu. Półelfy z reguły nie bywają aroganckie jak elfy, przez co zazwyczaj są lubiane.}
+{777}{Postać zyskuje +1 do zręczności i urody, a także +5% do zdolności magicznych, ale traci 1 punkt kondycji i 1 stopień wszystkich umiejętności technicznych. Budową i wyglądem półelfy przypominają bardziej swoich ludzkich rodziców, chociaż niektóre mają spiczaste uszy i blade, delikatne elfie rysy. Niektóre półelfy zachowują się jak ludzie, inne jak elfy, lecz większość z nich ma małą słabość - uwielbiają spędzać czas na świeżym powietrzu. Półelfy z reguły nie bywają aroganckie jak elfy, przez co zazwyczaj są lubiane.}
+// Gnomes
+{778}{Postać otrzymuje +2 do siły woli, 2 stopnie Targowania się oraz +10 do każdej negatywnej reakcji, lecz otrzymuje karę -2 do kondycji.  Gnomy mają niski wzrost i bardzo duże nosy. Chociaż zazwyczaj nie mają nadwagi, w dojrzałym wieku często zyskują okrągły brzuszek.  Gnomy to pracowita rasa, czująca się jak w domu zarówno w miastach, jak i pod ziemią czy w lasach.  Ponieważ dobrze dogadują się z większością innych ras i ponadto uwielbiają złoto, zazwyczaj zostają kupcami i handlarzami. Podobnie jak ludzie, nie mają żadnych szczególnych predyspozycji do magii czy technologii. Mogą używać obu, lecz najczęściej od obu stronią.}
+{779}{Postać otrzymuje +2 do siły woli, 2 stopnie Targowania się oraz +10 do każdej negatywnej reakcji, lecz otrzymuje karę -2 do kondycji.  Gnomy mają niski wzrost i bardzo duże nosy. Chociaż zazwyczaj nie mają nadwagi, w dojrzałym wieku często zyskują okrągły brzuszek.  Gnomy to pracowita rasa, czująca się jak w domu zarówno w miastach, jak i pod ziemią czy w lasach.  Ponieważ dobrze dogadują się z większością innych ras i ponadto uwielbiają złoto, zazwyczaj zostają kupcami i handlarzami. Podobnie jak ludzie, nie mają żadnych szczególnych predyspozycji do magii czy technologii. Mogą używać obu, lecz najczęściej od obu stronią.}
+// Halflings
+{780}{Postać otrzymuje +2 do zręczności, 2 stopnie Skradania się, 1 stopień Uników i +5% do szansy na trafienie krytyczne, kosztem -3 do siły.  Niziołki to niski lud, niższy nawet od gnomów i krasnoludów. Uwielbiają gotować i jeść, przez co mają skłonności do nadwagi. Nie noszą butów, gdyż ich owłosione stopy mają twardą podeszwę - co oznacza także, że potrafią być bardzo ciche, jeśli tego sobie życzą.  Niziołki są spokojnym, wiejskim ludem, który raczej nie para się ani magią, ani technologią, choć nic nie zabrania im się tym zajmować. Inne rasy uważają je za leniwe, ale pomimo tego są ogólnie lubiane.}
+{781}{Postać otrzymuje +2 do zręczności, 2 stopnie Skradania się, 1 stopień Uników i +5% do szansy na trafienie krytyczne, kosztem -3 do siły.  Niziołki to niski lud, niższy nawet od gnomów i krasnoludów. Uwielbiają gotować i jeść, przez co mają skłonności do nadwagi. Nie noszą butów, gdyż ich owłosione stopy mają twardą podeszwę - co oznacza także, że potrafią być bardzo ciche, jeśli tego sobie życzą.  Niziołki są spokojnym, wiejskim ludem, który raczej nie para się ani magią, ani technologią, choć nic nie zabrania im się tym zajmować. Inne rasy uważają je za leniwe, ale pomimo tego są ogólnie lubiane.}
+// Half-Orcs
+{782}{Postać zyskuje +1 do kondycji, +1 do siły, 2 stopnie do umiejętności Walka i Uniki oraz dodatkowe +10% do odporności na zatrucia, lecz traci 2 punkty urody i charyzmy.  Półorki są zazwyczaj owocem bardzo krótkiego związku między chętnym, orkowym ojcem i niechętną, ludzką matką.  To sprawia, że półorki są pogardzanym elementem ludzkiej populacji. Większość półorków mogłaby uchodzić za ludzi (chociaż okropnie brzydkich), ale zazwyczaj mają jakąś cechę, która zdradza ich orkowe pochodzenie (zadarty nos, nadmierne owłosienie, okropny charakter) czujnemu obserwatorowi. Są często dyskryminowane przez ludzi, którzy odkryją ich pochodzenie. Półorki są porywcze i okrutne jak ich orkowi rodzice. Niektóre nauczyły się kontrolować złość, ale to zazwyczaj oznacza, że zamiast zaatakować od razu, uknują plan zemsty.}
+{783}{Postać zyskuje +1 do kondycji, +1 do siły, 2 stopnie do umiejętności Walka i Uniki oraz dodatkowe +10% do odporności na zatrucia, lecz traci 2 punkty urody i charyzmy.  Półorki są zazwyczaj owocem bardzo krótkiego związku między chętnym, orkowym ojcem i niechętną, ludzką matką.  To sprawia, że półorki są pogardzanym elementem ludzkiej populacji. Większość półorków mogłaby uchodzić za ludzi (chociaż okropnie brzydkich), ale zazwyczaj mają jakąś cechę, która zdradza ich orkowe pochodzenie (zadarty nos, nadmierne owłosienie, okropny charakter) czujnemu obserwatorowi. Są często dyskryminowane przez ludzi, którzy odkryją ich pochodzenie. Półorki są porywcze i okrutne jak ich orkowi rodzice. Niektóre nauczyły się kontrolować złość, ale to zazwyczaj oznacza, że zamiast zaatakować od razu, uknują plan zemsty.}
+// Half-Ogres
+{784}{}
+{785}{Postać zyskuje +4 do siły i 10% do odporności na obrażenia, lecz za to traci 1 punkt urody, 4 punkty inteligencji i 2 stopnie Skradania się.  Półogry są na pół ludźmi, na pół ogrami, co jest raczej rzadką kombinacją. Są olbrzymie i ciężkie, dlatego też nie mogą nosić większości zbroi ani używać niektórych przedmiotów technologicznych. Z wyglądu przypominają swych ogrzych rodziców, lecz nie są aż tak brutalne. Trudno je rozzłościć i zdają się być łagodne w stosunku do mniejszych od siebie. Jako ochroniarze bronią podopiecznych aż do śmierci. Ze względu na ich rozmiary rzadko spotykają się z jawną dyskryminacją w ludzkich miastach.}
+// Dark Elves
+{786}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 stopnie wszystkich umiejętności technicznych. Mroczne Elfy to dzikie elfy Arcanum, które wybierają życie głęboko w elfim lesie i rzadko wychodzą na zewnątrz, aby uczestniczyć w sprawach świata. Zasadniczo przypominają zwykłe elfy pod względem wyglądu i budowy, ale nie cierpią na żadne fizyczne wady. Ze względu na ich ekstremalne przekonania ich charakter nigdy nie może przekroczyć -10.}
+{787}{Postać zyskuje +1 do zręczności, siły woli i urody, a także 15% do zdolności magicznych, ale traci 2 stopnie wszystkich umiejętności technicznych. Mroczne Elfy to dzikie elfy Arcanum, które wybierają życie głęboko w elfim lesie i rzadko wychodzą na zewnątrz, aby uczestniczyć w sprawach świata. Zasadniczo przypominają zwykłe elfy pod względem wyglądu i budowy, ale nie cierpią na żadne fizyczne wady. Ze względu na ich ekstremalne przekonania ich charakter nigdy nie może przekroczyć -10.}
+// Ogres
+{788}{}
+{789}{Postać zyskuje +6 do siły i dodatkowe 20% do odporności na obrażenia, lecz traci 6 punktów urody, 6 punktów inteligencji i 3 stopnie Skradania się. Ogry są bardzo dużymi i silnymi humanoidami, potomkami pradawnych olbrzymów. Nie są ani szczególnie inteligentne, ani cywilizowane, choć zwykle znają przynajmniej kilka słów wspólnej mowy. Ponieważ są powolne w myśleniu, nie wykazują magicznych uzdolnień, jakimi odznaczali się ich olbrzymi przodkowie. W dziczy ogry zdają się żyć samotnie. Gdy mogą, wybierają górzyste okolice i zazdrośnie strzegą swojego terytorium. Często prowadzi to do konfliktów z krasnoludami, które także wybierają życie w górach. Zdarzało się również, że samotne ogry podporządkowywały sobie pojedyncze plemiona orków, zdobywając władzę dzięki przewadze siły.}
+// Orcs
+{790}{}
+{791}{Postać zyskuje +2 do kondycji, +2 do siły, 2 stopnie do umiejętności Walka i Uniki oraz dodatkowe +20% do odporności na zatrucia, lecz traci 4 punkty urody, 4 punkty charyzmy i 1 punkt inteligencji. Orkowie to szybko-rozmnażająca, podle-usposobiona rasa mieszańców, zdolna krzyżować się z dowolną inną rasą, z wyjątkiem elfów, aczkolwiek tylko z ludźmi tworzą rozpoznawalne hybrydy, pozostałe kombinacje tylko wydają się być orkami. Są nieco niżsi od ludzi, owłosieni i o niskim czole. Często mają cechy świń, takie jak pysk zamiast nosa lub kły wystające z ust. Orkowie są z natury ludźmi koczowniczymi, stale przemieszczającymi się z miejsca na miejsce. Uwielbiają technologię, głównie z uwagi na pistolety i inne bronie, ale często są zbyt głupi, aby wykorzystać technologię w większym stopniu.}
+
+
+// Background title
+{800}{Historia Postaci}
+
+
+// 2000-2999 Multiplayer MainMenu
+{2000}{Nazwa użytkownika}
+{2001}{Hasło}
+{2002}{Potwierdź hasło}
+{2003}{Wpisz poniżej swój adres e-mail, jeśli chcesz otrzymywać informacje i aktualizacje dotyczące Arcanum i innych gier (musisz mieć więcej niż 13 lat, aby podać adres e-mail).}
+{2004}{Połączenie}
+{2005}{Nowe konto WON}
+{2006}{Poziom}
+{2007}{Hasła się nie zgadzają.}
+{2008}{Nie można utworzyć konta, ponieważ już istnieje.}
+{2010}{Wszystko OK}
+{2011}{Nieprawidłowe hasło}
+{2012}{Nie ma takiego konta}
+{2020}{SI: %02d}
+{2021}{ZR: %02d}
+{2022}{KN: %02d}
+{2023}{UR: %02d}
+{2024}{IN: %02d}
+{2025}{PE: %02d}
+{2026}{SW: %02d}
+{2027}{CH: %02d}
+{2028}{Poziom: %d}
+{2029}{Charakter: %d}
+{2030}{Uzdolnienie: %s %d}
+{2031}{Całkowity Atak: %d}
+{2032}{Całkowita Obrona: %d}
+{2033}{Magia}
+{2034}{Technologia}
+{2035}{ }
+{2040}{Wiadomość Dnia}
+{2050}{Czy na pewno chcesz usunąć %s?}
+{2051}{BŁĄD! Informacja o pliku dla wybranej postaci jest niedostępna! Nie można usunąć.}
+{2052}{Nie można nawiązać połączenia z serwerami internetowymi.}
+
+{2100}{Serwer odmówił dołączenia. Być może jest pełny.}
+{2110}{Menu Główne}
+{2111}{Czat}
+{2112}{Załóż Grę}
+{2120}{M}
+{2121}{C}
+{2122}{H}
+
+// 2200-2299 - ServerList strings
+{2200}{Menu Główne}
+{2201}{Czat}
+{2202}{Załóż Grę}
+{2205}{Kliknij, by dołączyć}
+{2206}{Nie znaleziono modułu}
+{2207}{Wpisz hasło}
+{2208}{Oczekiwanie na dołączenie}
+{2209}{Dołączenie nie powiodło się}
+
+{2210}{Nazwa}
+{2211}{Typ}
+{2212}{Ping}
+{2213}{Gracze}
+{2214}{Czas działania}
+
+{2220}{Wszystkie}
+{2221}{FFA}
+{2222}{Współpraca}
+{2223}{Gra Fabularna}
+{2224}{W zakładkach}
+
+{2230}{Moduł: %s}
+{2231}{Poziom: %d-%d}
+{2232}{Zabijanie graczy: %s}
+{2233}{Obrażenia od sojuszników: %s}
+{2234}{Czat prywatny: %s}
+{2235}{Gracze: %d(%d)}
+{2236}{Więcej...}
+{2237}{Typ: %s}
+{2238}{WŁĄCZONY}
+{2239}{WYŁĄCZONY}
+{2240}{Łączę z serwerem...}
+{2241}{Oczekuję zgody od serwera...}
+{2242}{Nie można połączyć się z serwerem.
+Przerywam próbę połączenia.}
+
+// this really should be 2210 but 2210 was already taken so, I'm
+// jumping around a little bit here
+{2250}{Nieprawidłowe hasło.}
+{2290}{Podane hasło jest nieprawidłowe.}
+{2291}{Masz blokadę dostępu do tego serwera. Nie możesz dołączyć.}
+{2292}{Twoja wersja protokołu różni się od wersji serwera.}
+{2293}{Nie spełniasz wymaganych kryteriów dołączenia do gry lub taki gracz już istnieje.}
+
+// 2300 - 2399 : Start Server Strings
+{2300}{Nazwa gry}
+{2301}{Moduł}
+{2302}{Typ}
+{2303}{Maksymalna Liczba Graczy}
+{2304}{Minimalna Liczba Graczy}
+{2305}{Minimalny Poziom}
+{2306}{Maksymalny Poziom}
+{2307}{Hasło}
+{2308}{Czat prywatny}
+{2309}{Maks. liczba zapisanych postaci}
+{2310}{Zabijanie graczy}
+{2311}{Obrażenia od sojuszników}
+{2312}{Automatyczne Dołączanie}
+{2313}{Automatyczne wyposażanie}
+{2314}{Współdzielenie kluczy}
+{2320}{Wszyscy przeciw wszystkim}
+{2321}{Współpraca}
+{2322}{Gra Fabularna}
+{2330}{Wyłączone}
+{2331}{Włączone}
+{2332}{Nie znaleziono modułów}
+{2333}{Kliknij, aby uruchomić serwer}
+{2334}{Pobliże}
+
+{2350}{Włączone}
+{2351}{Wyłączone}
+
+// 2400-2499 : Chat Strings
+{2400}{Utwórz pokój}
+{2401}{Nazwa pokoju}
+{2402}{Hasło}
+
+// Options Buttons
+{4000}{Gra}
+{4001}{Obraz}
+{4002}{Dźwięk}
+{4003}{Gotowe}
+// Options Buttons -- Hotkeys
+{4010}{G}
+{4011}{V}
+{4012}{S}
+{4013}{D}
+
+// Combat Options Buttons
+{4100}{Walka Turowa}
+{4101}{Walka Automatyczna}
+{4102}{Zawsze biegnij}
+{4103}{Komunikaty nad postaciami}
+{4104}{Szybka Walka Turowa}
+{4105}{Filtr Przemocy}
+
+
+// Load/Save Game Messages
+{5000}{Gra została pomyślnie wczytana.}
+{5001}{Uszkodzony zapis gry!  Wczytywanie nie powiodło się!}
+{5002}{Gra została pomyślnie zapisana.}
+{5003}{Uszkodzony zapis gry!  Zapisywanie nie powiodło się!}
+
+{5004}{Niezgodność wersji!}
+{5005}{Pusty}
+
+{5010}{Utwórz nowy zapis}
+// Load/Save Info
+{5050}{Nieznana lokacja.}  // An area unknown
+{5051}{Poziom %d}  // Player's Level
+{5055}{Nowy}  // Create a New Save Game Slot
+{5056}{Automatyczny Zapis}  // Auto-Save Save Game Slot
+{5057}{Szybki Zapis}  // Quick-Save Save Game Slot
+{5058}{Miejsce na Zapis}  // Auto-Save Save Game Slot
+
+{5060}{Zapisuję...}
+{5061}{Wczytuję...}
+{5062}{Gra została zapisana.}
+{5063}{Gra została wczytana.}
+{5064}{Czy na pewno chcesz nadpisać zapis gry?}
+{5065}{Nie można zapisać gry w trakcie walki turowej poza własną turą.}
+
+// Quit Dialog Text
+{5100}{Czy na pewno chcesz zakończyć grę?}
+
+// Delete Save game Text
+{5150}{Czy na pewno chcesz usunąć zapis?}
+
+
+// Misc Messages
+{6000}{Proszę czekać}  // Used for waiting screen
+
+
+// Hover-Help Messages:
+{6999}{Akcja:}
+// PickPregen
+{7000}{Wyświetl portret}
+{7001}{Wyświetl opis}
+{7002}{Poprzedni Ekran}
+{7003}{Następny Ekran}
+
+{7010}{Poprzednia Historia}
+{7011}{Następna Historia}
+{7012}{Standardowe Portrety}
+{7013}{Własne Portrety}
+
+{7020}{Wczytaj Grę}
+{7021}{Zapisz Grę}
+{7022}{Usuń Zapis}
+
+{7025}{Przełącz wyświetlanie informacji}
+
+// 10000-11000
+// Chat Messages and Help
+{10000}{Plik pomocy czatu Arcanum i WON.net}
+{10001}{KOMENDY CHATU:}
+{10002}{/AFK - Oznacza cię jako AFK (Away From Keyboard - Z Dala Od Klawiatury).}
+{10003}{/BAN <imię> <czas> - Odbiera dostęp klientowi, czas może być dowolną dodatnią liczbą}
+{10004}{                     po której następuje D dla dni, H dla godzin, M dla minut.}
+{10005}{/JOIN <nazwa lub numer> - Dołącza do kanału określonego nazwą lub numerem.}
+{10006}{/HELP - Wyświetla tę wiadomość.}
+{10007}{/I <imię> - Ignoruje lub odignorowuje klienta.}
+{10008}{/ME <wiadomość> - Służy do wyrażania emocji.}
+{10009}{: <wiadomość> - Patrz komenda /ME.}
+{10010}{/MOD - Zmienia status moderatora.}
+{10011}{/MUTE <imię> <czas> - Ucisza klienta. Czas ma taki sam format jak w komendzie "ban".}
+{10012}{/UNMUTE <imię> - Anuluje komendę MUTE.}
+{10013}{/W <imię> <wiadomość> - Szept. Wysyła prywatną wiadomość do jednego odbiorcy.}
+{10014}{/WHO - Wyświetla wszystkich klientów obecnych w pokoju czatu.}
+{10015}{W przeciwnym razie cały tekst trafia na kanał, na którym się obecnie znajdujesz.}
+
+{10050}{Nie można wejść do pokoju %d.}
+{10051}{Nie można wejść do pokoju %s.}
+{10052}{Nieznany pokój %s.}
+{10053}{Nieznane polecenie. Spróbuj /HELP.}
+{10054}{%s wszedł do pokoju.}
+{10055}{%s opuścił pokój.}
+{10056}{Połączono z serwerem czatu %s (%s)}
+{10057}{Nie można połączyć się z serwerem czatu %s (%s)}
+{10058}{Brak dostępnych serwerów czatu. Spróbuj połączyć się ponownie później.}
+{10059}{Brak dostępnych pokoi czatu. Spróbuj połączyć się ponownie później.}
+{10060}{Dołączono do pokoju %s (%d)}
+{10061}{Nie można wejść do pokoju %s (%d)}
+{10062}{Nikogo nie ma w tym pokoju? Dziwne, a co z TOBĄ?!}
+{10063}{Nie można pobrać listy osób obecnych w pokoju czatu.}
+{10064}{Nie można utworzyć pokoju.}
+
+// Local (non-WON) chat commands
+{10100}{JOIN}
+{10101}{HELP}
+{10102}{WHO}
+{10103}{}
+
+// Chat flags as text
+{10200}{*Moderator*}
+{10201}{(Wyciszony)}
+{10202}{} // naughty word filter off
+{10203}{(AFK)}
+{10204}{} // no firewall
+{10205}{}
+{10206}{}
+{10207}{}
+{10208}{}
+{10209}{}
+{10210}{}
+{10211}{}
+{10212}{}
+{10213}{}
+{10214}{}
+{10215}{}
+{10216}{}
+{10217}{}
+{10218}{}
+{10219}{}
+{10220}{}
+{10221}{}
+{10222}{}
+{10223}{}
+{10224}{}
+{10225}{}
+{10226}{}
+{10227}{}
+{10228}{}
+{10229}{}
+{10230}{}
+{10231}{}
+
+//     10232 + (flag * 2)
+// and 10232 + (flag * 2) + 1
+// are the toggle on/off of the flags listed above
+
+{10232}{%s jest teraz moderatorem kanału.}
+{10233}{%s nie jest już moderatorem kanału.}
+{10234}{Wyciszono %s.}
+{10235}{%s może znów swobodnie mówić. Nie jest już wyciszony.}
+{10236}{}// dirty word filter on
+{10237}{}// dirty word filter off
+{10238}{%s jest teraz z dala od klawiatury.}
+{10239}{%s jest z powrotem.}
+{10240}{}// firewall on
+{10241}{}// firewall off

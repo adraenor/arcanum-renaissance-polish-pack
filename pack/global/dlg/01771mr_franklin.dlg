@@ -1,0 +1,49 @@
+{1}{}{Witam...}{}{}{}{}
+{2}{Pan Franklin?}{}{5}{lf1 0}{19}{}
+{3}{Pan Franklin?}{}{-4}{lf1 0}{19}{}
+{4}{Pan Franklin?}{}{5}{lf2 1, lf3 0}{41}{}
+{5}{Pan Franklin?}{}{-4}{lf2 1, lf3 0}{41}{}
+{6}{Pan Franklin?}{}{5}{lf3 1}{45}{}
+{7}{Pan Franklin?}{}{-4}{lf3 1}{45}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{Pan Franklin?}{}{5}{QU1129 3}{49}{}
+{10}{Pan Franklin?}{}{-4}{QU1129 3}{49}{}
+{19}{}{Oooo! Czy jesteś dziewczyną od Lil? [Zwilża wargi językiem]}{}{}{}{}
+{20}{Eee... taaa.}{}{5}{QU1129 2}{25}{}
+{21}{Tak.}{}{5}{QU1129 2}{25}{}
+{22}{Taa.. ja ona.}{}{-4}{QU1129 2}{25}{}
+{23}{}{}{}{}{}{}
+{24}{}{Nieee! Pomocy! Pomocy!}{}{}{}{}
+{25}{}{Och! Co za odkrycie! Co za odkrycie! Lil wspaniale się tym razem spisała. Będziemy się razem wspaniale bawić! [Zaciera swoje wielkie, szorstkie dłonie]}{}{}{}{re 75, lf1 1}
+{26}{Hę... Tak. Zaczynajmy, w porządku?}{}{5}{}{33}{}
+{27}{Z pewnością...}{}{5}{}{33}{}
+{28}{Hm... jedną chwilkę...}{}{5}{}{36}{}
+{29}{Hę... Taa. Chodź... My zaczynać.}{}{-4}{}{33}{}
+{30}{Taa, na pewno...}{}{-4}{}{33}{}
+{31}{Hm... jedną chwilkę...}{}{-4}{}{36}{}
+{32}{}{}{}{}{}{}
+{33}{}{Ach... i taka chętna! ...Tak. Zaczynajmy. Proszę... rozbierz się, moja śliczna.}{}{}{}{}
+{34}{Tak, panie Franklin. [Zacznij się dla niego rozbierać]}{}{1}{}{-5}{QU1129 3}
+{35}{Hm... dobrze, panie Franklin. [Zacznij się dla niego rozbierać]}{}{1}{}{-5}{QU1129 3}
+{36}{}{O co chodzi?}{}{}{}{re 75}
+{37}{Eee... nieważne. Zaczynajmy, w porządku?}{}{5}{}{33}{}
+{38}{Hę... Nie mogę, przepraszam...}{}{5}{}{0}{lf2 1}
+{39}{Em... eee... Chodź... My zaczynać.}{}{-4}{}{33}{}
+{40}{Hę... Ja nie zrobić to... Przykro.}{}{-4}{}{0}{lf2 1}
+{41}{}{Więc wróciłaś, co? Czy tym razem jesteś gotowa?}{}{}{}{}
+{42}{Tak, zaczynajmy.}{}{5}{}{33}{}
+{43}{Taa. Chodź... My zaczynać.}{}{-4}{}{33}{}
+{44}{F:}{}{1}{}{0}{lf3 1}
+{45}{}{Zejdź mi z oczu, dziwko. Nie znoszę takiego kretyńskiego zachowania! Lil dowie się o twoim zachowaniu, możesz być tego pewna!}{}{}{}{}
+{46}{Nie mów do mnie w ten sposób, zboczeńcu! Jeszcze cię dopadnę!}{}{5}{}{}{co, fl 24}
+{47}{Ty nie mówić tak do mnie! Ja ci jeszcze pokazać!}{}{-4}{}{}{co, fl 24}
+{48}{E:}{}{1}{}{0}{}
+{49}{}{[Wzdychając z zadowoleniem] Już starczy, kotku. Trzy razy to wystarczająco dużo, żeby zadowolić każdego mężczyznę! Wyzwoliłaś we mnie zwierzę. Wracaj do Lil. To była doskonała robota. Do widzenia.}{}{}{}{}
+{50}{E...tak, proszę pana. Do widzenia.}{}{5}{}{0}{}
+{51}{Hę... Taa. Pa pa.}{}{-4}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Uff! Ty świnio! Wychodzę... i udaję się prosto do wanny!}{}{5}{}{55}{}
+{54}{Uff! Ty świnio! Ja iść... po kąpiel!}{}{-4}{}{55}{}
+{55}{}{[Odsyła cię ruchem ręki] Nie... Starczy już tych kaprysów. Jestem zmęczony. Do widzenia.}{}{}{}{}
+{56}{Aach! [wypadasz z pokoju]}{}{1}{}{0}{}
+

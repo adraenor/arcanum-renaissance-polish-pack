@@ -1,0 +1,54 @@
+{1}{Stać. Co tu robisz?}{Stać. Co tu robisz?}{}{}{}{}
+{2}{Chcę się zobaczyć z Arronaksem. Z drogi.}{}{5}{gf2029 0}{10}{}
+{3}{Ja przyjść do Aro-naksa...}{}{-4}{gf2029 0}{10}{}
+{4}{Chcę się zobaczyć z Arronaksem. Wzywał mnie...}{}{5}{gf2029 1}{}{}
+{5}{Ja tu zobaczyć Aro-naksa. On mnie wezwać...}{}{-4}{gf2029 1}{}{}
+{6}{Nic konkretnego. Pójdę więc.}{}{5}{}{0}{}
+{7}{Już sobie iść...}{}{-4}{}{0}{}
+{10}{[Strażnik wydaje się speszony, zaskoczony twoją agresją.] Eee... t-tak, oczywiście. Powiedziano nam, że mamy oczekiwać gości. Arronax jest w środku. Wejdź śmiało i z nim porozmawiaj...}{[Strażnik wydaje się speszony, zaskoczony twoją agresją.] Eee... t-tak, oczywiście. Powiedziano nam, że mamy oczekiwać gości. Arronax jest w środku. Wejdź śmiało i z nim porozmawiaj...}{}{}{}{}
+{11}{Dziękuję i miłego dnia.}{}{5}{}{0}{lf1 1}
+{12}{Dobra!}{}{-4}{}{0}{lf1 1}
+{15}{Tak? Czego chcesz?}{Tak? Czego chcesz?}{}{}{}{}
+{16}{Masz rozkaz, aby dać mi klucz do więzienia Arronaksa...}{}{5}{ps 16}{25}{}
+{17}{Masz rozkaz, aby dać mi klucz do więzienia Arronaksa...}{}{5}{ps -15}{70}{lf2 1}
+{18}{Wiem, że masz klucz do więzienia Arronaksa. Oddaj go...}{}{5}{}{70}{lf2 1}
+{19}{Nic. Przepraszam, że przeszkadzam...}{}{5}{}{0}{}
+{25}{[Strażnik patrzy na ciebie z wyraźnym powątpiewaniem.] Nie dostałem takiego rozkazu od Kerghana. Mam jasno określone zadanie: pod żadnym pozorem nie wolno mi pozwolić Arronaksowi wyjść. Jeśli Kerghan zmienił rozkazy, będzie musiał przyjść tu osobiście, żeby mnie o tym powiadomić.}{[Strażnik patrzy na ciebie z wyraźnym powątpiewaniem.] Nie dostałem takiego rozkazu od Kerghana. Mam jasno określone zadanie: pod żadnym pozorem nie wolno mi pozwolić Arronaksowi wyjść. Jeśli Kerghan zmienił rozkazy, będzie musiał przyjść tu osobiście, żeby mnie o tym powiadomić.}{}{}{}{}
+{26}{Taaak... w takim razie zwalniam cię z twojego posterunku.}{}{5}{}{55}{}
+{27}{Chyba nie rozumiesz. Czy masz pojęcie, kim ja jestem?}{}{5}{}{30}{}
+{28}{W takim razie idę...}{}{5}{}{0}{}
+{30}{[Strażnik rozgląda się, wyraźnie zmieszany.] Tak, oczywiście... Kazano mi na ciebie czekać i wpuścić cię do środka. Ale Kerghan nie mówił nic o oddaniu ci klucza. Jakiż mógłby mieć do tego powód?}{[Strażnik rozgląda się, wyraźnie zmieszany.] Tak, oczywiście... Kazano mi na ciebie czekać i wpuścić cię do środka. Ale Kerghan nie mówił nic o oddaniu ci klucza. Jakiż mógłby mieć do tego powód?}{}{}{}{}
+{31}{Nie będę prosić jeszcze raz. Kerghanowi nie spodoba się, że będzie musiał tu przyjść...}{}{5}{}{35}{}
+{32}{Chce osobiście pomówić z Arronaksem...}{}{5}{}{60}{}
+{33}{Naprawdę muszę już iść...}{}{5}{}{0}{}
+{35}{M-Musisz zrozumieć moją sytuację... Nie wiem... to znaczy... dlaczego...?}{M-Musisz zrozumieć moją sytuację... Nie wiem... to znaczy... dlaczego...?}{}{}{}{}
+{36}{Wygląda na to, że Kerghan zmienił zdanie...}{}{5}{}{65}{}
+{37}{Nic już nie mów. Pogadasz z Kerghanem, jak tu przyjdzie.}{}{5}{}{40}{}
+{38}{Dobra, nieważne. W takim razie idę.}{}{5}{}{0}{}
+{40}{Czekaj! Jestem lojalnym sługą! Ja tylko próbuję wypełniać obowiązki...}{Czekaj! Jestem lojalnym sługą! Ja tylko próbuję wypełniać obowiązki...}{}{}{}{}
+{41}{I najwyraźniej przesadziłeś. Życzę powodzenia...}{}{5}{}{45}{}
+{45}{Nie! Masz... weź go. [Daje ci kryształowy amulet.] Oczywiście, po prostu byłem ostrożny. Czy to może zostać między nami? Nie chciałbym, żeby Kerghan pomyślał, że wątpiłem w jego osąd...}{Nie! Masz... weź go. [Daje ci kryształowy amulet.] Oczywiście, po prostu byłem ostrożny. Czy to może zostać między nami? Nie chciałbym, żeby Kerghan pomyślał, że wątpiłem w jego osąd...}{}{}{}{}
+{46}{Oczywiście. Cenię twoją dyskrecję...}{}{5}{}{48}{}
+{48}{Oczywiście wiesz, jak to działa. Bądź bardzo ostrożny... Z Warvenem nie ma żartów. I jeszcze raz dziękuję za cierpliwość...}{Oczywiście wiesz, jak to działa. Bądź bardzo ostrożna... Z Warvenem nie ma żartów. I jeszcze raz dziękuję za cierpliwość...}{}{}{}{}
+{49}{Nie ma sprawy. Miłego dnia.}{}{5}{}{0}{lf3 1}
+{55}{O czym mówisz? Zwalniasz mnie z posterunku? Służę na nim od 500 lat. Dlaczego?}{Zwalniasz mnie z posterunku? Służę na nim od 500 lat. Dlaczego?}{}{}{}{}
+{56}{Chwila. Podważasz moje słowa? Czy masz pojęcie, kim ja jestem?}{}{5}{}{30}{}
+{57}{Kerghan pomyślał, że cię nagrodzi za... eee... dobre sprawowanie...}{}{5}{}{70}{lf2 1}
+{58}{Może jednak się mylę. Do widzenia.}{}{5}{}{0}{}
+{60}{Osobiście? Może to zrobić tutaj, a nie będzie ryzyka, że ten przeklęty elf wpadnie na pomysł wszczęcia awantury. To nie ma sensu...}{Osobiście? Może to zrobić tutaj, a nie będzie ryzyka, że ten przeklęty elf wpadnie na pomysł wszczęcia awantury. To nie ma sensu...}{}{}{}{}
+{61}{Nie będę prosić jeszcze raz. Kerghanowi nie spodoba się, że będzie tu musiał przyjść...}{}{5}{}{35}{}
+{62}{Eeee... wygląda na to, że wszystko zostało wybaczone...}{}{5}{}{70}{lf2 1}
+{63}{Może masz rację... Kontynuuj służbę...}{}{5}{}{0}{}
+{65}{Zmienił zdanie? Mistrz? Planuje podbój Arcanum od 2000 lat. Dlaczego miałby narazić te plany, kiedy są tak bliskie realizacji?}{Zmienił zdanie? Mistrz? Planuje podbój Arcanum od 2000 lat. Dlaczego miałby narazić te plany, kiedy są tak bliskie realizacji?}{}{}{}{}
+{66}{Sam go o to spytasz, kiedy przyjdzie się rozmówić właśnie Z TOBĄ...}{}{5}{}{40}{}
+{67}{Może zdał sobie sprawę, że błądził?}{}{5}{}{70}{lf2 1}
+{68}{Nie mam na to czasu. Idę stąd...}{}{5}{}{0}{}
+{70}{Wydaje mi się, że nie powinno cię tu być. Nie wracaj. Następnym razem gdy się do mnie odezwiesz, będę zmuszony cię zniszczyć...}{Wydaje mi się, że nie powinno cię tu być. Nie wracaj. Następnym razem gdy się do mnie odezwiesz, będę zmuszony cię zniszczyć...}{}{}{}{}
+{71}{Rozumiem. Obawiam się, że nie przypadają mi do gustu twoje czcze pogróżki...}{}{5}{}{}{co, fl 76}
+{72}{Oczywiście. Zatem żegnam...}{}{5}{}{0}{}
+{73}{Ty wydawać gupie odgłosy. Ja rozbić twoja głowa, żeby ucichły.}{}{-4}{}{}{co, fl 76}
+{74}{Eeee... dobra. Cześć.}{}{-4}{}{0}{}
+{76}{Ostrzegałem cię. Teraz zginiesz. Poznaj gniew Warvena...}{Ostrzegałem cię. Teraz zginiesz. Poznaj gniew Warvena...}{}{}{}{}
+{80}{Śmiało porozmawiaj z Arronaksem... Jest tuż za tymi drzwiami...}{Śmiało porozmawiaj z Arronaksem... Jest tuż za tymi drzwiami...}{}{}{}{}
+{83}{Jeszcze raz dziękuję za cierpliwość w tej sprawie...}{Jeszcze raz dziękuję za cierpliwość w tej sprawie...}{}{}{}{}
+

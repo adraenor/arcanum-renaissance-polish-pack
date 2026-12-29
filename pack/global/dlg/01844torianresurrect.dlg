@@ -1,0 +1,16 @@
+{1}{Aach! Śmierć znów została oszukana. I znów należą ci się podziękowania.}{Aach! Śmierć znów została oszukana. I znów należą ci się podziękowania.}{}{1}{}{}
+{2}{Nie ma o czym wspominać, naprawdę. Przyłączysz się do mnie znów?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{}
+{10}{[Klęka przed tobą.] Będzie dla mnie zaszczytem znów walczyć na pana służbie.}{[Klęka przed tobą.] Będzie dla mnie zaszczytem znów walczyć na pani służbie.}{}{2}{}{}
+{11}{Dobrze. Chodźmy.}{}{5}{}{-10}{}
+{12}{Dobrze. My teraz iść.}{}{-4}{}{-10}{}
+{15}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Ból śmierci nie jest dla mnie niczym nowym, ale mimo to będę wdzięczny za uwolnienie mnie.}{Ból śmierci nie jest dla mnie niczym nowym, ale mimo to będę wdzięczny za uwolnienie mnie.}{}{4}{}{}
+{25}{Wróciłeś, aby poprosić mnie, żebym się znowu do ciebie przyłączył?}{Wróciłaś, aby poprosić mnie, żebym się znowu do ciebie przyłączył?}{}{5}{}{}
+{26}{Tak, zrobisz to?}{}{5}{}{15}{jo 0 10}
+{27}{Ty przyłącz.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{Ponownie muszę ci podziękować za pomoc w ucieczce przed szponami śmierci.}{Ponownie muszę ci podziękować za pomoc w ucieczce przed szponami śmierci.}{}{6}{}{}
+

@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{39}{}
+{3}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{4}{Co tu sprzedajesz?}{}{5}{lf1 0}{47}{}
+{5}{Eee... Co ty tu mieć?}{}{-4}{lf1 0}{47}{}
+{6}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{7}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{8}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{9}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{10}{E:}{}{1}{}{0}{}
+{11}{Hej! Jesteś jednym z tych potężnych czarodziei? ...Ależ tak! To wielki zaszczyt pana poznać! Czy mogę w czymś pomóc?}{Hej! Jesteś jedną z tych potężnych czarodziejek? ...Ależ tak! To wielki zaszczyt panią poznać! Czy mogę w czymś pomóc?}{}{}{}{}
+{12}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{13}{Co tu sprzedajesz?}{}{5}{lf1 0}{47}{}
+{14}{Eee... Co ty tu mieć?}{}{-4}{lf1 0}{47}{}
+{15}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{16}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{17}{B:}{}{1}{}{39}{}
+{18}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{19}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{20}{E:}{}{1}{}{0}{}
+{21}{Już z powrotem? Rety! Muszę mieć lepsze towary, niż myślałem! Chyba podwyższę ceny dla stałych klientów, jeśli tak często będzie pan tu przychodził...}{Już z powrotem? Rety! Muszę mieć lepsze towary, niż myślałem! Chyba podwyższę ceny dla stałych klientów, jeśli tak często będzie pani tu przychodziła...}{}{}{}{}
+{22}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{23}{B:}{}{1}{}{39}{}
+{24}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{25}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{26}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{27}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{28}{E:}{}{1}{}{0}{}
+{29}{Hej! Jest pan jednym z tych znawców techniki, o których tyle się słyszy! Niesamowite! Nigdy bym nie pomyślał, że zobaczę kogoś takiego TUTAJ... Co JA mogę dla pana zrobić?}{Hej! Jest pani jedną z tych znawczyń techniki, o których tyle się słyszy! Niesamowite! Nigdy bym nie pomyślał, że zobaczę kogoś takiego TUTAJ... Co JA mogę dla pani zrobić?}{}{}{}{}
+{30}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{31}{Co tu sprzedajesz?}{}{5}{lf1 0}{47}{}
+{32}{Eee... Co ty tu mieć?}{}{-4}{lf1 0}{47}{}
+{33}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{34}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{35}{B:}{}{1}{}{39}{}
+{36}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{37}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{38}{E:}{}{1}{}{0}{}
+{39}{Podać panu coś jeszcze?}{Podać pani coś jeszcze?}{}{}{}{}
+{40}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{41}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{42}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{43}{B:}{}{1}{}{39}{}
+{44}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{45}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{46}{E:}{}{1}{}{0}{}
+{47}{Och... trochę tego, trochę tamtego. Nic wyszukanego. Mnóstwo rozmaitych drobiazgów. Wiadomo, sporo z nich jest zardzewiałych... Ale trochę czyszczenia i polerowania, i będą jak nowe, tak sądzę!}{Och... trochę tego, trochę tamtego. Nic wyszukanego. Mnóstwo rozmaitych drobiazgów. Wiadomo, sporo z nich jest zardzewiałych... Ale trochę czyszczenia i polerowania, i będą jak nowe, tak sądzę!}{}{}{}{lf1 1}
+{48}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{49}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{50}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{51}{B:}{}{1}{}{39}{}
+{52}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{53}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{54}{E:}{}{1}{}{0}{}
+{55}{Czego pan chce?}{Czego pani chce?}{}{}{}{}
+{56}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{57}{B:}{}{1}{}{39}{}
+{58}{Możesz coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{59}{Eee... Ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{60}{Czy możesz mnie wyszkolić do poziomu eksperckiego w naprawianiu?}{}{5}{tr12 -1}{39}{et12 63}
+{61}{Ja chcieć być ekspert od naprawianie.}{}{-4}{tr12 -1}{39}{et12 63}
+{62}{E:}{}{1}{}{0}{}
+{63}{Pewnie... Mogę to zrobić. Będzie to jednak pana kosztować... 500 monet. Ma pan tyle?}{Pewnie... Mogę to zrobić. Będzie to jednak panią kosztować... 500 monet. Ma pani tyle?}{}{}{}{}
+{64}{Tak. Proszę.}{}{5}{$$500}{69}{}
+{65}{Trochę drogo. Muszę zdobyć więcej gotówki.}{}{5}{$$-499}{39}{}
+{66}{Eee... dobra. Masz.}{}{-4}{$$500}{69}{}
+{67}{Eee... Ja zdobyć więcej moneta.}{}{-4}{$$-499}{39}{}
+{68}{F:}{}{1}{}{0}{}
+{69}{To bardzo miło z twojej strony, @pcname@. Dobra. Jesteś teraz ekspertem w naprawianiu rzeczy. Baw się dobrze! ...A, prawie zapomniałem... Jeśli chcesz zostać mistrzem, znajdź Maxima. Ma fabrykę niedaleko Kaladonu. To by było na tyle. Żegnam.}{To bardzo miło z twojej strony, @pcname@. Dobra. Jesteś teraz ekspertką w naprawianiu rzeczy. Baw się dobrze! ...A, prawie zapomniałem... Jeśli chcesz zostać mistrzynią, znajdź Maxima. Ma fabrykę niedaleko Kaladonu. To by było na tyle. Żegnam.}{}{}{}{$$-500, tr12 2, ru2171}
+{70}{Dziękuję.}{}{5}{}{39}{}
+{71}{Dzięki.}{}{-4}{}{39}{}
+{72}{E:}{}{1}{}{0}{}
+

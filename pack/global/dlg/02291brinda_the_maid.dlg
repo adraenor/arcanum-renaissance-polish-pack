@@ -1,0 +1,30 @@
+{1}{Witam pana. W cz-czym mogę panu pomóc?}{Witam panią. W czym mogę pani pomóc?}{}{}{}{}
+{2}{Tak. Czy mogę spytać, kim jesteś?}{}{5}{me 0}{8}{}
+{3}{Witaj, Brindo. Masz chwilę?}{}{5}{me 1}{16}{}
+{4}{Eee... cześć! Kto ty? }{}{-4}{me 0}{8}{}
+{5}{Cześć, Binda! Ja rozmawiać z tobą?}{}{-4}{me 1}{13}{}
+{6}{E:}{}{1}{me 1}{}{}
+{8}{T-tak, ja Brinda... to znaczy, ja JESTEM Brinda, pokojówka. [Z trudem dobiera słowa. Ma silny, orczy akcent.]}{T-tak, ja Brinda... to znaczy, ja JESTEM Brinda, pokojówka. [Z trudem dobiera słowa. Ma silny, orczy akcent.]}{}{}{}{}
+{9}{Rozumiem. Czy mogę ci zadać kilka pytań, Brindo?}{}{5}{}{16}{}
+{10}{Cześć! Ja ci zadać kilka pytań, Binda?}{}{-4}{}{13}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Wydaje się nie rozumieć twojego dziecinnego bełkotu.] Przykro mi, proszę pana. Ja nie mówić... to znaczy, NIE MÓWIĘ zbyt dobrze. Iść teraz...}{[Wydaje się nie rozumieć twojego dziecinnego bełkotu.] Przykro mi, proszę pani. Ja nie mówić... to znaczy, NIE MÓWIĘ zbyt dobrze. Iść teraz...}{}{}{}{}
+{14}{E:}{}{1}{}{0}{}
+{16}{O-oczywiście, proszę pana...}{O-oczywiście, proszę pani...}{}{}{}{}
+{17}{Gdzie znajdę pana Victora Miska?}{}{5}{gf2521 0, lf1 0}{20}{lf1 1}
+{18}{Mam kilka pytań dotyczących "Klątwy T'sen-Ang"...}{}{5}{gf2521 1, qa1052 1}{25}{}
+{19}{Nie mam w tej chwili więcej pytań, Brindo. Życzę miłego dnia... }{}{5}{}{0}{}
+{20}{[Wydaje się kulić na sam dźwięk pytania.] Ja... eee... pan do mnie o tym nie mówić. To znaczy, eee... może pan znaleźć panią Misk. Ona w drugi... Ona jest w drugim pokoju, proszę pana...}{[Wydaje się kulić na sam dźwięk pytania.] Ja... eee... pani do mnie o tym nie mówić. To znaczy, eee... może pani znaleźć panią Misk. Ona w drugi... Ona jest w drugim pokoju, proszę pani...}{}{}{}{}
+{21}{Znajdę ją. Dziękuję ci, Brindo.}{}{5}{}{0}{}
+{25}{[Wydaje się być bardzo zdenerwowana.] Eee... dlaczego pan pytać o tę złą książkę? Ta książka doprowadziła pana Miska do śmierci! Ja nie chcieć o niej mówić...}{[Wydaje się być bardzo zdenerwowana.] Eee... dlaczego pani pytać o tę złą książkę? Ta książka doprowadziła pana Miska do śmierci! Ja nie chcieć o niej mówić...}{}{}{}{}
+{26}{Badam tę sprawę z polecenia pani Misk...}{}{5}{}{28}{}
+{28}{Ach. Eee... C-co pan chce wiedzieć?}{Ach. Eee... C-co pani chce wiedzieć?}{}{}{}{}
+{29}{Wiesz, skąd pan Wales dowiedział się, że pan Misk ma tę książkę?}{}{5}{}{31}{}
+{31}{Nie... ja... [Rozgląda się przerażona.] Nic o tym nie wiem... to znaczy... Kocham pana i panią Misk... Nigdy nie zrobiłabym nic, co mogłoby się obrócić przeciwko nim... Ja... eee... [Wygląda na zmieszaną i nie jest w stanie znaleźć odpowiednich słów.]}{Nie... ja... [Rozgląda się przerażona.] Nic o tym nie wiem... to znaczy... Kocham pana i panią Misk... Nigdy nie zrobiłabym nic, co mogłoby się obrócić przeciwko nim... Ja... eee...[Wygląda na zmieszaną i nie jest w stanie znaleźć odpowiednich słów.]}{}{}{}{}
+{32}{Bardzo się bronisz, Brindo...}{}{5}{}{35}{}
+{33}{Wcale cię nie oskarżam. Czy wiesz o czymś, co mogłoby mi się przydać?}{}{5}{}{38}{}
+{35}{[Rozgląda się na boki, jąkając.] Ja nie... Ja już rozmawiać z policja! Ja nigdy nikomu krzywda nie robić! Nigdy! Grrrr! [W jej oczach błyska gniew.] Zostaw mnie w spokoju! Ja nie chcieć o tym więcej mówić!}{[Rozgląda się na boki, jąkając.] Ja nie... Ja już rozmawiać z policja! Ja nigdy nikomu krzywda nie robić! Nigdy! Grrrr! [W jej oczach błyska gniew.] Zostaw mnie w spokoju! Ja nie chcieć o tym więcej mówić!}{}{}{}{lf2 1}
+{36}{Jeszcze się zobaczymy, Brindo... Do widzenia... }{}{5}{}{0}{}
+{38}{[Trochę się uspokaja.] Eee... nic nie wiem... Tylko robię swoje... próbuję zarobić na rodzinę. [Czerwieni się; najwyraźniej denerwują ją twoje pytania.] Nic nie wiem, proszę pana. Chciałabym tylko, żeby pan Misk wrócił.}{[Trochę się uspokaja.] Eee... nic nie wiem... Tylko robię swoje... próbuję zarobić na rodzinę. [Czerwieni się; najwyraźniej denerwują ją twoje pytania.] Nic nie wiem, proszę pani. Chciałabym tylko, żeby pan Misk wrócił.}{}{}{}{lf2 1}
+{39}{Ja nie chcieć z panem mówić.}{Ja nie chcieć z panią mówić.}{}{}{}{}
+

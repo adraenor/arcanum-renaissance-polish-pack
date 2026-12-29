@@ -1,0 +1,24 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Gdzie są wszyscy? Wasza wioska jest trochę... pusta.}{}{5}{ re41}{20}{ }
+{3}{Chyba źle cię rozumiem...}{}{5}{re-40, ch10}{40}{re41 }
+{4}{Proszę wybaczyć moją obecność, szanowny panie. Nie chcę nikogo urazić.}{}{5}{re-40, ch-9}{50}{ }
+{5}{Odezwij się tak do mnie jeszcze raz, a gorzko tego pożałujesz.}{}{5}{re-40, sk2 12}{60}{re41 }
+{19}{E:}{}{1}{}{}{ }
+{20}{[Patrzy na ciebie podejrzliwie.] A po co ci ta informacja? I kim w ogóle jesteś?}{[Patrzy na ciebie podejrzliwie.] A po co ci ta informacja? I kim w ogóle jesteś?}{}{}{}{ }
+{21}{Jestem z Molochańskiej Ręki. To chyba zwykła ciekawość...}{}{5}{qb1025 3}{30}{ }
+{22}{Przyjacielu, należę do was. To zwykła ciekawość...}{}{5}{qu1025 4}{30}{ }
+{30}{Zatem wiesz, co chcemy osiągnąć. Trudno byłoby zrealizować nasze cele, gdybyśmy zostali w wiosce, prawda? Poza tym, gdyby nasi wrogowie dowiedzieli się, gdzie jest nasza wioska, to nie zawahaliby się przed atakiem. Lepiej nie gromadzić się liczniej niż potrzeba. Nie tylko dla naszego bezpieczeństwa, ale też po to, żeby nasze zadanie zostało wykonane.}{Zatem wiesz, co chcemy osiągnąć. Trudno byłoby zrealizować nasze cele, gdybyśmy zostali w wiosce, prawda? Poza tym, gdyby nasi wrogowie dowiedzieli się, gdzie jest nasza wioska, to nie zawahaliby się przed atakiem. Lepiej nie gromadzić się liczniej niż potrzeba. Nie tylko dla naszego bezpieczeństwa, ale też po to, żeby nasze zadanie zostało wykonane.}{}{}{}{ }
+{31}{Dziękuję za informację.}{}{5}{}{0}{ }
+{40}{Słyszałeś mnie. Czego chcesz? Nie mam całego dnia...}{Słyszałaś mnie. Czego chcesz? Nie mam całego dnia...}{}{}{}{ }
+{41}{Gdzie są wszyscy? Wasza wioska jest trochę... pusta.}{}{5}{}{20}{ }
+{42}{Chcę twojej śmierci...}{}{5}{}{0}{co }
+{49}{Zatem pozwolę ci już odejść. Do widzenia.}{}{5}{}{0}{ }
+{50}{Sama twoja obecność jest zniewagą. Czego ode mnie chcesz, ropucho?}{Sama twoja obecność jest zniewagą. Czego ode mnie chcesz, dziewko?}{}{}{}{ }
+{51}{Gdzie są wszyscy? Wasza wioska jest trochę... pusta.}{}{5}{}{20}{ }
+{52}{Chcę twojej śmierci...}{}{5}{}{0}{co }
+{59}{Zatem pozwolę ci już odejść. Do widzenia.}{}{5}{}{0}{ }
+{60}{Ha! Cóż, przynajmniej nie jesteś takim tchórzem, na jakiego wyglądasz. Czego ode mnie chcesz?}{Ha! Cóż, przynajmniej nie jesteś taką tchórzliwą osobą, na jaką wyglądasz. Czego ode mnie chcesz?}{}{}{}{ }
+{61}{Gdzie są wszyscy? Wasza wioska jest trochę... pusta.}{}{5}{}{20}{ }
+{62}{Chcę twojej śmierci...}{}{5}{}{0}{co }
+{69}{Zatem pozwolę ci już odejść. Do widzenia.}{}{5}{}{0}{ }
+

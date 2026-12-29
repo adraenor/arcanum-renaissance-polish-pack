@@ -1,0 +1,48 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Witaj. Możesz mi powiedzieć, co to jest?}{}{5}{lf1 0, re41}{15}{lf1 1 }
+{3}{Co być to coś?}{}{-4}{lf1 0}{30}{lf1 1 }
+{4}{Ja, eee, szukam kogoś. Muszę wejść do lochów.}{}{5}{lf1 1, re41, qa1050 1, qb1050 3}{40}{ }
+{5}{Ja musieć wejść do lochów.}{}{-4}{lf1 1}{40}{ }
+{6}{Chcę wejść do lochów.}{}{5}{lf1 1, re41, qu1050 0}{40}{ }
+{11}{Mówił pan do mnie? Nie ma powodu do nieuprzejmości, proszę pana.}{}{5}{re-40, ch10}{65}{re50 }
+{12}{Pokornie błagam pana o wybaczenie. Czy mogę zadać panu pytanie?}{}{5}{re-40, ch-9}{90}{re41 }
+{13}{Jak śmiesz się tak do mnie odzywać! Domagam się satysfakcji!}{}{5}{re-40, ch-9}{50}{re-5 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{To niesławne Lochy Dernholmu. Tu trafisz, jeśli w Dernholmie wejdziesz w konflikt z prawem.}{To niesławne Lochy Dernholmu. Tu trafisz, jeśli w Dernholmie wejdziesz w konflikt z prawem.}{}{}{}{ }
+{16}{Ja, eeee, szukam kogoś. Muszę wejść do lochów.}{}{5}{qa1050 1, qb1050 3}{40}{ }
+{17}{Czy mogę wejść?}{}{5}{qu1050 0}{40}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Słuchaj, imbecylu, to Lochy Dernholmu. Tu trafisz, jeśli w Dernholmie wejdziesz w konflikt z prawem.}{Słuchaj, imbecylko, to Lochy Dernholmu. Tu trafisz, jeśli w Dernholmie wejdziesz w konflikt z prawem.}{}{}{}{ }
+{31}{Ja musieć wejść do locha.}{}{-4}{}{40}{ }
+{39}{E:}{}{1}{}{0}{ }
+{40}{Ha! Albo sobie ze mnie żartujesz, albo jesteś kompletnym głupkiem. Kto raz wszedł do lochów, nigdy z nich nie wychodzi. Tu osadza się najgorszych mętów społecznych i wyrzuca się klucz.}{Ha! Albo sobie ze mnie żartujesz, albo jesteś zupełnie głupia. Kto raz wszedł do lochów, nigdy z nich nie wychodzi. Tu osadza się najgorszych mętów społecznych i wyrzuca się klucz.}{}{}{}{ }
+{41}{Mówię zupełnie poważnie. Muszę wejść do lochów.}{}{5}{}{50}{re-5 }
+{42}{Ja nie głupek. Ja musieć wejść do locha.}{}{-4}{}{50}{re-5 }
+{49}{E:}{}{1}{}{0}{ }
+{50}{Słuchaj, zaczynasz mnie denerwować. Jeśli zaraz sobie nie pójdziesz, to NAPRAWDĘ wrzucę cię do lochów. Zapewniam cię, że tego nie chcesz.}{Słuchaj, zaczynasz mnie denerwować. Jeśli zaraz sobie nie pójdziesz, to NAPRAWDĘ wrzucę cię do lochów. Zapewniam cię, że tego nie chcesz.}{}{}{}{ }
+{51}{Nie masz odwagi, psie. No dalej, wrzuć mnie do lochów!}{}{5}{ss18}{-2}{re-5 }
+{52}{Dobra. Ty wrzucić ja do locha.}{}{-4}{ss18}{-2}{re-5 }
+{53}{Czy na pewno nie mogę w żaden sposób dostać się do środka?}{}{5}{ss-17}{0}{fl 60}
+{54}{Ale ja chcieć.}{}{-4}{ss-17}{0}{fl 60}
+{58}{Masz rację. Lepiej już sobie pójdę.}{}{5}{}{0}{ }
+{59}{Ja już sobie iść.}{}{-4}{}{0}{ }
+{60}{Nie. Wynocha, chłopcze.}{Nie. Wynocha, panienko.}{}{}{}{ }
+{65}{Och, przepraszam, nie wiedziałem, uch, znaczy, w czym mogę ci pomóc?}{Och, przepraszam, nie wiedziałem, uch, znaczy, w czym mogę ci pomóc?}{}{}{}{ }
+{66}{Witaj. Czy mogę zapytać, co to jest?}{}{5}{lf1 0, re41}{70}{lf1 1 }
+{69}{E:}{}{1}{}{0}{ }
+{70}{To są niesławne Lochy Dernholmu. Tu kończą męty, mordercy i złodzieje z Dernholmu.}{To są niesławne Lochy Dernholmu. Tu kończą męty, mordercy i złodzieje z Dernholmu.}{}{}{}{ }
+{71}{Ja, eeee, szukam kogoś. Muszę wejść do lochów.}{}{5}{qa1050 1, qb1050 3}{75}{ }
+{72}{Czy mogę wejść?}{}{5}{qu1050 0}{40}{ }
+{74}{E:}{}{1}{}{0}{ }
+{75}{Chyba się pan myli. Kto raz wszedł do lochów, nigdy z nich nie wychodzi. Tu osadza się najgorszych mętów społecznych i wyrzuca się klucz.}{Chyba się pani myli. Kto raz wszedł do lochów, nigdy z nich nie wychodzi. Tu osadza się najgorszych mętów społecznych i wyrzuca się klucz.}{}{}{}{ }
+{76}{Mówię zupełnie poważnie. Muszę wejść do lochów.}{}{5}{}{80}{re-5 }
+{79}{E:}{}{1}{}{0}{ }
+{80}{PROSZĘ PANA, chyba pan nie słucha tego, co mówię. To najgorsze więzienie w całym Arcanum. Jeśli pan tam wejdzie, już nigdy pan nie wyjdzie.}{PROSZĘ PANI, chyba pani nie słucha tego, co mówię. To najgorsze więzienie w całym Arcanum. Jeśli pani tam wejdzie, już nigdy pani nie wyjdzie.}{}{}{}{ }
+{81}{Słuchaj, strażniku, zamierzam tam wejść!}{}{5}{}{50}{re-5 }
+{90}{Myślę, że nie ma sprawy. O co chodzi?}{Myślę, że nie ma sprawy. O co chodzi?}{}{}{}{ }
+{91}{Czy mogę zapytać, co to jest?}{}{5}{lf1 0}{15}{lf1 1 }
+{93}{Ja, eee, szukam kogoś. Muszę wejść do lochów.}{}{5}{qa1050 1, qb1050 3, lf1 1}{40}{ }
+{94}{Chcę wejść do lochów.}{}{5}{qu1050 0, lf1 1}{40}{ }
+{99}{E:}{}{1}{}{0}{ }
+{100}{Ha! Nareszcie się ciebie pozbędę, psie! Miłej zabawy w lochach!}{Ha! Nareszcie się ciebie pozbędę, ladacznico! Miłej zabawy w lochach!}{}{}{}{ }
+

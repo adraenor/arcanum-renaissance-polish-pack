@@ -1,0 +1,85 @@
+{1}{G:}{}{}{}{}{} 
+{2}{Witaj. Czy mogę cię zapytać o twe imię?}{}{5}{me0, re 41, qb 1137 2}{33}{} 
+{3}{Czy tak przystoi mówić damie? Jak się nazywasz?}{}{5}{me0, re-40, qb 1137 2}{33}{} 
+{4}{Witaj, Cynthio.}{}{5}{me1, re 41, qb 1137 2}{41}{} 
+{5}{Widzę, Cynthio, że wciąż brakuje ci manier damy...}{}{5}{me1, re-40, qb 1137 2}{41}{} 
+{6}{Cynthio! To ty jesteś tą bestią, która zabija króliki!}{}{5}{qu1137 3}{80}{} 
+{7}{Cieszę się, Cynthio, że znów jesteś zdrowa.}{}{5}{qu1138 4}{}{fl 79} 
+{8}{Czas umierać!}{}{5}{qa 1137 5}{}{co, fl  99} 
+{9}{Oszczędzę cię, abyś także mogła czynić zło!}{}{5}{qa 1137 5}{0}{} 
+{10}{Czas umierać!}{}{-4}{qa 1137 5}{}{co, fl  99} 
+{11}{Ja ci dać żyć. Ja chcieć, aby ty robić zło! Jak ja. Ja iść teraz.}{}{-4}{qa 1137 5}{0}{} 
+{12}{Um... Cześć. Ty jak się nazywasz?}{}{-4}{me0, re 41, qb 1137 2}{33}{} 
+{13}{Um... Niedobrze dziewczyna tak mówić! Ja tylko chcieć poznać twoje imię...}{}{-4}{me0, re-40, qb 1137 2}{33}{} 
+{14}{Um... Cześć, Syntia.}{}{-4}{me1, re 41, qb 1137 2}{41}{} 
+{15}{Ty ciągle źle mówić, Syntia...}{}{-4}{me1, re-40, qb 1137 2}{41}{} 
+{16}{Ty czemu zabijać króliki, Syntia...}{}{-4}{qu1137 3}{80}{} 
+{17}{Ja cieszyć się, że ty już nie być wilkołak, Syntia.}{}{-4}{qu1138 4}{}{fl 79} 
+{33}{Nazywam się Cynthia. Jak mogę ci pomóc?}{Nazywam się Cynthia. Jak mogę ci pomóc?}{}{}{}{} 
+{34}{Chcę z tobą porozmawiać o zabójstwach królików...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{35}{Zrobię, co w mojej mocy, Cynthio, aby znaleźć dla ciebie lekarstwo.}{}{5}{qu1138 2}{76}{} 
+{36}{Ty rozmawiać o tym, jak króliki ginąć?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{37}{Ja spróbować znaleźć coś, żeby Syntia się czuć lepiej.}{}{-4}{qu1138 2}{76}{} 
+{38}{U:10}{}{1}{}{49}{} 
+{39}{T:10}{}{1}{}{49}{} 
+{40}{E:}{}{1}{}{0}{} 
+{41}{Och! @pcname@, witaj. Jak mogę ci pomóc?}{Och! @pcname@, witaj. Jak mogę ci pomóc?}{}{}{}{} 
+{42}{Chcę z tobą porozmawiać o zabójstwach królików...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{43}{Zrobię, co w mojej mocy, Cynthio, aby znaleźć dla ciebie lekarstwo.}{}{5}{qu1138 2}{76}{} 
+{44}{Ty rozmawiać o tym, jak króliki ginąć?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{45}{Ja spróbować znaleźć coś, żeby Syntia się czuć lepiej.}{}{-4}{qu1138 2}{76}{} 
+{46}{U:10}{}{1}{}{49}{} 
+{47}{T:10}{}{1}{}{49}{} 
+{48}{E:}{}{1}{}{0}{} 
+{49}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{} 
+{50}{Chcę z tobą porozmawiać o zabójstwach królików...}{}{5}{qa1137 1, qb1137 3}{57}{} 
+{51}{Zrobię, co w mojej mocy, Cynthio, aby znaleźć dla ciebie lekarstwo.}{}{5}{qu1138 2}{76}{} 
+{52}{Ty mówić o tym, jak króliki ginąć?}{}{-4}{qa1137 1, qb1137 3}{57}{} 
+{53}{Ja spróbować znaleźć coś, żeby Syntia się czuć lepiej.}{}{-4}{qu1138 2}{76}{} 
+{54}{U:10}{}{1}{}{49}{} 
+{55}{T:10}{}{1}{}{49}{} 
+{56}{E:}{}{1}{}{0}{} 
+{57}{Och, to przeokropne! Te biedne stworzenia, pożerane w nocy przez jakąś straszną bestię!}{Och, to przeokropne! Te biedne stworzenia, pożerane w nocy przez jakąś straszną bestię!}{}{}{}{} 
+{58}{Skąd wiesz, że to jest straszna bestia?}{}{5}{}{60}{} 
+{59}{Czemu ty myśleć, że to straszna bestia?}{}{-4}{}{60}{} 
+{60}{Cóż, nie wiem tego na pewno. Po prostu każdej nocy mam przez to koszmary... Śni mi się, że jakaś przerażająca bestia atakuje i pożera jednego z moich królików. I każdego ranka, gdy się budzę, okazuje się, że to prawda. [Szlocha] Proszę! Pomóż nam odkryć, co to robi!}{Cóż, nie wiem tego na pewno. Po prostu każdej nocy mam przez to koszmary... Śni mi się, że jakaś przerażająca bestia atakuje i pożera jednego z moich królików. I każdego ranka, gdy się budzę, okazuje się, że to prawda. [Szlocha] Proszę! Pomóż nam odkryć, co to robi!}{}{}{}{} 
+{61}{Czy widziałaś coś... Może w drodze powrotnej z potajemnej schadzki?}{}{5}{}{64}{} 
+{62}{Ty widzieć coś? Może jak ty widzieć narzeczonego?}{}{-4}{}{64}{} 
+{63}{E:}{}{1}{}{0}{} 
+{64}{[Rumieni się uroczo] Och! Nie... To ci powiedział ojciec? Przez jakiś czas spotykałam się z narzeczonym... Ale ostatnio byłam tak wyczerpana, że nie budziłam się, by pójść na nasze spotkania.}{[Rumieni się uroczo] Och! Nie... To ci powiedział ojciec? Przez jakiś czas spotykałam się z narzeczonym... Ale ostatnio byłam tak wyczerpana, że nie budziłam się, by pójść na nasze spotkania.}{}{}{}{} 
+{65}{Wyczerpana? Czemu?}{}{5}{}{68}{} 
+{66}{Czemu zmęczona?}{}{-4}{}{68}{} 
+{67}{E:}{}{-4}{}{0}{} 
+{68}{Bardzo mnie martwi to, co dzieje się z moimi królikami. Gdy tylko słońce zachodzi, przychodzę do swojego pokoju i zapadam w tak głęboki sen, że nie budzę się aż do rana. Ale zawsze budzę się z koszmaru... i gdy sprawdzam króliki... kolejny został zabity.}{Bardzo mnie martwi to, co dzieje się z moimi królikami. Gdy tylko słońce zachodzi, przychodzę do swojego pokoju i zapadam w tak głęboki sen, że nie budzę się aż do rana. Ale zawsze budzę się z koszmaru... i gdy sprawdzam króliki... kolejny został zabity.}{}{}{}{} 
+{69}{Hmm... To bardzo zagadkowe... Nikt nie widział tego potwora...}{}{5}{}{72}{} 
+{70}{Hmm... To dziwne. Nikt nie widzieć, co zabijać króliki.}{}{-4}{}{72}{} 
+{71}{E:}{}{1}{}{0}{} 
+{72}{Próbowałam nie spać i trzymać straż, ale nigdy mi się to nie udało. Będę się modlić za powodzenie w rozwiązywaniu tej tajemnicy! Nie chcę, aby mój ojciec utracił tę farmę.}{Próbowałam nie spać i trzymać straż, ale nigdy mi się to nie udało. Będę się modlić za powodzenie w rozwiązywaniu tej tajemnicy! Nie chcę, aby mój ojciec utracił tę farmę.}{}{}{}{} 
+{73}{Będę dalej szukać wskazówek. Dziękuję za pomoc, Cynthio.}{}{5}{}{0}{} 
+{74}{Ja patrzeć więcej. Dzięki za pomoc, Syntia.}{}{-4}{}{0}{} 
+{75}{E:}{}{1}{}{0}{} 
+{76}{Och, dziękuję ci, @pcname@! Proszę, pospiesz się! Ojciec z całą pewnością będzie mnie trzymał pod kluczem, kiedy ciebie nie będzie. Żegnaj.}{Och, dziękuję ci, @pcname@! Proszę, pospiesz się! Ojciec z całą pewnością będzie mnie trzymał pod kluczem, kiedy ciebie nie będzie. Żegnaj.}{}{}{}{} 
+{77}{Żegnaj.}{}{5}{}{0}{} 
+{78}{Pa-pa.}{}{-4}{}{0}{} 
+{79}{@pcname@, uratowałeś nas wszystkich! Tak bardzo ci za to dziękuję! Bądź pobłogosławiony za swoją uczynność!}{@pcname@, uratowałaś nas wszystkich! Tak bardzo ci za to dziękuję! Bądź pobłogosławiona za swoją uczynność!}{}{}{}{ADD BLESSING} 
+{80}{[Zszokowana] Ja?! O czym ty mówisz? Nigdy nie skrzywdziłabym żadnego naszego królika!}{[Zszokowana] Ja?! O czym ty mówisz? Nigdy nie skrzywdziłabym żadnego naszego królika!}{}{}{}{} 
+{81}{Obawiam się, Cynthio, że w nocy zmieniasz się w wilkołaka...}{}{5}{}{84}{} 
+{82}{Ty być wilczyłak w nocy, Syntia...}{}{-4}{}{84}{} 
+{83}{E:}{}{1}{}{0}{} 
+{84}{[Przerażona] Nie! To niemożliwe! [Nagle to do niej dociera.] Sny! ...To by tłumaczyło sny! Och, nie! NIE! Co mamy teraz zrobić?}{[Przerażona] Nie! To niemożliwe! [Nagle to do niej dociera.] Sny! ...To by tłumaczyło sny! Och, nie! NIE! Co mamy teraz zrobić?}{}{}{}{} 
+{85}{Muszę cię zabić... To jedyne wyjście.}{}{5}{}{94}{} 
+{86}{Nie mam pojęcia.}{}{5}{}{90}{} 
+{87}{Ty musieć umrzeć. To jedyna droga...}{}{-4}{}{94}{} 
+{88}{Ja nie wiedzieć.}{}{-4}{}{90}{} 
+{89}{E:}{}{1}{}{0}{} 
+{90}{Mój ojciec! On na pewno będzie wiedział, co teraz zrobić! Idź i z nim porozmawiaj. [Płacze] Ja nie będę się stąd ruszać. Jeśli jego wolą będzie, abym umarła... Będę tutaj czekać...}{Mój ojciec! On na pewno będzie wiedział, co teraz zrobić! Idź i z nim porozmawiaj. [Płacze] Ja nie będę się stąd ruszać. Jeśli jego wolą będzie, abym umarła... Będę tutaj czekać...}{}{}{}{} 
+{91}{Porozmawiam z nim.}{}{5}{}{0}{} 
+{92}{Ja iść do niego.}{}{-4}{}{0}{} 
+{93}{E:}{}{1}{}{0}{} 
+{94}{[Blednie] Nie! Proszę... [Płacze] Proszę, nie rób mi krzywdy! Porozmawiaj z moim ojcem... powiedz mu, co odkryłeś, proszę!}{[Blednie] Nie! Proszę... [Płacze] Proszę, nie rób mi krzywdy! Porozmawiaj z moim ojcem... powiedz mu, co odkryłaś, proszę!}{}{}{}{} 
+{95}{Dobrze, najpierw z nim porozmawiam. Nie uciekaj stąd nigdzie... I tak cię znajdę.}{}{5}{}{0}{} 
+{96}{Nie! Jesteś przeklęta i musisz umrzeć!}{}{5}{}{}{co, fl 99} 
+{97}{Ja iść do niego. Ty nie uciekać. Ja cię znaleźć, jeśli ty uciec.}{}{-4}{}{0}{} 
+{98}{Nie! Ty być potwór! Ty teraz umrzeć!}{}{-4}{}{}{co, fl 99} 
+{99}{Aaach! NIE!... Pomocy! Niech ktoś mi pomoże!}{Aaach! NIE!... Pomocy! Niech ktoś mi pomoże!}{}{}{}{} 
+

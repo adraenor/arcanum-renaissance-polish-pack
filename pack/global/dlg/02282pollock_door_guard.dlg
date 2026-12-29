@@ -1,0 +1,34 @@
+{1}{Czego chcesz?}{Czego chcesz?}{}{}{}{}
+{2}{Do kogo należy ten dom?}{}{5}{lf1 0}{12}{}
+{3}{Chcę się spotkać z Pollockiem...}{}{5}{lf1 1, qb1089 1, gf2189 1}{19}{}
+{4}{Chcę się spotkać z Pollockiem...}{}{5}{lf1 1, qu1089 2, gf2188 0}{34}{}
+{5}{Chcę się spotkać z Pollockiem...}{}{5}{lf1 1, qu1089 2, gf2188 1}{37}{}
+{6}{Ee... kto tu mieszkać?}{}{-4}{lf1 0}{12}{}
+{7}{Ja musieć zobaczyć Polok!}{}{-4}{lf1 1, qb1089 1, gf2189 1}{19}{}
+{8}{Ja musieć zobaczyć Polok!}{}{-4}{lf1 1, qu1089 2, gf2188 0}{34}{}
+{9}{Ja musieć zobaczyć Polok!}{}{-4}{lf1 1, qu1089 2, gf2188 1}{37}{}
+{10}{Niczego. To ja sobie pójdę...}{}{5}{lf1 1}{0}{}
+{11}{Nico. Papa.}{}{-4}{lf1 1}{0}{}
+{12}{Ten dom należy do Pollocka, a on nie lubi, jak obcy kręcą się w okolicy...}{Ten dom należy do Pollocka, a on nie lubi, jak obcy kręcą się w okolicy...}{}{}{}{lf1 1}
+{13}{Nie jestem tu kimś obcym. Miranda Tears kazała mi z nim porozmawiać...}{}{5}{gf2189 1}{19}{}
+{14}{Nie obchodzi mnie, co lubi, a czego nie...}{}{5}{}{26}{}
+{15}{Miranda kazać przyjść!}{}{-4}{gf2189 1}{19}{}
+{16}{Ee... Mnie nie obchodzić, co on lubić.}{}{-4}{}{26}{}
+{17}{E:}{}{1}{}{0}{}
+{19}{Ach... To ty. [Puka w drzwi.] Hej, szefie! To ten nowy... Przyszedł z tobą pogadać.}{Ach... To ty. Ta, spodziewa się ciebie. [Puka w drzwi.] Hej, szefie! To ta nowa... Przyszła z tobą pogadać.}{}{}{}{}
+{20}{[Czekaj.]}{}{1}{}{-2}{}
+{22}{Wejdź. A jeśli usłyszymy coś podejrzanego, to jesteś martwy.}{Wejdź. A jeśli usłyszymy coś podejrzanego, to jesteś martwa.}{}{}{}{}
+{23}{Zapamiętam...}{}{5}{}{0}{}
+{24}{Dobra!}{}{-4}{}{0}{}
+{26}{Co? Chłopcze, nawet sobie nie wyobrażasz, w jakie kłopoty się pakujesz. Lepiej stąd odejdź, póki jeszcze możesz...}{Co? Mała, nawet sobie nie wyobrażasz, w jakie kłopoty się pakujesz. Lepiej stąd odejdź, póki jeszcze możesz...}{}{}{}{}
+{27}{Dobrze. Życzę miłego dnia.}{}{5}{}{0}{}
+{28}{On umrze zaraz po tym, jak zabiję ciebie.}{}{5}{}{}{co,fl 32}
+{29}{Papa.}{}{-4}{}{0}{}
+{30}{Może ja was wszystkich zabić...}{}{-4}{}{}{co,fl 32}
+{32}{Złe posunięcie, chłopcze. Nikt nie zadziera z Gangiem Pollocka...}{Złe posunięcie, mała. Nikt nie zadziera z Gangiem Pollocka...}{}{}{}{}
+{34}{Przepraszam. Szef powiedział, że masz się tu nie pokazywać, aż usłyszy, że Maug poszedł do piachu. Radzę ci tu nie przychodzić, aż załatwisz sprawę...}{Przepraszam. Szef powiedział, że masz się tu nie pokazywać, aż usłyszy, że Maug poszedł do piachu. Radzę ci tu nie przychodzić, aż załatwisz sprawę...}{}{}{}{}
+{35}{E:}{}{1}{}{0}{}
+{37}{Hej! Słyszałem, że nieźle załatwiłeś Mauga. Dobra robota. Wejdź, szef spodziewa się ciebie...}{Hej! Słyszałem, że nieźle załatwiłaś Mauga. Dobra robota. Wejdź, szef spodziewa się ciebie...}{}{}{}{}
+{38}{Dzięki.}{}{5}{}{-11}{}
+{39}{Dzięki!}{}{-4}{}{-11}{}
+

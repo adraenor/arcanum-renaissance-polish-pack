@@ -1,0 +1,169 @@
+{1}{[Przed tobą stoi Simeon Tor, mistrz magii całej Tulii. Jego niesamowita moc objawia się nawet w nieznacznym geście, którym zachęca cię do podejścia.] Przybywasz w poszukiwaniu informacji? [Przygląda ci się przez chwilę. Wrażenie jest nieco deprymujące.]}{[Przed tobą stoi Simeon Tor, mistrz magii całej Tulii. Jego niesamowita moc objawia się nawet w nieznacznym geście, którym zachęca cię do podejścia.] Przybywasz w poszukiwaniu informacji? [Przygląda ci się przez chwilę. Wrażenie jest nieco deprymujące.]}{}{1}{}{}
+{2}{Nasrudin wysłał mnie, by ustalić położenie ruin Vendigroth.}{}{5}{ta-74}{10}{lf1 1}
+{3}{Nasrodin mówić znaleźć ruiny Wendigrot.}{}{-4}{}{240}{lf1 1}
+{4}{Nasrudin wysłał mnie, by ustalić położenie ruin Vendigroth.}{}{5}{ta75}{345}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Pelojian. [Przez chwilę zawiesza to imię w powietrzu, po czym kontynuuje.] Tylko Pelojian może udzielić ci odpowiedzi na to pytanie.}{Pelojian. [Przez chwilę zawiesza to imię w powietrzu, po czym kontynuuje.] Tylko Pelojian może udzielić ci odpowiedzi na to pytanie.}{}{2}{}{}
+{11}{W takim razie gdzie znajdę tego Pelojiana?}{}{5}{}{20}{}
+{12}{Nie zaskakuje cię, że udało mi się porozmawiać z Nasrudinem?}{}{5}{}{210}{}
+{20}{Jak. Pytanie, jak to zrobić, a nie gdzie. Pelojian nie żyje. Jest martwy od tysiąca lat.}{Jak. Pytanie, jak to zrobić, a nie gdzie. Pelojian nie żyje. Jest martwy od tysiąca lat.}{}{3}{}{}
+{21}{Dobrze zatem, JAK mogę z nim porozmawiać?}{}{5}{}{30}{}
+{30}{Nikt nie wie. Od swojej śmierci pojawia się o każdej północy nad fontanną Pelojiana. Unosi się tam przez godzinę, a potem znika. Nikomu nie udało się zachęcić go do rozmowy. Musisz znaleźć sposób, by się odezwał.}{Nikt nie wie. Od swojej śmierci pojawia się o każdej północy nad fontanną Pelojiana. Unosi się tam przez godzinę, a potem znika. Nikomu nie udało się zachęcić go do rozmowy. Musisz znaleźć sposób, by się odezwał.}{}{4}{}{qu1139 1}
+{31}{W porządku. Czy masz jakieś sugestie, co mogę zrobić?}{}{5}{}{40}{qu1139 2}
+{32}{W porządku, ale kim był ów Pelojian?}{}{5}{}{50}{qu1139 2}
+{40}{Sam musisz znaleźć odpowiedzi, wędrowcze. Może historia Pelojiana odkryje przed tobą jakieś wskazówki.}{Sama musisz znaleźć odpowiedzi, wędrowczyni. Może historia Pelojiana odkryje przed tobą jakieś wskazówki.}{}{5}{}{}
+{41}{W porządku, kim był ów Pelojian?}{}{5}{}{50}{}
+{43}{Czy nie ma innego sposobu? Zależy mi na czasie.}{}{5}{}{170}{}
+{49}{Nie mam na to czasu. Znajdę swoje własne odpowiedzi.}{}{5}{}{370}{lf2 1}
+{50}{[Odwraca się od ciebie, być może by podziwiać jeden ze swoich tajemniczych portali.] Pelojian. Jasnowidz. Artysta. Poeta. Założyciel Tulii. A przede wszystkim mistrz przywoływania. To właśnie opowieści o nim, których słuchałem w młodości, skłoniły mnie do zajęcia się przywoływaniem.}{[Odwraca się od ciebie, być może by podziwiać jeden ze swoich tajemniczych portali.] Pelojian. Jasnowidz. Artysta. Poeta. Założyciel Tulii. A przede wszystkim mistrz przywoływania. To właśnie opowieści o nim, których słuchałem w młodości, skłoniły mnie do zajęcia się przywoływaniem.}{}{6}{}{lf3 1, ru2156}
+{51}{Co możesz mi powiedzieć o jego sztuce?}{}{5}{ru-2200}{60}{}
+{52}{Co możesz mi powiedzieć o jego poezji?}{}{5}{ru-2201}{90}{}
+{53}{Był jasnowidzem?}{}{5}{ru-2202}{120}{}
+{54}{Był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{55}{Czy nie ma innego sposobu? Zależy mi na czasie.}{}{5}{}{170}{}
+{59}{To bardzo fascynujące, ale muszę już iść.}{}{1}{}{370}{}
+{60}{Był artystą o wielkim talencie. Powiada się, że jego malowidła pomagają tym, którzy nad nimi medytują, przybliżyć się do osiągnięcia jedności. Moim zdaniem jego najlepsze dzieło to trafnie nazwane Malowidło Oświecenia.}{Był artystą o wielkim talencie. Powiada się, że jego malowidła pomagają tym, którzy nad nimi medytują, przybliżyć się do osiągnięcia jedności. Moim zdaniem jego najlepsze dzieło to trafnie nazwane Malowidło Oświecenia.}{}{7}{}{ru2200}
+{61}{Jorian kazał mi obejrzeć to malowidło, zanim mnie tutaj wpuścił.}{}{5}{}{70}{}
+{70}{Naprawdę? To interesujące.}{Naprawdę? To interesujące.}{}{8}{}{}
+{71}{Kimże jest ten Jorian?}{}{5}{}{260}{lf4 1}
+{72}{Co przedstawia to malowidło?}{}{5}{}{80}{lf5 1}
+{80}{Nikt tego naprawdę nie wie. Uważa się, że największy symbol może przedstawiać zaginioną szkołę magii, ale nikt nie jest tego pewien.}{Nikt tego naprawdę nie wie. Uważa się, że największy symbol może przedstawiać zaginioną szkołę magii, ale nikt nie jest tego pewien.}{}{9}{}{ru2203}
+{81}{Co możesz mi powiedzieć o jego poezji?}{}{5}{ru-2201}{90}{}
+{82}{Wspomniałeś, że on był jasnowidzem?}{}{5}{ru-2202}{120}{}
+{83}{Powiedziałeś, że on był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{84}{Kimże jest ten Jorian?}{}{5}{lf4 0}{260}{lf4 1}
+{88}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{89}{E:}{}{1}{lf10 1}{0}{}
+{90}{Jego poezja dla większości była nieco przytłaczająca. Te wiersze, znacznie mniej liryczne niż obrazy, zdają się ukazywać jego wnętrze w sposób, który niewielu jest w stanie zrozumieć. Niestety, nie znamy tych poematów z pierwszej ręki. Utraciliśmy jego dzieło. Mamy tylko opisy na ten temat sporządzone przez innych.}{Jego poezja dla większości była nieco przytłaczająca. Te wiersze, znacznie mniej liryczne niż obrazy, zdają się ukazywać jego wnętrze w sposób, który niewielu jest w stanie zrozumieć. Niestety, nie znamy tych poematów z pierwszej ręki. Utraciliśmy jego dzieło. Mamy tylko opisy na ten temat sporządzone przez innych.}{}{10}{}{ru2201}
+{91}{A zatem odpowiedź na pytanie, jak sprawić, by przemówił, może znajdować się w jego poezji?}{}{5}{}{100}{}
+{100}{Może, może.}{Może, może.}{}{11}{}{}
+{101}{Potrzebuję jakiejś wskazówki, by ruszyć z miejsca. Gdzie mam rozpocząć poszukiwania?}{}{5}{}{110}{}
+{110}{To nie działa w ten sposób. Sam musisz kroczyć swoją własną ścieżką.}{To nie działa w ten sposób. Sama musisz kroczyć swoją własną ścieżką.}{}{12}{}{}
+{111}{Co możesz mi powiedzieć o jego sztuce?}{}{5}{ru-2200}{60}{}
+{112}{Wspomniałeś, że był jasnowidzem?}{}{5}{ru-2202}{120}{}
+{113}{Powiedziałeś, że był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{114}{To fascynujące, ale co mam teraz zrobić?}{}{5}{}{300}{}
+{118}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{119}{E:}{}{1}{lf10 1}{0}{}
+{120}{Tak. Właśnie dlatego sądzę, że nawet gdyby nie widział na własne oczy ruin, których szukasz, zdoła udzielić ci odpowiedzi, których szukasz. Uważa się, że jego pisma i obrazy zapowiadały przyszłe wydarzenia. W istocie wiele z jego przepowiedni się spełniło.}{Tak. Właśnie dlatego sądzę, że nawet gdyby nie widział na własne oczy ruin, których szukasz, zdoła udzielić ci odpowiedzi, których szukasz. Uważa się, że jego pisma i obrazy zapowiadały przyszłe wydarzenia. W istocie wiele z jego przepowiedni się spełniło.}{}{13}{}{ru2202}
+{121}{Jakie rzeczy przepowiedział?}{}{5}{}{130}{}
+{130}{Widział wiele rzeczy - rzeczy, w które większość nie chciała uwierzyć...}{Widział wiele rzeczy - rzeczy, w które większość nie chciała uwierzyć...}{}{14}{}{}
+{131}{Ach! To zdumiewające. Nie rozumiem ich niedowierzania...}{}{5}{}{140}{}
+{140}{[Śmieje się.] Doceniam twoje poczucie humoru, ale mogę ci tylko powiedzieć, że wszystko dzieje się tak, jak powinno.}{[Śmieje się.] Doceniam twoje poczucie humoru, ale mogę ci tylko powiedzieć, że wszystko dzieje się tak, jak powinno.}{}{15}{}{}
+{141}{Co możesz mi powiedzieć o jego sztuce?}{}{5}{ru-2200}{60}{}
+{142}{Wspomniałeś, że był poetą?}{}{5}{ru-2201}{90}{}
+{143}{Powiedziałeś, że był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{144}{To fascynujące, ale co mam teraz zrobić?}{}{5}{}{300}{}
+{148}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{149}{E:}{}{1}{lf10 1}{0}{}
+{150}{Pelojian urodził się w wielkim bogactwie, ale duchem był wędrownym mistykiem. To nie pozwoliło mu na prowadzenie życia wśród zbytków. Kiedy podczas swoich podróży znalazł tylko arogancję, chciwość i żądzę władzy przepełniające ówczesnych czarodziejów, jego dusza bardzo cierpiała. Wyruszył na pustkowia i właśnie tam odnalazł to, czego szukał.}{Pelojian urodził się w wielkim bogactwie, ale duchem był wędrownym mistykiem. To nie pozwoliło mu na prowadzenie życia wśród zbytków. Kiedy podczas swoich podróży znalazł tylko arogancję, chciwość i żądzę władzy przepełniające ówczesnych czarodziejów, jego dusza bardzo cierpiała. Wyruszył na pustkowia i właśnie tam odnalazł to, czego szukał.}{}{16}{}{lf20 1}
+{151}{Czego szukał?}{}{5}{}{160}{}
+{160}{Jasności. Jednolitej świadomości. Miejsca, gdzie mógłby rozpocząć nową filozofię magii. Zebrał wokół siebie młodych, obiecujących uczniów i stworzył to cudowne miejsce, przyciągające wszystkich, którzy z czystym sercem przemierzają ścieżki magii.}{Jasności. Jednolitej świadomości. Miejsca, gdzie mógłby rozpocząć nową filozofię magii. Zebrał wokół siebie młodych, obiecujących uczniów i stworzył to cudowne miejsce, przyciągające wszystkich, którzy z czystym sercem przemierzają ścieżki magii.}{}{17}{}{}
+{161}{Co możesz mi powiedzieć o jego sztuce?}{}{5}{ru-2200}{60}{}
+{162}{Wspomniałeś, że był poetą?}{}{5}{ru-2201}{90}{}
+{163}{Powiedziałeś, że był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{164}{To fascynujące, ale co mam teraz zrobić?}{}{5}{}{300}{}
+{168}{E:}{}{1}{lf10 0}{370}{lf3 1, ru2156}
+{169}{E:}{}{1}{lf10 1}{0}{}
+{170}{W naszych przepastnych archiwach może znajdować się jakaś wzmianka na temat tego, czego szukasz, ale odnalezienie jej może zabrać lata. Nie ma żadnej gwarancji, że w ogóle tam jest. Nie, to nie archiwów szukasz.}{W naszych przepastnych archiwach może znajdować się jakaś wzmianka na temat tego, czego szukasz, ale odnalezienie jej może zabrać lata. Nie ma żadnej gwarancji, że w ogóle tam jest. Nie, to nie archiwów szukasz.}{}{18}{}{}
+{171}{W porządku. Opowiedz mi zatem o Pelojianie.}{}{5}{}{50}{}
+{172}{Nie zaszkodzi zajrzeć do archiwów, zanim odrzuci się ten pomysł.}{}{5}{}{180}{}
+{178}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 0}{370}{lf2 1}
+{179}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 1}{0}{}
+{180}{Nie tędy droga.}{Nie tędy droga.}{}{19}{}{}
+{181}{W porządku. Opowiedz mi zatem o Pelojianie.}{}{5}{}{50}{}
+{182}{Co? Jak możesz być tego tak pewien?}{}{5}{}{190}{}
+{188}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 0}{370}{lf2 1}
+{189}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 1}{0}{}
+{190}{[Spogląda na ciebie, rozważając swoje następne słowa.] Pelojian jest drogą. Tego jestem pewny. Zawsze tak było.}{[Spogląda na ciebie, rozważając swoje następne słowa.] Pelojian jest drogą. Tego jestem pewny. Zawsze tak było.}{}{20}{}{}
+{191}{W porządku. Opowiedz mi zatem o Pelojianie.}{}{5}{}{50}{}
+{192}{Dosyć tych mistycznych bzdur! Chcę odpowiedzi!}{}{5}{}{200}{re-10}
+{198}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 0}{370}{lf2 1}
+{199}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 1}{0}{}
+{200}{Może nie jesteś właściwą osobą. Niemniej, możesz wybrać jedno z dwojga. Podążaj wskazaną ci ścieżką, albo odejdź.}{Może nie jesteś właściwą osobą. Niemniej, możesz wybrać jedno z dwojga. Podążaj wskazaną ci ścieżką, albo odejdź.}{}{21}{}{}
+{201}{Jest trzecie wyjście - zabiję cię i będę się z tego śmiać.}{}{5}{}{0}{fl 209 ,co}
+{202}{W porządku. Opowiedz mi zatem o Pelojianie.}{}{5}{}{60}{}
+{207}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 0}{370}{lf2 1}
+{208}{Nie mam na to czasu. Miłego dnia.}{}{5}{lf10 1}{0}{}
+{209}{Nie jesteś właściwą osobą. Teraz umrzesz!}{Nie jesteś właściwą osobą. Teraz umrzesz!}{}{22}{}{}
+{210}{Nasrudin przemawia do nas wszystkich, prędzej czy później.}{Nasrudin przemawia do nas wszystkich, prędzej czy później.}{}{23}{}{}
+{211}{Nie rozumiesz. On żyje, na wyspie Thanatos!}{}{5}{}{220}{}
+{220}{To interesujące.}{To interesujące.}{}{24}{}{}
+{221}{Interesujące? Czy to nie za mało powiedziane?}{}{5}{}{230}{}
+{222}{Dobrze... czy możesz zatem powiedzieć mi, gdzie mogę porozmawiać z Pelojianem?}{}{5}{}{20}{}
+{230}{To intrygujące, przyznaję. Mogę tylko domyślać się, że miał swoje powody, by pozostawać w ukryciu przez te wszystkie lata. Kimże jestem, by zastanawiać się nad postępowaniem Nasrudina? Skoro potrafi utrzymać się przy życiu przez dwa tysiące lat, ja w porównaniu z nim jestem tylko komarem. Jeśli jednak masz ochotę... będę wdzięczny, jeśli podzielisz się ze mną swoją opowieścią.}{To intrygujące, przyznaję. Mogę tylko domyślać się, że miał swoje powody, by pozostawać w ukryciu przez te wszystkie lata. Kimże jestem, by zastanawiać się nad postępowaniem Nasrudina? Skoro potrafi utrzymać się przy życiu przez dwa tysiące lat, ja w porównaniu z nim jestem tylko komarem. Jeśli jednak masz ochotę... będę wdzięczny, jeśli podzielisz się ze mną swoją opowieścią.}{}{25}{}{}
+{231}{[Opowiedz mu swoją historię.]}{}{5}{}{362}{}
+{240}{Pelojian... zaraz, jesteś idiotą. Jak to możliwe? Jak możesz być idiotą?}{Pelojian... zaraz, jesteś idiotką. Jak to możliwe? Jak możesz być idiotką?}{}{26}{}{}
+{241}{Ja nie być idiota.}{}{-4}{}{250}{}
+{250}{Oczywiście, że nie jesteś... ale nie mam absolutnie żadnego pojęcia, w jaki sposób rozwiążesz zagadkę fontanny Pelojiana.}{Oczywiście, że nie jesteś... ale nie mam absolutnie żadnego pojęcia, w jaki sposób rozwiążesz zagadkę fontanny Pelojiana.}{}{27}{}{}
+{251}{Kto Plujian i co teraz?}{}{-4}{}{290}{}
+{260}{Jorian jest Mistrzem Objawienia tutaj, w Tulii. Z pewnością jest w nim coś z jasnowidza. Jorian nigdy nie kazał nikomu robić czegoś bez powodu, tego można być pewnym. Mam wrażenie, że on wie więcej, niż chce wyjawić.}{Jorian jest Mistrzem Objawienia tutaj, w Tulii.  Z pewnością jest w nim coś z jasnowidza. Jorian nigdy nie kazał nikomu robić czegoś bez powodu, tego można być pewnym. Mam wrażenie, że on wie więcej, niż chce wyjawić.}{}{28}{}{}
+{261}{Cóż, zatem porozmawiam z nim jeszcze.}{}{5}{}{270}{}
+{270}{Nic ci to nie da. Wyjawił wszystko, co chciał. O ile go znam, to nie było tego zbyt wiele.}{Nic ci to nie da. Wyjawił wszystko, co chciał. O ile go znam, to nie było tego zbyt wiele.}{}{29}{}{}
+{271}{Co przedstawia to malowidło?}{}{5}{lf5 0}{80}{}
+{280}{Co możesz mi powiedzieć o poezji Pelojiana?}{}{5}{lf5 1, ru-2201}{90}{}
+{281}{Wspomniałeś, że Pelojian był jasnowidzem?}{}{5}{lf5 1, ru-2202}{120}{}
+{282}{Powiedziałeś, że Pelojian był założycielem Tulii?}{}{5}{lf5 1, lf20 0}{150}{}
+{283}{To fascynujące, ale co mam teraz zrobić?}{}{5}{lf5 1}{300}{}
+{288}{E:}{}{1}{lf5 1, lf10 0}{370}{lf3 1, ru2156}
+{289}{E:}{}{1}{lf5 1, lf10 1}{0}{}
+{290}{Cóż, nie mam pojęcia, jak tego dokonasz, ale musisz odkryć, jak sprawić, by jego duch przemówił do ciebie. Pojawia się nad fontanną Pelojiana co noc, o północy, ale nigdy nie przemówił. Powodzenia, będzie ci potrzebne.}{Cóż, nie mam pojęcia, jak tego dokonasz, ale musisz odkryć, jak sprawić, by jego duch przemówił do ciebie. Pojawia się nad fontanną Pelojiana co noc, o północy, ale nigdy nie przemówił. Powodzenia, będzie ci potrzebne.}{}{30}{}{qu1139 1}
+{291}{Dobrze.}{}{-4}{}{0}{qu1139 2, lf6 1}
+{300}{Tylko ty możesz to ustalić.}{Tylko ty możesz to ustalić.}{}{31}{}{}
+{301}{To doprowadza mnie do szału, nie zniosę tego dłużej! Do zobaczenia!}{}{5}{lf10 1}{0}{}
+{302}{K:}{}{5}{}{310}{}
+{303}{To doprowadza mnie do szału, nie zniosę tego dłużej! Do zobaczenia!}{}{5}{lf10 0}{370}{}
+{308}{E:}{}{1}{lf10 0}{370}{}
+{309}{E:}{}{1}{lf10 1}{0}{}
+{310}{O co chcesz mnie zapytać?}{O co chcesz mnie zapytać?}{}{32}{}{}
+{311}{Co możesz mi powiedzieć o poezji Pelojiana?}{}{5}{ru-2201}{90}{}
+{312}{Wspomniałeś, że Pelojian był jasnowidzem?}{}{5}{ru-2202}{120}{}
+{313}{Powiedziałeś, że Pelojian był założycielem Tulii?}{}{5}{lf20 0}{150}{}
+{314}{Co możesz mi powiedzieć o sztuce Pelojiana?}{}{5}{ru-2200}{60}{}
+{315}{Czym są te okna? Czy to obrazy?}{}{5}{}{420}{}
+{318}{E:}{}{5}{lf10 0}{370}{lf3 1, ru2156}
+{319}{E:}{}{5}{lf10 1}{0}{}
+{320}{Ach. Wróciłeś posłuchać o Pelojianie?}{Ach. Wróciłaś posłuchać o Pelojianie?}{}{33}{}{}
+{321}{Tak. Co możesz mi o nim powiedzieć?}{}{5}{}{50}{}
+{322}{Nie, chcę tu wyładować swoją frustrację, zabijając cię.}{}{5}{}{0}{fl 209 ,co}
+{329}{Nie, muszę iść.}{}{5}{}{0}{}
+{330}{Tak, w czym mogę ci pomóc?}{Tak, w czym mogę ci pomóc?}{}{34}{}{}
+{331}{K:}{}{5}{}{310}{}
+{332}{Muszę wiedzieć, co mam teraz zrobić.}{}{5}{}{300}{}
+{339}{Nic, muszę iść. Miłego dnia.}{}{5}{}{0}{}
+{340}{Proszę, nie zawracaj mi głowy. Rozmowa z kimś o twoich ograniczonych umiejętnościach umysłowych jest co najmniej męcząca. Nie mogę ci pomóc.}{Proszę, nie zawracaj mi głowy. Rozmowa z kimś o twoich ograniczonych umiejętnościach umysłowych jest co najmniej męcząca. Nie mogę ci pomóc.}{}{35}{}{}
+{341}{Niechaj bogowie błogosławią cię w twoich podróżach.}{Niechaj bogowie błogosławią cię w twoich podróżach.}{}{36}{}{}
+{345}{[Gdy mierzy cię przenikliwym spojrzeniem, powietrze w komnacie gęstnieje od napięcia.] Jesteś technologiem.}{[Gdy mierzy cię przenikliwym spojrzeniem, powietrze w komnacie gęstnieje od napięcia.] Jesteś technolożką.}{}{37}{}{}
+{346}{Jakie to ma znaczenie?}{}{5}{}{350}{}
+{350}{Twierdzisz zatem, że udało ci się zobaczyć Nasrudina? Mam uwierzyć nie tylko w to, że on nadal żyje, ale także w to, że wysyła technologa jako swojego emisariusza?}{Twierdzisz zatem, że udało ci się zobaczyć Nasrudina? Mam uwierzyć nie tylko w to, że on nadal żyje, ale także w to, że wysyła technologa jako swojego emisariusza?}{}{38}{}{}
+{351}{[Opowiedz mu swoją historię.]}{}{5}{}{360}{}
+{360}{Kazał ci zatem znaleźć Vendigroth? Twoja historia wydaje się prawdziwa, pomimo że brzmi niewiarygodnie. Tym niemniej nie mam informacji, których poszukujesz.}{Kazał ci zatem znaleźć Vendigroth? Twoja historia wydaje się prawdziwa, pomimo że brzmi niewiarygodnie. Tym niemniej nie mam informacji, których poszukujesz.}{}{39}{}{}
+{361}{Kto zatem może mi pomóc?}{}{5}{}{10}{}
+{362}{Twoja historia wydaje się prawdziwa, pomimo że brzmi niewiarygodnie. Jak jednak powiedziałem, tylko Pelojian może być w stanie ci pomóc.}{Twoja historia wydaje się prawdziwa, pomimo że brzmi niewiarygodnie. Jak jednak powiedziałem, tylko Pelojian może być w stanie ci pomóc.}{}{40}{}{}
+{363}{Gdzie mogę z nim porozmawiać?}{}{5}{}{20}{}
+{370}{Tak to już jest. Musisz znaleźć własną drogę.}{Tak to już jest. Musisz znaleźć własną drogę.}{}{41}{}{lf10 1}
+{371}{Dosyć twoich pustych banałów. Miłego dnia, panie.}{}{5}{pa6577, pa6591}{390}{}
+{372}{Dosyć twoich pustych banałów. Miłego dnia, panie.}{}{5}{pa-6577, pa6591}{0}{fl 400}
+{373}{Dosyć twoich pustych banałów. Miłego dnia, panie.}{}{5}{pa6577, pa-6591}{410}{}
+{374}{Dosyć twoich pustych banałów. Miłego dnia, panie.}{}{5}{pa-6577, pa-6591}{0}{}
+{375}{Zatem miłego dnia.}{}{5}{pa6577, pa6591}{390}{}
+{376}{Zatem miłego dnia.}{}{5}{pa-6577, pa6591}{0}{fl 400}
+{377}{Zatem miłego dnia.}{}{5}{pa6577, pa-6591}{410}{}
+{378}{Zatem miłego dnia.}{}{5}{pa-6577, pa-6591}{0}{}
+{390}{Jeszcze jedno, jeśli można... na twoim miejscu nieco rozważniej dobierałbym swoich towarzyszy podróży. [Kiwa głową w stronę Geoffreya.] Nie mogę powiedzieć, że miło mi pana widzieć, panie Tarrelond-Ashe. A pan, panie Smythe - muszę przyznać, że dziwi mnie, iż również pan podróżuje w takim towarzystwie.}{Jeszcze jedno, jeśli można... na twoim miejscu nieco rozważniej dobierałbym swoich towarzyszy podróży. [Kiwa głową w stronę Geoffreya.] Nie mogę powiedzieć, że miło mi pana widzieć, panie Tarrelond-Ashe. A pan, panie Smythe - muszę przyznać, że dziwi mnie, iż również pan podróżuje w takim towarzystwie.}{}{42}{}{}
+{391}{Geoffrey, o czym on mówi?}{}{5}{}{-15}{}
+{400}{[Odwraca się do Perrimana.] Panie Smythe, chciałbym pochwalić pańskie najnowsze osiągnięcia w Tarancie. Dobra robota.}{[Odwraca się do Perrimana.] Panie Smythe, chciałbym pochwalić pańskie najnowsze osiągnięcia w Tarancie. Dobra robota.}{}{43}{}{}
+{410}{Jeszcze jedno, jeśli można... na twoim miejscu nieco rozważniej dobierałbym swoich towarzyszy podróży. [Kiwa głową w stronę Geoffreya.] Nie mogę powiedzieć, że miło mi pana widzieć, panie Tarrelond-Ashe.}{Jeszcze jedno, jeśli można... na twoim miejscu nieco rozważniej dobierałbym swoich towarzyszy podróży. [Kiwa głową w stronę Geoffreya.] Nie mogę powiedzieć, że miło mi pana widzieć, panie Tarrelond-Ashe.}{}{44}{}{}
+{411}{Geoffrey, o czym on mówi?}{}{5}{}{-15}{}
+{420}{Te okna? Nie, to portale do innych miejsc... drobna przyjemność, ale uspokaja mnie spoglądanie przez nie.}{Te okna? Nie, to portale do innych miejsc... drobna przyjemność, ale uspokaja mnie spoglądanie przez nie.}{}{45}{}{}
+{421}{Portale? Czy można ich użyć, by dostać się do tych miejsc?}{}{5}{}{430}{}
+{430}{Oczywiście.}{Oczywiście.}{}{46}{}{}
+{431}{Czy mogę ich użyć?}{}{5}{ta-59}{440}{}
+{432}{Czy mogę ich użyć?}{}{5}{ta60}{450}{}
+{440}{Oczywiście. Kiedy wykonasz zadanie, które dał ci Nasrudin, będziesz mógł swobodnie z nich korzystać.}{Oczywiście. Kiedy wykonasz zadanie, które dał ci Nasrudin, będziesz mogła swobodnie z nich korzystać.}{}{47}{}{}
+{441}{Czy mogę zadać dalsze pytania?}{}{5}{}{310}{}
+{449}{Dziękuję. Myślę, że czas na mnie.}{}{5}{}{0}{}
+{450}{Obawiam się, że nie. Ktoś o twoich predyspozycjach do techniki zakłóciłby przepływ związanej z nimi magii. To byłoby... zabójcze... w najlepszym razie.}{Obawiam się, że nie. Ktoś o twoich predyspozycjach do techniki zakłóciłby przepływ związanej z nimi magii. To byłoby... zabójcze... w najlepszym razie.}{}{48}{}{}
+{451}{Czy mogę zadać dalsze pytania?}{}{5}{}{310}{}
+{459}{Dziękuję. Myślę, że czas na mnie.}{}{5}{}{0}{}
+

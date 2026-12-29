@@ -1,0 +1,489 @@
+{1}{[Przed tobą siedzi elf ze skrzyżowanymi nogami i opuszczoną głową. Sprawia wrażenie znużonego. Zauważa twoją obecność i powoli, lecz zdecydowanie wstaje, po czym zwraca się do ciebie.] Tak, o co chodzi?}{[Przed tobą siedzi elf ze skrzyżowanymi nogami i opuszczoną głową. Sprawia wrażenie znużonego. Zauważa twoją obecność i powoli, lecz zdecydowanie wstaje, po czym zwraca się do ciebie.] Tak, o co chodzi?}{}{1}{}{ss21 }
+{2}{Arronax, jak sądzę?}{}{5}{}{25}{ }
+{3}{Jestem tu, aby cię zabić.}{}{5}{qa1111 1}{370}{qu1111 4 }
+{4}{Ty Armonaks?}{}{-4}{}{25}{ }
+{5}{Ja cię teraz zabić.}{}{-4}{qa1111 1}{15}{qu1111 4 }
+{6}{Przysłał mnie tu K'an Hua. Mam się do ciebie przyłączyć.}{}{5}{qa1029 1}{920}{qu1029 4 }
+{7}{Mnie przysłano ci pomóc! Przez Kun Hu Ha!}{}{-4}{qa1029 1}{920}{qu1029 4 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Proszę bardzo, próbuj. [Wyciąga ręce, wskazując na magiczną powłokę, która go otacza.] Nie zdołasz jej w żaden sposób uszkodzić.}{Proszę bardzo, próbuj. [Wyciąga ręce, wskazując na magiczną powłokę, która go otacza.] Nie zdołasz jej w żaden sposób uszkodzić.}{}{2}{}{lf2 1 }
+{16}{To się okaże. Przygotuj się na śmierć.}{}{5}{}{0}{lf3 1 }
+{17}{To może poczekać. Chcę tylko, żebyś wiedział, że jestem tu, aby cię powstrzymać.}{}{5}{}{45}{ }
+{18}{Nie będę więc tracić czasu na twoje błazeństwa. Do widzenia.}{}{5}{}{0}{ }
+{19}{Dobra. Ty teraz zginąć.}{}{-4}{}{0}{lf3 1 }
+{20}{Uch. Ty kłamać. Ja ci powiedzieć, eee... Ja cię zatrzymać!}{}{-4}{}{45}{ }
+{21}{E:}{}{-4}{}{0}{ }
+{25}{Twoje przypuszczenie jest słuszne. Z kim mam przyjemność rozmawiać?}{Twoje przypuszczenie jest słuszne. Z kim mam przyjemność rozmawiać?}{}{3}{}{ }
+{26}{Nazywam się @pcname@.}{}{5}{qa1111 1, qu1029 0}{35}{qu1111 4 }
+{27}{Ja być @pcname@.}{}{-4}{qa1111 1, qu1029 0}{35}{qu1111 4 }
+{28}{Nazywam się @pcname@.}{}{5}{qa1029 1, qu1111 0}{35}{qu1029 4 }
+{29}{Ja być @pcname@.}{}{-4}{qa1029 1, qu1111 0}{35}{qu1029 4 }
+{30}{Nazywam się @pcname@.}{}{5}{qu1029 0, qu1111 0}{35}{ }
+{31}{Ja być @pcname@.}{}{-4}{qu1029 0, qu1111 0}{35}{ }
+{32}{Nazywam się @pcname@.}{}{5}{qa1111 1, qu1029 1}{35}{qu1111 4, qu1029 4 }
+{33}{Ja być @pcname@.}{}{-4}{qa1111 1, qu1029 1}{35}{qu1111 4, qu1029 4 }
+{35}{A więc, @pcname@, co cię sprowadza do mego zakątka zapomnienia?}{A więc, @pcname@, co cię sprowadza do mego zakątka zapomnienia?}{}{4}{}{ }
+{36}{Dość już tych uprzejmości, Arronaksie. Jestem tu, aby cię powstrzymać.}{}{5}{gf2066 0}{45}{ }
+{37}{Przyszło mi uczestniczyć w wydarzeniach, na które nie mam wpływu.}{}{5}{gf2066 0}{75}{ }
+{38}{Jestem tu, aby cię zabić.}{}{5}{lf2 0, gf2066 0}{15}{ }
+{39}{Ja nie wiedzieć, co się dziać.}{}{-4}{gf2066 0}{790}{ }
+{40}{Ja cię zabić.}{}{-4}{gf2066 0}{15}{ }
+{41}{Kerghan i ja rozmawialiśmy. Usłyszał ode mnie, że cię zabiję.}{}{5}{gf2066 1}{410}{ }
+{42}{Kergan kazać mi ciebie zabić.}{}{-4}{gf2066 1}{410}{ }
+{43}{Przysłał mnie tu K'an Hua. Mam się do ciebie przyłączyć.}{}{5}{qa1029 1}{920}{ }
+{44}{Mnie przysłać, żeby ci pomóc! Przez Kun Hu Ha!}{}{-4}{qa1029 1}{920}{ }
+{45}{Interesujące. A przed czym to masz zamiar mnie powstrzymać? Moje życie towarzyskie jest ostatnio tak bujne, że trudno zgadnąć, o co konkretnie ci chodzi.}{Interesujące. A przed czym to masz zamiar mnie powstrzymać? Moje życie towarzyskie jest ostatnio tak bujne, że trudno zgadnąć, o co konkretnie ci chodzi.}{}{5}{}{ }
+{46}{Nie pozwolę ci na ucieczkę z Otchłani i powrót do Arcanum.}{}{5}{}{55}{ }
+{47}{Ja zapomnieć. Eee... O! Ty nie wrócić do Arcanum!}{}{-4}{}{55}{ }
+{55}{Nie pozwolisz mi? A to ci dopiero! Ty naprawdę nie masz zielonego pojęcia, z czym tu masz do czynienia, co?}{Nie pozwolisz mi? A to ci dopiero! Ty naprawdę nie masz zielonego pojęcia, z czym tu masz do czynienia, co?}{}{6}{}{ }
+{56}{Szczerze mówiąc, przyszło mi uczestniczyć w wydarzeniach, na które nie mam wpływu.}{}{5}{}{75}{ }
+{57}{Moim przeznaczeniem jest położenie kresu twej podłej tyranii!}{}{5}{lf2 0}{65}{ }
+{58}{Uch. Nie? Dlaczego ty mnie próbować zabić?}{}{-4}{}{720}{ }
+{59}{Ty wyjść z ładny kolor, a ja cię zaraz zabić.}{}{-4}{}{125}{ }
+{60}{To nieważne. Jestem tu, aby cię powstrzymać, to proste.}{}{5}{}{815}{ }
+{65}{[Jego donośny śmiech zdaje się wstrząsać samymi murami.] Moja tyrania? A to dobre! Prześmieszne! Od setek lat tak się nie ubawiłem!}{[Jego donośny śmiech zdaje się wstrząsać samymi murami.] Moja tyrania? A to dobre! Prześmieszne! Od setek lat tak się nie ubawiłem!}{}{7}{}{ }
+{66}{Drwisz ze mnie. Nie powstrzyma mnie to jednak przed zabiciem cię.}{}{5}{}{15}{ }
+{75}{To uczucie, które znam bardzo dobrze. Czasem czuję, że mój los określono już w dzieciństwie.}{To uczucie, które znam bardzo dobrze. Czasem czuję, że mój los określono już w dzieciństwie.}{}{8}{}{ }
+{76}{Jesteś tu z powodu swoich czynów, a nie jakiegoś okrutnego zrządzenia losu.}{}{5}{}{85}{ }
+{85}{Nie zrozum mnie źle, biorę pełną odpowiedzialność za swe czyny. [Przerywa znacząco.] Ale co naprawdę wyznacza czyjeś postępowanie? Jak kształtuje się nasze rozumienie świata? Moje ukształtowała bodaj najpotężniejsza istota tego świata - mój ojciec. Wychowywał mnie na opowieściach o słusznej wyższości elfów i o przeznaczeniu, które wyniosło nas do rządów nad wszystkimi rasami.}{Nie zrozum mnie źle, biorę pełną odpowiedzialność za swe czyny. [Przerywa znacząco.] Ale co naprawdę wyznacza czyjeś postępowanie? Jak kształtuje się nasze rozumienie świata? Moje ukształtowała bodaj najpotężniejsza istota tego świata - mój ojciec. Wychowywał mnie na opowieściach o słusznej wyższości elfów i o przeznaczeniu, które wyniosło nas do rządów nad wszystkimi rasami.}{}{9}{}{ }
+{86}{Nie sądzę, żeby Nasrudin miał na myśli zniszczenie przez ciebie całego miasta.}{}{5}{}{95}{ }
+{87}{A tak przy okazji - twój ojciec. Zginął z mojej ręki.}{}{5}{gf2061 1}{320}{ }
+{88}{Zdajesz sobie sprawę z faktu, że twój ojciec zginął w wyniku walki z tobą?}{}{5}{na-500}{375}{al -25 }
+{95}{A czego się spodziewał? Dał młodemu, niedojrzałemu i niedoświadczonemu głupcowi niesamowitą władzę i wypuścił go na świat. Dlaczego mnie nie powstrzymał... Powinien był mnie powstrzymać...}{A czego się spodziewał? Dał młodemu, niedojrzałemu i niedoświadczonemu głupcowi niesamowitą władzę i wypuścił go na świat. Dlaczego mnie nie powstrzymał... Powinien był mnie powstrzymać...}{}{10}{}{ }
+{96}{Zaraz, czy próbujesz mi powiedzieć, że masz wyrzuty sumienia z powodu własnych czynów?}{}{5}{}{105}{ }
+{105}{Oczywiście. Przez 2000 lat moje potworne błędy w ocenie sytuacji raz po raz odtwarzały się w moim umyśle. Przez tyle czasu nabiera się odrobiny sumienia.}{Oczywiście. Przez 2000 lat moje potworne błędy w ocenie sytuacji raz po raz odtwarzały się w moim umyśle. Przez tyle czasu nabiera się odrobiny sumienia.}{}{11}{}{ }
+{106}{Hmm. To ciekawe...}{}{5}{pa 6613, lf6 0}{-57}{lf6 1 }
+{107}{Hmm. To ciekawe...}{}{5}{lf5 0, pa 6613, lf6 1}{-57}{lf5 1 }
+{108}{Będziesz mi musiał wybaczyć, jeśli nie uwierzę w to, że uginasz się pod brzemieniem swych win.}{}{5}{pa -6613, lf6 0}{115}{lf6 1 }
+{109}{Gdzie się podziało twoje nowe sumienie, gdy groziłeś memu życiu?}{}{5}{lf5 0, pa -6613, lf6 0}{165}{lf5 1, lf6 1 }
+{110}{Będziesz mi musiał wybaczyć, jeśli nie uwierzę w to, że uginasz się pod brzemieniem swych win.}{}{5}{lf5 0, lf6 1}{115}{lf5 1 }
+{111}{Gdzie się podziało twoje nowe sumienie, gdy groziłeś memu życiu?}{}{5}{lf6 1}{165}{ }
+{112}{Ciekawa wizja, dziecko. Miejmy nadzieję, że masz równie wielki dar jasnowidzenia, co śmiałość w wypowiadaniu swoich myśli. [Następnie odwraca się do ciebie.] No więc, przyjacielu. Jak mówiłem: miałem aż nadto czasu, by dostrzec swoje błędy. Dwa tysiąclecia izolacji skłaniają do zastanowienia się nad sobą, delikatnie mówiąc...}{Ciekawa wizja, dziecko. Miejmy nadzieję, że masz równie wielki dar jasnowidzenia, co śmiałość w wypowiadaniu swoich myśli. [Następnie odwraca się do ciebie.] No więc, przyjaciółko. Jak mówiłem: miałem aż nadto czasu, by dostrzec swoje błędy. Dwa tysiąclecia izolacji skłaniają do zastanowienia się nad sobą, delikatnie mówiąc...}{}{12}{}{ }
+{113}{Wybacz, że nie do końca wierzę w tę przemianę...}{}{5}{}{115}{ }
+{114}{Niezły zwrot w stosunku do dnia, w którym mnie zabiłeś...}{}{5}{lf5 0}{165}{lf5 1 }
+{115}{To, w co wierzysz, a w co nie, w ogóle mnie nie obchodzi, przyjacielu.}{To, w co wierzysz, a w co nie, w ogóle mnie nie obchodzi, przyjaciółko.}{}{13}{}{ }
+{116}{Wyłaź ze swej skorupy, a załatwimy to tu i teraz, "przyjacielu".}{}{5}{}{125}{ }
+{117}{Jeśli tak żałujesz, to czemu próbujesz wrócić i mścić się?}{}{5}{}{175}{ }
+{125}{[Jego śmiech wypełnia wielką salę.] Głupcze! Myślisz, że to moja ochrona? To moje więzienie! Jestem uwięziony w tej skorupie od prawie 2000 lat!}{[Jego śmiech wypełnia wielką salę.] Idiotko! Myślisz, że to moja ochrona? To moje więzienie! Jestem uwięziony w tej skorupie od prawie 2000 lat!}{}{14}{}{lf7 1 }
+{126}{Co? To niemożliwe! To musi być jakiś podstęp.}{}{5}{}{823}{ }
+{127}{Ty mnie nabierać. Ty próbować mnie oszukać, bo ja nie bardzo mądrala.}{}{-4}{}{823}{ }
+{135}{To robota Kerghana. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{To robota Kerghana. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{}{15}{}{lf4 1, ru2119 }
+{136}{Dlaczego cię nie zabił?}{}{5}{}{145}{ }
+{137}{Kerghan? Nekromanta, którego nienawidziłeś i wygnałeś?}{}{5}{}{155}{ }
+{138}{Jeśli to on cię tu wsadził, to z nim muszę pomówić. Do widzenia.}{}{5}{}{0}{lf13 1 }
+{139}{Kerghan zły?}{}{-4}{}{795}{ }
+{140}{Dlaczego on cię nie zabić?}{}{-4}{}{145}{ }
+{141}{Jak cię wyciągnąć, żeby zabić?}{}{-4}{}{475}{ }
+{145}{Nie był dość potężny. Spętał mnie tą magią, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{Nie był dość potężny. Spętał mnie tą magią, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{}{16}{}{ }
+{146}{A co z chwilą, gdy mi się ukazałeś i groziłeś memu życiu?}{}{5}{lf5 0, lf6 0}{185}{lf5 1 }
+{147}{Dotarło do mnie, że był tchórzem - nawet nie walczył, gdy go wygnano.}{}{5}{gf2064 1}{195}{ }
+{148}{Eee... Dobra. Ja cię wyjąć i zabić?}{}{-4}{}{475}{qu1057 1 }
+{149}{Kerghan zły?}{}{-4}{}{795}{ }
+{150}{Co się stało, gdy go wygnałeś?}{}{5}{gf2064 0}{910}{ }
+{155}{Ten sam. Wygląda na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{Ten sam. Wygląda na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{}{17}{}{ }
+{156}{Dotarło do mnie, że był tchórzem - nawet nie walczył, gdy go wygnano.}{}{5}{gf2064 1}{195}{ }
+{157}{A co z chwilą, gdy mi się ukazałeś i groziłeś memu życiu?}{}{5}{lf5 0, lf6 0}{185}{ }
+{158}{Myślisz, że to on może stać za tym wszystkim? [Opowiedz mu swoją historię.]}{}{5}{}{215}{ }
+{159}{Żałujesz, że go wygnałeś?}{}{5}{}{400}{ }
+{165}{Nic takiego nie zrobiłem. Jestem tu od wieków. Naprawdę sądzisz, że mógłbym dosięgnąć cię poprzez Otchłań, aby cię dręczyć?}{Nic takiego nie zrobiłem. Jestem tu od wieków. Naprawdę sądzisz, że mógłbym dosięgnąć cię poprzez Otchłań, aby cię dręczyć?}{}{18}{}{ }
+{166}{Mam dość twoich kłamstw. Wyłaź ze swojej skorupy i walcz ze mną.}{}{5}{}{125}{ }
+{175}{Nie mam żadnych planów poza spokojnym dożyciem reszty moich dni.}{Nie mam żadnych planów poza spokojnym dożyciem reszty moich dni.}{}{19}{}{lf6 1 }
+{176}{Więc jeśli nie ty za tym wszystkim stoisz, to kto? [Opowiedz mu swoją historię.]}{}{5}{lf7 1, lf4 0}{215}{ }
+{177}{Mam dość twoich kłamstw. Wyłaź ze swojej skorupy i walcz ze mną.}{}{5}{lf7 0}{125}{ }
+{178}{Więc jeśli nie ty za tym wszystkim stoisz, to kto? [Opowiedz mu swoją historię.]}{}{5}{lf7 1, lf4 1}{215}{ }
+{185}{Nie mam najmniejszego pojęcia o wydarzeniu, które opisujesz.}{Nie mam najmniejszego pojęcia o wydarzeniu, które opisujesz.}{}{20}{}{ }
+{186}{Więc jeśli nie ty za tym wszystkim stoisz, to kto? [Opowiedz mu swoją historię.]}{}{5}{}{215}{ }
+{195}{Nie przypisywałbym jego postawy tchórzostwu. Pogodził się ze swoim losem. Nieco podobnie jak ja, nie zamierzał zmieniać drogi ani iść na kompromis w kwestii swych przekonań, bez względu na nieuchronny wynik. Był tak genialny, że chyba tak naprawdę nikt z nas nie rozumiał, co chodziło mu po głowie.}{Nie przypisywałbym jego postawy tchórzostwu. Pogodził się ze swoim losem. Nieco podobnie jak ja, nie zamierzał zmieniać drogi ani iść na kompromis w kwestii swych przekonań, bez względu na nieuchronny wynik. Był tak genialny, że chyba tak naprawdę nikt z nas nie rozumiał, co chodziło mu po głowie.}{}{21}{}{ }
+{196}{Mówisz niemal tak, jakbyś go podziwiał.}{}{5}{}{205}{ }
+{205}{"Fascynacja" byłaby właściwszym słowem. Intryguje mnie sposób działania jego genialnego, spaczonego umysłu. Nie wątp jednak, że zniszczyłbym go bez zastanowienia, gdyby nadarzyła się okazja.}{"Fascynacja" byłaby właściwszym słowem. Intryguje mnie sposób działania jego genialnego, spaczonego umysłu. Nie wątp jednak, że zniszczyłbym go bez zastanowienia, gdyby nadarzyła się okazja.}{}{22}{}{ }
+{206}{Myślisz, że to on może stać za tym wszystkim? [Opowiedz mu swoją historię.]}{}{5}{}{215}{ }
+{207}{Żałujesz, że go wygnałeś?}{}{5}{}{400}{ }
+{215}{Biorąc pod uwagę, że jestem tu uwięziony, moje możliwości zdobywania informacji są, powiedzmy, dość ograniczone. Podczas rzadkich wizyt, którymi Kerghan raczył mnie zaszczycić, by prowadzić swoje intelektualne gry, rzucił kilka zawoalowanych wskazówek, które w świetle twojej opowieści mogą nabrać sensu. Jeżeli miałbym zaryzykować przypuszczenie, powiedziałbym, że Kerghan się pode mnie podszywa.}{Biorąc pod uwagę, że jestem tu uwięziony, moje możliwości zdobywania informacji są, powiedzmy, dość ograniczone. Podczas rzadkich wizyt, którymi Kerghan raczył mnie zaszczycić, by prowadzić swoje intelektualne gry, rzucił kilka zawoalowanych wskazówek, które w świetle twojej opowieści mogą nabrać sensu. Jeżeli miałbym zaryzykować przypuszczenie, powiedziałbym, że Kerghan się pode mnie podszywa.}{}{23}{}{gf2042 1, gf2060 1, ss22 }
+{216}{W jakim celu?}{}{5}{}{225}{ }
+{225}{Wygląda na to, że Mroczne Elfy, o których wspomniałeś, wzorują się na błędnej filozofii mojej młodości. Zdają się być potężnymi sojusznikami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{Wygląda na to, że Mroczne Elfy, o których wspomniałaś, wzorują się na błędnej filozofii mojej młodości. Zdają się być potężnymi sojusznikami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{}{24}{}{gf2042 1, ru2120, qu1111 4, gf2060 1, ss22 }
+{226}{Kerghan? Ten Kerghan, którego wygnałeś?}{}{5}{lf4 0}{235}{ }
+{227}{A więc jestem tu, by powstrzymać Kerghana.}{}{5}{lf4 1, qu1029 0}{250}{ss22, qu1030 2 }
+{228}{A więc po to tu jestem, by przyłączyć się do Kerghana...}{}{5}{qa1029 1}{950}{ }
+{229}{Więc to z tym Kergunem ja mieć pogadać...}{}{-4}{qa1029 1}{950}{ }
+{230}{Ja nie wiedzieć, co ty mówić, ale Kergun musieć umrzeć.}{}{-4}{qu1029 0}{465}{ss22, qu1030 2 }
+{235}{Tak. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{Tak. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{}{25}{}{lf4 1 }
+{236}{Dlaczego cię nie zabił?}{}{5}{}{240}{ }
+{240}{Nie był dość potężny. Spętał mnie tą magią, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{Nie był dość potężny. Spętał mnie tą magią, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczna magia potwornie go przeobraziła, zarówno na ciele, jak i na duchu.}{}{26}{}{ }
+{241}{Żałujesz, że go wygnałeś?}{}{5}{}{400}{lf12 1 }
+{242}{A więc jestem tu, by powstrzymać Kerghana.}{}{5}{qu1029 0}{250}{ss22, qu1030 2 }
+{243}{A więc po to tu jestem, by przyłączyć się do Kerghana...}{}{5}{qa1029 1}{950}{ }
+{244}{Więc to z tym Kergunem ja mieć pogadać...}{}{-4}{qa1029 1}{950}{ }
+{250}{Na to wygląda. Gdyby udało ci się uwolnić mnie z tego więzienia, z przyjemnością pomógłbym ci zniszczyć Kerghana.}{Na to wygląda. Gdyby udało ci się uwolnić mnie z tego więzienia, z przyjemnością pomógłbym ci zniszczyć Kerghana.}{}{27}{}{qu1057 1 }
+{251}{Nie wiem, czy mogę ci zaufać.}{}{5}{}{260}{ }
+{252}{Oczywiście, że ci pomogę. Jak cię stąd wydostać? [Prawda]}{}{5}{}{270}{gf2045 1, qu1057 2 }
+{253}{Oczywiście, że ci pomogę. Jak cię stąd wydostać? [Kłamstwo]}{}{5}{}{270}{gf2044 1 }
+{254}{Jak? Przecież Kerghan pokonał cię poprzednim razem, gdy walczyliście.}{}{5}{}{300}{ }
+{260}{Twoje wahanie jest zrozumiałe. Może należałoby uzyskać audiencję u samego Kerghana. Sądzę, że rozmowa z nim rozwieje wszelkie wątpliwości co do prawdziwości moich twierdzeń.}{Twoje wahanie jest zrozumiałe. Może należałoby uzyskać audiencję u samego Kerghana. Sądzę, że rozmowa z nim rozwieje wszelkie wątpliwości co do prawdziwości moich twierdzeń.}{}{28}{}{ru2121 }
+{261}{Gdzie on jest? Jak mam go znaleźć?}{}{5}{}{385}{ }
+{262}{Chyba sobie odpuszczę tę przyjemność. Jak mogę cię uwolnić?}{}{5}{}{270}{ }
+{270}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{}{29}{}{ }
+{272}{Wciąż mam pytania, na które potrzebuję odpowiedzi.}{}{5}{}{290}{ }
+{273}{Pójdę więc.}{}{5}{}{0}{ }
+{290}{Jakie masz pytania?}{Jakie masz pytania?}{}{31}{}{ }
+{291}{Gdzie jest Klan Czarnej Góry?}{}{5}{}{390}{ }
+{292}{Co możesz mi powiedzieć o Otchłani?}{}{5}{}{680}{ }
+{294}{Zadam je później. Do widzenia.}{}{5}{}{0}{ }
+{300}{Nie twierdzę, że pokonanie Kerghana będzie łatwe. Prawdę mówiąc, próba może się okazać śmiertelna. Wierzę jednak, że warto zaryzykować. Nie możemy mu pozwolić wrócić do Arcanum, oznaczałoby to koniec wszelkiego życia w tamtym świecie. Mam po tej stronie kilku... znajomych, którzy również mogą chcieć nam pomóc, jeśli uda ci się mnie uwolnić.}{Nie twierdzę, że pokonanie Kerghana będzie łatwe. Prawdę mówiąc, próba może się okazać śmiertelna. Wierzę jednak, że warto zaryzykować. Nie możemy mu pozwolić wrócić do Arcanum, oznaczałoby to koniec wszelkiego życia w tamtym świecie. Mam po tej stronie kilku... znajomych, którzy również mogą chcieć nam pomóc, jeśli uda ci się mnie uwolnić.}{}{32}{}{ }
+{302}{Mam urządzenie z Vendigroth.}{}{5}{in5616}{310}{ }
+{303}{Uwolnię cię, abyś mógł do mnie dołączyć. [Prawda]}{}{5}{}{270}{gf2045 1, qu1057 2 }
+{304}{Uwolnię cię, abyś mógł do mnie dołączyć. [Kłamstwo]}{}{5}{}{270}{gf2044 1 }
+{309}{Nie interesują mnie samobójcze misje. Do widzenia.}{}{5}{}{0}{ }
+{310}{W takim razie nasze zadanie będzie przynajmniej trochę łatwiejsze. Wystarczy, że zranimy go na tyle, by spróbował się zregenerować, a wtedy możesz użyć na nim urządzenia. Oczywiście łatwiej powiedzieć niż zrobić.}{W takim razie nasze zadanie będzie przynajmniej trochę łatwiejsze. Wystarczy, że zranimy go na tyle, by spróbował się zregenerować, a wtedy możesz użyć na nim urządzenia. Oczywiście łatwiej powiedzieć niż zrobić.}{}{33}{}{ }
+{311}{Uwolnię cię, abyś mógł do mnie dołączyć. [Prawda]}{}{5}{}{270}{gf2045 1, qu1057 2 }
+{312}{Uwolnię cię, abyś mógł do mnie dołączyć. [Kłamstwo]}{}{5}{}{270}{gf2044 1 }
+{313}{Nie interesują mnie samobójcze misje. Do widzenia.}{}{5}{}{0}{ }
+{320}{[Patrzy na ciebie w szoku. Po chwili jego twarz łagodnieje.] Na moment niemal udało ci się mnie nabrać. Czas płynie tu inaczej, łatwo zapomnieć, że w Arcanum minęło już ponad 2000 lat. Mój ojciec musiał umrzeć co najmniej tysiąc lat przed twoimi narodzinami.}{[Patrzy na ciebie w szoku. Po chwili jego twarz łagodnieje.] Na moment niemal udało ci się mnie nabrać. Czas płynie tu inaczej, łatwo zapomnieć, że w Arcanum minęło już ponad 2000 lat. Mój ojciec musiał umrzeć co najmniej tysiąc lat przed twoimi narodzinami.}{}{34}{}{ }
+{321}{Znalazł sposób na regenerowanie się przez tysiąc lat.}{}{5}{gf2063 1}{330}{ }
+{322}{Nie wiem, jakim cudem wciąż żył, ale ten błąd udało mi się naprawić.}{}{5}{gf2063 0}{330}{ }
+{323}{A co cię to obchodzi? Po prostu dokończyłem twoje dzieło.}{}{5}{}{360}{ }
+{330}{[Na twoje słowa krew odpływa mu z twarzy.] Wciąż żył? I zabiłeś go?! [Jego wrzaski są ogłuszające.] Sukinsynu! Żywcem obedrę cię ze skóry i zostawię sępom! [Z furią rzuca się na ściany swej skorupy - zdajesz sobie sprawę, że jest w niej uwięziony.] Kerghan przysłał cię tu, żebyś mnie torturował!}{[Na twoje słowa krew odpływa mu z twarzy.] Wciąż żył? I zabiłaś go?! [Jego wrzaski są ogłuszające.] Ty podła kreaturo! Żywcem obedrę cię ze skóry i zostawię sępom! [Z furią rzuca się na ściany swej skorupy - zdajesz sobie sprawę, że jest w niej uwięziony.] Kerghan przysłał cię tu, żebyś mnie torturowała!}{}{35}{}{ }
+{331}{To Kerghan cię tam zamknął?}{}{5}{}{340}{ }
+{340}{[Mówi pospiesznie, z trudem łapiąc oddech. Jest wykończony próbami rozbicia skorupy, by cię udusić.] Powiedz Kerghanowi, że już nie żyje. Ty też już nie żyjesz, @pcname@.}{[Mówi pospiesznie, z trudem łapiąc oddech. Jest wykończony próbami rozbicia skorupy, by cię udusić.] Powiedz Kerghanowi, że już nie żyje. Ty też już nie żyjesz, @pcname@.}{}{36}{}{gf2067 1 }
+{341}{Kiedy Kerghan cię uwięził? Po tym, jak kazałeś wygnać Klan Czarnej Góry?}{}{5}{}{350}{ }
+{350}{[Odwraca się do ciebie plecami. Widać wyraźnie, że już się do ciebie nie odezwie.]}{[Odwraca się do ciebie plecami. Widać wyraźnie, że już się do ciebie nie odezwie.]}{}{37}{}{ }
+{351}{Chyba pójdę teraz poszukać Kerghana.}{}{5}{}{0}{ }
+{360}{Nie wiesz! Nie było cię tam! Toczyliśmy spór ideologiczny, który przerastał nas obu! Próbowałem ocalić świat przed złem technologii, a mój ojciec nie dostrzegał niczego poza ideałami, które uważał za słuszne. [Spuszcza wzrok.] Ja zresztą też nie...}{Nie wiesz! Nie było cię tam! Toczyliśmy spór ideologiczny, który przerastał nas obu! Próbowałem ocalić świat przed złem technologii, a mój ojciec nie dostrzegał niczego poza ideałami, które uważał za słuszne. [Spuszcza wzrok.] Ja zresztą też nie...}{}{38}{}{ }
+{361}{Zginął z mojej ręki i ty zaraz też zginiesz. Wyłaź ze skorupy.}{}{5}{}{380}{ }
+{362}{Zanim zginął z mojej ręki, błagał o życie jak przerażone dziecko.}{}{5}{}{330}{ }
+{370}{[Wykonuje przesadny gest udawanego oburzenia.] Co? Nawet się grzecznie nie przedstawisz? Co się stało ze zwykłą uprzejmością?}{[Wykonuje przesadny gest udawanego oburzenia.] Co? Nawet się grzecznie nie przedstawisz? Co się stało ze zwykłą uprzejmością?}{}{39}{}{ }
+{371}{Nazywam się @pcname@ i przybywam, by cię zabić.}{}{5}{}{15}{ }
+{375}{Obawiałem się najgorszego. Gdy wciągano mnie do tej krainy, po raz ostatni spojrzałem mu w twarz. Jego wzrok pełen był bólu i obawiam się, że w większości nie był to ból fizyczny. Tego spojrzenia nie zapomnę do końca życia.}{Obawiałem się najgorszego. Gdy wciągano mnie do tej krainy, po raz ostatni spojrzałem mu w twarz. Jego wzrok pełen był bólu i obawiam się, że w większości nie był to ból fizyczny. Tego spojrzenia nie zapomnę do końca życia.}{}{40}{}{ }
+{376}{Nie sądzisz, że miał prawo być tobą zawiedziony?}{}{5}{}{95}{ }
+{377}{Nie mów, że masz wyrzuty sumienia?}{}{5}{}{105}{ }
+{378}{Prawdę mówiąc, to był żart. Zginął z mojej ręki.}{}{5}{gf2061 1}{320}{ }
+{380}{[Jego śmiech wypełnia wielką salę.] Głupcze! Myślisz, że to moja ochrona? To moje więzienie! Jestem uwięziony w tej skorupie od prawie 2000 lat! Gdybym mógł się stąd wydostać, byłbyś już martwy.}{[Jego śmiech wypełnia wielką salę.] Idiotko! Myślisz, że to moja ochrona? To moje więzienie! Jestem uwięziony w tej skorupie od prawie 2000 lat! Gdybym mógł się stąd wydostać, byłabyś już martwa.}{}{41}{}{ }
+{381}{Zgniotę cię tak jak twojego żałosnego ojca.}{}{5}{}{330}{ }
+{385}{Nie wiem. W pokoju za mną znajduje się portal. Może zdołasz przez niego dotrzeć do innych części Otchłani...}{Nie wiem. W pokoju za mną znajduje się portal. Może zdołasz przez niego dotrzeć do innych części Otchłani...}{}{42}{}{ }
+{386}{Wciąż mam pytania, na które potrzebuję odpowiedzi.}{}{5}{}{290}{lf10 1 }
+{387}{Pójdę więc z nim pomówić.}{}{5}{}{0}{lf10 1 }
+{390}{Nie wiem. Sądzę jednak, że brama, którą budują, znajduje się gdzieś w pobliżu zamku Kerghana.}{Nie wiem. Sądzę jednak, że brama, którą budują, znajduje się gdzieś w pobliżu zamku Kerghana.}{}{43}{}{ }
+{391}{Co możesz mi powiedzieć o Otchłani?}{}{5}{}{680}{ }
+{393}{E:}{}{5}{}{0}{ }
+{400}{Żałować? Nie... choć nie mogę oprzeć się wrażeniu, że byłem do niego tak wrogo nastawiony tylko dlatego, że był człowiekiem. Niezależnie od moich dziecięcych wybryków, nie da się jednak zaprzeczyć, że jego czyny były z gruntu złe.}{Żałować? Nie... choć nie mogę oprzeć się wrażeniu, że byłem do niego tak wrogo nastawiony tylko dlatego, że był człowiekiem. Niezależnie od moich dziecięcych wybryków, nie da się jednak zaprzeczyć, że jego czyny były z gruntu złe.}{}{44}{}{ }
+{401}{Myślisz, że to on może stać za tym wszystkim? [Opowiedz mu swoją historię.]}{}{5}{lf12 0}{215}{ }
+{403}{A więc jestem tu, by powstrzymać Kerghana.}{}{5}{lf12 1}{250}{ }
+{410}{Rozumiem. Czy naprawdę masz taki zamiar?}{Rozumiem. Czy naprawdę masz taki zamiar?}{}{45}{}{ }
+{411}{Nie. Zmiana planów.}{}{5}{qu1031 2}{450}{lf15 1 }
+{412}{Tak.}{}{5}{qu1031 2}{425}{ }
+{413}{Wcześniej nie, ale jak już tutaj jestem, to chyba cię jednak zabiję.}{}{5}{qu1031 1}{425}{ }
+{414}{Nie.}{}{5}{qu1031 1}{450}{lf15 1 }
+{415}{Ech, nie? Ja zmienić zdanie.}{}{-4}{qu1031 2}{450}{lf15 1 }
+{416}{Taaa.}{}{-4}{qu1031 2}{425}{ }
+{417}{Ja nie zamierzać, ale teraz mi się chyba chce.}{}{-4}{qu1031 1}{425}{ }
+{418}{Nie.}{}{-4}{qu1031 1}{450}{lf15 1 }
+{425}{No dobrze. Uwolnij mnie i walczmy.}{No dobrze. Uwolnij mnie i walczmy.}{}{46}{}{ }
+{426}{Problem polega na tym, że Kerghan nie powiedział mi, jak mam cię uwolnić.}{}{5}{}{435}{ }
+{427}{Jak ja cię stamtąd wyjąć?}{}{-4}{}{435}{ }
+{435}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{}{47}{}{ru2122 }
+{436}{Powiedziałbyś mi, jak cię uwolnić, mimo że mam zamiar cię zabić?}{}{5}{}{445}{ }
+{437}{Dobra. Ja wrócić, żeby cię zabić.}{}{-4}{}{0}{gf2067 1 }
+{445}{[Patrzy ci prosto w oczy.] Gdy mnie uwolnisz, zginiesz.}{[Patrzy ci prosto w oczy.] Gdy mnie uwolnisz, zginiesz.}{}{48}{}{gf2067 1 }
+{446}{Zobaczymy, zobaczymy.}{}{5}{}{0}{ }
+{447}{Chyba ze śmiechu, słuchając twych wrzasków spowodowanych bólem.}{}{5}{}{0}{ }
+{450}{Czego więc chcesz ode mnie?}{Czego więc chcesz ode mnie?}{}{49}{}{ss21 }
+{451}{Myślę, że Kerghana należy powstrzymać.}{}{5}{lf18 0, lf19 0}{465}{ss22, qu1030 2 }
+{452}{Co zaszło między tobą i Kerghanem, gdy tu dotarłeś?}{}{5}{}{493}{ }
+{453}{Dlaczego zniszczyłeś Vendigroth?}{}{5}{}{509}{ }
+{454}{Jak mogę cię uwolnić?}{}{5}{gf2068 0}{475}{ }
+{455}{[Więcej]}{}{5}{}{290}{ }
+{456}{Ja zabić Kergan.}{}{-4}{lf18 0, lf19 0, gf2068 1}{465}{ss22, qu1030 2 }
+{457}{Co się dziać, jak ty walczyć z Kerganem?}{}{-4}{}{493}{ }
+{458}{Dlaczego ty popsuć Wendigrot?}{}{-4}{}{695}{ }
+{459}{Eee... nic.}{}{-4}{}{0}{ }
+{465}{Całkowicie się zgadzam. Jeżeli umożliwisz mi wydostanie się z więzienia, przyłączę się do ciebie, by go pokonać.}{Całkowicie się zgadzam. Jeżeli umożliwisz mi wydostanie się z więzienia, przyłączę się do ciebie, by go pokonać.}{}{50}{}{qu1057 1, qu1111 4 }
+{466}{Co muszę zrobić?}{}{5}{}{475}{ }
+{467}{Nie wiem, czy czuję się już na siłach, by posunąć się tak daleko.}{}{5}{}{0}{ }
+{468}{Co ja musieć zrobić?}{}{-4}{}{475}{ }
+{475}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{Niestety nie wiem. Nie wydaje mi się, żeby Kerghan był w stanie utrzymać tę powłokę na odległość, więc gdzieś w pobliżu musi być coś...}{}{51}{}{ru2122 }
+{476}{Wciąż mam parę pytań.}{}{5}{}{450}{ }
+{477}{Idę szukać sposobu na uwolnienie cię.}{}{5}{}{0}{qu1057 2 }
+{478}{Dobra. Ja zabić wszystkich. Może to pomóc.}{}{-4}{}{0}{qu1057 2 }
+{493}{Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{}{53}{}{ }
+{494}{Po prostu natychmiast go zaatakowałeś?}{}{5}{}{502}{ }
+{495}{Wciąż mam parę pytań.}{}{5}{}{450}{ }
+{496}{O czym ty mówi?}{}{-4}{}{502}{ }
+{497}{K:}{}{-4}{}{626}{ }
+{501}{E:}{}{1}{}{0}{ }
+{502}{Byłem wtedy trochę zadufany w sobie. Całe zniszczenie i śmierć, które spowodowałem, nie poruszyły jeszcze w najmniejszym stopniu mojego sumienia. Przepełniały mnie ślepa wściekłość i arogancja.}{Byłem wtedy trochę zadufany w sobie. Całe zniszczenie i śmierć, które spowodowałem, nie poruszyły jeszcze w najmniejszym stopniu mojego sumienia. Przepełniały mnie ślepa wściekłość i arogancja.}{}{54}{}{ }
+{503}{Wciąż mam parę pytań.}{}{5}{}{450}{ }
+{504}{K:}{}{-4}{}{626}{ }
+{508}{E:}{}{1}{}{0}{ }
+{509}{[Cień pada na jego pooraną twarz.] To największy wstyd mojego życia. Po tym, jak przekonałem Radę do wygnania Kerghana, sądziłem, że nie mogę postąpić źle. Gdy Vendigroth zbyło moje ostrzeżenia śmiechem, poczułem, że trzeba im pokazać moją moc. Niszcząc jedną z ich fabryk, zabiłem kilku niewinnych ludzi.}{[Cień pada na jego pooraną twarz.] To największy wstyd mojego życia. Po tym, jak przekonałem Radę do wygnania Kerghana, sądziłem, że nie mogę postąpić źle. Gdy Vendigroth zbyło moje ostrzeżenia śmiechem, poczułem, że trzeba im pokazać moją moc. Niszcząc jedną z ich fabryk, zabiłem kilku niewinnych ludzi.}{}{55}{}{ }
+{510}{Co się stało później?}{}{5}{}{517}{ }
+{511}{K:}{}{5}{}{450}{ }
+{512}{E:}{}{5}{}{0}{ }
+{517}{Gdy zaczęli konstruować swoje urządzenie, by móc się bronić przed moimi niesprowokowanymi atakami, bez namysłu uderzyłem i zniszczyłem ich wszystkich. Tak bardzo bałem się tego, co może przynieść ze sobą technologia, że nigdy nie brałem pod uwagę innego rozwiązania.}{Gdy zaczęli konstruować swoje urządzenie, by móc się bronić przed moimi niesprowokowanymi atakami, bez namysłu uderzyłem i zniszczyłem ich wszystkich. Tak bardzo bałem się tego, co może przynieść ze sobą technologia, że nigdy nie brałem pod uwagę innego rozwiązania.}{}{56}{}{ }
+{518}{Mam urządzenie z Vendigroth.}{}{5}{in 5616}{527}{ }
+{519}{Mówisz, jakbyś żałował swoich czynów.}{}{5}{}{535}{ }
+{520}{K:}{}{5}{}{450}{ }
+{526}{E:}{}{5}{}{0}{ }
+{527}{Bogowie! Być może jest to właśnie rzecz potrzebna do pokonania Kerghana! Musisz mnie stąd uwolnić, abyśmy go powstrzymali!}{Bogowie! Być może jest to właśnie rzecz potrzebna do pokonania Kerghana! Musisz mnie stąd uwolnić, abyśmy go powstrzymali!}{}{57}{}{qu1057 1 }
+{528}{Jak mam cię uwolnić?}{}{5}{}{475}{ }
+{529}{Najpierw mam jeszcze parę innych pytań.}{}{5}{}{450}{ }
+{530}{Nie wiem, czy można ci już zaufać. Wrócę tu.}{}{5}{}{0}{lf16 1 }
+{535}{Oczywiście. Przez 2000 lat moje potworne błędy w ocenie sytuacji raz po raz odtwarzały się w moim umyśle. Przez tyle czasu nabiera się odrobiny sumienia. Wciąż myślę o ojcu i o tym, co mu zrobiłem. Choć on również musi ponosić sporą część winy za to, co się stało, nie sądzę, by zasłużył na swój los.}{Oczywiście. Przez 2000 lat moje potworne błędy w ocenie sytuacji raz po raz odtwarzały się w moim umyśle. Przez tyle czasu nabiera się odrobiny sumienia. Wciąż myślę o ojcu i o tym, co mu zrobiłem. Choć on również musi ponosić sporą część winy za to, co się stało, nie sądzę, by zasłużył na swój los.}{}{58}{}{ }
+{536}{Jak możesz obarczać ojca winą za to, co się stało?}{}{5}{}{545}{ }
+{537}{K:}{}{1}{}{450}{ }
+{544}{E:}{}{1}{}{0}{ }
+{545}{Nie zrozum mnie źle, biorę pełną odpowiedzialność za swe czyny. [Robi teatralną pauzę.] Ale co właściwie determinuje czyjeś postępowanie? Jak kształtuje się nasze spojrzenie na świat? Moje ukształtowała chyba najpotężniejsza istota tego świata - mój ojciec. Wychowywał mnie na opowieściach o słusznej wyższości elfów i o przeznaczeniu, które powierzyło nam władzę nad wszystkimi rasami.}{Nie zrozum mnie źle, biorę pełną odpowiedzialność za swe czyny. [Robi teatralną pauzę.] Ale co właściwie determinuje czyjeś postępowanie? Jak kształtuje się nasze spojrzenie na świat? Moje ukształtowała chyba najpotężniejsza istota tego świata - mój ojciec. Wychowywał mnie na opowieściach o słusznej wyższości elfów i o przeznaczeniu, które powierzyło nam władzę nad wszystkimi rasami.}{}{59}{}{ }
+{546}{K:}{}{5}{}{450}{ }
+{547}{E:}{}{5}{}{0}{ }
+{555}{[Mierzy cię wzrokiem z wyrazem obojętnego rozbawienia.] Masz jeszcze coś, o czym chcesz ze mną porozmawiać?}{[Mierzy cię wzrokiem z wyrazem obojętnego rozbawienia.] Masz jeszcze coś, o czym chcesz ze mną porozmawiać?}{}{60}{}{ss21 }
+{556}{I tak cię powstrzymam, niezależnie od niezniszczalności tej skorupy.}{}{5}{lf3 1, lf17 0, qb1057 2, gf2066 0}{45}{ }
+{557}{Wciąż pracuję nad uwolnieniem cię.}{}{5}{qu1057 2, gf2066 0}{0}{fl 575}
+{558}{Jeszcze nie udało mi się porozmawiać z Kerghanem.}{}{5}{gf2066 0, lf10 1, lf13 0}{576}{ }
+{559}{Jestem tu, aby cię powstrzymać.}{}{5}{lf3 0, qu1057 0, gf2066 0}{45}{ }
+{560}{Rozmowa z Kerghanem była... ciekawa.}{}{5}{gf2066 1}{595}{ }
+{561}{Kto cię tam zamknął?}{}{5}{lf11 1, lf4 0, gf2066 0}{135}{ }
+{562}{Jeszcze nie udało mi się porozmawiać z Kerghanem.}{}{5}{lf13 1, qb1057 2, gf2066 0}{576}{ }
+{563}{K:}{}{1}{qa1057 1, qb1057 2}{450}{ }
+{564}{Chyba jednak mogę ci zaufać.}{}{5}{lf16 1, qb1057 2, gf2066 0}{450}{ }
+{565}{Jestem tu, aby cię uwolnić. Co muszę zrobić?}{}{5}{qu1057 1}{270}{qu1057 2 }
+{566}{Nie, nie mam.}{}{5}{}{0}{ }
+{567}{Uch. Ty kłamać. Ja ci powiedzieć, eee... Ja cię zatrzymać!}{}{-4}{lf3 1, lf17 0, gf2066 0, qu1057 0}{45}{ }
+{568}{Ja... eee... cię wyjąć? Niedługo?}{}{-4}{qu1057 2, gf2066 0}{0}{fl 575}
+{569}{Ja chcieć ty wolny. Ja pomóc! Co ja robić?}{}{-4}{qu1057 1}{475}{qu1057 2 }
+{570}{Ja rozmawiać z Kerganowicz! On ciekawy gość!}{}{-4}{gf2066 1}{595}{ }
+{571}{Ja cię powstrzymać!}{}{-4}{lf3 0, qu1057 0, gf2066 0}{45}{ }
+{572}{Ty Armonaks?}{}{-4}{lf3 0, qu1057 0, gf2066 0}{25}{ }
+{573}{Arronax, jak sądzę?}{}{5}{lf3 0, qu1057 0, gf2066 0}{25}{ }
+{574}{Eee... nie?}{}{-4}{}{0}{ }
+{575}{Mogę tylko powiedzieć, że nie mogę się doczekać, aż ci się uda. Miło będzie się pozbyć tej przeklętej skorupy.}{Mogę tylko powiedzieć, że nie mogę się doczekać, aż ci się uda. Miło będzie się pozbyć tej przeklętej skorupy.}{}{61}{}{ }
+{576}{Ależ musisz. To niewysłowiona radość ujrzeć na własne oczy jego genialne szaleństwo.}{Ależ musisz. To niewysłowiona radość ujrzeć na własne oczy jego genialne szaleństwo.}{}{62}{}{ }
+{577}{Dlaczego Kerghan cię nie zabił?}{}{5}{lf13 1, lf10 0}{145}{ }
+{578}{Czy Kerghan to nie nekromanta, którego nienawidziłeś i wygnałeś?}{}{5}{lf13 1, lf10 0}{155}{ }
+{579}{Nie, jednak nie mam ochoty tego doświadczyć.}{}{5}{lf10 1}{585}{ }
+{580}{Dobrze zatem. Do widzenia.}{}{5}{}{0}{ }
+{585}{A więc decyzja już zapadła? Pomożesz mi uciec?}{A więc decyzja już zapadła? Pomożesz mi uciec?}{}{63}{}{ }
+{586}{Tak. Co muszę zrobić?}{}{5}{}{270}{ }
+{587}{Jeszcze nie. Ale za to mam jeszcze parę pytań.}{}{5}{}{450}{ }
+{588}{Wciąż rozważam różne możliwości. Do widzenia.}{}{5}{}{0}{ }
+{595}{"Ciekawa" to za mało powiedziane. Ośmielę się stwierdzić, że była to zapewne najdziwniejsza rozmowa w twoim życiu.}{"Ciekawa" to za mało powiedziane. Ośmielę się stwierdzić, że była to zapewne najdziwniejsza rozmowa w twoim życiu.}{}{64}{}{ }
+{596}{Usłyszał ode mnie, że cię zabiję.}{}{5}{}{410}{ }
+{597}{Ja powiedzieć, że cię zabić!}{}{-4}{}{410}{ }
+{600}{Wielkie dzięki za uwolnienie mnie z tej potwornie długiej niewoli, szlachetny panie.}{Wielkie dzięki za uwolnienie mnie z tej potwornie długiej niewoli, szlachetna pani.}{}{65}{}{ss21 }
+{601}{Uwolnić cię? O czym ty mówisz? Jestem tu, aby cię zabić.}{}{5}{gf2066 0, qu1029 0}{710}{ }
+{602}{Jestem po rozmowie z tym wariatem, Kerghanem. Usłyszał ode mnie, że cię zabiję.}{}{5}{gf2066 1}{610}{ }
+{603}{O czym ty mówi? Ja cię zabić.}{}{-4}{gf2066 0, qu1029 0}{710}{ }
+{604}{Ja powiedzieć Korgiemu, że ja cię zabić. Dobra?}{}{-4}{gf2066 1}{610}{ }
+{605}{Chcę się do ciebie przyłączyć... Co masz na myśli mówiąc: "uwolnienie"?}{}{5}{qa1029 1, gf2066 0}{980}{ }
+{606}{Ja teraz się do ciebie przyłączyć? Ja nie wiedzieć, o czym ty mówić.}{}{-4}{qa1029 1, gf2066 0}{980}{ }
+{610}{Rozumiem. Czy naprawdę masz taki zamiar?}{Rozumiem. Czy naprawdę masz taki zamiar?}{}{66}{}{ }
+{611}{Nie. Zmieniam zdanie.}{}{5}{qu1031 2}{626}{lf15 1 }
+{612}{Tak.}{}{5}{qu1031 2}{0}{fl 625 ,co}
+{613}{Wcześniej nie, ale jak już tutaj jestem, to chyba cię jednak zabiję.}{}{5}{qu1031 1}{0}{fl 625 ,co}
+{614}{Nie.}{}{5}{qu1031 1}{626}{lf15 1 }
+{615}{Eee, nie? Ja zmienić zdanie.}{}{-4}{qu1031 2}{626}{lf15 1 }
+{616}{Taaa.}{}{-4}{qu1031 2}{0}{fl 625 ,co}
+{617}{Ja nie planować, ale teraz chyba mieć ochotę.}{}{-4}{qu1031 1}{0}{fl 625 ,co}
+{618}{Nie.}{}{-4}{qu1031 1}{626}{lf15 1 }
+{625}{Walczmy więc. Mam nadzieję, że przygotowałeś się na śmierć.}{Walczmy więc. Mam nadzieję, że przygotowałaś się na śmierć.}{}{67}{}{ }
+{626}{Czego więc chcesz ode mnie?}{Czego więc chcesz ode mnie?}{}{68}{}{ }
+{627}{Myślę, że Kerghana należy powstrzymać.}{}{5}{lf18 0, lf19 0, gf2068 1, pa-6436}{640}{ss22, qu1030 2 }
+{628}{Co się stało między tobą i Kerghanem, gdy tu dotarłeś?}{}{5}{}{493}{ }
+{629}{Dlaczego zniszczyłeś Vendigroth?}{}{5}{}{695}{ }
+{630}{Gdzie jest Klan Czarnej Góry?}{}{5}{}{700}{ }
+{631}{Ja zabić Korghanonskiego.}{}{-4}{lf18 0, lf19 0, gf2068 1, pa-6436}{640}{ss22, qu1030 2 }
+{632}{Co się stać, jak ty walczyć z Korriginuminem, eee?}{}{-4}{}{493}{ }
+{633}{Dlaczego ty rozbić Wentagras?}{}{-4}{}{695}{ }
+{639}{F:}{}{1}{}{0}{ }
+{640}{Zgadzam się całkowicie. Połączmy siły, aby usunąć jego zło z obu światów.}{Zgadzam się całkowicie. Połączmy siły, aby usunąć jego zło z obu światów.}{}{69}{}{ }
+{641}{Zawsze się przyda pomoc.}{}{5}{}{-22}{ }
+{642}{Nie sądzę. Zrobię to bez twojej pomocy.}{}{5}{}{0}{fl 670}
+{643}{Dobra.}{}{-4}{}{-22}{ }
+{644}{Nie. Ja samemu walczyć ze złym gościem.}{}{-4}{}{0}{fl 670}
+{650}{Poślijmy Kerghana na śmierć, która tak go pociąga, dobrze?}{Poślijmy Kerghana na śmierć, która tak go pociąga, dobrze?}{}{70}{}{lf18 1 }
+{651}{Jak znajdziemy Kerghana?}{}{5}{gf2066 0}{835}{ }
+{652}{Jak ja znaleźć Koghimnasa?}{}{-4}{gf2066 0}{835}{ }
+{653}{K:}{}{1}{gf2066 1}{626}{ }
+{654}{Y:}{}{1}{gf2066 1}{0}{ }
+{655}{Dobrze byłoby zwerbować kogoś do pomocy. Znam w tej krainie kilka istot, które być może zdołamy przekonać, by ruszyły z nami. Może o nich słyszałeś - Zagłada Kree, Gorgoth i Kraka-Tur?}{Dobrze byłoby zwerbować kogoś do pomocy. Znam w tej krainie kilka istot, które być może zdołamy przekonać, by ruszyły z nami. Może o nich słyszałaś - Zagłada Kree, Gorgoth i Kraka-Tur?}{}{71}{}{ru2124 }
+{656}{Myślisz, że przyłączyliby się do nas?}{}{5}{}{660}{ }
+{657}{Jak ich znajdziemy?}{}{5}{}{665}{ }
+{658}{Doobra. Jak my ich znaleźć?}{}{-4}{}{665}{ }
+{660}{Możemy mieć tylko nadzieję. Będziemy musieli przekonać ich, że Kerghan stanowi zagrożenie również dla nich.}{Możemy mieć tylko nadzieję. Będziemy musieli przekonać ich, że Kerghan stanowi zagrożenie również dla nich.}{}{72}{}{ }
+{661}{Jak ich znajdziemy?}{}{5}{}{665}{ }
+{665}{Nie wiem. Musimy znaleźć sposób przemieszczania się między różnymi lądami Otchłani za pomocą pradawnych portali.}{Nie wiem. Musimy znaleźć sposób przemieszczania się między różnymi lądami Otchłani za pomocą pradawnych portali.}{}{73}{}{ru2125 }
+{666}{Idziemy.}{}{5}{}{0}{ }
+{667}{Czy mogę ci zadać kilka pytań?}{}{5}{}{626}{ }
+{668}{Dobra, dobrutko!}{}{-4}{}{0}{ }
+{669}{K:}{}{-4}{}{626}{ }
+{670}{Zatem powodzenia. Będzie ci potrzebne.}{Zatem powodzenia. Będzie ci potrzebne.}{}{74}{}{lf19 1 }
+{671}{Ach, jesteś z powrotem. Czy przemyślałeś ponownie moją propozycję połączenia sił w celu pokonania Kerghana?}{Ach, jesteś z powrotem. Czy przemyślałaś ponownie moją propozycję połączenia sił w celu pokonania Kerghana?}{}{75}{}{ }
+{672}{Tak.}{}{5}{}{-22}{ }
+{674}{Nie, ale mam kilka pytań.}{}{5}{}{626}{ }
+{675}{Taaa.}{}{-4}{}{-22}{ }
+{677}{Nie... eee... ja mieć pytanie. Eee... dwa pytania? Nie, jedno! Trzy?}{}{-4}{}{626}{ }
+{680}{Nie wiem wiele, ale wiem, że istniała tu kiedyś jakaś cywilizacja, a świat nie był podzielony na osobne lądy. Nie wiem, czy jakaś pradawna wojna zniszczyła tę krainę, czy też dokonał tego któryś z nikczemnych złoczyńców wygnanych przez Radę.}{Nie wiem wiele, ale wiem, że istniała tu kiedyś jakaś cywilizacja, a świat nie był podzielony na osobne lądy. Nie wiem, czy jakaś pradawna wojna zniszczyła tę krainę, czy też dokonał tego któryś z nikczemnych złoczyńców wygnanych przez Radę.}{}{76}{}{ }
+{681}{Rada nie wiedziała nawet, czym jest Otchłań?}{}{5}{}{690}{ }
+{682}{K:}{}{1}{}{626}{ }
+{683}{E:}{}{1}{}{0}{ }
+{690}{Z perspektywy czasu wydaje się to nieodpowiedzialne, ale wtedy uważali Otchłań za niebyt. Niczego nie miało tu być.}{Z perspektywy czasu wydaje się to nieodpowiedzialne, ale wtedy uważali Otchłań za niebyt. Niczego nie miało tu być.}{}{77}{}{ }
+{691}{K:}{}{1}{}{626}{ }
+{692}{E:}{}{1}{}{0}{ }
+{695}{Gdy zaczęli konstruować swoje urządzenie, by móc się bronić przed moimi niesprowokowanymi atakami, bez namysłu uderzyłem i zniszczyłem ich wszystkich. Tak bardzo bałem się tego, co może przynieść ze sobą technologia, że nigdy nie brałem pod uwagę innego rozwiązania.}{Gdy zaczęli konstruować swoje urządzenie, by móc się bronić przed moimi niesprowokowanymi atakami, bez namysłu uderzyłem i zniszczyłem ich wszystkich. Tak bardzo bałem się tego, co może przynieść ze sobą technologia, że nigdy nie brałem pod uwagę innego rozwiązania.}{}{78}{}{ }
+{696}{Mówisz, jakbyś żałował swoich czynów.}{}{5}{}{535}{ }
+{697}{K:}{}{1}{}{626}{ }
+{698}{Ty płakać będziesz, głupi?}{}{-4}{}{535}{ }
+{699}{E:}{}{1}{}{0}{ }
+{700}{Nie wiem. Sądzę jednak, że brama, którą budują, znajduje się gdzieś w pobliżu zamku Kerghana.}{Nie wiem. Sądzę jednak, że brama, którą budują, znajduje się gdzieś w pobliżu zamku Kerghana.}{}{79}{}{ }
+{701}{K:}{}{1}{}{626}{ }
+{702}{E:}{}{1}{}{0}{ }
+{710}{Dlaczego miałbyś tak zrobić?}{Dlaczego miałabyś tak zrobić?}{}{80}{}{ }
+{711}{Może dlatego, że mi się ukazałeś i groziłeś mi śmiercią?}{}{5}{}{720}{ }
+{712}{Aby powstrzymać cię przed powrotem do Arcanum i sianiem tam spustoszenia.}{}{5}{}{745}{ }
+{713}{Dla przyjemności, jaką sprawi mi obserwowanie twojej śmierci.}{}{5}{}{0}{fl 625 ,co}
+{714}{Ty mówić, że mnie zabijesz!}{}{-4}{}{720}{ }
+{715}{Ty nie wracać do Arcan... eeee... um. I zabijać ludzi?}{}{-4}{}{745}{ }
+{716}{Będem się śmiać, jak ty krwawić i umierać, głupi!}{}{-4}{}{0}{fl 625 ,co}
+{720}{Nic takiego nie zrobiłem. Jestem tu od wieków. Naprawdę sądzisz, że mógłbym dosięgnąć cię poprzez Otchłań, aby cię dręczyć?}{Nic takiego nie zrobiłem. Jestem tu od wieków. Naprawdę sądzisz, że mógłbym dosięgnąć cię poprzez Otchłań, aby cię dręczyć?}{}{81}{}{ }
+{721}{Więc jeśli nie ty za tym wszystkim stoisz, to kto? [Opowiedz mu swoją historię.]}{}{5}{}{725}{ }
+{722}{Jeśli ty tego nie robić, to kto? [Opowiedz mu swoją historię.]}{}{-4}{}{725}{ }
+{725}{Skoro jestem tu uwięziony, moje możliwości zdobywania informacji są, powiedzmy, nieco ograniczone. Kiedy Kerghan raczył mnie od czasu do czasu odwiedzać, by prowadzić swoje intelektualne gierki, zdradził kilka zawoalowanych wskazówek, które mogą mieć sens w świetle twojej opowieści. Gdybym miał zgadywać, powiedziałbym, że Kerghan się pode mnie podszywa.}{Skoro jestem tu uwięziony, moje możliwości zdobywania informacji są, powiedzmy, nieco ograniczone. Kiedy Kerghan raczył mnie od czasu do czasu odwiedzać, by prowadzić swoje intelektualne gierki, zdradził kilka zawoalowanych wskazówek, które mogą mieć sens w świetle twojej opowieści. Gdybym miał zgadywać, powiedziałbym, że Kerghan się pode mnie podszywa.}{}{82}{}{ss22 }
+{726}{W jakim celu?}{}{5}{gf2068 1}{730}{ }
+{727}{Hę?}{}{-4}{gf2068 1}{730}{ }
+{728}{W jakim celu?}{}{5}{gf2068 0}{225}{ }
+{729}{Hę?}{}{-4}{gf2068 0}{225}{ }
+{730}{Wygląda na to, że Mroczne Elfy, o których wspomniałeś, wzorują się na błędnej filozofii mej młodości. Zdają się być potężnymi sprzymierzeńcami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{Wygląda na to, że Mroczne Elfy, o których wspomniałaś, wzorują się na błędnej filozofii mej młodości. Zdają się być potężnymi sprzymierzeńcami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{}{83}{}{ru2120, qu1111 4, gf2060 1, gf2042 1 }
+{731}{Kerghan? Ten Kerghan, którego wygnałeś?}{}{5}{}{735}{ }
+{732}{A więc to Kerghan musi zginąć.}{}{5}{}{640}{ss22, qu1030 2 }
+{733}{Ja nie wiedzieć, co ty mówić, ale Kergun musieć umrzeć.}{}{-4}{}{640}{ss22, qu1030 2 }
+{735}{Tak. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{Tak. Gdy tu trafiłem i zdałem sobie sprawę, czym się stawał, spróbowałem go powstrzymać. Nasza walka była zażarta, ale krótka. Jak widzisz, nie ja odniosłem zwycięstwo.}{}{84}{}{ }
+{736}{Dlaczego cię nie zabił?}{}{5}{}{739}{ }
+{739}{Nie był dość potężny. Spętał mnie tym zaklęciem, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczne czary potwornie go przeobraziły, zarówno na ciele, jak i na duchu.}{Nie był dość potężny. Spętał mnie tym zaklęciem, gdy się regenerowałem. Wygląda jednak na to, że miałem rację co do skutków jego eksperymentów. Jego mroczne czary potwornie go przeobraziły, zarówno na ciele, jak i na duchu.}{}{85}{}{ }
+{740}{A więc to Kerghan musi zginąć.}{}{5}{}{640}{ss22, qu1030 2 }
+{745}{Nie snuję takich fantazji o zemście. Jestem tu więźniem od blisko dwóch tysięcy lat - to aż nadto czasu, by pożałować błędów młodości.}{Nie snuję takich fantazji o zemście. Jestem tu więźniem od blisko dwóch tysięcy lat - to aż nadto czasu, by pożałować błędów młodości.}{}{86}{}{ru2119 }
+{746}{Więc jeśli nie ty za tym wszystkim stoisz, to kto? [Opowiedz mu swoją historię.]}{}{5}{}{725}{ }
+{747}{Jeśli ty tego nie robić, to kto? [Opowiedz mu swoją historię.]}{}{-4}{}{725}{ }
+{750}{Wielkie dzięki za uwolnienie mnie z tej potwornie długiej niewoli, szlachetny panie. Do usług.}{Wielkie dzięki za uwolnienie mnie z tej potwornie długiej niewoli, szlachetna pani. Do usług.}{}{87}{}{ }
+{751}{Jestem po rozmowie z tym wariatem, Kerghanem. Usłyszał ode mnie, że cię zabiję.}{}{5}{gf2066 1}{610}{ }
+{752}{Czas najwyższy, abyśmy pokazali Kerghanowi, jak bardzo błądzi.}{}{5}{}{-22}{ss22, qu1030 2 }
+{754}{Nie sądzę. Zrobię to bez twojej pomocy.}{}{5}{}{0}{fl 670}
+{755}{Raczej nie. Uwolnienie cię miało pozwolić mi położyć kres twojemu nędznemu żywotowi.}{}{5}{}{0}{fl 625 ,co}
+{756}{Ja powiedzieć Korgiemu, że ja cię zabić. Dobra?}{}{-4}{gf2066 1}{610}{ }
+{757}{Ja chcieć zabić Kerhaboya.}{}{-4}{}{-22}{ss22, qu1030 2 }
+{759}{Ja cię teraz zabić.}{}{-4}{}{0}{fl 625 ,co}
+{760}{Co mogę dla ciebie zrobić?}{Co mogę dla ciebie zrobić?}{}{88}{}{ }
+{761}{B:}{}{1}{}{770}{ }
+{762}{K:}{}{1}{}{626}{ }
+{763}{Opowiedz mi o sobie...}{}{5}{}{}{ce }
+{764}{Potrzebuję, żebyś coś zrobił.}{}{5}{}{780}{ }
+{765}{Ty musieć coś zrobić.}{}{-4}{}{900}{ }
+{769}{E:}{}{1}{}{0}{ }
+{770}{Coś jeszcze?}{Coś jeszcze?}{}{89}{}{ }
+{771}{Opowiedz mi o sobie...}{}{1}{}{0}{ce }
+{772}{K:}{}{1}{}{626}{ }
+{773}{Potrzebuję, żebyś coś zrobił.}{}{5}{}{780}{ }
+{774}{B:}{}{1}{}{770}{ }
+{775}{Ty musieć coś zrobić.}{}{-4}{}{900}{ }
+{779}{E:}{}{1}{}{0}{ }
+{780}{Co mam zrobić?}{Co mam zrobić?}{}{90}{}{ }
+{781}{Proszę, nie chodź tak blisko za mną.}{}{1}{wa 0}{0}{so }
+{782}{Jesteś zbyt daleko.}{}{1}{wa 0}{0}{sc }
+{783}{Poczekaj tu na mnie.}{}{1}{wa 0}{805}{wa }
+{784}{Przyłączysz się ponownie?}{}{1}{wa 1}{0}{uw1 854}
+{785}{Chyba już czas na zakończenie naszej współpracy.}{}{1}{wa 0}{0}{lf19 1, lv, fl  800}
+{786}{[Wstecz]}{}{1}{}{770}{ }
+{790}{To dość oczywiste, ciemny tumanie. Po co tu jesteś?}{To dość oczywiste, ciemna prostaczko. Po co tu jesteś?}{}{91}{}{ }
+{791}{Zatrzymać cię?}{}{-4}{}{45}{ }
+{792}{Dlaczego ty mnie próbować zabić?}{}{-4}{}{720}{ }
+{793}{Ja cię zabić.}{}{-4}{}{15}{ }
+{795}{Kerghan jest najgorszy. Czci śmierć i chce sprowadzić ją na wszystkie krainy. Uwolnij mnie z mych okowów, a pomogę ci go zabić.}{Kerghan jest najgorszy. Czci śmierć i chce sprowadzić ją na wszystkie krainy. Uwolnij mnie z mych okowów, a pomogę ci go zabić.}{}{92}{}{qu1057 1 }
+{796}{Dobra. Jak ja to robić?}{}{-4}{}{475}{qu1057 2 }
+{797}{Nie. Jak ja cię uwolnić, żeby cię zabić?}{}{-4}{}{475}{qu1057 2 }
+{800}{Trudno mi pojąć, co mogło skłonić cię do tej decyzji. Bez mojej pomocy twoje szanse na zwycięstwo znacznie maleją, jeśli nie nikną całkowicie. Mam nadzieję, że przemyślisz to pochopne posunięcie.}{Trudno mi pojąć, co mogło skłonić cię do tej decyzji. Bez mojej pomocy twoje szanse na zwycięstwo znacznie maleją, jeśli nie nikną całkowicie. Mam nadzieję, że przemyślisz to pochopne posunięcie.}{}{93}{}{gf2085 1 }
+{805}{Wydaje mi się, że powinniśmy jak najszybciej zaatakować Kerghana. Ale jeśli chcesz, abym tu zaczekał, niech tak będzie.}{Wydaje mi się, że powinniśmy jak najszybciej zaatakować Kerghana. Ale jeśli chcesz, abym tu zaczekał, niech tak będzie.}{}{94}{}{ }
+{810}{Oczywiście. Czy potrzebujesz ode mnie czegoś jeszcze?}{Oczywiście. Czy potrzebujesz ode mnie czegoś jeszcze?}{}{95}{}{ }
+{812}{K:}{}{1}{}{626}{ }
+{813}{[Wydaj polecenia.]}{}{1}{}{780}{ }
+{814}{E:}{}{1}{}{0}{ }
+{815}{Jesteś taki pewny siebie! To musi dawać poczucie spokoju, gdy nigdy się w siebie nie wątpi.}{Jesteś taka pewna siebie! To musi dawać poczucie spokoju, gdy nigdy się w siebie nie wątpi.}{}{96}{}{ }
+{816}{Na pewno nie siedzę i nie opłakuję swojego losu, jeśli o to ci chodzi.}{}{5}{}{818}{ }
+{818}{Nie miałem możliwości, żeby robić coś więcej... los okrutnie postępuje z niektórymi z nas, nie sądzisz?}{Nie miałem możliwości, żeby robić coś więcej... los okrutnie postępuje z niektórymi z nas, nie sądzisz?}{}{97}{}{ }
+{819}{Jesteś tu z powodu swoich czynów, a nie jakiegoś okrutnego zrządzenia losu.}{}{5}{}{85}{ }
+{823}{Zapewniam cię, że to nie beztroski żart, choć chciałbym, by nim był. Uwięziono mnie tu wkrótce po wygnaniu do tej krainy i odtąd tu tkwię.}{Zapewniam cię, że to nie beztroski żart, choć chciałbym, by nim był. Uwięziono mnie tu wkrótce po wygnaniu do tej krainy i odtąd tu tkwię.}{}{98}{}{qu1111 4 }
+{824}{Kto zdołałby tu uwięzić kogoś o twojej mocy?}{}{5}{}{135}{ }
+{825}{Sądzisz, że masz do czynienia z durniem? Wiem wszystko o twoich planach.}{}{5}{lf6 0}{175}{ }
+{827}{Jeśli ktoś cię uwięził, to właśnie z tą osobą muszę pomówić. Do widzenia.}{}{5}{}{0}{lf11 1 }
+{829}{Kto cię uwięzić?}{}{-4}{}{135}{ }
+{835}{Nie wiem. W pokoju za mną znajduje się portal. Być może zdołamy go użyć, aby dostać się do innych części Otchłani...}{Nie wiem. W pokoju za mną znajduje się portal. Być może zdołamy go użyć, aby dostać się do innych części Otchłani...}{}{99}{}{ }
+{836}{Idziemy.}{}{5}{}{0}{ }
+{837}{Czy mogę ci zadać kilka pytań?}{}{5}{}{626}{ }
+{838}{Dobra.}{}{-4}{}{0}{ }
+{839}{K:}{}{-4}{}{626}{ }
+{845}{Nie mogę się do ciebie ponownie przyłączyć, zbyt wiele osób z tobą podróżuje. Sugeruję zmniejszenie liczebności twojego oddziału, aby zmniejszyć chaos w czasie bitwy. Nie mam zamiaru brać udziału w bałaganie, jaki grupa o takich rozmiarach z pewnością spowoduje.}{Nie mogę się do ciebie ponownie przyłączyć, zbyt wiele osób z tobą podróżuje. Sugeruję zmniejszenie liczebności twojego oddziału, aby zmniejszyć chaos w czasie bitwy. Nie mam zamiaru brać udziału w bałaganie, jaki grupa o takich rozmiarach z pewnością spowoduje.}{}{100}{}{lf20 1 }
+{846}{Już ci powiedziałem, że nie przyłączę się ponownie, dopóki nie zmniejszysz liczby swych pomocników.}{Już ci powiedziałem, że nie przyłączę się ponownie, dopóki nie zmniejszysz liczby swych pomocników.}{}{101}{}{ }
+{847}{Jesteś gotów skończyć z tymi wygłupami i ponownie połączyć ze mną siły, by pokonać Kerghana?}{Jesteś gotowa skończyć z tymi wygłupami i ponownie połączyć ze mną siły, by pokonać Kerghana?}{}{102}{}{ }
+{848}{Y:}{}{1}{}{}{jo1 854}
+{849}{N:}{}{1}{}{859}{ }
+{854}{Odprowadźmy więc Kerghana do domu, do krainy umarłych, dobrze?}{Odprowadźmy więc Kerghana do domu, do krainy umarłych, dobrze?}{}{103}{}{ }
+{855}{Zgadzam się całkowicie.}{}{5}{}{0}{ }
+{856}{Iiii-haaaa!}{}{-4}{}{0}{ }
+{859}{Dlaczego więc marnujesz mój czas?}{Dlaczego więc marnujesz mój czas?}{}{104}{}{ }
+{860}{Przepraszam. Proszę cię o ponowne przyłączenie się do mnie.}{}{5}{}{}{jo1 854}
+{861}{Ja przepraszać, ty iść razem jeszcze raz?}{}{-4}{}{}{jo1 854}
+{862}{E:}{}{1}{}{0}{ }
+{865}{Giń, dwulicowy psie!}{Giń, dwulicowy psie!}{}{105}{}{ }
+{870}{Bez obrazy, ale twoja drużyna wydaje się nieco... za słaba, by stawić czoła Kerghanowi w walce. Być może trzeba będzie zostawić tu niektórych towarzyszy, abyśmy mogli zwerbować potężniejszych sprzymierzeńców.}{Bez obrazy, ale twoja drużyna wydaje się nieco... za słaba, by stawić czoła Kerghanowi w walce. Być może trzeba będzie zostawić tu niektórych towarzyszy, abyśmy mogli zwerbować potężniejszych sprzymierzeńców.}{}{106}{}{ru2124 }
+{871}{Co sugerujesz?}{}{5}{}{880}{ }
+{872}{Stoczyliśmy razem wiele bitew. Nie zostawię ich.}{}{5}{}{885}{ }
+{873}{O czym ty mówi?}{}{-4}{}{880}{ }
+{874}{Oni przyjaciele. Ja ich nie zostawić.}{}{-4}{}{885}{ }
+{880}{Znam w tej krainie kilka istot, które być może zdołamy przekonać, by ruszyły z nami. Może o nich słyszałeś - Zagłada Kree, Gorgoth i Kraka-Tur?}{Znam w tej krainie kilka istot, które być może zdołamy przekonać, by ruszyły z nami. Może o nich słyszałaś - Zagłada Kree, Gorgoth i Kraka-Tur?}{}{107}{}{ }
+{881}{Myślisz, że przyłączyliby się do nas?}{}{5}{}{660}{ }
+{882}{Jak ich znajdziemy?}{}{5}{}{665}{ }
+{883}{Doobra. Jak my ich znaleźć?}{}{-4}{}{665}{ }
+{885}{Niech tak będzie. Podziwiam twoją lojalność w obliczu niemal pewnej śmierci.}{Niech tak będzie. Podziwiam twoją lojalność w obliczu niemal pewnej śmierci.}{}{108}{}{ }
+{886}{Pewna śmierć? Może jednak należy zwerbować innych pomocników.}{}{5}{}{880}{ }
+{887}{Co teraz?}{}{5}{}{650}{ }
+{888}{Pefna śmierć? Ja ich aż tak nie lubić.}{}{-4}{}{880}{ }
+{889}{Co tera?}{}{-4}{}{650}{ }
+{900}{Cóż to, mój ograniczony przyjacielu?}{Cóż to, moja ograniczona przyjaciółko?}{}{109}{}{ }
+{901}{Ty za blisko. Ty się odsunąć.}{}{1}{wa 0}{0}{so }
+{902}{Ty za daleko. Podejść bliżejsko.}{}{1}{wa 0}{0}{sc }
+{903}{Ty. Czekać. Tu.}{}{1}{wa 0}{805}{wa }
+{904}{Ty iść ze mną? Znowu?}{}{1}{wa 1}{0}{uw1 854}
+{905}{Ty teraz sobie iść.}{}{1}{wa 0}{0}{lf19 1, lv, fl  800}
+{906}{[Wstecz]}{}{1}{}{770}{ }
+{910}{O dziwo, nic. Przyjął swój los spokojnie.}{O dziwo, nic. Przyjął swój los spokojnie.}{}{110}{}{ }
+{911}{Jak dla mnie wygląda na tchórza.}{}{5}{}{195}{ }
+{920}{Przyłączyć się do mnie? [Uśmiecha się z przekąsem.] Po cóż to?}{Przyłączyć się do mnie? [Uśmiecha się z przekąsem.] Po cóż to?}{}{111}{}{ }
+{921}{Jestem tu, by połączyć z tobą siły i pomóc ci zemścić się na Arcanum!}{}{5}{}{930}{ }
+{922}{My się zemścić na Arcanimum!}{}{-4}{}{930}{ }
+{930}{No cóż, jeśli mam "zemścić się na Arcanum", to chyba najpierw muszę zostać uwolniony z tej skorupy, nieprawdaż?}{No cóż, jeśli mam "zemścić się na Arcanum", to chyba najpierw muszę zostać uwolniony z tej skorupy, nieprawdaż?}{}{112}{}{ }
+{931}{Uwolniony? O czym ty mówisz?}{}{5}{}{940}{ }
+{932}{Yyy?}{}{-4}{}{940}{ }
+{940}{W tej skorupie, głupcze. Uwięziono mnie tu wkrótce po przybyciu do tej zapomnianej przez bogów Otchłani i odtąd tu tkwię.}{W tej skorupie, głupia. Uwięziono mnie tu wkrótce po przybyciu do tej zapomnianej przez bogów Otchłani i odtąd tu tkwię.}{}{113}{}{ }
+{941}{Zamknięty? Przez kogo?}{}{5}{}{135}{ }
+{942}{Kto cię zamknąć? Ty wielki srogi potężny...}{}{-4}{}{135}{ }
+{950}{Jeśli tak chcesz umrzeć... W końcu wybór należy do ciebie...}{Jeśli tak chcesz umrzeć... W końcu wybór należy do ciebie...}{}{114}{}{ }
+{951}{Co masz na myśli?}{}{5}{}{960}{ }
+{952}{Co ty mieć na myśli?}{}{-4}{}{960}{ }
+{960}{Twój "przyjaciel" Kerghan ma zamiar zniszczyć każdą żywą istotę w Arcanum, jeśli kiedykolwiek dostanie ku temu sposobność.}{Twój "przyjaciel" Kerghan ma zamiar zniszczyć każdą żywą istotę w Arcanum, jeśli kiedykolwiek dostanie ku temu sposobność.}{}{115}{}{ss22 }
+{961}{A więc nie pałasz już żądzą zemsty? Już się "poprawiłeś"?}{}{5}{}{970}{ }
+{962}{Co ty? Ty teraz dobra gość?}{}{-4}{}{970}{ }
+{970}{Oczywiście. Przez dwa tysiące lat wciąż wracały mi na myśl moje tragiczne błędy w osądzie. Przez tyle czasu nabiera się odrobiny sumienia.}{Oczywiście. Przez dwa tysiące lat wciąż wracały mi na myśl moje tragiczne błędy w osądzie. Przez tyle czasu nabiera się odrobiny sumienia.}{}{11}{}{ }
+{971}{Wybaczysz, ale moje nastawienie w tej sprawie pozostanie sceptyczne...}{}{5}{}{260}{ }
+{972}{Ja ci nie wierzyć...}{}{-4}{}{260}{ }
+{980}{Uwolniłeś mnie z mego więzienia. [Widzi, że nie rozumiesz.] Kerghan uwięził mnie w tej skorupie wkrótce po tym, jak tu przybyłem.}{Uwolniłaś mnie z mego więzienia. [Widzi, że nie rozumiesz.] Kerghan uwięził mnie w tej skorupie wkrótce po tym, jak tu przybyłem.}{}{116}{}{ }
+{981}{Co z twoją zemstą na Arcanum?}{}{5}{}{990}{ }
+{982}{Co z twoja zemsta na Arcanuminum?}{}{-4}{}{990}{ }
+{990}{Zemsta? Chyba nie, przyjacielu. Przez dwa tysiące lat wciąż wracały mi na myśl moje tragiczne błędy w osądzie. Przez tyle czasu nabiera się odrobiny sumienia.}{Zemsta? Chyba nie, przyjaciółko. Przez dwa tysiące lat wciąż wracały mi na myśl moje tragiczne błędy w osądzie. Przez tyle czasu nabiera się odrobiny sumienia.}{}{117}{}{ }
+{991}{Więc to nie ty za tym wszystkim stoisz? [Opowiedz mu swoją historię.]}{}{5}{}{1000}{ }
+{992}{Ty nie ten, którego ja miał spotkać? [Opowiedz mu swoją historię.]}{}{-4}{}{1000}{ }
+{1000}{Wygląda na to, że Mroczne Elfy, o których wspomniałeś, wzorują się na błędnej filozofii mojej młodości. Zdają się być potężnymi sojusznikami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{Wygląda na to, że Mroczne Elfy, o których wspomniałaś, wzorują się na błędnej filozofii mojej młodości. Zdają się być potężnymi sojusznikami w jego dążeniu do powrotu do Arcanum. Wątpię, by zechciały pomóc Kerghanowi Strasznemu powrócić i dokonać zemsty.}{}{24}{}{ss22 }
+{1001}{A zatem chyba po to tu jestem, by porozmawiać z Kerghanem.}{}{5}{}{1010}{ }
+{1002}{Więc ja musieć pomówić z Kergun.}{}{-4}{}{1010}{ }
+{1010}{Poczekaj... Nie wiesz, co się stało z Kerghanem! Chce wszystko zniszczyć, musimy go powstrzymać!}{Poczekaj... Nie wiesz, co się stało z Kerghanem! Chce wszystko zniszczyć, musimy go powstrzymać!}{}{118}{}{ }
+{1011}{Hmm. Masz rację. Trzeba go powstrzymać...}{}{5}{}{-22}{ss22, qu1030 2 }
+{1012}{Dobra!}{}{-4}{}{-22}{ss22, qu1030 2 }
+{1013}{Nie sądzę... Najpierw muszę to wszystko przemyśleć.}{}{5}{}{0}{lf19 1, fl 670}
+{1014}{Nie. Ja nie chcieć.}{}{5}{}{0}{lf19 1, fl 670}
+{1015}{Chyba muszę cię zabić, skoro jesteś jego wrogiem!}{}{5}{}{0}{fl 625}
+{1016}{Ja cię zabić i uradować Kiergan!}{}{-4}{}{0}{fl 625}
+

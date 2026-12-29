@@ -1,0 +1,114 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam. Czy to pan Sanders? Pan Jonathan Sanders?}{}{5}{me0}{19}{}
+{3}{Uch... Hej. Ty pan Sanders?}{}{-4}{me0}{19}{}
+{4}{Pan Sanders?}{}{5}{me1}{25}{}
+{5}{Uch... Pan Sanders?}{}{-4}{me1}{25}{}
+{18}{Tor! Flog! Pomóżcie mi! Zniszczcie tę szaloną osobę!}{Tor! Flog! Pomóżcie mi!}{}{}{}{}
+{19}{Tak... Tak, to ja. W czym mogę panu pomóc?}{Tak... Tak, to ja. W czym mogę pani pomóc?}{}{}{}{}
+{20}{Chodziło tylko o upewnienie się, że jesteś właściwą osobą... Chodź! Śmierć czeka!}{}{5}{}{}{co, fl 18}
+{21}{Obawiam się, że mam dość niepokojące wieści o pańskim synu...}{}{5}{}{31}{}
+{22}{Dobra... Ja mieć ciebie. Chodź... ja teraz ciebie zabić!}{}{-4}{}{}{co, fl 18}
+{23}{Ja musieć gadać o twój syn. Być niedobrze.}{}{-4}{}{31}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Tak? Co mogę dla ciebie zrobić, @pcname@?}{Tak? Co mogę dla ciebie zrobić, @pcname@?}{}{}{}{}
+{26}{Chodziło tylko o upewnienie się, że jesteś właściwą osobą... Chodź! Śmierć czeka!}{}{5}{}{}{co, fl 18}
+{27}{Obawiam się, że mam dość niepokojące wieści o pańskim synu...}{}{5}{}{31}{}
+{28}{Dobra... Ja mieć ciebie. Chodź... ja teraz ciebie zabić!}{}{-4}{}{}{co, fl 18}
+{29}{Ja musieć gadać o twój syn. Być niedobrze.}{}{-4}{}{31}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{[Blednie.]  Ryan? Co się stało?! Czy wszystko z nim w porządku?}{[Blednie.]  Ryan? Co się stało?! Czy wszystko z nim w porządku?}{}{}{}{}
+{32}{Och! To nic takiego. Jest w dobrym zdrowiu.}{}{5}{}{35}{}
+{33}{Och! Nie, nic mu nie być. On cały.}{}{-4}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{O cóż zatem chodzi? Czy Ryan zrobił coś złego? Nie wiem, co mam począć z tym chłopakiem... Zawsze w coś się wplątuje. Chciałbym tylko, by dostrzegł, o ile lepiej byłoby, gdybyśmy mogli po prostu spędzać ze sobą więcej czasu... [Wzdycha.]}{O cóż zatem chodzi? Czy Ryan zrobił coś złego? Nie wiem, co mam począć z tym chłopakiem... Zawsze w coś się wplątuje. Chciałbym tylko, by dostrzegł, o ile lepiej byłoby, gdybyśmy mogli po prostu spędzać ze sobą więcej czasu... [Wzdycha.]}{}{}{}{}
+{36}{Przykro mi pana zawiadamiać, ale on zlecił zabicie pana.}{}{5}{}{39}{}
+{37}{Ja być przykro... On zlecić zabicie. On chcieć ty być trup.}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{[Wygląda na wstrząśniętego... a potem na rozwścieczonego.] To niedorzeczne! On i ja różnimy się nieco... ale kochamy się nawzajem. Do diabła, jesteśmy rodziną! Jak śmiesz przychodzić tu i opowiadać mi takie kłamstwa!}{[Wygląda na wstrząśniętego... a potem na rozwścieczonego.] To niedorzeczne! On i ja różnimy się nieco... ale kochamy się nawzajem. Do diabła, jesteśmy rodziną! Jak śmiesz przychodzić tu i opowiadać mi takie kłamstwa!}{}{}{}{re-10, qu1136 6}
+{40}{Ale to prawda! Mam pana zabić z jego polecenia!}{}{5}{}{}{re-5, co, fl 42}
+{41}{Ale to być co on chcieć ja zrobić! Ryan chcieć ja zabić ty!}{}{-4}{}{}{re-5, co, fl 42}
+{42}{Nie będę słuchał takich bzdur! Tor! Flog! Zajmijcie się tym oszczerczym kundlem! Zadbajcie, by nigdy więcej nie opowiadał takich łgarstw!}{Nie będę słuchał takich bzdur! Tor! Flog! Zajmijcie się tą oszczerczą suką! Zadbajcie, by nigdy więcej nie opowiadała takich łgarstw!}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{}{}{}{}{}{}
+{48}{}{}{}{}{}{}
+{49}{}{}{}{}{}{}
+{50}{G:}{G:}{}{}{}{}
+{51}{Witam. Czy mogę zadać pytanie?}{}{5}{me 0, re41, lf13 1}{68}{}
+{52}{To było dość nieuprzejme. Pragnę tylko zadać pytanie...}{}{5}{me 0, re -40, lf13 1}{73}{}
+{53}{Witam. Czy mogę zadać pytanie?}{}{5}{me0, re41, ss2, ss-13, lf13 0}{91}{}
+{54}{To było dość nieuprzejme. Pragnę tylko zadać pytanie...}{}{5}{me0, re-40, ss13, ss-13, lf13 0}{97}{}
+{55}{Witam. Czy mogę zadać pytanie?}{}{5}{me 1, re41, lf13 1}{81}{}
+{56}{To było dość nieuprzejme. Pragnę tylko zadać pytanie...}{}{5}{me 1, re-40, lf13 1}{86}{}
+{57}{Witam. Czy mogę zadać pytanie?}{}{5}{me1, re41, ss13, ss-13, lf13 0}{109}{}
+{58}{To było dość nieuprzejme. Pragnę tylko zadać pytanie...}{}{5}{me1, re-40, ss13, ss-13, lf13 0}{103}{}
+{59}{Eee... Hej. Ja coś spytać?}{}{-4}{me 0, re41, lf13 1}{68}{}
+{60}{Eee... Ja coś spytać?}{}{-4}{me 0, re -40, lf13 1}{73}{}
+{61}{Eee... Hej. Ja coś spytać?}{}{-4}{me0, re41, ss13, ss-13, lf13 0}{91}{}
+{62}{Eee... Ja coś spytać?}{}{-4}{me0, re-40, ss13, ss-13, lf13 0}{97}{}
+{63}{Eee... Hej. Ja coś spytać?}{}{-4}{me 1, re41, lf13 1}{81}{}
+{64}{Eee... Ja coś spytać?}{}{-4}{me 1, re-40, lf13 1}{86}{}
+{65}{Eee... Hej. Ja coś spytać?}{}{-4}{me1, re41, ss13, ss-13, lf13 0}{109}{}
+{66}{Eee... Ja coś spytać?}{}{-4}{me1, re-40, ss13, ss-13, lf13 0}{103}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{69}{R:$0, 1155-1165}{}{1}{}{78}{}
+{70}{A:}{}{1}{}{78}{re+2}
+{71}{C:}{}{1}{}{78}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{74}{R:$0, 1155-1165}{}{1}{}{78}{}
+{75}{C:}{}{1}{}{78}{}
+{76}{I:}{}{1}{}{0}{re-2}
+{77}{E:}{}{1}{}{0}{}
+{78}{Czy mogę jeszcze w czymś pomóc?}{Czy mogę jeszcze w czymś pomóc?}{}{}{}{}
+{79}{C:}{}{1}{}{78}{}
+{80}{E:}{}{1}{}{0}{}
+{81}{Witaj ponownie, @pcname@. Mam nadzieję, że dobrze się miewasz. Czego potrzebujesz?}{Witaj ponownie, @pcname@. Mam nadzieję, że dobrze się miewasz. Czego potrzebujesz?}{}{}{}{}
+{82}{R:$0, 1155-1165}{}{1}{}{78}{}
+{83}{A:}{}{1}{}{78}{re+2}
+{84}{C:}{}{1}{}{78}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{87}{R:$0, 1155-1165}{}{1}{}{78}{}
+{88}{I:}{}{1}{}{0}{re-2}
+{89}{C:}{}{1}{}{78}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Co mogę dla pana zrobić?}{Co mogę dla pani zrobić?}{}{}{}{}
+{92}{R:$0, 1155-1165}{}{1}{}{119}{}
+{93}{A:}{}{1}{}{119}{re+2}
+{94}{Czy mogę prosić o skierowanie mnie do domu Victora Miska?}{}{5}{}{115}{}
+{95}{Ja szukać dom Misk?}{}{-4}{}{115}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{98}{R:$0, 1155-1165}{}{1}{}{119}{}
+{99}{I:}{}{1}{}{0}{re-2}
+{100}{Czy mogę prosić o skierowanie mnie do domu Victora Miska?}{}{5}{}{115}{}
+{101}{Ja szukać dom Misk?}{}{-4}{}{115}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{O co chodzi, @pcname@?}{O co chodzi, @pcname@?}{}{}{}{}
+{104}{R:$0, 1155-1165}{}{1}{}{119}{}
+{105}{I:}{}{1}{}{0}{re-2}
+{106}{Czy mogę prosić o skierowanie mnie do domu Victora Miska?}{}{5}{}{115}{}
+{107}{Ja szukać dom Misk?}{}{-4}{}{115}{}
+{108}{E:}{}{1}{}{0}{}
+{109}{Witaj ponownie, @pcname@. Mam nadzieję, że dobrze się miewasz. Czego potrzebujesz?}{Witaj ponownie, @pcname@. Mam nadzieję, że dobrze się miewasz. Czego potrzebujesz?}{}{}{}{}
+{110}{R:$0, 1155-1165}{}{1}{}{78}{}
+{111}{A:}{}{1}{}{78}{re+2}
+{112}{Czy mogę prosić o skierowanie mnie do domu Victora Miska?}{}{5}{}{115}{}
+{113}{Ja szukać dom Misk?}{}{-4}{}{115}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Rezydencja Miska mieści się przy Gray Wolf Terrace 9.}{Rezydencja Miska mieści się przy Gray Wolf Terrace 9.}{}{}{}{lf13 1}
+{116}{A:}{}{1}{}{78}{re+2}
+{117}{C:}{}{1}{}{78}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{Czy mogę jeszcze w czymś pomóc?}{Czy mogę jeszcze w czymś pomóc?}{}{}{}{}
+{120}{Czy mogę prosić o skierowanie mnie do domu Victora Miska?}{}{5}{lf13 0}{115}{}
+{121}{Ja szukać dom Misk?}{}{-4}{lf13 0}{115}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+

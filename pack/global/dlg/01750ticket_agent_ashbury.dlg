@@ -1,0 +1,396 @@
+{1}{Tak, mogę pomóc.}{Tak, mogę pomóc.}{}{}{}{}
+{2}{Chcę zarezerwować parę miejsc.}{}{5}{gf 2328 1}{62}{}
+{3}{Chcę zarezerwować parę miejsc.}{}{5}{gf 2328 0}{67}{}
+{4}{Ile kosztuje rezerwacja miejsca?}{}{5}{gf 2328 0}{11}{}
+{5}{Jakie zasady dotyczące magii obowiązują w pociągu?}{}{12}{lf 4 0, gf 2328 0}{329}{lf 4 1}
+{6}{Chcę zwrotu pieniędzy.}{}{5}{}{337}{}
+{7}{Ja jechać Tarant.}{}{-4}{gf 2328 1}{62}{}
+{8}{Ja jechać Tarant.}{}{-4}{gf 2328 0}{67}{}
+{9}{Ja chcieć zwrot monet.}{}{-4}{}{337}{}
+{10}{E:}{}{1}{}{-1}{}
+{11}{Zarezerwowane miejsce kosztuje 75 monet od osoby.}{Zarezerwowane miejsce kosztuje 75 monet od osoby.}{}{}{}{}
+{12}{Chcę zarezerwować parę miejsc w pociągu do Tarantu.}{}{5}{gf 2328 1}{62}{}
+{13}{Chcę zarezerwować parę miejsc w pociągu do Tarantu.}{}{12}{gf 2328 0}{67}{}
+{14}{Jakie zasady dotyczące magii obowiązują w pociągu?}{}{12}{lf 4 0}{85}{lf 4 1}
+{15}{E:}{}{1}{}{-1}{}
+{16}{Każde zarezerwowane miejsce kosztuje 75 monet. Ile miejsc potrzeba dla pana grupy?}{Każde zarezerwowane miejsce kosztuje 75 monet. Ile miejsc potrzeba dla pani grupy?}{}{}{}{}
+{17}{Jedno.}{}{1}{gv 1035 1}{163}{gv 1038 1}
+{18}{Dwa.}{}{1}{gv 1035 2}{177}{gv 1038 2}
+{19}{Trzy.}{}{1}{gv 1035 3}{191}{gv 1038 3}
+{20}{Cztery.}{}{1}{gv 1035 4}{205}{gv 1038 4}
+{21}{Pięć.}{}{1}{gv 1035 5}{219}{gv 1038 5}
+{22}{Sześć.}{}{1}{gv 1035 6}{233}{gv 1038 6}
+{23}{Siedem.}{}{1}{gv 1035 7}{247}{gv 1038 7}
+{24}{Osiem.}{}{1}{gv 1035 8}{261}{gv 1038 8}
+{25}{Dziewięć.}{}{1}{gv 1035 9}{275}{gv 1038 9}
+{26}{Dziesięć.}{}{1}{gv 1035 10}{282}{gv 1038 10}
+{27}{Jedenaście.}{}{1}{gv 1035 11}{289}{gv 1038 11}
+{28}{Dwanaście.}{}{1}{gv 1035 12}{296}{gv 1038 12}
+{29}{Poproszę zniżkę dla dużych grup.}{}{1}{gv 1035 13}{303}{gv 1038 13}
+{30}{To drogo! Nie ma tańszych miejsc?}{}{5}{ha 12}{59}{}
+{31}{Czy nie ma zniżki dla dużych grup?}{}{5}{gv 1035 13, ha 12}{59}{}
+{32}{To drogo! Nie ma tańszych miejsc?}{}{5}{ha -11}{54}{}
+{33}{E:}{}{5}{}{-1}{}
+{34}{E:}{}{-4}{}{-1}{}
+{35}{Rezerwacja miejsca kosztuje 50 monet. Ile miejsc potrzeba dla pana grupy?}{Rezerwacja miejsca kosztuje 50 monet. Ile miejsc potrzeba dla pani grupy?}{}{}{}{}
+{36}{Jedno.}{}{1}{gv 1035 1}{156}{gv 1038 1}
+{37}{Dwa.}{}{1}{gv 1035 2}{170}{gv 1038 2}
+{38}{Trzy.}{}{1}{gv 1035 3}{177}{gv 1038 3}
+{39}{Cztery.}{}{1}{gv 1035 4}{184}{gv 1038 4}
+{40}{Pięć.}{}{1}{gv 1035 5}{198}{gv 1038 5}
+{41}{Sześć.}{}{1}{gv 1035 6}{205}{gv 1038 6}
+{42}{Siedem.}{}{1}{gv 1035 7}{212}{gv 1038 7}
+{43}{Osiem.}{}{1}{gv 1035 8}{226}{gv 1038 8}
+{44}{Dziewięć.}{}{1}{gv 1035 9}{233}{gv 1038 9}
+{45}{Dziesięć.}{}{1}{gv 1035 10}{240}{gv 1038 10}
+{46}{Jedenaście.}{}{1}{gv 1035 11}{254}{gv 1038 11}
+{47}{Dwanaście.}{}{1}{gv 1035 12}{261}{gv 1038 12}
+{48}{Poproszę zniżkę dla dużych grup.}{}{1}{gv 1035 13}{268}{gv 1038 13}
+{49}{Przy tych cenach nadal nie stać mnie na podróż.}{}{5}{}{-1}{}
+{50}{Ja nie mieć monet na pociąg.}{}{-4}{}{-1}{}
+{51}{}{}{}{}{}{}
+{52}{}{}{}{}{}{}
+{53}{}{}{}{}{}{}
+{54}{Nie, nie ma innych dostępnych miejsc. Rezerwacja miejsca kosztuje 75 monet. Mogę w czymś pomóc czy nie?}{Nie, nie ma innych dostępnych miejsc. Rezerwacja miejsca kosztuje 75 monet. Mogę w czymś pomóc czy nie?}{}{}{}{}
+{55}{Trudno, nigdy nie zaszkodzi dowiedzieć się o zniżki.}{}{5}{}{16}{}
+{56}{Przy takich cenach nie stać mnie na podróż.}{}{5}{}{-1}{}
+{57}{Ja próbować mieć dobra cena, he he he.}{}{-4}{}{16}{}
+{58}{Ja nie mieć monet na pociąg.}{}{-4}{}{-1}{}
+{59}{Ma pan rację! Czasami zwalniają się miejsca w pociągu z powodu anulowanych rezerwacji. [Sprawdza] Wygląda na to, że mamy parę miejsc w niższej cenie. Ma pan dzisiaj szczęście!}{Ma pani rację! Czasami zwalniają się miejsca w pociągu z powodu anulowanych rezerwacji. [Sprawdza] Wygląda na to, że mamy parę miejsc w niższej cenie. Ma pani dzisiaj szczęście!}{}{}{}{}
+{60}{Świetnie, jaka jest cena?}{}{5}{}{35}{}
+{61}{Hura! Hura! Ja zrobić dobrego interesa!}{}{-4}{}{35}{}
+{62}{Przepraszam pana, ale z moich dokumentów wynika, że ma pan już rezerwację.}{Przepraszam panią, ale z moich dokumentów wynika, że ma pani już rezerwację.}{}{}{}{}
+{63}{Eee... jednak zmieniam zdanie. Chcę zwrotu pieniędzy.}{}{5}{}{337}{}
+{64}{Ja chcieć zwrot monet.}{}{-4}{}{337}{}
+{65}{F:}{}{1}{}{-1}{}
+{66}{E:}{}{1}{}{-1}{}
+{67}{Świetnie! Ale przepisy przewoźnika wymagają, żebym najpierw zadała panu następujące pytania. Proszę odpowiadać szczerze, od tego zależy bezpieczeństwo pana i pana współpasażerów.}{Świetnie! Ale przepisy przewoźnika wymagają, żebym najpierw zadała pani następujące pytania. Proszę odpowiadać szczerze, od tego zależy bezpieczeństwo pani i pani współpasażerów.}{}{}{}{}
+{68}{Oczywiście.}{}{5}{}{85}{lf 15 1}
+{69}{Chyba nie ma sensu jeszcze raz przez to przechodzić, prawda?}{}{5}{lf 15 1, ps -14}{78}{}
+{70}{Chyba nie ma sensu jeszcze raz przez to przechodzić, prawda?}{}{5}{lf 15 1, ps 15}{334}{}
+{71}{Emm.}{}{-4}{}{85}{}
+{72}{E:}{}{1}{}{-1}{}
+{73}{}{}{}{}{}{}
+{74}{W czym mogę pomóc?}{W czym mogę pomóc?}{}{}{}{}
+{75}{Chcę zarezerwować miejsca w pociągu do Tarantu.}{}{5}{}{67}{}
+{76}{Chcę zwrotu pieniędzy.}{}{5}{}{337}{}
+{77}{E:}{}{1}{}{-1}{}
+{78}{Przykro mi, ale przepisy są PRZEPISAMI. Proszę o cierpliwość. To zajmie tylko chwilę, a chodzi o pana bezpieczeństwo.}{Przykro mi, ale przepisy są PRZEPISAMI. Proszę o cierpliwość. To zajmie tylko chwilę, a chodzi o pani bezpieczeństwo.}{}{}{}{}
+{79}{No to miejmy to już za sobą!}{}{5}{}{85}{re -5}
+{80}{Rozumiem.}{}{5}{}{85}{}
+{81}{Dobra.}{}{5}{}{85}{}
+{82}{Daa.}{}{-4}{}{85}{}
+{83}{Emm.}{}{-4}{}{85}{}
+{84}{Pff.}{}{-4}{}{85}{}
+{85}{Czy pan lub ktoś z pana grupy praktykuje magię, jest elfem albo ma elfie pochodzenie?}{Czy pani lub ktoś z pani grupy praktykuje magię, jest elfem albo ma elfie pochodzenie?}{}{}{}{lf 4 1}
+{86}{Nie.}{}{5}{}{99}{}
+{87}{Tak.}{}{5}{}{92}{}
+{88}{Nieeee.}{}{-4}{}{99}{}
+{89}{Tak tak.}{}{-4}{}{92}{}
+{90}{E:}{}{1}{}{-1}{}
+{91}{}{}{}{}{}{}
+{92}{Co najlepiej opisuje osobę o największych uzdolnieniach magicznych w pana grupie?}{Co najlepiej opisuje osobę o największych uzdolnieniach magicznych w pani grupie?}{}{}{}{}
+{93}{Praktykuje mało skomplikowaną magię.}{}{5}{}{99}{}
+{94}{Praktykuje średnio skomplikowaną magię.}{}{5}{}{99}{}
+{95}{Praktykuje bardzo skomplikowaną magię.}{}{5}{}{142}{}
+{96}{Robi magia la la la la la la...}{}{-4}{}{99}{}
+{97}{Robi magia bum bum bum...}{}{-4}{}{142}{}
+{98}{E:}{}{1}{}{-1}{}
+{99}{Czy przewozi pan jakieś magiczne przedmioty? Lub może ktoś spoza grupy pana zaczepił i poprosił o przewiezienie dla niego jakichś magicznych przedmiotów?}{Czy przewozi pani jakieś magiczne przedmioty? Lub może ktoś spoza grupy panią zaczepił i poprosił o przewiezienie dla niego jakichś magicznych przedmiotów?}{}{}{}{}
+{100}{Nie.}{}{5}{}{114}{}
+{101}{Tak.}{}{5}{}{107}{}
+{102}{Ja myśleć nie.}{}{-4}{}{114}{}
+{103}{Ja myśleć tak.}{}{-4}{}{107}{}
+{104}{E:}{}{1}{}{-1}{}
+{105}{}{}{}{}{}{}
+{106}{}{}{}{}{}{}
+{107}{Czy któryś z przewożonych przez pana magicznych przedmiotów jest naładowany wybuchową energią ognia, ciepła, zimna lub elektryczności?}{Czy któryś z przewożonych przez panią magicznych przedmiotów jest naładowany wybuchową energią ognia, ciepła, zimna lub elektryczności?}{}{}{}{}
+{108}{Nie.}{}{5}{}{114}{}
+{109}{Tak, obawiam się, że tak.}{}{5}{}{142}{}
+{110}{Ja mówić nie.}{}{-4}{}{114}{}
+{111}{Ja mówić tak.}{}{-4}{}{142}{}
+{112}{E:}{}{1}{}{-1}{}
+{113}{}{}{}{}{}{}
+{114}{Która z poniższych kategorii najlepiej opisuje pana wiek fizyczny? A - Mniej niż 100 lat. B - Od 100 do 200 lat. C - Od 200 do 500 lat, D - Ponad 500 lat.}{Która z poniższych kategorii najlepiej opisuje pani wiek fizyczny? A - Mniej niż 100 lat. B - Od 100 do 200 lat. C - Od 200 do 500 lat, D - Ponad 500 lat.}{}{}{}{}
+{115}{A - Mniej niż 100 lat.}{}{1}{}{121}{}
+{116}{B - Od 100 do 200 lat.}{}{1}{}{121}{}
+{117}{C - Od 200 do 500 lat.}{}{1}{}{142}{}
+{118}{D - Ponad 500 lat.}{}{1}{}{142}{}
+{119}{E:}{}{1}{}{-1}{}
+{120}{}{}{}{}{}{}
+{121}{Czy podróżuje pan z przywołanymi żywiołakami, ożywionymi umarłymi, osobami kontrolowanymi siłą umysłu, zamienionymi w kamień lub innymi członkami grupy o ograniczonej sprawności fizycznej, którzy będą potrzebować dodatkowego czasu i pomocy przy wsiadaniu do pociągu?}{Czy podróżuje pani z przywołanymi żywiołakami, ożywionymi umarłymi, osobami kontrolowanymi siłą umysłu, zamienionymi w kamień lub innymi członkami grupy o ograniczonej sprawności fizycznej, którzy będą potrzebować dodatkowego czasu i pomocy przy wsiadaniu do pociągu?}{}{}{}{}
+{122}{Nie.}{}{5}{}{128}{}
+{123}{Tak.}{}{5}{}{142}{}
+{124}{E-e, ja mówić nie.}{}{-4}{}{128}{}
+{125}{Taa taa taa.}{}{-4}{}{142}{}
+{126}{E:}{}{1}{}{-1}{}
+{127}{}{}{}{}{}{}
+{128}{Czy zna pan i potrafi stosować którekolwiek z następujących zaklęć albo posiada zwoje lub magiczne przedmioty naładowane którymkolwiek z nich: Ognista Kula, Ciało z Płomienia, Żywiołak Ognia, Wstrząs, Uderzenie Pioruna, Dezintegracja, Spowolnienie Czasu, Unieruchomienie, Przyspieszenie lub Tempus Fugit?}{Czy zna pani i potrafi stosować którekolwiek z następujących zaklęć albo posiada zwoje lub magiczne przedmioty naładowane którymkolwiek z nich: Ognista Kula, Ciało z Płomienia, Żywiołak Ognia, Wstrząs, Uderzenie Pioruna, Dezintegracja, Spowolnienie Czasu, Unieruchomienie, Przyspieszenie lub Tempus Fugit?}{}{}{}{}
+{129}{Nie.}{}{5}{}{149}{}
+{130}{Tak.}{}{5}{}{142}{}
+{131}{Ja mówić nie.}{}{-4}{}{149}{}
+{132}{Ja mówić tak tak.}{}{-4}{}{142}{}
+{133}{E:}{}{1}{}{-1}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{}{}{}{}{}{}
+{141}{}{}{}{}{}{}
+{142}{Dziękuję za odpowiedzi. Będzie pan musiał podróżować w Kabuzie Magów. Konduktor Kabuzy Magów na końcu pociągu pomoże panu wsiąść.}{Dziękuję za odpowiedzi. Będzie pani musiała podróżować w Kabuzie Magów. Konduktor Kabuzy Magów na końcu pociągu pomoże pani wsiąść.}{}{}{}{}
+{143}{Tak, to bardzo rozsądne.}{}{5}{}{16}{}
+{144}{Rozumiem. Chcę zarezerwować parę miejsc.}{}{5}{}{16}{}
+{145}{Jeśli nie mogę podróżować pierwszą klasą, to nie jadę.}{}{5}{}{-1}{}
+{146}{Ja musieć to ja zrobić.}{}{-4}{}{16}{}
+{147}{Ja nie jechać.}{}{-4}{}{-1}{}
+{148}{E:}{}{1}{}{-1}{}
+{149}{Dziękuję za odpowiedzi. Może pan dokonać rezerwacji w przedziałach Pierwszej Klasy. Konduktor na przedzie pociągu udzieli wszelkiej potrzebnej pomocy.}{Dziękuję za odpowiedzi. Może pani dokonać rezerwacji w przedziałach Pierwszej Klasy. Konduktor na przedzie pociągu udzieli wszelkiej potrzebnej pomocy.}{}{}{}{}
+{150}{Wspaniale.}{}{5}{}{16}{}
+{151}{Chcę zarezerwować parę miejsc.}{}{5}{}{16}{}
+{152}{Ja musieć to ja zrobić.}{}{-4}{}{16}{}
+{153}{Ja nie jechać.}{}{-4}{}{-1}{}
+{154}{E:}{}{1}{}{-1}{}
+{155}{}{}{}{}{}{}
+{156}{Łączna cena zarezerwowanych miejsc wynosi 50 monet.}{Łączna cena zarezerwowanych miejsc wynosi 50 monet.}{}{}{}{}
+{157}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 50}{310}{$$ -50, gf 2328 1}
+{158}{Ja jechać Tarant.}{}{-4}{$$ 50}{310}{$$ -50, gf 2328 1}
+{159}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-49}{-1}{gv1038 0,    fl 313}
+{160}{Ja nie mieć monet.}{}{-4}{$$-49}{-1}{gv1038 0,    fl 313}
+{161}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{162}{}{}{}{}{}{}
+{163}{Łączna cena zarezerwowanych miejsc wynosi 75 monet.}{Łączna cena zarezerwowanych miejsc wynosi 75 monet.}{}{}{}{}
+{164}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 75}{310}{$$ -75, gf 2328 1}
+{165}{Ja jechać Tarant.}{}{-4}{$$ 75}{310}{$$ -75, gf 2328 1}
+{166}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-74}{-1}{gv1038 0,    fl 313}
+{167}{Ja nie mieć monet.}{}{-4}{$$-74}{-1}{gv1038 0,    fl 313}
+{168}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{169}{}{}{}{}{}{}
+{170}{Łączna cena zarezerwowanych miejsc wynosi 100 monet.}{Łączna cena zarezerwowanych miejsc wynosi 100 monet.}{}{}{}{}
+{171}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 100}{310}{$$ -100, gf 2328 1}
+{172}{Ja jechać Tarant.}{}{-4}{$$ 100}{310}{$$ -100, gf 2328 1}
+{173}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-99}{-1}{gv1038 0,    fl 313}
+{174}{Ja nie mieć monet.}{}{-4}{$$-99}{-1}{gv1038 0,    fl 313}
+{175}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{176}{}{}{}{}{}{}
+{177}{Łączna cena zarezerwowanych miejsc wynosi 150 monet.}{Łączna cena zarezerwowanych miejsc wynosi 150 monet.}{}{}{}{}
+{178}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 150}{310}{$$-150, gf 2328 1}
+{179}{Ja jechać Tarant.}{}{-4}{$$ 150}{310}{$$-150, gf 2328 1}
+{180}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-149}{-1}{gv1038 0,    fl 313}
+{181}{Ja nie mieć monet.}{}{-4}{$$-149}{-1}{gv1038 0,    fl 313}
+{182}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{183}{}{}{}{}{}{}
+{184}{Łączna cena zarezerwowanych miejsc wynosi 200 monet.}{Łączna cena zarezerwowanych miejsc wynosi 200 monet.}{}{}{}{}
+{185}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 200}{310}{$$-200, gf 2328 1}
+{186}{Ja jechać Tarant.}{}{-4}{$$ 200}{310}{$$-200, gf 2328 1}
+{187}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-199}{-1}{gv1038 0,    fl 313}
+{188}{Ja nie mieć monet.}{}{-4}{$$-199}{-1}{gv1038 0,    fl 313}
+{189}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{190}{}{}{}{}{}{}
+{191}{Łączna cena zarezerwowanych miejsc wynosi 225 monet.}{Łączna cena zarezerwowanych miejsc wynosi 225 monet.}{}{}{}{}
+{192}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 225}{310}{$$-225, gf 2328 1}
+{193}{Ja jechać Tarant.}{}{-4}{$$ 225}{310}{$$-225, gf 2328 1}
+{194}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-224}{-1}{gv1038 0,    fl 313}
+{195}{Ja nie mieć monet.}{}{-4}{$$-224}{-1}{gv1038 0,    fl 313}
+{196}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{197}{}{}{}{}{}{}
+{198}{Łączna cena zarezerwowanych miejsc wynosi 250 monet.}{Łączna cena zarezerwowanych miejsc wynosi 250 monet.}{}{}{}{}
+{199}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 250}{310}{$$-250, gf 2328 1}
+{200}{Ja jechać Tarant.}{}{-4}{$$ 250}{310}{$$-250, gf 2328 1}
+{201}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-249}{-1}{gv1038 0,    fl 313}
+{202}{Ja nie mieć monet.}{}{-4}{$$-249}{-1}{gv1038 0,    fl 313}
+{203}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{204}{}{}{}{}{}{}
+{205}{Łączna cena zarezerwowanych miejsc wynosi 300 monet.}{Łączna cena zarezerwowanych miejsc wynosi 300 monet.}{}{}{}{}
+{206}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 300}{310}{$$-300, gf 2328 1}
+{207}{Ja jechać Tarant.}{}{-4}{$$ 300}{310}{$$-300, gf 2328 1}
+{208}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-299}{-1}{gv1038 0,    fl 313}
+{209}{Ja nie mieć monet.}{}{-4}{$$-299}{-1}{gv1038 0,    fl 313}
+{210}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{211}{}{}{}{}{}{}
+{212}{Łączna cena zarezerwowanych miejsc wynosi 350 monet.}{Łączna cena zarezerwowanych miejsc wynosi 350 monet.}{}{}{}{}
+{213}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 350}{310}{$$-350, gf 2328 1}
+{214}{Ja jechać Tarant.}{}{-4}{$$ 350}{310}{$$-350, gf 2328 1}
+{215}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-349}{-1}{gv1038 0,    fl 313}
+{216}{Ja nie mieć monet.}{}{-4}{$$-349}{-1}{gv1038 0,    fl 313}
+{217}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{218}{}{}{}{}{}{}
+{219}{Łączna cena zarezerwowanych miejsc wynosi 375 monet.}{Łączna cena zarezerwowanych miejsc wynosi 375 monet.}{}{}{}{}
+{220}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 375}{310}{$$-375, gf 2328 1}
+{221}{Ja jechać Tarant.}{}{-4}{$$ 375}{310}{$$-375, gf 2328 1}
+{222}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-374}{-1}{gv1038 0,    fl 313}
+{223}{Ja nie mieć monet.}{}{-4}{$$-374}{-1}{gv1038 0,    fl 313}
+{224}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{225}{}{}{}{}{}{}
+{226}{Łączna cena zarezerwowanych miejsc wynosi 400 monet.}{Łączna cena zarezerwowanych miejsc wynosi 400 monet.}{}{}{}{}
+{227}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 400}{310}{$$-400, gf 2328 1}
+{228}{Ja jechać Tarant.}{}{-4}{$$ 400}{310}{$$-400, gf 2328 1}
+{229}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-399}{-1}{gv1038 0,    fl 313}
+{230}{Ja nie mieć monet.}{}{-4}{$$-399}{-1}{gv1038 0,    fl 313}
+{231}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{232}{}{}{}{}{}{}
+{233}{Łączna cena zarezerwowanych miejsc wynosi 450 monet.}{Łączna cena zarezerwowanych miejsc wynosi 450 monet.}{}{}{}{}
+{234}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 450}{310}{$$-450, gf 2328 1}
+{235}{Ja jechać Tarant.}{}{-4}{$$ 450}{310}{$$-450, gf 2328 1}
+{236}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-449}{-1}{gv1038 0,    fl 313}
+{237}{Ja nie mieć monet.}{}{-4}{$$-449}{-1}{gv1038 0,    fl 313}
+{238}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{239}{}{}{}{}{}{}
+{240}{Łączna cena zarezerwowanych miejsc wynosi 500 monet.}{Łączna cena zarezerwowanych miejsc wynosi 500 monet.}{}{}{}{}
+{241}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 500}{310}{$$-500, gf 2328 1}
+{242}{Ja jechać Tarant.}{}{-4}{$$ 500}{310}{$$-500, gf 2328 1}
+{243}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-499}{-1}{gv1038 0,    fl 313}
+{244}{Ja nie mieć monet.}{}{-4}{$$-499}{-1}{gv1038 0,    fl 313}
+{245}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{246}{}{}{}{}{}{}
+{247}{Łączna cena zarezerwowanych miejsc wynosi 525 monet.}{Łączna cena zarezerwowanych miejsc wynosi 525 monet.}{}{}{}{}
+{248}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 525}{310}{$$-525, gf 2328 1}
+{249}{Ja jechać Tarant.}{}{-4}{$$ 525}{310}{$$-525, gf 2328 1}
+{250}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-524}{-1}{gv1038 0,    fl 313}
+{251}{Ja nie mieć monet.}{}{-4}{$$-524}{-1}{gv1038 0,    fl 313}
+{252}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{253}{}{}{}{}{}{}
+{254}{Łączna cena zarezerwowanych miejsc wynosi 550 monet.}{Łączna cena zarezerwowanych miejsc wynosi 550 monet.}{}{}{}{}
+{255}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 550}{310}{$$-550, gf 2328 1}
+{256}{Ja jechać Tarant.}{}{-4}{$$ 550}{310}{$$-550, gf 2328 1}
+{257}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-549}{-1}{gv1038 0,    fl 313}
+{258}{Ja nie mieć monet.}{}{-4}{$$-549}{-1}{gv1038 0,    fl 313}
+{259}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{260}{}{}{}{}{}{}
+{261}{Łączna cena zarezerwowanych miejsc wynosi 600 monet.}{Łączna cena zarezerwowanych miejsc wynosi 600 monet.}{}{}{}{}
+{262}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 600}{310}{$$-600, gf 2328 1}
+{263}{Ja jechać Tarant.}{}{-4}{$$ 600}{310}{$$-600, gf 2328 1}
+{264}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-599}{-1}{gv1038 0,    fl 313}
+{265}{Ja nie mieć monet.}{}{-4}{$$-599}{-1}{gv1038 0,    fl 313}
+{266}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{267}{}{}{}{}{}{}
+{268}{Łączna cena zarezerwowanych miejsc wynosi 650 monet.}{Łączna cena zarezerwowanych miejsc wynosi 650 monet.}{}{}{}{}
+{269}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 650}{310}{$$-650, gf 2328 1}
+{270}{Ja jechać Tarant.}{}{-4}{$$ 650}{310}{$$-650, gf 2328 1}
+{271}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-649}{-1}{gv1038 0,    fl 313}
+{272}{Ja nie mieć monet.}{}{-4}{$$-649}{-1}{gv1038 0,    fl 313}
+{273}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{274}{}{}{}{}{}{}
+{275}{Łączna cena zarezerwowanych miejsc wynosi 675 monet.}{Łączna cena zarezerwowanych miejsc wynosi 675 monet.}{}{}{}{}
+{276}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 675}{310}{$$-675, gf 2328 1}
+{277}{Ja jechać Tarant.}{}{-4}{$$ 675}{310}{$$-675, gf 2328 1}
+{278}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-674}{-1}{gv1038 0,    fl 313}
+{279}{Ja nie mieć monet.}{}{-4}{$$-674}{-1}{gv1038 0,    fl 313}
+{280}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{281}{}{}{}{}{}{}
+{282}{Łączna cena zarezerwowanych miejsc wynosi 750 monet.}{Łączna cena zarezerwowanych miejsc wynosi 750 monet.}{}{}{}{}
+{283}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 750}{310}{$$-750, gf 2328 1}
+{284}{Ja jechać Tarant.}{}{-4}{$$ 750}{310}{$$-750, gf 2328 1}
+{285}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-749}{-1}{gv1038 0,    fl 313}
+{286}{Ja nie mieć monet.}{}{-4}{$$-749}{-1}{gv1038 0,    fl 313}
+{287}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{288}{}{}{}{}{}{}
+{289}{Łączna cena zarezerwowanych miejsc wynosi 825 monet.}{Łączna cena zarezerwowanych miejsc wynosi 825 monet.}{}{}{}{}
+{290}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 825}{310}{$$-825, gf 2328 1}
+{291}{Ja jechać Tarant.}{}{-4}{$$ 825}{310}{$$-825, gf 2328 1}
+{292}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-824}{-1}{gv1038 0,    fl 313}
+{293}{Ja nie mieć monet.}{}{-4}{$$-824}{-1}{gv1038 0,    fl 313}
+{294}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{295}{}{}{}{}{}{}
+{296}{Łączna cena zarezerwowanych miejsc wynosi 900 monet.}{Łączna cena zarezerwowanych miejsc wynosi 900 monet.}{}{}{}{}
+{297}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 900}{310}{$$-900, gf 2328 1}
+{298}{Ja jechać Tarant.}{}{-4}{$$ 900}{310}{$$-900, gf 2328 1}
+{299}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-899}{-1}{gv1038 0,    fl 313}
+{300}{Ja nie mieć monet.}{}{-4}{$$-899}{-1}{gv1038 0,    fl 313}
+{301}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{302}{}{}{}{}{}{}
+{303}{Łączna cena zarezerwowanych miejsc wynosi 975 monet.}{Łączna cena zarezerwowanych miejsc wynosi 975 monet.}{}{}{}{}
+{304}{Tak, proszę dokonać rezerwacji.}{}{5}{$$ 975}{310}{$$-975, gf 2328 1}
+{305}{Ja jechać Tarant.}{}{-4}{$$ 975}{310}{$$-975, gf 2328 1}
+{306}{Nie mam wystarczająco dużo pieniędzy na rezerwację.}{}{5}{$$-974}{-1}{gv1038 0,    fl 313}
+{307}{Ja nie mieć monet.}{}{-4}{$$-974}{-1}{gv1038 0,    fl 313}
+{308}{F:}{}{1}{}{-1}{gv1038 0,    fl 313}
+{309}{}{}{}{}{}{}
+{310}{Rezerwacja gotowa. Peron znajduje się po lewej stronie.}{Rezerwacja gotowa. Peron znajduje się po lewej stronie.}{}{}{}{}
+{311}{Dzięki.}{}{5}{}{-1}{}
+{312}{Emm.}{}{-4}{}{-1}{}
+{313}{Przykro mi, proszę pana, ale proszę wrócić, kiedy będzie pan miał pieniądze na rezerwację.}{Przykro mi, proszę pani, ale proszę wrócić, kiedy będzie pani miała pieniądze na rezerwację.}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{Przykro mi, ale po pańskiej rezerwacji nie ma ani śladu w moich dokumentach. Nie mogę dokonać zwrotu pieniędzy bez odpowiednich zapisów w ewidencji. Wydaje mi się, że pan się pomylił.}{Przykro mi, ale po pani rezerwacji nie ma ani śladu w moich dokumentach. Nie mogę dokonać zwrotu pieniędzy bez odpowiednich zapisów w ewidencji. Wydaje mi się, że pani się pomyliła.}{}{}{}{}
+{321}{F:}{}{5}{}{-1}{}
+{322}{E:}{}{5}{}{-1}{}
+{323}{F:}{}{-4}{}{-1}{}
+{324}{E:}{}{-4}{}{-1}{}
+{325}{[Zwraca pieniądze] Oto zwrot pieniędzy, proszę pana. Na przyszłość proszę unikać niepotrzebnych rezerwacji. Rezygnacje mogą powodować kłopoty i utrudniać życie innym. Z pewnością pan rozumie... Dziękuję panu za współpracę.}{[Zwraca pieniądze] Oto zwrot pieniędzy, proszę pani. Na przyszłość proszę unikać niepotrzebnych rezerwacji. Rezygnacje mogą powodować kłopoty i utrudniać życie innym. Z pewnością pani rozumie... Dziękuję pani za współpracę.}{}{}{}{}
+{326}{E:}{}{5}{}{-1}{}
+{327}{E:}{}{-4}{}{-1}{}
+{328}{}{}{}{}{}{}
+{329}{Dziękuję, że pan pyta. Siły magiczne wpływają na prawidłowe działanie urządzeń mechanicznych. Skomplikowane maszyny, takie jak lokomotywa naszego pociągu, mogą w obecności magii przestać działać. W przypadku pociągu mogłoby to mieć katastrofalne skutki!}{Dziękuję, że pani pyta. Siły magiczne wpływają na prawidłowe działanie urządzeń mechanicznych. Skomplikowane maszyny, takie jak lokomotywa naszego pociągu, mogą w obecności magii przestać działać. W przypadku pociągu mogłoby to mieć katastrofalne skutki!}{}{}{}{}
+{330}{Tak.}{}{5}{}{332}{}
+{331}{Powiedz mi więcej.}{}{5}{}{332}{}
+{332}{Dlatego zadajemy wszystkim pasażerom pytania, by ustalić ich uzdolnienia magiczne. Osoby o silnych zdolnościach magicznych muszą zajmować miejsca z tyłu pociągu, możliwie daleko od lokomotywy, żeby zmniejszyć ryzyko wypadku. Ostatni wagon w pociągu nazywa się kabuzą, dlatego ten nosi nazwę Kabuza Magów.}{Dlatego zadajemy wszystkim pasażerom pytania, by ustalić ich uzdolnienia magiczne. Osoby o silnych zdolnościach magicznych muszą zajmować miejsca z tyłu pociągu, możliwie daleko od lokomotywy, żeby zmniejszyć ryzyko wypadku. Ostatni wagon w pociągu nazywa się kabuzą, dlatego ten nosi nazwę Kabuza Magów.}{}{}{}{}
+{333}{Rozumiem, dziękuję za informacje.}{}{5}{}{74}{}
+{334}{Dla pana zrobię wyjątek... [Puszcza oko.] Widzę, że nie przysporzy nam pan żadnych kłopotów.}{Dla pani zrobię wyjątek... [Puszcza oko.] Widzę, że nie przysporzy nam pani żadnych kłopotów.}{}{}{}{}
+{335}{Ależ oczywiście!}{}{5}{}{16}{}
+{336}{}{}{}{}{}{}
+{337}{[Wzdycha.] Naprawdę? Przy większości podróży pobieramy bezzwrotną opłatę w wysokości 25 monet za każdą rezerwację.}{[Wzdycha.] Naprawdę? Przy większości podróży pobieramy bezzwrotną opłatę w wysokości 25 monet za każdą rezerwację.}{}{}{}{}
+{338}{Dobra.}{}{1}{}{339}{}
+{339}{W czym problem?}{W czym problem?}{}{}{}{}
+{340}{Nie wpuścili mnie do pociągu.}{}{5}{gv 1038 1}{325}{$$ 50, gv1038 0, gf2328 0}
+{341}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 2}{325}{$$ 100, gv1038 0, gf2328 0}
+{342}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 3}{325}{$$ 150, gv1038 0, gf2328 0}
+{343}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 4}{325}{$$ 200, gv1038 0, gf2328 0}
+{344}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 5}{325}{$$ 250, gv1038 0, gf2328 0}
+{345}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 6}{325}{$$ 300, gv1038 0, gf2328 0}
+{346}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 7}{325}{$$ 350, gv1038 0, gf2328 0}
+{347}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 8}{325}{$$ 400, gv1038 0, gf2328 0}
+{348}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 9}{325}{$$ 450, gv1038 0, gf2328 0}
+{349}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 10}{325}{$$ 500, gv1038 0, gf2328 0}
+{350}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 11}{325}{$$ 550, gv1038 0, gf2328 0}
+{351}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 12}{325}{$$ 600, gv1038 0, gf2328 0}
+{352}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 13}{325}{$$ 650, gv1038 0, gf2328 0}
+{353}{Nie wpuścili nas do pociągu.}{}{5}{gv 1038 0}{320}{}
+{354}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 1}{325}{$$ 50, gv1038 0, gf2328 0}
+{355}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 2}{325}{$$ 100, gv1038 0, gf2328 0}
+{356}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 3}{325}{$$ 150, gv1038 0, gf2328 0}
+{357}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 4}{325}{$$ 200, gv1038 0, gf2328 0}
+{358}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 5}{325}{$$ 250, gv1038 0, gf2328 0}
+{359}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 6}{325}{$$ 300, gv1038 0, gf2328 0}
+{360}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 7}{325}{$$ 350, gv1038 0, gf2328 0}
+{361}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 8}{325}{$$ 400, gv1038 0, gf2328 0}
+{362}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 9}{325}{$$ 450, gv1038 0, gf2328 0}
+{363}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 10}{325}{$$ 500, gv1038 0, gf2328 0}
+{364}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 11}{325}{$$ 550, gv1038 0, gf2328 0}
+{365}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 12}{325}{$$ 600, gv1038 0, gf2328 0}
+{366}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 13}{325}{$$ 650, gv1038 0, gf2328 0}
+{367}{Tamten pan mówić, że ja nie móc jechać ciuchcia.}{}{-4}{gv 1038 0}{320}{}
+{368}{Zmieniły się nam plany.}{}{5}{gv 1038 1}{325}{$$ 50, gv1038 0, gf2328 0}
+{369}{Zmieniły się nam plany.}{}{5}{gv 1038 2}{325}{$$ 100, gv1038 0, gf2328 0}
+{370}{Zmieniły się nam plany.}{}{5}{gv 1038 3}{325}{$$ 150, gv1038 0, gf2328 0}
+{371}{Zmieniły się nam plany.}{}{5}{gv 1038 4}{325}{$$ 200, gv1038 0, gf2328 0}
+{372}{Zmieniły się nam plany.}{}{5}{gv 1038 5}{325}{$$ 250, gv1038 0, gf2328 0}
+{373}{Zmieniły się nam plany.}{}{5}{gv 1038 6}{325}{$$ 300, gv1038 0, gf2328 0}
+{374}{Zmieniły się nam plany.}{}{5}{gv 1038 7}{325}{$$ 350, gv1038 0, gf2328 0}
+{375}{Zmieniły się nam plany.}{}{5}{gv 1038 8}{325}{$$ 400, gv1038 0, gf2328 0}
+{376}{Zmieniły się nam plany.}{}{5}{gv 1038 9}{325}{$$ 450, gv1038 0, gf2328 0}
+{377}{Zmieniły się nam plany.}{}{5}{gv 1038 10}{325}{$$ 500, gv1038 0, gf2328 0}
+{378}{Zmieniły się nam plany.}{}{5}{gv 1038 11}{325}{$$ 550, gv1038 0, gf2328 0}
+{379}{Zmieniły się nam plany.}{}{5}{gv 1038 12}{325}{$$ 600, gv1038 0, gf2328 0}
+{380}{Zmieniły się nam plany.}{}{5}{gv 1038 13}{325}{$$ 650, gv1038 0, gf2328 0}
+{381}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 1}{325}{$$ 50, gv1038 0, gf2328 0}
+{382}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 2}{325}{$$ 100, gv1038 0, gf2328 0}
+{383}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 3}{325}{$$ 150, gv1038 0, gf2328 0}
+{384}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 4}{325}{$$ 200, gv1038 0, gf2328 0}
+{385}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 5}{325}{$$ 250, gv1038 0, gf2328 0}
+{386}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 6}{325}{$$ 300, gv1038 0, gf2328 0}
+{387}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 7}{325}{$$ 350, gv1038 0, gf2328 0}
+{388}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 8}{325}{$$ 400, gv1038 0, gf2328 0}
+{389}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 9}{325}{$$ 450, gv1038 0, gf2328 0}
+{390}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 10}{325}{$$ 500, gv1038 0, gf2328 0}
+{391}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 11}{325}{$$ 550, gv1038 0, gf2328 0}
+{392}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 12}{325}{$$ 600, gv1038 0, gf2328 0}
+{393}{Ja mówić nie jechać. Ja nie rozumieć nic. Ja chcieć monety z powrotem!}{}{-4}{gv 1038 13}{325}{$$ 650, gv1038 0, gf2328 0}
+{394}{F:}{}{1}{}{-1}{}
+{395}{}{}{}{}{}{}
+

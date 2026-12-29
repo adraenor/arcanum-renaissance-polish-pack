@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, mości panie. Czy mogę spytać kim jesteś?}{}{5}{me 0, re 41}{27}{}
+{3}{Witaj, Norian. Masz może chwilkę?}{}{5}{me 1, re 41}{67}{}
+{4}{Ależ mój panie! Skąd te ostre słowa? Dopiero co się poznaliśmy!}{}{5}{me 0, re -40}{11}{}
+{5}{Norianie! Czy doznałeś z mej strony jakiejś zniewagi?}{}{5}{me 1, re -40}{11}{}
+{7}{Cześć! Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Hej, Norian! Pogadać ze mnom...?}{}{-4}{me 1}{67}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Różne typy widuję w tym pudle, ale ty, chłopczyku, naprawdę działasz mi na nerwy...}{Różne typy widuję w tym pudle, ale ty, dziewczynko, naprawdę działasz mi na nerwy...}{}{}{}{}
+{12}{Norianie... na pewno możemy się jakoś dogadać...}{}{5}{}{23}{re +10}
+{13}{Takie słowa mogą znacząco skrócić twój pobyt tutaj...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{Co? [Podchodzi do ciebie z wściekłością w oczach.] Na tej wyspie lepiej nie rzucać słów na wiatr. Szukasz ze mną zwady, synku...?}{Co? [Podchodzi do ciebie z wściekłością w oczach.] Na tej wyspie lepiej nie rzucać słów na wiatr. Szukasz ze mną zwady, panienko...?}{}{}{}{}
+{17}{Posłuchaj, nie chcę wszczynać żadnych awantur...}{}{5}{}{23}{re +10}
+{18}{To były ostatnie słowa w TWOIM życiu...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Niech więc tak będzie, chłoptasiu. Tu nie ma przebacz...}{Niech więc tak będzie, panienko. Tu nie ma przebacz...}{}{}{}{}
+{23}{[Norian marszczy brwi, jednak po chwili zmienia zdanie.] Taa... nie ma co się od razu brać za łby. Zresztą szef nie lubi bójek poza ringiem... może jednak porozmawiajmy...}{[Norian marszczy brwi, jednak po chwili zmienia zdanie.] Taa... nie ma co się od razu brać za łby. Zresztą szef nie lubi bójek poza ringiem... może jednak porozmawiajmy...}{}{}{}{}
+{24}{Cieszy mnie to. Norianie, czym się tu zajmujesz?}{}{5}{}{33}{re +5}
+{25}{E:}{}{5}{}{0}{}
+{27}{Na tej wyspie mówią na mnie Norian. Nic więcej, nic mniej...}{Na tej wyspie mówią na mnie Norian. Nic więcej, nic mniej...}{}{}{}{}
+{28}{Witaj. Norianie, czym się tu zajmujesz?}{}{5}{}{33}{}
+{30}{Cześć! Co ty robić tu na wyspa?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Staram się nie wtykać nosa w nie swoje sprawy. A w wolnych chwilach pędzę trochę bimbru z ziemniaków. Chyba tylko one dają się uprawiać na tej nędznej wyspie...}{Staram się nie wtykać nosa w nie swoje sprawy. A w wolnych chwilach pędzę trochę bimbru z ziemniaków. Chyba tylko one dają się uprawiać na tej nędznej wyspie...}{}{}{}{}
+{34}{Rozumiem. Musi tu być spore zapotrzebowanie na mocne trunki...}{}{5}{}{37}{}
+{35}{Uch... dużo tu chlać, co nie?}{}{-4}{}{37}{}
+{37}{Żebyś wiedział, chłopcze. Nie ma tu zbyt wielu rozrywek. Czyni mnie to też bardzo popularnym... większość facetów przychodzi do mnie, gdy tylko mają coś na wymianę. Tak przy okazji... [Przygląda ci się z zastanowieniem.]... mógłbym mieć dla ciebie małą robótkę, jeśli byłbyś zainteresowany...}{Żebyś wiedziała, panienko. Nie ma tu zbyt wielu rozrywek. Czyni mnie to też bardzo popularnym... większość facetów przychodzi do mnie, gdy tylko mają coś na wymianę. Tak przy okazji... [Przygląda ci się z zastanowieniem.]... mógłbym mieć dla ciebie małą robótkę, jeśli byłabyś zainteresowana...}{}{}{}{}
+{38}{O jakiej robótce mówisz, drogi Norianie?}{}{5}{}{43}{}
+{39}{Uch... co za robota?}{}{-4}{}{43}{}
+{43}{Nic skomplikowanego. Handluję z takim starym gościem imieniem Maksymilian, który mieszka na pustkowiu, za obwarowaniami wioski. Stary Maks nie jest zły, ale potrafi być niebezpieczny... wiesz, co mam na myśli? Od dwóch tygodni jestem mu winien dzban bimbru, ale ludzie wciąż znikają i bałem się tam iść i mu go zanieść...}{Nic skomplikowanego. Handluję z takim starym gościem imieniem Maksymilian, który mieszka na pustkowiu, za obwarowaniami wioski. Stary Maks nie jest zły, ale potrafi być niebezpieczny... wiesz, co mam na myśli? Od dwóch tygodni jestem mu winien dzban bimbru, ale ludzie wciąż znikają i bałem się tam iść i mu go zanieść...}{}{}{}{}
+{44}{Może mogę ci pomóc?}{}{5}{}{57}{re +5}
+{45}{O czym mówisz? Kto zniknął?}{}{5}{}{51}{}
+{46}{To chyba nie jest sprawa dla mnie. Do widzenia...}{}{5}{}{0}{re -5}
+{47}{Może ja pomóc, Norian!}{}{-4}{}{57}{re +5}
+{48}{Uch... Kto zniknąć?}{}{-4}{}{51}{}
+{49}{Uch... Mie sie to nie podobać. Pa, pa!}{}{-4}{}{0}{re -5}
+{51}{Spytaj strażnika przy bramie... mamy ludzi, którzy codziennie wychodzą zbierać dla obozu żywność i inne rzeczy, a ostatnio kilku z nich zaginęło... nie znaleziono ani śladu. Więc bałem się zanieść bimber staremu Maksymilianowi...}{Spytaj strażnika przy bramie... mamy ludzi, którzy codziennie wychodzą zbierać dla obozu żywność i inne rzeczy, a ostatnio kilku z nich zaginęło... nie znaleziono ani śladu. Więc bałem się zanieść bimber staremu Maksymilianowi...}{}{}{}{}
+{52}{Może mogę ci pomóc?}{}{5}{}{57}{}
+{53}{To chyba nie jest sprawa dla mnie. Do widzenia...}{}{5}{}{0}{}
+{54}{Może ja pomóc, Norian!}{}{-4}{}{57}{}
+{55}{Uch... Mie siem to nie podobać. Pa-pa!}{}{-4}{}{0}{}
+{57}{Jeśli jesteś gotów stawić czoła temu, co tam się czai, cokolwiek to jest, to jesteś dzielniejszy ode mnie. Stary Maks może już nawet być trupem, ale jeśli nim nie jest, to nie chcę go denerwować. Jeśli zaniesiesz mu ten dzban, dostaniesz drugi dla siebie... nigdy nie wiadomo, ile może być wart bimber starego Noriana...}{Jeśli jesteś gotowa stawić czoła temu, co tam się czai, cokolwiek to jest, to jesteś dzielniejsza ode mnie. Stary Maks może już nawet być trupem, ale jeśli nim nie jest, to nie chcę go denerwować. Jeśli zaniesiesz mu ten dzban, dostaniesz drugi dla siebie... nigdy nie wiadomo, ile może być wart bimber starego Noriana...}{}{}{}{qu1070 1}
+{58}{Zrobię to i wrócę...}{}{5}{}{63}{qu1070 2}
+{59}{Być może. Miłego dnia życzę...}{}{5}{}{0}{}
+{60}{Uch... Dobra!  Ja to zrobić!}{}{-4}{}{63}{qu1070 2}
+{61}{Uch... My pogadać inna raza...}{}{-4}{}{0}{}
+{63}{Doskonale. Oto bimber [Podaje ci dzban.], a tu mieszkał Max, kiedy widziałem go ostatnim razem. [Wskazuje miejsce na twojej mapie.] Powiedz Maksymilianowi, żeby dał ci jakieś pokwitowanie. Jeśli je przyniesiesz, dostaniesz dzban dla siebie...}{Doskonale. Oto bimber [Podaje ci dzban.], a tu mieszkał Max, kiedy widziałem go ostatnim razem. [Wskazuje miejsce na twojej mapie.] Powiedz Maksymilianowi, żeby dał ci jakieś pokwitowanie. Jeśli je przyniesiesz, dostaniesz dzban dla siebie...}{}{}{}{in -3602, mm31}
+{64}{E:}{}{1}{}{0}{}
+{67}{Pewnie. Czego ci trzeba...?}{Pewnie. Czego ci trzeba...?}{}{}{}{}
+{68}{Czym się tu zajmujesz, Norianie...?}{}{5}{qu1070 0, ni 5223}{33}{}
+{69}{Mogę zanieść ten dzban bimbru, o którym mówiłeś...}{}{5}{qu1070 1, ni 5223}{57}{}
+{70}{Muszę jeszcze dostarczyć ten bimber i przynieść pokwitowanie...}{}{5}{qu1070 2, ni 5223}{79}{}
+{71}{Bimber dostarczony... oto pokwitowanie...}{}{5}{qu1070 2, in 5223}{83}{in 5223}
+{73}{Co ty robić na wyspa, Norian?}{}{-4}{qu1070 0, ni 5223}{33}{}
+{74}{Może ja zanieść bamber, Norian?}{}{-4}{qu1070 1, ni 5223}{57}{}
+{75}{Jeszcze nie zanieść bamber ani nie przynieść kwit...}{}{-4}{qu1070 2, ni 5223}{79}{}
+{76}{Ja zanieść bamber! To kwit!}{}{-4}{qu1070 2, in 5223}{83}{in 5223}
+{77}{E:}{}{1}{}{0}{}
+{79}{Hmm. Lepiej zanieś go szybko. Nie chcę, żeby stary Max mnie znielubił...}{Hmm. Lepiej zanieś go szybko. Nie chcę, żeby stary Max mnie znielubił...}{}{}{}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{Udało ci się! Cieszę się... dzięki za pomoc, przyjacielu. Oto twój dzban bimbru. [Podaje ci go.] Niech szczęście ci sprzyja...}{Udało ci się! Cieszę się... dzięki za pomoc, przyjaciółko. Oto twój dzban bimbru. [Podaje ci go.] Niech szczęście ci sprzyja...}{}{}{}{qu1070 4, in -3602}
+{84}{E:}{}{1}{}{0}{lf2 1}
+{87}{Jak dla mnie to jesteś w porządku. Jeszcze raz dzięki za pomoc...}{Jak dla mnie to jesteś w porządku. Jeszcze raz dzięki za pomoc...}{}{}{}{}
+

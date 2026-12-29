@@ -1,0 +1,172 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam. Kim jesteś?}{}{5}{re 41, lf11 0}{23}{}
+{3}{Witaj, Lauro. Czy możesz mi w czymś pomóc?}{}{5}{re 41, lf11 1, qb1125 2}{33}{}
+{4}{Z pewnością tu nie mieszkasz, sługo. Kim jesteś?}{}{5}{re -40, lf11 0}{23}{}
+{5}{Wciąż z manierami na bakier? Nieważne. Potrzebuję twojej pomocy...}{}{5}{re -40, lf11 1, qb1125 2}{33}{}
+{6}{Jak ty na imię?}{}{-4}{re 41, lf11 0}{23}{}
+{7}{Cześć Lara! Ja coś zapytać?}{}{-4}{re 41, lf11 1, qb1125 2}{33}{}
+{8}{Jak ty na imię, zła kobieta?}{}{-4}{re -40, lf11 0}{23}{}
+{9}{Niedobra Lara... Ja zapytać o coś?}{}{-4}{re -40, lf11 1, qb1125 2}{33}{}
+{10}{I:}{}{1}{re -40}{0}{re -2}
+{11}{Potrzebuję tego naszyjnika, Lauro!}{}{5}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{12}{Dać naszyjnik, Lara!}{}{-4}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{13}{Mam 50 monet...}{}{5}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
+{14}{Ja mieć 50 monet...}{}{-4}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
+{15}{Hmm, Lauro, czy mogę cię jeszcze o coś zapytać?}{}{5}{QU1125 3}{33}{}
+{16}{Eee... Lara, ja zapytać jeszcze coś?}{}{-4}{QU1125 3}{33}{}
+{17}{E:}{}{1}{}{}{}
+{22}{Nieeeeee! Pomocy! Pomocy!}{Nieeeeee! Pomocy! Pomocy!}{}{}{}{}
+{23}{Jestem Laura, gospodyni.}{Jestem Laura, gospodyni.}{}{}{}{lf11 1}
+{24}{Czy to rezydencja Moorelandów?}{}{5}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{25}{To pana Mooreland dom?}{}{-4}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{26}{Czy możesz mi w czymś pomóc?}{}{5}{}{33}{}
+{27}{Ja zapytać o coś?}{}{-4}{}{33}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Pan i pani Mooreland pojechali na wakacje.}{Pan i pani Mooreland pojechali na wakacje.}{}{}{}{}
+{30}{Ach, cudownie. Czy możesz mi w czymś pomóc?}{}{5}{}{33}{}
+{31}{Dobrze. Ty mi coś przynieść?}{}{-4}{}{33}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Może. To zależy od prośby.}{Może. To zależy od prośby.}{}{}{}{}
+{34}{T:9}{}{1}{}{45}{}
+{35}{R:$0,1040-1049}{}{1}{}{45}{}
+{36}{Przychodzę od Madam Lil...}{}{5}{QU1125 2}{59}{}
+{37}{Madam Lil wysyłać ja...}{}{-4}{QU1125 2}{59}{}
+{38}{Chcę tylko jeszcze raz podziękować za naszyjnik. Żegnaj.}{}{5}{QU1125 3}{0}{}
+{39}{Dzięki za naszyjnik. Pa pa.}{}{-4}{QU1125 3}{0}{}
+{40}{E:}{}{1}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{46}{T:9}{}{1}{}{45}{}
+{47}{R:$0,1040-1049}{}{1}{}{45}{}
+{48}{Przychodzę od Madam Lil...}{}{5}{QU1125 2}{59}{}
+{49}{Madam Lil wysyłać ja...}{}{-4}{QU1125 2}{59}{}
+{50}{E:}{}{1}{}{0}{}
+{59}{A, to stamtąd pochodzi ta błyskotka...}{A, to stamtąd pochodzi ta błyskotka...}{}{}{}{}
+{60}{O, dobrze. Udało ci się znaleźć naszyjnik.}{}{5}{}{63}{}
+{61}{Ty mieć naszyjnik?}{}{-4}{}{63}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{O tak. Znalazłam go zaraz po tym, jak ta dziwka Cassie wyszła... Dobrze się stało... Pani Mooreland wróciła do domu i postanowiła "sprawdzić, czy dobrze posprzątałam" niecałą godzinę po jej wyjściu. Z pewnością by go znalazła!}{O tak. Znalazłam go zaraz po tym, jak ta dziwka Cassie wyszła... Dobrze się stało... Pani Mooreland wróciła do domu i postanowiła "sprawdzić, czy dobrze posprzątałam" niecałą godzinę po jej wyjściu. Z pewnością by go znalazła!}{}{}{}{}
+{64}{Madam Lil na pewno się ucieszy, że ty znalazłaś go pierwsza. Gdzie on jest?}{}{5}{}{69}{}
+{65}{To dobrze. Daj mi go.}{}{5}{}{69}{}
+{66}{Och! Madam Lil być szczęśliwa ty mieć. Daj mi... Ja zabrać z powrotem.}{}{-4}{}{69}{}
+{67}{Hę... Taa. Ty mi go dać.}{}{-4}{}{69}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Chwileczkę, panie... Schowałam go przed panią Mooreland. Nic jej nie mówiłam... Trzymałam go przez cały ten czas w bezpiecznym miejscu... A co dostanę w zamian?}{Chwileczkę, panienko... Schowałam go przed panią Mooreland. Nic jej nie mówiłam... Trzymałam go przez cały ten czas w bezpiecznym miejscu... A co dostanę w zamian?}{}{}{}{lf12 1}
+{70}{Nagrodę! Czy to przypadkiem nie za to płaci ci pan Mooreland?}{}{5}{}{77}{}
+{71}{Eee... Tak... trzeba ci przecież jakoś zrekompensować całą twoją fatygę.}{}{5}{}{123}{}
+{72}{Cóż, Madam Lil nie wspominała nic o nagrodzie...}{}{5}{ps 6}{161}{}
+{73}{Cooo! Pan Mooreland płacić ty za to! Nie być żadna nagroda!}{}{-4}{}{77}{}
+{74}{Hę... Taa... Ja rozumieć ty. Ty ciężko pracować...}{}{-4}{}{123}{}
+{75}{Hę... Madam Lil nic nie mówić o nagroda...}{}{-4}{ps 6}{161}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Wcale mi nie płacą! Zdzieram sobie ręce do krwi dla tych dwojga, można by oczekiwać, że to docenią, prawda? Błąd! Ciągle tylko powtarzają, że jestem leniwa i do niczego się nie nadaję. Ci bogacze są do niczego! Gdybym tylko tak desperacko nie potrzebowała pieniędzy... Odeszłabym w tej chwili!}{Wcale mi nie płacą! Zdzieram sobie ręce do krwi dla tych dwojga, można by oczekiwać, że to docenią, prawda? Błąd! Ciągle tylko powtarzają, że jestem leniwa i do niczego się nie nadaję. Ci bogacze są do niczego! Gdybym tylko tak desperacko nie potrzebowała pieniędzy... Odeszłabym w tej chwili!}{}{}{}{}
+{78}{Twoje stosunki z pracodawcami nic mnie nie obchodzą. Daj mi naszyjnik.}{}{5}{}{83}{}
+{79}{Przykro mi, że jesteś nieszczęśliwa, ale muszę zabrać stąd ten naszyjnik.}{}{5}{}{83}{}
+{80}{Ja przykro ty smutna... Ale ja musieć zabrać z powrotem.}{}{-4}{}{83}{}
+{81}{Nie interesować się twoja praca! Dać naszyjnik!}{}{-4}{}{83}{}
+{82}{E:}{}{1}{}{0}{}
+{83}{[Wydyma wargi.] Chyba zasługuję na coś za mój wysiłek!}{[Wydyma wargi.] Chyba zasługuję na coś za mój wysiłek!}{}{}{}{}
+{84}{Wiem, że to niewiele, ale czy 25 monet wystarczy?}{}{5}{$$25}{98}{}
+{85}{Zasłużysz sobie na lanie, jeśli dalej nie będziesz chciała go oddać...}{}{5}{}{91}{}
+{86}{[Ostrzegawczo] Daj mi go... w tej chwili!}{}{5}{}{91}{}
+{87}{Ty zadowolona, jak ja dać 25 monet za naszyjnik?}{}{-4}{$$25}{98}{}
+{88}{Ja zrobić krzywda jak ty nie dać...}{}{-4}{}{91}{}
+{89}{[Ostrzegawczo] Daj mi on... teraz!}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{[Jej twarz bieleje ze strachu.] Proszę! Weź go! A teraz wynoś się stąd, zanim wezwę strażnika!}{[Jej twarz bieleje ze strachu.] Proszę! Weź go! A teraz wynoś się stąd, zanim wezwę strażnika!}{}{}{}{re -10, in -2826, QU1125 3, lf 15 1}
+{92}{Mądra dziewczyna... Wcale nie było miło cię poznać...}{}{5}{}{0}{}
+{93}{Ha... jesteś mądrzejsza, niż na to wyglądasz. Żegnam.}{}{5}{}{0}{}
+{94}{Trochę na to za późno... już zdążyłaś mnie zdenerwować. [Wytrzeszcza oczy.]}{}{5}{}{}{co, fl 22}
+{95}{To lepiej. Pa-pa, wstręciucha.}{}{-4}{}{0}{}
+{96}{Hmm... Nie taka gupia jak wyglądać. Pa-pa...}{}{-4}{}{0}{}
+{97}{Niedobra... Ja teraz się zdenerwować! [Zaczyna krzyczeć.]}{}{-4}{}{}{co, fl 22}
+{98}{25 monet! Cóż za zniewaga! Za te wszystkie trudy!}{25 monet! Cóż za zniewaga! Za te wszystkie trudy!}{}{}{}{}
+{99}{Przykro mi, Lauro, ale tylko tyle mogę zaoferować...}{}{5}{sk9 6}{106}{}
+{100}{Przykro mi, Lauro, ale tylko tyle mogę zaoferować...}{}{5}{sk9 -5}{115}{}
+{101}{Myślę, że to dość hojna oferta, przyjmij ją... [Ostrzegawczo] W przeciwnym wypadku...}{}{5}{}{91}{}
+{102}{Ja przykro Laura... Nie mieć więcej.}{}{-4}{sk9 6}{106}{}
+{103}{Ja przykro Laura... Nie mieć więcej.}{}{-4}{sk9 -5}{115}{}
+{104}{Ja starać grzecznie! Ty wziąć monety... [Ostrzegawczo] Albo ja tobie zrobić kuku...}{}{-4}{}{91}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Och... Cóż... Więc to będzie musiało wystarczyć, prawda? Oto naszyjnik. [Wyciąga go] Daj mi pieniądze.}{Och... Cóż... Więc to będzie musiało wystarczyć, prawda? Oto naszyjnik. [Wyciąga go] Daj mi pieniądze.}{}{}{}{$$-25, in -2826, QU1125 3, lf 15 1}
+{107}{Proszę. Dziękuję, Lauro. Żegnaj.}{}{5}{}{0}{}
+{108}{Proszę. Dzięki, Lara. Pa pa.}{}{-4}{}{0}{}
+{109}{Tak jest znacznie lepiej! Proszę. Robić z tobą interesy to przyjemność.}{Tak jest znacznie lepiej! Proszę. Robić z tobą interesy to przyjemność.}{}{}{}{$$-50, in -2826, QU1125 3, lf 15 1}
+{110}{Żegnam!}{}{5}{}{0}{}
+{111}{Cześć!}{}{-4}{}{0}{}
+{112}{Dziękuję! [Ostrzegawczo] A teraz wróćmy do tych pieniędzy...}{}{5}{}{}{co, fl 22}
+{113}{Dobrze! [Ostrzegawczo] A teraz ty oddać moneta...}{}{-4}{}{}{co, fl 22}
+{114}{E:}{}{1}{}{0}{}
+{115}{Ha! Nie próbuj mnie okłamywać! Wiem, że przysłała cię Madam Lil... a ta "dama" tarza się w pieniądzach! Chcę 50 i ani monety mniej!}{Ha! Nie próbuj mnie okłamywać! Wiem, że przysłała cię Madam Lil... a ta "dama" tarza się w pieniądzach! Chcę 50 i ani monety mniej!}{}{}{}{lf13 1}
+{116}{[Gderliwie] W porządku! Proszę. Daj mi naszyjnik!}{}{5}{$$50}{109}{}
+{117}{Myślę, że to dość hojna oferta, przyjmij ją... [Ostrzegawczo] W przeciwnym wypadku...}{}{5}{}{91}{}
+{118}{[Gderliwie] Masz! Tu monety! Dać naszyjnik!}{}{-4}{$$50}{109}{}
+{119}{Ja starać grzecznie! Ty wziąć monety... [Ostrzegawczo] Albo ja tobie zrobić kuku...}{}{-4}{}{91}{}
+{120}{Przyjdę, jak znajdę więcej pieniędzy.}{}{5}{$$-49}{0}{}
+{121}{Ja znaleźć więcej piniondz!}{}{-4}{$$-49}{0}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Taa! Pracuję tak ciężko. Służę jak niewolnica przez cały dzień. Dla Moorelandów wszystko musi być błyszczące i posprzątane... [Pociąga nosem.] Ale czy oni to doceniają? Nie! Ani trochę! Ciągle tylko powtarzają, że jestem leniwa i do niczego się nie nadaję. Ci bogacze są do niczego! Gdybym tylko tak desperacko nie potrzebowała pieniędzy... Odeszłabym w tej chwili!}{Taa! Pracuję tak ciężko. Służę jak niewolnica przez cały dzień. Dla Moorelandów wszystko musi być błyszczące i posprzątane... [Pociąga nosem.] Ale czy oni to doceniają? Nie! Ani trochę! Ciągle tylko powtarzają, że jestem leniwa i do niczego się nie nadaję. Ci bogacze są do niczego! Gdybym tylko tak desperacko nie potrzebowała pieniędzy... Odeszłabym w tej chwili!}{}{}{}{}
+{124}{Twoje stosunki z pracodawcami nic mnie nie obchodzą. Daj mi naszyjnik.}{}{5}{}{83}{}
+{125}{Przykro mi, że jesteś nieszczęśliwa, ale muszę zabrać stąd ten naszyjnik.}{}{5}{}{83}{}
+{126}{Biedna dziewczyno. Mogłabyś sobie przecież znaleźć coś lepszego.}{}{5}{}{131}{}
+{127}{Ja przykro ty smutna... Ale ja musieć zabrać z powrotem.}{}{-4}{}{83}{}
+{128}{Nie interesować się twoja praca! Dać naszyjnik!}{}{-4}{}{83}{}
+{129}{Czemu ty tu? Ty iść znaleźć lepsza praca...}{}{-4}{}{131}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{[Przez łzy] Co masz na myśli?}{[Przez łzy] Co masz na myśli?}{}{}{}{}
+{132}{Jesteś dość ładna... Czemu tego nie wykorzystać?}{}{5}{}{137}{}
+{133}{Czemu nie wykorzystasz tego, że jesteś młoda i piękna?...}{}{5}{}{137}{}
+{134}{Ty ładna. Ty wykorzystać to.}{}{-4}{}{137}{}
+{135}{Czemu ty nie wykorzystać tego, że piękna i młoda?}{}{-4}{}{137}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Wykorzystać? O czym ty mówisz?}{Wykorzystać? O czym ty mówisz?}{}{}{}{}
+{138}{Cóż... Widziałaś kiedyś dziewczyny u Madam Lil?}{}{5}{}{140}{}
+{139}{Hę... Ty widzieć dziewczyny u Madam Lil?}{}{-4}{}{140}{}
+{140}{Madam Lil! Te dziewczyny muszą być najbogatszymi kobietami na świecie... zawsze wystrojone w najwspanialsze jedwabie, najpiękniejsze suknie... A przecież nie pracują tak "ciężko". [Wzdycha] Muszą mieć cudowne życie...}{Madam Lil! Te dziewczyny muszą być najbogatszymi kobietami na świecie... zawsze wystrojone w najwspanialsze jedwabie, najpiękniejsze suknie... A przecież nie pracują tak "ciężko". [Wzdycha] Muszą mieć cudowne życie...}{}{}{}{}
+{141}{Taka młoda kobieta jak ty z łatwością znajdzie tam pracę...}{}{5}{ch 9}{150}{}
+{142}{Taka młoda kobieta jak ty z łatwością znajdzie tam pracę...}{}{5}{ch -8}{173}{}
+{143}{Z twoim wyglądem mogłabyś zostać jedną z nich...}{}{5}{ps 4}{150}{}
+{144}{Z twoim wyglądem mogłabyś zostać jedną z nich...}{}{5}{ps -3}{173}{}
+{145}{Ja myśleć, ty móc być jedna z dziewczyn Madam...}{}{-4}{ch 9}{150}{}
+{146}{Ja myśleć, ty móc być jedna z dziewczyn Madam...}{}{-4}{ch -8}{173}{}
+{147}{Ty ładna...}{}{-4}{ps 4}{150}{}
+{148}{Ty ładna...}{}{-4}{ps -3}{173}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Ty... Naprawdę tak myślisz?}{Ty... Naprawdę tak myślisz?}{}{}{}{}
+{151}{Oczywiście. Proszę. Daj mi naszyjnik, a potem idź z nią porozmawiać.}{}{5}{}{154}{}
+{152}{Taa. Ty dać naszyjnik... ty potem iść gadać z Madam.}{}{-4}{}{154}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Jesteś tego pewien...? Te dziewczyny... są piękne! I dobrze wychowane! Jak zdobędę dobre maniery?}{Jesteś tego pewna...? Te dziewczyny... są piękne! I dobrze wychowane! Jak zdobędę dobre maniery?}{}{}{}{}
+{155}{Trochę treningu i będziesz olśniewającą debiutantką. Idź z nią porozmawiać.}{}{5}{}{158}{}
+{156}{Ty potrzebować trochę praktyki. Ty zobaczyć. Ty być najlepsza. Teraz iść porozmawiać.}{}{-4}{}{158}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Hm... Dobrze. Trochę się doprowadzę do porządku i pójdę z nią porozmawiać. [Nagle uśmiecha się promiennie i daje ci buziaka.] Wiesz, spotkanie z tobą może być najlepszą rzeczą, jaka mi się przydarzyła w życiu. Proszę. Weź naszyjnik. [Oddaje ci go.] Strasznie dziękuję!}{Hm... Dobrze. Trochę się doprowadzę do porządku i pójdę z nią porozmawiać. [Uśmiecha się promiennie.] Wiesz, spotkanie z tobą może być najlepszą rzeczą, jaka mi się przydarzyła w życiu. Proszę. Weź naszyjnik. [Oddaje ci go.] Strasznie dziękuję!}{}{}{}{in -2826, QU1125 3, GF2337 1 , lf 15 1}
+{159}{Nie ma sprawy. Może jeszcze się tam spotkamy. Do widzenia.}{}{5}{}{0}{}
+{160}{Dzięki. Ty tam najlepsza dziewczyna! Pa pa!}{}{-4}{}{0}{}
+{161}{Madam Lil! Oczywiście, ona nawet nie pomyśli o nagrodzie! Pieniądze nic dla niej nie znaczą! Ona i jej dziewczyny mają ich tak dużo, że nawet już o nich nie myślą...}{Madam Lil! Oczywiście, ona nawet nie pomyśli o nagrodzie! Pieniądze nic dla niej nie znaczą! Ona i jej dziewczyny mają ich tak dużo, że nawet już o nich nie myślą...}{}{}{}{}
+{162}{Lauro, na pewno nie jest tak, jak mówisz...}{}{5}{}{165}{}
+{163}{Nie być prawda...}{}{-4}{}{165}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Skąd ty to możesz wiedzieć! Nie ma cię tutaj, kiedy przychodzą dziewczęta...! Zawsze ubrane w najwspanialszy jedwab, najpiękniejsze suknie... [Wzdycha.]}{Skąd ty to możesz wiedzieć! Nie ma cię tutaj, kiedy przychodzą dziewczęta...! Zawsze ubrane w najwspanialszy jedwab, najpiękniejsze suknie... [Wzdycha]}{}{}{}{}
+{166}{Hmm... no wiesz... Jesteś piękną kobietą...}{}{5}{}{169}{}
+{167}{Hę... Ty wiedzieć... Ty bardzo piękna pani...}{}{-4}{}{169}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{A co to ma do rzeczy?}{A co to ma do rzeczy?}{}{}{}{}
+{170}{Wydaje się, że podziwiasz dziewczęta Madam Lil. Czemu sama nie zaczniesz u niej pracować?}{}{5}{}{140}{}
+{171}{Ja myśleć ty lubić dziewczęta Madam Lil... Czemu ty nie pracować tam?}{}{-4}{}{140}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Ha! Jasne! Nie wiem, co kombinujesz, kolego, ale na pewno w ten sposób nie zdobędziesz naszyjnika!}{Ha! Jasne! Nie wiem, co pani kombinuje, ale na pewno w ten sposób nie zdobędzie pani naszyjnika!}{}{}{}{}
+{174}{Nie, naprawdę... Myślę, że wspaniale byś sobie poradziła u Madam Lil...}{}{5}{}{176}{}
+{175}{Nie! Ja myśleć ty dobra u Madam Lil...}{}{-4}{}{176}{}
+{176}{Ha! Nie próbuj mnie okłamywać! Wiem, że przysłała cię Madam Lil! Chcę 50 i ani monety mniej!}{Ha! Nie próbuj mnie okłamywać! Wiem, że przysłała cię Madam Lil! Chcę 50 i ani monety mniej!}{}{}{}{lf13 1}
+{177}{[Gderliwie] W porządku! Proszę. Daj mi naszyjnik!}{}{5}{$$50}{109}{}
+{178}{Myślę, że to dość hojna oferta, przyjmij ją... [ostrzegawczo] w przeciwnym wypadku...}{}{5}{}{91}{}
+{179}{[Gderliwie] Masz! Tu monety! Daj mi naszyjnik!}{}{-4}{$$50}{109}{}
+{180}{Ja starać grzecznie! Ty wziąć monety... [ostrzegawczo] albo ja tobie zrobić kuku...}{}{-4}{}{91}{}
+{181}{Przyjdę, jak znajdę więcej pieniędzy.}{}{5}{$$-49}{0}{}
+{182}{Ja znaleźć więcej pieniondz!}{}{-4}{$$-49}{0}{}
+{183}{E:}{}{1}{}{0}{}
+

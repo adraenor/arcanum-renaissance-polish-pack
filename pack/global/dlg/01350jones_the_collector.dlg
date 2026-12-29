@@ -1,0 +1,105 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, mości panie. Czy mogę zapytać, jak się nazywasz?}{}{5}{me 0, re 41}{27}{}
+{3}{Witaj, Jones. Czy mogę zająć ci chwilę?}{}{5}{me 1, re 41}{71}{}
+{4}{Wypraszam sobie! Właśnie się poznaliśmy, a ty już mnie obrażasz?}{}{5}{me 0, re -40}{11}{}
+{5}{Jones! Skąd ten podły nastrój?}{}{5}{me 1, re -40}{11}{}
+{7}{Cześć! Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Jones! Ja coś popytać?}{}{-4}{me 1}{71}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Tutaj, chłoptasiu, każdy robi to, na co ma ochotę. Jak ci się nie podoba moja gadka, to spływaj...}{Tutaj, dziewczynko, każdy robi to, na co ma ochotę. Jak ci się nie podoba moja gadka, to spływaj...}{}{}{}{}
+{12}{Nie jestem tu, żeby walczyć, tylko żeby porozmawiać...}{}{5}{}{23}{re +10}
+{13}{Nie mam żadnych oporów przed przelaniem twojej krwi, kretynie...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{[Wydaje się nieco niepewny siebie.] M-m-może s-s-się jednak jakoś dogadamy, co? Może i coś mi się wyrwało za wcześnie, ale mógłbyś o-oszczędzić mi t-tych gróźb, chłopcze...}{[Wydaje się nieco niepewny siebie.] M-m-może s-s-się jednak jakoś dogadamy, co? Może i coś mi się wyrwało za wcześnie, ale mogłabyś o-oszczędzić mi t-tych gróźb, dziewczyno...}{}{}{}{}
+{17}{Tak, możemy być chyba trochę bardziej rozsądni...}{}{5}{}{23}{re +10}
+{18}{Ty to zacząłeś. Teraz za to zapłacisz, koleżko...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{N-n-nie będę t-tego słuchać! W-walcz!}{N-n-nie będę t-tego słuchać! W-walcz!}{}{}{}{}
+{23}{Tak... tak chyba będzie lepiej. [Nachyla się do ciebie, szepcząc.] Wybacz mi tę brawurę, kolego. Tu, na Wyspie, spoufalanie się z obcymi jest uważane za słabość. Musiałem się tak do ciebie odezwać...}{Tak... tak chyba będzie lepiej. [Nachyla się do ciebie, szepcząc.] Wybacz mi tę brawurę, koleżanko. Tu, na Wyspie, spoufalanie się z obcymi jest uważane za słabość. Musiałem się tak do ciebie odezwać...}{}{}{}{}
+{24}{Rozumiem. Czym się tu zajmujesz?}{}{5}{me 0}{27}{re +5}
+{25}{Cieszę się, że to sobie wyjaśniliśmy. Mam kilka pytań...}{}{5}{me 1}{71}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{[Mężczyzna przed tobą odziany jest w szmaty, lecz przy tym obwieszony od stóp do głów wszelkiego rodzaju drobiazgami i świecidełkami.] Nazywam się Jones... Jones Kolekcjoner, jak mnie tu nazywają.}{Nazywam się Jones... Jones Kolekcjoner, jak mnie tu nazywają.}{}{}{}{}
+{28}{Witaj. Dlaczego nazywają cię "Kolekcjoner"?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Cześć! Czemu "Kol-lek-coner"?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{Bo się tym zajmuję, chłopcze! Zbieram różne rzeczy... właściwie wszystko: każdy rodzaj, kształt, rozmiar, smak i kolor. Jeśli coś można zdobyć na tej wyspie, to stary Jones to ma. Chwytasz, chłopcze? Nikt się nie zna na kombinowaniu różnych cacuszek lepiej niż Jones Kolekcjoner...}{Bo się tym zajmuję, dziewczyno! Zbieram różne rzeczy... właściwie wszystko: każdy rodzaj, kształt, rozmiar, smak i kolor. Jeśli coś można zdobyć na tej wyspie, to stary Jones to ma. Chwytasz, dziewczyno? Nikt się nie zna na kombinowaniu różnych cacuszek lepiej niż Jones Kolekcjoner...}{}{}{}{lf3 1}
+{34}{Chyba łapię, o co ci biega, Jones. Może też handlujesz...?}{}{5}{}{37}{}
+{35}{Uch... ty handlować...?}{}{-4}{}{37}{}
+{37}{A czy ogrowi z gęby jedzie jak wczorajszym połowem? Czy ja handluję...? Chłopcze, handlowałem jeszcze, zanim ty zacząłeś zadawać swoje głupie pytania. [Jones wybucha śmiechem, klepiąc się w kolano. Gdy się porusza, drobiazgi dzwonią i pobrzękują.] Tylko tak żartuję, chłopcze. Ale tak, niemało wiem o handlu i wymianie...}{A czy ogrowi z gęby jedzie jak wczorajszym połowem? Czy ja handluję...? Dziewczyno, handlowałem jeszcze, zanim ty zaczęłaś zadawać swoje głupie pytania. [Jones wybucha śmiechem, klepiąc się w kolano. Gdy się porusza, drobiazgi dzwonią i pobrzękują.] Tylko tak żartuję, dziewczyno. Ale tak, niemało wiem o handlu i wymianie...}{}{}{}{}
+{38}{A na co ostatnio trafiłeś?}{}{5}{}{43}{}
+{39}{Eee... a co ty tera zbierać?}{}{-4}{}{43}{}
+{43}{Och... prawie wszystko, co morze wyrzuca na brzeg... stare widelce, zardzewiałe rury, czasem jakiś but. Szukasz butów? Mam takie buty, że nie uwierzysz! Wszystkie nie do pary, ale tu... czekaj... [Coś sobie przypomina.] Jesteś tu nowy, koleś? Chcesz coś zdobyć, powymieniać się...?}{Och... prawie wszystko, co morze wyrzuca na brzeg... stare widelce, zardzewiałe rury, czasem jakiś but. Szukasz butów? Mam takie buty, że nie uwierzysz! Wszystkie nie do pary, ale tu... czekaj... [Coś sobie przypomina.] Jesteś tu nowa, dziewczyno? Chcesz coś zdobyć, powymieniać się...?}{}{}{}{}
+{44}{Być może. Co masz na myśli?}{}{5}{}{51}{re +5}
+{45}{Tak naprawdę szukam krasnoludów. Możesz mi pomóc?}{}{5}{}{112}{}
+{46}{Nie szukam pracy, przynajmniej nie teraz. Do widzenia...}{}{5}{}{0}{re -5}
+{47}{Może... co chcieć ja zrobić?}{}{-4}{}{51}{re +5}
+{48}{Uch... ja szukać krasnolud!}{}{-4}{}{112}{}
+{49}{Nie chcieć praca. Pa, pa!}{}{-4}{}{0}{re -5}
+{51}{Cóż... od paru miesięcy szukam kogoś, kto poszedłby na Plażę Cieni... tam jest coś NAPRAWDĘ dziwnego oraz, z tego, co słyszałem, MNÓSTWO rzeczy, które mogłyby zainteresować takiego gościa jak ja...}{Cóż... od paru miesięcy szukam kogoś, kto poszedłby na Plażę Cieni... tam jest coś NAPRAWDĘ dziwnego oraz, z tego, co słyszałem, MNÓSTWO rzeczy, które mogłyby zainteresować takiego gościa jak ja...}{}{}{}{}
+{52}{Co rozumiesz przez "dziwne"? Co tam jest?}{}{5}{}{120}{}
+{53}{To chyba nie jest sprawa dla mnie. Do widzenia...}{}{5}{}{0}{}
+{54}{Uch... Co tam być, Jones?}{}{-4}{}{120}{}
+{55}{Uch... Mie sie to nie podobać. Pa, pa!}{}{-4}{}{0}{}
+{59}{[Mruży oczy, myśląc.] Powiem ci, jak zrobimy. Przynieś parę drobiazgów z tej plaży, a jeśli znajdziesz coś fajnego, to wymienię się z tobą na tę broń, o której ci mówiłem. Bóg wie, że za nic nie potrafię jej rozgryźć.}{[Mruży oczy, myśląc.] Powiem ci, jak zrobimy. Przynieś parę drobiazgów z tej plaży, a jeśli znajdziesz coś fajnego, to wymienię się z tobą na tę broń, o której ci mówiłem. Bóg wie, że za nic nie potrafię jej rozgryźć.}{}{}{}{qu1073 1}
+{60}{Zrobię to i wrócę...}{}{5}{}{68}{qu1073 2}
+{61}{Być może. Do widzenia...}{}{5}{}{0}{}
+{62}{Uch... Dobra!  Ja to zrobić!}{}{-4}{}{68}{qu1073 2}
+{63}{Uch... My pogadać inna raza...}{}{-4}{}{0}{}
+{64}{Mam za sobą wyprawę na plażę i kilka znalezionych tam przedmiotów...}{}{5}{gf2137 1}{88}{}
+{65}{Uch... ja już tam być! Ja znaleźć rzeczy!}{}{-4}{gf2137 1}{88}{}
+{68}{Załatwione! Plaża jest tu... [Wskazuje miejsce na twojej mapie.] Powodzenia! Nie mogę się doczekać, żeby zobaczyć, co tam wygrzebiesz!}{Załatwione! Plaża jest tu... [Wskazuje miejsce na twojej mapie.] Powodzenia! Nie mogę się doczekać, żeby zobaczyć, co tam wygrzebiesz!}{}{}{}{mm 32}
+{69}{E:}{}{1}{}{0}{}
+{71}{Pewnie! Co stary Jones może dla ciebie zrobić?}{Pewnie! Co stary Jones może dla ciebie zrobić?}{}{}{}{}
+{72}{Dlaczego nazywają cię "Kolekcjoner"?}{}{5}{qu1073 0}{33}{}
+{73}{Jones, szukam jakiejś roboty...}{}{5}{qu1073 0, lf3 1}{51}{}
+{74}{Twoja propozycja dotycząca Plaży Cieni dała mi do myślenia...}{}{5}{qu1073 1, gf 2137 0}{59}{}
+{75}{Jeszcze nie mam nic z Plaży Cieni...}{}{5}{qu1073 2, gf 2137 0}{84}{}
+{76}{Mam kilka przedmiotów z Plaży Cieni...}{}{5}{qu1073 2, gf2137 1}{88}{}
+{78}{Czemu ty "Ko-lek-coner"?}{}{-4}{qu1073 0}{33}{}
+{79}{Ja szukać robota, Jones!}{}{-4}{qu1073 0, lf3 1}{51}{}
+{80}{Może ja pójść na Plaża Cieniów dla ty, Jones?}{}{-4}{qu1073 1, gf 2137 0}{59}{}
+{81}{Ja jeszcze nie mieć rzeczy z plaży...}{}{-4}{qu1073 2, gf 2137 0}{84}{}
+{82}{Ja znaleźć rzeczy na plaża! Ja znaleźć rzeczy na plaża!}{}{-4}{qu1073 2, gf2137 1}{88}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Powodzenia... Kto wie, co cię czeka na tej plaży...}{Powodzenia... Kto wie, co cię czeka na tej plaży...}{}{}{}{}
+{85}{E:}{}{1}{}{0}{}
+{88}{Zobaczmy, co tam masz...!}{Zobaczmy, co tam masz...!}{}{}{}{}
+{89}{Mam coś takiego... (Starożytne Tryby). Wymieńmy się...}{}{5}{in 5632}{126}{in 5632}
+{90}{Mam ten schemat. Wymieńmy się...}{}{5}{in 5226}{130}{}
+{91}{Mam coś takiego... (Starożytny Żarnik) Wymieńmy się...}{}{5}{in 5634}{130}{}
+{92}{Mam coś takiego... (Starożytna Luneta) Wymieńmy się...}{}{5}{in 5635}{126}{in 5635}
+{93}{Mam coś takiego... (Starożytny Zegarek) Wymieńmy się...}{}{5}{in 5636}{126}{in 5636}
+{94}{Ja mieć to... (Starożytne Tryby) Zamienić...}{}{-4}{in 5632}{126}{in 5632}
+{95}{Ja mieć ta schemata. Zamienić...}{}{-4}{in 5226}{130}{}
+{96}{Ja mieć to... (Starożytny Żarnik) Zamienić...}{}{-4}{in 5634}{130}{}
+{97}{Ja mieć to... (Starożytna Luneta) Zamienić...}{}{-4}{in 5635}{126}{in 5635}
+{98}{Ja mieć to... (Starożytny Zegarek) Zamienić...}{}{-4}{in 5636}{126}{in 5636}
+{99}{Chyba się gdzieś zgubiły...}{}{5}{ni 5632, ni 5633, ni 5634, ni 5635, ni5636}{106}{}
+{100}{Uch... ja zgubić!}{}{-4}{ni 5632, ni 5633, ni 5634, ni 5635, ni5636}{106}{}
+{101}{Może wymienimy się innym razem. Do widzenia...}{}{5}{}{0}{}
+{102}{Może zamiana potem...}{}{-4}{}{0}{}
+{106}{Cóż, spróbuj ich poszukać i przyjdź do mnie, jeśli je znajdziesz...}{Cóż, spróbuj ich poszukać i przyjdź do mnie, jeśli je znajdziesz...}{}{}{}{}
+{107}{E:}{}{5}{}{0}{}
+{110}{Mógłby być z ciebie niezły kolekcjoner, chłopcze! Przyjemnie się z tobą robi interesy...}{Mógłaby być z ciebie niezła kolekcjonerka, dziewczyno! Przyjemnie się z tobą robi interesy...}{}{}{}{}
+{112}{Krasnoludy? A na co ci krasnoludy? Nikt ci tu niczego nie przehandluje za krasnoluda! [Jones zanosi się niekontrolowanym chichotem, niemal się przewracając.] HA! Przepraszam, chłopcze... myślałem, że to śmieszne...}{Krasnoludy? A na co ci krasnoludy? Nikt ci tu niczego nie przehandluje za krasnoluda! [Jones zanosi się niekontrolowanym chichotem, niemal się przewracając.] HA! Przepraszam, dziewczyno... myślałem, że to śmieszne...}{}{}{}{}
+{113}{Cha. Cha. Widziałeś jakieś, Jones?}{}{5}{}{116}{}
+{114}{Uch... wesołe. Gdzie krasnoludy...?}{}{-4}{}{116}{}
+{116}{[Jones błyskawicznie się uspokaja.] Na tej wyspie jest tylko jeden krasnolud i jest nim Thorvald Dwa Głazy. To on tu dowodzi. Mieszka na północnym krańcu osady...}{[Jones błyskawicznie się uspokaja.] Na tej wyspie jest tylko jeden krasnolud i jest nim Thorvald Dwa Głazy. To on tu dowodzi. Mieszka na północnym krańcu osady...}{}{}{}{}
+{117}{Dzięki, Jones. Mogę cię jeszcze o coś zapytać?}{}{5}{}{71}{}
+{118}{Dzięki, Jones! Ja jeszcze popytać?}{}{-4}{}{71}{}
+{120}{Jest tu paru typów bawiących się magią i mówią, że wystarczy, że znajdą się na tyle blisko tego miejsca, by je USŁYSZEĆ, a już chrzanią im się wszystkie czary. Jest tam coś, co gryzie się z magią. Poza tym stary Dietrich przyniósł mi stamtąd broń, jakiej jeszcze nigdy nie widziałem. Poszedłbym tam sam, ale mówią, że pełno tam potworów i w ogóle...}{Jest tu paru typów bawiących się magią i mówią, że wystarczy, że znajdą się na tyle blisko tego miejsca, by je USŁYSZEĆ, a już chrzanią im się wszystkie czary. Jest tam coś, co gryzie się z magią. Poza tym stary Dietrich przyniósł mi stamtąd broń, jakiej jeszcze nigdy nie widziałem. Poszedłbym tam sam, ale mówią, że pełno tam potworów i w ogóle...}{}{}{}{}
+{121}{Hmm. Ciekawe. Co dostanę, jeśli tam pójdę?}{}{5}{}{59}{}
+{122}{To chyba nie moja branża. Do widzenia...}{}{5}{}{0}{}
+{123}{Co ja dostać, jak pójść na plaża?}{}{-4}{}{59}{}
+{124}{Uch... Mie sie to nie podobać. Pa-pa!}{}{-4}{}{0}{}
+{126}{Wygląda nieźle! Załatwione! Wezmę to, a ty możesz wziąć tę broń. [Podaje ci ją.] Miło się z tobą pracowało...}{Wygląda nieźle! Załatwione! Wezmę to, a ty możesz wziąć tę broń. [Podaje ci ją.] Miło się z tobą pracowało...}{}{}{}{in -5692, qu1073 4}
+{127}{Mnie z tobą też, Jones. Miłego dnia życzę...}{}{5}{}{0}{lf2 1}
+{128}{Cześć, Jones!}{}{-4}{}{0}{lf2 1}
+{130}{Stary Jones chyba nie będzie miał z tego żadnego pożytku. Masz coś jeszcze?}{Stary Jones chyba nie będzie miał z tego żadnego pożytku. Masz coś jeszcze?}{}{}{}{}
+{131}{Tak, mam parę innych rzeczy...}{}{5}{}{88}{}
+{132}{Nie. Może spróbuję jeszcze coś znaleźć. Na razie.}{}{5}{}{0}{}
+{133}{Uch... tak!}{}{-4}{}{88}{}
+{134}{Chyba jeszcze poszukać. Pa-pa.}{}{-4}{}{0}{}
+

@@ -1,0 +1,161 @@
+//
+// Multiplayer
+//
+// Index of MessageIDs
+// 0900-0999 : Multiplayer Server Starting Messages
+// 1000-1099 : Multiplayer Control UI Messages
+// 1100-1199 : Multiplayer Notice Messages
+// 1200-1299 : Multiplayer Chat Messages
+// 1900-1999 : Multiplayer Game Saving Messages
+// 2000-2099 : Multiplayer Party Messages
+// 3000-3099 : Multiplayer Internet Messages
+
+// Used with verification of packet info/etc.
+{10}{Powodzenie}
+{11}{Niepowodzenie}
+
+// Used with (Multiplayer) Preferences Interface
+{50}{Włączone}
+{51}{Wyłączone}
+
+// Used with (Multiplayer) UI
+{60}{Otwarte}
+{61}{Zamknięte}
+
+{65}{Zanikające}
+
+
+// UI Window Titles
+{75}{Brak}
+{76}{Wybierz Połączenie}
+{77}{Wybierz Grę}
+{78}{Preferencje Gracza}
+{79}{Preferencje Serwera}
+{80}{Łączę}
+{81}{Uruchamiam Serwer}
+
+// Choose Connection UI Buttons
+{100}{Dołącz do Gry w Sieci Lokalnej}
+{101}{Dołącz do Gry przez Internet}
+{102}{Załóż Grę}
+{103}{Ustawienia Gracza}
+{104}{Opcje Serwera}
+{105}{Anuluj}
+
+// Choose Game UI Buttons
+{120}{Dołącz}
+{121}{Anuluj}
+
+// Choose Game UI Column Headings
+{170}{Nazwa Serwera}
+{171}{Ping}
+{172}{# Graczy}
+{173}{Scenariusz}
+{174}{Status}
+
+
+// Starting Server UI Column Headings
+{180}{Nazwa Serwera}
+{181}{# Graczy}
+{182}{Scenariusz}
+{183}{Status}
+
+{185}{Nazwa gracza}
+{186}{Ping}
+
+// Starting Server UI Buttons
+{190}{Uruchom Serwer}
+{191}{Anuluj}
+
+
+// Connecting UI Buttons
+{195}{Anuluj}
+
+
+//
+{200}{Łączę...}
+{201}{Połączenie nieudane}
+{202}{Serwer jest pełny}
+{203}{Masz blokadę dostępu do tego serwera}
+
+{240}{Opóźnienie}
+{241}{Połączenie z serwerem zerwane}
+
+// Joined, transferring startup data
+{300}{Oczekiwanie na stan gry...}
+{301}{Oczekiwanie na informacje o scenariuszu...}
+{302}{Oczekiwanie na informacje o obiektach...}
+{303}{Oczekiwanie na rozpoczęcie gry...}
+
+// Debug information -- Statistical Information
+{350}{Ping: %d}
+{351}{Utrata pakietów: %d}
+// Debug Information -- Specific Errors
+{360}{Różnica Czasu Gry: %d}
+{361}{Różnica Rund: %d}
+
+// (Multiplayer) Server Preferences Interface
+{500}{Zmień Imię}
+{501}{Zabijanie graczy}
+{502}{Maksymalna liczba graczy}
+{503}{Gotowe}
+
+// Player Preferences Interface
+{600}{Imię}
+{601}{Gotowe}
+
+// 0900-0999 : Multiplayer Server Starting Messages
+{900}{Nie znaleziono modułu %s.dat. Gracze dołączający do twojego serwera mogą napotkać nieprawidłowości, jeśli wasze dane się różnią.}
+{901}{Nie można wczytać modułu '%s'. Nie można kontynuować.}
+{902}{Nie znaleziono mapy startowej dla wybranego modułu.}
+{903}{Nie znaleziono danych postaci. Najwyraźniej zawiera ona błąd. Tworzę postać domyślną.}
+
+// 1000-1099 : Multiplayer Control UI Messages
+{1000}{Status: %s}
+{1001}{Gotowy}
+{1002}{Czeka}
+{1003}{Wczytywanie}
+{1090}{Rozłącz}
+{1091}{Zablokuj dostęp}
+
+// 1100-1199 : Multiplayer Notice  Messages
+{1100}{Gracz %s(%d) opuścił grę.}
+{1101}{Gracz %s(%d) został wyrzucony z gry.}
+{1102}{Gracz %s(%d) otrzymał blokadę dostępu. Żadne połączenia z tego hosta nie będą przyjmowane.}
+{1103}{Serwer niespodziewanie zerwał połączenie, twoja gra może być niedostępna.}
+{1104}{Gracz dołączył do gry.}
+{1105}{Gracz połączył się. Wznawiam grę.}
+{1106}{Zaczekaj, trwa dołączanie gracza do gry.}
+
+// 1200-1299 : Multiplayer Chat Messages
+{1200}{%s: %s}
+{1210}{Nie możesz mówić po śmierci.}
+{1211}{Nie możesz mówić w stanie nieprzytomności.}
+
+// 1900-1999 : Multiplayer Game Saving Messages
+// 1900 - character that signifies yes in a dialog
+// 1901 - character that signifies no in a dialog
+{1900}{y}
+{1901}{n}
+{1902}{Czy chcesz zapisać swoją postać?}
+{1903}{Czy chcesz wyeksportować postać do gry wieloosobowej?}
+{1904}{Postać %s już istnieje. Czy chcesz nadpisać ten plik?}
+
+// 2000-2099 : Multiplayer Party Messages
+{2000}{%s dołączył do drużyny.}
+{2001}{%s przyłączył cię do swojej drużyny.}
+{2002}{%s opuścił drużynę.}
+{2003}{Opuszczono drużynę: %s}
+
+{2005}{Nie udało się dołączyć: %s.}
+{2006}{Nie udało się dołączyć: %s nie może dołączyć do siebie.}
+{2007}{Nie udało się dołączyć: %s jest już w drużynie.}
+
+{2010}{Nie udało się odłączyć: %s.}
+{2011}{Nie udało się odłączyć: %s nie należy do żadnej drużyny.}
+{2012}{Nie udało się odłączyć: %s nie należy do twojej drużyny.}
+
+{3000}{Oczekiwanie na odpowiedź serwerów WON.}
+{3001}{Oczekiwanie na wiadomość dnia.}
+{3002}{Sprawdzam dostępność aktualizacji Arcanum.}
+{3003}{Nowsza wersja Arcanum jest dostępna (i może być wymagana do gry przez Internet), czy chcesz uaktualnić swoją wersję gry?}

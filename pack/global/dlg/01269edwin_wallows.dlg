@@ -1,0 +1,145 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Proszę pana, czy mogę spytać, kim pan jest?}{}{5}{re 41, me 0}{44}{}
+{3}{Proszę pana! Za co mnie pan tak traktuje?}{}{5}{re -40, me 0}{17}{}
+{6}{Witam, Edwinie Wallows. Czy możemy chwilę porozmawiać?}{}{5}{re 41, me 1}{51}{}
+{7}{Panie Wallows! Dlaczego mówi pan do mnie w ten sposób?}{}{5}{re -40, me 1}{17}{}
+{8}{Cześć! Ja nie bardzo mądrala! Kto ty? }{}{-4}{me 0}{44}{}
+{9}{Cześć Wallows! Ja coś zapytać?}{}{-4}{me 1}{51}{}
+{10}{E:}{}{1}{me 1}{0}{}
+{17}{Przykro mi, proszę pana. Kapłani z Vooriden są miłosierni, ale jeden rzut oka na pana sprawia, że mam ochotę porzucić stan duchowny! Wynoś się!}{Przykro mi, proszę pani. Kapłani z Vooriden są miłosierni, ale jeden rzut oka na panią sprawia, że mam ochotę porzucić stan duchowny! Wynoś się!}{}{}{}{}
+{18}{Słucham? Czy jesteś całkowicie pewien swojej oceny?}{}{5}{ch 16}{23}{re +15}
+{19}{Proszę pana... proszę ulitować się nad tak biedną istotą jak ja...}{}{5}{}{27}{re +10}
+{20}{Bez problemów przywołam cię do porządku, kapłanie...}{}{5}{}{35}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{23}{[Kapłan miesza się, słysząc twoje słowa. Lekko się kłania.] Bardzo przepraszam pana. Wygląda na to, że nawet kapłan może błędnie ocenić naturę mężczyzny. Proszę o wybaczenie...}{[Kapłan miesza się, słysząc twoje słowa. Lekko się kłania.] Bardzo przepraszam panią. Wygląda na to, że nawet kapłan może błędnie ocenić naturę kobiety. Proszę o wybaczenie...}{}{}{}{}
+{24}{Zapomnijmy o tym, proszę pani. Czy mogę zapytać, kim pani jest?}{}{5}{me 0}{44}{}
+{25}{Zapomnijmy o tym, Molly. Masz chwilę?}{}{5}{me 1}{51}{}
+{27}{[Kapłan kreśli dłonią znak nad tobą. Lekko pochyla głowę.] Masz rację, synu. Kapłan powinien się cechować większą cierpliwością i zrozumieniem. Postaram się przymknąć oko na twoje wady...}{[Kapłan kreśli dłonią znak nad tobą. Lekko pochyla głowę.] Masz rację, dobra kobieto. Kapłan powinien się cechować większą cierpliwością i zrozumieniem. Postaram się przymknąć oko na twoje wady...}{}{}{}{}
+{28}{Dziękuję. Czy mogę poznać twe imię?}{}{5}{me 0}{44}{}
+{29}{Bardzoś łaskaw, panie Wallows. Czy mogę zająć chwilę twego czasu?}{}{5}{me 1}{51}{}
+{35}{[Kapłan cofa się o krok, marszcząc brwi.] Nie radzę tak do mnie mówić. Może i jestem kapłanem, ale bez żadnych skrupułów jestem gotów przelać krew nieokrzesanego obcego...}{[Kapłan cofa się o krok, marszcząc brwi.] Nie radzę tak do mnie mówić. Może i jestem kapłanem, ale bez żadnych skrupułów jestem gotów przelać krew nieokrzesanego obcego...}{}{}{}{}
+{36}{To chyba nie będzie konieczne. Proszę mi wybaczyć moją ostrą wypowiedź...}{}{5}{}{27}{re +10}
+{37}{Mam nadzieję, że pojednałeś się już ze swymi bogami, kapłanie...}{}{5}{}{}{co, fl 40}
+{38}{E:}{}{5}{}{0}{}
+{40}{Tak mi przykro, że tak to się wszystko ułożyło...}{Tak mi przykro, że tak to się wszystko ułożyło...}{}{}{}{}
+{44}{Nazywam się Edwin Wallows i jestem kapłanem Zakonu Halcyona tu, w Vooriden. W czym mogę dziś pomóc?}{Nazywam się Edwin Wallows i jestem kapłanem Zakonu Halcyona tu, w Vooriden. W czym mogę dziś pomóc?}{}{}{}{}
+{45}{Miło mi cię poznać, Edwinie. Masz chwilę na rozmowę?}{}{5}{}{51}{}
+{48}{Cześć! Ja ci zadać kilka pytań? }{}{-4}{}{51}{}
+{51}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{52}{Edwinie, opowiedz mi o tej świątyni...}{}{5}{}{66}{}
+{53}{Mam kilka pytań dotyczących waszej religii...}{}{5}{lf1 1}{81}{}
+{54}{Może uda mi się rozwiązać wasz problem z ołtarzem?}{}{5}{lf2 1, lf3 0, lf4 0}{148}{}
+{55}{Jeszcze nie mam kamienia na ołtarz...}{}{5}{lf3 1, lf4 0, ni 5621}{182}{}
+{56}{Wracam z kamieniem na ołtarz...}{}{5}{qa1151 1, in 5621, lf3 1, lf4 0}{185}{}
+{57}{Wracam z kamieniem na ołtarz...}{}{5}{qa1055 1, in 5621, lf3 1, lf4 0}{189}{}
+{58}{Co to za świątyń...?}{}{-4}{}{66}{}
+{59}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{lf1 1}{81}{}
+{60}{Może ja wam pomóc z kamień na oł-tarz...}{}{-4}{lf2 1, lf3 0, lf4 0}{148}{}
+{61}{Ja wciąż szukać kamień na oł-tarz...}{}{-4}{lf3 1, lf4 0, ni 5621}{182}{}
+{62}{Ja mieć kamień na oł-tarz!}{}{-4}{qa1151 1, in 5621, lf3 1, lf4 0}{185}{}
+{63}{Ja mieć kamień na oł-tarz!}{}{-4}{qa1055 1, in 5621, lf3 1, lf4 0}{189}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{}{}{}{}{}{}
+{66}{To starożytna świątynia, przyjacielu. Jest poświęcona bogowi Halcyonowi. Dawno temu było wielu bogów, a każdy z nich symbolizował jakąś cnotę. Każdy uważnie wybierał swoich bogów... religia była bardzo poważną sprawą...}{Zakon Halcyona istnieje od wieków, moja droga. Dawno temu było wielu bogów, a każdy z nich symbolizował jakąś cnotę. Każdy uważnie wybierał swoich bogów... religia była bardzo poważną sprawą...}{}{}{}{lf1 1}
+{67}{[Słuchaj.]}{}{1}{}{69}{}
+{69}{Wszystkich bogów stworzył Praojciec, który rządził nimi wszystkimi i dbał, aby żaden nie stał się ważniejszy lub potężniejszy od innych. Uważnie pilnowano tej równowagi i żadna religia nie była potężniejsza od innych...}{Wszystkich bogów stworzył Praojciec, który rządził nimi wszystkimi i dbał, aby żaden nie stał się ważniejszy lub potężniejszy od innych. Uważnie pilnowano tej równowagi i żadna religia nie była potężniejsza od innych...}{}{}{}{}
+{70}{Co się stało?}{}{5}{}{73}{}
+{71}{Co siem stać?}{}{-4}{}{73}{}
+{73}{Sądzę, że po prostu wszystko z natury się zmienia. Pojawiła się religia Panarii mówiąca o Nasrudinie i jego mądrości. Ich religia była znacznie łatwiejsza, znacznie bardziej wyrozumiała. Starzy bogowie tacy nie są. I choć ich głos jest cichy, wciąż możesz go usłyszeć... a i oni wciąż słyszą tych, którzy się do nich zwracają. My z Zakonu Halcyona nadal czcimy boga Halcyona...}{Sądzę, że po prostu wszystko z natury się zmienia. Pojawiła się religia Panarii mówiąca o Nasrudinie i jego mądrości. Ich religia była znacznie łatwiejsza, znacznie bardziej wyrozumiała. Starzy bogowie tacy nie są. I choć ich głos jest cichy, wciąż możesz go usłyszeć... a i oni wciąż słyszą tych, którzy się do nich zwracają. My z Zakonu Halcyona nadal czcimy boga Halcyona...}{}{}{}{}
+{74}{Mam kilka pytań dotyczących waszej religii...}{}{5}{}{81}{}
+{75}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{}{81}{}
+{78}{K:}{}{1}{}{51}{}
+{79}{E:}{}{1}{}{0}{}
+{81}{Oczywiście! Co ci mogę opowiedzieć o naszych wierzeniach?}{Oczywiście! Co ci mogę opowiedzieć o naszych wierzeniach?}{}{}{}{}
+{82}{Opowiedz mi o starych bogach...}{}{5}{}{99}{}
+{83}{Opowiedz mi o bogu Halcyonie...}{}{5}{}{106}{}
+{84}{Czy mogę złożyć Halcyonowi ofiarę?}{}{5}{lf2 0, lf4 0}{115}{}
+{85}{Czy mogę złożyć Halcyonowi ofiarę?}{}{5}{lf4 1}{94}{}
+{86}{Jeszcze kilka ogólnych pytań...}{}{5}{}{51}{}
+{87}{Ty mówić o stare bogi!}{}{-4}{}{99}{}
+{88}{Ty mówić o wasz bóg!}{}{-4}{}{106}{}
+{89}{Czy ja móc złożyć o-ch-fia-ra dla wasz bóg?}{}{-4}{lf2 0, lf4 0}{115}{}
+{90}{Czy ja móc złożyć o-ch-fia-ra dla wasz bóg?}{}{-4}{lf4 1}{94}{}
+{91}{Inne pytania!}{}{-4}{}{51}{}
+{92}{E:}{}{1}{}{0}{}
+{94}{Tak... jeśli podejdziesz do ołtarza, powie ci on, co masz zrobić...}{Tak... jeśli podejdziesz do ołtarza, powie ci on, co masz zrobić...}{}{}{}{}
+{95}{Dziękuję. Mam jeszcze kilka pytań...}{}{5}{}{51}{}
+{96}{Dobra! Ja mieć więcej pytań...}{}{-4}{}{51}{}
+{97}{E:}{}{1}{}{0}{}
+{99}{Starzy bogowie? Było ich wielu, choć imiona większości z nich zaginęły w pomroce dziejów. Znam kilku z nich... Shakar był bogiem wojny, Geshtianna boginią Miłości, Bolo bogiem złodziei. Niewielu ludzi wie cokolwiek na ten temat, ale słyszałem o pewnym człowieku na Uniwersytecie Taranckim, który bada starych bogów... może on wie coś więcej...}{Starzy bogowie? Było ich wielu, choć imiona większości z nich zaginęły w pomroce dziejów. Znam kilku z nich... Shakar był bogiem wojny, Geshtianna boginią Miłości, Bolo bogiem złodziei. Niewielu ludzi wie cokolwiek na ten temat, ale słyszałem o pewnym człowieku na Uniwersytecie Taranckim, który bada starych bogów... może on wie coś więcej...}{}{}{}{}
+{100}{A co z bogiem Halcyonem?}{}{5}{}{106}{}
+{101}{Jeszcze kilka pytań o twoją religię...}{}{5}{}{81}{}
+{102}{A co z wasz bóg?}{}{-4}{}{106}{}
+{103}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{}{81}{}
+{104}{E:}{}{1}{}{0}{}
+{106}{Halcyon jest bogiem prawdy. Oddajemy mu cześć, przyglądając się samym sobie i odkrywając wewnętrzną prawdę. Usuwamy wszystko, co nie zgadza się z tą prawdą. Prawda jest inna dla każdego... Halcyon prosi jedynie, aby każdy, poszukując jej, był uczciwy wobec siebie. Wtedy i tylko wtedy może się ujawnić wewnętrzny Halcyon danego człowieka. [Skłania głowę z szacunku do swojego boga.]}{Halcyon jest bogiem prawdy. Oddajemy mu cześć, przyglądając się samym sobie i odkrywając wewnętrzną prawdę. Usuwamy wszystko, co nie zgadza się z tą prawdą. Prawda jest inna dla każdego... Halcyon prosi jedynie, aby każdy, poszukując jej, był uczciwy wobec siebie. Wtedy i tylko wtedy może się ujawnić wewnętrzny Halcyon danego człowieka. [Skłania głowę z szacunku do swojego boga.]}{}{}{}{}
+{107}{Czy mogę złożyć Halcyonowi ofiarę?}{}{5}{lf2 0, lf4 0}{115}{}
+{108}{Czy mogę złożyć Halcyonowi ofiarę?}{}{5}{lf4 1}{94}{}
+{109}{Jeszcze kilka pytań o twoją religię...}{}{5}{}{81}{}
+{110}{Czy ja móc złożyć o-ch-fia-ra dla wasz bóg?}{}{-4}{lf2 0, lf4 0}{115}{}
+{111}{Czy ja móc złożyć o-ch-fia-ra dla wasz bóg?}{}{-4}{lf4 1}{94}{}
+{112}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{}{81}{}
+{113}{E:}{}{1}{}{0}{}
+{115}{Nie... przykro mi, ale nikt tu nie złożył prawdziwej ofiary Halcyonowi od prawie 200 lat...}{Nie... przykro mi, ale nikt tu nie złożył prawdziwej ofiary Halcyonowi od prawie 200 lat...}{}{}{}{}
+{116}{Dlaczego?}{}{5}{}{119}{}
+{117}{Eeee... dlaczego? }{}{-4}{}{119}{}
+{119}{Dwa wieki temu żył zły pirat imieniem Żylasty Pete. To był diabeł wcielony... Żeglując po morzach Arcanum, dopuszczał się wszelkiej niegodziwości, rozpusty i bezbożności. A pewnego dnia rzucił kotwicę tuż na zachód stąd i znalazł naszą małą wioskę...}{Dwa wieki temu żył zły pirat imieniem Żylasty Pete. To był diabeł wcielony... Żeglując po morzach Arcanum, dopuszczał się wszelkiej niegodziwości, rozpusty i bezbożności. A pewnego dnia rzucił kotwicę tuż na zachód stąd i znalazł naszą małą wioskę...}{}{}{}{}
+{120}{[Słuchaj.]}{}{1}{qu1055 0}{124}{}
+{121}{Właśnie dlatego tu jestem...}{}{5}{qa1055 1}{169}{}
+{122}{Eee... ja dlatego tu przyjść...}{}{-4}{qa1055 1}{169}{}
+{124}{Wraz ze swoimi ludźmi zniszczył wszystko w mieście, grabiąc to, czego zapragnęli, i paląc resztę. A gdy znaleźli świątynię... Cóż, powiedzmy tylko, że stary pirat zrobił z naszym ołtarzem rzeczy, o których nie trzeba już nigdy wspominać. Od tamtej pory na tym ołtarzu nie składano ofiar...}{Wraz ze swoimi ludźmi zniszczył wszystko w mieście, grabiąc to, czego zapragnęli, i paląc resztę. A gdy znaleźli świątynię... Cóż, powiedzmy tylko, że stary pirat zrobił z naszym ołtarzem rzeczy, o których nie trzeba już nigdy wspominać. Od tamtej pory na tym ołtarzu nie składano ofiar...}{}{}{}{}
+{125}{Rozumiem. Dlaczego nie sprawicie sobie nowego ołtarza?}{}{5}{}{131}{}
+{126}{Jeszcze kilka pytań o twoją religię...}{}{5}{}{81}{}
+{127}{Dlaczego wy nie zrobić nowa ołtarz?}{}{-4}{}{131}{}
+{128}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{}{81}{}
+{129}{E:}{}{1}{}{0}{}
+{131}{To nie takie proste, jak ci się wydaje. Widzisz, tworzenie ołtarzy podlega pewnym zasadom...}{To nie takie proste, jak ci się wydaje. Widzisz, tworzenie ołtarzy podlega pewnym zasadom...}{}{}{}{}
+{132}{Jakie to zasady?}{}{5}{}{135}{}
+{133}{Eee... jakie zasady?}{}{-4}{}{135}{}
+{135}{Najważniejsze, by kamień na ołtarz pochodził ze starożytnego krasnoludzkiego kamieniołomu Torina. Droga nie należy do bezpiecznych, a sam kamieniołom nawiedzają potwory i złe istoty wszelkiej maści. Jesteśmy prostymi ludźmi... nikt z nas nie przeżyłby takiej podróży...}{Najważniejsze, by kamień na ołtarz pochodził ze starożytnego krasnoludzkiego kamieniołomu Torina. Droga nie należy do bezpiecznych, a sam kamieniołom nawiedzają potwory i złe istoty wszelkiej maści. Jesteśmy prostymi ludźmi... nikt z nas nie przeżyłby takiej podróży...}{}{}{}{}
+{136}{Rozumiem. Może mogę w czymś pomóc?}{}{5}{}{141}{}
+{137}{Jeszcze kilka pytań o twoją religię...}{}{5}{}{81}{}
+{138}{Może ja pójść?}{}{-4}{}{141}{}
+{139}{Ja chcieć się zapytać o re-li-gi-ja...}{}{-4}{}{81}{}
+{140}{E:}{}{1}{}{0}{}
+{141}{Hmm. Być może dasz radę. Kamień, który musisz przynieść, będzie duży i ciężki. Jeśli nie jesteś bardzo silny, radzę ci poszukać Murga... To półogr, który pracuje w okolicy - może ci pomóc...}{Hmm. Być może dasz radę. Kamień, który musisz przynieść, będzie duży i ciężki. Jeśli nie jesteś bardzo silna, radzę ci poszukać Murga... To półogr, który pracuje w okolicy - może ci pomóc...}{}{}{}{}
+{142}{Gdzie znajdę Kamieniołom Torina?}{}{5}{qa1055 1, ni 5621}{157}{}
+{143}{Gdzie Kamień-łom Tor-ri-na?}{}{-4}{qa1055 1, ni 5621}{157}{}
+{144}{Gdzie znajdę Kamieniołom Torina?}{}{5}{qu1055 0, ni 5621}{148}{}
+{145}{Gdzie Kamień-łom Tor-ri-na?}{}{-4}{qu1055 0, ni 5621}{148}{}
+{146}{Tak się składa, że mam ze sobą kamień, który może się nadać...}{}{5}{qu1055 0, in 5621}{185}{}
+{147}{Chwila! Ja już mieć jeden!}{}{-4}{qu1055 0, in 5621}{185}{}
+{148}{Kamieniołom Torina znajduje się na zachód stąd... blisko podnóży Gór Kamiennych. [Wskazuje punkt na twojej mapie.] Powinieneś tam znaleźć jakiś odpowiedni kamień leżący na ziemi. Żyjemy w ubóstwie, więc nie mogę ci zaoferować nic prócz naszej wdzięczności...}{Kamieniołom Torina znajduje się na zachód stąd... blisko podnóży Gór Kamiennych. [Wskazuje punkt na twojej mapie.] Powinnaś tam znaleźć jakiś odpowiedni kamień leżący na ziemi. Żyjemy w ubóstwie, więc nie mogę ci zaoferować nic prócz naszej wdzięczności...}{}{}{}{mm 28, qu1151 1, lf2 1}
+{149}{Tak się składa, że mam ze sobą kamień, który może się nadać...}{}{5}{qu1055 0, in 5621}{185}{}
+{150}{Chwila! Ja już mieć jeden!}{}{-4}{qu1055 0, in 5621}{185}{}
+{151}{O nic więcej nie proszę. Zrobię to...}{}{5}{}{166}{qu1151 2, lf3 1}
+{152}{Dobra! Ja to zrobić!}{}{-4}{}{166}{qu1151 2, lf3 1}
+{153}{Przemyślę to. Mam jeszcze kilka pytań...}{}{5}{}{51}{}
+{154}{Może. Ja mieć więcej pytań!}{}{-4}{}{51}{}
+{155}{E:}{}{1}{}{0}{}
+{157}{Kamieniołom Torina znajduje się na zachód stąd... blisko podnóży Gór Kamiennych. [Wskazuje punkt na twojej mapie.] Powinieneś tam znaleźć jakiś odpowiedni kamień leżący na ziemi. Żyjemy w ubóstwie, więc nie mogę ci zaoferować nic prócz naszej wdzięczności...}{Kamieniołom Torina znajduje się na zachód stąd... blisko podnóży Gór Kamiennych. [Wskazuje punkt na twojej mapie.] Powinnaś tam znaleźć jakiś odpowiedni kamień leżący na ziemi. Żyjemy w ubóstwie, więc nie mogę ci zaoferować nic prócz naszej wdzięczności...}{}{}{}{mm 28, lf2 1}
+{158}{Tak się składa, że mam ze sobą kamień, który może się nadać...}{}{5}{qa1055 1, in 5621}{189}{}
+{159}{Chwila! Ja już mieć jeden!}{}{-4}{qa1055 1, in 5621}{189}{}
+{160}{O nic więcej nie proszę. Zrobię to...}{}{5}{}{166}{lf3 1}
+{161}{Dobra! Ja to zrobić!}{}{-4}{}{166}{lf3 1}
+{162}{Przemyślę to. Mam jeszcze kilka pytań...}{}{5}{}{51}{}
+{163}{Może. Ja mieć więcej pytań!}{}{-4}{}{51}{}
+{164}{E:}{}{1}{}{0}{}
+{166}{Ogromnie dziękuję za twoją pomoc! Koniecznie znajdź Murga, jeśli chcesz, żeby ci pomógł. [Kreśli nad tobą znak.] Życzę ci powodzenia, niech błogosławieństwo Halcyona będzie z tobą...}{Ogromnie dziękuję za twoją pomoc! Koniecznie znajdź Murga, jeśli chcesz, żeby ci pomógł. [Kreśli nad tobą znak.] Życzę ci powodzenia, niech błogosławieństwo Halcyona będzie z tobą...}{}{}{}{gf2434 1}
+{167}{E:}{}{1}{}{0}{}
+{169}{Co masz na myśli? Skąd mogłeś wiedzieć o naszym ołtarzu?}{Co masz na myśli? Skąd mogłaś wiedzieć o naszym ołtarzu?}{}{}{}{}
+{170}{To DŁUGA historia, ale... [Opowiedz mu.]}{}{5}{}{173}{}
+{171}{Eee... [Opowiedz mu.]}{}{-4}{}{173}{}
+{173}{No cóż. Muszę przyznać, że przez całe życie nie słyszałem niczego podobnego. Duch samego Żylastego Pete'a próbuje naprawić krzywdy, które wyrządził...}{No cóż. Muszę przyznać, że przez całe życie nie słyszałem niczego podobnego. Duch samego Żylastego Pete'a próbuje naprawić krzywdy, które wyrządził...}{}{}{}{}
+{174}{Mnie też niezwykle zdziwiła ta historia...}{}{5}{}{177}{}
+{175}{Dziwne, co?}{}{-4}{}{177}{}
+{177}{A więc... jesteś tu, aby naprawić ołtarz?}{A więc... jesteś tu, aby naprawić ołtarz?}{}{}{}{}
+{178}{Tak... Co mam zrobić?}{}{5}{}{131}{}
+{179}{Taaa! Co ja musieć zrobić?}{}{-4}{}{131}{}
+{182}{Rozumiem. Życzę powodzenia w poszukiwaniach...}{Rozumiem. Życzę powodzenia w poszukiwaniach...}{}{}{}{}
+{183}{E:}{}{1}{}{0}{}
+{185}{Udało ci się! To wspaniale! Daj, wezmę go od ciebie... [Odbiera kamień.] Ojej! Ale ciężki! Zaraz naprawimy ten ołtarz! Ogromnie dziękuję! Niech Halcyon zawsze oświetla twoją ścieżkę i wskazuje prawdę, która na nas wszystkich oczekuje...}{Udało ci się! To wspaniale! Daj, wezmę go od ciebie... [Odbiera kamień.] Ojej! Ale ciężki! Ogromnie dziękuję! Niech Halcyon zawsze oświetla twoją ścieżkę i wskazuje prawdę, która na nas wszystkich oczekuje...}{}{}{}{gf2749 1, in 5621, qu1151 4, lf4 1, gf2435 1, fp}
+{186}{E:}{}{1}{}{-2}{}
+{189}{Udało ci się! To wspaniale! Daj, wezmę go od ciebie... [Odbiera kamień.] Ojej! Ale ciężki! Zaraz naprawimy ten ołtarz! Ogromnie dziękuję! Niech Halcyon zawsze oświetla twoją ścieżkę i wskazuje prawdę, która na nas wszystkich oczekuje...}{Udało ci się! To wspaniale! Daj, wezmę go od ciebie... [Odbiera kamień.] Ojej! Ale ciężki! Ogromnie dziękuję! Niech Halcyon zawsze oświetla twoją ścieżkę i wskazuje prawdę, która na nas wszystkich oczekuje...}{}{}{}{in 5621, lf4 1, gf2435 1, qu1055 4}
+{190}{E:}{}{1}{}{-2}{}
+

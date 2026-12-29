@@ -1,0 +1,24 @@
+{1}{Jesteś kolejnym policjantem? Co robisz, żeby odnaleźć tego strasznego człowieka?}{Kobieta w policji? Co robisz, żeby odnaleźć tego strasznego człowieka?}{}{}{}{}
+{2}{Nie jestem policjantem, proszę pani, jestem tylko zainteresowanym obywatelem.}{}{5}{}{10}{lf 0 0, lf1 1}
+{9}{E:}{}{5}{}{0}{lf0 1}
+{10}{Jesteś jakimś degeneratem, czy co? Na wolności hasa szaleniec, a ty jesteś "zainteresowany"? To nie jest żadna zabawa.}{Jesteś jakąś degeneratką, czy co? Na wolności hasa szaleniec, a ty jesteś "zainteresowana"? To nie jest żadna zabawa.}{}{}{}{gf2256 1}
+{11}{Degeneratem? To nie ja jestem prostytutką.}{}{5}{}{20}{re-5}
+{12}{Ja tylko oferuję swoją pomoc w zakończeniu tej fali morderstw.}{}{5}{gf2212 1}{30}{}
+{13}{Może będę w stanie pomóc, jeśli dowiem się czegoś więcej o tych morderstwach.}{}{5}{gf2212 0}{30}{}
+{20}{Jestem taka, jaką mnie stworzyli bogowie. Robię co muszę, by przeżyć.}{Jestem taka, jaką mnie stworzyli bogowie. Robię co muszę, by przeżyć.}{}{}{}{}
+{21}{To twoja sprawa. Chcę tylko uzyskać od ciebie parę informacji.}{}{5}{}{30}{}
+{30}{Mogę ci powiedzieć, co widziałam. To był najstraszniejszy widok, jaki kiedykolwiek ujrzałam. Ten blady, drobny cień człowieka klęczał nad Emily... i ta krew! Nigdy nie zapomnę tego widoku.}{Mogę ci powiedzieć, co widziałam. To był najstraszniejszy widok, jaki kiedykolwiek ujrzałam. Ten blady, drobny cień człowieka klęczał nad Emily... i ta krew! Nigdy nie zapomnę tego widoku.}{}{}{}{gf2219 1}
+{31}{Zacznij od początku, jeśli łaska.}{}{5}{}{40}{}
+{40}{Byłyśmy na mieście, pracując, ale Emily zapomniała czegoś w domu. Czekałam więc na nią na zewnątrz, ale ona nie wychodziła. A kiedy weszłam do środka, żeby jej poszukać, wtedy go zobaczyłam.}{Byłyśmy na mieście, pracując, ale Emily zapomniała czegoś w domu. Czekałam więc na nią na zewnątrz, ale ona nie wychodziła. A kiedy weszłam do środka, żeby jej poszukać, wtedy go zobaczyłam.}{}{}{}{}
+{41}{Jak on wyglądał?}{}{5}{lf2 0}{50}{}
+{42}{Nie widziałaś, jak wchodził do domu?}{}{5}{}{60}{}
+{50}{Trudno powiedzieć, naprawdę, tyle krwi... [Drży.] Jak już mówiłam, był drobnej budowy, możliwe, że był elfem. Nie wyglądał na silnego. Musiał chyba rzucić na nią jakieś zaklęcie.}{Trudno powiedzieć, naprawdę, tyle krwi... [Drży.] Jak już mówiłam, był drobnej budowy, możliwe, że był elfem. Nie wyglądał na silnego. Musiał chyba rzucić na nią jakieś zaklęcie.}{}{}{}{lf2 1}
+{51}{Nie widziałaś, jak wchodził do domu?}{}{5}{}{60}{}
+{60}{Nie. Nie ma właściwie żadnego wejścia do domu, którego nie widziałabym z miejsca, w którym stałam.}{Nie. Nie ma właściwie żadnego wejścia do domu, którego nie widziałabym z miejsca, w którym stałam.}{}{}{}{}
+{61}{Jak on wyglądał?}{}{5}{lf2 0}{80}{}
+{62}{Rozumiem. Do widzenia.}{}{5}{}{0}{}
+{70}{Proszę, zabij tego padalca, który pociął Emily. Zasługuje, żeby cierpieć tak samo jak ona.}{Proszę, zabij tego padalca, który pociął Emily. Zasługuje, żeby cierpieć tak samo jak ona.}{}{}{}{}
+{71}{Zrobię, co w mojej mocy. Do widzenia.}{}{5}{}{0}{}
+{80}{Trudno powiedzieć, naprawdę, tyle krwi... [Drży.] Jak już mówiłam, był drobnej budowy, możliwe, że był elfem. Nie wyglądał na silnego. Musiał chyba rzucić na nią jakieś zaklęcie.}{Trudno powiedzieć, naprawdę, tyle krwi... [Drży.] Jak już mówiłam, był drobnej budowy, możliwe, że był elfem. Nie wyglądał na silnego. Musiał chyba rzucić na nią jakieś zaklęcie.}{}{}{}{}
+{81}{Czy pamiętasz coś jeszcze?}{}{5}{}{70}{}
+

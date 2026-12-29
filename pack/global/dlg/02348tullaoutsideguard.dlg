@@ -1,0 +1,34 @@
+{1}{Witaj, podróżniku.}{Witaj, podróżniczko.}{}{}{}{}
+{2}{Witam. Czy mogę wejść?}{}{5}{gf2527 1}{0}{fl 16}
+{3}{Ja chcieć tam iść.}{}{-4}{gf2527 1}{0}{fl 16}
+{4}{Co to za miejsce?}{}{5}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{5}{Co za miejsce tu?}{}{-4}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{9}{Co to za miejsce?}{}{5}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{10}{Co za miejsce tu?}{}{-4}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{11}{Witam. Czy mogę wejść?}{}{5}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{12}{Ja chcieć tam iść.}{}{-4}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{13}{Witam. Czy mogę wejść?}{}{5}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{14}{Ja chcieć tam iść.}{}{-4}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{Oczywiście. Niech bogowie wskażą ci drogę.}{Oczywiście. Niech bogowie wskażą ci drogę.}{}{}{}{}
+{17}{To miejsce dla tych, którym dane jest tu być. Ty do nich nie należysz. Proszę odejść.}{To miejsce dla tych, którym dane jest tu być. Ty do nich nie należysz. Proszę odejść.}{}{}{}{}
+{18}{Skąd wiesz czy jest mi dane tu być, czy nie?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{19}{Skąd ty wiedzieć, czy ja mieć tu być, czy nie?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{20}{Jedyne co zostawię, to twoje zwłoki gnijące na słońcu.}{}{5}{}{0}{fl 32}
+{21}{Ja cię zabić.}{}{-4}{}{0}{fl 32}
+{29}{Rozumiem. Do widzenia.}{}{5}{}{0}{}
+{30}{E:}{}{-4}{}{0}{}
+{31}{Jestem tutejszym strażnikiem. Moim obowiązkiem jest to wiedzieć. Do widzenia, proszę pana.}{Jestem tutejszym strażnikiem. Moim obowiązkiem jest to wiedzieć. Do widzenia, proszę pani.}{}{}{}{}
+{32}{[Uśmiecha się do ciebie.] Bardzo zabawne. Jeśli chcesz ze mną walczyć, zaczynajmy. W przeciwnym razie żegnam cię serdecznie.}{[Uśmiecha się do ciebie.] Bardzo zabawne. Jeśli chcesz ze mną walczyć, zaczynajmy. W przeciwnym razie żegnam cię serdecznie.}{}{}{}{}
+{33}{[Przygląda ci się przez chwilę, zanim odpowie.] Ach, to ty. Jorian kazał nam się ciebie spodziewać. Możesz wejść.}{[Przygląda ci się przez chwilę, zanim odpowie.] Ach, to ty. Jorian kazał nam się ciebie spodziewać. Możesz wejść.}{}{}{}{gf2527 1}
+{34}{Dziękuję. Ale kim jest Jorian? I co to za miejsce?}{}{5}{}{0}{fl 41}
+{35}{Dzięki. Ale kim być Jorian? I co za miejsce?}{}{-4}{}{0}{fl 41}
+{41}{Jorian Objawiający. Jest w środku, czeka na ciebie... a to miejsce nazywa się Tulia, miasto magów. By wejść, przejdź między kolumnami.}{Jorian Objawiający. Jest w środku, czeka na ciebie... a to miejsce nazywa się Tulia, miasto magów. By wejść, przejdź między kolumnami.}{}{}{}{}
+{42}{Jak już ci mówiłem, to miejsce dla tych, którym dane jest tu być. Proszę odejść.}{Jak już ci mówiłem, to miejsce dla tych, którym dane jest tu być. Proszę odejść.}{}{}{}{}
+{43}{Skąd wiesz czy było mi dane tu być, czy nie?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{44}{Skąd ty wiedzieć, czy ja mieć tu być, czy nie?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{45}{Jedyne, co zostawię, to twoje zwłoki gnijące na słońcu.}{}{5}{}{0}{fl 32}
+{46}{Ja cię zabić.}{}{-4}{}{0}{fl 32}
+{54}{Rozumiem. Cóż, żegnam.}{}{5}{}{0}{}
+{55}{E:}{}{-4}{}{0}{}
+

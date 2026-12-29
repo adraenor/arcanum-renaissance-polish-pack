@@ -1,0 +1,37 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Chyba źle cię rozumiem...}{}{5}{re-40, ch10}{70}{re50 }
+{4}{Proszę wybaczyć moją obecność, szanowny panie. Nie chcę pana urazić.}{}{5}{re-40, ch-9}{80}{re45 }
+{6}{W:}{}{-4}{lf1 0, re41}{0}{lf1 1, fl 90}
+{7}{Jest coś, o czym chcę z tobą porozmawiać.}{}{5}{lf1 1, re41, qb1157 3}{30}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Jestem Kapitanem Straży Roseburskiej. Jak mogę ci pomóc?}{Jestem Kapitanem Straży Roseburskiej. Jak mogę ci pomóc?}{}{}{}{ }
+{21}{Mam dla ciebie pewne informacje, które mogą okazać się bardzo interesujące...}{}{5}{lf1 1, qa1157 1}{30}{ }
+{28}{Nic. Ja pójść.}{}{-4}{}{0}{ }
+{29}{W tej chwili nic, dziękuję.}{}{5}{}{0}{ }
+{30}{A co to takiego może być?}{A co to takiego może być?}{}{}{}{ }
+{31}{Jesteś na złym tropie, jeśli chodzi o ostatnią kradzież w Tawernie.}{}{5}{qa1157 1, qb1157 3, gf2637 1}{40}{ }
+{32}{Wiem, gdzie ukrywają się złodzieje, których szukasz.}{}{5}{qa1157 1, qb1157 3}{100}{al-50 }
+{39}{Och, nic takiego. Moja pomyłka. Miłego dnia. }{}{5}{}{0}{ }
+{40}{A więc tak?}{A więc tak?}{}{}{}{ }
+{41}{Tak. Frederik chwalił mi się, jak wrobił paru niziołków.}{}{5}{}{50}{ }
+{50}{Rozumiem, iż możesz to w jakiś sposób udowodnić?}{Rozumiem, iż możesz to w jakiś sposób udowodnić?}{}{}{}{ }
+{51}{Podczas tego przechwalania się pokazał mi statuetkę, która pochodziła z kradzieży...}{}{5}{}{60}{ }
+{60}{[Chyba dał się przekonać.] Frederik! Czułem, że jest bardziej zamieszany w tę sprawę, niż przyznaje! Dziękuję panu za tę informację. Wyślę kilku moich ludzi, aby aresztowali Frederika.}{[Chyba dał się przekonać.] Frederik! Czułem, że jest bardziej zamieszany w tę sprawę, niż przyznaje! Dziękuję pani za tę informację. Wyślę kilku moich ludzi, aby aresztowali Frederika.}{}{}{}{gf2638 1 }
+{61}{Nie ma za co. Miłego dnia.}{}{5}{}{0}{ }
+{70}{Proszę mi wybaczyć. Wziąłem pana za jedną z tych osób z niższych sfer, eee, niepożądanych, które się tu kręcą. Co mogę dla pana zrobić?}{Proszę mi wybaczyć. Wziąłem panią za jedną z tych osób z niższych sfer, eee, niepożądanych, które się tu kręcą. Co mogę dla pani zrobić?}{}{}{}{ }
+{71}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{72}{Jest coś, o czym chcę z tobą porozmawiać.}{}{5}{lf1 1, qa1157 1}{30}{ }
+{79}{W tej chwili, nic. Miłego dnia. }{}{5}{}{0}{ }
+{80}{Tak, tak, oczywiście. Równość wobec prawa i takie tam, co? Co mogę dla ciebie uczynić?}{Tak, tak, oczywiście. Równość wobec prawa i takie tam, co? Co mogę dla ciebie uczynić?}{}{}{}{ }
+{81}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{82}{Jest coś, o czym chcę z tobą porozmawiać.}{}{5}{lf1 1, qa1157 1}{30}{ }
+{89}{W tej chwili nic. Miłego dnia. }{}{5}{}{0}{ }
+{90}{Jestem kapitanem Straży Roseburskiej. Proszę iść dalej, nie mam czasu rozmawiać z wiejskim idiotą.}{Jestem kapitanem Straży Roseburskiej. Proszę iść dalej, nie mam czasu rozmawiać z wiejską idiotką.}{}{}{}{ }
+{91}{Dziękuję za pomoc we wsadzeniu tego podłego Frederika za kraty.}{Dziękuję za pomoc we wsadzeniu tego podłego Frederika za kraty.}{}{}{}{ }
+{100}{Och, naprawdę?}{Och, naprawdę?}{}{}{}{ }
+{101}{Tak. [Pokaż mu na swojej mapie, gdzie się znajdują.]}{}{5}{}{110}{qu1157 6, lf3 1, gf2639 1 }
+{110}{Dobrze wiedzieć, że są obywatele, którym zależy i którzy są gotowi pomóc Straży! Och, jest też drobna nagroda. 150 monet. Proszę bardzo, jeszcze raz dziękuję.}{Dobrze wiedzieć, że są obywatele, którym zależy i którzy są gotowi pomóc Straży! Och, jest też drobna nagroda. 150 monet. Proszę bardzo, jeszcze raz dziękuję.}{}{}{}{$$150 }
+{119}{A:}{}{1}{}{0}{ }
+{120}{Dziękuję, że pomogłeś nam wsadzić tych złodziei za kraty.}{Dziękuję, że pomogłaś nam wsadzić tych złodziei za kraty.}{}{}{}{ }
+

@@ -1,0 +1,279 @@
+{1}{Witaj.}{Witaj.}{}{}{}{re 65}
+{2}{Cześć! Jak ci na imię?}{}{5}{ra 1, lf1 0}{29}{}
+{3}{Cześć! Jak ci na imię?}{}{5}{ra 2, lf1 0}{35}{}
+{4}{Cześć! Jak ci na imię?}{}{5}{ra 3, lf1 0}{41}{}
+{5}{Cześć! Jak ci na imię?}{}{5}{ra 4, lf1 0}{47}{}
+{6}{Cześć! Jak ci na imię?}{}{5}{ra 5, lf1 0}{53}{}
+{7}{Cześć! Jak ci na imię?}{}{5}{ra 6, lf1 0}{59}{}
+{8}{Cześć! Jak ci na imię?}{}{5}{ra 7, lf1 0}{65}{}
+{9}{Cześć! Jak ci na imię?}{}{5}{ra 8, lf1 0}{71}{}
+{10}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 1, lf1 0}{29}{}
+{11}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 2, lf1 0}{35}{}
+{12}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 3, lf1 0}{41}{}
+{13}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 4, lf1 0}{47}{}
+{14}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 5, lf1 0}{53}{}
+{15}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 6, lf1 0}{59}{}
+{16}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 7, lf1 0}{65}{}
+{17}{Hę... Cześć! Jak ty na imię?}{}{-4}{ra 8, lf1 0}{71}{}
+{18}{Wychłoszcz mnie Alice...}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{19}{Ja chcieć kara za niegrzeczność Alice...}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{20}{Wychłoszcz mnie Alice...}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{21}{Ja chcieć kara za niegrzeczność Alice...}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{22}{Wychłoszcz mnie Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{23}{Ja chcieć kara za niegrzeczność Alice...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{24}{Wychłoszcz mnie Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{25}{Ja chcieć kara za niegrzeczność Alice...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{26}{Wychłoszcz mnie Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{27}{Ja chcieć kara za niegrzeczność Alice...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Jestem Alice. Byłeś niegrzecznym chłopczykiem?}{Jestem Alice. Byłaś niegrzeczną dziewczynką?}{}{}{}{}
+{30}{Em... eee... niegrze...?}{}{5}{}{77}{}
+{31}{Może, Alice, może...}{}{5}{}{77}{}
+{32}{Em... eee... niegrze...?}{}{-4}{}{77}{}
+{33}{Ja potrzebować kara, Alice...}{}{-4}{}{77}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Jestem Alice. Potrzebujesz trochę dyscypliny, krasnoludzie?}{Jestem Alice. Potrzebujesz trochę dyscypliny, krasnoludko?}{}{}{}{}
+{36}{Em... eee... dyscypliny?}{}{5}{}{77}{}
+{37}{Może, Alice, może...}{}{5}{}{77}{}
+{38}{Em... eee... co...?}{}{-4}{}{77}{}
+{39}{Może tak, Alice...}{}{-4}{}{77}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Jestem Alice. Byłeś niegrzecznym elfem?}{Jestem Alice. Byłaś niegrzeczną elfką?}{}{}{}{}
+{42}{Em... eee... niegrze...?}{}{5}{}{77}{}
+{43}{Może, Alice, może...}{}{5}{}{77}{}
+{44}{Em... eee... Niegrzeczne?}{}{-4}{}{77}{}
+{45}{Ja potrzebować kara, Alice...}{}{-4}{}{77}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Jestem Alice. Czy komuś o mieszanej krwi potrzeba trochę dyscypliny?}{Jestem Alice. Czy komuś o mieszanej krwi potrzeba trochę dyscypliny?}{}{}{}{}
+{48}{Em... eee... dyscypliny?}{}{5}{}{77}{}
+{49}{Może, Alice, może...}{}{5}{}{77}{}
+{50}{Em... eee... co...?}{}{-4}{}{77}{}
+{51}{Może tak, Alice...}{}{-4}{}{77}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Jestem Alice. Byłeś niegrzecznym gnomem, co?}{Jestem Alice. Byłaś niegrzeczną gnomką, co?}{}{}{}{}
+{54}{Em... eee... niegrze...?}{}{5}{}{77}{}
+{55}{Może, Alice, może...}{}{5}{}{77}{}
+{56}{Em... eee... Niegrzeczne?}{}{-4}{}{77}{}
+{57}{Ja potrzebować kara, Alice...}{}{-4}{}{77}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Jestem Alice. Byłeś niegrzecznym chłopczykiem?}{Jestem Alice. Byłaś niegrzeczną dziewczynką?}{}{}{}{}
+{60}{Em... eee... niegrze...?}{}{5}{}{77}{}
+{61}{Może i tak, Alice...}{}{5}{}{77}{}
+{62}{Em... eee... niegrze...?}{}{-4}{}{77}{}
+{63}{Ja zrobić niedobrze, Alice...}{}{-4}{}{77}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Jestem Alice. Czy komuś o mieszanej krwi potrzeba trochę dyscypliny?}{Jestem Alice. Czy komuś o mieszanej krwi potrzeba trochę dyscypliny?}{}{}{}{}
+{66}{Em... eee... dyscypliny?}{}{5}{}{77}{}
+{67}{Może, Alice, może...}{}{5}{}{77}{}
+{68}{Em... eee... co...?}{}{-4}{}{77}{}
+{69}{Może tak, Alice...}{}{-4}{}{77}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Jestem Alice. Byłeś niegrzeczny, prawda, wielkoludzie?}{Jestem Alice. Byłaś niegrzeczna, prawda, duża dziewczynko?}{}{}{}{}
+{72}{Em... eee... niegrze...?}{}{5}{}{77}{}
+{73}{Może, Alice, może...}{}{5}{}{77}{}
+{74}{Em... eee... Niegrzeczne?}{}{-4}{}{77}{}
+{75}{Ja potrzebować kara, Alice...}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Wymierzę ci karę, której potrzebujesz... zapłacisz za wszystko, co zrobiłeś... Nie martw się, nie pozostawię blizn... A kiedy będziesz miał już dosyć, ciepłem moich ust ukoję twój ból... Zaczynamy...?}{Wymierzę ci karę, której potrzebujesz... zapłacisz za wszystko, co zrobiłaś... Nie martw się, nie pozostawię blizn... A kiedy będziesz miała już dosyć, ciepłem moich ust ukoję twój ból... Zaczynamy...?}{}{}{}{lf1 1}
+{78}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{79}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{80}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{81}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{82}{Alice, mogę cię związać i zadać ci ból?}{}{5}{}{203}{}
+{83}{A co, jeśli naprawdę źle się ostatnio zachowuję?}{1}{5}{ra1, lf6 0}{242}{}
+{84}{Myślisz, że możesz mnie zdominować?}{1}{5}{ra2, lf6 0}{246}{}
+{85}{Blizny?}{1}{5}{ra3, lf6 0}{250}{}
+{86}{Chyba wolę po prostu poczuć ciepło twoich ust, piękna...}{1}{5}{ra4, lf6 0}{254}{}
+{87}{Należy mi się kara...}{1}{5}{ra5, lf6 0}{258}{}
+{88}{Co chcesz mi zrobić?}{1}{5}{ra6, lf6 0}{262}{}
+{89}{Co chcesz mi zrobić, kobieto?}{1}{5}{ra7, lf6 0}{266}{}
+{90}{Pokażesz mi ból?}{1}{5}{ra8, lf6 0}{270}{}
+{91}{Hę... Może później...}{}{5}{}{0}{}
+{92}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{93}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{94}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{95}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{96}{Ja związać ty i zrobić kuku, Alice?}{}{-4}{}{203}{}
+{97}{A jak ja robić bardzo niedobrze?}{1}{-4}{ra1, lf6 0}{242}{}
+{98}{Wychłostać mnie?}{1}{-4}{ra2, lf6 0}{246}{}
+{99}{Blizny?}{1}{-4}{ra3, lf6 0}{250}{}
+{100}{Ja chcieć tylko ty... ładna.}{1}{-4}{ra4, lf6 0}{254}{}
+{101}{Ja chcieć kara za niegrzeczność Alice...}{1}{-4}{ra5, lf6 0}{258}{}
+{102}{Co ty zrobić ja?}{1}{-4}{ra6, lf6 0}{262}{}
+{103}{Co ty zrobić ja?}{1}{-4}{ra7, lf6 0}{266}{}
+{104}{Kuku mnie?}{1}{-4}{ra8, lf6 0}{270}{}
+{105}{Hę... Może później...}{}{-4}{}{0}{}
+{106}{T:11}{}{1}{}{107}{}
+{107}{Dam ci to, czego potrzebujesz... Czy jesteś gotów na ból?}{Dam ci to, czego potrzebujesz... Czy jesteś gotowa na ból?}{}{}{}{lf2 1}
+{108}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{109}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{110}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{111}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{112}{Alice, mogę cię związać i zadać ci ból?}{}{5}{}{203}{}
+{113}{A co, jeśli naprawdę źle się ostatnio zachowuję?}{1}{5}{ra1, lf6 0}{242}{}
+{114}{Myślisz, że możesz mnie zdominować?}{1}{5}{ra2, lf6 0}{246}{}
+{115}{Blizny?}{1}{5}{ra3, lf6 0}{250}{}
+{116}{Chyba wolę po prostu poczuć ciepło twoich ust, piękna...}{1}{5}{ra4, lf6 0}{254}{}
+{117}{Należy mi się kara...}{1}{5}{ra5, lf6 0}{258}{}
+{118}{Co chcesz mi zrobić?}{1}{5}{ra6, lf6 0}{262}{}
+{119}{Co chcesz mi zrobić, kobieto?}{1}{5}{ra7, lf6 0}{266}{}
+{120}{Pokażesz mi ból?}{1}{5}{ra8, lf6 0}{270}{}
+{121}{Hę... Może później...}{}{5}{}{0}{}
+{122}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{123}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{124}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{125}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{126}{Ja związać ty i zrobić kuku, Alice?}{}{-4}{}{203}{}
+{127}{A jak ja robić bardzo niedobrze?}{1}{-4}{ra1, lf6 0}{242}{}
+{128}{Wychłostać mnie?}{1}{-4}{ra2, lf6 0}{246}{}
+{129}{Blizny?}{1}{-4}{ra3, lf6 0}{250}{}
+{130}{Ja chcieć tylko ty... ładna.}{1}{-4}{ra4, lf6 0}{254}{}
+{131}{Ja chcieć kara za niegrzeczność Alice...}{1}{-4}{ra5, lf6 0}{258}{}
+{132}{Co ty zrobić ja?}{1}{-4}{ra6, lf6 0}{262}{}
+{133}{Co ty zrobić ja?}{1}{-4}{ra7, lf6 0}{266}{}
+{134}{Kuku mnie?}{1}{-4}{ra8, lf6 0}{270}{}
+{135}{Hę... Może później...}{}{-4}{}{0}{}
+{136}{T:11}{}{1}{}{107}{}
+{137}{Och, @pcname@... Byłeś bardzo niegrzeczny, co? ...Rozkoszowałam się myślą o ukaraniu cię. Jesteś gotowy?}{Och, @pcname@... Byłaś bardzo niegrzeczna, co? ...Rozkoszowałam się myślą o ukaraniu cię. Jesteś gotowa?}{}{}{}{lf3 1}
+{138}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{139}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{140}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{141}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{142}{Alice, mogę cię związać i zadać ci ból?}{}{5}{}{203}{}
+{143}{A co, jeśli naprawdę źle się ostatnio zachowuję?}{1}{5}{ra1, lf6 0}{242}{}
+{144}{Myślisz, że możesz mnie zdominować?}{1}{5}{ra2, lf6 0}{246}{}
+{145}{Blizny?}{1}{5}{ra3, lf6 0}{250}{}
+{146}{Chyba wolę po prostu poczuć ciepło twoich ust, piękna...}{1}{5}{ra4, lf6 0}{254}{}
+{147}{Należy mi się kara...}{1}{5}{ra5, lf6 0}{258}{}
+{148}{Co chcesz mi zrobić?}{1}{5}{ra6, lf6 0}{262}{}
+{149}{Co chcesz mi zrobić, kobieto?}{1}{5}{ra7, lf6 0}{266}{}
+{150}{Pokażesz mi ból?}{1}{5}{ra8, lf6 0}{270}{}
+{151}{Hę... Może później...}{}{5}{}{0}{}
+{152}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{153}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{154}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{155}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{156}{Ja związać ty i zrobić kuku, Alice?}{}{-4}{}{203}{}
+{157}{A jak ja robić bardzo niedobrze?}{1}{-4}{ra1, lf6 0}{242}{}
+{158}{Wychłostać mnie?}{1}{-4}{ra2, lf6 0}{246}{}
+{159}{Blizny?}{1}{-4}{ra3, lf6 0}{250}{}
+{160}{Ja chcieć tylko ty... ładna.}{1}{-4}{ra4, lf6 0}{254}{}
+{161}{Ja chcieć kara za niegrzeczność Alice...}{1}{-4}{ra5, lf6 0}{258}{}
+{162}{Co ty zrobić ja?}{1}{-4}{ra6, lf6 0}{262}{}
+{163}{Co ty zrobić ja?}{1}{-4}{ra7, lf6 0}{266}{}
+{164}{Kuku mnie?}{1}{-4}{ra8, lf6 0}{270}{}
+{165}{Hę... Może później...}{}{-4}{}{0}{}
+{166}{T:11}{}{1}{}{107}{}
+{167}{Najwyższy czas na powrót, @pcname@... Obawiam się, że znowu potrzebujesz kary... Podejdź... Gotowy na chłostę?}{Najwyższy czas na powrót, @pcname@... Obawiam się, że znowu potrzebujesz kary... Podejdź... Gotowa na chłostę?}{}{}{}{lf4 1}
+{168}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{169}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{170}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{171}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{172}{Hę... Może później...}{}{5}{}{0}{}
+{173}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{174}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{175}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{176}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{177}{Hę... Może później...}{}{-4}{}{0}{}
+{178}{T:11}{}{1}{}{107}{}
+{179}{Chodźmy do mojej komnaty, @pcname@... Mam parę nowych przyrządów... Może znajdę parę nowych sposobów na ukaranie cię... Zaczynamy...?}{Chodźmy do mojej komnaty, @pcname@... Mam parę nowych przyrządów... Może znajdę parę nowych sposobów na ukaranie cię... Zaczynamy...?}{}{}{}{lf5 1}
+{180}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{181}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{182}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{183}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{184}{Hę... Może później...}{}{5}{}{0}{}
+{185}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{186}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{187}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{188}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{189}{Hę... Może później...}{}{-4}{}{0}{}
+{190}{T:11}{}{1}{}{107}{}
+{191}{Och, @pcname@... Ostatnim razem, kiedy byliśmy razem, twój ból był tak doskonały... Jestem gotowa znów osiągnąć tę doskonałość... a ty?}{Och, @pcname@... Ostatnim razem, kiedy byliśmy razem, twój ból był tak doskonały... Jestem gotowa znów osiągnąć tę doskonałość... a ty?}{}{}{}{lf2 0, lf3 0, lf4 0, lf5 0}
+{192}{O tak! ...Proszę.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{193}{O tak! ...Proszę.}{}{5}{gf2335 1}{217}{}
+{194}{O tak! ...Proszę.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{195}{O tak! ...Proszę.}{}{5}{gf2336 1}{219}{}
+{196}{Hę... Może później...}{}{5}{}{0}{}
+{197}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{198}{Hę... Taa! ...Proszę.}{}{-4}{gf2335 1}{217}{}
+{199}{Hę... Taa! ...Proszę.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{200}{Hę... Taa! ...Proszę.}{}{-4}{gf2336 1}{219}{}
+{201}{Hę... Może później...}{}{-4}{}{0}{}
+{202}{T:11}{}{1}{}{107}{}
+{203}{Jeśli tego właśnie pragniesz, musisz porozmawiać z Cassie. Jestem tu po to, żeby wymierzać karę... Pójdziemy do mnie?}{Jeśli tego właśnie pragniesz, musisz porozmawiać z Cassie. Jestem tu po to, żeby wymierzać karę... Pójdziemy do mnie?}{}{}{}{}
+{204}{F:}{}{5}{}{0}{}
+{205}{Tak, możemy zaczynać...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{206}{Tak, możemy zaczynać...}{}{5}{gf2335 1}{217}{}
+{207}{Tak, możemy zaczynać...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{208}{Tak, możemy zaczynać...}{}{5}{gf2336 1}{219}{}
+{209}{F:}{}{-4}{}{0}{}
+{210}{Taa... Ja iść z tobą.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{211}{Taa... Ja iść z tobą.}{}{-4}{gf2335 1}{217}{}
+{212}{Taa... Ja iść z tobą.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{213}{Taa... Ja iść z tobą.}{}{-4}{gf2336 1}{219}{}
+{214}{Chwileczkę... Najpierw musisz zapłacić Madam Lil. Próbujesz się wkręcić za darmo? Dodam to do twojej listy występków... Wróć szybko... }{Chwileczkę... Najpierw musisz zapłacić Madam Lil. Próbujesz się wkręcić za darmo? Dodam to do twojej listy występków... Wróć szybko... }{}{}{}{}
+{215}{Aha... dobrze. Zaraz wracam.}{}{5}{}{0}{}
+{216}{Hę... Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{217}{...Zapłaciłeś Madam Lil za Bellę... nie za mnie. ...Następnym razem jak zapłacisz za mnie, dostaniesz prawdziwą karę...}{...Zapłaciłaś Madam Lil za Bellę... nie za mnie. ...Następnym razem jak zapłacisz za mnie, dostaniesz prawdziwą karę...}{}{}{}{}
+{218}{E:}{}{1}{}{0}{}
+{219}{Przyłączy się do nas jeszcze jedna dziewczyna... Polecam Cassie. Będzie do nas pasowała. Z wielką chęcią ukarzę was oboje. Albo możesz popatrzeć, jak będę karała ją...}{Przyłączy się do nas jeszcze jedna dziewczyna... Polecam Cassie. Będzie do nas pasowała. Z wielką chęcią ukarzę was obie. Albo możesz popatrzeć, jak będę karała ją...}{}{}{}{gf 2445 1}
+{220}{Hę... O tak! Zgadzam się...}{}{5}{}{-25}{}
+{221}{O tak! ...Proszę.}{}{5}{}{-25}{}
+{222}{Hę... Nie wiem... A może jakaś inna dziewczyna?}{}{5}{}{228}{}
+{223}{Nie... Nie Cassie...}{}{5}{}{228}{}
+{224}{Taa! Ja chcieć Cassy.... Chodź! My iść.}{}{-4}{}{-25}{}
+{225}{Hę... Taa! ...Proszę.}{}{-4}{}{-25}{}
+{226}{Hę... Nie... Może nie ta...}{}{-4}{}{228}{}
+{227}{Nie... Nie Cassy...}{}{-4}{}{228}{}
+{228}{Kogo sobie życzysz?}{Kogo sobie życzysz?}{}{}{}{gf 2445 1}
+{229}{Bunny}{}{5}{}{-28}{}
+{230}{Willow}{}{5}{}{-31}{}
+{231}{Cassie}{}{5}{}{-25}{}
+{232}{Laurę}{}{5}{gf2337 1}{-34}{}
+{233}{Buni}{}{-4}{}{-28}{}
+{234}{Wilo}{}{-4}{}{-31}{}
+{235}{Cassy}{}{-4}{}{-25}{}
+{236}{Larę}{}{-4}{gf2337 1}{-34}{}
+{237}{}{}{}{}{}{}
+{238}{Czas zaczynać... Pójdziemy do mnie?}{Czas zaczynać... Pójdziemy do mnie?}{}{}{}{}
+{239}{O tak! ...Proszę.}{}{5}{}{-2}{lf2 1, lf13 1, gf2445 1}
+{240}{Hę... Taa! ...Proszę.}{}{-4}{}{-2}{lf2 1, lf13 1, gf2445 1}
+{241}{}{}{}{}{}{}
+{242}{Och, trzeba będzie na ciebie założyć specjalne łańcuchy, prawda?}{}{}{}{}{lf6 1}
+{243}{Tak. Będą potrzebne!}{}{5}{}{107}{}
+{244}{Hę... Taa! Ja chcieć!}{}{-4}{}{107}{}
+{245}{F:}{}{1}{}{0}{}
+{246}{Chodź, krasnoludzie... Pokażę ci, co znaczy prawdziwa siła... Sprawdzimy siłę twojej woli...}{}{}{}{}{lf6 1}
+{247}{Taak... pokaż mi...}{}{5}{}{107}{}
+{248}{Taa...}{}{-4}{}{107}{}
+{249}{F:}{}{1}{}{0}{}
+{250}{Spokojnie... Użyję najdelikatniejszej skóry, żeby nie uszkodzić twojego delikatnego elfiego ciałka...}{}{}{}{}{lf6 1}
+{251}{Skóra... Może ja się tym zajmę...}{}{5}{}{107}{}
+{252}{Ech... Może ja zrobić to.}{}{-4}{}{107}{}
+{253}{F:}{}{1}{}{0}{}
+{254}{Chcesz mnie już teraz... Pomyśl tylko, jak silna będzie twoja namiętność, kiedy skończymy tresurę!}{}{}{}{}{lf6 1}
+{255}{Tak... Potrzebuję tresury...}{}{5}{}{107}{}
+{256}{Taa... Ty wytresować.}{}{-4}{}{107}{}
+{257}{F:}{}{1}{}{0}{}
+{258}{Ty niegrzeczny gnomie! Chodź... Pokażę ci jak się należy zachowywać...}{}{}{}{}{lf6 1}
+{259}{Tak... Proszę, ukarz mnie...}{}{5}{}{107}{}
+{260}{Taa... Ukarać!}{}{-4}{}{107}{}
+{261}{F:}{}{1}{}{0}{}
+{262}{Ach... niziołek... Mam tu specjalne urządzenia dla klientów o twoich rozmiarach. Nie bój się, zadam ci dokładnie tyle bólu, co wszystkim innym.}{}{}{}{}{lf6 1}
+{263}{Tak, proszę... wypróbujmy je.}{}{5}{}{107}{}
+{264}{Hę... Dobra!}{}{-4}{}{107}{}
+{265}{F:}{}{1}{}{0}{}
+{266}{Mając w żyłach orkową krew z pewnością docenisz rozkosze, które mam dla ciebie... Chodź, pokażę ci, jak przyjemny może być ból...}{}{}{}{}{lf6 1}
+{267}{Więc chodźmy...}{}{5}{}{107}{}
+{268}{Hę... Dobra!}{}{-4}{}{107}{}
+{269}{F:}{}{1}{}{0}{}
+{270}{Tak... Z pewnością już nie możesz się doczekać swojej kary, ogrze... Pozwól, że ci ją wymierzę...}{}{}{}{}{lf6 1}
+{271}{Tak... Ból to wielka przyjemność.}{}{5}{}{107}{}
+{272}{Yyy... Dobra!}{}{-4}{}{107}{}
+{273}{F:}{}{1}{}{0}{}
+{274}{}{}{}{}{}{}
+{275}{Na kolana! Służyć! Byłeś bardzo, bardzo zły!}{Na kolana! Służyć! Byłaś bardzo, bardzo zła!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf2445 0, gf 2338 0}
+{276}{Ha... kolejna porządna chłosta. Muszę sobie zrobić przerwę!}{Ha... kolejna porządna chłosta. Muszę sobie zrobić przerwę!}{}{}{}{lf13 0 }
+{277}{Zły chłopiec! Niedługo znów cię ukarzę!}{Zła dziewczynka! Niedługo znów cię ukarzę!}{}{}{}{}
+{278}{Nie spóźnij się na spotkanie, niegrzeczny chłopcze!}{Nie spóźnij się na spotkanie, niegrzeczna dziewczynko!}{}{}{}{}
+

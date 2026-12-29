@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{33}{}
+{3}{T:9, 11}{}{1}{}{33}{}
+{4}{Jakiego rodzaju towary tu sprzedajecie?}{}{5}{lf1 0}{40}{}
+{5}{Uch... Co wy tam mieć?}{}{-4}{lf1 0}{40}{}
+{6}{C:}{}{1}{}{40}{}
+{7}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{8}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{9}{E:}{}{1}{}{0}{}
+{10}{Ach... Wydaje się pan mężczyzną o niezwykłych zdolnościach magicznych. To dla mnie zaszczyt pana poznać. Jak mogę dziś panu pomóc?}{Ach... Wydaje się pani kobietą o niezwykłych zdolnościach magicznych. To dla mnie zaszczyt panią poznać. Jak mogę dziś pani pomóc?}{}{}{}{}
+{11}{T:9, 11}{}{1}{}{33}{}
+{12}{Jakiego rodzaju towary tu sprzedajecie?}{}{5}{lf1 0}{40}{}
+{13}{Uch... Co wy tam mieć?}{}{-4}{lf1 0}{40}{}
+{14}{B:}{}{1}{}{33}{}
+{15}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{16}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{17}{E:}{}{1}{}{0}{}
+{18}{To dla mnie przyjemność znów cię spotkać, @pcname@. Powiedz, proszę, jak najlepiej mogę ci dziś służyć?}{To dla mnie przyjemność znów cię spotkać, @pcname@. Powiedz, proszę, jak najlepiej mogę ci dziś służyć?}{}{}{}{}
+{19}{T:9, 11}{}{1}{}{33}{}
+{20}{B:}{}{1}{}{33}{}
+{21}{C:}{}{1}{}{33}{}
+{22}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{23}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{24}{E:}{}{1}{}{0}{}
+{25}{Ach... Wydaje się pan bardzo uczonym mężczyzną. To dla mnie zaszczyt poznać tak cenionego znawcę techniki. Jak mogę dziś panu pomóc?}{Ach... Wydaje się pani bardzo uczoną kobietą. To dla mnie zaszczyt poznać tak cenioną znawczynię techniki. Jak mogę dziś pani pomóc?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{33}{}
+{27}{Jakiego rodzaju towary tu macie?}{}{5}{lf1 0}{40}{}
+{28}{Uch... Co wy tam mieć?}{}{-4}{lf1 0}{40}{}
+{29}{B:}{}{1}{}{33}{}
+{30}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{31}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{32}{E:}{}{1}{}{0}{}
+{33}{Czy mogę panu w czymś jeszcze pomóc?}{Czy mogę pani w czymś jeszcze pomóc?}{}{}{}{}
+{34}{T:9, 11}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{B:}{}{1}{}{33}{}
+{37}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{38}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{39}{E:}{}{1}{}{0}{}
+{40}{Mam najlepsze stroje i ozdoby, jakie można znaleźć! Wszystkie nasze garnitury i marynarki są szyte z wielką starannością i dopasowane do najnowszej mody. Naszą biżuterię wytwarzają najzdolniejsi rzemieślnicy. Jesteśmy tutaj, by zaspokoić każdą pana potrzebę.}{Mam najlepsze stroje i ozdoby, jakie można znaleźć! Wszystkie nasze suknie są szyte z wielką starannością i zdobione według najnowszej mody. Naszą biżuterię i perfumy wytwarzają najzdolniejsi rzemieślnicy. Jesteśmy tutaj, by zaspokoić każdą pani potrzebę.}{}{}{}{}
+{41}{T:9, 11}{}{1}{}{33}{}
+{42}{C:}{}{1}{}{33}{}
+{43}{B:}{}{1}{}{33}{}
+{44}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{45}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{46}{E:}{}{1}{}{0}{}
+{47}{Czego potrzebujesz, "panie"?}{Czego potrzebujesz, "pani"?}{}{}{}{}
+{48}{T:9, 11}{}{1}{}{33}{}
+{49}{B:}{}{1}{}{33}{}
+{50}{C:}{}{1}{}{33}{}
+{51}{Czy możesz mnie wyszkolić do poziomu eksperckiego w perswazji?}{}{5}{tr11 -1}{33}{et11 54}
+{52}{Ja chcieć być ekspert perswazja.}{}{-4}{tr11 -1}{33}{et11 54}
+{53}{E:}{}{1}{}{0}{}
+{54}{Ależ oczywiście, proszę pana. Znakomicie opanowałem sztukę perswazji. Za skromną opłatą 500 monet z największą przyjemnością pana wyszkolę.}{Ależ oczywiście, proszę pani. Znakomicie opanowałem sztukę perswazji. Za skromną opłatą 500 monet z największą przyjemnością panią wyszkolę.}{}{}{}{lf1 1}
+{55}{Doskonale. Oto te 500 monet.}{}{5}{$$500}{60}{}
+{56}{Wpierw będzie trzeba zebrać więcej monet...}{}{5}{$$-499}{33}{}
+{57}{Uch... dobra. Masz monety.}{}{-4}{$$500}{60}{}
+{58}{Uch... Ja znaleźć więcej moneta.}{}{-4}{$$-499}{33}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Dziękuję panu. [Poświęca trochę czasu na wyjaśnianie i demonstrowanie panu subtelności perswazji.] Od tej chwili jest pan ekspertem w sztuce perswazji. Gratuluję. Jeśli zechce pan osiągnąć mistrzostwo, proszę odszukać pana Willoughsby'ego. Ma dom w Tarancie, ale często bywa w interesach w Kaladonie. Miłego dnia, proszę pana.}{Dziękuję pani. [Poświęca trochę czasu na wyjaśnianie i demonstrowanie pani subtelności perswazji.] Od tej chwili jest pani ekspertką w sztuce perswazji. Gratuluję. Jeśli zechce pani osiągnąć mistrzostwo, proszę odszukać pana Willoughsby'ego. Ma dom w Tarancie, ale często bywa w interesach w Kaladonie. Miłego dnia, proszę pani.}{}{}{}{$$-500, tr11 2, ru2157}
+{61}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{62}{Uch... Dzięki.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Proszę pana! Chcę zostać sam ze swoim drinkiem! Miłego wieczoru!}{Proszę pani! Tego wieczoru zdecydowanie wolę towarzystwo moich kieliszków. Nie potrzebuję teraz pani kobiecych sztuczek!}{}{}{}{}
+

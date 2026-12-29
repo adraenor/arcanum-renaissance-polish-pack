@@ -1,0 +1,37 @@
+# Polish language pack for Arcanum Renaissance
+
+The pack translates the interface and the Arcanum campaign into Polish, including the tutorial and Woodland House. Voices, movies and lettering painted into the original pictures stay in English.
+
+## Install
+
+1. Use the English edition with UAP 2.0.2 and Hotfixes 1.2.0 installed through Renaissance 2.7.3 or later.
+2. Open **Game language → Manage languages… → Refresh** and choose **Polski · Download & select**. The entry appears once the Renaissance catalogue lists this pack.
+3. For offline installation, download the ZIP from [Releases](../../releases), place it in `modern-ui/language-packs/`, open **Manage languages…** and choose **Import**.
+
+## Po polsku
+
+Pakiet tłumaczy interfejs i kampanię Arcanum. Wymaga angielskiej wersji gry z UAP 2.0.2 i Hotfixes 1.2.0 oraz Arcanum Renaissance 2.7.3 lub nowszego. Głosy, filmy i napisy na oryginalnych grafikach pozostają po angielsku. Błędy zgłaszaj w [Issues](../../issues), najlepiej ze zrzutem ekranu.
+
+## Version 1.0.0
+
+- Covers all 1,264 interface keys exported from the engine source on 2026-12-29.
+- Compared with the English text of UAP 2.0.2 and corrected, with AI assistance. This is not full proofreading by a native speaker.
+- Checked in the running game on Renaissance 2.7.3, in the Modern and Classic interfaces: menus, character creation, a hero name with Polish letters, the starting shop, the first dialogue with Virgil, follower orders, the journal and its search, books, saving, loading and going back to English. Most of these checks ran on the last test builds; the published file was loaded with existing saves in both interfaces. The rest of the campaign was checked in files only.
+- Known limitation: some replies shown to both male and female heroes use masculine forms.
+- A few lines of one minor character's dialogue in Tarant are worded more neutrally than in the original.
+
+## Build
+
+Use Python 3.10 or later and a checkout of [Arcanum Renaissance](https://github.com/adraenor/arcanum-modern).
+
+```sh
+python3 ../arcanum-modern/tools/language-packs/pack.py pack --output dist
+```
+
+Use plain `"` quotes and three dots in game text: Renaissance 2.7.3 cannot draw `„` and shortens `…` to one dot. A published ZIP is never replaced; corrections get a new version.
+
+## Credits and terms
+
+Translation base: the Polish edition of the game published by Play-It (2001) and [Spolszczenie Arcanum 1.7](https://www.moddb.com/mods/spolszczenie-arcanum) for UAP 2.0.2 by Eselter. Arcanum Renaissance contributors compared, corrected and completed the text. See [credits](pack/notices/credits.txt) and the [AID notice](pack/notices/aid-mit.txt).
+
+Naming the authors does not replace or extend any third-party terms. If you hold rights to this material and want something changed or removed, please open an issue. The pack contains no game archives, voices, fonts or executables. Arcanum belongs to its respective owners.

@@ -1,0 +1,114 @@
+{1}{Czego chcesz? Co ty tutaj robisz? Pracujesz dla nich, prawda?}{Czego chcesz? Co ty tutaj robisz? Pracujesz dla nich, prawda?}{}{}{}{ }
+{2}{Dla kogo pracować?}{}{5}{}{10}{lf3 1 }
+{3}{Uch, tak.}{}{5}{}{100}{lf3 1 }
+{4}{Ehem?}{}{-4}{}{10}{lf3 1 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{[Przez chwilę nic nie mówi. Ma rozbiegane oczy - pewnie ocenia szanse ucieczki.] Już ty wiesz, dla kogo. Ten dzień w końcu nadszedł, prawda? Arthur Tyron stał się zbyt niebezpieczny, aby pozwalano mu dalej żyć?}{[Przez chwilę nic nie mówi. Ma rozbiegane oczy - pewnie ocenia szanse ucieczki.] Już ty wiesz, dla kogo. Ten dzień w końcu nadszedł, prawda? Arthur Tyron stał się zbyt niebezpieczny, aby pozwalano mu dalej żyć?}{}{}{}{gf2605 1 }
+{11}{To ty jesteś Arthur Tyron? Przysłał mnie de Cesare.}{}{5}{qa1155 1}{225}{ }
+{12}{O czym mówisz? Trochę się w tym gubię.}{}{5}{qu1155 0}{20}{lf3 0 }
+{13}{Eee-ee? Co?}{}{-4}{}{20}{ }
+{14}{W rzeczy samej. Mam nadzieję, że masz już uporządkowane sprawy ze swoimi bogami.}{}{5}{}{130}{ }
+{20}{Ej, naprawdę nic nie wiesz? Jeśli nie jesteś jednym z nich, to co ty tutaj w ogóle robisz?}{Ej, naprawdę nic nie wiesz? Jeśli nie jesteś jedną z nich, to co ty tutaj w ogóle robisz?}{}{}{}{ }
+{21}{Po prostu łażę sobie tu i ówdzie, szukając przygody.}{}{5}{}{0}{fl 221}
+{22}{Szukam rzygo... przygody!}{}{-4}{}{30}{ }
+{28}{Ja iść.}{}{-4}{}{0}{ }
+{29}{Nic, po prostu wędruję sobie. Miłego dnia. }{}{5}{}{0}{ }
+{30}{Tak więc szukasz przygody? [Przycisza głos.] Jeśli mówisz poważnie, to mam do zaoferowania przygodę, która może się zakończyć obaleniem taranckiego rządu!}{Tak więc szukasz przygody? [Przycisza głos.] Jeśli mówisz poważnie, to mam do zaoferowania przygodę, która może się zakończyć obaleniem taranckiego rządu!}{}{}{}{ }
+{34}{Hę?}{}{-4}{ra-8}{40}{ }
+{35}{Hę?}{}{-4}{ra8}{150}{ }
+{39}{E:}{}{-4}{}{0}{lf1 1 }
+{40}{[Rozgląda się szybko, podejrzliwie.] Czy nigdy się nie zastanawiałeś, skąd się biorą te wszystkie półogry? Sto lat temu półogr należał do rzadkości... i zazwyczaj był skutkiem gwałtów i grabieży. Ale ludzkie kobiety nie są... przystosowane do rodzenia dzieci o rozmiarach półogra.}{[Rozgląda się szybko, podejrzliwie.]  Czy nigdy się nie zastanawiałaś, skąd się biorą te wszystkie półogry? Sto lat temu półogr należał do rzadkości... i zazwyczaj był skutkiem gwałtów i grabieży. Ale ludzkie kobiety nie są... przystosowane do rodzenia dzieci o rozmiarach półogra.}{}{}{}{ }
+{41}{Fakt, to dziwne. Nigdy mi to nie przyszło do głowy.}{}{5}{}{50}{ }
+{42}{Co to rodzić?}{}{-4}{}{50}{ }
+{50}{[Pochyla się blisko ciebie, aż bije od niego żar przejęcia.] Oni ich hodują! Mówię ci, zniewolili kobiety i zmuszają je do parzenia się z ogrami!}{[Pochyla się blisko ciebie, aż bije od niego żar przejęcia.] Oni ich hodują! Mówię ci, zniewolili kobiety i zmuszają je do parzenia się z ogrami!}{}{}{}{ }
+{52}{Kto? Kto to robi?}{}{5}{}{60}{ }
+{53}{Kto? Co?}{}{-4}{}{60}{ }
+{60}{Gnomy! Gnomy z rady przemysłowej Tarantu! Czy nie rzuciło ci się w oczy, że za każdym gnomem zdaje się zawsze chodzić co najmniej jeden półogr albo dwóch? Hodują ich dla własnej ochrony!}{Gnomy! Gnomy z Rady Przemysłowej Tarantu! Nigdy nie zauważyłaś, że każdy gnom zdaje się mieć co najmniej jednego lub dwóch półogrów, którzy zawsze chodzą za nim krok w krok? Hodują ich dla własnej ochrony!}{}{}{}{ }
+{61}{Jak się o tym wszystkim dowiedziałeś?}{}{5}{}{70}{ }
+{62}{Co to wszystko ma wspólnego z czaszkami?}{}{5}{}{245}{ }
+{63}{[Stęknięcie]}{}{-4}{}{80}{ }
+{70}{Och, już od dawna jestem na tropie. A teraz, kiedy przyniosłeś mi te czaszki, jestem gotów znaleźć ostateczny dowód i ujawnić sprawę. Chodzi tylko o to, że... cóż, nigdy nie miałem zbyt wiele krzepy. Potrzebuję kogoś, komu będę mógł zaufać, żeby zebrał dla mnie wszelkie dowody, gdyż nie sądzę, by udało mi się przeżyć. Niewątpliwie jest to bardzo ryzykowne przedsięwzięcie!}{Och, już od dawna jestem na tropie. A teraz, kiedy przyniosłaś mi te czaszki, jestem gotów znaleźć ostateczny dowód i ujawnić sprawę. Chodzi tylko o to, że... cóż, nigdy nie miałem zbyt wiele krzepy. Potrzebuję kogoś, komu będę mógł zaufać, żeby zebrał dla mnie wszelkie dowody, gdyż nie sądzę, by udało mi się przeżyć. Niewątpliwie jest to bardzo ryzykowne przedsięwzięcie!}{}{}{}{ }
+{71}{Co to wszystko ma wspólnego z czaszkami?}{}{5}{}{245}{ }
+{72}{W takim razie mnie to nie interesuje. Miłego dnia. }{}{5}{}{0}{lf2 1 }
+{80}{W trakcie badań odkryłem, że ośrodek hodowli najprawdopodobniej znajduje się na niewielkiej wyspie, którą nazwałem "Wyspą Półogrów", niedaleko Thanatos. Musiałbyś znaleźć sposób, by dostać się do ich laboratoriów i przynieść mi jakiś dowód, dzięki któremu mógłbym ujawnić światu całą sprawę!}{W trakcie badań odkryłem, że ośrodek hodowli najprawdopodobniej znajduje się na niewielkiej wyspie, którą nazwałem "Wyspą Półogrów", niedaleko Thanatos. Musiałabyś znaleźć sposób, by dostać się do ich laboratoriów i przynieść mi jakiś dowód, dzięki któremu mógłbym ujawnić światu całą sprawę!}{}{}{}{qu1143 1 }
+{81}{To mnie zaciekawiło. Zrobię to.}{}{5}{}{90}{qu1143 2 }
+{82}{Ile zapłacisz mi za pomoc?}{}{5}{}{170}{ }
+{83}{Tak?}{}{-4}{}{90}{qu1143 2 }
+{84}{Nie.}{}{-4}{}{0}{ }
+{85}{Dlaczego nie zlecić tego de Cesaremu?}{}{5}{}{275}{ }
+{89}{To przedsięwzięcie wydaje mi się dość podejrzane. Miłego dnia, panie.}{}{5}{}{0}{ }
+{90}{Wspaniale! Proszę, pozwól mi zaznaczyć na twojej mapie położenie tej wyspy. I nie rozmawiaj o tym z nikim. To mogłoby nieco... zaszkodzić, zarówno tobie, jak i mnie.}{Wspaniale! Proszę, pozwól mi zaznaczyć na twojej mapie położenie tej wyspy. I nie rozmawiaj o tym z nikim. To mogłoby nieco... zaszkodzić, zarówno tobie, jak i mnie.}{}{}{}{mm45 }
+{91}{Zgoda. Wrócę z dowodem.}{}{5}{}{0}{ }
+{100}{[Przez chwilę nic nie mówi. Ma rozbiegane oczy - pewnie ocenia szanse ucieczki.] Ten dzień w końcu nadszedł, prawda? Arthur Tyron stał się zbyt niebezpieczny, aby pozwalano mu dalej żyć?}{[Przez chwilę nic nie mówi. Ma rozbiegane oczy - pewnie ocenia szanse ucieczki.] Ten dzień w końcu nadszedł, prawda? Arthur Tyron stał się zbyt niebezpieczny, aby pozwalano mu dalej żyć?}{}{}{}{gf2605 1 }
+{101}{Co? Nie, ja, eee, pracuję dla, uch... Panarii?}{}{5}{qu1155 0}{110}{ }
+{102}{To ty jesteś Arthur Tyron? Przysłał mnie de Cesare.}{}{5}{qa1155 1}{225}{ }
+{103}{W rzeczy samej.}{}{5}{}{130}{ }
+{110}{[Trochę się odpręża.] Czego chcesz?}{[Trochę się odpręża.] Czego chcesz?}{}{}{}{lf3 0 }
+{111}{Nic, jestem wędrownym mnichem w poszukiwaniu przygód.}{}{5}{}{0}{fl 221}
+{112}{Ja, ehm, zbieram datki.}{}{5}{}{0}{fl 221}
+{120}{Odkryłem spisek, którego skutki mogą doprowadzić do upadku rządu Tarantu! Ale będę potrzebował twojej pomocy, żeby dokończyć swoje dzieło...}{Odkryłem spisek, którego skutki mogą doprowadzić do upadku rządu Tarantu! Ale będę potrzebował twojej pomocy, żeby dokończyć swoje dzieło...}{}{}{}{ }
+{121}{A więc tak?}{}{5}{ra-8}{40}{ }
+{122}{A więc tak?}{}{5}{ra8}{150}{ }
+{123}{Dlaczego powinno mi na tym jakkolwiek zależeć?}{}{5}{}{180}{ }
+{130}{Jeśli takie jest moje przeznaczenie - to niech się spełni. Może i nie jestem typem wojownika, ale będę walczył do ostatniej kropli krwi!}{Jeśli takie jest moje przeznaczenie - to niech się spełni. Może i nie jestem typem wojownika, ale będę walczył do ostatniej kropli krwi!}{}{}{}{ }
+{131}{Pozwól mi więc zakończyć twoje cierpienia. Czas umierać.}{}{5}{}{0}{  co}
+{132}{To był tylko żart. Nie jestem tutaj, żeby pana zabić.}{}{5}{}{140}{ }
+{140}{[Przez chwilę patrzy na ciebie groźnie, lecz widać, że odetchnął z ulgą.] To nie jest śmieszne. Skoro nie jesteś tu, żeby mnie zabić, czego chcesz?}{[Przez chwilę patrzy na ciebie groźnie, lecz widać, że odetchnął z ulgą.] To nie jest śmieszne. Skoro nie jesteś tu, żeby mnie zabić, czego chcesz?}{}{}{}{ }
+{141}{Po prostu łażę sobie tu i ówdzie, szukając przygody.}{}{5}{qu1155 0}{0}{lf3 0, fl 221}
+{142}{Szukam cię, aby dostarczyć ci te czaszki.}{}{5}{qa1155 1, in5629}{235}{ }
+{143}{Kazano mi dostarczyć ci jakieś czaszki.}{}{5}{}{0}{lf10 1, fl 222}
+{148}{}{}{}{}{}{ }
+{149}{Nic, po prostu tędy przechodzę. Miłego dnia. }{}{5}{}{0}{lf3 0 }
+{150}{[Rozgląda się szybko, podejrzliwie.] Czy będąc półogrem zastanawiałeś się kiedyś, dlaczego nigdy nie poznałeś własnych rodziców? Sto lat temu półogr należał do rzadkości... i zazwyczaj był skutkiem gwałtów i grabieży. Ale ludzkie kobiety nie są... przystosowane do rodzenia dzieci o rozmiarach półogra.}{[Rozgląda się szybko, podejrzliwie.] Czy będąc półogrem zastanawiałaś się kiedyś, dlaczego nigdy nie poznałaś własnych rodziców? Sto lat temu półogr należał do rzadkości... i zazwyczaj był skutkiem gwałtów i grabieży. Ale ludzkie kobiety nie są... przystosowane do rodzenia dzieci o rozmiarach półogra.}{}{}{}{ }
+{151}{Znam swoich rodziców i nie poczęto mnie w wyniku gwałtu!}{}{5}{gf2353 1}{160}{ }
+{152}{Tak, zawsze mnie to nurtowało.}{}{5}{gf2353 0}{50}{ }
+{153}{Ale ja znać tata i mama.}{}{-4}{gf2353 1}{160}{ }
+{154}{Co to rodzić?}{}{-4}{gf2353 0}{50}{ }
+{160}{Och... cóż, większość takich jak pan nigdy nie poznała rodziców. [Pochyla się blisko ciebie, aż bije od niego żar przejęcia.] Hodują półogry takie jak pan! Proszę pana, mówię, że zniewolili ludzkie kobiety i zmuszają je do parzenia się z ogrami!}{Och... cóż, większość takich jak pani nigdy nie poznała rodziców. [Pochyla się blisko ciebie, aż bije od niego żar przejęcia.] Hodują półogry takie jak pani! Proszę pani, mówię, że zniewolili ludzkie kobiety i zmuszają je do parzenia się z ogrami!}{}{}{}{ }
+{162}{Kto? Kto to robi?}{}{5}{}{60}{ }
+{163}{Kto? Co?}{}{-4}{}{60}{ }
+{170}{Nagroda za dzieło tej wagi jest bezcenna! Wiedza, że zapobiegłeś potwornym machinacjom skorumpowanego rządu wystarcza, aby uczynić życie wartościowym! Pomyśl o tych wszystkich emocjach!}{Nagroda za dzieło tej wagi jest bezcenna! Wiedza, że zapobiegłaś potwornym machinacjom skorumpowanego rządu wystarcza, aby uczynić życie wartościowym! Pomyśl o tych wszystkich emocjach!}{}{}{}{ }
+{171}{Wzbudziłeś moje zainteresowanie. Zrobię to.}{}{5}{}{90}{qu1143 2 }
+{172}{Dlaczego nie zostawić tego de Cesaremu?}{}{5}{}{275}{ }
+{179}{Moje życie jest warte więcej niż to. Miłego dnia.}{}{5}{}{0}{ }
+{180}{Nie obchodzi cię osobista wolność obywateli? Zasady praworządności? Odpowiedzialność rządu przed społeczeństwem?}{Nie obchodzi cię osobista wolność obywateli? Zasady praworządności? Odpowiedzialność rządu przed społeczeństwem?}{}{}{}{ }
+{181}{Tak więc ty pracujesz dla tych dobrych, tak?}{}{5}{ra-8}{40}{ }
+{182}{Nie za bardzo. Wybieram takie prace, które przyniosą mi najwięcej pieniędzy.}{}{5}{}{190}{ }
+{183}{Tak więc ty pracujesz dla tych dobrych, tak?}{}{5}{ra8}{150}{ }
+{189}{Nie, ani trochę. Miłego dnia. }{}{5}{}{0}{lf1 1 }
+{190}{Och, rozumiem. Najemnik. Cóż, nie przyniesie ci to żadnej wymiernej nagrody, ale może przynieść sławę. Sławę bojownika, który obalił rząd! To powinno być warte trochę monet na wolnym rynku.}{Och, rozumiem. Najemniczka. Cóż, nie przyniesie ci to żadnej wymiernej nagrody, ale może przynieść sławę. Sławę bojowniczki, która obaliła rząd! To powinno być warte trochę monet na wolnym rynku.}{}{}{}{ }
+{192}{Dobra, powiedz mi, co wiesz.}{}{5}{ra-8}{40}{ }
+{193}{Dobra, powiedz mi, co wiesz.}{}{5}{ra8}{150}{ }
+{199}{Wolę gwarancję zapłaty za moją pracę. Miłego dnia.}{}{5}{}{0}{lf1 1 }
+{200}{O c...co chodzi? Po co tutaj wróciłeś?}{O c...co chodzi? Po co tutaj wróciłaś?}{}{}{}{ }
+{201}{Po to, aby usłyszeć nieco więcej o tej twojej misji.}{}{5}{lf1 1, ra-8}{40}{ }
+{202}{Co trzeba by zrobić, jeśli zdecyduję się ci pomóc?}{}{5}{lf2 1}{80}{ }
+{203}{Postanawiam przyjąć twoją "ofertę pracy".}{}{5}{qu1143 1}{90}{qu1143 2 }
+{204}{Jeszcze nie udało mi się dotrzeć na Wyspę Półogrów.}{}{5}{qu1143 2}{0}{fl 211}
+{205}{Po to, aby usłyszeć nieco więcej o tej twojej misji.}{}{5}{lf1 1, ra8}{150}{ }
+{206}{Huugaa.}{}{-4}{qu1143 0}{30}{ }
+{207}{Chcieć przygoda.}{}{-4}{qu1143 1}{90}{qu1143 2 }
+{208}{Huugaa.}{}{-4}{qu1143 2}{0}{fl 211}
+{210}{E:}{}{1}{}{0}{ }
+{211}{Na co czekasz? Już teraz są coraz bliżej odkrycia mojego miejsca pobytu! Grozi nam rychłe zdemaskowanie! Musisz się spieszyć!}{Na co czekasz? Już teraz są coraz bliżej odkrycia mojego miejsca pobytu! Grozi nam rychłe zdemaskowanie! Musisz się spieszyć!}{}{}{}{ }
+{221}{Cóż, nic tu nie znajdziesz. Lubię, uch, trzymać się na uboczu. Miłego dnia.}{Cóż, nic tu nie znajdziesz. Lubię, uch, trzymać się na uboczu. Miłego dnia.}{}{}{}{ }
+{222}{Co? Miałeś czaszki i spuściłeś je z oczu? Proszę, zdobądź je i przynieś tu jak najszybciej!}{Co? Miałaś czaszki i spuściłaś je z oczu? Proszę, zdobądź je i przynieś tu jak najszybciej!}{}{}{}{ }
+{225}{[Chwyta cię.] Czaszki! Czy przyniosłeś czaszki?}{[Chwyta cię.] Czaszki! Czy przyniosłaś czaszki?}{}{}{}{ }
+{226}{Tak, oto i one.}{}{5}{in5629}{235}{ }
+{227}{Nie mam ich przy sobie.}{}{5}{ni5629}{0}{lf10 1, fl 222}
+{235}{[Przygląda się im z ledwie tłumionym podekscytowaniem.] Tak, tak! Teraz wszystko zaczyna się układać.}{[Przygląda się im z ledwie tłumionym podekscytowaniem.] Tak, tak! Teraz wszystko zaczyna się układać.}{}{}{}{in-5629, qu1155 4 }
+{236}{Co jest?}{}{5}{}{120}{ }
+{245}{Pierwszym rezultatem ich poronionych eksperymentów hodowlanych były bliźnięta syjamskie. Próbowali krzyżować elfy z orkami, aby wyhodować niezwykle silnych i odpornych magów, których mogliby mieć pod kontrolą. Działo się to, nim stało się oczywiste, że któregoś dnia technologia zawładnie Arcanum.}{Pierwszym rezultatem ich poronionych eksperymentów hodowlanych były bliźnięta syjamskie. Próbowali krzyżować elfy z orkami, aby wyhodować niezwykle silnych i odpornych magów, których mogliby mieć pod kontrolą. Działo się to, nim stało się oczywiste, że któregoś dnia technologia zawładnie Arcanum.}{}{}{}{ }
+{246}{Więc co się stało?}{}{5}{}{255}{ }
+{255}{Bliźnięta były jedynym zdolnym do życia potomstwem, które udało się uzyskać w wyniku tych eksperymentów. Zgodnie z planem miały być uśmiercone, ale zniknęły z laboratorium, zanim zostały zabite. Pojawiły się około 20 lat później w wysokich warstwach społeczeństwa. Uważamy, że aby przeżyć, musiały znaleźć się pod ochroną jakiegoś naszego potężnego sojusznika w radzie.}{Bliźnięta były jedynym zdolnym do życia potomstwem, które udało się uzyskać w wyniku tych eksperymentów. Zgodnie z planem miały być uśmiercone, ale zniknęły z laboratorium, zanim zostały zabite. Pojawiły się około 20 lat później w wysokich warstwach społeczeństwa. Uważamy, że aby przeżyć, musiały znaleźć się pod ochroną jakiegoś naszego potężnego sojusznika w radzie.}{}{}{}{ }
+{256}{Hmm, być może mogę ci pomóc. Co trzeba by było zrobić?}{}{5}{}{80}{ }
+{257}{Kto jest twoim sojusznikiem w radzie?}{}{5}{}{265}{ }
+{265}{Nikt tego nie wie. W przeszłości porozumiewałem się z nim za pomocą szyfrów w gazecie i innymi potajemnymi sposobami.}{Nikt tego nie wie. W przeszłości porozumiewałem się z nim za pomocą szyfrów w gazecie i innymi potajemnymi sposobami.}{}{}{}{ }
+{266}{Hmm, być może mogę ci pomóc. Co trzeba by było zrobić?}{}{5}{}{80}{ }
+{275}{Pan M. de Cesare nie żyje.}{Pan M. de Cesare nie żyje.}{}{}{}{gf2601 1 }
+{276}{Cóż, w takim razie chyba nie mam wyboru, prawda?}{}{5}{}{90}{qu1143 2 }
+{289}{Cóż, wolę zostać wśród żywych. Do widzenia.}{}{5}{}{0}{ }
+{295}{I co? Przyniosłeś te czaszki?}{I co? Przyniosłaś te czaszki?}{}{}{}{ }
+{296}{Tak, oto i one.}{}{5}{in5629}{235}{lf10 0, gf2601 1 }
+{297}{Nie mam ich przy sobie.}{}{5}{ni5629}{0}{fl 292}
+

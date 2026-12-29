@@ -1,0 +1,157 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Czy mogę spytać, co robi tu ktoś taki jak ty?}{}{5}{re41, lf7 0}{15}{lf7 1 }
+{3}{Zechciej mi, pani, wybaczyć te słowa...}{}{5}{re-40, ch-13}{135}{re+5 }
+{4}{Żaden skazaniec nie będzie tak do mnie mówić, zdziro!}{}{5}{re-40}{155}{re -10 }
+{5}{Wracam, by pomóc ci uciec.}{}{5}{gf2136 1, qb1074 2}{220}{ }
+{6}{Nie sądzę, żeby miała pani powód mnie obrażać.}{}{5}{re-40, ch14}{165}{re+15 }
+{7}{Hmm?}{}{-4}{}{175}{ }
+{8}{Zamierzam ci jednak pomóc. Co mam zrobić?}{}{5}{lf1 1, qb1074 1}{45}{ }
+{9}{Jeszcze nie udało mi się porozmawiać z Lorrią.}{}{5}{qa1074 1, qb1074 2, gf2136 0}{0}{fl 300}
+{10}{Lorria nie żyje. Obawiam się, że tu utknęłaś.}{}{5}{qu1074 6, lf15 0}{0}{lf15 1, fl 409}
+{14}{E:}{}{1}{}{0}{ }
+{15}{Nazywam się Cyntia Boggs. Urodziłam się tu. Pomysłodawcy tego piekła dla osób, które nie chciały przystosować się do ich społeczeństwa, nie zatroszczyli się o potomstwo skazańców.}{Nazywam się Cyntia Boggs. Urodziłam się tu. Pomysłodawcy tego piekła dla osób, które nie chciały przystosować się do ich społeczeństwa, nie zatroszczyli się o potomstwo skazańców.}{}{}{}{ }
+{16}{Toż to skandal! Przebywasz tu całe swoje życie?}{}{5}{}{25}{ }
+{17}{Ty to umiesz nawijać, co?}{}{5}{}{180}{re-5 }
+{25}{Tak. Życie nie było najgorsze, jak na te warunki, dopóki rok temu nie zmarła moja matka. Chroniła mnie przed jego ciemnymi stronami. Po jej śmierci zaczęto się nade mną znęcać i traktować jak wspólną własność.}{Tak. Życie nie było najgorsze, jak na te warunki, dopóki rok temu nie zmarła moja matka. Chroniła mnie przed jego ciemnymi stronami. Po jej śmierci zaczęto się nade mną znęcać i traktować jak wspólną własność.}{}{}{}{ }
+{26}{Czy nie możesz porozmawiać o tym z Thorvaldem?}{}{5}{gf1058 1}{35}{ }
+{27}{Tak jak powinno być. Kobiety to nic innego jak własność.}{1}{5}{}{190}{re-10 }
+{28}{To straszne. Czy można coś na to poradzić?}{}{5}{}{45}{ }
+{34}{E:}{}{1}{}{0}{lf1 1 }
+{35}{Thorvald nie zechce mnie wysłuchać. Zajmuje się tylko sprawami mężczyzn. Kobiety go nie obchodzą. W końcu jest krasnoludem.}{Thorvald nie zechce mnie wysłuchać. Zajmuje się tylko sprawami mężczyzn. Kobiety go nie obchodzą. W końcu jest krasnoludem.}{}{}{}{ }
+{36}{Czy próbujesz, pani, znieważyć mą rasę?}{}{5}{ra2}{200}{ }
+{37}{To straszne. Czy można coś na to poradzić?}{}{5}{}{45}{ }
+{38}{Jeśli Thorvald nie może nic dla ciebie zrobić, to ja także. Do widzenia.}{}{5}{}{0}{lf1 1 }
+{45}{[Rozgląda się, by sprawdzić, czy nikt nie usłyszy tego, co właśnie zamierza ci powiedzieć.] Jest na tej wyspie koczownicze plemię kobiet, które zrzuciły kajdany, w które ci mężczyźni próbowali je zakuć. Jeżeli udałoby mi się stąd uciec, sądzę, że pozwoliłyby mi się do nich przyłączyć.}{[Rozgląda się, by sprawdzić, czy nikt nie usłyszy tego, co właśnie zamierza ci powiedzieć.] Jest na tej wyspie koczownicze plemię kobiet, które zrzuciły kajdany, w które ci mężczyźni próbowali je zakuć. Jeżeli udałoby mi się stąd uciec, sądzę, że pozwoliłyby mi się do nich przyłączyć.}{}{}{}{qu1074 1, gf2135 1 }
+{46}{Jak mogę ci pomóc?}{}{5}{}{55}{ }
+{47}{Nie interesują mnie twoje kłopoty. Do widzenia.}{}{5}{}{0}{lf1 1 }
+{55}{Jeżeli porozmawiałbyś z ich przywódczynią, Lorrią, to może by mnie odbiły.}{Jeżeli porozmawiałabyś z ich przywódczynią, Lorrią, to może by mnie odbiły.}{}{}{}{ }
+{56}{Ile mi zapłacisz za pomoc?}{}{5}{}{65}{ }
+{57}{Z przyjemnością ci pomogę.}{}{5}{}{75}{lf3 1, qu1074 2 }
+{65}{Nie mam niczego, co mogłabym panu dać. Jedyne, co posiadam, to ten zardzewiały medalik z podobizną mojej matki. Miałam nadzieję, że obudzi się w panu współczucie i pomoże mi pan się wydostać z tej straszliwej opresji.}{Nie mam niczego, co mogłabym pani dać. Jedyne, co posiadam, to ten zardzewiały medalik z podobizną mojej matki. Miałam nadzieję, że obudzi się w pani współczucie i pomoże mi pani się wydostać z tej straszliwej opresji.}{}{}{}{ }
+{66}{Pomogę ci, jeśli w zamian dasz mi ten medalik.}{}{5}{}{105}{al-10, lf2 1, qu1074 2 }
+{67}{Nie szkodzi. I tak ci pomogę.}{}{5}{}{75}{lf3 1, qu1074 2 }
+{68}{Przykro mi, lecz pomagam wyłącznie w zamian za gratyfikację pieniężną.}{}{5}{}{125}{lf4 1, al-25 }
+{75}{Och, niech bogowie cię błogosławią! Pokaż mi swoją mapę. [Zaznacza punkt na twojej mapie.] O ile mi wiadomo, to tu powinieneś znaleźć ich plemię. Masz tu też białą szarfę, zawiąż ją wokół głowy. Jeśli zobaczą mężczyznę zbliżającego się bez tej opaski, zaatakują go.}{Och, niech bogowie cię błogosławią! Pokaż mi swoją mapę. [Zaznacza punkt na twojej mapie.] O ile mi wiadomo, to tu powinnaś znaleźć ich plemię.}{}{}{}{mm33 }
+{76}{Skąd ty to wszystko wiesz?}{1}{5}{}{85}{in-2811 }
+{77}{Skąd ty to wszystko wiesz?}{0}{5}{}{85}{ }
+{78}{E:}{1}{5}{}{0}{in-2811 }
+{79}{E:}{0}{5}{}{0}{ }
+{85}{Kiedy byłam młodsza, moja matka zwykła opowiadać mi o tych kobietach. Kazała mi uciec i zamieszkać z nimi, jeżeli coś by się jej stało.}{Kiedy byłam młodsza, moja matka zwykła opowiadać mi o tych kobietach. Kazała mi uciec i zamieszkać z nimi, jeżeli coś by się jej stało.}{}{}{}{ }
+{86}{Czemu po prostu stąd nie odejdziesz?}{}{5}{}{95}{ }
+{95}{Nie wolno mi opuszczać osady. Próbowałam już kilkakrotnie, ale zawsze udaje im się mnie złapać. A potem kara... [Zaczyna płakać.]}{Nie wolno mi opuszczać osady. Próbowałam już kilkakrotnie, ale zawsze udaje im się mnie złapać. A potem kara... [Zaczyna płakać.]}{}{}{}{ }
+{96}{Bardzo ci współczuję. Wydostanę cię stąd tak szybko, jak to będzie możliwe.}{}{5}{}{0}{ }
+{97}{Przestań się mazać, łajzo. Wrócę niedługo.}{}{5}{}{0}{re-10, al-10 }
+{105}{Jest dla mnie bardzo cenny, lecz jeśli tyle musi kosztować moja wolność, to niech tak będzie.}{Jest dla mnie bardzo cenny, lecz jeśli tyle musi kosztować moja wolność, to niech tak będzie.}{}{}{}{ }
+{106}{Więc gdzie znajdę to plemię?}{}{5}{}{115}{al-10 }
+{107}{Wiesz, możesz go jednak zatrzymać. Pomogę ci za darmo.}{}{5}{}{75}{al+10, lf2 0, lf3 1 }
+{115}{Pokaż mi swoją mapę. [Zaznacza punkt na twojej mapie.] O ile mi wiadomo, to tu powinieneś znaleźć ich plemię. Masz tu też białą szarfę, zawiąż ją wokół głowy. Jeśli zobaczą mężczyznę zbliżającego się bez tej opaski, zaatakują go natychmiast!}{Pokaż mi swoją mapę. [Zaznacza punkt na twojej mapie.] O ile mi wiadomo, to tu powinnaś znaleźć ich plemię.}{}{}{}{mm33 }
+{116}{Skąd ty to wszystko wiesz?}{1}{5}{}{85}{in-2811 }
+{117}{Skąd ty to wszystko wiesz?}{0}{5}{}{85}{ }
+{118}{E:}{1}{5}{}{0}{in-2811 }
+{119}{E:}{0}{5}{}{0}{ }
+{125}{Mam nadzieję, że pewnego dnia twoje serce zmięknie i przestaniesz dbać wyłącznie o siebie.}{Mam nadzieję, że pewnego dnia twoje serce zmięknie i przestaniesz dbać wyłącznie o siebie.}{}{}{}{ }
+{126}{Masz rację. Muszę się zmienić. Pomogę ci.}{}{5}{}{75}{al+25, lf4 0, lf3 1, qu1074 2 }
+{127}{Nie sądzę. Do widzenia.}{}{5}{}{0}{ }
+{128}{Może pewnego dnia zmiękczę ci głowę tępym narzędziem.}{}{5}{}{155}{re-10 }
+{135}{Cóż, rodziny się nie wybiera. To nie twoja wina, że twoi rodzice pochodzili z najniższych klas.}{Cóż, rodziny się nie wybiera. To nie twoja wina, że twoi rodzice pochodzili z najniższych klas.}{}{}{}{ }
+{136}{Dziękuję, że rozumiesz moje nieszczęśliwe położenie.}{}{5}{}{145}{re+10 }
+{137}{Słuchaj, niewdzięczna dziwko. Wracam, by ci pomóc.}{}{5}{gf2136 1, qb1074 2}{260}{ }
+{138}{Na twoje nieszczęście niższe klasy mają skłonności mordercze.}{}{5}{}{155}{re-10 }
+{144}{E:}{}{5}{}{0}{ }
+{145}{Proszę bardzo.}{Proszę bardzo.}{}{}{}{ }
+{146}{Czy mogę spytać, co robi tu ktoś taki jak ty?}{}{5}{lf7 0}{15}{lf7 1 }
+{147}{Wracam, by pomóc ci uciec.}{}{5}{gf2136 1, qb1074 2}{220}{ }
+{154}{E:}{}{5}{}{0}{ }
+{155}{Grozisz mi? Ostrzegam cię, psie, mogę wydawać się delikatną, bezbronną kobietą, lecz musiałam walczyć, by tu przeżyć! Zostaw mnie w spokoju, głupcze. Nie mam ci nic więcej do powiedzenia.}{Grozisz mi? Ostrzegam cię, bestio, mogę wydawać się delikatną, bezbronną kobietą, lecz musiałam walczyć, by tu przeżyć!}{}{}{}{ }
+{156}{Zobaczymy, czy umiesz się bronić, lafiryndo!}{}{5}{}{0}{fl 271 ,co}
+{157}{E:}{}{5}{}{0}{ }
+{165}{Zechce mi pan wybaczyć. Niesłusznie sądziłam, że pochodzi pan z niższych sfer. Tak mi wstyd. W czym mogę panu pomóc?}{Zechce mi pani wybaczyć. Niesłusznie sądziłam, że pochodzi pani z niższych sfer. Tak mi wstyd. W czym mogę pani pomóc?}{}{}{}{ }
+{166}{Czy mogę spytać, co robi tu ktoś taki jak ty?}{}{5}{}{15}{ }
+{167}{Wracam, by pomóc ci uciec.}{}{5}{gf2136 1, qb1074 2}{220}{ }
+{168}{E:}{}{5}{}{0}{ }
+{175}{O, śliniący się debil! Obrzydliwe! Odczep się ode mnie, troglodyto!}{O, śliniąca się kretynka! Obrzydliwe! Odczep się ode mnie, troglodytko!}{}{}{}{ }
+{176}{Uga.}{}{-4}{}{0}{ }
+{180}{Dlaczego musi mnie pan obrażać? Czy nie ma pan za grosz przyzwoitości?}{Dlaczego musi mnie pani obrażać? Czy nie ma pani za grosz przyzwoitości?}{}{}{}{ }
+{181}{Proszę mi wybaczyć. Opowiadała mi pani o swoim życiu?}{}{5}{}{25}{ }
+{182}{Nie, nie mam. A ty jesteś brzydka. I zaraz umrzesz.}{}{5}{}{155}{re-10 }
+{190}{Nie zdawałam sobie sprawy, że jest pan jednym z "nich". Nie mam panu nic więcej do powiedzenia.}{Nie zdawałam sobie sprawy, że jest pani jedną z "nich". Nie mam pani nic więcej do powiedzenia.}{}{}{}{ }
+{191}{Proszę, zechciej mi wybaczyć. Czy jest coś, co można zrobić, by ci pomóc?}{}{5}{}{45}{ }
+{192}{Zaczniesz traktować ważniejszych od siebie z szacunkiem albo nauczę cię moresu!}{}{5}{}{155}{ }
+{193}{Trudno. Do widzenia, proszę pani.}{}{5}{}{0}{lf5 1 }
+{200}{Ależ w żadnym razie nie to było moim zamiarem, drogi panie. Po prostu natura krasnoludzkich kobiet otoczona jest taką aurą tajemniczości, że trudno wyrobić sobie o nich zdanie.}{Ależ w żadnym razie nie to było moim zamiarem, droga pani. Po prostu natura krasnoludzkich kobiet otoczona jest taką aurą tajemniczości, że trudno wyrobić sobie o nich zdanie.}{}{}{}{ }
+{201}{Rozumiem. A więc co można uczynić w twojej sprawie?}{}{5}{}{45}{ }
+{202}{Krasnoludzkie kobiety są stokroć piękniejsze od was, paskudni ludzie.}{}{5}{}{210}{re-10 }
+{210}{Dlaczego musi mnie pan obrażać? Czy nie ma pan za grosz przyzwoitości?}{Dlaczego musi mnie pani obrażać? Czy nie ma pani za grosz przyzwoitości?}{}{}{}{ }
+{211}{Proszę mi wybaczyć. Cóż więc można uczynić w pani sprawie?}{}{5}{}{45}{ }
+{212}{Nie, nie mam. A ty jesteś brzydka. I zaraz umrzesz.}{}{5}{}{155}{re-10 }
+{220}{Rozmawiałeś z Lorrią? Nie zamierzają same mnie uratować?}{Rozmawiałaś z Lorrią? Nie zamierzają same mnie uratować?}{}{}{}{ }
+{221}{Nie chcą mieć do czynienia z tymi, które nie są w stanie zadbać o siebie same.}{}{5}{}{230}{ }
+{230}{[Wygląda na przygnębioną.] Chyba mają rację. Jeżeli chcę być wśród nich mile widziana, powinnam być w stanie sama wyrwać się z więzów.}{[Wygląda na przygnębioną.] Chyba mają rację. Jeżeli chcę być wśród nich mile widziana, powinnam być w stanie sama wyrwać się z więzów.}{}{}{}{ }
+{233}{Proszę, pozwól mi ci pomóc. Wędrówka do ich obozu jest niebezpieczna.}{}{5}{lf3 1}{262}{ }
+{234}{Proszę, pozwól mi ci pomóc. Wędrówka do ich obozu jest niebezpieczna.}{}{5}{lf2 1}{250}{ }
+{235}{Oto pistolet, który dały mi dla ciebie.}{}{5}{in2013, lf3 1}{241}{qu1074 4, in2013 }
+{236}{Oto pistolet, który dały mi dla ciebie.}{}{5}{in2013, lf2 1}{246}{in2013 }
+{237}{Cóż, powodzenia.}{}{5}{lf3 1}{241}{qu1074 4, al-25 }
+{238}{Cóż, powodzenia.}{}{5}{lf2 1}{246}{al-25 }
+{241}{Dziękuję ci, dobry panie.}{Dziękuję ci, dobra kobieto.}{}{}{}{or 0 }
+{242}{Powodzenia.}{}{5}{}{-33}{ }
+{246}{Oto medalik, który obiecałam panu w zamian za pomoc.}{Oto medalik, który obiecałam pani w zamian za pomoc.}{}{}{}{in -2812, qu1074 4, or 0 }
+{247}{Dziękuję. Do widzenia.}{}{5}{}{-33}{ }
+{250}{Zrobiłbyś to dla mnie? Ogromnie ci dziękuję i pokornie przyjmuję twą pomoc. Och, a tu jest medalik, który ci obiecałam.}{Zrobiłabyś to dla mnie? Ogromnie ci dziękuję i pokornie przyjmuję twą pomoc. Och, a tu jest medalik, który ci obiecałam.}{}{}{}{in-2812, qu1074 4 }
+{251}{Chodź ze mną. A to pistolet, który dały mi dla ciebie.}{}{5}{in2013}{390}{in2013, jo1 255}
+{252}{Chodź ze mną. Znajdę jakiś sposób, by cię stąd wydostać.}{}{5}{}{390}{jo1 255}
+{255}{Jeszcze raz ci dziękuję, panie.}{Jeszcze raz ci dziękuję, dobra kobieto.}{}{}{}{or 0 }
+{256}{Nie ma za co.}{}{5}{}{0}{ }
+{260}{Przepraszam pana za moją zuchwałość. Lecz proszę powiedzieć, czy rozmawiał pan z Lorrią? Nie zamierzają same mnie uratować?}{Przepraszam panią za moją zuchwałość. Lecz proszę powiedzieć, czy rozmawiała pani z Lorrią? Nie zamierzają same mnie uratować?}{}{}{}{ }
+{261}{Nie chcą mieć do czynienia z tymi, które nie są w stanie zadbać o siebie same.}{}{5}{}{230}{ }
+{262}{Zrobiłbyś to dla mnie? Ogromnie ci dziękuję i pokornie przyjmuję twoją pomoc.}{Zrobiłabyś to dla mnie? Ogromnie ci dziękuję i pokornie przyjmuję twoją pomoc.}{}{}{}{qu1074 4 }
+{263}{Chodź ze mną. A to pistolet, który mi dały dla ciebie.}{}{5}{in2013}{390}{in2013, jo1 255}
+{264}{Chodź ze mną. Znajdę jakiś sposób, by cię stąd wydostać.}{}{5}{}{390}{jo1 255}
+{270}{Nie mam zamiaru rozmawiać z taką kanalią jak pan!}{Nie mam zamiaru rozmawiać z taką ladacznicą jak pani!}{}{}{}{ }
+{271}{Mam już dość ciebie i twojej mordy. Zdychaj!}{Mam już dosyć ciebie i twojej mordy. Zdychaj!}{}{}{}{ }
+{275}{Chciałabym ci podziękować za to, że pomogłeś mi się wyrwać z tego strasznego miejsca.}{Chciałabym ci podziękować za to, że pomogłaś mi się wyrwać z tego strasznego miejsca.}{}{}{}{fp, al+75, lf10 1, qu1074 4, lv }
+{276}{Jesteś pewna, że dasz tu sobie radę?}{}{5}{}{285}{ }
+{277}{Nie ma za co. Będę już ruszać.}{}{5}{}{-54}{lf10 1 }
+{285}{Nic nie może być gorsze od tego, co musiałam znosić w osadzie.}{Nic nie może być gorsze od tego, co musiałam znosić w osadzie.}{}{}{}{ }
+{286}{Żegnaj. Powodzenia.}{}{5}{}{-54}{lf10 1 }
+{295}{Dziękuję za pomoc.}{Dziękuję za pomoc.}{}{}{}{ }
+{300}{Proszę, spiesz się! Dłużej już tu nie wytrzymam.}{Proszę, spiesz się! Dłużej już tu nie wytrzymam.}{}{}{}{ }
+{301}{Och, em... [ukradkiem spogląda na Thorvalda]. Nie mam panu absolutnie nic do powiedzenia. Do widzenia.}{Och, em... [ukradkiem spogląda na Thorvalda]. Nie mam pani absolutnie nic do powiedzenia. Do widzenia.}{}{}{}{ }
+{310}{Nie chcę, żebyś miał przeze mnie jakieś kłopoty. Pójdę już sobie.}{Nie chcę, żebyś miała przeze mnie jakieś kłopoty. Pójdę już sobie.}{}{}{}{ }
+{320}{Czy znalazłeś jakiś sposób, by mi pomóc?}{Czy znalazłaś jakiś sposób, by mi pomóc?}{}{}{}{ }
+{321}{Wydostanę cię stąd, nawet jeśli trzeba będzie zabić wszystkich strażników!}{}{5}{}{0}{jo1 325}
+{322}{N:}{}{5}{}{0}{ }
+{325}{Mam nadzieję, że do tego nie dojdzie, ale jeśli sądzisz, że masz szansę mnie stąd wydostać, to z tobą pójdę.}{Mam nadzieję, że do tego nie dojdzie, ale jeśli sądzisz, że masz szansę mnie stąd wydostać, to z tobą pójdę.}{}{}{}{ }
+{326}{Chodźmy więc.}{}{5}{}{0}{ }
+{335}{Czego sobie życzysz?}{Czego sobie życzysz?}{}{}{}{ }
+{339}{[Wydaj polecenia.]}{}{1}{}{356}{ }
+{340}{B:}{}{1}{}{346}{ }
+{345}{E:}{}{1}{}{0}{ }
+{346}{Chcesz czegoś jeszcze?}{Chcesz czegoś jeszcze?}{}{}{}{ }
+{349}{[Wydaj polecenia.]}{}{1}{}{356}{ }
+{350}{B:}{}{1}{}{346}{ }
+{355}{E:}{}{1}{}{0}{ }
+{356}{Co chcesz, żebym zrobiła?}{Co chcesz, żebym zrobiła?}{}{}{}{ }
+{357}{Odsuń się trochę.}{}{1}{}{0}{so }
+{358}{Zbliż się.}{}{1}{}{0}{sc }
+{359}{Zaczekaj tu.}{}{1}{wa 0}{0}{wa, fl 365}
+{360}{Chodźmy.}{}{1}{wa 1}{0}{jo1 346}
+{361}{Odłącz się.}{}{1}{gf2143 1}{366}{lf2 1,lv }
+{362}{Odłącz się.}{}{1}{gf2143 0}{0}{lv, fl 378}
+{364}{[Z powrotem]}{}{1}{}{346}{ }
+{365}{Zaczekam tutaj na ciebie.}{Zaczekam tutaj na ciebie.}{}{}{}{ }
+{366}{Dziękuję, że uwolniłeś mnie z tego obozu. Ruszam szukać koczowniczych kobiet, jako że najwyraźniej nie życzysz sobie, bym dłużej ci towarzyszyła.}{Dziękuję, że uwolniłaś mnie z tego obozu. Ruszam szukać koczowniczych kobiet, jako że najwyraźniej nie życzysz sobie, bym dłużej ci towarzyszyła.}{}{}{}{ }
+{367}{Powodzenia.}{}{5}{}{-24}{ }
+{375}{To twoje kręcenie się w kółko świadczy, że raczej nie zamierzasz doprowadzić mnie do wykluczonych kobiet, żebym mogła do nich dołączyć. Ruszam więc sama. Dziękuję za pomoc w ucieczce i tak dalej.}{To twoje kręcenie się w kółko świadczy, że raczej nie zamierzasz doprowadzić mnie do wykluczonych kobiet, żebym mogła do nich dołączyć. Ruszam więc sama. Dziękuję za pomoc w ucieczce i tak dalej.}{}{}{}{ }
+{376}{Powodzenia.}{}{5}{}{-24}{ }
+{378}{Do widzenia.}{Do widzenia.}{}{}{}{ }
+{379}{Śmierć ciemiężycielom!}{Śmierć ciemiężycielom!}{}{}{}{ }
+{380}{Dziękuję, że zabrałeś mnie z tej okropnej wyspy. Nigdy nawet nie ośmieliłam się marzyć o prawdziwej wolności.}{Dziękuję, że zabrałaś mnie z tej okropnej wyspy. Nigdy nawet nie ośmieliłam się marzyć o prawdziwej wolności.}{}{}{}{lf10 1, qu1074 4 }
+{381}{Nie ma za co. Powodzenia.}{}{5}{}{0}{ }
+{390}{To wszystko?}{To wszystko?}{}{}{}{or 0 }
+{391}{Cóż, oto pistolet, który dały mi dla ciebie.}{}{5}{in2013}{-33}{ in2013 }
+{392}{Tak. Do widzenia, proszę pani.}{}{5}{}{-33}{ }
+{400}{Dziękuję, że mnie tu przyprowadziłeś. Nigdy nie zapomnę tego, jak mi pomogłeś.}{Dziękuję, że mnie tu przyprowadziłaś. Nigdy nie zapomnę tego, jak mi pomogłaś.}{}{}{}{lf10 1, qu1074 4 }
+{401}{Nie ma sprawy. Powodzenia.}{}{5}{}{-54}{ }
+{409}{[Wybucha płaczem, szlochając bez opamiętania.]}{[Wybucha płaczem, szlochając bez opamiętania.]}{}{}{}{ }
+

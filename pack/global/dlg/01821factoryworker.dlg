@@ -1,0 +1,284 @@
+{1}{Uff!}{Uff!}{}{}{}{}
+{2}{Co robisz, orku?}{}{5}{ra3}{11}{}
+{3}{Co robisz?}{}{5}{ra7}{65}{}
+{4}{Co robisz, orku?}{}{5}{re 41, ra-3, ra-7}{59}{}
+{5}{Co robisz, orku?}{}{5}{re -40, ra-3, ra-7}{35}{}
+{6}{Co ork robić?}{}{-4}{ra3}{11}{}
+{7}{Co ty robić, ork?}{}{-4}{ra7}{65}{}
+{8}{Co ork robić?}{}{-4}{re 41, ra-3, ra-7}{59}{}
+{9}{Co ork robić?}{}{-4}{re -40, ra-3, ra-7}{35}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Co ja robić? Ja pracować, głupi szpiczastouchy. A na co wygląda?}{Co ja robić? Ja pracować, głupia szpiczastoucha. A na co wygląda?}{}{}{}{}
+{12}{Twoje chamstwo jest takie charakterystyczne dla twojej rasy...}{}{5}{}{17}{}
+{13}{Praca? Więc płacą orkom?}{}{5}{}{21}{}
+{14}{Ty niemiły... jak wszystko orki.}{}{-4}{}{17}{}
+{15}{Oni płacić orkom?}{}{-4}{}{21}{}
+{16}{F:}{}{1}{}{0}{}
+{17}{Ba! Ja nie musieć z tobą rozmawiać. Ja mieć praca do wykonania. Ja iść.}{Ba! Ja nie musieć z tobą rozmawiać. Ja mieć praca do wykonania. Ja iść.}{}{}{}{}
+{18}{Więc płacą orkom za pracę?}{}{5}{}{21}{}
+{19}{Ty dostawać płaca za praca?}{}{-4}{}{21}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{[Gniewny pomruk] Raczej niewolnicza płaca... tak mało monet.}{[Gniewny pomruk] Raczej niewolnicza płaca... tak mało monet.}{}{}{}{}
+{22}{Mam nadzieję! Nie cierpię patrzeć, jak pieniądze marnują się na takich leni.}{}{5}{}{}{re-2, fl 27}
+{23}{Czy nie płacą ci uczciwej pensji?}{}{5}{}{29}{}
+{24}{Aaa... to być dobrze. Nie marnować monet. Leniwe orki.}{}{-4}{}{}{re-2, fl 27}
+{25}{Oni nie płacić dobrze za praca?}{}{-4}{}{29}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Wstrętny elfie! Zostaw samego! Ja pracować.}{Wstrętna elfko! Zostaw samego! Ja pracować.}{}{}{}{}
+{28}{[Ryk] Nie chcieć litości od elfów! Zostawić samego! Ja teraz pracować!}{[Ryk] Nie chcieć litości od elfów! Zostawić samego! Ja teraz pracować!}{}{}{}{}
+{29}{Nie. Nie płacić dobrze. Źle traktować. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce.}{Nie. Nie płacić dobrze. Traktować źle. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce.}{}{}{}{}
+{30}{To okropne! Zasługujesz na uczciwe traktowanie. Przykro mi.}{}{5}{}{}{re +3, fl 28}
+{31}{Dobrze. Właśnie tak powinno się traktować orki.}{}{5}{}{}{re-3, fl 27}
+{32}{To źle! Oni musieć być dobrzy dla ty. Przykro.}{}{-4}{}{}{re +3, fl 28}
+{33}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 27}
+{34}{E:}{}{1}{}{0}{}
+{35}{Co ja robić? Ja pracować... A na co to wyglądać? ...Ty głupi?}{Co ja robić? Ja pracować... A na co to wyglądać? ...Ty głupia?}{}{}{}{}
+{36}{Wygląda na to, że tylko stoisz i nic nie robisz, leniwy orku.}{}{5}{}{41}{}
+{37}{Praca? Więc płacą orkom?}{}{5}{}{45}{}
+{38}{Hem... wyglądać że ty nic nie robić. Leniwy ork.}{}{-4}{}{41}{}
+{39}{Oni płacić orkom?}{}{-4}{}{45}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Ba! Nie musieć z tobą rozmawiać. Ja mieć praca. Ja iść.}{Ba! Ja nie musieć z tobą rozmawiać. Ja mieć praca. Ja iść.}{}{}{}{}
+{42}{Płacą orkom za pracę?}{}{5}{}{45}{}
+{43}{Ty dostawać płaca za praca?}{}{-4}{}{45}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{[Gniewny pomruk] Raczej niewolnicza płaca... monet tak mało.}{[Gniewny pomruk] Raczej niewolnicza płaca... monet tak mało.}{}{}{}{}
+{46}{Mam nadzieję! Nie znoszę patrzeć, jak pieniądze marnują się na takich leniuchów.}{}{5}{}{}{re-3, fl 52}
+{47}{Nie płacą ci uczciwej pensji?}{}{5}{}{53}{}
+{48}{Ach... to dobrze. Nie marnować pieniędzy. Leniwe orki.}{}{-4}{}{}{re-3, fl 52}
+{49}{Oni nie płacić dobrze za praca?}{}{-4}{}{53}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{[Warknięcie] Nie trzeba litości! Zostawić samego! Ja teraz pracować!}{[Warknięcie] Nie trzeba litości! Zostawić samego! Ja teraz pracować!}{}{}{}{}
+{52}{Zostawić samego! Ja pracować.}{Zostawić samego! Ja pracować.}{}{}{}{}
+{53}{Nie. Nie płacić dobrze. Traktować źle. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce.}{Nie. Nie płacić dobrze. Traktować źle. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce.}{}{}{}{}
+{54}{To okropne! Zasługujesz na uczciwe traktowanie. Przykro mi.}{}{5}{}{}{re +3, fl 51}
+{55}{Dobrze. Właśnie tak powinno się traktować orki.}{}{5}{}{}{re-3, fl 52}
+{56}{To źle! Oni musieć być dobrzy dla ty. Przykro.}{}{-4}{}{}{re +3, fl 51}
+{57}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 52}
+{58}{E:}{}{1}{}{0}{}
+{59}{Ork pracować... Pracować ciężko.}{Ork pracować... Pracować ciężko.}{}{}{}{}
+{60}{Pracujesz w fabryce? Płacą ci za pracę tutaj?}{}{5}{}{45}{}
+{61}{Praca? Więc płacą orkom za pracę?}{}{5}{}{45}{}
+{62}{Ty pracować tu? Dostawać dużo monet?}{}{-4}{}{45}{}
+{63}{Oni płacić orkom?}{}{-4}{}{45}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Ork pracować... Pracować ciężko... Dumny, że ciężko pracować.}{Ork pracować... Pracować ciężko... Dumny, że ciężko pracować.}{}{}{}{}
+{66}{Pracujesz w fabryce? Płacą ci za pracę tutaj?}{}{5}{}{77}{}
+{67}{Praca? Więc płacą orkom za pracę?}{}{5}{}{71}{}
+{68}{Ty pracować tu?}{}{-4}{}{77}{}
+{69}{Oni płacić orkom?}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{[Gniewny pomruk] Raczej niewolnicza płaca... monet tak mało.}{[Gniewny pomruk] Raczej niewolnicza płaca... monet tak mało.}{}{}{}{}
+{72}{Czystej krwi orki są leniwe. Wiem to. Nie zasługujesz na wiele pieniędzy.}{}{5}{}{}{re-3, fl 84}
+{73}{Nie płacą ci uczciwej pensji?}{}{5}{}{85}{}
+{74}{Orki leniwe. Ja wiedzieć. To dobrze ty nie dostawać monety.}{}{-4}{}{}{re-3, fl 84}
+{75}{Oni nie płacić dobrze za praca?}{}{-4}{}{85}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Niedobre miejsce. Mało pieniędzy. Dużo pracy. Bardzo ciężkiej. Człowiek źle traktować. Myśleć ork głupi... Ty wiedzieć. Mieć krew orka. Wiedzieć ork silny. Ork mądry.}{Niedobre miejsce. Mało pieniędzy. Dużo pracy. Bardzo ciężkiej. Człowiek źle traktować. Myśleć ork głupi... Ty wiedzieć. Mieć krew orka. Wiedzieć ork silny. Ork mądry.}{}{}{}{}
+{78}{Nie płacą ci uczciwej pensji, bo jesteś orkiem?}{}{5}{}{85}{}
+{79}{Płynie we mnie krew orków... ale z mojego doświadczenia wynika, że orki są głupie.}{}{5}{}{}{re-3, fl 84}
+{80}{Oni nie płacić ork dobrze za praca?}{}{-4}{}{85}{}
+{81}{Ja mieć krew orka, ale ja nie znać orków... Może oni mieć racja.}{}{-4}{}{}{re-3, fl 84}
+{82}{E:}{}{1}{}{0}{}
+{83}{Ty nie być smutny. My mieć plan. Niedługo dorwać ich! Wtedy oni nie być źli dla orki. Wiedzieć my silni... wiedzieć my mądrzy! Zostawić samego! Ja pracować... Szef przyjść.}{Ty nie być smutna. My mieć plan. Niedługo dorwać ich! Wtedy oni nie być źli dla orki. Wiedzieć my silni... wiedzieć my mądrzy! Zostawić samego! Ja pracować... Szef przyjść.}{}{}{}{}
+{84}{Iść! Ty nas wstydzić! Ja teraz pracować. Nie potrzebować cię, mieszańcu.}{Iść! Ty nas wstydzić! Ja teraz pracować. Nie potrzebować cię, mieszańcu.}{}{}{}{}
+{85}{Nie. Nie płacić dobrze. Traktować źle. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce. Nie mówić orkom, żeby tu przychodzić.}{Nie. Nie płacić dobrze. Traktować źle. Jak niewolnik... nie móc odejść. [Warknięcie] To złe miejsce. Nie mówić orkom, żeby tu przychodzić.}{}{}{}{}
+{86}{To okropne! Zasługujesz na uczciwe traktowanie. Przykro mi.}{}{5}{}{}{re +3, fl 83}
+{87}{Dobrze. Właśnie tak powinno się traktować okrutne orki.}{}{5}{}{}{re-3, fl 84}
+{88}{To źle! Oni musieć być dobrzy dla ty. Przykro.}{}{-4}{}{}{re +3, fl 83}
+{89}{Dobrze. Tak powinno traktować dzikie orki.}{}{-4}{}{}{re-3, fl 84}
+{90}{E:}{}{1}{}{0}{}
+{91}{Uff!}{Uff!}{}{}{}{}
+{92}{Czemu tu jesteś, orku?}{}{5}{ra3}{101}{}
+{93}{Czemu tu jesteś?}{}{5}{ra7}{142}{}
+{94}{Czemu tu jesteś, orku?}{}{5}{re 41, ra-3, ra-7}{138}{}
+{95}{Czemu tu jesteś, orku?}{}{5}{re -40, ra-3, ra-7}{114}{}
+{96}{Czemu ork tu?}{}{-4}{ra3}{101}{}
+{97}{Czemu ty tu, orku?}{}{-4}{ra7}{142}{}
+{98}{Czemu ork tu?}{}{-4}{re 41, ra-3, ra-7}{138}{}
+{99}{Czemu ork tu?}{}{-4}{re -40, ra-3, ra-7}{114}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Czemu szpiczastouchy zawracać mnie głowę? Ja pracować. [Warknięcie] Idź stąd!}{Czemu szpiczastouchy zawracać mnie głowę? Ja pracować. [Warknięcie] Idź stąd!}{}{}{}{}
+{102}{Nie zdarzyło mi się jeszcze spotkać orka o dobrych manierach. Ty nie jesteś wyjątkiem.}{}{5}{}{107}{}
+{103}{Praca? A jakaż to praca jest odpowiednia dla orka?}{}{5}{}{111}{}
+{104}{Wszystkie orki chamy.}{}{-4}{}{107}{}
+{105}{Praca? Jaka praca robić ork?}{}{-4}{}{111}{}
+{106}{F:}{}{1}{}{0}{}
+{107}{[Warknięcie] Ja nie rozmawiać z elf!}{[Warknięcie] Ja nie rozmawiać z elf!}{}{}{}{}
+{108}{I:}{}{5}{}{}{re-3, fl 110}
+{109}{E:}{}{1}{}{0}{}
+{110}{Głupi elf! Zostawić samego! Ja pracować.}{Głupi elf! Zostawić samego! Ja pracować.}{}{}{}{}
+{111}{Ba! Coś czego nie zrobić żaden elf! Za dużo techniki dla głupich szpiczastouchych!}{Ba! Coś czego nie zrobić żaden elf! Za dużo techniki dla głupich szpiczastouchych!}{}{}{}{}
+{112}{I:}{}{1}{}{}{re-3, fl 110}
+{113}{E:}{}{1}{}{0}{}
+{114}{Ty nie widzieć? Ja pracować.}{Ty nie widzieć? Ja pracować.}{}{}{}{}
+{115}{Ty? Praca? Ha! To dopiero. Jesteś na to za głupi.}{}{5}{}{}{re-3, fl 130}
+{116}{Tak. Przykro mi. Co robisz?}{}{5}{}{120}{}
+{117}{Praca? Ty za głupi na praca, ork.}{}{-4}{}{}{re-3, fl 130}
+{118}{Eee... taaa. Przykro. Co ty robić?}{}{-4}{}{120}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Techniczna praca. Pracować ciężko. Dostawać pieniądze.}{Techniczna praca. Pracować ciężko. Dostawać pieniądze.}{}{}{}{}
+{121}{Płacą ci?}{}{5}{}{124}{}
+{122}{Dostajesz pieniądze?}{}{-4}{}{124}{}
+{123}{E:}{}{1}{}{0}{}
+{124}{[Warknięcie] Tak. Ale niewiele. Pracować ciężko, pracować długo, mało pieniędzy.}{[Warknięcie] Tak. Ale niewiele. Pracować ciężko, pracować długo, mało pieniędzy.}{}{}{}{}
+{125}{Dobrze. Miło słyszeć, że pilnują, żebyście wy, orki, pamiętali, gdzie wasze miejsce.}{}{5}{}{}{re-3, fl 130}
+{126}{Nie płacą ci uczciwej pensji? To okropne!}{}{5}{}{132}{}
+{127}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 130}
+{128}{Oni tobie źle płacić? To nie w porządku.}{}{-4}{}{132}{}
+{129}{E:}{}{1}{}{0}{}
+{130}{I:}{I:}{}{}{}{}
+{131}{[Warknięcie] Może. Ty idź. Ja teraz pracować.}{[Warknięcie] Może. Ty idź. Ja teraz pracować.}{}{}{}{}
+{132}{Taa. Oni źli dla orki. Orki nieszczęśliwe.}{Taa. Oni źli dla orki. Orki nieszczęśliwe.}{}{}{}{}
+{133}{Może powinniście założyć związek zawodowy czy coś w tym rodzaju?}{}{5}{}{}{re +3, fl 131}
+{134}{Dobrze. Orki nie powinny być szczęśliwe.}{}{5}{}{}{re-3, fl 130}
+{135}{Może ork pogadać z szef, zrobić lepiej.}{}{-4}{}{}{re +3, fl 131}
+{136}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 130}
+{137}{E:}{}{1}{}{0}{}
+{138}{Ork tu pracować. Robić dobre techniczne rzeczy. Dostawać pieniądze.}{Ork tu pracować. Robić dobre techniczne rzeczy. Dostawać pieniądze.}{}{}{}{}
+{139}{Płacą ci za twoją pracę?}{}{5}{}{124}{}
+{140}{Dostajesz pieniądze?}{}{-4}{}{124}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Ork tu pracować. Robić dobre techniczne rzeczy. Dostawać pieniądze.}{Ork tu pracować. Robić dobre techniczne rzeczy. Dostawać pieniądze.}{}{}{}{}
+{143}{Płacą ci za twoją pracę?}{}{5}{}{146}{}
+{144}{Dawać ork monety?}{}{-4}{}{146}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{[Warknięcie] Tak. Ale niewiele. Pracować ciężko, pracować długo, mało pieniędzy.}{[Warknięcie] Tak. Ale niewiele. Pracować ciężko, pracować długo, mało pieniędzy.}{}{}{}{}
+{147}{Dobrze. Miło słyszeć, że pilnują, żebyście wy, orki, pamiętali, gdzie wasze miejsce.}{}{5}{}{}{re-3, fl 153}
+{148}{Nie płacą ci uczciwej pensji? To okropne!}{}{5}{}{154}{}
+{149}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 153}
+{150}{Oni tobie źle płacić? To nie w porządku.}{}{-4}{}{154}{}
+{151}{E:}{}{1}{}{0}{}
+{152}{[Chrząkając] Może to dobrze. Któregoś dnia... Ty mądry. Dobra krew orka w ty. Ja teraz pracować. Cześć.}{[Chrząkając] Może to dobrze. Któregoś dnia... Ty mądra. Dobra krew orka w ty. Ja teraz pracować. Cześć.}{}{}{}{}
+{153}{[Rycząc] Brudny mieszańcu! Ty przynosić wstyd całej rasie orków! Idź sobie... ty być bezwartościowy śmieć.}{[Rycząc] Brudny mieszańcu! Ty przynosić wstyd całej rasie orków! Idź sobie... ty być bezwartościowy śmieć.}{}{}{}{}
+{154}{Taa. Oni źli dla orki. Orki nieszczęśliwe.}{Taa. Oni źli dla orki. Orki nieszczęśliwe.}{}{}{}{}
+{155}{Może powinniście założyć związek zawodowy czy coś w tym rodzaju?}{}{5}{}{}{re +3, fl 152}
+{156}{Dobrze. Orki nie powinny być szczęśliwe.}{}{5}{}{}{re-3, fl 153}
+{157}{Może ork pogadać z szef, zrobić lepiej.}{}{-4}{}{}{re +3, fl 152}
+{158}{Dobrze. Tak powinno traktować orki.}{}{-4}{}{}{re-3, fl 153}
+{159}{E:}{}{1}{}{0}{}
+{160}{Uff!}{Uff!}{}{}{}{}
+{161}{Mam parę pytań, orku.}{}{5}{ra3}{168}{}
+{162}{Witaj orku. Mam parę pytań.}{}{5}{ra7}{204}{}
+{163}{Mam parę pytań, orku.}{}{5}{ra-3, ra-7}{186}{}
+{164}{Ja zapytać o coś chamski ork!}{}{-4}{ra3}{168}{}
+{165}{Ja zapytać o coś, orku?}{}{-4}{ra7}{204}{}
+{166}{Ja zapytać o coś chamski ork!}{}{-4}{ra-3, ra-7}{186}{}
+{167}{E:}{}{1}{}{0}{}
+{168}{Nie! Gupi elf zrobić orkowi problemy! Idź sobie!}{Nie! Gupia elfka zrobić orkowi problemy! Idź sobie!}{}{}{}{}
+{169}{Problemy? Jak mogę ci narobić problemów?}{}{5}{}{174}{}
+{170}{To mogłaby być dobra zabawa narobić orkowi kłopotów...}{}{5}{}{178}{}
+{171}{Pro-blemy? Jak ja zrobić problemy?}{}{-4}{}{174}{}
+{172}{Ha! Ja chcieć ork mieć problemy...}{}{-4}{}{178}{}
+{173}{F:}{}{1}{}{0}{}
+{174}{Zostaw mnie w spokoju, zły elfie!}{Zostaw mnie w spokoju, zła elfko!}{}{}{}{}
+{175}{Phi! W jakie kłopoty mógłbyś przeze mnie wpaść?}{}{5}{}{178}{}
+{176}{Phi! Jakie problemy mieć ork przeze mnie?}{}{-4}{}{178}{}
+{177}{I:}{}{1}{}{}{re-2, fl 184}
+{178}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z elf!}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z elfka!}{}{}{}{}
+{179}{Hmm... To miejsce zaczyna mi się podobać...}{}{5}{}{}{re-2, fl 184}
+{180}{To okropne! Nie mogę uwierzyć że traktują cię w ten sposób!}{}{5}{}{}{fl 185}
+{181}{Hmm... Ja lubić ten miejsce...}{}{-4}{}{}{re-2, fl 184}
+{182}{To źle! Oni nie powinni być w ten sposób dla ork!}{}{-4}{}{}{fl 185}
+{183}{E:}{}{1}{}{0}{}
+{184}{Odejdź, wredny elfie! Ja mieć robotę do zrobienia!}{Odejdź, wredna elfko! Ja mieć robotę do zrobienia!}{}{}{}{}
+{185}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Teraz idź! Brygadzista przyjść!}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Teraz idź! Brygadzista przyjść!}{}{}{}{}
+{186}{Nie! Nie rozmawiać. Wpędzić ork w kłopoty! Idź sobie!}{Nie! Nie rozmawiać. Wpędzić ork w kłopoty! Idź sobie!}{}{}{}{}
+{187}{Kłopoty? Jak mogę ci narobić kłopotów?}{}{5}{}{192}{}
+{188}{To mogłaby być dobra zabawa narobić orkowi kłopotów...}{}{5}{}{196}{}
+{189}{Kło-poty? Jak ja zrobić problemy?}{}{-4}{}{192}{}
+{190}{Ha! Ja chcieć ork mieć kłopoty...}{}{-4}{}{196}{}
+{191}{F:}{}{1}{}{0}{}
+{192}{Zostaw mnie! Ty zły!}{Zostaw mnie! Ty zła!}{}{}{}{}
+{193}{Phi! W jakie kłopoty mógłbyś przeze mnie wpaść?}{}{5}{}{196}{}
+{194}{Phi! Jakie problemy mieć ork przeze mnie?}{}{-4}{}{196}{}
+{195}{I:}{}{1}{}{}{re-2, fl 202}
+{196}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z ty!}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z ty!}{}{}{}{}
+{197}{Hmm... To miejsce zaczyna mi się podobać...}{}{5}{}{}{re-2, fl 202}
+{198}{To okropne! Nie mogę uwierzyć, że traktują cię w ten sposób!}{}{5}{}{}{fl 203}
+{199}{Hmm... Ja lubić ten miejsce...}{}{-4}{}{}{re-2, fl 202}
+{200}{To źle! Oni nie powinni być w ten sposób dla ork!}{}{-4}{}{}{fl 203}
+{201}{E:}{}{1}{}{0}{}
+{202}{Idź sobie! Ja mieć robotę do zrobienia!}{Idź sobie! Ja mieć robotę do zrobienia!}{}{}{}{}
+{203}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Teraz idź! Brygadzista przyjść!}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Teraz idź! Brygadzista przyjść!}{}{}{}{}
+{204}{Nie! Nie rozmawiać. Wpędzić ork w kłopoty! Idź sobie!}{Nie! Nie rozmawiać. Wpędzić ork w kłopoty! Idź sobie!}{}{}{}{}
+{205}{Kłopoty? Jak mogę ci narobić kłopotów?}{}{5}{}{210}{}
+{206}{To mogłaby być dobra zabawa narobić orkowi kłopotów...}{}{5}{}{214}{}
+{207}{Kło-poty? Jak ja zrobić problemy?}{}{-4}{}{210}{}
+{208}{Ha! Ja chcieć ork mieć problemy...}{}{-4}{}{214}{}
+{209}{F:}{}{1}{}{0}{}
+{210}{Zostaw mnie! Durny mieszańcu!}{Zostaw mnie! Durny mieszańcu!}{}{}{}{}
+{211}{Phi! W jakie kłopoty mógłbyś przeze mnie wpaść?}{}{5}{}{214}{}
+{212}{Phi! Jakie problemy mieć ork przeze mnie?}{}{-4}{}{214}{}
+{213}{I:}{}{1}{}{}{re-2, fl 220}
+{214}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z ty, mieszańcu!}{Brygadzista widzieć, że ja nie pracować... ja mieć wielkie kłopoty. Żadna moneta. Żadne jedzenie. Może bicie. Nie... Ork nie mówić z ty, mieszańcu!}{}{}{}{}
+{215}{Hmm... To miejsce zaczyna mi się podobać...}{}{5}{}{}{re-2, fl 220}
+{216}{To okropne! Nie mogę uwierzyć że traktują cię w ten sposób!}{}{5}{}{}{fl 221}
+{217}{Hmm... Ja lubić ten miejsce...}{}{-4}{}{}{re-2, fl 220}
+{218}{To źle! Oni nie powinni być w ten sposób dla ork!}{}{-4}{}{}{fl 221}
+{219}{E:}{}{1}{}{0}{}
+{220}{Idź sobie! Ty hańba dla swojej krwi! Ja nie gadać z taki brud. Ja mieć robotę do zrobienia!}{Idź sobie! Ty hańba dla swojej krwi! Ja nie gadać z taki brud. Ja mieć robotę do zrobienia!}{}{}{}{}
+{221}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Powiedzieć innym orkom, żeby tu nie przychodzić. Teraz idź! Brygadzista przyjść!}{Tak być tu. Pracować tu... nie móc odejść. Potrzebować monety. To złe miejsce dla ork. Powiedzieć innym orkom, żeby tu nie przychodzić. Teraz idź! Brygadzista przyjść!}{}{}{}{}
+{222}{Uff!}{Uff!}{}{}{}{}
+{223}{Co tu robisz, orku?}{}{5}{ra3}{230}{}
+{224}{Co tu robisz, orku?}{}{5}{ra7}{266}{}
+{225}{Co tu robisz, orku?}{}{5}{ra-3, ra-7}{248}{}
+{226}{Co ork robić tutaj?}{}{-4}{ra3}{230}{}
+{227}{Co ork robić tutaj?}{}{-4}{ra7}{266}{}
+{228}{Co ork robić tutaj?}{}{-4}{ra-3, ra-7}{248}{}
+{229}{E:}{}{1}{}{0}{}
+{230}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{}{}{}{}
+{231}{Nie pozwalają ci robić żadnych przerw?}{}{5}{}{236}{}
+{232}{Wy, leniwe orki, musicie bez przerwy pakować się w kłopoty!}{}{5}{}{}{re-2, fl 246}
+{233}{To źle ty robić przerwy?}{}{-4}{}{236}{}
+{234}{Leniwe orki musieć często mieć kłopoty...}{}{-4}{}{}{re-2, fl 246}
+{235}{F:}{}{1}{}{0}{}
+{236}{Przerwa? Co to?}{Przerwa? Co to?}{}{}{}{}
+{237}{Chwila odpoczynku. Żeby mieć później siłę do dalszej pracy.}{}{5}{}{240}{}
+{238}{Odpoczynek. Odpoczynek zanim dalej pracować.}{}{-4}{}{240}{}
+{239}{E:}{}{1}{}{0}{}
+{240}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{}{}{}{}
+{241}{Dobrze słyszeć, że pokazują ci, gdzie twoje miejsce, orku.}{}{5}{}{}{re-2, fl 246}
+{242}{To nie w porządku. Tak mi przykro.}{}{5}{}{}{re-2, fl 247}
+{243}{Dobrze. Ty być na swoje miejsce orku.}{}{-4}{}{}{re-2, fl 246}
+{244}{To niedobrze.}{}{-4}{}{}{re-2, fl 247}
+{245}{E:}{}{1}{}{0}{}
+{246}{Ba! Ostre słowa... ostre uszy... tępy umysł. [Warknięcie] Idź stąd!}{Ba! Ostre słowa... ostre uszy... tępy umysł. [Warknięcie] Idź stąd!}{}{}{}{}
+{247}{[Ryk] Nie chcieć litości od elfów! Zostawić samego! Ja teraz pracować!}{[Ryk] Nie chcieć litości od elfów! Zostawić samego! Ja teraz pracować!}{}{}{}{}
+{248}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{}{}{}{}
+{249}{Nie pozwalają ci robić żadnych przerw?}{}{5}{}{254}{}
+{250}{Wy, leniwe orki, musicie bez przerwy pakować się w kłopoty!}{}{5}{}{}{re-2, fl 265}
+{251}{To źle ty brać przerwy?}{}{-4}{}{254}{}
+{252}{Leniwe orki musieć często mieć kłopoty...}{}{-4}{}{}{re-2, fl 265}
+{253}{E:}{}{1}{}{0}{}
+{254}{Przerwa? Co to?}{Przerwa? Co to?}{}{}{}{}
+{255}{Chwila odpoczynku. Żeby mieć później siłę do dalszej pracy.}{}{5}{}{258}{}
+{256}{Odpoczynek. Odpoczynek zanim dalej pracować.}{}{-4}{}{258}{}
+{257}{E:}{}{1}{}{0}{}
+{258}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{}{}{}{}
+{259}{Dobrze słyszeć, że pokazują ci, gdzie twoje miejsce, orku.}{}{5}{}{}{re-3, fl 265}
+{260}{To nie w porządku. Tak mi przykro.}{}{5}{}{}{re-3, fl 264}
+{261}{Dobrze. Ty być na swoje miejsce orku.}{}{-4}{}{}{re-3, fl 265}
+{262}{To niedobrze.}{}{-4}{}{}{re-3, fl 264}
+{263}{E:}{}{1}{}{0}{}
+{264}{[Ryk] Nie chcieć litości! Zostawić samego! Ja teraz pracować!}{[Ryk] Nie chcieć litości! Zostawić samego! Ja teraz pracować!}{}{}{}{}
+{265}{I:}{I:}{}{}{}{}
+{266}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{[Warknięcie] Idź stąd! Nie rozmawiać. Musieć pracować! Brygadzista zły ja nie pracować!}{}{}{}{}
+{267}{Nie pozwalają ci robić żadnych przerw?}{}{5}{}{272}{}
+{268}{Wy, leniwe orki, musicie bez przerwy pakować się w kłopoty!}{}{5}{}{}{re-2, fl 283}
+{269}{To źle ty brać przerwy?}{}{-4}{}{272}{}
+{270}{Leniwe orki musieć często mieć kłopoty...}{}{-4}{}{}{re-2, fl 283}
+{271}{E:}{}{1}{}{0}{}
+{272}{Przerwa? Co to?}{Przerwa? Co to?}{}{}{}{}
+{273}{Chwila odpoczynku. Żeby mieć później siłę do dalszej pracy.}{}{5}{}{276}{}
+{274}{Odpoczynek. Odpoczynek zanim dalej pracować.}{}{-4}{}{276}{}
+{275}{E:}{}{1}{}{0}{}
+{276}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{[Warknięcie] Nie słyszeć to wcześniej. To być dobrze mieć... Brygadzista kazać nam ciężko pracować... pracować długo... niewiele monet.}{}{}{}{}
+{277}{Dobrze słyszeć, że pokazują ci, gdzie twoje miejsce, orku.}{}{5}{}{}{re-3, fl 283}
+{278}{To nie w porządku. Tak mi przykro.}{}{5}{}{}{re-3, fl 282}
+{279}{Dobrze. Ty być na swoje miejsce orku.}{}{-4}{}{}{re-3, fl 283}
+{280}{To niedobrze.}{}{-4}{}{}{re-3, fl 282}
+{281}{E:}{}{1}{}{0}{}
+{282}{[Ryk] Nie chcieć litości od mieszańca! Zostawić samego! Ja teraz pracować!}{[Ryk] Nie chcieć litości od mieszańca! Zostawić samego! Ja teraz pracować!}{}{}{}{}
+{283}{[Rycząc] Wstrętny mieszańcu! Ty mnie wstydzić! Gdyby my nie tutaj... ty być martwy! Zostawić mnie w spokoju!}{[Rycząc] Wstrętny mieszańcu! Ty mnie wstydzić! Gdyby my nie tutaj... ty być martwy! Zostawić mnie w spokoju!}{}{}{}{}
+

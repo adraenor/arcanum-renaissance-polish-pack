@@ -1,0 +1,245 @@
+{1}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{}{}{}{ }
+{2}{W:}{}{1}{me 0, re 41}{63}{ }
+{3}{Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1, re 41, lf1 0, me 0}{103}{lf1 1 }
+{4}{Decyzja podjęta. Schwytam Giganta ze Stillwater.}{}{5}{re 41 qa1043 1, me 1, lf1 1, lf3 0, ni 5610, lf5 0}{143}{lf3 1 }
+{5}{Jak mogę podejść wystarczająco blisko giganta, by móc go złapać w pułapkę? }{}{5}{lf6 1, lf4 0, re 41}{243}{ }
+{6}{Gdzie mogę znaleźć leże Giganta ze Stillwater?}{}{5}{lf4 1, lf5 0, re 41}{263}{ }
+{7}{Jeszcze nie udało mi się znaleźć Giganta.}{}{5}{re 41, lf5 1, ni 5610, lf8 0}{266}{ }
+{8}{Co mi możesz powiedzieć o Gigancie ze Stillwater?}{}{5}{re 41, lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{9}{Proszę pana, udało mi się złapać Giganta ze Stillwater! [Pokaż mu schwytanego giganta.]}{}{5}{in 5610, lf8 0, re 41}{268}{ }
+{10}{Ten... gigant został przeze mnie dostarczony do wspólnika, który twierdzi, że to królik.}{}{5}{re 41, gf1053 1, gf1054 0}{286}{ }
+{11}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf1 1, re 41, lf11 0}{153}{lf11 1 }
+{12}{Dr Fenwick powiedział, że to królik, a sam Gigant to mistyfikacja.}{}{5}{re 41, gf1054 1, lf9 0}{301}{lf9 1 }
+{13}{Przepraszam, ale czy pan zwraca się do mnie?}{}{5}{re -40, ch 15}{313}{re50 }
+{14}{Proszę pana, pragnę jedynie zadać kilka pytań, jeśli można.}{}{5}{re -40, ch -14}{326}{re41 }
+{15}{Miałeś czelność powiedzieć co...?}{}{5}{re -40}{346}{re -10 }
+{16}{Niebieski królik padł z mojej ręki, ale nie zmienił się w giganta.}{}{5}{gf2532 1, lf1 1}{415}{re-10 }
+{17}{Ja znaleźć gigant?}{}{-4}{qa1043 1, lf3 0}{359}{ }
+{18}{Ja znaleźć gigant!}{}{-4}{in 5610}{365}{ }
+{19}{Elf mówić, że to królik.}{}{-4}{gf1053 1,gf1054 0}{367}{ }
+{20}{Mądraliński mózgowiec doktorek mówić, że to nie być prawdziwe. }{}{-4}{gf1054 1}{301}{ }
+{21}{Moja ubić króliczka!}{}{-4}{gf2532 1, lf1 1}{415}{re-10 }
+{22}{E:}{}{1}{}{0}{ }
+{23}{Jakże wielce interesujące. Czy nie sprawiłoby ci to problemu, jakbym to zbadał? Rozumiesz, mam tak niewiele okazji, by zbadać stwory z królestwa magii.}{Jakie to interesujące. Czy miałabyś coś przeciwko temu, żebym dokładniej przyjrzał się twojej pracy? Rzadko mam okazję badać stworzenia ze świata magii, rozumiesz.}{}{}{}{ }
+{24}{Ależ skąd. Czy mogę zapytać, kim jesteś?}{}{5}{me 0}{63}{ }
+{25}{Nie, oczywiście, proszę... Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{26}{Ależ skąd. Chcę upolować giganta.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{27}{Nie, oczywiście, proszę... Jeszcze nie udało mi się znaleźć Giganta.}{}{5}{ lf5 1, ni 5610, lf8 0}{266}{ }
+{28}{Nie, oczywiście, proszę... Co mi możesz powiedzieć o Gigancie ze Stillwater?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{29}{Proszę pana, udało mi się złapać Giganta ze Stillwater! [Pokaż mu schwytanego giganta.]}{}{5}{in 5610, lf8 0}{268}{ }
+{30}{Mój wspólnik obejrzał "giganta". Twierdzi, że to tylko królik.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{31}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{32}{Dr Fenwick powiedział, że to królik, a sam gigant to mistyfikacja.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{33}{Jak mogę podejść wystarczająco blisko giganta, by móc go złapać w pułapkę? }{}{5}{lf6 1, lf4 0}{243}{ }
+{34}{Gdzie mogę znaleźć leże Giganta ze Stillwater?}{}{5}{lf4 1, lf5 0}{263}{ }
+{42}{E:}{}{5}{}{0}{ }
+{43}{Brawo, panie! Tak rzadko spotyka się czarodzieja, który zechce, że tak powiem, popisać się swym kunsztem.}{Brawo, pani! Tak rzadko spotyka się czarodziejkę, która zechce, że tak powiem, popisać się swym kunsztem.}{}{}{}{ }
+{44}{Czy mogę zapytać, kim jesteś?}{}{5}{me 0}{63}{ }
+{45}{Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{46}{Decyzja podjęta. Upoluję Giganta ze Stillwater.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{47}{Jeszcze nie udało mi się znaleźć Giganta.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{48}{Co mi możesz powiedzieć o Gigancie ze Stillwater?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{49}{Proszę pana, udało mi się złapać Giganta ze Stillwater! [Pokaż mu schwytanego giganta.]}{}{5}{in 5610, lf8 0}{268}{ }
+{50}{Ten... gigant został przeze mnie dostarczony do wspólnika, który twierdzi, że to królik.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{51}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{52}{Dr Fenwick powiedział, że to królik, a sam gigant to mistyfikacja.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{53}{Jak mogę podejść wystarczająco blisko giganta, by móc go złapać w pułapkę? }{}{5}{lf6 1, lf4 0}{243}{ }
+{54}{Gdzie mogę znaleźć leże Giganta ze Stillwater?}{}{5}{lf4 1, lf5 0}{263}{ }
+{62}{E:}{}{5}{}{0}{ }
+{63}{Stanley Xavier Hippington, słynny kryptozoolog, do usług.}{Stanley Xavier Hippington, słynny kryptozoolog, do usług.}{}{}{}{ }
+{64}{Kryptozoolog? Co to?}{}{5}{}{73}{ }
+{65}{Kryptozoolog? Ktoś, kto bada wymyślone bestie?}{}{15}{}{83}{ }
+{66}{Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1}{103}{ }
+{67}{Kypto... co... log?}{}{-4}{}{351}{ }
+{71}{Idem sobie.}{}{-4}{}{0}{ }
+{72}{E:}{}{5}{}{0}{ }
+{73}{Kryptozoolog to ktoś, kto bada stworzenia tak nieuchwytne, że nie da się ich schwytać ani nawet potwierdzić ich istnienia. W moim przypadku jestem ekspertem od Gigantopithecus Arcanus, zwanego powszechnie Gigantem ze Stillwater.}{Kryptozoolog to ktoś, kto bada stworzenia tak nieuchwytne, że nie da się ich schwytać ani nawet potwierdzić ich istnienia. W moim przypadku jestem ekspertem od Gigantopithecus Arcanus, zwanego powszechnie Gigantem ze Stillwater.}{}{}{}{ }
+{74}{Nieuchwytne? Czy Gigant ze Stillwater nie jest żartem?}{}{10}{}{83}{ }
+{75}{Gigant ze Stillwater?}{}{5}{lf1 0}{93}{lf1 1 }
+{77}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf11 0}{153}{lf11 1 }
+{81}{A mnie się zdawało, że to ktoś, kto jest zbyt tępy, by być prawdziwym zoologiem.}{}{8}{ch10}{83}{re -5 }
+{82}{Miło mi cię poznać, ale niestety muszę już iść...}{}{5}{}{0}{ }
+{83}{Większość nie potrafi pojąć ile potrzeba pracowitości i cierpliwości, by badać tego typu stwory. Oni nie rozumieją, ile lat jest potrzebne, by zdobyć autentyczne, potwierdzalne dowody. Ale jak możesz zauważyć, mam niezłą kolekcję dowodów.}{Większość nie potrafi pojąć ile potrzeba pracowitości i cierpliwości, by badać tego typu stwory. Oni nie rozumieją, ile lat jest potrzebne, by zdobyć autentyczne, potwierdzalne dowody. Ale jak możesz zauważyć, mam niezłą kolekcję dowodów.}{}{}{}{ }
+{84}{Jakich dowodów?}{}{5}{}{123}{ }
+{85}{Muszę złapać Giganta ze Stillwater.}{}{5}{qa1043 1}{133}{ }
+{86}{Co mi możesz o nim powiedzieć?}{}{5}{}{93}{ }
+{92}{E:}{}{5}{}{0}{ }
+{93}{Gigant ze Stillwater, Gigantopithecus Arcanus, jest niezwykle prymitywnym gatunkiem gigantów, który był uważany za wymarły od ponad 25000 lat. To była dziwna odnoga rodzaju Gigantopithecusów.}{Gigant ze Stillwater, Gigantopithecus Arcanus, jest niezwykle prymitywnym gatunkiem gigantów, który był uważany za wymarły od ponad 25000 lat. To była dziwna odnoga rodzaju Gigantopithecusów.}{}{}{}{lf1 1 }
+{94}{Dziwna? W jaki sposób?}{}{5}{}{113}{ }
+{96}{Doszły mnie słuchy, że toczone są spory na temat tego czy on w ogóle istniał.}{}{13}{}{163}{ }
+{97}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1}{153}{ }
+{103}{Zgadza się. Jestem największym autorytetem w sprawach Giganta ze Stillwater. Badania tej bestii uczyniłem pracą mojego życia.}{Zgadza się. Jestem największym autorytetem w sprawach Giganta ze Stillwater. Badania tej bestii uczyniłem pracą mojego życia.}{}{}{}{ }
+{104}{Co to, tak naprawdę?}{}{5}{}{93}{ }
+{112}{E:}{}{5}{}{0}{ }
+{113}{Cóż, poza tym, że jak na giganta był niezwykle owłosiony, miał też wielkie rogi. Ale najbardziej fascynującą cechą Gigantopithecus Arcanus była jego zdolność do zmiany kształtu.}{Cóż, poza tym, że jak na giganta był niezwykle owłosiony, miał też wielkie rogi. Ale najbardziej fascynującą cechą Gigantopithecus Arcanus była jego zdolność do zmiany kształtu.}{}{}{}{lf2 1 }
+{114}{Muszę go schwytać.}{}{5}{qa 1043 1}{143}{ }
+{115}{Owłosiony? Co to znaczy?}{}{5}{lf12 0}{378}{lf12 1 }
+{122}{Dziękuję ci za tę informację. Muszę już iść.}{}{5}{}{0}{ }
+{123}{Zebrałem dość pokaźną liczbę próbek sierści, odchodów, a także pełnych i częściowych odlewów śladów stóp. Nie wspominając o licznych aktach osób, które widziały bestię na własne oczy!}{Zebrałem dość pokaźną liczbę próbek sierści, odchodów, a także pełnych i częściowych odlewów śladów stóp. Nie wspominając o licznych aktach osób, które widziały bestię na własne oczy!}{}{}{}{ }
+{124}{Co mi możesz o nim powiedzieć?}{}{5}{}{93}{ }
+{133}{Złapać go? Czy w ogóle wiesz o nim cokolwiek?}{Złapać go? Czy w ogóle wiesz o nim cokolwiek?}{}{}{}{ }
+{134}{Właściwie to nie. Co mi możesz o nim powiedzieć?}{}{5}{}{93}{ }
+{135}{Czy to nie jest prymitywny gatunek giganta? Co więcej trzeba wiedzieć?}{}{12}{}{113}{ }
+{136}{Muszę jedynie wiedzieć jak go złapać.}{}{5}{lf2 1}{143}{ }
+{143}{W takim razie szczęśliwie się dla nas obu składa, że mnie znalazłeś. Większość uważa, że złapanie Giganta ze Stillwater byłoby niemożliwością, ale ja odkryłem sposób. Wytropiłem go aż do jego leża i szukałem myśliwego polującego na dużą zwierzynę, aby wcielić w życie mój plan.}{W takim razie szczęśliwie się dla nas obojga składa, że mnie znalazłaś. Większość uważa, że złapanie Giganta ze Stillwater byłoby niemożliwością, ale ja odkryłem sposób. Wytropiłem go aż do jego leża i szukałem myśliwego polującego na dużą zwierzynę, aby wcielić w życie mój plan.}{}{}{}{ }
+{144}{Po co myśliwy, polujący na dużą zwierzynę? Nie mogłeś sam tego zrobić?}{}{5}{}{173}{ }
+{145}{Powiedz mi, co mam zrobić.}{}{5}{}{193}{ }
+{153}{Tak, ja też to widziałem. Zabawne. To ewidentna mistyfikacja: zszyte stare niedźwiedzie skóry przeżarte przez mole, a na dodatek do głowy przyklejono sztuczne poroże. }{Tak, ja też to widziałem. Zabawne. To ewidentna mistyfikacja: zszyte stare niedźwiedzie skóry przeżarte przez mole, a na dodatek do głowy przyklejono sztuczne poroże. }{}{}{}{ }
+{154}{Takie były moje podejrzenia. Co możesz mi powiedzieć o prawdziwym Gigancie?}{}{5}{lf1 0, lf2 0}{93}{ }
+{155}{Rozumiem. Co jest takiego wyjątkowego w Gigancie ze Stillwater?}{}{5}{lf1 1, lf2 0}{113}{ }
+{156}{Decyzja zapadła: zapoluję na prawdziwego Giganta ze Stillwater.}{}{5}{lf2 1}{143}{ }
+{162}{Interesujące. Cóż, muszę już iść.}{}{5}{}{0}{ }
+{163}{Niektórzy z moich gorzej poinformowanych kolegów wciąż mogą tak uważać, ale ci, którzy przodują w tej dziedzinie wiedzy, nie mają wątpliwości, że Gigantopithecus Arcanus to autentyczny gatunek. Obecnie spieramy się o to, czy jeszcze jakieś osobniki żyją.}{Niektórzy z moich mniej poinformowanych kolegów, którzy zajmują się tym tematem, nadal zajmują to stanowisko, ale ci na czele tej dziedziny wiedzy nie wątpią, że Gigantopithecus Arcanus jest prawdziwym gatunkiem. Teraz debata dotyczy tego czy jakiekolwiek jeszcze teraz żyją.}{}{}{}{ }
+{164}{Co sprawia, że jest tak wyjątkowy pośród reszty gatunków gigantów?}{}{5}{}{113}{ }
+{173}{Naprawdę chciałbym posiadać cechy pozwalające na wprowadzenie w życie złapanie tej bestii, ale jestem tylko naukowcem. Gigant jest niebezpiecznym zwierzęciem i jedynie najtwardsi i najbardziej doświadczeni myśliwi są w stanie wytrzymać jego straszliwy atak.}{Naprawdę chciałbym mieć cechy potrzebne do schwytania tej bestii, ale jestem tylko naukowcem. Gigant jest niebezpiecznym zwierzęciem i tylko najtwardsi, najbardziej doświadczeni myśliwi mieliby jakiekolwiek szanse w starciu z jego straszliwym atakiem.}{}{}{}{ }
+{174}{Obawiam się, że to mnie wyklucza. Nie możemy znaleźć kogoś innego do tego?}{}{5}{}{183}{ }
+{175}{Powiedz mi, co mam zrobić, by go złapać.}{}{5}{}{193}{ }
+{176}{To brzmi ekscytująco, ale muszę już iść. Miłego dnia.}{}{5}{}{0}{ }
+{183}{Już od dawna szukam kogoś odpowiedniego do tego zadania, ale bez skutków.}{Już od dawna szukam kogoś odpowiedniego do tego zadania, ale bez skutków.}{}{}{}{ }
+{184}{Cóż, wygląda na to, że nie mam wyboru. Zrobię to.}{}{5}{}{193}{ }
+{185}{Powodzenia w twych poszukiwaniach. Miłego dnia.}{}{5}{}{0}{ }
+{193}{Wyśmienicie! Skonstruowałem specjalną pułapkę... Mam ją tu... gdzieś... Ach! Tu jest! Użyj tego do złapania giganta. [Wręcza ci małą pułapkę.]}{Wyśmienicie! Skonstruowałem tu gdzieś specjalną pułapkę... Ach! Oto ona! Użyj jej, by złapać giganta. [Wręcza ci małą pułapkę.]}{}{}{}{in -5609, lf6 1 }
+{194}{Ta pułapka jest śmiesznie mała. Jak mam za pomocą tego złapać giganta?}{}{5}{}{203}{ }
+{203}{To jest właśnie piękne w tym planie. Wykorzystamy jego wyjątkową zdolność zmiany postaci. Potrzeba naprawdę wiele jedzenia, by wykarmić tak wielką istotę, więc, by oszczędzać energię, przybiera znacznie mniejszą postać, kiedy jest bezpieczny w swoim leżu.}{To jest właśnie piękne w tym planie. Wykorzystamy jego wyjątkową zdolność zmiany postaci. Potrzeba naprawdę wiele jedzenia, by wykarmić tak wielką istotę, więc, by oszczędzać energię, przybiera znacznie mniejszą postać, kiedy jest bezpieczny w swoim leżu.}{}{}{}{ }
+{204}{Więc mam tylko się do niego podkraść i użyć na nim tej pułapki? Brzmi prosto.}{}{5}{}{213}{ }
+{205}{Skąd mam wiedzieć, że to ta istota, skoro jest w swojej małej postaci?}{}{5}{lf7 0}{223}{ }
+{213}{To będzie proste, dopóki stwór nie zauważy twojej obecności. Dlatego do tego zadania potrzebny jest doświadczony myśliwy. Jeśli cię zwęszy, usłyszy lub choćby wyczuje twoją obecność, natychmiast wróci do pełnych rozmiarów i zaatakuje zaciekle.}{To będzie proste, dopóki stwór nie zauważy twojej obecności. Dlatego do tego zadania potrzebny jest doświadczony myśliwy. Jeśli cię zwęszy, usłyszy lub choćby wyczuje twoją obecność, natychmiast wróci do pełnych rozmiarów i zaatakuje zaciekle.}{}{}{}{ }
+{214}{Jak mam podejść wystarczająco blisko, by móc go złapać w pułapkę? }{}{5}{lf4 0}{243}{ }
+{215}{Skąd mam wiedzieć, że to ta istota, skoro jest w swoim małym stadium?}{}{5}{lf7 0}{223}{ }
+{222}{To wszystko mnie przytłacza. Muszę zastanowić się nad tym... Miłego dnia.}{}{5}{}{0}{ }
+{223}{Jest łudząco podobny do królika, wyobraź sobie! Jedyną cechą odróżniającą go od zwyczajnego królika jest niebieska barwa.}{Jest łudząco podobny do królika, wyobraź sobie! Jedyną cechą odróżniającą go od zwyczajnego królika jest niebieska barwa.}{}{}{}{lf7 1, gf1091 1 }
+{224}{Królik? Raczysz żartować! To kawał, tak?}{}{5}{}{233}{ }
+{225}{Jak mogę podejść wystarczająco blisko, by móc go złapać bez wystraszenia go? }{}{5}{lf4 0}{243}{ }
+{226}{Co go powstrzyma przed powrotem do pełnego rozmiaru, po tym jak go złapię?}{}{5}{lf4 0}{271}{ }
+{227}{Już padł z mojej ręki, ale nie zmienił się w giganta.}{}{5}{gf2532 1}{415}{ }
+{232}{To wszystko mnie przytłacza. Muszę się nad tym zastanowić... Miłego dnia.}{}{5}{}{0}{ }
+{233}{To nie żart i nie powinieneś go tak traktować. Oprócz oszczędzania energii mała postać służy też do zwabiania niczego niepodejrzewającej ofiary, ponieważ w swojej dużej postaci gigant nie należy do najszybszych stworzeń. Jeśli go spłoszysz, radzę uciekać, bo prawdopodobnie zdołasz mu uciec.}{To nie żart i nie powinnaś go tak traktować. Oprócz oszczędzania energii mała postać służy też do zwabiania niczego niepodejrzewającej ofiary, ponieważ w swojej dużej postaci gigant nie należy do najszybszych stworzeń. Jeśli go spłoszysz, radzę uciekać, bo prawdopodobnie zdołasz mu uciec.}{}{}{}{ }
+{234}{Jak mogę podejść wystarczająco blisko, by móc go złapać bez wystraszenia go? }{}{5}{lf4 0}{243}{ }
+{235}{Gdzie go mogę znaleźć?}{}{5}{lf4 1}{263}{ }
+{236}{Co go powstrzyma przed powrotem do pełnego rozmiaru, po tym jak go złapię?}{}{5}{lf4 0}{271}{ }
+{243}{Oto substancja, której zapachem możesz zamaskować własny. Radzę zdjąć noszoną zbroję i użyć tego przed podejściem. Bez zbroi będziesz poruszać się ciszej, a gdy go spłoszysz, jest niewielka szansa, że nie uzna cię za zagrożenie.}{Oto substancja, której zapachem możesz zamaskować własny. Radzę zdjąć noszoną zbroję i użyć tego przed podejściem. Bez zbroi będziesz poruszać się ciszej, a gdy go spłoszysz, jest niewielka szansa, że nie uzna cię za zagrożenie.}{}{}{}{in -3610, lf4 1, ru2028 }
+{244}{Gdzie go mogę znaleźć?}{}{5}{lf7 1}{263}{ }
+{245}{Nie będę się rozbierać, by potem stanąć oko w oko z tym potworem bez mojej zbroi.}{}{5}{}{253}{ }
+{246}{Skąd mam wiedzieć, że to ta istota, skoro przybiera małą postać?}{}{5}{lf7 0}{223}{ }
+{253}{Wtedy najprawdopodobniej umrzesz. Jeśli zamierzasz walczyć z tym potworem, to gratuluję odwagi, chociaż nie mogę powiedzieć tego samego o twojej inteligencji.}{Wtedy najprawdopodobniej umrzesz. Jeśli zamierzasz walczyć z tym potworem, to gratuluję odwagi, chociaż nie mogę powiedzieć tego samego o twojej inteligencji.}{}{}{}{ }
+{254}{Gdzie go mogę znaleźć?}{}{5}{}{263}{ }
+{255}{To mi brzmi jak samobójstwo. Niestety muszę odmówić. Miłego dnia.}{}{5}{}{0}{ }
+{263}{Achhh, to prosta część zadania. Zbudowałem ten dom tak blisko jego leża, jak tylko śmiałem. Idź ścieżką za domem, aż dotrzesz do wejścia do jaskini. Gigant mieszka gdzieś głęboko w labiryncie jej korytarzy.}{Achhh, to prosta część zadania. Zbudowałem ten dom tak blisko jego leża, jak tylko śmiałem. Idź ścieżką za domem, aż dotrzesz do wejścia do jaskini. Gigant mieszka gdzieś głęboko w labiryncie jej korytarzy.}{}{}{}{lf5 1 }
+{264}{A:}{}{5}{}{0}{ }
+{266}{To nie jest zadziwiające. Niektórzy spędzili swoje całe życie na szukaniu go.}{To nie jest zadziwiające. Niektórzy spędzili swoje całe życie na szukaniu go.}{}{}{}{ }
+{267}{E:}{}{5}{}{0}{ }
+{268}{Tak, tak, rozumiem. [Bada giganta.] Wyśmienicie. Teraz potrzebujemy potwierdzenia.}{Tak, tak, rozumiem. [Bada giganta.] Wyśmienicie. Teraz potrzebujemy potwierdzenia.}{}{}{}{ }
+{269}{Potwierdzenia? Powiedziałeś, że to to.}{}{5}{}{276}{ }
+{271}{Pułapkę spowija delikatne pole magiczne, które wstrzymuje jego umiejętność zmiany kształtu.}{Pułapkę spowija delikatne pole magiczne, które wstrzymuje jego umiejętność zmiany kształtu.}{}{}{}{ }
+{272}{Jak mogę podejść wystarczająco blisko, by móc go złapać bez wystraszenia go? }{}{5}{}{243}{ }
+{276}{To właśnie to. Wystarczy, że środowisko naukowe w Tarancie potwierdzi autentyczność okazu. Bez ich poparcia nie moglibyśmy marzyć o opublikowaniu wyników. Zanieś go doktorowi Tristanowi Fenwickowi z Taranckiego Towarzystwa Zoologicznego. To geniusz. Na pewno nam pomoże.}{To właśnie to. Wystarczy, że środowisko naukowe w Tarancie potwierdzi autentyczność okazu. Bez ich poparcia nie moglibyśmy marzyć o opublikowaniu wyników. Zanieś go doktorowi Tristanowi Fenwickowi z Taranckiego Towarzystwa Zoologicznego. To geniusz. Na pewno nam pomoże.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{277}{Nie interesuje mnie publikowanie, ja chcę zobaczyć, jak się zmienia!}{}{5}{}{281}{ }
+{278}{W takim razie ruszam do dr Fenwicka.}{}{5}{}{0}{ }
+{281}{Zwariowałeś? Ta rzecz rozszarpałaby nas na strzępy, jak tylko byśmy ją wypuścili! Zanieś ją dr Fenwickowi, on znajdzie mu odpowiedni habitat, gdzie będziemy mogli obserwować jego transformację z bezpiecznej odległości.}{Zwariowałaś? Ta rzecz rozszarpałaby nas na strzępy, jak tylko byśmy ją wypuścili! Zanieś ją dr Fenwickowi, on znajdzie mu odpowiedni habitat, gdzie będziemy mogli obserwować jego transformację z bezpiecznej odległości.}{}{}{}{ }
+{282}{W takim razie ruszam do dr Fenwicka.}{}{5}{}{0}{ }
+{286}{Przypuszczam, że twój wspólnik nie jest zoologiem. Kilka subtelnych cech wskazuje, że to gigant, a nie królik. Na przykład ma znacznie dłuższą i węższą głowę niż prawdziwy królik, jego futro jest niebieskie, a on sam waży znacznie więcej, niż powinien.}{Przypuszczam, że twój wspólnik nie jest zoologiem. Kilka subtelnych cech wskazuje, że to gigant, a nie królik. Na przykład ma znacznie dłuższą i węższą głowę niż prawdziwy królik, jego futro jest niebieskie, a on sam waży znacznie więcej, niż powinien.}{}{}{}{ }
+{287}{Myślę panie, że żartujesz sobie ze mnie.}{}{5}{}{291}{ }
+{288}{Więc powiadasz, że to jest on?}{}{5}{lf8 0}{276}{ }
+{291}{Wierz w co chcesz, ale mówię prawdę. Dr Fenwick też potwierdzi, że to jest to stworzenie, a nie zwykły królik.}{Wierz w co chcesz, ale mówię prawdę. Dr Fenwick też potwierdzi, że to jest to stworzenie, a nie zwykły królik.}{}{}{}{ }
+{292}{Dr Fenwick?}{}{5}{lf8 0}{296}{ }
+{293}{W takim razie ruszam do dr Fenwicka.}{}{5}{lf 8 1}{0}{ }
+{296}{Doktor Tristan Fenwick z Taranckiego Towarzystwa Zoologicznego to geniusz. Na pewno nam pomoże. Potrzebujemy potwierdzenia ze strony środowiska naukowego Tarantu, by uwiarygodnić nasze twierdzenie. Bez ich poparcia nie mamy szans na opublikowanie wyników.}{Doktor Tristan Fenwick z Taranckiego Towarzystwa Zoologicznego to geniusz. Na pewno nam pomoże. Potrzebujemy potwierdzenia ze strony środowiska naukowego Tarantu, by uwiarygodnić nasze twierdzenie. Bez ich poparcia nie mamy szans na opublikowanie wyników.}{}{}{}{lf8 1, gf2125 1 }
+{297}{W takim razie ruszam do dr Fenwicka.}{}{5}{}{0}{ }
+{301}{Jak t... nie mógł, ja ach, znaczy się, on jest geniuszem naukowym. W ogóle tego nie rozumiem.}{Jak t... nie mógł, ja ach, znaczy się, on jest geniuszem naukowym. W ogóle tego nie rozumiem.}{}{}{}{lf10 1 }
+{302}{Mówi, że królik został pomalowany na niebiesko i że jesteś szalony.}{}{5}{}{307}{ }
+{303}{Ten królik został pomalowany na niebiesko! Żartowałeś sobie ze mnie!}{}{5}{}{307}{ }
+{304}{On mówić ty gupi. Królik na niebiesko.}{}{-4}{}{307}{ }
+{305}{Czego tu można nie rozumieć? Jesteś szalony. Miłego dnia.}{}{5}{}{0}{re -10 }
+{306}{Miłego dnia, sir.}{}{5}{}{0}{ }
+{307}{Kłamstwa! Same kłamstwa! Ktoś mnie jakoś oszukał. Może podmieniłeś tego stwora na królika, co? Nie, czekaj, już wiem: dr Fenwick został opętany przez demony z innego świata, które pragną mnie zniszczyć! To musi być to, chyba że on, eee...}{Kłamstwa! Same kłamstwa! Ktoś mnie jakoś oszukał. Może podmieniłaś tego stwora na królika, co? Nie, czekaj, już wiem: dr Fenwick został opętany przez demony z innego świata, które pragną mnie zniszczyć! To musi być to, chyba że on, eee...}{}{}{}{ }
+{308}{Już pójdę.}{}{5}{}{0}{fl 312}
+{309}{Ja iść tera.}{}{-4}{}{0}{fl 312}
+{312}{Nie, nie demony, on chce ukraść moje znalezisko dla siebie... Z jakiegoś powodu czuję, że w jakiś sposób demony są w to zamieszane... Gigant ma moc kontrolowania umysłów! To na pewno to! ...Albo, uch...}{Nie, nie demony, on chce ukraść moje znalezisko dla siebie... Z jakiegoś powodu czuję, że w jakiś sposób demony są w to zamieszane... Gigant ma moc kontrolowania umysłów! To na pewno to! ...Albo, uch...}{}{}{}{ }
+{313}{[Nagle przerażenie pojawia się na jego twarzy.] Och, przepraszam. Ja, uch, ja... nie zamierzałem odzywać się nieproszony. Nie zdałem sobie sprawy, że um... To znaczy, uch, w czym mogę ci pomóc?}{[Nagle przerażenie pojawia się na jego twarzy.] Och, przepraszam. Ja, uch, ja... nie zamierzałem odzywać się nieproszony. Nie zdałem sobie sprawy, że um... To znaczy, uch, w czym mogę ci pomóc?}{}{}{}{re +10 }
+{314}{Kim jesteś?}{}{5}{me 0}{63}{ }
+{315}{Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1, lf1 0, me 0}{103}{lf1 1 }
+{316}{Decyzja podjęta. Upoluję Giganta ze Stillwater.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{317}{Jak mogę podejść wystarczająco blisko giganta, by móc go złapać w pułapkę?}{}{5}{lf6 1, lf4 0}{243}{ }
+{318}{Gdzie mogę znaleźć leże Giganta ze Stillwater?}{}{5}{lf4 1, lf5 0}{263}{ }
+{319}{Jeszcze nie udało mi się znaleźć Giganta.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{320}{Co mi możesz powiedzieć o Gigancie ze Stillwater?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{321}{Proszę pana, udało mi się złapać Giganta ze Stillwater! [Pokaż mu schwytanego giganta.]}{}{5}{in 5610, lf8 0}{268}{ }
+{322}{Ten... gigant został przeze mnie dostarczony do wspólnika, który twierdzi, że to królik.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{323}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{324}{Dr Fenwick powiedział, że to królik, a sam gigant to mistyfikacja.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{325}{E:}{}{5}{}{0}{ }
+{326}{Nie mam całego dnia dla takich biedaków jak ty. Jestem zajęty. Prowadzę bardzo skrupulatne obserwacje terenowe, których ktoś taki jak ty by nie zrozumiał.}{Nie mam całego dnia dla takich biedaczek jak ty. Jestem zajęty. Prowadzę bardzo skrupulatne obserwacje terenowe, których ktoś taki jak ty by nie zrozumiał.}{}{}{}{ }
+{327}{Ja jedynie chcę się poradzić ciebie, czcigodny panie.}{}{5}{}{332}{ }
+{328}{Może poobserwujesz moje kolano na swojej twarzy?}{}{5}{}{0}{fl 330 ,co}
+{330}{Śmierć ignorantom!}{Śmierć ignorantom!}{}{}{}{ }
+{332}{Myślę, że mogę poświęcić chwilę, widząc jak bardzo spostrzegawczą osobą jesteś, pomimo twego wyglądu.}{Myślę, że mogę poświęcić chwilę, widząc jak bardzo spostrzegawczą osobą jesteś, pomimo twego wyglądu.}{}{}{}{ }
+{333}{Kim jesteś?}{}{5}{me 0}{63}{ }
+{334}{Podobno z tobą należy rozmawiać o Gigancie ze Stillwater.}{}{5}{qa1043 1,  lf1 0, me 0}{103}{lf1 1 }
+{335}{Decyzja podjęta. Upoluję Giganta ze Stillwater.}{}{5}{ qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{336}{Jak mogę podejść wystarczająco blisko giganta, by móc go złapać w pułapkę?}{}{5}{lf6 1, lf4 0}{243}{ }
+{337}{Gdzie mogę znaleźć leże Giganta ze Stillwater?}{}{5}{lf4 1, lf5 0}{263}{ }
+{338}{Jeszcze nie udało mi się znaleźć Giganta.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{339}{Co mi możesz powiedzieć o Gigancie ze Stillwater?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{340}{Proszę pana, udało mi się złapać Giganta ze Stillwater! [Pokaż mu schwytanego giganta.]}{}{5}{in 5610, lf8 0}{268}{ }
+{341}{Ten... gigant został przeze mnie dostarczony do wspólnika, który twierdzi, że to królik.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{342}{W muzeum w Tarancie na własne oczy udało mi się zobaczyć skórę Giganta ze Stillwater.}{}{5}{gf1048 1, lf1 1,  lf11 0}{153}{lf11 1 }
+{343}{Dr Fenwick powiedział, że to królik, a sam gigant to mistyfikacja.}{}{5}{ gf1054 1, lf9 0}{301}{lf9 1 }
+{344}{A ty masz wygląd osoby, która zaraz umrze!}{}{5}{}{0}{fl 330, co}
+{345}{E:}{}{5}{}{0}{ }
+{346}{Myślę, że mnie słyszałeś, mój panie. Chyba że jesteś nie tylko głupi, ale i głuchy.}{Myślę, że mnie słyszałaś, moja pani. Chyba że jesteś nie tylko głupia, ale i głucha.}{}{}{}{ }
+{347}{Ani jedno, ani drugie, ale mogę ci zaraz zrobić wodę z mózgu, głupcze.}{}{5}{sk2 8}{313}{re45 }
+{348}{Proszę, wybacz mi moją impertynencję. Pragnę zadać ci parę pytań.}{}{5}{}{326}{re41 }
+{349}{Ani jedno, ani drugie, ale mogę ci zaraz zrobić wodę z mózgu, głupcze.}{}{5}{sk2 -7}{0}{fl 330, co}
+{350}{E:}{}{5}{}{0}{ }
+{351}{Ach, rozumiem, idiota. Jakie to smutne. Cóż, jestem Na-u-kow-cem. Szukam Giganta ze Stillwater.}{Ach, rozumiem, idiotka. Jakie to smutne. Cóż, jestem Na-u-kow-cem. Szukam Giganta ze Stillwater.}{}{}{}{ }
+{352}{Gigant?}{}{-4}{}{355}{ }
+{353}{Moja też szukać giganta.}{}{-4}{qa1043, 1lf3 0}{359}{ }
+{354}{Idem sobie.}{}{-4}{}{0}{ }
+{355}{Tak, Gigantopithecus... uch, nieważne. To duży, włochaty gigant z rogami.}{Tak, Gigantopithecus... uch, nieważne. To duży, włochaty gigant z rogami.}{}{}{}{ }
+{356}{Moja łapać giganta?}{}{-4}{}{359}{ }
+{357}{Pa.}{}{-4}{}{0}{ }
+{359}{Myślę, że możesz być wystarczająco głupi, by spróbować. Oto zapach zwierzęcia i pułapka do złapania giganta. Zdejmij zbroję, wsmaruj w siebie zapach, tak by gigant nie mógł cię usłyszeć czy też wyczuć. Podkradnij się i użyj pułapki na gigancie.}{Myślę, że możesz być wystarczająco głupia, by spróbować. Oto zapach zwierzęcia i pułapka do złapania giganta. Zdejmij zbroję, wsmaruj w siebie zapach, tak by gigant nie mógł cię usłyszeć czy też wyczuć. Podkradnij się i użyj pułapki na gigancie.}{}{}{}{in -3610, in -5609, lf3 1, ru2028 }
+{360}{Pułapka za mała na gigant.}{}{-4}{}{361}{ }
+{361}{Gigant może się zmniejszać, zmieniać kształt. Jeśli cię nie będzie słyszeć czy czuć, będzie mały, jak niebieski królik.}{Gigant może się zmniejszać, zmieniać kształt. Jeśli cię nie będzie słyszeć czy czuć, będzie mały, jak niebieski królik.}{}{}{}{ }
+{362}{Gigant wyglądać ja gupiutki króliczek? Hahahaha.}{}{-4}{}{363}{ }
+{363}{Udaj się ścieżką z tyłu mojego domu i idź nią do końca, aż dojdziesz do wejścia do Jaskini... uch, do pewnej jaskini. Tam żyje gigant. Rozumiesz?}{Udaj się ścieżką z tyłu mojego domu i idź nią do końca, aż dojdziesz do wejścia do Jaskini... uch, do pewnej jaskini. Tam żyje gigant. Rozumiesz?}{}{}{}{ }
+{364}{Taa.}{}{-4}{}{0}{ }
+{365}{Wyśmienicie. Musisz go zabrać do dr Fenwicka z Towarzystwa Zoologicznego, uch, miejsca badań zwierzątek, w Tarancie. On potwierdzi, że to gigant.}{Wyśmienicie. Musisz go zanieść do doktora Fenwicka z Towarzystwa Zoologicznego, uch, miejsca, gdzie bada się zwierzęta, w Tarancie. On potwierdzi, że to gigant.}{}{}{}{gf2125 1, ru2029 }
+{366}{Dooobra.}{}{-4}{}{0}{ }
+{367}{Ten elf, o którym mówisz, bawi się tobą ze względu na twoje ograniczone możliwości umysłowe. Śmieje się z ciebie, bo jesteś głupi, rozumiesz?}{Ten elf, o którym mówisz, bawi się tobą ze względu na twoje ograniczone możliwości umysłowe. Śmieje się z ciebie, bo jesteś głupia, rozumiesz?}{}{}{}{ }
+{368}{Gupi elf.}{}{-4}{}{0}{ }
+{375}{...To takie oczywiste, dr Fenwick pomalował królika na niebiesko, a potem powiedział mi, nie, czekaj, on sprawił, że on zmienił kształt, a potem wysłał go, aby mnie zaatakował, albo żeby ze mną spółkował... Hmm... ale gdzie w tym miejsce dla elfów... Na pewno Fenwick chce mnie sprawdzić...}{...To takie oczywiste, dr Fenwick pomalował królika na niebiesko, a potem powiedział mi, nie, czekaj, on sprawił, że on zmienił kształt, a potem wysłał go, aby mnie zaatakował, albo żeby ze mną spółkował... Hmm... ale gdzie w tym miejsce dla elfów... Na pewno Fenwick chce mnie sprawdzić...}{}{}{}{ }
+{378}{Wybacz, zapomniałem, że mówię z laikiem. Owłosiony znaczy, że miał niezwykle dużo włosów. Teraz rozumiesz?}{Wybacz, zapomniałem, że mówię z laiczką. Owłosiony znaczy, że miał niezwykle dużo włosów. Teraz rozumiesz?}{}{}{}{ }
+{379}{Tak, dziękuję za wyjaśnienie. Muszę go schwytać.}{}{5}{qa 1043 1}{143}{ }
+{380}{Drogi panie, pański ton mnie obraża.}{}{5}{}{384}{ }
+{381}{Dziękuję za tę informację. Muszę już iść.}{}{5}{}{0}{ }
+{384}{Nie miałem zamiaru pana obrazić. Nie wszyscy mogą mieć takie zdolności intelektualne jak ja.}{Nie miałem zamiaru pani obrazić. Nie wszyscy mogą mieć takie zdolności intelektualne jak ja.}{}{}{}{ }
+{385}{Przyjmuję przeprosiny. Potrzebuję pańskiej pomocy w złapaniu stwora.}{}{5}{qa 1043 1}{143}{ }
+{386}{Mam nadzieję, że się nie obrazisz, jeśli cię pobiję.}{}{5}{}{0}{fl 330 , co}
+{389}{Muszę to jeszcze przemyśleć. Miłego dnia.}{}{5}{}{0}{ }
+{390}{Najpierw ucinasz moje życie, a potem przywracasz mnie do tej płaszczyzny egzystencji? Czemu musisz się tak nade mną znęcać?}{Najpierw ucinasz moje życie, a potem przywracasz mnie do tej płaszczyzny egzystencji? Czemu musisz się tak nade mną znęcać?}{}{}{}{ }
+{391}{Muszę złapać Giganta ze Stillwater.}{}{5}{qa1043 1, gf1057 0, ni 5609}{397}{ }
+{392}{Muszę sprawić, aby Gigant się zmienił.}{}{5}{gf1057 1}{430}{ }
+{393}{Chcę ci tylko powiedzieć, że dzieło twojego życia było farsą.}{}{5}{gf1054 1, lf9 0}{435}{ }
+{394}{W takim razie możesz wracać do bycia martwym. Żegnaj.}{}{5}{}{0}{ }
+{397}{Udaj się ścieżką z tyłu mojego domu i idź nią do końca aż dojdziesz do wejścia do jaskiń. Tam żyje gigant. Rozumiesz? Użyj tej pułapki by go złapać.}{Udaj się ścieżką z tyłu mojego domu i idź nią do końca aż dojdziesz do wejścia do jaskiń. Tam żyje gigant. Rozumiesz? Użyj tej pułapki by go złapać.}{}{}{}{in -5609 }
+{398}{Ta pułapka jest raczej mała.}{}{5}{}{400}{ }
+{400}{Gigant jest zmiennokształtnym. Jeśli nie jest zagrożony, przypomina niebieskiego królika. Zdejmij zbroję i użyj tego zapachu zanim do niego podejdziesz. [Wręcza ci śmierdzącą butelkę.]}{Gigant jest zmiennokształtnym. Jeśli nie jest zagrożony, przypomina niebieskiego królika. Zdejmij zbroję i użyj tego zapachu zanim do niego podejdziesz. [Wręcza ci śmierdzącą butelkę.]}{}{}{}{in -3610, ru2028 }
+{401}{Czemu mam zdejmować zbroję i używać tego smrodu?}{}{5}{}{405}{ }
+{402}{Wypuszczam cię z tego świata. Żegnaj.}{}{5}{}{0}{ }
+{405}{Zapach zamaskuje twoją obecność, a brak zbroi pozwoli ci być cicho. Jeśli bestia cię zauważy, może nie uznać cię za zagrożenie, gdy nie będziesz mieć na sobie zbroi. Jeśli jednak cię zauważy, uciekaj zanim zdąży się zmienić, albo zginiesz.}{Zapach zamaskuje twoją obecność, a brak zbroi pozwoli ci być cicho. Jeśli bestia cię zauważy, może nie uznać cię za zagrożenie, gdy nie będziesz mieć na sobie zbroi. Jeśli jednak cię zauważy, uciekaj zanim zdąży się zmienić, albo zginiesz.}{}{}{}{ }
+{406}{Możesz już iść. Żegnaj.}{}{5}{}{0}{ }
+{415}{Co zrobiłeś?! Praca mojego życia, zniszczona!}{Co zrobiłaś?! Praca mojego życia, zniszczona!}{}{}{}{ }
+{416}{Co teraz zrobię? Nadal potrzebuję skóry.}{}{5}{}{0}{lf20 1, fl 420}
+{417}{Ale ja potrzebuję giganta.}{}{-4}{}{0}{lf20 1, fl 420}
+{420}{To już nie mój problem. Zostaw mnie w spokoju.}{To już nie mój problem. Zostaw mnie w spokoju.}{}{}{}{ }
+{421}{Proszę, zostaw mnie w spokoju.}{Proszę, zostaw mnie w spokoju.}{}{}{}{ }
+{422}{Gigant nie był martwy. Schwytałem go.}{}{5}{in 5610, lf8 0, re 41}{268}{lf20 0 }
+{423}{Gigant żyć. Ja go mieć.}{}{-4}{in 5610}{365}{lf20 0 }
+{429}{E:}{}{1}{}{0}{ }
+{430}{Zwariowałeś? Ta rzecz rozszarpałaby nas na strzępy, jakbyśmy tylko ją wypuścili! Zanieś go dr Fenwickowi z Taranckiego Towarzystwa Zoologicznego, on znajdzie mu odpowiedni habitat, gdzie będziemy mogli obserwować jego transformację z bezpiecznej odległości. Dr Fenwick jest geniuszem, będzie też w stanie potwierdzić autentyczność stwora.}{Zwariowałaś? Ta rzecz rozszarpałaby nas na strzępy, jakbyśmy tylko ją wypuścili! Zanieś go dr Fenwickowi z Taranckiego Towarzystwa Zoologicznego, on znajdzie mu odpowiedni habitat, gdzie będziemy mogli obserwować jego transformację z bezpiecznej odległości. Dr Fenwick jest geniuszem, będzie też w stanie potwierdzić autentyczność stwora.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{431}{W takim razie ruszam do dr Fenwicka.}{}{5}{}{0}{ }
+{435}{Co? O czym ty mówisz?}{Co? O czym ty mówisz?}{}{}{}{ }
+{436}{Dr Fenwick powiedział, że to królik, a sam gigant to mistyfikacja.}{}{5}{}{301}{lf9 1 }
+{440}{Jestem teraz zajęty. Może wrócisz później?}{Jestem teraz zajęty. Możesz wrócić za chwilę?}{}{}{}{ }
+

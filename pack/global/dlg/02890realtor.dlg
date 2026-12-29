@@ -1,0 +1,73 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Chyba źle cię rozumiem...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{Proszę wybaczyć mi to najście, proszę pana. Nie mam zamiaru pana urazić.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Jeszcze raz się tak do mnie odezwiesz, a cię zabiję.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Chcę z tobą porozmawiać o posiadłości Batesa.}{}{5}{lf1 1, re41}{90}{ }
+{8}{Ja chcieć rozmawiać o dom!}{}{-4}{lf1 1}{90}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Nazywam się W. Thomas Moreau. Jestem w tym zapomnianym przez bogów mieście, żeby sprzedać to szkaradzieństwo, rezydencję Batesa. Obawiam się jednak, że zostanę tu na zawsze, bo kto chciałby kupić taką potworność?}{Nazywam się W. Thomas Moreau. Jestem w tym zapomnianym przez bogów mieście, żeby sprzedać to szkaradzieństwo, rezydencję Batesa. Obawiam się jednak, że zostanę tu na zawsze, bo kto chciałby kupić taką potworność?}{}{}{}{ }
+{21}{Może mnie to zainteresować. Za ile ją sprzedajesz?}{}{5}{}{30}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Uśmiecha się do ciebie szeroko.] To cudowne miejsce może stać się twoje za śmieszną sumę 100000 monet!}{[Uśmiecha się do ciebie szeroko.] To cudowne miejsce może stać się twoje za śmieszną sumę 100000 monet!}{}{}{}{lf4 1 }
+{31}{100000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 75000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{100000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 50000?}{}{5}{tr9 3}{50}{ }
+{33}{No to stoi.}{}{5}{$$100000}{60}{$$-100000 }
+{34}{Nie mam tylu monet. Może jednak coś wymyślimy?}{}{5}{}{70}{ }
+{36}{To za dużo!}{}{-4}{}{70}{ }
+{37}{Dobra!}{}{-4}{$$100000}{60}{$$-100000 }
+{38}{Ja pójść.}{}{-4}{}{0}{ }
+{39}{To śmieszne! Żegnam pana!}{}{5}{}{0}{ }
+{40}{Hmm. Nawet nie wiem, dlaczego się nad tym zastanawiam, ale wyglądasz mi na porządnego kolesia! [Namyśla się przez chwilę.] Dobra! Jak dla ciebie - 75000!}{Hmm. Nawet nie wiem, dlaczego się nad tym zastanawiam, ale wyglądasz mi na kobietę z dobrym gustem! [Namyśla się przez chwilę.] Dobra! Jak dla ciebie - 75000!}{}{}{}{ }
+{41}{No to stoi.}{}{5}{$$75000}{60}{$$-75000 }
+{42}{Nie mam tylu monet w tej chwili. Wkrótce wrócę.}{}{5}{}{0}{lf2 1 }
+{50}{Hmm. Nawet nie wiem, dlaczego się nad tym zastanawiam, ale wyglądasz mi na porządnego kolesia! [Namyśla się przez chwilę.] Dobra! Jak dla ciebie - 50000!}{Hmm. Nawet nie wiem, dlaczego się nad tym zastanawiam, ale wyglądasz mi na kobietę z dobrym gustem! [Namyśla się przez chwilę.] Dobra! Jak dla ciebie - 50000!}{}{}{}{ }
+{51}{No to stoi.}{}{5}{$$50000}{60}{$$-50000 }
+{52}{Nie mam tylu monet w tej chwili. Wkrótce wrócę.}{}{5}{}{0}{lf3 1 }
+{60}{Wspaniale! Jest twoja! Oto klucz do głównej bramy.}{Wspaniale! Jest twoja! Oto klucz do głównej bramy.}{}{}{}{gf2676 1, re+25, in-4423, rp1069 }
+{61}{A:}{}{1}{}{0}{ }
+{70}{Nie mam nic do powiedzenia w kwestii ceny. Jestem tylko pośrednikiem, pracującym dla banku. 100000 to ostateczna cena i nie podlega żadnym negocjacjom.}{Nie mam nic do powiedzenia w kwestii ceny. Jestem tylko pośrednikiem, pracującym dla banku. 100000 to ostateczna cena i nie podlega żadnym negocjacjom.}{}{}{}{ }
+{71}{Jesteś pewien? 100000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 75000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{Jesteś pewien? 100000 monet to dla mnie cena nieco nie z tej ziemi. Co powiesz na 50000?}{}{5}{tr9 3}{50}{ }
+{73}{No to stoi.}{}{5}{$$100000}{60}{$$-100000 }
+{74}{Dobra!}{}{-4}{$$100000}{60}{$$-100000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Rozumiem. W takim razie, miłego dnia.}{}{5}{}{0}{ }
+{90}{Tak?}{Tak?}{}{}{}{ }
+{91}{Mam ze sobą pieniądze na kupno tej posiadłości.}{}{5}{lf2 1, $$75000}{60}{$$-75000 }
+{92}{Mam ze sobą pieniądze na kupno tej posiadłości.}{}{5}{lf3 1, $$50000}{60}{$$-50000 }
+{93}{Chcę złożyć kontrpropozycję dotyczącą tej posiadłości.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Chcę złożyć kontrpropozycję dotyczącą tej posiadłości.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{Mam ze sobą pieniądze na kupno tej posiadłości.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$100000}{60}{$$-100000 }
+{96}{Ja mieć moneta na dom!}{}{-4}{$$100000}{60}{$$-100000 }
+{97}{Ile za posiadłość Batesa?}{}{5}{lf4 0, lf3 0, lf2 0}{30}{ }
+{98}{Ile za ten dom?}{}{-4}{lf4 0, lf3 0, lf2 0}{30}{ }
+{99}{Nic. Żegnaj.}{}{5}{}{0}{ }
+{100}{A jakaż to ona może być?}{A jakaż to ona może być?}{}{}{}{ }
+{101}{75000 monet.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{50000 monet.}{}{5}{tr9 3}{50}{ }
+{110}{O rany, co za imbecyl. JESTEM TU, ŻEBY SPRZEDAĆ DOM BATESA. CZEGO CHCESZ?}{O rany, co za imbecylka. JESTEM TU, ŻEBY SPRZEDAĆ DOM BATESA. CZEGO CHCESZ?}{}{}{}{ }
+{111}{Dom? Ja chcieć kupić!!!!}{}{-4}{}{30}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Proszę wybaczyć, gdzie moje maniery? Nie wiem, co mnie naszło... co mogę dla ciebie zrobić?}{Proszę wybaczyć, gdzie moje maniery? Nie wiem, co mnie naszło... co mogę dla ciebie zrobić?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Chcę z tobą porozmawiać o posiadłości Batesa.}{}{5}{lf1 1}{90}{lf4 1, fl }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Tak, cóż, zwykle nie zadaję się z ludźmi tak... podłego charakteru.}{Tak, cóż, zwykle nie zadaję się z ludźmi tak... podłego charakteru.}{}{}{}{ }
+{131}{Proszę pana, zajmę tylko chwilę.}{}{5}{}{140}{re41 }
+{132}{Jak często cię biją, świnio?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Och, w porządku. Co takiego?}{Och, w porządku. Co takiego?}{}{}{}{ }
+{141}{Czy mogę zapytać, kim pan jest?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Chcę z tobą porozmawiać o posiadłości Batesa.}{}{5}{lf1 1}{90}{re45 }
+{149}{E:}{}{1}{}{0}{ }
+{150}{Nazywam się W. Thomas Moreau. Jestem w tym zapomnianym przez bogów mieście, żeby sprzedać to szkaradzieństwo, rezydencję Batesa. A teraz, jeśli to wszystko...}{Nazywam się W. Thomas Moreau. Jestem w tym zapomnianym przez bogów mieście, żeby sprzedać to szkaradzieństwo, rezydencję Batesa. A teraz, jeśli to wszystko...}{}{}{}{ }
+{151}{Może mnie to zainteresować. Za ile ją sprzedajesz?}{}{5}{}{30}{re50 }
+{159}{E:}{}{1}{}{0}{ }
+{160}{[Wydaje się nieco wytrącony z równowagi twoją groźbą.] Ho, ho! To był całkiem udany żart. He, he... proszę, muszę przeprosić, jeśli cię czymś uraziłem. Co mogę dla ciebie zrobić?}{[Wydaje się nieco wytrącony z równowagi twoją groźbą.] Ho, ho! To był całkiem udany żart. He, he... proszę, muszę przeprosić, jeśli cię czymś uraziłem. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Chcę z tobą porozmawiać o posiadłości Batesa.}{}{5}{lf1 1}{90}{ }
+{163}{Ty móc umrzeć!!!!}{}{5}{}{0}{co }
+{169}{E:}{}{1}{}{0}{ }
+

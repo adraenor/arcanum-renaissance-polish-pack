@@ -1,0 +1,52 @@
+{1}{Witaj, ciepłokrwisty.  Nazywam się Waromon.}{Witaj, ciepłokrwista.  Nazywam się Waromon.}{}{}{}{}
+{2}{Przybywam, by się dowiedzieć, co stało się z elfim łowcą...}{}{5}{gf2146 0, gf2154 0}{16}{}
+{3}{Skierował mnie do ciebie Kan Kerai...}{}{5}{gf2154 1}{7}{}
+{4}{Nie chciałbyś się do mnie przyłączyć, Waromonie?}{}{5}{lf1 1}{}{jo 0  13}
+{5}{E:}{}{5}{}{0}{}
+{7}{Tak?  W takim razie winniśmy porozmawiać...}{Tak?  W takim razie winniśmy porozmawiać...}{}{}{}{lf1 1}
+{8}{Zgodził się, byś mi pomagał, jeśli zechcesz się do mnie przyłączyć...}{}{5}{}{10}{jo 0  13}
+{10}{Coś jeszcze, ciepłokrwisty?}{Coś jeszcze, ciepłokrwista?}{}{}{}{}
+{11}{E:}{}{5}{}{0}{}
+{13}{Tak... Wyruszę wraz z tobą.  Oby Wężowi Ojcowie kroczyli z nami...}{Tak... Wyruszę wraz z tobą.  Oby Wężowi Ojcowie kroczyli z nami...}{}{}{}{}
+{14}{E:}{}{5}{}{0}{}
+{16}{Musisz więc porozmawiać z Kanem Keraiem, naszym przywódcą. [Jaszczuroczłek nieufnie ci się przygląda.]  Jedynie on może wiedzieć o tego typu rzeczach, ciepłokrwisty.}{Musisz więc porozmawiać z Kanem Keraiem, naszym przywódcą. [Jaszczuroczłek nieufnie ci się przygląda.]  Jedynie on może wiedzieć o tego typu rzeczach, ciepłokrwista.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{}
+{19}{W czym mogę ci pomóc?}{W czym mogę [HEP!] ci pomóc?}{}{}{}{}
+{20}{B:}{}{5}{wa 0}{}{}
+{21}{Mam do ciebie kilka pytań, Waromonie...}{}{5}{wa 0}{27}{}
+{22}{Chcę, żebyś coś dla mnie zrobił, Waromonie...}{}{5}{wa 0}{140}{}
+{23}{Nie musisz już czekać, Waromonie...}{}{5}{wa 1}{162}{uw 0 148}
+{24}{E:}{}{5}{}{0}{}
+{25}{Eech...}{}{-4}{}{}{fl 180}
+{27}{Czego byś chciał się dowiedzieć?}{Czego byś chciała się dowiedzieć?}{}{}{}{}
+{28}{Mógłbyś powiedzieć mi nieco więcej o sobie, Waromonie...?}{}{1}{}{}{ce}
+{31}{E:}{}{1}{}{0}{}
+{140}{Co chcesz, żebym zrobił, ciepłokrwisty?}{Co chcesz, żebym zrobił, ciepłokrwista?}{}{}{}{}
+{141}{Cofnij się, Waromonie.}{}{1}{}{0}{so}
+{142}{Przybliż się, Waromonie.}{}{1}{}{0}{sc}
+{143}{Poczekaj tu, proszę...}{}{1}{wa 0}{151}{wa}
+{144}{Nie musisz już czekać...}{}{1}{wa 1}{162}{uw 0 148}
+{145}{Lepiej chyba będzie, jeśli opuścisz naszą grupę, Waromonie...}{}{1}{}{154}{lv}
+{146}{[Wstecz]}{}{1}{}{19}{}
+{148}{Jak sobie życzysz, ciepłokrwisty.  Ruszajmy...}{Jak sobie życzysz, ciepłokrwista.  Ruszajmy...}{}{}{}{}
+{149}{E:}{}{1}{}{0}{}
+{151}{Będę tutaj czekał, aż skończy się czas czekania...}{Będę tutaj czekał, aż skończy się czas czekania...}{}{}{}{}
+{152}{E:}{}{1}{}{0}{}
+{154}{Będzie tak, jak sobie życzysz.  Obyś poznał zwyczaje zimnokrwistych i według nich żył.   Żegnaj.}{Będzie tak, jak sobie życzysz.  Obyś poznała zwyczaje zimnokrwistych i według nich żyła.   Żegnaj.}{}{}{}{lf31 1}
+{155}{E:}{}{1}{}{0}{}
+{157}{Witaj, ciepłokrwisty.  Miło cię ujrzeć ponownie...}{Witaj, ciepłokrwista.  Miło cię ujrzeć ponownie...}{}{}{}{}
+{158}{Witaj, Waromonie.  Nie chciałbyś ponownie się do mnie przyłączyć?}{}{5}{}{162}{jo 0 165}
+{159}{E:}{}{5}{}{0}{}
+{160}{Eech...}{}{-4}{}{}{fl 180}
+{162}{Coś jeszcze, ciepłokrwisty?}{Coś jeszcze, ciepłokrwista?}{}{}{}{}
+{163}{E:}{}{1}{}{0}{}
+{165}{Tak... Przyłączę się do ciebie ponownie i będę z tobą śnił gadzi sen...}{Tak... Przyłączę się do ciebie ponownie i będę z tobą śnił gadzi sen...}{}{}{}{lf31 0}
+{166}{E:}{}{1}{}{0}{}
+{168}{Czekałem tu póty, póki nie nastąpił kres mego czekania, ciepłokrwisty...}{Czekałem tu póty, póki nie nastąpił kres mego czekania, ciepłokrwista...}{}{}{}{}
+{169}{Nie chciałbyś się do mnie ponownie przyłączyć?}{}{5}{}{162}{jo 0 173}
+{170}{E:}{}{5}{}{0}{}
+{171}{Eech...}{}{-4}{}{}{fl 180}
+{173}{Tak.  Wszystko wskazuje na to, iż Wężowi Ojcowie życzą sobie, bym się do ciebie na powrót przyłączył...}{Tak.  Wszystko wskazuje na to, iż Wężowi Ojcowie życzą sobie, bym się do ciebie na powrót przyłączył...}{}{}{}{}
+{174}{E:}{}{1}{}{0}{}
+{180}{[Waromon milczy.  Wygląda na to, że póki jesteś w takim stanie, nie potrafi zrozumieć, o co ci chodzi.]}{[Waromon milczy.  Wygląda na to, że póki jesteś w takim stanie, nie potrafi zrozumieć, o co ci chodzi.]}{}{}{}{}
+

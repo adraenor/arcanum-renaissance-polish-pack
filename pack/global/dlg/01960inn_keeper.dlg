@@ -1,0 +1,123 @@
+{1}{G:}{}{}{}{}{lf 11 0, lf 12 0 , lf 13 0, lf 14 0}
+{2}{Witaj dobry panie.}{}{5}{lf1 0, re 41}{25}{lf1 1}
+{3}{Czy zawsze witasz swoich nowych klientów w taki sposób?!}{}{5}{lf1 0, ch-10, re -40}{19}{lf1 1}
+{4}{Witaj, karczmarzu. Czy mogę zająć ci chwilę?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Czy mogę ci zadać pytanie, karczmarzu?}{}{5}{lf1 1, ch-10, re -40}{19}{}
+{6}{Nie ma powodu do niegrzeczności, proszę pana.}{}{5}{lf1 1, ch11, re -40}{83}{}
+{7}{Czy zawsze witasz swoich nowych klientów w taki sposób?!}{}{5}{lf1 0, ch11, re -40}{83}{lf1 1}
+{14}{Hej ho!}{}{-4}{lf1 0, re 41}{25}{lf1 1}
+{15}{Ty być głupi i zły!}{}{-4}{lf1 0, re -40}{19}{lf1 1}
+{16}{Rozmawiać z karczmarz?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Ja zapytać karczmarz o coś?}{}{-4}{lf1 1, re -40}{140}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Nie obsługujemy tutaj takich jak ty. Wyjdź z tego pomieszczenia dobrowolnie, albo zostanę zmuszony do zawołania strażników.}{Nie obsługujemy tutaj takich jak ty. Wyjdź z tego pomieszczenia dobrowolnie, albo zostanę zmuszony do zawołania strażników.}{}{}{}{}
+{20}{Panie, wybacz, chcę tylko wynająć tutaj pokój.}{}{5}{lf 10 0}{100}{}
+{21}{Nie, nie. Będziesz zmuszony przywołać nie strażników, a grabarza.}{}{5}{}{0}{re -10, fl 130}
+{22}{Ale ja chcieć pokój.}{}{-4}{lf 10 0}{100}{}
+{23}{K:}{}{1}{lf 10 1}{25}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{Jak mogę ci pomóc?}{Jak mogę ci pomóc?}{}{}{}{}
+{26}{Chcę wynająć pokój na noc.}{}{5}{lf 10 0}{45}{}
+{27}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{30}{Może ja tu być dłużej. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Może ja tu być dłużej. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{32}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{33}{E:}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{36}{Chcę wynająć pokój na noc.}{}{5}{lf 10 0}{45}{}
+{37}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{40}{Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{42}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{43}{E:}{}{1}{}{0}{}
+{44}{}{}{}{}{}{}
+{45}{Och, ależ oczywiście, panie. Będzie cię to kosztować 25 monet.}{Och, ależ oczywiście, miła pani. Będzie cię to kosztować 25 monet.}{}{}{}{}
+{46}{Proszę bardzo. [Daj mu monety.]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{47}{Aj, to nieco drogo... [Westchnienie] Proszę. [Daj mu monety]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{48}{Uch... dobra. [Daj mu monety.]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{49}{To dużo! Dobra, masz. [Daj mu monety.]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{50}{K:}{}{1}{}{35}{}
+{51}{F:}{}{1}{}{0}{re-2}
+{52}{Och, ależ oczywiście! Byłbym wprost zachwycony, mogąc gościć pana u siebie przez dłuższy czas. Hmm... [Zastanawia się chwilę.] W podziękowaniu za tak długi pobyt obniżę cenę do 130 monet za cały tydzień.}{Och, ależ oczywiście! Byłbym wprost zachwycony, mogąc gościć panią u siebie przez dłuższy czas. Hmm... [Zastanawia się chwilę.] W podziękowaniu za tak długi pobyt obniżę cenę do 130 monet za cały tydzień.}{}{}{}{}
+{53}{Dziękuję, oto pieniądze. [Wręcz mu monety.]}{}{5}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
+{54}{Uch... dzięki. Masz. [Daj mu monety.]}{}{-4}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
+{55}{K:}{}{1}{}{35}{}
+{56}{F:}{}{1}{}{0}{re -2}
+{57}{Och! Ależ oczywiście... Opłata za cały tydzień to 175 monet, mój panie.}{Och! Ależ oczywiście... Opłata za cały tydzień to 175 monet, moja pani.}{}{}{}{}
+{58}{Dziękuję, oto pieniądze. [Wręcz mu monety.]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{59}{Nie dajesz zniżki za płatność z góry?}{}{5}{}{78}{}
+{60}{Uch... dzięki. Masz. [Daj mu monety.]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{61}{Co? To nie być taniej jak ja być dłużej?}{}{-4}{}{78}{}
+{62}{K:}{}{1}{}{35}{}
+{63}{F:}{}{1}{}{0}{re -2}
+{64}{Dziękuję! Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji tylko przez tę noc. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się panu spodoba.}{Dziękuję! Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji tylko przez tę noc. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się pani spodoba.}{}{}{}{}
+{65}{Dziękuję.}{}{5}{}{0}{}
+{66}{Uch... Dzięki.}{}{-4}{}{0}{}
+{67}{K:}{}{1}{}{35}{}
+{68}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{69}{E:}{}{1}{}{0}{}
+{70}{}{}{}{}{}{}
+{71}{Dziękuję! Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji przez najbliższe siedem nocy. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się panu spodoba.}{Dziękuję! Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji przez najbliższe siedem nocy. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się pani spodoba.}{}{}{}{}
+{72}{Dziękuję.}{}{5}{}{0}{}
+{73}{Eee... Dzięki.}{}{-4}{}{0}{}
+{74}{K:}{}{1}{}{35}{}
+{75}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{76}{E:}{}{1}{}{0}{}
+{77}{}{}{}{}{}{}
+{78}{Przykro mi, panie. Mamy ostatnio komplet gości. Muszę przyznać, że jeśli czasem mamy jakiś pokój wolny, to jest to dla mnie pewna niespodzianka. Jeśli zrezygnujesz z niego, szybko znajdzie się inny chętny. Jestem tego pewien.}{Przykro mi, droga pani. Mamy ostatnio komplet gości. Muszę przyznać, że jeśli czasem mamy jakiś pokój wolny, to jest to dla mnie pewna niespodzianka. Jeśli zrezygnujesz z niego, szybko znajdzie się inny chętny. Jestem tego pewien.}{}{}{}{}
+{79}{[Westchnienie] Proszę. [Daj mu monety]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{80}{[Westchnienie] Masz. [Daj mu monety]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{81}{K:}{}{1}{}{35}{}
+{82}{F:}{}{1}{}{0}{re -2}
+{83}{Och!... Ja, eee, nie tego, uuch, to znaczy, proszę przyjąć moje przeprosiny, panie! Musiałem cię z kimś pomylić. Jak mogę ci służyć?}{Och!... Ja, eee, nie tego, uuch, to znaczy, proszę przyjąć moje przeprosiny, droga pani! Musiałem cię z kimś pomylić. Jak mogę ci służyć?}{}{}{}{}
+{84}{Chcę wynająć pokój na noc.}{}{5}{lf 10 0}{45}{}
+{85}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{Zostanę w mieście przez jakiś czas. Chcę wynająć pokój na tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{88}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{90}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{91}{E:}{}{1}{}{0}{}
+{100}{[Spogląda na ciebie z dezaprobatą.] Cóż, jedna noc będzie cię kosztować 30 monet, o pięć więcej niż zwykle, bo muszę potem oczyścić łóżko z wszy, których na pewno masz pełno.}{[Patrzy się na ciebie niechętnym wzrokiem.] Cóż, z całą pewnością będę musiał potem dezynfekować łóżko z tego robactwa, które masz na sobie. Wobec tego, cena będzie o pięć monet wyższa niż zwykle - płać 30 monet. Ale, prawdopodobnie, nie stać cię na to, prawda?}{}{}{}{}
+{101}{Wezmę jeden pokój na tę noc. [Daj mu monety.]}{}{5}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{102}{Ile za tydzień?}{}{5}{lf 10 0}{120}{}
+{103}{Nigdy ci nie zapłacę złamanego grosza, psie!}{}{5}{}{0}{re -10, fl 130}
+{104}{Nie sądzę, aby nocleg tutaj był wart 30 monet. Miłego dnia.}{}{5}{}{0}{re -5}
+{105}{Masz rację, nie mam żadnych monet. Miłego dnia.}{}{5}{}{0}{}
+{106}{Ja mieć pieniądze. Ja chcieć pokój. [Daj mu monety.]}{}{-4}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{107}{Chcieć pokój na tydzień! Ile to kosztować?}{}{-4}{lf 10 0}{120}{}
+{109}{Ja mieć pieniądze, ale ja nie dawać zły człowiek!}{}{-4}{}{0}{re-5}
+{110}{Uch, ja iść w swoją stronę.}{}{-4}{}{0}{}
+{120}{Jak dla ciebie, 210 monet. Ale wątpię, aby ktoś taki jak ty mógł sobie na to pozwolić.}{Jak dla ciebie, 210 monet. Ale wątpię, aby ktoś taki jak ty mógł sobie na to pozwolić.}{}{}{}{}
+{121}{Stać mnie i wezmę ten pokój. [Daj mu monety.]}{}{5}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{122}{Ja mieć pieniądze. Ja brać pokój! [Daj mu monety.]}{}{-4}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{123}{On nie jest wart nawet połowy tej ceny. Żegnam pana.}{}{5}{}{0}{re-5}
+{124}{Ja mieć pieniądze, ja nie lubić twoja karczma. Pa.}{}{-4}{}{0}{re-5}
+{127}{Mam już dość ciebie i tej twojej zapchlonej karczmy! Miłego dnia.}{}{5}{}{0}{re-10}
+{128}{Uch, ja iść.}{}{-4}{}{0}{}
+{129}{Rozumiem. Być może wrócę później.}{}{5}{}{0}{}
+{130}{Nie bawi mnie to, panie. Proszę zabierać stąd swoje zapchlone cielsko, zanim będę musiał wezwać straż.}{Nie bawi mnie to, pani. Proszę zabierać stąd swoje zapchlone cielsko, zanim będę musiał wezwać straż.}{}{}{}{}
+{140}{[Westchnienie] Co takiego?}{[Westchnienie] Co takiego?}{}{}{}{}
+{141}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{142}{Może ja tu być dłużej. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{143}{Może ja tu być dłużej. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{144}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{145}{E:}{}{1}{}{0}{}
+{150}{[Chciwie przyjmuje twoje monety.] Och, przepraszam! Nie wiedziałem, że mam do czynienia z tak zamożną osobą. Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji przez najbliższe siedem nocy. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się panu spodoba. Proszę wybaczyć, jeśli czymś uraziłem.}{[Chciwie przyjmuje twoje monety.] Och, przepraszam! Nie wiedziałem, że mam do czynienia z tak zamożną osobą. Pokój jest kawałek dalej wzdłuż korytarza. Będzie do dyspozycji przez najbliższe siedem nocy. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt się pani spodoba. Proszę wybaczyć, jeśli czymś uraziłem.}{}{}{}{}
+{151}{Dziękuję.}{}{5}{}{0}{}
+{152}{Eee... Dzięki.}{}{-4}{}{0}{}
+{153}{K:}{}{1}{}{35}{}
+{154}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{155}{E:}{}{1}{}{0}{}
+{160}{Dobra, dobra. Twój pokój znajduje się kawałek dalej tym korytarzem. Ale możesz go używać tylko przez jedną noc. Jeśli spowodujesz jakiekolwiek kłopoty, bez wahania każę cię stąd wyrzucić. Zwrotów pieniędzy nie ma.}{Dobra, dobra. Twój pokój znajduje się kawałek dalej tym korytarzem. Ale możesz go używać tylko przez jedną noc. Jeśli spowodujesz jakiekolwiek kłopoty, bez wahania każę cię stąd wyrzucić. Zwrotów pieniędzy nie ma.}{}{}{}{}
+{161}{Dziękuję.}{}{5}{}{0}{}
+{162}{Uch... Dzięki.}{}{-4}{}{0}{}
+{163}{K:}{}{1}{}{35}{}
+{164}{C:}{}{1}{lf 14 0}{35}{lf 14 1 }
+{165}{E:}{}{1}{}{0}{}
+

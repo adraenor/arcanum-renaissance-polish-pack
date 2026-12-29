@@ -1,0 +1,21 @@
+{1}{Witam pana. Czy mogę prosić o poświęcenie mi chwili?}{Witam panią. Czy mogę prosić o poświęcenie mi chwili?}{}{}{}{}
+{2}{Oczywiście...}{}{5}{}{5}{}
+{3}{Nie. Muszę bezzwłocznie się udać do komnaty doradców...}{}{5}{}{9}{}
+{5}{Dziękuję.  Bardzo dziękuję.  Rozumiem twoją sytuację i postaram się mówić krótko.  Reprezentuję Ministerstwo Skarbu Kaladonu...}{Dziękuję.  Bardzo dziękuję.  Rozumiem twoją sytuację i postaram się mówić krótko.  Reprezentuję Ministerstwo Skarbu Kaladonu...}{}{}{}{}
+{6}{Witam panią. W czym mogę pani pomóc?}{}{5}{}{-12}{}
+{9}{Proszę! To zajmie tylko moment! Jestem pewna, że ucieszy cię to, co mam do powiedzenia...}{Proszę! To zajmie tylko moment! Jestem pewna, że ucieszy cię to, co mam do powiedzenia...}{}{}{}{}
+{10}{Och, może i masz rację.  Ale mam tylko chwilę...}{}{5}{}{5}{}
+{11}{Przecież mówię... Nie mam czasu na takie rzeczy...}{}{5}{}{13}{}
+{13}{Nie chciałam sprawiać ci kłopotów!  Ale pamiętaj, że możesz w każdej chwili tu wrócić, zanim wejdziesz do komnaty doradców!}{Nie chciałam sprawiać ci kłopotów!  Ale pamiętaj, że możesz w każdej chwili tu wrócić, zanim wejdziesz do komnaty doradców!}{}{}{}{}
+{16}{[Wygląda, jakby chciała coś powiedzieć, ale powstrzymuje się.] Och, to TY. Powiedziano mi, że wybrano tę drugą osobę. [Wydaje się tracić zainteresowanie tobą.] Twoje... umiejętności... w ustalaniu cen nie wydają nam się korzystne dla tych negocjacji. Obawiam się, że nie mamy sobie nic więcej do powiedzenia...}{[Wygląda, jakby chciała coś powiedzieć, ale powstrzymuje się.] Och, to TY. Powiedziano mi, że wybrano tę drugą osobę. [Wydaje się tracić zainteresowanie tobą.] Twoje... umiejętności... w ustalaniu cen nie wydają nam się korzystne dla tych negocjacji. Obawiam się, że nie mamy sobie nic więcej do powiedzenia...}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{Słyszeliśmy wspaniałe rzeczy o twoich umiejętnościach w ustalaniu cen, a potrzebujemy kogoś z takimi umiejętnościami, by nas rzetelnie reprezentował podczas negocjacji...}{Słyszeliśmy wspaniałe rzeczy o twoich umiejętnościach w ustalaniu cen, a potrzebujemy kogoś z takimi umiejętnościami, by nas rzetelnie reprezentował podczas negocjacji...}{}{}{}{}
+{20}{Oczywiście.  W czym mogę pomóc?}{}{5}{}{22}{}
+{22}{Cóż, członkowie Zjednoczonego Królestwa płacą znaczny podatek za członkostwo. Nowi członkowie są zwykle opodatkowani jeszcze wyżej. Kaladon potrzebuje czasu, by się rozwijać w tej nowej epoce, a podatek nam w tym przeszkodzi. Oczywiście wolelibyśmy nie płacić go wcale, ale jeśli uda ci się uzyskać pięcioletnie zawieszenie podatku, a następnie niższą stawkę, zostanę upoważniona do przekazania ci "darowizny" w wysokości 1000 sztuk złota...}{Cóż, członkowie Zjednoczonego Królestwa płacą znaczny podatek za członkostwo. Nowi członkowie są zwykle opodatkowani jeszcze wyżej. Kaladon potrzebuje czasu, by się rozwijać w tej nowej epoce, a podatek nam w tym przeszkodzi. Oczywiście wolelibyśmy nie płacić go wcale, ale jeśli uda ci się uzyskać pięcioletnie zawieszenie podatku, a następnie niższą stawkę, zostanę upoważniona do przekazania ci "darowizny" w wysokości 1000 sztuk złota...}{}{}{}{gf2237 1}
+{23}{Ciekawe.  Zastanowię się nad tym...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Jeśli ci się powiedzie, to wróć tu, a przekażę ci "darowiznę"...}{Jeśli ci się powiedzie, to wróć tu a przekażę ci "darowiznę"...}{}{}{}{}
+{27}{Gratulacje!  Jesteś prawdziwym geniuszem i oddałeś Kaladonowi wielką finansową przysługę.  [Wręcza ci 1000 sztuk złota.]  Oby ci szczęście sprzyjało!}{Gratulacje! Jesteś prawdziwą geniuszką i oddałaś Kaladonowi wielką finansową przysługę. [Wręcza ci 1000 sztuk złota.] Oby ci szczęście sprzyjało!}{}{}{}{$$1000}
+{28}{Dziękuję i do widzenia...}{}{5}{}{0}{lf3 1}
+{30}{Kaladon na zawsze będzie ci wdzięczny!}{Kaladon na zawsze będzie ci wdzięczny!}{}{}{}{}
+{32}{[Kobieta zdaje się nie zauważać twojej obecności.]}{[Kobieta zdaje się nie zauważać twojej obecności.]}{}{}{}{}
+

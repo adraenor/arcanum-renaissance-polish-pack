@@ -1,0 +1,103 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, barmanie.}{}{5}{re 41}{25}{}
+{3}{[Przytaknięcie głową w geście przywitania]}{}{5}{re 41}{25}{}
+{4}{Err... dobra...}{}{5}{re-40}{25}{}
+{5}{[Skrzyw się na barmana]}{}{5}{re-40}{25}{}
+{6}{Chcę uzyskać stopień eksperta w hazardzie.}{}{5}{tr8-1}{43}{et8 94}
+{7}{Chcę uzyskać stopień eksperta w targowaniu się.}{}{5}{tr9-1}{43}{et9 104}
+{13}{Uch... cześć.}{}{-4}{re 41}{25}{}
+{14}{[Przytaknięcie głową w geście przywitania]}{}{-4}{re 41}{25}{}
+{15}{Uch...}{}{-4}{re-40}{25}{}
+{16}{[skrzyw się na barmana]}{}{-4}{re-40}{25}{}
+{17}{Ja chcieć być ekspert hazard...}{}{-4}{tr8-1}{43}{et8 94}
+{18}{Ja chcieć być ekspert targowanie się...}{}{-4}{tr9-1}{43}{et9 104}
+{24}{E:}{}{1}{}{0}{}
+{25}{Co mogę dla ciebie uczynić?}{Co mogę dla ciebie uczynić?}{}{}{}{}
+{26}{Poproszę coś do picia.}{}{5}{}{79}{}
+{27}{Daj coś do picia.}{}{5}{}{79}{}
+{30}{Ja chcieć pić, prosięę!}{}{-4}{}{79}{}
+{31}{Daj pić.}{}{-4}{}{79}{}
+{32}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{33}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{34}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{35}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{36}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{37}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{38}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{39}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{40}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{41}{C:}{}{1}{lf8 1}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{44}{Poproszę coś do picia.}{}{5}{}{79}{}
+{45}{Daj coś do picia.}{}{5}{}{79}{}
+{48}{Ja chcieć pić, prosięę!}{}{-4}{}{79}{}
+{49}{Daj pić.}{}{-4}{}{79}{}
+{50}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{51}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{52}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{53}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{54}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{55}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{56}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{57}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{58}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{59}{C:}{}{1}{lf8 1}{43}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{62}{Poproszę jeszcze jedną kolejkę.}{}{5}{}{79}{}
+{63}{To samo.}{}{5}{}{79}{}
+{66}{Ja chcieć pić raz jeszcze, prosięę!}{}{-4}{}{79}{}
+{67}{Pić jeszcze raz.}{}{-4}{}{79}{}
+{68}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{69}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{70}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{71}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{72}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{73}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{74}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{75}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{76}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{77}{C:}{}{1}{lf8 1}{43}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{To będzie kosztować 2 monety.}{To będzie kosztować 2 monety.}{}{}{}{}
+{80}{Oczywiście. Proszę bardzo, panie. [Wręcz mu monety]}{}{5}{$$ 2}{84}{$$-2}
+{81}{Uch... dobra. Masz. [Wręcz mu monety]}{}{-4}{$$ 2}{84}{$$-2}
+{82}{[wręcz mu monety]}{}{1}{$$ 2}{84}{$$-2}
+{83}{F:}{}{1}{}{0}{re-1}
+{84}{Proszę bardzo, panie... Na zdrowie. [Podaje ci napój]}{Proszę bardzo, droga pani.}{}{}{}{}
+{85}{Dziękuję. [Wypij wszystko.]}{}{5}{}{-26}{}
+{86}{[Osusz szklankę]}{}{5}{}{-26}{}
+{87}{Uch... dź'ki. [Wypij wszystko]}{}{-4}{}{-26}{}
+{88}{[Osusz szklankę]}{}{-4}{}{-26}{}
+{89}{Hej! Nie życzę sobie tu takich rzeczy!}{Hej! Nie życzę sobie tu takich rzeczy!}{}{}{}{}
+{90}{Jeśli będziesz się dalej tak zachowywać, to będę cię musiał poprosić o opuszczenie lokalu...}{Jeśli będziesz się dalej tak zachowywać, to będę cię musiał poprosić o opuszczenie lokalu...}{}{}{}{}
+{91}{Przestań! Czy mam wezwać strażników?}{Przestań! Czy mam wezwać strażników?}{}{}{}{}
+{92}{Ostrzegam cię! Trzymaj się z dala od moich gości!}{Ostrzegam cię! Trzymaj się z dala od moich gości!}{}{}{}{}
+{93}{Hej! Żadnych takich! Co ty sobie wyobrażasz, co to za lokal?}{Hej! Żadnych takich! Co ty sobie wyobrażasz, co to za lokal?}{}{}{}{}
+{94}{Mogę cię tego nauczyć. Biorę 500 monet. Masz tyle?}{Mogę cię tego nauczyć. Biorę 500 monet. Masz tyle?}{}{}{}{}
+{95}{Tak. Proszę bardzo. [Wręcz mu monety]}{}{5}{$$500}{100}{}
+{96}{Wrócę, kiedy zdobędę więcej pieniędzy.}{}{5}{$$-499}{0}{}
+{97}{Uch... dobra. Masz. [Wręcz mu monety]}{}{-4}{$$500}{100}{}
+{98}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{$$-499}{0}{}
+{99}{F:}{}{1}{}{0}{}
+{100}{Dzięki. [Spędza trochę czasu tłumacząc ci zawiłostki i niuanse hazardu.] Od teraz jesteś ekspertem hazardu. Jeśli chciałbyś kiedyś zostać mistrzem, musisz porozmawiać z Gurinem Rockhollow. Mieszka w Tarancie i na ile go znam, to szybciej znajdziesz go w męskim klubie niż w domu.}{Dzięki. [Spędza trochę czasu tłumacząc ci zawiłostki i niuanse hazardu.] Od teraz jesteś ekspertką hazardu. Jeśli chciałabyś kiedyś zostać mistrzynią, musisz porozmawiać z Gurinem Rockhollow. Mieszka w Tarancie i na ile go znam, to szybciej znajdziesz go w męskim klubie niż w domu.}{}{}{}{tr8 2, ru2168, $$-500}
+{101}{Dziękuję.}{}{5}{}{43}{}
+{102}{Dzięki.}{}{-4}{}{43}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Mogę cię wyszkolić. Będzie cię to jednak kosztować 500 monet... Masz tyle?}{Mogę cię wyszkolić. Będzie cię to jednak kosztować 500 monet... Masz tyle?}{}{}{}{}
+{105}{Tak. Proszę bardzo. [Wręcz mu monety]}{}{5}{$$500}{110}{}
+{106}{Wrócę, kiedy zdobędę więcej pieniędzy.}{}{5}{$$-499}{0}{}
+{107}{Uch... dobra. [Wręcz mu monety]}{}{-4}{$$500}{110}{}
+{108}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{$$-499}{0}{}
+{109}{F:}{}{1}{}{0}{}
+{110}{Dzięki. [Przez jakiś czas omawia z tobą techniki targowania się, przedstawiając nowe wskazówki i porady.] Od teraz jesteś ekspertem w targowaniu się. Jeśli chciałbyś kiedyś zostać mistrzem, musisz porozmawiać z J.M. Moratem. Mieszka w Tarancie. Jednak o ile go znam, to najpierw szukałbym go w tawernach, a dopiero potem w domu.}{Dzięki. [Przez jakiś czas omawia z tobą techniki targowania się, przedstawiając nowe wskazówki i porady.] Od teraz jesteś ekspertką w targowaniu się. Jeśli chciałabyś kiedyś zostać mistrzynią, musisz porozmawiać z J.M. Moratem. Mieszka w Tarancie. Jednak o ile go znam, to najpierw szukałbym go w tawernach, a dopiero potem w domu.}{}{}{}{tr9 2, ru2169, $$-500}
+{111}{Dziękuję.}{}{5}{}{0}{}
+{112}{Dzięki.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{Hej! Nie będę tolerował takich rzeczy w moim lokalu!}{Hej! Nie będę tolerował takich rzeczy w moim lokalu!}{}{}{}{}
+{118}{No, teraz przesadziłeś! Zabiłeś już zbyt wielu moich klientów! Broń się!}{No, teraz przesadziłaś! Zabiłaś już zbyt wielu moich klientów! Broń się!}{}{}{}{}
+

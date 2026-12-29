@@ -1,0 +1,159 @@
+{1}{Witam! Dobrze cię znowu widzieć! I ponownie ci dziękuję... Zająłem moje prawowite miejsce na tronie króla krasnoludów i pogodziłem się z przeszłością, nie zapominając jej nauk. Powiedz mi, czy dowiedziałeś się czegoś o losie Klanu Czarnej Góry?}{Witam! Dobrze cię znowu widzieć! I ponownie ci dziękuję... Zająłem moje prawowite miejsce na tronie króla krasnoludów i pogodziłem się z przeszłością, nie zapominając jej nauk. Powiedz mi, czy dowiedziałaś się czegoś o losie Klanu Czarnej Góry?}{}{1}{}{}
+{2}{Tak... Wiem, co się z nimi stało... [Powiedz mu.]}{}{5}{qu1016 4, pa 6613}{41}{}
+{3}{Tak... Wiem, co się z nimi stało... [Powiedz mu.]}{}{5}{qu1016 4, pa 6426, pa -6613}{11}{}
+{4}{Tak... Wiem, co się z nimi stało... [Powiedz mu.]}{}{5}{qu1016 4, pa -6426, pa -6613}{20}{}
+{5}{Nie... Nadal się tym zajmuję...}{}{5}{qb1016 3}{}{fl 9}
+{6}{E:}{}{5}{}{0}{}
+{9}{W takim razie powodzenia! I wróć tu, jeśli się dowiesz...}{W takim razie powodzenia! I wróć tu, jeśli się dowiesz...}{}{2}{}{}
+{11}{[Milczy przez chwilę, a potem patrzy na Raven.] Interesująca historia. I widzę, że jest z tobą księżniczka Raven. Witaj, księżniczko...}{[Milczy przez chwilę, a potem patrzy na Raven.] Interesująca historia. I widzę, że jest z tobą księżniczka Raven. Witaj, księżniczko...}{}{3}{}{}
+{12}{[Słuchaj.]}{}{5}{}{-11}{}
+{14}{Nie, nigdy się nie spotkaliśmy. Tak naprawdę, nigdy też nie poznałem twojej matki. Jak wiesz, stosunki między elfami i krasnoludami zawsze były, cóż, w najlepszym wypadku napięte...}{Nie, nigdy się nie spotkaliśmy. Tak naprawdę, nigdy też nie poznałem twojej matki. Jak wiesz, stosunki między elfami i krasnoludami zawsze były, cóż, w najlepszym wypadku napięte...}{}{4}{}{}
+{15}{[Słuchaj.]}{}{5}{}{-20}{}
+{17}{[Loghaire uśmiecha się.] Dziękuję ci, księżniczko Raven. Może to będzie punkt zwrotny w stosunkach między Klanem Koła i elfami z Qintarry. Oczywiście kiedy już zajmiemy się tym złem...}{[Loghaire uśmiecha się.] Dziękuję ci, księżniczko Raven. Może to będzie punkt zwrotny w stosunkach między Klanem Koła i elfami z Qintarry. Oczywiście kiedy już zajmiemy się tym złem...}{}{5}{}{}
+{18}{Loghaire, jak to "my"?}{}{5}{}{20}{}
+{20}{To sięga głębiej, niż nawet ja przypuszczałem. Los Arcanum jest na szali. Wygląda na to, że znów to do mnie należy naprawienie tych rzeczy.}{To sięga głębiej, niż nawet ja przypuszczałem. Los Arcanum jest na szali. Wygląda na to, że znów to do mnie należy naprawienie tych rzeczy.}{}{6}{}{}
+{21}{Loghaire, o co ci chodzi?}{}{5}{pa -6411}{37}{}
+{22}{Loghaire, co mówisz?}{}{5}{pa 6411}{25}{}
+{25}{[Spostrzega Magnusa stojącego przy tobie.] Chodzi mi o to, że ten tu twój przyjaciel nie jest jedynym krasnoludem w Arcanum, który jest gotów wziąć udział w tym zadaniu. Powiedz mi, młody bracie... Kim jesteś?}{[Spostrzega Magnusa stojącego przy tobie.] Chodzi mi o to, że ten tu twój przyjaciel nie jest jedynym krasnoludem w Arcanum, który jest gotów wziąć udział w tym zadaniu. Powiedz mi, młody bracie... Kim jesteś?}{}{7}{}{}
+{26}{[Słuchaj.]}{}{5}{}{-28}{}
+{28}{Magnus Potężna Pięść, hę? Miło mi cię poznać, Magnusie. Nie wydaje mi się, żebym kiedykolwiek słyszał przydomek Potężna Pięść... Z jakiego klanu się wywodzisz?}{Magnus Potężna Pięść, hę? Miło mi cię poznać, Magnusie. Nie wydaje mi się, żebym kiedykolwiek słyszał przydomek Potężna Pięść... Z jakiego klanu się wywodzisz?}{}{8}{}{}
+{29}{[Słuchaj.]}{}{5}{}{-37}{}
+{31}{Pojmuję. [Loghaire kładzie mu rękę na ramieniu.] Słuchaj no, chłopcze. Krasnolud nosi swój klan w swoim sercu. Żaden czas ani odległość nie mogą go od niego oddzielić. A w końcu każdy krasnolud zawsze wróci do domu. Rozumiesz, Magnusie?}{Pojmuję. [Loghaire kładzie mu rękę na ramieniu.] Słuchaj no, chłopcze. Krasnolud nosi swój klan w swoim sercu. Żaden czas ani odległość nie mogą go od niego oddzielić. A w końcu każdy krasnolud zawsze wróci do domu. Rozumiesz, Magnusie?}{}{9}{}{}
+{32}{[Słuchaj.]}{}{5}{}{-45}{}
+{34}{Już to robisz, chłopcze. [Loghaire wskazuje na ciebie.] Zrobiłeś już wystarczająco wiele, by każdy klan był z ciebie dumny. Arcanum potrzebuje bohaterów, a ty przyjąłeś wyzwanie. [Patrzy z powrotem na ciebie.] Ja także jestem gotów je przyjąć...}{Już to robisz, chłopcze. [Loghaire wskazuje na ciebie.] Zrobiłeś już wystarczająco wiele, by każdy klan był z ciebie dumny. Arcanum potrzebuje bohaterów, a ty przyjąłeś wyzwanie. [Patrzy z powrotem na ciebie.] Ja także jestem gotów je przyjąć...}{}{10}{}{}
+{35}{Loghaire, co mówisz?}{}{5}{}{37}{}
+{37}{Mówię, że zamierzam zrobić to, co konieczne, by pomścić mój lud i ocalić świat...}{Mówię, że zamierzam zrobić to, co konieczne, by pomścić mój lud i ocalić świat...}{}{11}{}{}
+{38}{Wyśmienicie. Czy mam rozumieć, że dołączysz do mnie?}{}{5}{}{81}{jo 0 73}
+{39}{E:}{}{5}{}{0}{}
+{41}{Rozumiem. Zostaliśmy zdradzeni, okłamani przez te... Mroczne Elfy... [Nienawistnie wypluwa te słowa, a dopiero potem wydaje się po raz pierwszy dostrzec Z'an Al'urin.] Kto to? Czy ta dziewczyna nie jest elfką? Z ubioru nie przypomina elfów z Qintarry. Kim ona jest?}{Rozumiem. Zostaliśmy zdradzeni, okłamani przez te... Mroczne Elfy... [Nienawistnie wypluwa te słowa, a dopiero potem wydaje się po raz pierwszy dostrzec Z'an Al'urin.] Kto to? Czy ta dziewczyna nie jest elfką? Z ubioru nie przypomina elfów z Qintarry. Kim ona jest?}{}{12}{}{}
+{49}{Zwie się Z'an Al'urin i jest... jest Mroczną Elfką.}{}{5}{}{51}{}
+{51}{CO? Śmiesz przyprowadzać do naszych domów jedną ze zdrajczyń? Zbrodnie, które Mroczne Elfy wyrządziły mojemu ludowi, są niewybaczalne! Zemszczę się!}{CO? Śmiesz przyprowadzać do naszych domów jedną ze zdrajczyń? Zbrodnie, które Mroczne Elfy wyrządziły mojemu ludowi, są niewybaczalne! Zemszczę się!}{}{13}{}{}
+{52}{Czekaj, Loghaire! Nie rozumiesz!}{}{5}{pa 6411}{-53}{}
+{53}{Czekaj! Nie rozumiesz! Ona jest inna! Ona nie jest...}{}{5}{pa -6411}{-78}{}
+{55}{[Zwraca się do Magnusa.] Czy będziesz bronić tej złej kobiety, bracie? Jak ci na imię? Z jakiego klanu jesteś? Mów!}{[Zwraca się do Magnusa.] Czy będziesz bronić tej złej kobiety, bracie? Jak ci na imię? Z jakiego klanu jesteś? Mów!}{}{14}{}{}
+{56}{[Słuchaj.]}{}{5}{}{-62}{}
+{58}{[Widać lekkie rozluźnienie na twarzy Loghaire'a.] Rozumiem, chłopcze. Wybacz... Wybacz mi mój wybuch. Ale ta elfka! Magnusie Potężna Pięść, ona zdradziła nasz lud! Czy możesz temu zaprzeczyć? Coś trzeba zrobić!}{[Widać lekkie rozluźnienie na twarzy Loghaire'a.] Rozumiem, chłopcze. Wybacz... Wybacz mi mój wybuch. Ale ta elfka! Magnusie Potężna Pięść, ona zdradziła nasz lud! Czy możesz temu zaprzeczyć? Coś trzeba zrobić!}{}{15}{}{}
+{59}{[Słuchaj.]}{}{5}{}{-70}{}
+{61}{[Loghaire wydaje się zmieszany.] Nie rozumiem... Żyjesz wśród nich, lecz nie wierzysz w to, co oni? To nie ma sensu! Czemu miałbym zaufać ci bardziej, niż im?}{[Loghaire wydaje się zmieszany.] Nie rozumiem... Żyjesz wśród nich, lecz nie wierzysz w to, co oni? To nie ma sensu! Czemu miałbym zaufać ci bardziej, niż im?}{}{16}{}{}
+{62}{[Słuchaj.]}{}{5}{}{-85}{}
+{64}{Lorek! Jak śmiesz wypowiadać tu to imię! To bluźnierstwo! Jego zdrada wobec krasnoludzkiego Kamienia była jeszcze większą zbrodnią niż to, co zrobił twój lud!}{Lorek! Jak śmiesz wypowiadać tu to imię! To bluźnierstwo! Jego zdrada wobec krasnoludzkiego Kamienia była jeszcze większą zbrodnią niż to, co zrobił twój lud!}{}{17}{}{}
+{65}{[Słuchaj.]}{}{5}{}{-93}{}
+{67}{Nie pozwolę, elfko, by sądzili mnie tacy jak ty! To nie ma nic wspólnego z tym, czego dokonał TWÓJ lud...!}{Nie pozwolę, elfko, by sądzili mnie tacy jak ty! To nie ma nic wspólnego z tym, czego dokonał TWÓJ lud...!}{}{18}{}{}
+{68}{[Słuchaj.]}{}{5}{}{-101}{}
+{70}{[Loghaire milczy przez chwilę, a potem wzdycha ciężko.] Tak, masz rację. Jestem stary, a czasami trudno, by starzec dostrzegł nowe prawdy. Wybacz mi, Z'an Al'urin... Jeśli twoi towarzysze ci ufają, ja także ci ufam. Jesteś mile widziana w Klanie Koła. [Zwraca się do ciebie.] A teraz nadszedł czas, bym i ja odegrał w tym wszystkim swoją rolę...}{[Loghaire milczy przez chwilę, a potem wzdycha ciężko.] Tak, masz rację. Jestem stary, a czasami trudno, by starzec dostrzegł nowe prawdy. Wybacz mi, Z'an Al'urin... Jeśli twoi towarzysze ci ufają, ja także ci ufam. Jesteś mile widziana w Klanie Koła. [Zwraca się do ciebie.] A teraz nadszedł czas, bym i ja odegrał w tym wszystkim swoją rolę...}{}{19}{}{}
+{71}{Loghaire, co ty mówisz?}{}{5}{}{37}{}
+{73}{Tak... Myślę, że będziesz wspaniałym kompanem. Już poczyniłem odpowiednie przygotowania... Możemy już ruszać?}{Tak... Myślę, że będziesz wspaniałą kompanką. Już poczyniłem odpowiednie przygotowania... Możemy już ruszać?}{}{20}{}{}
+{74}{Tak, ruszajmy.}{}{5}{}{77}{}
+{77}{Tak... Ku temu, co nas czeka...}{Tak... Ku temu, co nas czeka...}{}{21}{}{}
+{78}{E:}{}{5}{}{0}{}
+{81}{Czy chcesz czegoś jeszcze?}{Czy chcesz czegoś jeszcze?}{}{22}{}{lf1 1}
+{82}{E:}{}{5}{}{0}{}
+{85}{Witaj, przyjacielu... W czym mogę pomóc?}{Witaj, przyjaciółko... W czym mogę pomóc?}{}{23}{}{}
+{86}{Czy możesz na nowo rozpatrzyć moją propozycję? Przydałbyś się nam...}{}{5}{}{81}{jo 0 73}
+{116}{Czego potrzebujesz?}{Czego potrzebujesz?}{}{24}{}{}
+{117}{B:}{}{5}{wa 0}{}{}
+{118}{K:}{}{5}{wa 0}{140}{}
+{119}{Loghaire, chcę prosić, żebyś coś dla mnie zrobił...}{}{5}{wa 0}{237}{}
+{123}{Loghaire, możesz już przestać czekać...}{}{5}{wa 1}{259}{jo 0 245}
+{124}{E:}{}{5}{}{0}{}
+{125}{Eee...}{}{-4}{}{}{fl 130}
+{130}{[Loghaire milczy, pogardliwie parskając na widok stanu twojego umysłu.]}{[Loghaire milczy, pogardliwie parskając na widok stanu twojego umysłu.]}{}{}{}{}
+{140}{Co chcesz wiedzieć?}{Co chcesz wiedzieć?}{}{25}{}{}
+{141}{Opowiedz mi coś o sobie, Loghaire...}{}{1}{}{}{ce}
+{142}{Co wiesz o tym miejscu?}{}{1}{ia 1}{278}{}
+{143}{Co wiesz o tym miejscu?}{}{1}{ia 21}{282}{}
+{144}{Co wiesz o tym miejscu?}{}{1}{ia 4}{274}{}
+{145}{Co wiesz o tym miejscu?}{}{1}{ia 6}{285}{}
+{147}{Co wiesz o tym miejscu?}{}{1}{ia 9}{288}{}
+{148}{Co wiesz o tym miejscu?}{}{1}{ia 11}{294}{}
+{149}{Co wiesz o tym miejscu?}{}{1}{ia 16}{297}{}
+{150}{Loghaire, co sądzisz o tych okolicznościach?}{}{1}{ss 15, ss -15}{300}{}
+{151}{Jak sądzisz, Loghaire, co teraz?}{}{1}{ss 16, ss -16}{303}{}
+{152}{Czy możesz się ze mną podzielić jakąś użyteczną informacją?}{}{1}{ss 17, ss -17}{306}{}
+{153}{Co sądzisz o tej całej sprawie z Vendigroth?}{}{1}{ss 18, ss -18}{313}{}
+{154}{Jesteśmy w Otchłani! Dziwaczne miejsce, prawda, Loghaire?}{}{1}{ss 20}{316}{}
+{155}{Loghaire, zdaje się, że masz do mnie żal. Czy mogę coś z tym zrobić?}{}{1}{re -20}{210}{}
+{156}{E:}{}{1}{}{0}{}
+{210}{Cierpliwość jest bez wątpienia królewską cnotą, ale słuszność twoich ostatnich czynów była co najmniej wątpliwa! Ale że nawet król ma swoje wady, to gdybyś znalazł mi trochę dobrej, krasnoludzkiej tabaki, zapomniałbym może o niektórych rzeczach...}{Cierpliwość jest bez wątpienia królewską cnotą, ale słuszność twoich ostatnich czynów była co najmniej wątpliwa! Ale że nawet król ma swoje wady, to gdybyś znalazła mi trochę dobrej, krasnoludzkiej tabaki, zapomniałbym może o niektórych rzeczach...}{}{48}{}{}
+{211}{Ależ, Loghaire... Czy to naprawdę konieczne?}{}{5}{ch 20}{217}{re +20}
+{212}{Oczywiście, Loghaire. Mam tu nawet trochę.}{}{5}{in 3614, ch -19}{-111}{re +20}
+{213}{Postaram się zdobyć ją dla Waszej Wysokości...}{}{5}{ni 3614, ch -19}{223}{}
+{214}{Cóż, nie chcę cię zachęcać do takich nałogów. Ruszajmy...}{}{5}{}{}{re -5, fl 226}
+{217}{[Złość błyska w oczach Loghaire'a, ale poddaje się twojej silnej osobowości.] Tak, cóż... Przypuszczam, że nawet król może się mylić od czasu do czasu. Zapomnijmy, że kiedykolwiek o tym rozmawialiśmy...}{[Złość błyska w oczach Loghaire'a, ale poddaje się twojej silnej osobowości.] Tak, cóż... Przypuszczam, że nawet król może się mylić od czasu do czasu. Zapomnijmy, że kiedykolwiek o tym rozmawialiśmy...}{}{49}{}{}
+{218}{Dobrze, Wasza Wysokość. Chodźmy...}{}{5}{}{0}{}
+{220}{[Loghaire bierze od ciebie tabakę i zażywa sporą szczyptę.] Pociąga nosem... Ach! Wyborna tabaka, mój przyjacielu! Czuję się jak nowo narodzony krasnolud! Ruszajmy...}{[Loghaire bierze od ciebie tabakę i zażywa sporą szczyptę.] Pociąga nosem... Ach! Wyborna tabaka, przyjaciółko! Czuję się jak nowo narodzony krasnolud! Ruszajmy...}{}{50}{}{}
+{221}{Cieszę się, Loghaire. Czy chciałbyś się do mnie przyłączyć?}{}{5}{pa 6557}{259}{jo 0 270}
+{222}{Cieszę się, Loghaire, że jesteś zadowolony. Możemy?}{}{5}{pa -6557}{0}{}
+{223}{Dobrze, dobrze. Nie wiem, jak długo będę mógł tolerować tę sytuację...}{Dobrze, dobrze. Nie wiem, jak długo będę mógł tolerować tę sytuację...}{}{51}{}{}
+{224}{Rozumiem, Loghaire. Chodźmy...}{}{5}{}{0}{}
+{226}{[Burczy ze złością.] Ha! Uważaj, jak się zwracasz do Króla Krasnoludów! Długo nie ścierpię takiego zachowania...!}{[Burczy ze złością.] Ha! Uważaj, jak się zwracasz do Króla Krasnoludów! Długo nie ścierpię takiego zachowania...!}{}{52}{}{}
+{237}{Tak? Co?}{Tak? Co?}{}{26}{}{}
+{238}{Loghaire, odsuń się trochę.}{}{5}{}{0}{so}
+{239}{Loghaire, przybliż się nieco.}{}{5}{}{0}{sc}
+{240}{Poczekaj tu chwilę...}{}{5}{wa 0}{248}{wa}
+{241}{Loghaire, możesz już przestać czekać...}{}{5}{wa 1}{259}{uw 0 245}
+{242}{Najlepiej będzie, jeśli opuścisz grupę.}{}{5}{}{251}{lv}
+{243}{[Wstecz]}{}{5}{}{116}{}
+{245}{Tak, kontynuujmy podróż...}{Tak, kontynuujmy podróż...}{}{27}{}{}
+{246}{E:}{}{1}{}{0}{}
+{248}{Poczekam tu na ciebie, byle krótko. Krasnoludy nie słyną z cierpliwości...}{Poczekam tu na ciebie, byle krótko. Krasnoludy nie słyną z cierpliwości...}{}{28}{}{}
+{249}{E:}{}{1}{}{0}{}
+{251}{Nie jestem pewien, przyjacielu, czy to taki dobry pomysł. Każdemu przydaje się mądrość i siła krasnoluda. Cóż, przypuszczam, że sam musisz podejmować swoje wybory. Żegnaj...}{Nie jestem pewien, przyjaciółko, czy to taki dobry pomysł. Każdemu przydaje się mądrość i siła krasnoluda. Cóż, przypuszczam, że sama musisz podejmować swoje wybory. Żegnaj...}{}{29}{}{lf31 1}
+{252}{E:}{}{1}{}{0}{}
+{254}{Witaj, przyjacielu. Zastanowiłeś się nad zabraniem mnie ze sobą?}{Witaj, przyjaciółko. Zastanowiłaś się nad zabraniem mnie ze sobą?}{}{30}{}{}
+{255}{Tak... Czy chciałbyś się do mnie ponownie przyłączyć, Loghaire?}{}{5}{}{259}{jo 0 262}
+{256}{Loghaire, zdaje się, że masz do mnie żal. Czy mogę coś z tym zrobić?}{}{5}{re -20}{210}{}
+{257}{E:}{}{5}{}{0}{}
+{258}{Eee...}{}{-4}{}{}{fl 130}
+{259}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{31}{}{}
+{260}{E:}{}{1}{}{0}{}
+{262}{Oczywiście... To najmroczniejsza godzina Arcanum, a krasnoludy nie będą siedzieć bezczynnie, kiedy są potrzebne. Chodźmy...}{Oczywiście... To najmroczniejsza godzina Arcanum, a krasnoludy nie będą siedzieć bezczynnie, kiedy są potrzebne. Chodźmy...}{}{32}{}{lf31 0}
+{263}{E:}{}{1}{}{0}{}
+{265}{[Loghaire wygląda na rozgniewanego.] Każesz Królowi Krasnoludów czekać, tak? Mam tu siedzieć, aż słońce zajdzie na zawsze? Ja, Loghaire Grzmiący Kamień? Nie masz dla mnie ani krzty szacunku?}{[Loghaire wygląda na rozgniewanego.] Każesz Królowi Krasnoludów czekać, tak? Mam tu siedzieć, aż słońce zajdzie na zawsze? Ja, Loghaire Grzmiący Kamień? Nie masz dla mnie ani krzty szacunku?}{}{33}{}{}
+{266}{Wybacz mi, Wasza Wysokość. Czy chciałbyś się do mnie ponownie przyłączyć?}{}{5}{}{259}{jo 0 270}
+{267}{Loghaire, zdaje się, że masz do mnie żal. Czy mogę coś z tym zrobić?}{}{5}{re -20}{210}{}
+{268}{E:}{}{5}{}{0}{}
+{269}{Eee...}{}{-4}{}{}{fl 130}
+{270}{[Przez chwilę patrzy na ciebie groźnie, potem krótko kiwa głową.] Tak... Byleś pamiętał, żeby znów nie kazać mi czekać...}{[Przez chwilę patrzy na ciebie groźnie, potem krótko kiwa głową.] Tak... Byleś pamiętała, żeby znów nie kazać mi czekać...}{}{34}{}{}
+{271}{E:}{}{1}{}{0}{}
+{274}{Kaladon to dumne miasto. Dawniej, kiedy krasnoludy brały czynny udział w światowych sprawach, pomogliśmy wybudować to wspaniałe miasto. To krasnolud zaprojektował królewski pałac. Zniszczyli oryginalne krasnoludzkie rysy poprzez dodanie tej całej, źle pomyślanej, ludzkiej technologii. Wstyd.}{Kaladon to dumne miasto. Dawniej, kiedy krasnoludy brały czynny udział w światowych sprawach, pomogliśmy wybudować to wspaniałe miasto. To krasnolud zaprojektował królewski pałac. Zniszczyli oryginalne krasnoludzkie rysy poprzez dodanie tej całej, źle pomyślanej, ludzkiej technologii. Wstyd.}{}{35}{}{}
+{275}{Mam jeszcze kilka pytań...}{}{1}{}{116}{}
+{276}{E:}{}{1}{}{0}{}
+{278}{To mi wygląda na Zamglone Wzgórza... Z tego, co pamiętam, to mała, górnicza wioska. Pamiętam, że podczas Wojen Klanów całkiem niedaleko stąd odbyła się bitwa...}{To mi wygląda na Zamglone Wzgórza... Z tego, co pamiętam, to mała, górnicza wioska. Pamiętam, że podczas Wojen Klanów całkiem niedaleko stąd odbyła się bitwa...}{}{36}{}{}
+{279}{Mam jeszcze kilka pytań...}{}{1}{}{116}{}
+{280}{E:}{}{1}{}{0}{}
+{282}{Czyż to nie Tarant? Nigdy tu nie byłem, ale słyszałem, że ze wszystkich miejsc w Arcanum to właśnie Tarant najwięcej zyskał na technologii. }{Czyż to nie Tarant? Nigdy tu nie byłem, ale słyszałem, że ze wszystkich miejsc w Arcanum to właśnie Tarant najwięcej zyskał na technologii. }{}{37}{}{}
+{283}{Mam jeszcze kilka pytań...}{}{1}{}{116}{}
+{284}{E:}{}{1}{}{0}{}
+{285}{To jest Qintarra. Jeśli chodzi o mnie, to uważam, że szaleństwem jest życie tak daleko od ziemi. Prawdę mówiąc nie podoba mi się tu. Ta magia, którą czuje się w powietrzu, przyprawia mnie o nudności.}{To jest Qintarra. Jeśli chodzi o mnie, to uważam, że szaleństwem jest życie tak daleko od ziemi. Prawdę mówiąc nie podoba mi się tu. Ta magia, którą czuje się w powietrzu, przyprawia mnie o nudności.}{}{38}{}{}
+{286}{Mam jeszcze kilka pytań...}{}{1}{}{116}{}
+{287}{E:}{}{1}{}{0}{}
+{288}{Co wiem o tym miejscu? Raczysz żartować, Klan Koła to mój dom! Wiem o nim wszystko.}{Co wiem o tym miejscu? Raczysz żartować, Klan Koła to mój dom! Wiem o nim wszystko.}{}{39}{}{}
+{292}{K:}{}{1}{}{116}{}
+{293}{E:}{}{1}{}{0}{}
+{294}{[Loghaire zgrzyta zębami.] Tulia. Myślałem, że Qintarra przyprawia mnie o nudności, ale to jest już nie do wytrzymania. Nie zniosę tej całej magii. Zaczynam pragnąć, żeby to miejsce było tylko mitem.}{[Loghaire zgrzyta zębami.] Tulia. Myślałem, że Qintarra przyprawia mnie o nudności, ale to jest już nie do wytrzymania. Nie zniosę tej całej magii. Zaczynam pragnąć, żeby to miejsce było tylko mitem.}{}{40}{}{}
+{295}{K:}{}{1}{}{116}{}
+{296}{E:}{}{1}{}{0}{}
+{297}{[Loghaire wydaje się wściekły, na krawędzi wpadnięcia w furię.] Mroczne elfy! To ich dom! [Spluwa.] T'sen-Ang! Pluję na ciebie!}{[Loghaire wydaje się wściekły, na krawędzi wpadnięcia w furię.] Mroczne elfy! To ich dom! [Spluwa.] T'sen-Ang! Pluję na ciebie!}{}{41}{}{}
+{298}{K:}{}{1}{}{116}{}
+{299}{E:}{}{1}{}{0}{}
+{300}{Nie potrafię opisać furii, która mnie teraz ogarnia, proszę pana. Odpłacę się Mrocznym Elfom, obiecuję!}{Nie potrafię opisać furii, która mnie teraz ogarnia, proszę pani. Odpłacę się Mrocznym Elfom, obiecuję!}{}{42}{}{}
+{301}{K:}{}{1}{}{116}{}
+{302}{E:}{}{1}{}{0}{}
+{303}{Myślę, że powinniśmy poszukać grobu tego starego elfa. Coś w tym wszystkim jest nie tak, ale nie potrafię powiedzieć co.}{Myślę, że powinniśmy poszukać grobu tego starego elfa. Coś w tym wszystkim jest nie tak, ale nie potrafię powiedzieć co.}{}{43}{}{}
+{304}{K:}{}{1}{}{116}{}
+{305}{E:}{}{1}{}{0}{}
+{306}{Powiem ci, że Thanatos to nie spacerek po parku. Ja z niecierpliwością czekam na dreszcz walki mimo pozornie beznadziejnych szans. To będzie chwalebna śmierć, czyż nie?}{Powiem ci, że Thanatos to nie spacerek po parku. Ja z niecierpliwością czekam na dreszcz walki mimo pozornie beznadziejnych szans. To będzie chwalebna śmierć, czyż nie?}{}{44}{}{}
+{307}{To bardzo pocieszające, Loghaire.}{}{1}{}{310}{}
+{308}{K:}{}{1}{}{116}{}
+{309}{E:}{}{1}{}{0}{}
+{310}{Ha! [Klepie cię po plecach.] Podoba mi się, chłopcze, twoje poczucie humoru! Nie przygnębiaj się tak, jest niewielka szansa, że przeżyjemy.}{Ha! [Klepie cię po plecach.] Podoba mi się, panienko, twoje poczucie humoru! Nie przygnębiaj się tak, jest niewielka szansa, że przeżyjemy.}{}{45}{}{}
+{311}{K:}{}{1}{}{116}{}
+{312}{E:}{}{1}{}{0}{}
+{313}{Pustkowia są podobno najniebezpieczniejszym miejscem w całym Arcanum.}{Pustkowia są podobno najniebezpieczniejszym miejscem w całym Arcanum.}{}{46}{}{}
+{314}{K:}{}{1}{}{116}{}
+{315}{E:}{}{1}{}{0}{}
+{316}{Wiem, że powinniśmy szukać Arronaksa, ale nie możemy zapominać o Klanie Czarnej Góry. Tylko jeśli znajdę sposób, by sprowadzić ich z powrotem do Arcanum, poczuję, że zacząłem wynagradzać im krzywdę wyrządzoną moim potwornym błędem.}{Wiem, że powinniśmy szukać Arronaksa, ale nie możemy zapominać o Klanie Czarnej Góry. Tylko jeśli znajdę sposób, by sprowadzić ich z powrotem do Arcanum, poczuję, że zacząłem wynagradzać im krzywdę wyrządzoną moim potwornym błędem.}{}{47}{}{}
+{317}{K:}{}{1}{}{116}{}
+{318}{E:}{}{1}{}{0}{}
+

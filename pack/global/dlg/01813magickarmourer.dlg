@@ -1,0 +1,48 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9}{}{1}{}{25}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Wydaje się, że promieniujesz silną magią. Witam cię w moim sklepie, czarodzieju. W czym mogę pomóc?}{Wydaje się, że promieniujesz silną magią. Witam cię w moim sklepie, czarodziejko. W czym mogę pomóc?}{}{}{}{}
+{9}{T:9}{}{1}{}{25}{}
+{10}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{30}{}
+{11}{Hę... Co ty tu mieć?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{@pcname@, miło cię widzieć. Co mogę dla ciebie zrobić?}{@pcname@, miło cię widzieć. Co mogę dla ciebie zrobić?}{}{}{}{}
+{15}{T:9}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Chwileczkę. Zalatuje od ciebie technologią. Nie obsługujemy tu takich jak ty, proszę wyjść!}{Chwileczkę. Zalatuje od ciebie technologią. Nie obsługujemy tu takich jak ty, proszę wyjść!}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{Czy jeszcze czegoś potrzebujesz?}{Czy jeszcze czegoś potrzebujesz?}{}{}{}{}
+{26}{T:9}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Specjalizuję się w wysokiej jakości zbrojach i broni o charakterze magicznym. Wiele z tych przedmiotów zostało zaklętych, aby pomagać posługującym się nimi w wykonywaniu zadań. Mogę z dumą stwierdzić, że moje magiczne zdolności kowalskie nie mają sobie równych!}{Specjalizuję się w wysokiej jakości zbrojach i broni o charakterze magicznym. Wiele z tych przedmiotów zostało zaklętych, aby pomagać posługującym się nimi w wykonywaniu zadań. Mogę z dumą stwierdzić, że moje magiczne zdolności kowalskie nie mają sobie równych!}{}{}{}{}
+{31}{T:9}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{@pcname@, czego chcesz?}{@pcname@, czego chcesz?}{}{}{}{}
+{36}{T:9}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Czemu wróciłeś? Nie pozwolę by magiczne właściwości mojego ekwipunku zostały osłabione przez takich jak ty. W tej chwili opuść mój sklep!}{Czemu wróciłaś? Nie pozwolę by magiczne właściwości mojego ekwipunku zostały osłabione przez takich jak ty. W tej chwili opuść mój sklep!}{}{}{}{lf2 1}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Wynocha z mojego sklepu, techniku!}{Wynocha z mojego sklepu, techniczko!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}
+

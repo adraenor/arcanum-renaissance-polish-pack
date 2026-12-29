@@ -1,0 +1,121 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, wielki magu?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Wybacz mi, magu, jeśli czujesz się urażony. Czy mogę zapytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczny jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mistrzu, mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Gardi? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Panie Gardi, czy mógłby mi pan poświęcić chwilę?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Eee... Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Przepraszam, że przeszkadzam, Mistrzu Gardi. Czy mogę o coś spytać?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Mistrzu Gardi, czy mógłbyś poświęcić mi chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Gardi, moje umiejętności w Szkole Iluzji się poprawiły.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{19}{Mistrzu Gardi, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Chcę osiągnąć mistrzostwo w Szkole Iluzji, mistrzu Gardi.}{}{5}{gf2411 0, ma30, lf1 1, sc13 5}{101}{}
+{21}{Jeszcze nie udało mi się ukończyć próby mistrzowskiej, panie.}{}{5}{LF7 1, gf2425 0}{115}{}
+{22}{Panie, próba mistrzowska Szkoły Iluzji ukończona!}{}{5}{gf2425 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Nazywam się Daemon Gardi, Mistrz Iluzji. Jak mogę rozwiać wszelakie twoje wątpliwości?}{Nazywam się Daemon Gardi, Mistrz Iluzji. Jak mogę rozwiać wszelakie twoje wątpliwości?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt pana poznać.}{}{5}{sc13 1, sc13 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt pana poznać.}{}{5}{sc13 5, lf5 0}{78}{}
+{31}{Proszę pana, czy nie czuje się pan zagrożony przez rozwój technologii?}{}{5}{sc13 0, lf3 0}{65}{}
+{32}{Proszę, mistrzu Gardi, opowiedz mi o Szkole Iluzji.}{}{5}{sc13 0, lf2 0}{57}{}
+{33}{Eee? Żaluzji?}{}{-4}{sc13 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika ci szkodzić?}{}{-4}{sc13 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc13 0}{0}{}
+{36}{Oczywiście. Jakie widmo pojawiło się w twoim umyśle, @pcname@?}{Oczywiście. Jakie widmo pojawiło się w twoim umyśle, @pcname@?}{}{}{}{}
+{37}{Mistrzu Gardi, moje umiejętności w Szkole Iluzji się poprawiły.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{38}{Mistrzu Gardi, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Iluzji.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
+{40}{Czy sądzisz, że rozwój technologii może ci zagrozić?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, opowiedz mi o Iluzji.}{}{5}{lf2 0}{57}{}
+{42}{Eee? Żaluzji?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś więcej?}{Czy potrzebujesz czegoś więcej?}{}{}{}{}
+{47}{Mistrzu Gardi, moje umiejętności w Szkole Iluzji się poprawiły.}{}{5}{lf4 1, sc13 5, lf5 0}{78}{}
+{48}{Mistrzu Gardi, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Iluzji.}{}{5}{gf2411 0, ma30, sc13 5}{101}{}
+{50}{Czy sądzisz, że rozwój technologii może ci zagrozić?}{}{5}{lf3 0}{65}{}
+{51}{Proszę pana, czy mógłby pan opowiedzieć mi o Szkole Iluzji?}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Eee? Żaluzji?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{55}{Nie-e.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Magia Iluzji zmienia sposób postrzegania świata przez innych siłą twojej woli. Zadziwiające, jak wielu jest podatnych na najdrobniejszą sugestię umysłową...}{Magia Iluzji zmienia sposób postrzegania świata przez innych siłą twojej woli. Zadziwiające, jak wielu jest podatnych na najdrobniejszą sugestię umysłową...}{}{}{}{lf2 1}
+{58}{Oszałamiająca forma magii, panie.}{}{5}{}{46}{re+2}
+{59}{Hmm... Bardzo ciekawy opis. Dziękuję.}{}{5}{}{46}{}
+{60}{Ha! Nie potrzebuję magii, żeby ogłupiać ludzi. Już są głupi!}{}{5}{ma-29}{}{re-3, fl 123}
+{61}{Czy nie czujesz się zagrożony przez rozwój technologii?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Zagrożony? Ależ skąd. Już niedługo ciemność w umysłach znawców techniki się rozproszy. Wtedy przypomną sobie, że prawdziwa siła tkwi w podążaniu drogą magii. Tak było zawsze i tak pozostanie.}{Zagrożony? Ależ skąd. Już niedługo ciemność w umysłach znawców techniki się rozproszy. Wtedy przypomną sobie, że prawdziwa siła tkwi w podążaniu drogą magii. Tak było zawsze i tak pozostanie.}{}{}{}{lf3 1}
+{66}{Tak. Masz przenikliwy umysł, mistrzu Gardi, skoro dostrzegasz taką prawdę.}{}{5}{}{46}{re+3}
+{67}{Tylko głupiec bez wykształcenia mógłby powiedzieć coś takiego.}{}{5}{ma-29}{46}{re-5}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Proszę pana, czy mógłby pan opowiedzieć mi o Szkole Iluzji?}{}{5}{lf2 0}{57}{}
+{70}{Eee? Żaluzji?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{[Przygląda ci się uważnie.] Czuję, że studiowałeś Iluzję. Potrafi robić duże wrażenie, nieprawdaż? Ja również czuję się zaszczycony, że mogę cię poznać.}{[Przygląda ci się uważnie.] Czuję, że studiowałaś Iluzję. Potrafi robić duże wrażenie, nieprawdaż? Ja również czuję się zaszczycony, że mogę cię poznać.}{}{}{}{lf4 1}
+{74}{Dziękuję, panie. Powiedz mi, czy nie odczuwasz zagrożenia w związku z rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję, panie. Czy mógłby mi pan powiedzieć więcej o Szkole Iluzji?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję, mistrzu Gardi.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Przygląda ci się uważnie.] To zaszczyt znaleźć się w obecności tak wybitnego adepta! Gratuluję ci umiejętności w Szkole Iluzji. Powiedz mi, czy trudno było opanować zaklęcie Niewidzialności?}{[Przygląda ci się uważnie.] To zaszczyt znaleźć się w obecności tak wybitnej adeptki! Gratuluję ci umiejętności w Szkole Iluzji. Powiedz mi, czy trudno było opanować zaklęcie Niewidzialności?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, panie. Mam jednak bystry umysł i udało mi się.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, panie. Mam jednak bystry umysł i udało mi się.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, panie. Mam jednak bystry umysł i udało mi się.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Znasz wszystkie zaklęcia Szkoły Iluzji, lecz wyczuwam taką słabość w twojej aurze... Tarzałeś się w siedlisku techniki, prawda, @pcname@! [Kręci głową.] Tss, tss... Jeśli kiedykolwiek wrócisz na ścieżki magii, być może będę mógł cię nauczyć czegoś więcej.}{Znasz wszystkie zaklęcia Szkoły Iluzji, lecz wyczuwam taką słabość w twojej aurze... Tarzałaś się w siedlisku techniki, prawda, @pcname@! [Kręci głową.] Tss, tss... Jeśli kiedykolwiek wrócisz na ścieżki magii, być może będę mógł cię nauczyć czegoś więcej.}{}{}{}{lf8 1}
+{90}{Czy sądzisz, że rozwój technologii może ci zagrozić?}{}{5}{lf3 0}{65}{}
+{91}{Wolę zachować wyraźną równowagę między tymi dwiema siłami.}{}{5}{}{46}{re-2}
+{92}{Instynkt podpowiada mi, panie, że technologia przeważy na tym świecie.}{}{5}{}{46}{re-5, fl 124}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{[Przygląda ci się jeszcze dokładniej.] Hmm... Wyczuwam w tobie silną magię... bardzo silną. Zastanawiam się, czy byłbyś zainteresowany osiągnięciem mistrzostwa w Szkole Iluzji?}{[Przygląda ci się jeszcze dokładniej.] Hmm... Wyczuwam w tobie silną magię... bardzo silną. Zastanawiam się, czy byłabyś zainteresowana osiągnięciem mistrzostwa w Szkole Iluzji?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie wydaje mi się, panie.}{}{5}{}{46}{}
+{99}{F:}{}{1}{}{0}{re-2}
+{100}{E:}{}{1}{}{0}{}
+{101}{Mistrzostwo wymaga, abyś najpierw przeszedł bardzo trudny test. Ci, którym się to uda, odkryją, że do rzucenia czarów iluzyjnych wymagana będzie tylko połowa dotychczasowego wysiłku. Czy chciałbyś podejść do testu?}{Mistrzostwo wymaga, abyś najpierw przeszła bardzo trudny test. Ci, którym się to uda, odkryją, że do rzucenia czarów iluzyjnych wymagana będzie tylko połowa dotychczasowego wysiłku. Czy chciałabyś podejść do testu?}{}{}{}{}
+{102}{Tak, proszę pana.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Iluzji ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Iluzji ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, proszę pana.}{}{5}{}{111}{}
+{108}{Przemyślę to, proszę pana.}{}{5}{}{46}{}
+{109}{Nie tym razem, proszę pana, ale dziękuję.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{}{}{}{in-2845, lf7 1, gf2411 1}
+{112}{Dziękuję, Mistrzu Gardi.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś gotów, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś gotowa, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i wykonam ten test. Do zobaczenia!}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Brawo! Brawo, @pcname@! Naprawdę tego dokonałeś! Niewielu miałem przyjemność pogratulować takiego osiągnięcia. Przekonasz się, że twoja moc w naszej szkole wzrosła dwukrotnie. Jeszcze raz gratuluję. Oby udało ci się ukazać światu potęgę magii!}{Brawo! Brawo, @pcname@! Naprawdę tego dokonałaś! Niewielu miałem przyjemność pogratulować takiego osiągnięcia. Przekonasz się, że twoja moc w naszej szkole wzrosła dwukrotnie. Jeszcze raz gratuluję. Oby udało ci się ukazać światu potęgę magii!}{}{}{}{lf9 1}
+{120}{Dziękuję, Mistrzu Gardi.}{}{5}{}{0}{}
+{121}{Dziękuję, Mistrzu Gardi. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Tak. Rozumiem, co chciałeś powiedzieć... Może pójdę porozmawiać z kimś nieco bardziej "inspirującym". Żegnaj.}{Tak. Rozumiem, co chciałaś powiedzieć... Może pójdę porozmawiać z kimś nieco bardziej "inspirującym". Żegnaj.}{}{}{}{}
+{124}{Cóż! Ja, gdybym był tobą, zdecydowanie nie ufałbym swoim instynktom! @pcname@, wracaj więc do swoich zabawek! Żegnam.}{Cóż! Ja, gdybym był tobą, zdecydowanie nie ufałbym swoim instynktom! @pcname@, wracaj więc do swoich zabawek! Żegnam.}{}{}{}{}
+

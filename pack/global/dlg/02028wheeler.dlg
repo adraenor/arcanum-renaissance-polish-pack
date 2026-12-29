@@ -1,0 +1,169 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Podżegacze robotniczy? Czego chcą?}{}{5}{re41, lf1 0}{15}{ }
+{4}{Proszę, moje motywy są czyste, zapewniam pana.}{}{5}{re-40}{345}{re+10 }
+{5}{Jestem po rozmowie z panem Babcockiem.}{}{5}{gf2428 1, gf2429 1, lf2 0}{65}{ }
+{6}{Może mogę pomóc. Jaka dokładnie jest sytuacja?}{}{5}{lf3 1, re41}{75}{ }
+{7}{Po dłuższym zastanowieniu nad tą całą sprawą... chyba mogę pomóc.}{}{5}{lf4 1, re41}{105}{ }
+{8}{Zabiję dla ciebie Throgga.}{}{5}{lf6 1}{515}{qu1144 2 }
+{12}{Abitatorzy? Co to?}{}{-4}{lf1 0}{365}{lf1 1 }
+{13}{Ty chcieć, żebym ja zabić Thogga?}{}{-4}{lf1 1}{455}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Orki znowu strajkują, domagając się związku zawodowego. Czy one nigdy się nie nauczą? [Błysk olśnienia rozjaśnia jego twarz.] Ale to nie usprawiedliwia braku manier, prawda? [Podaje ci rękę.] Jestem Wheeler, Kapitan Straży Taranckiej.}{Orki znowu strajkują, domagając się związku zawodowego. Czy one nigdy się nie nauczą? [Błysk olśnienia rozjaśnia jego twarz.] Ale to nie usprawiedliwia braku manier, prawda? [Podaje ci rękę.] Jestem Wheeler, Kapitan Straży Taranckiej.}{}{}{}{lf1 1 }
+{16}{Jestem @pcname@. Mogę zapytać, co zamierzasz tu zrobić?}{}{5}{}{25}{ }
+{25}{Gdybym miał pewność, że mogę to zrobić bez straty żadnego z moich ludzi, przypuściłbym szturm na fabrykę i wybił wszystkie te cholerne orki.}{Gdybym miał pewność, że mogę to zrobić bez straty żadnego z moich ludzi, przypuściłbym szturm na fabrykę i wybił wszystkie te cholerne orki.}{}{}{}{ }
+{26}{One po prostu buntują się przeciwko potwornym warunkom pracy.}{}{5}{ra7}{35}{re-15 }
+{27}{One po prostu buntują się przeciwko potwornym warunkom pracy.}{}{5}{ra-7}{55}{re-10 }
+{28}{Może mogę pomóc. Jaka dokładnie jest sytuacja?}{}{5}{}{75}{ }
+{29}{To nieuniknione, jeśli zatrudnia się bezmyślne bestie.}{}{5}{ra-7}{245}{ }
+{34}{Życzę szczęścia w rozwiązywaniu tego problemu, ale muszę już iść.}{}{5}{}{0}{lf3 1 }
+{35}{[Przez moment przygląda ci się dość dziwnie.] Niech mnie cholera, nie zauważyłem tego wcześniej. W twoich żyłach płynie orkowa krew, czyż nie, CHŁOPCZE?}{[Przez moment przygląda ci się dość dziwnie.] Niech mnie cholera, nie zauważyłem tego wcześniej. W twoich żyłach płynie orkowa krew, czyż nie, DZIEWCZYNO?}{}{}{}{ }
+{36}{Moje pochodzenie nie ma tu nic do rzeczy.}{}{5}{}{45}{re+5 }
+{38}{Lepiej uważaj, co mówisz, albo twoja krew znajdzie się na podłodze.}{}{5}{}{315}{re-10 }
+{42}{Więc potępiasz osobę tylko na podstawie jej rasy?}{}{5}{}{275}{ }
+{44}{Nie będę tu stać i spokojnie tego słuchać. Do widzenia!}{}{5}{}{0}{lf3 1 }
+{45}{Masz rację, nie mam w tym momencie czasu kłócić się z tobą o takie rzeczy. Są ważniejsze problemy. Miłego dnia, panie.}{Masz rację, nie mam w tym momencie czasu kłócić się z tobą o takie rzeczy. Są ważniejsze problemy. Życzę pani miłego dnia.}{}{}{}{ }
+{46}{Zaczekaj, może mogę pomóc. Jaka dokładnie jest sytuacja?}{}{5}{}{75}{ }
+{54}{Zatem miłego dnia.}{}{5}{}{0}{lf3 1 }
+{55}{Ach tak, jesteś jednym z nich, prawda? Nie mam czasu dla sympatyków orków. A może wolałbyś omówić ich los z "szanownym" panem Babcockiem? To on opowiada moim strażnikom głupoty.}{Ach tak, jesteś jedną z nich, prawda? Nie mam czasu dla sympatyków orków. A może wolałabyś omówić ich los z "szanownym" panem Babcockiem? To on opowiada moim strażnikom głupoty.}{}{}{}{gf2429 1 }
+{56}{Rozmawialiśmy już.}{}{5}{gf2428 1}{65}{ }
+{57}{Niby czemu mam to zrobić?}{}{5}{gf2428 0}{225}{ }
+{64}{Może tak zrobię. Miłego dnia.}{}{5}{}{0}{lf3 1 }
+{65}{Cóż, jestem pewien, że ucięliście sobie przyjemną pogawędkę o tym, jak niezrozumiane są biedne orki.}{Cóż, jestem pewien, że ucięliście sobie przyjemną pogawędkę o tym, jak niezrozumiane są biedne orki.}{}{}{}{lf2 1 }
+{66}{Tak naprawdę nie zgadzam się z jego poglądami.}{}{5}{}{235}{ }
+{74}{E:}{}{5}{}{0}{lf3 1 }
+{75}{Orki przejęły tę fabrykę i twierdzą, że jej nie opuszczą, dopóki nie dostaną prawa do zrzeszania się w związkach zawodowych. Prawdziwym problemem jest ten ich cholerny przywódca, Donn Throgg. Większość z tych orków zna swoje miejsce i odpowiednio się zachowuje. Ale Throgg ich podburza. Jest zbyt sprytny dla własnego dobra... Jak na ironię, to właśnie ludzka krew sprawia, że tak trudno sobie z nim poradzić.}{Orki przejęły tę fabrykę i twierdzą, że jej nie opuszczą, dopóki nie dostaną prawa do zrzeszania się w związkach zawodowych. Prawdziwym problemem jest ten ich cholerny przywódca, Donn Throgg. Większość z tych orków zna swoje miejsce i odpowiednio się zachowuje. Ale Throgg ich podburza. Jest zbyt sprytny dla własnego dobra... Jak na ironię, to właśnie ludzka krew sprawia, że tak trudno sobie z nim poradzić.}{}{}{}{ }
+{76}{Jest półorkiem?}{}{5}{}{85}{ }
+{85}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{}{}{}{ }
+{86}{Nie wzbudza w tobie podziwu to, że żyje zgodnie ze swoimi przekonaniami?}{}{5}{gf2429 0}{55}{re-10 }
+{87}{Więc co można zrobić, żeby położyć temu kres?}{}{5}{}{95}{ }
+{95}{Jedyną rzeczą, jaką możemy zrobić bez narażania życia moich ludzi, jest odcięcie im żywności.}{Jedyną rzeczą, jaką możemy zrobić bez narażania życia moich ludzi, jest odcięcie im żywności.}{}{}{}{ }
+{96}{Może mogę pomóc.}{}{5}{}{105}{ }
+{105}{Co proponujesz?}{Co proponujesz?}{}{}{}{ }
+{106}{Mogę tam wejść i zabić go dla ciebie.}{}{5}{}{115}{ }
+{107}{Może uda mi się go nakłonić do poddania się.}{}{5}{}{165}{qu1145 1, lf4 0, lf3 0 }
+{114}{Nie wiem, jakieś pomysły?}{}{5}{}{175}{ }
+{115}{[Kładzie ci rękę na ramieniu, przyciąga cię bliżej i zaczyna rozmawiać z tobą ściszonym, konspiracyjnym tonem.] Do cholery, mówisz poważnie? To by było cudowne, ale odrobinkę samobójcze, nie sądzisz? To znaczy, taki szturm od frontu...}{[Kładzie ci rękę na ramieniu, przyciąga cię bliżej i zaczyna rozmawiać z tobą ściszonym, konspiracyjnym tonem.] Do cholery, mówisz poważnie? To by było cudowne, ale odrobinkę samobójcze, nie sądzisz? To znaczy, taki szturm od frontu...}{}{}{}{ }
+{116}{Nie powinno to być zbyt trudne. Zdarzało mi się znaleźć w gorszych sytuacjach.}{}{5}{rp-1025}{145}{qu1144 1 }
+{117}{Nie powinno to być zbyt trudne. Zdarzało mi się znaleźć w gorszych sytuacjach.}{}{5}{rp1025}{125}{qu1144 1 }
+{118}{Otworzę wytrychem zamek na tyłach, wśliznę się do środka i zabiję go w nocy.}{}{5}{sk14 15}{155}{qu1144 1 }
+{119}{Pewnie masz rację... może udałoby się go przekonać, żeby się poddał?}{}{5}{}{165}{lf4 0, lf3 0, qu1145 1 }
+{125}{Ha! Dobre sobie, ja... [Przez moment przypatruje ci się uważnie.] Hej! To ty jesteś Rzeźnikiem ze Stillwater! [Zauważa twoje zmieszanie.] Nie bój się, twój sekret jest u mnie bezpieczny. Ci anarchiści spod znaku wolnej miłości zasłużyli na to, co ich spotkało, obnosząc się ze swym stylem życia i niszcząc tkankę naszego społeczeństwa!}{Ha! Dobre sobie, ja... [Przez moment przypatruje ci się uważnie.] Hej! To ty jesteś Rzeźniczką ze Stillwater! [Zauważa twoje zmieszanie.] Nie bój się, twój sekret jest u mnie bezpieczny. Ci anarchiści spod znaku wolnej miłości zasłużyli na to, co ich spotkało, obnosząc się ze swym stylem życia i niszcząc tkankę naszego społeczeństwa!}{}{}{}{ }
+{126}{Hę... dziękuję?}{}{5}{}{135}{ }
+{135}{A zatem nie będziesz miał zbyt dużego problemu z wykonaniem tej roboty, co? Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Proszę, weź go. Powodzenia.}{A zatem nie będziesz miała zbyt dużego problemu z wykonaniem tej roboty, co? Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Proszę, weź go. Powodzenia.}{}{}{}{in-4418 }
+{136}{Możesz go już uważać za martwego.}{}{5}{}{0}{qu1144 2, lf 4 0, lf 3 0 }
+{145}{Jeśli tak twierdzisz. Jesteś z pewnością odważniejszym mężczyzną niż ja.}{Skoro pani tak twierdzi. Zdumiewa mnie pani odwaga w obliczu pewnej śmierci.}{}{}{}{ }
+{146}{Nie sposób się nie zgodzić.}{}{5}{}{195}{qu1144 2, lf 4 0, lf 3 0 }
+{155}{To bardzo dobry pomysł! I myślisz, że tobie się uda?}{To bardzo dobry pomysł! I myślisz, że tobie się uda?}{}{}{}{ }
+{156}{Oczywiście. Rano będzie już martwy.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0,lf5 1, fl 164}
+{164}{Brzmi dobrze. Zatem do zobaczenia rano.}{Brzmi dobrze. Zatem do zobaczenia rano.}{}{}{}{ }
+{165}{To nie będzie łatwe... nie ufa mi, gdyż podczas ostatnich rozruchów tych bestii miał miejsce "incydent". Byliśmy zmuszeni zastrzelić je, aby chronić obywateli Tarantu. Hmm. Może gdybyś mu powiedział, że na zewnątrz czekają przedstawiciele prasy... tak, mógłby z nimi porozmawiać, jeśli się podda. To mogłoby go przekonać...}{To nie będzie łatwe... nie ufa mi, gdyż podczas ostatnich rozruchów tych bestii miał miejsce "incydent". Byliśmy zmuszeni zastrzelić je, aby chronić obywateli Tarantu. Hmm. Może gdybyś mu powiedziała, że na zewnątrz czekają przedstawiciele prasy... tak, mógłby z nimi porozmawiać, jeśli się podda. To mogłoby go przekonać...}{}{}{}{ }
+{166}{A czy są tu przedstawiciele prasy?}{}{5}{}{495}{ }
+{175}{O ile nie chcesz wejść do środka i zabić go dla mnie, nic nie przychodzi mi do głowy.}{O ile nie chcesz wejść do środka i zabić go dla mnie, nic nie przychodzi mi do głowy.}{}{}{}{ }
+{176}{Nie powinno to być zbyt trudne. Zdarzało mi się radzić sobie w gorszych sytuacjach.}{}{5}{rp1025}{125}{qu1144 1 }
+{177}{Nie powinno to być zbyt trudne. Zdarzało mi się radzić sobie w gorszych sytuacjach.}{}{5}{rp-1025}{185}{ }
+{178}{Czy nie lepiej byłoby przekonać go, żeby się poddał?}{}{5}{}{205}{qu1145 1 }
+{184}{Ech, nie, dziękuję. Miłego dnia.}{}{5}{}{0}{lf4 1, lf3 0 }
+{185}{Hej, ja tylko żartowałem... [Zniża głos.] ...Mówisz poważnie?}{Hej, ja tylko żartowałem... [Zniża głos.] ...Mówisz poważnie?}{}{}{}{ }
+{186}{Tak. Zabiję go dla ciebie.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0 }
+{187}{Nie, to tylko żarty. Może uda mi się go nakłonić do poddania się?}{}{5}{}{205}{qu1145 1 }
+{194}{Nie. Muszę już iść, proszę pana.}{}{5}{}{0}{lf4 1, lf3 0 }
+{195}{He. Podoba mi się pana styl. [Wręcza ci klucz.] Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Powodzenia.}{He. Podoba mi się pani styl. [Wręcza ci klucz.] Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Powodzenia.}{}{}{}{in-4418 }
+{196}{Możesz go już uważać za martwego.}{}{5}{}{0}{ }
+{205}{Oczywiście, ale nie sądzę, aby cię usłuchał. To dlatego ciągle mamy te problemy, on nie słucha rozsądnych argumentów. Ktoś naprawdę powinien wpakować kulkę... ale zbaczam z tematu. Jeśli chcesz spróbować nakłonić go do wyjścia, może warto spróbować.}{Oczywiście, ale nie sądzę, aby cię usłuchał. To dlatego ciągle mamy te problemy, on nie słucha rozsądnych argumentów. Ktoś naprawdę powinien wpakować kulkę... ale zbaczam z tematu. Jeśli chcesz spróbować nakłonić go do wyjścia, może warto spróbować.}{}{}{}{ }
+{206}{Spróbuję. Czy wiesz coś, co mogłoby pomóc mi go przekonać?}{}{5}{}{215}{ }
+{215}{Nie wiem... nie ufa mi, gdyż podczas ostatnich rozruchów tych bestii miał miejsce "incydent". Byliśmy zmuszeni zastrzelić je, aby chronić obywateli Tarantu. Hmm. Może gdybyś mu powiedział, że na zewnątrz czekają przedstawiciele prasy... tak, mógłby z nimi porozmawiać, jeśli się podda. To mogłoby go przekonać...}{Nie wiem... nie ufa mi, gdyż podczas ostatnich rozruchów tych bestii miał miejsce "incydent". Byliśmy zmuszeni zastrzelić je, aby chronić obywateli Tarantu. Hmm. Może gdybyś mu powiedziała, że na zewnątrz czekają przedstawiciele prasy... tak, mógłby z nimi porozmawiać, jeśli się podda. To mogłoby go przekonać...}{}{}{}{ }
+{216}{A czy są tu przedstawiciele prasy?}{}{5}{}{495}{ }
+{225}{Mówisz dokładnie tak jak on. On zawsze ględzi na temat "szacunku dla wszystkich ras"! Bzdura! Te cholerne orki rozumieją tylko język przemocy.}{Mówisz dokładnie tak jak on. On zawsze ględzi na temat "szacunku dla wszystkich ras"! Bzdura! Te cholerne orki rozumieją tylko język przemocy.}{}{}{}{ }
+{226}{Może wobec tego pójdę z nim porozmawiać. Miłego dnia.}{}{5}{}{0}{ }
+{227}{Hmm. Rozumiem cię. Jaka dokładnie jest sytuacja?}{}{5}{}{75}{ }
+{235}{Oczywiście, że nie! To cholerny idiota! Powiem ci, że naprawdę nie mam cierpliwości do takich jak on.}{Oczywiście, że nie! To cholerny idiota! Powiem ci, że naprawdę nie mam cierpliwości do takich jak on.}{}{}{}{ }
+{236}{Cóż, może mogę pomóc. Jaka dokładnie jest sytuacja?}{}{5}{}{75}{ }
+{245}{Właśnie tak! Przez większość czasu są potulnymi bestiami, ale aż nazbyt łatwo ich podburzyć, tak jak po raz kolejny zrobił to Throgg.}{Właśnie tak! Przez większość czasu są potulnymi bestiami, ale aż nazbyt łatwo ich podburzyć, tak jak po raz kolejny zrobił to Throgg.}{}{}{}{ }
+{246}{Throgg?}{}{5}{}{255}{ }
+{255}{Taaa. Donn Throgg. Jest ich przywódcą. Jest zbyt sprytny dla własnego dobra... Jak na ironię, to właśnie ludzka krew sprawia, że tak trudno sobie z nim poradzić.}{Taaa. Donn Throgg. Jest ich przywódcą. Jest zbyt sprytny dla własnego dobra... Jak na ironię, to właśnie ludzka krew sprawia, że tak trudno sobie z nim poradzić.}{}{}{}{ }
+{256}{Jest półorkiem?}{}{5}{}{265}{ }
+{265}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{}{}{}{ }
+{266}{Więc co można zrobić, żeby położyć temu kres?}{}{5}{}{95}{ }
+{275}{Jeśli chodzi o półorki, to nie znoszę ich! To tacy jak ty zagrzewają te głupie bestie do walki. To, że masz w sobie odrobinę ludzkiej krwi, czyni cię odrobinkę mądrzejszym niż orki pełnej krwi, a ty zaczynasz wszystko zaogniać! Zupełnie jak Throgg, ich przywódca!}{Jeśli chodzi o półorki, to nie znoszę ich! To tacy jak ty zagrzewają te głupie bestie do walki. To, że masz w sobie odrobinę ludzkiej krwi, czyni cię odrobinkę mądrzejszą niż orki pełnej krwi, a ty zaczynasz wszystko zaogniać! Zupełnie jak Throgg, ich przywódca!}{}{}{}{ }
+{276}{Throgg? Ich przywódca jest półorkiem?}{}{5}{}{285}{ }
+{285}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{Tak, ale zamiast stać się częścią społeczeństwa, na co pozwalałoby mu jego pochodzenie, zdecydował się zostać obrońcą orków. Żyje z nimi, pracuje z nimi i w dodatku nie zgadza się być traktowany inaczej niż ork czystej krwi. Dla dobra nas wszystkich takich jak on trzeba usunąć ze społeczeństwa.}{}{}{}{ }
+{286}{Więc zabiłbyś również mnie?}{}{5}{}{295}{ }
+{287}{Wypraszam sobie takie uwagi, proszę pana!}{}{5}{}{305}{ }
+{294}{Rozumiem. Miłego dnia.}{}{5}{}{0}{lf4 1, lf3 0 }
+{295}{Nie, dopóki przestrzegasz zasad społeczeństwa i znasz swoje miejsce.}{Nie, dopóki przestrzegasz zasad społeczeństwa i znasz swoje miejsce.}{}{}{}{ }
+{296}{Wypraszam sobie takie uwagi, proszę pana!}{}{5}{}{305}{ }
+{297}{Ta dyskusja do niczego nas nie doprowadzi, ale może mogę pomóc.}{}{5}{}{105}{ }
+{304}{Rozumiem. Miłego dnia.}{}{5}{}{0}{lf4 1, lf3 0 }
+{305}{Nie obchodzi mnie to.}{Nie obchodzi mnie to.}{}{}{}{ }
+{306}{Ta dyskusja do niczego nas nie doprowadzi, ale może mogę pomóc.}{}{5}{}{105}{ }
+{307}{Będzie cię to obchodziło, kiedy znajdziesz się w kałuży własnej krwi, psie!}{}{5}{}{0}{fl 344 ,co}
+{314}{Wobec tego odchodzę.}{}{5}{}{0}{lf4 1, lf3 0 }
+{315}{Rozejrzyj się wokół, idioto, strażnicy obstawili całą ulicę. Wątpię, czy nawet taki kretyn jak ty odważyłby się zaatakować mnie w takich warunkach. A teraz, jeśli nie masz mi nic użytecznego do powiedzenia, idź stąd, zanim każę swoim ludziom obić cię dla własnej rozrywki.}{Rozejrzyj się wokół, idiotko, strażnicy obstawili całą ulicę. Wątpię, czy nawet taka kretynka jak ty odważyłaby się zaatakować mnie w takich warunkach. A teraz, jeśli nie masz mi nic użytecznego do powiedzenia, idź stąd, zanim każę swoim ludziom obić cię dla własnej rozrywki.}{}{}{}{ }
+{316}{Przepraszam, proszę pana. Daję się ponieść emocjom.}{}{5}{}{325}{re+5 }
+{317}{Mam nadzieję, że twoi chłopcy są przygotowani na zeskrobywanie cię z chodnika.}{}{5}{}{0}{fl 344 ,co}
+{324}{Zatem miłego dnia.}{}{5}{}{0}{lf4 1, lf3 0 }
+{325}{Cóż, sądzę, że tego właśnie można się spodziewać po twojej rasie.}{Cóż, sądzę, że tego właśnie można się spodziewać po twojej rasie.}{}{}{}{ }
+{326}{Może moja rasa mogłaby tu coś wskórać? Jaka dokładnie jest sytuacja?}{}{5}{}{335}{ }
+{334}{Dziękuję za zrozumienie. Miłego dnia.}{}{5}{}{0}{lf4 1, lf3 0 }
+{335}{Może i tak. Ty i ich przywódca, Donn Throgg, macie wspólne korzenie.}{Może i tak. Ty i ich przywódca, Donn Throgg, macie wspólne korzenie.}{}{}{}{ }
+{336}{Ten Donn Throgg jest półorkiem?}{}{5}{}{285}{ }
+{344}{Dla własnej przyjemności wyrwę ci serce, psie!}{Dla własnej przyjemności wyrwę ci serce, dziwko!}{}{}{}{ }
+{345}{Skąd mam mieć pewność?}{Skąd mam mieć pewność?}{}{}{}{ }
+{346}{Jestem tylko skromną osobą z ludu. Nie śmiem ci dyktować, jak masz myśleć.}{}{5}{re50}{355}{ }
+{347}{Nie możesz. Najlepiej będzie, jeśli po prostu cię zabiję dla własnej przyjemności.}{}{5}{}{0}{fl 344 ,co}
+{348}{Jestem tylko skromną osobą z ludu. Nie śmiem ci dyktować, jak masz myśleć.}{}{5}{re-49}{355}{re50 }
+{355}{Widzę, że znasz swoje miejsce. To dobrze, tak wielu nie akceptuje naturalnego porządku rzeczy. Co mogę dla ciebie zrobić?}{Widzę, że znasz swoje miejsce. To dobrze, tak wielu nie akceptuje naturalnego porządku rzeczy. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{356}{Co tu się dzieje?}{}{5}{lf3 0, lf4 0}{15}{ }
+{357}{Jaka dokładnie jest sytuacja?}{}{5}{lf3 1}{75}{ }
+{358}{Po dłuższym zastanowieniu nad tą całą sprawą... Chyba mogę pomóc.}{}{5}{lf4 1}{105}{ }
+{365}{Co, jesteś idiotą? [Przygląda ci się.] Tak, z pewnością jesteś. Agi... AGITATORZY to strajkujący, hm, orki, które nie chcą już więcej pracować. Twierdzą, że traktuje się je niesprawiedliwie... eee, źle...}{Co, jesteś idiotką? [Przygląda ci się.] Tak, z pewnością jesteś. Agi... AGITATORZY to strajkujący, hm, orki, które nie chcą już więcej pracować. Twierdzą, że traktuje się je niesprawiedliwie... eee, źle...}{}{}{}{ }
+{366}{Co ty z tym robić?}{}{-4}{}{375}{ }
+{375}{Sam już nie wiem, co zrobić, szczerze mówiąc. Donn Throgg, ich przywódca, jest za to wszystko odpowiedzialny. Bez niego... [Nagle najwyraźniej zdaje sobie z czegoś sprawę. Obejmuje cię ramieniem i zaczyna mówić cicho.] To zły człowiek. Musi umrzeć. Zabijesz go dla mnie?}{Sam już nie wiem, co zrobić, szczerze mówiąc. Donn Throgg, ich przywódca, jest za to wszystko odpowiedzialny. Bez niego... [Nagle najwyraźniej zdaje sobie z czegoś sprawę. Obejmuje cię ramieniem i zaczyna mówić cicho.] To zły człowiek. Musi umrzeć. Zabijesz go dla mnie?}{}{}{}{ }
+{376}{Dobra.}{}{-4}{}{385}{qu1144 2 }
+{377}{Ja mądrala. Ja go namówić, on się poddać!}{}{-4}{}{395}{qu1145 2 }
+{384}{Nie. Ja iść stąd.}{}{-4}{}{0}{ }
+{385}{Wspaniale! Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Proszę, weź go. Powodzenia.}{Wspaniale! Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Proszę, weź go. Powodzenia.}{}{}{}{in-4418 }
+{386}{Mf.}{}{-4}{}{0}{ }
+{395}{Ha! Chciałbym to zobaczyć! Oto klucz do frontowych drzwi, idź porozmawiać ze staruszkiem Throggiem.}{Ha! Chciałbym to zobaczyć! Oto klucz do frontowych drzwi, idź porozmawiać ze staruszkiem Throggiem.}{}{}{}{in-4418 }
+{396}{Dobrze!}{}{-4}{}{0}{ }
+{405}{I co, czy już jest martwy?}{I co, czy już jest martwy?}{}{}{}{ }
+{406}{Jeszcze nie.}{}{5}{}{415}{ }
+{407}{Ja go jeszcze nie zabić.}{}{-4}{}{415}{ }
+{415}{Cóż, może się trochę pospieszysz, co? Mam dość stania tutaj.}{Cóż, może się trochę pospieszysz, co? Mam dość stania tutaj.}{}{}{}{ }
+{416}{Dobrze.}{}{5}{}{0}{ }
+{417}{Dobrze.}{}{-4}{}{0}{ }
+{425}{I co, wychodzi? Przekonałeś go, żeby się poddał?}{I co, wychodzi? Przekonałaś go, żeby się poddał?}{}{}{}{ }
+{426}{Jeszcze nie.}{}{5}{gf2441 0, gf2442 0}{415}{ }
+{427}{Ja go jeszcze nie przekonać on się poddać.}{}{-4}{gf2441 0, gf2442 0}{415}{ }
+{428}{Powiedział, że nie wyjdzie i że jeśli spróbujesz po niego wejść - zginiesz.}{}{5}{gf2442 1}{505}{qu1145 6 }
+{429}{Tak. Prosił o przekazanie ci, że wyjdzie bez walki.}{}{5}{gf2441 1}{525}{qu1145 4, gf2452 1 }
+{435}{Pewnie miałeś miłą pogawędkę z panem Babcockiem, co? To on przekonał cię, że biedne orki potrzebują naszego współczucia?}{Pewnie miałaś miłą pogawędkę z panem Babcockiem, co? To on przekonał cię, że biedne orki potrzebują naszego współczucia?}{}{}{}{ }
+{436}{Pomagam mu zakończyć całą tę sprawę.}{}{5}{}{445}{ }
+{444}{Nie. Miłego dnia.}{}{5}{}{0}{ }
+{445}{Rób co chcesz. Jeśli będzie okazja, zabiję Throgga.}{Rób co chcesz. Jeśli będzie okazja, zabiję Throgga.}{}{}{}{ }
+{446}{Będę o tym pamiętać.}{}{5}{}{0}{ }
+{455}{Jesteś zainteresowany?}{Jesteś zainteresowana?}{}{}{}{ }
+{456}{Dobrze.}{}{-4}{}{385}{qu1144 2 }
+{457}{Ja mądrala. Ja go namówić, on się poddać!}{}{-4}{}{395}{qu1145 2 }
+{464}{Nie. Ja iść stąd.}{}{-4}{}{0}{ }
+{465}{Dziękuję ci za zabicie dla nas tego drania Donna Throgga! Oddałeś Tarantowi ogromną przysługę!}{Dziękuję ci za zabicie dla nas tego drania Donna Throgga! Oddałaś Tarantowi ogromną przysługę!}{}{}{}{qu1144 4 }
+{466}{Och, to był drobiazg, doprawdy.}{}{5}{}{0}{gf2432 1 }
+{467}{To być zabawa!}{}{-4}{}{0}{gf2432 1 }
+{475}{Dziękuję ci za wyciągnięcie dla nas ze środka tego drania Donna Throgga! Oddałeś Tarantowi ogromną przysługę!}{Dziękuję ci za wyciągnięcie dla nas ze środka tego drania Donna Throgga! Oddałaś Tarantowi ogromną przysługę!}{}{}{}{ }
+{476}{Och, to był drobiazg, doprawdy.}{}{5}{}{0}{gf2432 1 }
+{477}{Co?! To ty jesteś draniem! Wrobiłeś mnie w to wszystko!}{}{5}{}{485}{re-5 }
+{485}{Ha! Naprawdę w to uwierzyłeś? Myślałem, że się zrozumieliśmy. No cóż, to właściwie nie ma znaczenia. Cokolwiek zamierzałeś, praca wykonana. Jeszcze raz ci dziękuję.}{Ha! Naprawdę w to uwierzyłaś? Myślałem, że się zrozumieliśmy. No cóż, to właściwie nie ma znaczenia. Cokolwiek zamierzałaś, praca wykonana. Jeszcze raz ci dziękuję.}{}{}{}{ }
+{486}{Dość tego, już nie żyjesz!}{}{5}{}{0}{fl 344 ,co}
+{487}{Chyba nie ma za co.}{}{5}{}{0}{gf2432 1 }
+{488}{Będę cię nienawidzić do końca mych dni! Do widzenia PANU!}{}{5}{}{0}{gf2432 1 }
+{495}{Hmm? Och, eee, tak, oczywiście. Jeśli zdołasz nakłonić go do poddania się i zwabić go... eee, przekonać go, żeby wyszedł pokojowo, zdołamy zakończyć ten impas. Pokojowo. [Wręcza ci klucz.] Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Powodzenia.}{Hmm? Och, eee, tak, oczywiście. Jeśli zdołasz nakłonić go do poddania się i zwabić go... eee, przekonać go, żeby wyszedł pokojowo, zdołamy zakończyć ten impas. Pokojowo. [Wręcza ci klucz.] Zamknęli się w środku, ale właściciel dał nam klucz do frontowych drzwi. Powodzenia.}{}{}{}{qu1145 2, in-4418 }
+{496}{Dziękuję.}{}{5}{}{0}{ }
+{505}{Więc zechcesz go dla mnie zabić?}{Więc zechcesz go dla mnie zabić?}{}{}{}{ }
+{506}{Tak, chętnie.}{}{5}{}{515}{qu1144 2 }
+{514}{Nie jestem płatnym zabójcą. Miłego dnia.}{}{5}{}{0}{lf6 1 }
+{515}{Wspaniale! Cały Tarant dziękuje ci.}{Wspaniale! Cały Tarant dziękuje ci.}{}{}{}{ }
+{516}{I słusznie, skoro dla nich ryzykowało się własnym życiem.}{}{5}{}{195}{ }
+{525}{Dzięki, teraz ja i moi chłopcy zajmiemy się resztą.}{Dzięki, teraz ja i moi chłopcy zajmiemy się resztą.}{}{}{}{ }
+{526}{Nie ma sprawy.}{}{5}{}{0}{ }
+{530}{Pozdrawiam, obywatelu!}{Pozdrawiam, obywatelko!}{}{}{}{ }
+

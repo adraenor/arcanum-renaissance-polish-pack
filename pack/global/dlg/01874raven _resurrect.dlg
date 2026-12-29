@@ -1,0 +1,15 @@
+{1}{Ogromnie dziękuję, przyjacielu za sprowadzenie mnie z powrotem. Mam nadzieję, że kiedyś będę miała okazję się odwdzięczyć...}{Ogromnie dziękuję, przyjaciółko, za sprowadzenie mnie z powrotem. Mam nadzieję, że kiedyś będę miała okazję się odwdzięczyć...}{}{1}{}{}
+{2}{Cała przyjemność po mojej stronie, Raven. Czy zechcesz ponownie się przyłączyć?}{}{5}{}{11}{lf 1, jo 0 5}
+{3}{Chcesz iść ze mną?}{}{-4}{}{11}{lf1 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Brzmi wspaniale. Ruszamy...?}{Brzmi wspaniale. Ruszamy...?}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Pozdrowienia...}{Pozdrowienia...}{}{3}{}{}
+{8}{Nie zechciałabyś się do mnie znowu przyłączyć, Raven...?}{}{5}{}{11}{lf1 1, jo 0 5}
+{9}{Chcesz iść ze mną?}{}{-4}{}{11}{lf1 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{4}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Och... wygląda na to, że przeszłam na drugą stronę. Proszę, sprowadź mnie z powrotem, jeśli możesz... nasze zadanie jeszcze się nie skończyło...}{Och... wygląda na to, że przeszłam na drugą stronę. Proszę, sprowadź mnie z powrotem, jeśli możesz... nasze zadanie jeszcze się nie skończyło...}{}{5}{}{}
+{17}{Dziękuję za wskrzeszenie, przyjacielu. Mam nadzieję, że będę mogła się odwdzięczyć...}{Dziękuję za wskrzeszenie, przyjaciółko. Mam nadzieję, że będę mogła się odwdzięczyć...}{}{6}{}{}
+

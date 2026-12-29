@@ -1,0 +1,160 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj. Kim jesteś?}{}{5}{me 0, re 41}{23}{}
+{3}{Witaj, Maksymilianie. Masz może chwilkę?}{}{5}{me 1, re 41}{26}{}
+{4}{Ależ mój panie! Czy to tak mieliby rozmawiać ze sobą dżentelmeni?}{1}{5}{me 0, re -40}{13}{re +5}
+{5}{Taką gadką prosisz się o guza...}{}{5}{me 0, re -40}{17}{re -5}
+{6}{Maksymilianie! Skąd te ostre słowa?}{}{5}{me 1, re -40}{13}{}
+{7}{Odszczekaj to albo oberwiesz, Maksymilianie...}{}{5}{me 1, re -40}{17}{}
+{8}{Proszę pana! Czy tak przystoi dżentelmenowi odzywać się do damy?}{0}{5}{me 0, re -40}{13}{re +5}
+{9}{Uch, cześć! Kto ty?}{}{-4}{me 0}{23}{}
+{10}{Hej, Maks! Ja mieć pytania!}{}{-4}{me 1}{26}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Przez chwilę mierzy cię wzrokiem, po czym schyla głowę w twoim kierunku.] Widzę, że jesteś osobą z klasą i dobrymi manierami. W pierwszej chwili źle cię oceniłem, zechciej mi to wybaczyć.}{[Przez chwilę mierzy cię wzrokiem, po czym schyla głowę w twoim kierunku.] Widzę, że jesteś osobą z klasą i dobrymi manierami. W pierwszej chwili źle cię oceniłem, zechciej mi to wybaczyć.}{}{}{}{}
+{14}{Nie ma sprawy, mości panie. Czy mogę spytać, kim jesteś?}{}{5}{me 0}{23}{}
+{15}{Puszczam to w niepamięć, Maksymilianie. Czy mogę zadać ci kilka pytań?}{}{5}{me 1}{26}{}
+{17}{Naprawdę? [Podchodzi do ciebie marszcząc brwi i zaciskając pięści.] A od kogo niby miałbym oberwać, chłopcze?}{Naprawdę? [Podchodzi do ciebie marszcząc brwi i zaciskając pięści.] A od kogo niby miałbym oberwać, kobieto?}{}{}{}{}
+{18}{Ja, we własnej osobie, staruchu. Gotuj się...}{}{5}{}{}{co, fl 21}
+{19}{Proszę... czy nie możemy grzecznie porozmawiać?}{}{5}{}{13}{re +10}
+{21}{Nikt nie będzie odzywał się w ten sposób do Maksymiliana, chłoptasiu. Wybiła twoja godzina...}{Nikt nie będzie odzywał się do Maksymiliana w ten sposób, kobieto. Wybiła twoja godzina...}{}{}{}{}
+{23}{[Mężczyzna przed tobą jest stary, lecz wciąż trzyma się krzepko i godnie. Mierzy cię wzrokiem od stóp do głów, rozważając to, co widzi przed sobą.] Nazywam się Maksymilian.}{[Mężczyzna przed tobą jest stary, lecz wciąż trzyma się krzepko i godnie. Mierzy cię wzrokiem od stóp do głów, rozważając to, co widzi przed sobą.] Nazywam się Maksymilian.}{}{}{}{}
+{24}{Miło cię poznać, Maksymilianie. Czy mogę zadać ci kilka pytań?}{}{5}{}{26}{}
+{25}{Cześć, Maks! Mogu ciem popytać?}{}{-4}{}{26}{}
+{26}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{27}{Czym się tu zajmujesz?}{}{5}{lf1 0, lc1 0, lf3 0}{49}{}
+{28}{W rozmowie w osadzie Norian wspomniał, że tu jesteś...}{}{5}{qu1070 1}{43}{re -5}
+{29}{Przyniosłem ci dzban bimbru Noriana...}{}{5}{qu1070 2, in 3602, lf6 0}{37}{lf6 1, in 3602, re +5}
+{30}{Czy moglibyśmy wrócić do naszej poprzedniej rozmowy...?}{}{5}{lf3 0, lf1 1}{180}{}
+{32}{Czym ty tu robić, Maks?}{}{-4}{}{49}{}
+{33}{Ja przynieść ty dzban bimbera!}{}{-4}{qu1070 2, in 3602}{37}{lf6 1, in 3602, re +5}
+{34}{E:}{}{1}{}{0}{}
+{37}{Tak? Widzę, że Norian zbytnio trząsł portkami, by przynieść go samemu? [Śmieje się.] Nie żebym miał mu to za złe... na pustkowiu nie warto ryzykować głową dla dzbana bimbru z kartofli. Dziękuję ci, nieznajomy. Pewnie Norian chce pokwitowania? Oczywiście... oto i ono. [Podaje ci kwit.]}{Tak? Widzę, że Norian zbytnio trząsł portkami, by przynieść go samemu? [Śmieje się.] Nie żebym miał mu to za złe... na pustkowiu nie warto ryzykować głową dla dzbana bimbru z kartofli. Dziękuję ci, nieznajoma. Pewnie Norian chce pokwitowania? Oczywiście... oto i ono. [Podaje ci kwit.]}{}{}{}{in -5223, lf5 1}
+{38}{Dziękuję. Czy mogę zadać ci kilka pytań?}{}{5}{}{26}{}
+{40}{Dzięki! Ja coś zapytać?}{}{-4}{}{26}{}
+{41}{E:}{}{1}{}{0}{}
+{43}{Tak? [Wydaje się nieco urażony.] A co też go podkusiło, żeby opowiadać o mnie? Chcę tylko mieć święty spokój. Nawet na tym pustkowiu nie można go znaleźć...}{Tak? [Wydaje się nieco urażony.] A co też go podkusiło, żeby opowiadać o mnie? Chcę tylko mieć święty spokój. Nawet na tym pustkowiu nie można go znaleźć...}{}{}{}{}
+{44}{Dlaczego mieszkasz całkiem sam na tym odludziu?}{}{5}{}{49}{}
+{45}{Rozumiem. Cóż, zostawię cię więc. Miłego dnia życzę...}{}{5}{}{0}{}
+{46}{Dlaczego twoja tu całkiem sam, Maks?}{}{-4}{}{49}{}
+{47}{E:}{}{-4}{}{0}{}
+{49}{To moja sprawa, przyjacielu. Na Wyspie Rozpaczy nie pyta się o czyjąś przeszłość. Radzę, żebyś pilnował swoich spraw, mój panie.}{To nie twoja sprawa, moja pani. Na Wyspie Rozpaczy nie pyta się o czyjąś przeszłość. Radzę, żebyś pilnowała swoich własnych spraw.}{}{}{}{}
+{50}{Każdy ma jakieś tajemnice. Uwierz mi, doskonale to rozumiem...}{}{5}{}{74}{re +5}
+{51}{Może mógłbyś nieco lepiej zapoznać mnie z umysłem przestępcy...}{}{5}{}{57}{re -10}
+{52}{Nie wątpię, że musisz mieć sporo do ukrycia...}{}{5}{}{67}{re -5}
+{54}{Uch... dobra. Ja jeszcze pytać?}{}{-4}{}{26}{}
+{55}{E:}{}{1}{}{0}{}
+{57}{[Podchodzi krok bliżej, górując nad tobą.] Co? Sugerujesz, że jestem przestępcą? Przyjacielu, nic o mnie nie wiesz. Lepiej ponownie rozważ swoje słowa... nie jestem osobą, którą można bezkarnie obrażać...}{[Podchodzi krok bliżej, górując nad tobą.] Co? Sugerujesz, że jestem przestępcą? Droga panno, nic o mnie nie wiesz. Lepiej ponownie rozważ swoje słowa... nie jestem osobą, którą można bezkarnie obrażać...}{}{}{}{}
+{58}{Nie szukam zwady. Jeśli nie jesteś przestępcą, kim zatem jesteś?}{}{5}{}{62}{}
+{59}{Nie jesteś pierwszym zawszonym kryminalistą, z którym mam do czynienia. Zejdź mi z drogi.}{}{5}{}{}{co, fl 21}
+{60}{E:}{}{5}{}{0}{}
+{62}{Mówiłem ci, że nie chcę o tym rozmawiać. Szczególnie z mieszkańcami tej zapomnianej przez bogów wyspy. Nie ma wśród was nikogo, kto mógłby zrozumieć to, przez co przeszedłem...}{Mówiłem ci, że nie chcę o tym rozmawiać. Szczególnie z mieszkańcami tej zapomnianej przez bogów wyspy. Nie ma wśród was nikogo, kto mógłby zrozumieć to, przez co przeszedłem...}{}{}{}{}
+{63}{Pewnie masz rację. Mnie też niejedno spotkało...}{}{5}{}{67}{}
+{64}{Chce mi się rzygać od twojego jęczenia, staruchu...}{}{5}{}{}{co, fl 21}
+{65}{E:}{}{5}{}{0}{}
+{67}{[Uśmiecha się z politowaniem.] Nie obraź się, młodzieńcze, ale nie masz zielonego pojęcia, jak wygląda moje życie tutaj ani jakie było dawniej. Bez wątpienia zesłano cię tutaj za jakąś haniebną zbrodnię... kradzież, morderstwo. Wszyscy jesteście tacy sami...}{[Uśmiecha się z politowaniem.] Nie obraź się, młoda damo, ale nie masz zielonego pojęcia, jak wygląda moje życie tutaj ani jakie było dawniej. Bez wątpienia zesłano cię tutaj za jakąś haniebną zbrodnię... kradzież, morderstwo. Wszyscy jesteście tacy sami...}{}{}{}{}
+{68}{Tak naprawdę to jestem tu z własnej woli...}{}{5}{}{187}{}
+{69}{Twoje przypuszczenia są bezpodstawne. Młodzi często popełniają ten błąd...}{}{5}{ch 15}{74}{re +5}
+{70}{Twoje przypuszczenia są bezpodstawne. Młodzi często popełniają ten błąd...}{}{5}{ch -14}{79}{re -5}
+{71}{Starzy wcale nie są lepsi... zgrzybiali i słabi...}{}{5}{}{}{co, fl 21}
+{72}{E:}{}{5}{}{0}{}
+{74}{[Wygląda na nieco zdziwionego. Obrzuca cię przenikliwym spojrzeniem, dokonując ponownej oceny.] Masz rację. Proszę, wybacz mi moją krótkowzroczność. Bez wątpienia i ty masz coś wartościowego do przekazania. Może jednak będziemy mieli o czym porozmawiać...}{[Wygląda na nieco zdziwionego. Obrzuca cię przenikliwym spojrzeniem, dokonując ponownej oceny.] Masz rację. Proszę, wybacz mi moją krótkowzroczność. Bez wątpienia i ty masz coś wartościowego do przekazania. Może jednak będziemy mieli o czym porozmawiać...}{}{}{}{}
+{75}{Z przyjemnością. Opowiedz mi o sobie, Maksymilianie...}{}{5}{}{89}{}
+{76}{Wątpię. Nie zwierzam się takim degeneratom jak ty...}{}{5}{}{}{co, fl 21}
+{77}{Może później. Niebawem do ciebie wrócę...}{}{5}{}{0}{lf1 1}
+{79}{[Twoja uwaga tylko go drażni.] A kimże ty jesteś, że mnie osądzasz? Nie masz jeszcze dość lat, by tak mnie osądzać, chłopcze. Może powinieneś już sobie pójść...}{[Twoja uwaga tylko go drażni.] A kimże ty jesteś, że mnie osądzasz? Nie masz jeszcze dość lat, by tak mnie osądzać, dziewczyno. Może powinnaś już sobie pójść...}{}{}{}{}
+{80}{Mądrość mierzy się nie tylko latami, lecz także słowami...}{}{5}{}{74}{re +10}
+{81}{Dojrzałe wino jest łagodne, lecz stare kwaśnieje...}{}{5}{}{}{re -5, fl 85}
+{82}{Męczą mnie twoje słowa, staruchu. Położę im kres...}{}{5}{}{}{co, fl 21}
+{83}{E:}{}{5}{}{0}{}
+{85}{Ta rozmowa dobiegła już końca. Lepiej się wynoś, i to natychmiast. To ostatnie ostrzeżenie...}{Ta rozmowa dobiegła już końca. Lepiej się wynoś, i to natychmiast. To ostatnie ostrzeżenie...}{}{}{}{}
+{89}{Może to dobra chwila na opowieści. Wybacz mi, że podchodzę nieufnie do towarzystwa innych. Spędziłem samotnie tyle lat na tym pustkowiu. Czy mógłbym cię prosić, byś wpierw opowiedział mi o sobie?}{Może to dobra chwila na opowieści. Wybacz mi, że podchodzę nieufnie do towarzystwa innych. Spędziłem samotnie tyle lat na tym pustkowiu. Czy mógłbym cię prosić, byś wpierw opowiedziała mi o sobie?}{}{}{}{}
+{90}{Wolę nie mówić o mojej przeszłości, ani o powodach, dla których tu jestem...}{}{5}{}{}{lf2 1, re -5, fl 94}
+{91}{Oczywiście. Zaczęło się to dość niedawno...[Opowiedz mu swoją historię.]}{}{5}{}{96}{re +5}
+{92}{Może innym razem. Przyjdę kiedy indziej.}{}{5}{}{0}{lf1 1, lc1 1, fl 93}
+{93}{Tak... chciałbym kiedyś ponownie z tobą porozmawiać... proszę, odwiedź mnie jeszcze...}{Tak... chciałbym kiedyś ponownie z tobą porozmawiać... proszę, odwiedź mnie jeszcze...}{}{}{}{}
+{94}{Trudno. Może jednak źle cię oceniłem. Może lepiej będzie, jeśli się rozstaniemy. Żegnam cię, mój panie...}{Trudno. Może jednak źle cię oceniłem. Może lepiej będzie, jeśli się rozstaniemy. Żegnam panią...}{}{}{}{}
+{95}{I tak już powiedzieliśmy zbyt wiele. Zostaw mnie w spokoju...}{I tak już powiedzieliśmy zbyt wiele. Zostaw mnie w spokoju...}{}{}{}{}
+{96}{[Zapada długie milczenie.] Wygląda na to, że w Arcanum nastały ciężkie czasy. A ty w jakiś sposób zostałeś wplątany w jego problemy. Dzielny jesteś, mój panie. Niewielu odważyłoby się dokonać tego, co ty...}{[Zapada długie milczenie.] Wygląda na to, że w Arcanum nastały ciężkie czasy. A ty w jakiś sposób zostałaś wplątana w jego problemy. Dzielna jesteś, moja pani. Niewielu odważyłoby się dokonać tego, co ty...}{}{}{}{}
+{97}{Chcę tylko, by przestano próbować mnie zabić...}{}{5}{}{101}{}
+{98}{Cnota i męstwo nie pozwalają mi postąpić inaczej...}{}{5}{}{104}{re +5}
+{99}{Mam własne powody. Nie śpiesz się ich oceniać...}{}{5}{}{101}{re -5}
+{101}{Wszyscy mamy swoje powody, jak sądzę. Tak, nie mnie to oceniać. Lecz wiem, że w ostatecznym rachunku człowiek jest sumą swoich czynów. Nie inaczej zostaniesz osądzony...}{Wszyscy mamy swoje powody, jak sądzę. Tak, nie mnie to oceniać. Lecz wiem, że w ostatecznym rachunku człowiek jest sumą swoich czynów. Nie inaczej zostaniesz osądzona...}{}{}{}{}
+{102}{Może teraz ty mi opowiesz o sobie, Maksymilianie...?}{}{5}{}{107}{}
+{104}{[Uśmiecha się.] Nie wiesz, jaka to dla mnie radość usłyszeć taką szlachetną przemowę, mój panie. Były lata, gdy sądziłem, że nie ma już na tej ziemi ludzi, którzy wiedzieliby, co znaczą te słowa.}{[Uśmiecha się.] Nie wiesz, jaka to dla mnie radość usłyszeć taką szlachetną przemowę, moja pani. Były lata, gdy sądziłem, że nie ma już na tej ziemi ludzi, którzy wiedzieliby, co znaczą te słowa.}{}{}{}{}
+{105}{Może teraz ty mi opowiesz o sobie, Maksymilianie...?}{}{5}{}{107}{}
+{107}{Tak... już najwyższy czas, by ktoś poznał moją historię. Powiedz mi przyjacielu... czy wiesz coś o królestwie Kambrii? O jego stolicy - mieście Dernholm? O królu Pretorze Pierwszym?}{Tak... już najwyższy czas, by ktoś poznał moją historię. Powiedz mi przyjaciółko... czy wiesz coś o królestwie Kambrii? O jego stolicy - mieście Dernholm? O królu Pretorze Pierwszym?}{}{}{}{}
+{108}{Doszły mnie jakieś wzmianki, lecz wiem bardzo niewiele...}{}{5}{}{112}{}
+{109}{Zdarzyło mi się tam być...}{}{5}{}{112}{}
+{110}{Nie wiem nic o Kambrii...}{}{5}{}{112}{}
+{112}{Rozumiem. Kambria, o której mówię, była zupełnie inna... zupełnie niepodobna do dzisiejszej, jestem pewien. Mówię o czasie, gdy Kambria była potężnym królestwem, gdy elfy i krasnoludy przybywały pod jej mury, by składać hołd jej królowi. Gdy sztandary sławetnych Smoczych Rycerzy darzono szacunkiem i lękiem...}{Rozumiem. Kambria, o której mówię, była zupełnie inna... zupełnie niepodobna do dzisiejszej, jestem pewien. Mówię o czasie, gdy Kambria była potężnym królestwem, gdy elfy i krasnoludy przybywały pod jej mury, by składać hołd jej królowi. Gdy sztandary sławetnych Smoczych Rycerzy darzono szacunkiem i lękiem...}{}{}{}{}
+{113}{Wnioskuję, że Kambria już taka nie jest?}{}{5}{}{116}{}
+{114}{Kambrii, którą znam z podróży, daleko do tego opisu...}{}{5}{}{116}{}
+{116}{Cóż, nie ma wątpliwości, że Kambria jest ledwie cieniem swej minionej chwały. Dzień, w którym jej los został przypieczętowany, nadszedł już dawno temu. Był to dzień, gdy technika zaczęła rywalizować z magią, gdy stare zaczęło ustępować nowemu...}{Cóż, nie ma wątpliwości, że Kambria jest ledwie cieniem swej minionej chwały. Dzień, w którym jej los został przypieczętowany, nadszedł już dawno temu. Był to dzień, gdy technika zaczęła rywalizować z magią, gdy stare zaczęło ustępować nowemu...}{}{}{}{}
+{117}{Co się stało? Czy Kambria starała się oprzeć zmianom?}{}{5}{}{120}{}
+{118}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lc1 2, fl 178}
+{120}{Tak, ze wszech sił. Mój... rządzący wtedy król Torren był mądrym i dzielnym człowiekiem, ale zatwardziałym w swoich zwyczajach. [Na jego twarzy pojawia się smutny uśmiech.] Był człowiekiem z mocnego kruszcu, ale zarazem niczym kamień... niezachwianym, lecz niezdolnym ustąpić. Nie dostrzegał, że Kambria potrzebowała rozwoju, zmian...}{Tak, ze wszech sił. Mój... rządzący wtedy król Torren był mądrym i dzielnym człowiekiem, ale zatwardziałym w swoich zwyczajach. [Na jego twarzy pojawia się smutny uśmiech.] Był człowiekiem z mocnego kruszcu, ale zarazem niczym kamień... niezachwianym, lecz niezdolnym ustąpić. Nie dostrzegał, że Kambria potrzebowała rozwoju, zmian...}{}{}{}{}
+{121}{Tak więc?}{}{5}{}{123}{}
+{123}{Tak więc wydał dekrety zakazujące korzystania z techniki na swych ziemiach i ustanowił przy swym boku radę rządzącą złożoną z magów-doradców. Przez lata Kambria wciąż była silna i wpływowa, lecz była to już tylko kwestia czasu...}{Tak więc wydał dekrety zakazujące korzystania z techniki na swych ziemiach i ustanowił przy swym boku radę rządzącą złożoną z magów-doradców. Przez lata Kambria wciąż była silna i wpływowa, lecz była to już tylko kwestia czasu...}{}{}{}{}
+{124}{Co się stało?}{}{5}{}{127}{}
+{125}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lc1 3, fl 178}
+{127}{Cóż, Kambria została prześcignięta zarówno w handlu, jak i w sile wojskowej. Kiedy potężny Tarant zażądał zrzeczenia się pewnych spornych terenów, Kambria dostała bolesną lekcję. Jej armie zostały rozgromione, a Smoczy Rycerze wycięci w pień ogniem dział i muszkietów. Chwała dawnych dni upadła...}{Cóż, Kambria została prześcignięta zarówno w handlu, jak i w sile wojskowej. Kiedy potężny Tarant zażądał zrzeczenia się pewnych spornych terenów, Kambria dostała bolesną lekcję. Jej armie zostały rozgromione, a Smoczy Rycerze wycięci w pień ogniem dział i muszkietów. Chwała dawnych dni upadła...}{}{}{}{}
+{128}{A co z Królem Torrenem? Co z nim się stało...?}{}{5}{}{131}{}
+{131}{[Maksymilian patrzy w horyzont, myślami jest gdzieś daleko.] Zginął. Prowadził ostatnią szarżę Smoczych Rycerzy i zginął od kuli jak prosty żołnierz. Nieugięty i mężny aż do końca...}{[Maksymilian patrzy w horyzont, myślami jest gdzieś daleko.] Zginął. Prowadził ostatnią szarżę Smoczych Rycerzy i zginął od kuli jak prosty żołnierz. Nieugięty i mężny aż do końca...}{}{}{}{}
+{132}{Rozumiem. Jak to wszystko ma się do ciebie, Maksymilianie...?}{}{5}{}{135}{}
+{133}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lc1 4, fl 178}
+{135}{[Dochodzi do siebie, znów patrząc w twoją stronę.] Wraz ze śmiercią Torrena zaczęła się walka o władzę. Jedni wierzyli, że Kambria powinna otworzyć się na postęp, by móc się rozwijać i odbudować swą świetność...}{[Dochodzi do siebie, znów patrząc w twoją stronę.] Wraz ze śmiercią Torrena zaczęła się walka o władzę. Jedni wierzyli, że Kambria powinna otworzyć się na postęp, by móc się rozwijać i odbudować swą świetność...}{}{}{}{}
+{136}{Lecz inni myśleli inaczej...?}{}{5}{}{138}{}
+{138}{Tak. Niektórzy nie są w stanie dostrzec słusznej drogi, nawet gdy wskaże im ją śmierć króla. Torren miał dwóch synów... starszy syn wierzył w postęp, młodszy zaś nie wierzył w nic. I tak powołana przez Torrena rada magów użyła swych wpływów, by wesprzeć młodszego syna...}{Tak. Niektórzy nie są w stanie dostrzec słusznej drogi, nawet gdy wskaże im ją śmierć króla. Torren miał dwóch synów... starszy syn wierzył w postęp, młodszy zaś nie wierzył w nic. I tak powołana przez Torrena rada magów użyła swych wpływów, by wesprzeć młodszego syna...}{}{}{}{}
+{139}{Czy to nie pierworodny syn powinien odziedziczyć tron?}{}{5}{}{146}{}
+{140}{Poczekaj... chyba nie wszystko z tego rozumiem...}{}{5}{}{143}{}
+{141}{Pomówmy o tym kiedy indziej...}{}{5}{}{}{lc1 5, fl 178}
+{143}{Przed rozkwitem techniki Kambria była potężnym królestwem. Król Torren opierał się zmianom, które dokonywały się na świecie i zakazał korzystania z techniki. Zginął w bitwie z Tarantem, po czym nastąpiła walka o sukcesję między jego dwoma synami.}{Przed rozkwitem techniki Kambria była potężnym królestwem. Król Torren opierał się zmianom, które dokonywały się na świecie i zakazał korzystania z techniki. Zginął w bitwie z Tarantem, po czym nastąpiła walka o sukcesję między jego dwoma synami.}{}{}{}{}
+{144}{Dziękuję. Ale czy to nie pierworodny syn powinien odziedziczyć tron?}{}{5}{}{146}{}
+{146}{Powinien, lecz ludzie żądni władzy gotowi są popełnić każdą niegodziwość. Rada magów, która kontrolowała młodszego z synów, wniosła fałszywe oskarżenia wobec starszego, zarzucając mu zdradę. Porwano go nocą i zesłano, by gnił w więzieniu przez resztę swoich dni...}{Powinien, lecz ludzie żądni władzy gotowi są popełnić każdą niegodziwość. Rada magów, która kontrolowała młodszego z synów, wniosła fałszywe oskarżenia wobec starszego, zarzucając mu zdradę. Porwano go nocą i zesłano, by gnił w więzieniu przez resztę swoich dni...}{}{}{}{}
+{147}{Starszy syn... na bogów...!}{}{5}{}{149}{}
+{149}{Tak, nieznajomy. Starszy syn to ja. Zostałem tu osadzony przez własnego brata, Króla Pretora Pierwszego z Kambrii. I trwam tu od tamtej pory...}{Tak, nieznajoma. Starszy syn to ja. Zostałem tu osadzony przez własnego brata, Króla Pretora Pierwszego z Kambrii. I trwam tu od tamtej pory...}{}{}{}{}
+{150}{Nie wiem, co powiedzieć. Brak mi słów...}{}{5}{}{154}{re +5}
+{151}{Takie są kaprysy polityki, Maksymilianie.}{}{5}{}{158}{re -5}
+{152}{Trudno, staruszku. Cóż...na mnie już czas...}{}{5}{}{161}{re -5}
+{154}{Nie potrzeba słów, przyjacielu. Wystarczy mi, że posiedziałeś tu i wysłuchałeś mojej opowieści. Pogodziłem się ze swoją przeszłością... życie na tej wyspie jest ciężkie, lecz człowiek uczy się żyć w zgodzie z samym sobą, przyjmować to, co przynosi los.}{Nie potrzeba słów, przyjaciółko. Wystarczy mi, że posiedziałaś tu i wysłuchałaś mojej opowieści. Pogodziłem się ze swoją przeszłością... życie na tej wyspie jest ciężkie, lecz człowiek uczy się żyć w zgodzie z samym sobą, przyjmować to, co przynosi los.}{}{}{}{}
+{155}{Ale to było takie niesprawiedliwe. Może udałoby mi się sprowadzić cię do domu...}{}{5}{}{164}{}
+{156}{Rozumiem. Muszę już iść...}{}{5}{}{161}{}
+{158}{To dość powierzchowna ocena mojej sytuacji, przyjacielu. Nie chcę dłużej o tym rozmawiać...}{To dość powierzchowna ocena mojej sytuacji, przyjaciółko. Nie chcę dłużej o tym rozmawiać...}{}{}{}{}
+{159}{Ani ja. Bywaj zdrów.}{}{5}{}{}{lf2 1, fl 94}
+{160}{Zaczekaj... wybacz mi zniewagę. Może udałoby mi się sprowadzić cię do domu...}{}{5}{}{164}{}
+{161}{[Wydaje się nieco zawiedziony, lecz nie nazbyt mocno.] Rozumiem. Cóż, miło mi, że zechciałeś wysłuchać mojej historii. Myśl, że pamięć o mnie nie zginie wraz ze mną, przynosi mi spokój. Dziękuję ci, przyjacielu...}{[Wydaje się nieco zawiedziony, lecz nie nazbyt mocno.] Rozumiem. Cóż, miło mi, że zechciałaś wysłuchać mojej historii. Myśl, że pamięć o mnie nie zginie wraz ze mną, przynosi mi spokój. Dziękuję ci, przyjaciółko...}{}{}{}{}
+{162}{Bywaj Maksymilianie...}{}{5}{}{0}{lf4 1}
+{164}{Nie. Mój czas w Kambrii już minął. Jeśli mój brat żyje, z pewnością zapłacił już za swój czyn. Był młody i głupi... życie nie jest łaskawe dla takich królów...}{Nie. Mój czas w Kambrii już minął. Jeśli mój brat żyje, z pewnością zapłacił już za swój czyn. Był młody i głupi... życie nie jest łaskawe dla takich królów...}{}{}{}{}
+{165}{Ale Kambria... może królestwo nadal cię potrzebuje...}{}{5}{}{167}{}
+{167}{[Spogląda na ciebie, a później na zachód.] Wiesz, nadal ją czuję... kamienne mury Dernholmu, łagodne wzgórza i doliny, ryk trąb Smoczych Rycerzy ruszających do boju... Czasem, gdy się budzę, zapominam gdzie jestem...}{[Spogląda na ciebie, a później na zachód.] Wiesz, nadal ją czuję... kamienne mury Dernholmu, łagodne wzgórza i doliny, ryk trąb Smoczych Rycerzy ruszających do boju... Czasem, gdy się budzę, zapominam gdzie jestem...}{}{}{}{}
+{168}{Wróć ze mną, Maksymilianie. Jeszcze nie jest za późno...}{}{5}{}{170}{}
+{170}{[Znów na ciebie spogląda.] Być może. Będę miał do ciebie prośbę, przyjacielu. Dowódcą Smoczych Rycerzy był mężczyzna imieniem Warren Pel Dar. Był moim jedynym prawdziwym przyjacielem. Jeżeli jeszcze żyje i zechce się ze mną spotkać, powiedz mu, że tu jestem i że chciałbym ponownie cieszyć się jego towarzystwem...}{[Znów na ciebie spogląda.] Być może. Będę miał do ciebie prośbę, przyjaciółko. Dowódcą Smoczych Rycerzy był mężczyzna imieniem Warren Pel Dar. Był moim jedynym prawdziwym przyjacielem. Jeżeli jeszcze żyje i zechce się ze mną spotkać, powiedz mu, że tu jestem i że chciałbym ponownie cieszyć się jego towarzystwem...}{}{}{}{}
+{171}{Wiem już o Warrenie Pel Darze... [Powiedz mu o Liannie.]}{}{5}{gf2750 1}{195}{}
+{172}{Tak też uczynię, Maksymilianie. Przysięgam ci...}{}{5}{gf2750 0}{174}{qu1072 2, re +5}
+{173}{Zajmę się tym, jeśli będę mieć okazję.}{}{5}{gf2750 0}{174}{qu1072 1}
+{174}{Dziękuję ci, mój przyjacielu. A jeśli nie żyje, to zapomnij o mnie. Nie chcę wracać do Kambrii, jeśli nie ma tam już takich ludzi...}{Dziękuję ci, przyjaciółko. A jeśli nie żyje, to zapomnij o mnie. Nie chcę wracać do Kambrii, jeśli nie ma tam już takich ludzi...}{}{}{}{}
+{175}{Rozumiem. Czy mogę zadać ci jeszcze kilka pytań?}{}{5}{}{26}{lf3 1}
+{176}{E:}{}{5}{}{0}{lf3 1}
+{178}{Tak. Mam ci jeszcze wiele do powiedzenia. Spotkamy się ponownie, później...}{Tak. Mam ci jeszcze wiele do powiedzenia. Spotkamy się ponownie, później...}{}{}{}{}
+{180}{Pewnie. Na czym skończyliśmy?}{Pewnie. Na czym skończyliśmy?}{}{}{}{}
+{181}{Miałeś opowiedzieć mi o swojej przeszłości...}{}{5}{lc1 1}{89}{}
+{182}{Opowiadałeś, jak Kambria opierała się zmianom...}{}{5}{lc1 2}{120}{}
+{183}{Powiedziałeś, że Król Torren zakazał korzystania z techniki...}{}{5}{lc1 3}{127}{}
+{184}{Zastanawiało mnie, jaki jest twój związek z Kambrią...}{}{5}{lc1 4}{135}{}
+{185}{Czy to nie starszy z synów Torrena powinien był odziedziczyć tron?}{}{5}{lc1 5}{146}{}
+{186}{E:}{}{5}{}{0}{}
+{187}{Nikt nie przybywa na tę wyspę z własnej woli... wszyscy jesteśmy jej więźniami i tak już zostanie...}{Nikt nie przybywa na tę wyspę z własnej woli... wszyscy jesteśmy jej więźniami i tak już zostanie...}{}{}{}{}
+{188}{Czemu przypuszczasz, że znasz mnie lub moją historię?}{}{5}{}{74}{re +5}
+{189}{Widzę, że więzienie uczyniło cię zgorzkniałym i ślepym...}{}{5}{}{79}{re -5}
+{190}{Z pewnością masz rację. Zostawię cię w spokoju....}{}{5}{}{0}{}
+{192}{Bywaj, przyjacielu. Być może kiedyś się jeszcze spotkamy...}{Bywaj, przyjaciółko. Być może kiedyś się jeszcze spotkamy...}{}{}{}{}
+{195}{[Twarz zasnuwa mu żal.] Ach... a więc mój stary przyjaciel nie żyje. Będzie mi go brakować. Ale ta Lianna... jego córka, co z nią? Powiedz mi proszę... jaka ona jest?}{[Twarz zasnuwa mu żal.] Ach... a więc mój stary przyjaciel nie żyje. Będzie mi go brakować. Ale ta Lianna... jego córka, co z nią? Powiedz mi proszę... jaka ona jest?}{}{}{}{}
+{196}{Jest wojowniczką, tak jak jej ojciec...}{}{5}{gf2685 0}{200}{}
+{197}{Nie warto nawet o niej wspominać, prawdę mówiąc. Czy wiesz już, że zginęła z mojej ręki?}{}{5}{gf2685 1}{}{co, fl 210}
+{198}{Uch... nie bardzo pamiętam...}{}{5}{gf2685 1}{}{}
+{200}{Rozumiem. [Uśmiecha się.] Może jednak w sercu Kambrii wciąż tli się ogień. Jeśli zechcesz, udaj się do Lianny Pel Dar i przekaż jej, że tu jestem. Kto wie, co może z tego wyniknąć...? [Jego twarz znów przybiera hardy wyraz. I dumny.]}{Rozumiem. [Uśmiecha się.] Może jednak w sercu Kambrii wciąż tli się ogień. Jeśli zechcesz, udaj się do Lianny Pel Dar i przekaż jej, że tu jestem. Kto wie, co może z tego wyniknąć...? [Jego twarz znów przybiera hardy wyraz. I dumny.]}{}{}{}{qu1164 1}
+{201}{Tak też uczynię, Maksymilianie. Przysięgam ci...}{}{5}{}{205}{qu1164 2, re +5}
+{202}{Zajmę się tym, jeśli będę mieć okazję.}{}{5}{}{205}{qu1164 1}
+{205}{Będę ci niezmiernie wdzięczny, przyjacielu. Życzę ci powodzenia, gdziekolwiek powiodą cię twoje ścieżki... }{Będę ci niezmiernie wdzięczny, przyjaciółko. Życzę ci powodzenia, gdziekolwiek powiodą cię twoje ścieżki... }{}{}{}{}
+{206}{Żegnaj, Maksymilianie...}{}{5}{}{}{lf3 1, fl 192}
+{210}{Co!? Ty morderco! Wypruję z ciebie flaki na miejscu!}{Co!? Ty morderczyni! Wypruję z ciebie flaki na miejscu!}{}{}{}{}
+

@@ -1,0 +1,34 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Gdzie ja jestem?}{}{5}{re-40}{10}{lf1 1 }
+{3}{Gdzie ja jestem?}{}{5}{re41}{40}{lf1 1 }
+{4}{Gdzie ja być?}{}{-4}{}{10}{ }
+{5}{Potrzebuję planów kanałów ściekowych pod Tarantem.}{}{5}{qa1067 1, re-40, lf1 1}{20}{ }
+{6}{Ja potrzebować mapa kanał.}{}{-4}{qa1067 1, lf1 1}{20}{ }
+{7}{Potrzebuję planów kanałów ściekowych pod Tarantem.}{}{5}{qa1067 1, re41, lf1 1}{50}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Jesteś w Ratuszu, a ja jestem sekretarzem Departamentu do spraw Wody i Energii, głupcze. Dlaczego zawracasz mi głowę?}{Jesteś w Ratuszu, a ja jestem sekretarzem Departamentu do spraw Wody i Energii, głupia kobieto. Dlaczego zawracasz mi głowę?}{}{}{}{ }
+{11}{Potrzebuję planów kanałów ściekowych pod Tarantem.}{}{5}{qa1067 1}{20}{ }
+{12}{Ja potrzebować mapa kanał.}{}{-4}{qa1067 1}{20}{ }
+{13}{Czym się tu zajmujesz?}{}{5}{}{60}{ }
+{18}{Ja iść. Stąd. Teraz.}{}{-4}{}{0}{ }
+{19}{Tak bez powodu. Już lepiej sobie pójdę.}{}{5}{}{0}{ }
+{20}{Ty i każdy inny złodziej w tym mieście. Wynoś się stąd, zanim wezwę konstabla.}{Ty i każda inna złodziejka w tym mieście. Wynoś się stąd, zanim wezwę konstabla.}{}{}{}{ }
+{21}{E:}{}{1}{}{0}{lf2 1 }
+{22}{Jedyne, co konstabl tu zastanie, to twoje martwe ciało.}{}{5}{}{0}{lf3 1, re-10, fl 30}
+{30}{Cha cha. Jakie to śmieszne. Nie muszę rozmawiać z takim łotrem jak ty. Do widzenia.}{Cha cha. Jakie to śmieszne. Nie muszę rozmawiać z taką łotrzycą jak ty. Do widzenia.}{}{}{}{ }
+{40}{Jest pan w Ratuszu, a ja jestem sekretarzem Departamentu do spraw Wody i Energii.}{Jest pani w Ratuszu, a ja jestem sekretarzem Departamentu do spraw Wody i Energii.}{}{}{}{ }
+{41}{Potrzebuję planów kanałów ściekowych pod Tarantem.}{}{5}{qa1067 1}{50}{ }
+{42}{Czym się tu zajmujesz?}{}{5}{qu1067 0}{70}{ }
+{44}{E:}{}{1}{}{0}{ }
+{50}{Przykro mi, proszę pana. To poufne informacje. Jestem pewien, że ma pan uzasadniony powód, by je otrzymać, ale są też, powiedzmy, osoby mniej uczciwe.}{Przykro mi, proszę pani. To poufne informacje. Jestem pewien, że ma pani uzasadniony powód, by je otrzymać, ale są też, powiedzmy, osoby mniej uczciwe.}{}{}{}{ }
+{51}{Rozumiem. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{52}{Dawaj je natychmiast albo przejdę po twoim trupie, żeby samemu je wziąć.}{}{5}{}{0}{lf3 1, re30, fl 30}
+{60}{Zajmujemy się regulowaniem wody i energii. Czym innym może się zajmować Departament do spraw Wody i Energii, głupku? Jesteś inteligentny inaczej?}{Zajmujemy się regulowaniem wody i energii. Czym innym może się zajmować Departament do spraw Wody i Energii, głupia? Jesteś inteligentna inaczej?}{}{}{}{ }
+{61}{Nie, jestem twoim katem.}{}{5}{}{0}{lf3 1, re-10, fl 30}
+{62}{Nie, proszę pana.}{}{5}{}{0}{fl 80}
+{69}{}{}{}{}{}{ }
+{70}{Regulujemy przepływ wody z i do miasta, śledzimy zużycie energii w różnych częściach Tarantu oraz konserwujemy kanały ściekowe i prądnice w mieście.}{Regulujemy przepływ wody do i z miasta, śledzimy zużycie energii w różnych częściach Tarantu oraz konserwujemy kanały ściekowe i prądnice w mieście.}{}{}{}{ }
+{71}{Potrzebuję planów kanałów ściekowych pod Tarantem.}{}{5}{qa1067 1, re41, lf1 1}{50}{ }
+{79}{Dziękuję za poświęcony mi czas. Do widzenia.}{}{5}{}{0}{ }
+{80}{Cóż, dziękuję z góry za zostawienie mnie w spokoju.}{Cóż, dziękuję z góry za zostawienie mnie w spokoju.}{}{}{}{ }
+

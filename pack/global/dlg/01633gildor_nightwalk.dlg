@@ -1,0 +1,215 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, szanowny panie niziołku.  Czy mogę zapytać, jak się nazywasz?}{}{5}{lf1 0, re 41}{25}{}
+{3}{To było bardzo niegrzeczne.}{}{5}{lf1 0, re -40}{39}{}
+{4}{Czy coś z mojej strony cię uraziło, Gildorze?}{}{5}{lf1 1, lf2 0}{51}{}
+{5}{Witaj ponownie, Gildorze.  Czy mogę zająć ci jeszcze chwilę?}{}{5}{lf1 1, lf2 1,re 41, qu1109 0, lf3 0}{57}{}
+{6}{Czy coś z mojej strony cię uraziło, Gildorze?}{}{5}{lf1 1, lf2 1, re -40, qu1109 0}{47}{}
+{7}{Wybacz mi to nagłe wyjście. Proszę, opowiadaj dalej.}{}{5}{lf3 0, lf4 1, qu1109 0, ni 5232}{177}{}
+{8}{Książka przeczytana. Była fascynująca...  Kontynuuj, proszę...}{}{5}{lf3 1, qu1109 0, in 5232}{105}{}
+{9}{Wybacz mi to nagłe wyjście. Proszę, opowiadaj dalej.}{}{5}{lf5 1, qu1109 0}{184}{}
+{10}{Przyniosę ci ten rubin!}{}{5}{lf3 1, qu1109 1}{151}{}
+{11}{Nie udało mi się zdobyć tego wielkiego rubinu.}{}{5}{lf3 1, qu1109 2, ni 5662}{158}{}
+{12}{Udało mi się zdobyć Wielki Rubin K'alru!}{}{5}{lf3 1,  in 5662, qb1109 3}{163}{re +20}
+{13}{E:}{}{5}{}{0}{}
+{14}{Cześć, psze pana.  Jak ty się nazywać?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{To nie być miłe...}{}{-4}{lf1 0, re -40}{39}{}
+{16}{Cześć Gildoorze.  Ja o coś zapytać?}{}{-4}{lf1 1, lf2 0}{51}{}
+{17}{Cześć Gildoorze.  Ja o coś zapytać?}{}{-4}{lf1 1, lf2 1, qu1109 0, lf3 0}{57}{}
+{18}{Ja przepraszać, że sobie pójść... opowiedzieć mi dalej?}{}{-4}{lf3 0, lf4 1, qu1109 0, ni5232}{177}{}
+{19}{Uch, ja już przeczytać ksionżka.  Ona trudna.  Ty opowiedzieć @pcname@, co dalej?}{}{-4}{lf3 1, qu1109 0, in5232}{105}{}
+{20}{Ja przepraszać, że ja sobie pójść...opowiedzieć mi dalej?}{}{-4}{lf5 1, qu1109 0}{184}{}
+{21}{Ja ci przynieść rubin!}{}{-4}{lf3 1, qu1109 1}{151}{}
+{22}{Ja nie móc wzionć rubin.}{}{-4}{lf3 1, qu1109 2, ni5662}{158}{}
+{23}{Ja mieć rubin!}{}{-4}{lf3 1,  in 5662, qb1109 3}{163}{re +20}
+{24}{E:}{}{-4}{}{0}{}
+{25}{Jestem Gildor Nocny.  A kim ty jesteś?}{Jestem Gildor Nocny.  A kim ty jesteś?}{}{}{}{lf1 1}
+{26}{Nazywam się @pcname@.}{}{5}{}{57}{lf2 1}
+{27}{To nie twój interes.}{}{5}{}{32}{re-10}
+{28}{Nie przepadam za pogawędkami z podrzędnymi rasami...}{}{5}{ra-6}{32}{re-15}
+{29}{Ja być @pcname@.}{}{-4}{}{57}{lf2 1}
+{30}{Nie.}{}{-4}{}{32}{re-10}
+{31}{Ja cię nie lubić, knypku.}{}{-4}{ra-6}{32}{re-15}
+{32}{Czy ty "wcale" nie masz manier?}{Czy ty "wcale" nie masz manier?}{}{}{}{}
+{33}{To było niegrzeczne.  Przepraszam.  Nazywam się @pcname@.}{}{5}{}{57}{re+5}
+{34}{W kontaktach z takim śmieciem, jak ty, maniery nie obowiązują!}{}{5}{}{}{co, fl 46}
+{35}{E:}{}{5}{}{0}{}
+{36}{Przepraszać.  Ja źle robić.  Nazywać się @pcname@.}{}{-4}{}{57}{re+5, lf2 1}
+{37}{Nieważne...  Ty umrzeć...}{}{-4}{}{}{co, fl 46}
+{38}{E:}{}{-4}{}{0}{}
+{39}{Jeżeli nie jesteś w stanie poradzić sobie nawet z tym, to dlaczego szwendasz się tak daleko od domu, głupku?  A teraz albo powiesz mi, czego tu szukasz, albo wynoś się z mojego domu!}{Jeżeli nie jesteś w stanie poradzić sobie nawet z tym, to dlaczego szwendasz się tak daleko od domu, głupia?  A teraz albo powiesz mi, czego tu szukasz, albo wynoś się z mojego domu!}{}{}{}{}
+{40}{Proszę bardzo.  Czy mogę zapytać, jak się nazywasz?}{}{5}{}{25}{}
+{41}{Miarka się przebrała!  Dosyć mam już twoich obelg!  Broń się!}{}{5}{}{}{co, fl 46}
+{42}{E:}{}{5}{}{0}{}
+{43}{Uch, dobra.  Jak ty się nazywać?}{}{-4}{}{25}{}
+{44}{Ty być niedobry!  Musieć umrzeć!}{}{-4}{}{}{co, fl 46}
+{45}{E:}{}{-4}{}{0}{}
+{46}{Nawet nie wiesz, z kim zadarłeś, durniu...}{Nawet nie wiesz, z kim zadarłaś, idiotko...}{}{}{}{}
+{47}{Widzę, że łatwo się obrażasz.  Czego chcesz, @pcname@?}{Widzę, że łatwo się obrażasz.  Czego chcesz, @pcname@?}{}{}{}{}
+{48}{Errr...  Mam pytanie.}{}{5}{}{57}{}
+{49}{Widzę, że nadal jesteś niegrzecznym mikrusem...  Mam pytanie...}{}{5}{}{57}{re-5}
+{50}{E:}{}{5}{}{0}{}
+{51}{Jeżeli nie zamierzasz się przedstawić, to nie mamy o czym rozmawiać!}{Jeżeli nie zamierzasz się przedstawić, to nie mamy o czym rozmawiać!}{}{}{}{}
+{52}{Zechciej mi wybaczyć.  Nazywam się @pcname@.}{}{5}{}{57}{lf2 1}
+{53}{Może więc zamiast rozmową zajmę się rozgniataniem kurdupli...}{}{5}{}{32}{re-5}
+{54}{E:}{}{5}{}{0}{}
+{55}{Przykro mi. Ja być @pcname@.}{}{-4}{}{57}{lf2 1}
+{56}{E:}{}{-4}{}{0}{}
+{57}{Więc czego chcesz, @pcname@?}{Więc czego chcesz, @pcname@?}{}{}{}{}
+{58}{R:($0, 1090-1099)}{}{5}{}{57}{}
+{59}{Może miałbyś dla mnie jakąś pracę?}{}{5}{sk6 13, qu1109 0}{66}{}
+{60}{Może miałbyś dla mnie jakąś pracę?}{}{5}{sk6 -12, qu1109 0}{203}{}
+{61}{E:}{}{5}{}{0}{}
+{62}{R:($0, 1090-1099)}{}{-4}{}{57}{}
+{63}{Ty mieć dla mnie jakaś robota?}{}{-4}{sk6 13, qu1109 0}{66}{}
+{64}{Ty mieć dla mnie jakaś robota?}{}{-4}{sk6 -12, qu1109 0}{203}{}
+{65}{E:}{}{-4}{}{0}{}
+{66}{[Przygląda ci się dokładnie, oceniając twoje możliwości] Chcesz pracować, co?  Może byłoby coś, co mógłbyś zrobić...  Jednakże nie jest to łatwe zadanie i wykonanie go będzie wymagać wielkiej odwagi.  Czy to cię interesuje, @pcname@?}{[Przygląda ci się dokładnie, oceniając twoje możliwości] Chcesz pracować, co?  Może byłoby coś, co mogłabyś zrobić...  Jednakże nie jest to łatwe zadanie i wykonanie go będzie wymagać wielkiej odwagi.  Czy to cię interesuje, @pcname@?}{}{}{}{}
+{67}{Tak. Czego ode mnie oczekujesz?}{}{5}{}{71}{}
+{68}{Tak.}{}{5}{}{71}{}
+{69}{No.  Co ja mieć zrobić?}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Opowiem ci pewną historię.  Pozwoli ci ona lepiej zrozumieć zadanie, którego zamierzasz się podjąć.  Proszę więc, byś był cierpliwy i uważnie mnie wysłuchał.}{Opowiem ci pewną historię.  Pozwoli ci ona lepiej zrozumieć zadanie, którego zamierzasz się podjąć.  Proszę więc, byś była cierpliwa i uważnie mnie wysłuchała.}{}{}{}{}
+{72}{Przejdź więc do rzeczy.  Słucham.}{}{5}{}{78}{}
+{73}{Nie mam czasu na twoje ględzenie, stary...}{}{5}{}{0}{re -5}
+{74}{E:}{}{5}{}{0}{}
+{75}{Ja słuchać.  Ty gadać.}{}{-4}{}{78}{}
+{76}{Ja nie mieć czas dla ty, stary...}{}{-4}{}{0}{re -5}
+{77}{E:}{}{-4}{}{0}{}
+{78}{Jako młodzieniec zostałem przymusowo zwerbowany do służby przez grupę podróżników.  Była to barbarzyńska banda awanturników, próbująca zdobyć wielkie bogactwa oraz sławę podczas swych podróży po kraju.  Odnalazłem wśród nich swoje miejsce, gdyż czasem potrzebna była umiejętność bezszelestnego skradania się, a w tym byłem najlepszy.}{Jako młodzieniec zostałem przymusowo zwerbowany do służby przez grupę podróżników.  Była to barbarzyńska banda awanturników, próbująca zdobyć wielkie bogactwa oraz sławę podczas swych podróży po kraju.  Odnalazłem wśród nich swoje miejsce, gdyż czasem potrzebna była umiejętność bezszelestnego skradania się, a w tym byłem najlepszy.}{}{}{}{lf4 1}
+{79}{Tak, mów dalej...}{}{5}{}{83}{}
+{80}{E:}{}{5}{}{0}{}
+{81}{Ehem...}{}{-4}{}{83}{}
+{82}{E:}{}{-4}{}{0}{}
+{83}{ W miarę upływu czasu udowodniłem im, że nie byłem zwykłym bezwolnym sługą i zostałem cenionym członkiem drużyny.  Przez kilka lat wspólnie poszukiwaliśmy przygód, podążając w ślad za starymi legendami i odkrywając zaginione skarby.  To był najbarwniejszy okres w moim życiu...  [Na chwilę pogrąża się we wspomnieniach.]}{ W miarę upływu czasu udowodniłem im, że nie byłem zwykłym bezwolnym sługą i zostałem cenionym członkiem drużyny.  Przez kilka lat wspólnie poszukiwaliśmy przygód, podążając w ślad za starymi legendami i odkrywając zaginione skarby.  To był najbarwniejszy okres w moim życiu...  [Na chwilę pogrąża się we wspomnieniach.]}{}{}{}{}
+{84}{Kontynuuj, proszę.}{}{5}{}{88}{}
+{85}{E:}{}{5}{}{0}{}
+{86}{Ehem...}{}{-4}{}{88}{}
+{87}{E:}{}{-4}{}{0}{}
+{88}{Pewnego pamiętnego dnia byczyliśmy się, zbierając siły po naszej ostatniej przygodzie.  Oczyściliśmy właśnie jaskinię pełną jaszczuroludzi, którzy siali postrach i spustoszenie wśród okolicznej społeczności.  Na samym końcu jaskini natknęliśmy się na nieoznakowaną, zamkniętą na głucho skrzynię.  Kiedy odbieraliśmy naszą nagrodę od miejscowych władz, jakoś "zapomnieliśmy" wspomnieć o skrzyni.}{Pewnego pamiętnego dnia byczyliśmy się, zbierając siły po naszej ostatniej przygodzie.  Oczyściliśmy właśnie jaskinię pełną jaszczuroludzi, którzy siali postrach i spustoszenie wśród okolicznej społeczności.  Na samym końcu jaskini natknęliśmy się na nieoznakowaną, zamkniętą na głucho skrzynię.  Kiedy odbieraliśmy naszą nagrodę od miejscowych władz, jakoś "zapomnieliśmy" wspomnieć o skrzyni.}{}{}{}{}
+{89}{Ehem...}{}{5}{}{95}{}
+{90}{He, he, nie byliście najuczciwsi, co?}{}{5}{}{172}{re -5}
+{91}{E:}{}{5}{}{0}{}
+{92}{Ehem...}{}{-4}{}{95}{}
+{93}{Chcieć wiencej nagroda, co?  Dobre... podobać mi się...}{}{-4}{}{172}{re -5}
+{94}{E:}{}{-4}{}{0}{}
+{95}{Nocny Ogień, półelf z naszej trupy, potrzebował prawie dwóch dni, by rozpracować zamek i otworzyć skrzynię.  Jako że Nocny Ogień był ekspertem od zamków, przedłużające się oczekiwanie rozbudzało nasze nadzieje i spekulacje co do zawartości kufra. }{Nocny Ogień, półelf z naszej trupy, potrzebował prawie dwóch dni, by rozpracować zamek i otworzyć skrzynię.  Jako że Nocny Ogień był ekspertem od zamków, przedłużające się oczekiwanie rozbudzało nasze nadzieje i spekulacje co do zawartości kufra. }{}{}{}{}
+{96}{Tak, mów dalej...}{}{5}{}{100}{}
+{97}{E:}{}{5}{}{0}{}
+{98}{Ehem...}{}{-4}{}{100}{}
+{99}{E:}{}{-4}{}{0}{}
+{100}{Wewnątrz skrzyni z rozczarowaniem znaleźliśmy tylko parę monet, kilka interesujących drobiazgów oraz książkę.  Jako że byłem jedynym umiejącym czytać członkiem grupy, dostałem książkę do przeczytania.  Proszę, wciąż mam tę książkę, przeczytaj ją sam.  Powiedz mi, kiedy skończysz, a będę kontynuował opowieść.}{Wewnątrz skrzyni z rozczarowaniem znaleźliśmy tylko parę monet, kilka interesujących drobiazgów oraz książkę.  Jako że byłem jedynym umiejącym czytać członkiem grupy, dostałem książkę do przeczytania.  Proszę, wciąż mam tę książkę, przeczytaj ją sama.  Powiedz mi, kiedy skończysz, a będę kontynuował opowieść.}{}{}{}{in -5232, lf3 1}
+{101}{Dziękuję, zrobię to.}{}{5}{}{0}{re +5}
+{102}{E:}{}{5}{}{0}{}
+{103}{Uch, dobra.  Dzienki.}{}{-4}{}{0}{re +5}
+{104}{E:}{}{-4}{}{0}{}
+{105}{Ehem...  Tak.  Na czym stanąłem?  Ach tak, właśnie skończyłem czytać tę książkę...  Szybko przejrzeliśmy narysowaną w niej mapę, aby ocenić, jak daleko byliśmy od rubinu.  Okazało się, że znajdował się kilka dni drogi od naszego obozowiska.  Głupcy z nas byli: o świcie wyruszyliśmy w poszukiwaniu klejnotu.}{Ehem...  Tak.  Na czym stanąłem?  Ach tak, właśnie skończyłem czytać tę książkę...  Szybko przejrzeliśmy narysowaną w niej mapę, aby ocenić, jak daleko byliśmy od rubinu.  Okazało się, że znajdował się kilka dni drogi od naszego obozowiska.  Głupcy z nas byli: o świcie wyruszyliśmy w poszukiwaniu klejnotu.}{}{}{}{lf5 1}
+{106}{Tak.}{}{5}{}{110}{}
+{107}{E:}{}{5}{}{0}{}
+{108}{Ehem...}{}{-4}{}{110}{}
+{109}{E:}{}{-4}{}{0}{}
+{110}{Gdy zbliżaliśmy się do tego miejsca, wszystko wyglądało tak, jak opisano w książce.  Włosy zjeżyły nam się na karkach, zaś odgłosy lasu ucichły.  W powietrzu czuć było złowrogie napięcie...  Następnie wyszliśmy na polanę i ujrzeliśmy rubin.  Był cudowny.  Nigdy w życiu nie widziałem niczego równie pięknego.  Byliśmy jak zahipnotyzowani, marząc o przyjemności, jaką mogłoby nam dać posiadanie takiego skarbu.}{Gdy zbliżaliśmy się do tego miejsca, wszystko wyglądało tak, jak opisano w książce.  Włosy zjeżyły nam się na karkach, zaś odgłosy lasu ucichły.  W powietrzu czuć było złowrogie napięcie...  Następnie wyszliśmy na polanę i ujrzeliśmy rubin.  Był cudowny.  Nigdy w życiu nie widziałem niczego równie pięknego.  Byliśmy jak zahipnotyzowani, marząc o przyjemności, jaką mogłoby nam dać posiadanie takiego skarbu.}{}{}{}{}
+{111}{Ehem...}{}{5}{}{115}{}
+{112}{E:}{}{5}{}{0}{}
+{113}{Mówić dalej!  Co dalej!}{}{-4}{}{115}{}
+{114}{E:}{}{-4}{}{0}{}
+{115}{Dwóch naszych towarzyszy rzuciło się naprzód, by pochwycić klejnot, a za nimi wszyscy pozostali z wyjątkiem mnie.  Ja nigdy nie brałem udziału w walce, gdyż walka nie była moją mocną stroną.  "Stójcie!" - krzyczałem - "Pamiętajcie o potworze!".  Lecz było już za późno.  Gdy tylko dwóch z moich kompanów minęło pierwszy głaz, z ziemi wyłonił się odrażający stwór.  Moi towarzysze chwycili za broń, lecz nie mieli najmniejszych szans. }{Dwóch naszych towarzyszy rzuciło się naprzód, by pochwycić klejnot, a za nimi wszyscy pozostali z wyjątkiem mnie.  Ja nigdy nie brałem udziału w walce, gdyż walka nie była moją mocną stroną.  "Stójcie!" - krzyczałem -  "Pamiętajcie o potworze!".  Lecz było już za późno.  Jak tylko dwóch z moich kompanów minęło pierwszy głaz, odrażający stwór wyłonił się z ziemi.  Moi towarzysze chwycili za broń, lecz nie mieli najmniejszych szans. }{}{}{}{}
+{116}{A niech to...}{}{5}{}{120}{}
+{117}{E:}{}{5}{}{0}{}
+{118}{Och nie!}{}{-4}{}{120}{}
+{119}{E:}{}{-4}{}{0}{}
+{120}{Stałem tam skamieniały z przerażenia!  W miarę walki coraz więcej potworów materializowało się, by dołączyć do bitwy.  Tego dnia naliczyłem 7 bestii, po jednej na każdy z dziwnych kamieni stojących na polanie.  Śmiertelne jęki moich towarzyszy szybko ucichły.  Lecz zamiast rzucić się na mnie, czego się obawiałem, potwory zapadły się pod ziemię w chwili, gdy padł ostatni z moich kompanów.}{Stałem tam skamieniały z przerażenia!  W miarę walki coraz więcej potworów materializowało się, by dołączyć do bitwy.  Tego dnia naliczyłem 7 bestii, po jednej na każdy z dziwnych kamieni stojących na polanie.  Śmiertelne jęki moich towarzyszy szybko ucichły.  Lecz zamiast rzucić się na mnie, czego się obawiałem, potwory zapadły się pod ziemię w chwili, gdy padł ostatni z moich kompanów.}{}{}{}{}
+{121}{Mów dalej, proszę...}{}{5}{}{125}{}
+{122}{To przerażające!}{}{5}{}{125}{}
+{123}{To być straszne...  Co dalej?}{}{-4}{}{125}{}
+{124}{E:}{}{1}{}{0}{}
+{125}{Ostrożnie podszedłem do głazów, lecz nie odważyłem się minąć ich linii.  Patrząc na makabryczny widok rozpościerający się przede mną, zauważyłem, że na każdym z głazów wyryte było ostrzeżenie.  Brzmiało następująco: "Wielki Rubin K'alru udało ci się znaleźć.  Zważ to ostrzeżenie, nim postąpisz dalej.  Tylko ten, kto stąpa, dźwięku nie wydając wcale, minie śmierć podziemną i odejdzie w chwale."}{Ostrożnie podszedłem do głazów, lecz nie odważyłem się minąć ich linii.  Patrząc na makabryczny widok rozpościerający się przede mną, zauważyłem, że na każdym z głazów wyryte było ostrzeżenie.  Brzmiało następująco: "Wielki Rubin K'alru udało ci się znaleźć.  Zważ to ostrzeżenie, nim postąpisz dalej.  Tylko ten, kto stąpa, dźwięku nie wydając wcale, minie śmierć podziemną i odejdzie w chwale."}{}{}{}{}
+{126}{Gdyby tylko przeczytali napis na głazach...}{}{5}{}{130}{}
+{127}{Co za ironia...}{}{5}{}{130}{}
+{128}{Ehem...}{}{-4}{}{130}{}
+{129}{E:}{}{1}{}{0}{}
+{130}{Wzrastała we mnie rozpacz, gdyż wiedziałem, że gdyby tylko moi towarzysze zaczekali, wciąż byliby żywi, ponieważ posiadałem umiejętności potrzebne do zdobycia rubinu.    Lecz po tym zdarzeniu byłem zbyt wstrząśnięty i przerażony tym, czego byłem świadkiem, i zabrakło mi pewności siebie, by dokończyć dzieła.}{Wzrastała we mnie rozpacz, gdyż wiedziałem, że gdyby tylko moi towarzysze zaczekali, wciąż byliby żywi, ponieważ posiadałem umiejętności potrzebne do zdobycia rubinu.    Lecz po tym zdarzeniu byłem zbyt wstrząśnięty i przerażony tym, czego byłem świadkiem, i zabrakło mi pewności siebie, by dokończyć dzieła.}{}{}{}{}
+{131}{Co więc zrobiłeś?}{}{5}{}{135}{}
+{132}{Odszedłeś stamtąd?}{}{5}{}{135}{}
+{133}{Co ty zrobić?}{}{-4}{}{135}{}
+{134}{E:}{}{1}{}{0}{}
+{135}{Uciekłem z miejsca rzezi.  Przez pewien czas wałęsałem się bez celu, po czym osiedliłem się w Stillwater.  Od tamtej pory nigdy go nie opuściłem.  Obawiam się, że moje awanturnicze dni dobiegły końca.  Lecz, jak pisze autor książki, klejnot i potwory wciąż nawiedzają moje sny. }{Uciekłem z miejsca rzezi.  Przez pewien czas wałęsałem się bez celu, po czym osiedliłem się w Stillwater.  Od tamtej pory nigdy go nie opuściłem.  Obawiam się, że moje awanturnicze dni dobiegły końca.  Lecz, jak pisze autor książki, klejnot i potwory wciąż nawiedzają moje sny. }{}{}{}{}
+{136}{Więc nie zabrałeś rubinu?}{}{5}{}{142}{}
+{137}{Więc nigdy tam nie wróciłeś?}{}{5}{}{142}{}
+{138}{E:}{}{5}{}{0}{}
+{139}{Ty nie wzionć rubin?}{}{-4}{}{142}{}
+{140}{Ty nigdy tam nie wrócić?}{}{-4}{}{142}{}
+{141}{E:}{}{-4}{}{0}{}
+{142}{Nie, nie zrobiłem tego.  Jednak wciąż pragnę posiąść Wielki Rubin K'alru.  Jak się zapewne domyślasz, chcę, żebyś zdobył dla mnie ten klejnot.  Jeżeli uda ci się tego dokonać, zapłacę ci 1500 monet.  To duża suma, lecz uważam, że ryzyko wymaga takiej ceny.  Co ty na to?  Czy podejmiesz się dla mnie tego zadania?}{Nie, nie zrobiłem tego.  Jednak wciąż pragnę posiąść Wielki Rubin K'alru.  Jak się zapewne domyślasz, chcę, żebyś zdobyła dla mnie ten klejnot.  Jeżeli uda ci się tego dokonać, zapłacę ci 1500 monet.  To duża suma, lecz uważam, że ryzyko wymaga takiej ceny.  Co ty na to?  Czy podejmiesz się dla mnie tego zadania?}{}{}{}{qu1109 1}
+{143}{Zdobędę go dla ciebie, Gildorze!}{}{5}{}{151}{}
+{144}{Nie wiem.  Brzmi to bardzo niebezpiecznie.  Przemyślę to.}{}{5}{}{0}{}
+{145}{Nie.  Jeżeli ty nie mogłeś go zdobyć, to czemu sądzisz, że ja to zrobię?}{}{5}{}{189}{}
+{146}{E:}{}{5}{}{0}{}
+{147}{Ja ci go przynieść!  Ty mnie uczyć.  To dobre.}{}{-4}{}{151}{}
+{148}{Uch, ja nie wiedzieć. To być trudne...  Ja musieć pomyślić.}{}{-4}{}{0}{}
+{149}{Nie.  Ty nie zdobyć, to czemu myśleć, że ja zdobyć?}{}{-4}{}{189}{}
+{150}{E:}{}{-4}{}{0}{}
+{151}{Bardzo dobrze!  Pokaż mi swoją mapę.  Wskażę ci to miejsce.}{Bardzo dobrze!  Pokaż mi swoją mapę.  Wskażę ci to miejsce.}{}{}{}{mm 39, qu1109 2}
+{152}{Wyruszę natychmiast.  Dziękuję.}{}{5}{}{0}{}
+{153}{K:}{}{5}{}{57}{}
+{154}{E:}{}{5}{}{0}{}
+{155}{Ja tera ruszać.  Dzienki.}{}{-4}{}{0}{}
+{156}{K:}{}{-4}{}{57}{}
+{157}{E:}{}{-4}{}{0}{}
+{158}{Nie miej do siebie żalu, że nie udało ci się zdobyć rubinu.  Wielu przed tobą się to nie powiodło.  Niech bogowie błogosławią ci podczas twoich podróży, @pcname@! Pamiętaj jednak, że jeżeli kiedykolwiek jeszcze raz spróbujesz wziąć rubin i powiedzie ci się, to moja oferta 1500 monet będzie wciąż aktualna.}{Nie miej do siebie żalu, że nie udało ci się zdobyć rubinu.  Wielu przed tobą się to nie powiodło.  Niech bogowie błogosławią ci podczas twoich podróży, @pcname@!  Pamiętaj jednak, że jeżeli kiedykolwiek jeszcze raz spróbujesz wziąć rubin i powiedzie ci się, to moja oferta 1500 monet będzie wciąż aktualna.}{}{}{}{}
+{159}{K:}{}{5}{}{57}{}
+{160}{A:}{}{1}{}{0}{}
+{161}{K:}{}{-4}{}{57}{}
+{162}{E:}{}{1}{}{0}{}
+{163}{Dobra robota!  Pokładałem wielkie nadzieje w twoich zdolnościach.  [Mamrocze.]  Najwyższy czas, żeby komuś się udało!  Ehem...  Daj mi go, proszę...}{Dobra robota!  Pokładałem wielkie nadzieje w twoich zdolnościach.  Daj mi go, proszę...}{}{}{}{}
+{164}{Proszę bardzo.  To było dopiero zadanie!}{}{5}{}{194}{re +5, in 5662}
+{165}{Proszę bardzo.  Jak dla mnie, to była to dość łatwa sprawa...}{}{5}{}{194}{re -5, in 5662}
+{166}{Wiesz, bardzo mi się spodobał.  Chyba nie chcę się z nim rozstawać...}{}{5}{}{}{co, fl 46}
+{167}{E:}{}{5}{}{0}{}
+{168}{Masz.  To być trudno zrobić!}{}{-4}{}{194}{re +5, in 5662}
+{169}{Masz.  To być łatwe.  Ja wzionć, żadne potwory...}{}{-4}{}{194}{re -5, in 5662}
+{170}{Uch, ja go lubić.  Ja sobie zatrzymać rubin...}{}{-4}{}{}{co, fl 46}
+{171}{E:}{}{-4}{}{0}{}
+{172}{Cicho!  Chcesz, żebym dokończył opowieść, czy nie?}{Cicho!  Chcesz, żebym dokończył opowieść, czy nie?}{}{}{}{}
+{173}{Przepraszam, kontynuuj, proszę...}{}{5}{}{95}{re +5}
+{174}{E:}{}{5}{}{0}{}
+{175}{Uch, przepraszam.  Gadać dalej...}{}{-4}{}{95}{re +5}
+{176}{E:}{}{-4}{}{0}{}
+{177}{Pfff!  Spodziewasz się, że będę pamiętał, na czym skończyłem?  Teraz będę musiał zacząć od początku.  Tym razem słuchaj uważnie!}{Pfff!  Spodziewasz się, że będę pamiętał, na czym skończyłem?  Teraz będę musiał zacząć od początku.  Tym razem słuchaj uważnie!}{}{}{}{}
+{178}{Tak zrobię.}{}{5}{}{78}{}
+{179}{Nie mam tyle cierpliwości!  Po prostu cię zabiję i skończymy z tym!}{}{5}{}{}{co, fl 46}
+{180}{E:}{}{5}{}{0}{}
+{181}{Uch, dobra.}{}{-4}{}{78}{}
+{182}{Ty za dużo godoć!  Ja cię zabić...tak lepiej!}{}{-4}{}{}{co, fl 46}
+{183}{E:}{}{-4}{}{0}{}
+{184}{Niecierpliwy jesteś, co?  Postaraj się i słuchaj uważnie... Chyba chcesz wysłuchać tej opowieści??? }{Niecierpliwa jesteś, co?  Postaraj się i słuchaj uważnie... Chyba chcesz wysłuchać tej opowieści??? }{}{}{}{}
+{185}{Tak.  Przepraszam.  Będę słuchać uważnie.}{}{5}{}{105}{}
+{186}{E:}{}{5}{}{0}{}
+{187}{Ja być przykro.  Ja tera dobrze słuchać...}{}{-4}{}{105}{}
+{188}{E:}{}{-4}{}{0}{}
+{189}{Nie miej do siebie żalu, że nie chcesz podjąć się tak niebezpiecznego zadania.  Wielu zginęło, próbując je wykonać; prawdopodobnie podjąłeś mądrą decyzję.  Niech bogowie błogosławią ci podczas twoich podróży, @pcname@! Pamiętaj jednak, że jeżeli kiedykolwiek zmienisz zdanie, to moja oferta 1500 monet będzie wciąż aktualna.}{Nie miej do siebie żalu, że nie chcesz podjąć się tak niebezpiecznego zadania.  Wielu zginęło, próbując je wykonać; prawdopodobnie podjęłaś mądrą decyzję.  Niech bogowie błogosławią ci podczas twoich podróży, @pcname@! Pamiętaj jednak, że jeżeli kiedykolwiek zmienisz zdanie, to moja oferta 1500 monet będzie wciąż aktualna.}{}{}{}{}
+{190}{Chociaż z drugiej strony...  Zdobędę go.  Potrafię to zrobić!}{}{5}{}{151}{}
+{191}{E:}{}{5}{}{0}{}
+{192}{Hmm...  Ja przynieść.  Ja se poradzić!}{}{-4}{}{151}{}
+{193}{E:}{}{-4}{}{0}{}
+{194}{Ach!  Dokładnie taki, jakim go zapamiętałem!  Jesteś naprawdę odważny.  [Przez chwilę przygląda się pięknemu cacku.]   Och, tak.  Wybacz mi, rozproszyłem się...  Jesteś naprawdę wielkim poszukiwaczem przygód.  Proszę...  Oto 1500 monet, które ci obiecałem.  Dziękuję ci.  Dziękuję ci, @pcname@.  Niech bogowie błogosławią ci podczas twoich podróży!}{Ach!  Dokładnie taki, jakim go zapamiętałem!  Jesteś naprawdę odważna.  [Przez chwilę przygląda się pięknemu cacku.]   Och, tak.  Wybacz mi, rozproszyłem się...  Jesteś naprawdę wielką poszukiwaczką przygód.  Proszę...  Oto 1500 monet, które ci obiecałem.  Dziękuję ci.  Dziękuję ci, @pcname@.  Niech bogowie błogosławią ci podczas twoich podróży!}{}{}{}{qu1109 4, $$1500}
+{195}{Dziękuję ci, Gildorze.  Bywaj zdrów.}{}{5}{}{0}{}
+{196}{Dziękuję ci, Gildorze.  Czy mogę cię jeszcze o coś zapytać?}{}{5}{}{57}{}
+{197}{Hmm...  Może jednak teraz zabiorę ci ten rubin...}{}{5}{}{}{co, fl 46}
+{198}{E:}{}{5}{}{0}{}
+{199}{Dzienki, Gildoorze.  Pa, pa.}{}{-4}{}{0}{}
+{200}{Dzienki, Gildoorze.  Ja móc cię o coś zapytać?}{}{-4}{}{57}{}
+{201}{He, he, gupi nizioł.  Ja tera zabrać rubin! A ty umrzeć!}{}{-4}{}{}{co, fl 46}
+{202}{E:}{}{-4}{}{0}{}
+{203}{[Przygląda ci się dokładnie, oceniając twoje możliwości] Chcesz pracować, co?  Nie sądzę, żebyś mógł podołać zadaniu, które miałbym ci zlecić.  To bardzo trudne zadanie i jego wykonanie będzie wymagać doskonałej umiejętności skradania się.  Nie wyglądasz mi na złodzieja...}{[Przygląda ci się dokładnie, oceniając twoje możliwości] Chcesz pracować, co?  Nie sądzę, żebyś mogła podołać zadaniu, które miałbym ci zlecić.  To bardzo trudne zadanie i jego wykonanie będzie wymagać doskonałej umiejętności skradania się.  Nie wyglądasz mi na złodziejkę...}{}{}{}{}
+{204}{Masz rację, to nie należy do moich zdolności.}{}{5}{}{209}{}
+{205}{Może potrafię skradać się lepiej, niż wskazywałby na to mój wygląd...}{}{5}{}{71}{}
+{206}{No, ja w tym nie być mistrz.}{}{-4}{}{209}{}
+{207}{Ja może potrafić się skradać lepiej, niż ty sondzić.}{}{-4}{}{71}{}
+{208}{E:}{}{1}{}{0}{}
+{209}{W takim razie powierzenie ci tego zadania najprawdopodobniej by cię zabiło.  To by ci się chyba nie podobało.  Przykro mi, ale nie mam dla ciebie pracy.  Żegnaj, @pcname@.}{W takim razie powierzenie ci tego zadania najprawdopodobniej by cię zabiło.  To by ci się chyba nie podobało.  Przykro mi, ale nie mam dla ciebie pracy.  Żegnaj, @pcname@.}{}{}{}{}
+{210}{Czy mogę zapytać cię o coś innego, Gildorze?}{}{5}{}{57}{}
+{211}{Zaczekaj!  Opowiedz mi o tym zadaniu.  Pozwolisz, że to ja ocenię swoje możliwości.}{}{5}{}{71}{}
+{212}{Ja jeszcze pytać?}{}{-4}{}{57}{}
+{213}{Nie!  Ty mi powiedzieć.  Ja pomyśleć, czy ja móc.  Powiedzieć mi!}{}{-4}{}{71}{}
+{214}{E:}{}{1}{}{0}{}
+

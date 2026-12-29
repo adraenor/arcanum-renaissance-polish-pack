@@ -1,0 +1,34 @@
+{1}{Psst... Hej, ty... Chodź no tu... Mam coś dla ciebie.}{Psst... Hej, panienko... Chodź no tu... Mam coś dla ciebie.}{}{}{}{}
+{2}{Tak? O co chodzi?}{}{5}{}{5}{}
+{3}{E:}{}{1}{}{-4}{lf 15 1}
+{4}{Co chcieć?}{}{-4}{}{5}{}
+{5}{Gildia ma dla ciebie pracę. Jesteś teraz wolny?}{Gildia ma dla ciebie pracę. Jesteś teraz wolna?}{}{}{}{}
+{6}{Tak. Czego ode mnie chcesz?}{}{5}{}{18}{}
+{7}{Gildia?}{}{5}{}{12}{}
+{8}{Nie. Nie jestem.}{}{5}{}{-4}{lf 15 1, fl 23}
+{9}{Nie. Ja nie móc tera.}{}{-4}{}{-4}{lf 15 1, fl 23}
+{10}{Taa. Ja być. Co ja zrobić dla ty?}{}{-4}{}{18}{}
+{11}{Gildia?}{}{-4}{}{12}{}
+{12}{..."Złodziei"...}{..."Złodziei"...}{}{}{}{}
+{13}{A! Przepraszam... Nie przyszło mi do głowy. Co mam robić?}{}{5}{}{18}{}
+{14}{Nie wiem, czy nadążam...}{}{5}{}{-4}{lf 15 1, fl 17}
+{15}{Ahaa! Co ja zrobić dla ty?}{}{-4}{}{18}{}
+{16}{Eee... Cooo?}{}{-4}{}{-4}{lf 15 1, fl 17}
+{17}{Eee... Nieważne. Do widzenia.}{Hę... Nieważne. Do widzenia.}{}{}{}{}
+{18}{Gildia dorwała trochę klejnotów. To bardzo specjalne klejnoty. Są szlifowane w taki sposób, że niejeden technik oszalałby na ich punkcie. Kradzież była trochę spartaczona... teraz są nieco "gorące". Prosimy cię o pomoc, żeby nie musiały przechodzić zwykłymi kanałami... Dostarczysz je?}{Gildia dorwała trochę klejnotów. To bardzo specjalne klejnoty. Są szlifowane w taki sposób, że niejeden technik oszalałby na ich punkcie. Kradzież była trochę spartaczona... teraz są nieco "gorące". Prosimy cię o pomoc, żeby nie musiały przechodzić zwykłymi kanałami... Dostarczysz je?}{}{}{}{qu1124 1}
+{19}{Tak. }{}{5}{}{24}{}
+{20}{Niestety, muszę odmówić.}{}{5}{}{-4}{lf 15 1, fl 23}
+{21}{Taa. Ja zrobić.}{}{-4}{}{24}{}
+{22}{Nie. Ja nie móc tera.}{}{-4}{}{-4}{lf 15 1, fl 23}
+{23}{Twój brak lojalności został odnotowany. [Rozgląda się dookoła podejrzliwie.] Żegnam.}{Twój brak lojalności został odnotowany. [Rozgląda się dookoła podejrzliwie.] Żegnam.}{}{}{}{}
+{24}{Proszę. Zabierz tę paczkę do Adama Maxwella. Mieszka w Kaladonie.}{Proszę. Zabierz tę paczkę do Adama Maxwella. Mieszka w Kaladonie.}{}{}{}{in -5666, qu1124 2}
+{25}{Możesz na mnie liczyć.}{}{5}{}{-4}{lf 15 1, fl 29}
+{26}{Eee... W Kaladonie?}{}{5}{}{-4}{lf 15 1, fl 29}
+{27}{Dobra. Zabrać.}{}{-4}{}{-4}{lf 15 1, fl 29}
+{28}{Yyy... Jak ja go znaleźć?}{}{-4}{}{-4}{lf 15 1, fl 29}
+{29}{Po prostu idź do Kaladonu. Znajdziesz go. Muszę iść. Nie chcesz pewnie, żeby ktoś cię ze mną zobaczył. Do widzenia.}{Po prostu idź do Kaladonu. Znajdziesz go. Muszę iść. Nie chcesz pewnie, żeby ktoś cię ze mną zobaczył. Do widzenia.}{}{}{}{}
+{30}{Spokojnie, człowieku! Zachowuj się normalnie! Przestań mnie nagabywać!}{Spokojnie, człowieku! Zachowuj się normalnie! Przestań mnie nagabywać!}{}{}{}{}
+{31}{}{}{}{}{}{}
+{32}{}{}{}{}{}{}
+{33}{}{}{}{}{}{}
+

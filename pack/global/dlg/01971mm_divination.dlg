@@ -1,0 +1,118 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzyni. Czy mogę dowiedzieć się, w jakiej szkole osiągnęłaś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzynią, wielka czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Tak więc, czego jesteś mistrzynią, czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Wybacz, jeśli poczułaś się urażona, czarodziejko. Czy mogę spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczna jak na "mistrzynię". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie...}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzyni Johanson? Czy mogę zadać ci pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Pani Johanson, czy mogłaby mi pani poświęcić chwilkę uwagi?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzyni".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Pani Johanson, proszę wybaczyć, że przeszkadzam. Czy mogę zadać pani pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Pani Johanson, czy mogłaby mi pani poświęcić chwilkę uwagi?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Jak się nazywać, niedobra?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja o coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja o coś zapytać, niedobra?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzyni Johanson, moje umiejętności w Szkole Objawienia się poprawiły.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{19}{Mistrzyni Johanson, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Chcę osiągnąć mistrzostwo w Szkole Objawienia.}{}{5}{gf2411 0, ma30, lf1 1, sc1 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, pani Johanson.}{}{5}{LF7 1, gf2413 0}{115}{}
+{22}{Próba ukończona! Mistrzostwo w Szkole Objawienia zdobyte!}{}{5}{gf2413 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Nazywam się Cassandra Johanson, Mistrzyni Objawienia. Jak mogę cię oświecić?}{Nazywam się Cassandra Johanson, Mistrzyni Objawienia. Jak mogę cię oświecić?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt móc cię poznać, pani.}{}{5}{sc1 1, sc1 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt móc cię poznać, pani.}{}{5}{sc1 5, lf5 0}{78}{}
+{31}{Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{sc1 0, lf3 0}{65}{}
+{32}{Proszę, opowiedz mi o Objawieniu.}{}{5}{sc1 0, lf2 0}{57}{}
+{33}{Co to ob-ja-wanie?}{}{-4}{sc1 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika ci grozić?}{}{-4}{sc1 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc1 0}{0}{}
+{36}{Słucham. Jak mogę cię oświecić?}{Słucham. Jak mogę cię oświecić?}{}{}{}{}
+{37}{Mistrzyni Johanson, moje umiejętności w Szkole Objawienia się poprawiły.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{38}{Mistrzyni Johanson, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Objawienia.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
+{40}{Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, objaśnij mi Objawienie.}{}{5}{lf2 0}{57}{}
+{42}{Co to ob-ja-wanie?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika ci grozić?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{47}{Mistrzyni Johanson, moje umiejętności w Szkole Objawienia się poprawiły.}{}{5}{lf4 1, sc1 5, lf5 0}{78}{}
+{48}{Mistrzyni Johanson, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Objawienia.}{}{5}{gf2411 0, ma30, sc1 5}{101}{}
+{50}{Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, objaśnij mi Objawienie.}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony mi czas.}{}{5}{}{0}{}
+{53}{Co to ob-ja-wanie?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika ci grozić?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Magia Objawienia pozwala nam dostrzegać to, czego inni nie widzą, spoglądać poza to, co materialne, i ujrzeć prawdę.}{Magia Objawienia pozwala nam dostrzegać to, czego inni nie widzą, spoglądać poza to, co materialne, i ujrzeć prawdę.}{}{}{}{lf2 1}
+{58}{Moim zdaniem to jedna z najwspanialszych sztuk magicznych, proszę pani.}{}{5}{}{46}{re+2}
+{59}{Bardzo interesujące...}{}{5}{}{46}{}
+{60}{Ha! Oglądając maszynę parową, widzę prawdę całkiem wyraźnie!}{}{5}{ma-29}{46}{re-2}
+{61}{Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika ci grozić?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Zagrożona? Ależ nie, nie... Niech pan pamięta, że ta niezmierzona siła, którą nazywamy magią, jest z nami od zarania dziejów. Ta nowa "technologia" jest tylko przelotną modą. Z czasem pan zobaczy, że historia uzna ją za nieistotną.}{Zagrożona? Ależ nie, nie... Niech pani pamięta, że ta niezmierzona siła, którą nazywamy magią, jest z nami od zarania dziejów. Ta nowa "technologia" jest tylko przelotną modą. Z czasem pani zobaczy, że historia uzna ją za nieistotną.}{}{}{}{lf3 1}
+{66}{Tak. Jesteś niezmiernie mądra, Mistrzyni Johanson, że dostrzegasz tę prawdę.}{}{5}{}{46}{re+3}
+{67}{Jeśli w to wierzysz, czarodziejko, to jesteś niezwykle naiwna.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłaś.}{}{5}{}{46}{}
+{69}{Proszę, objaśnij mi Objawienie.}{}{5}{lf2 0}{57}{}
+{70}{Co to ob-ja-wanie?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Wyczuwam, że pan studiował sztukę Objawienia. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycona, że mogę pana poznać.}{Ach... Wyczuwam, że pani studiowała sztukę Objawienia. Znakomity wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycona, że mogę panią poznać.}{}{}{}{lf4 1}
+{74}{Dzięki. Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję ci, pani. Czy mogłabyś mi jeszcze opowiedzieć o sztuce Objawienia?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, Mistrzyni.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że opanowałeś wszystkie dziedziny Objawienia. Gratuluję. Z pewnością jesteś dumny z mocy, którymi władasz. Czy trudno było ci opanować zaklęcie Olśnienia?}{Widzę, że opanowałaś wszystkie dziedziny Objawienia. Gratuluję. Z pewnością jesteś dumna z mocy, którymi władasz. Czy trudno było ci opanować zaklęcie Olśnienia?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, proszę pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, proszę pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, pani.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, proszę pani. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Odniosłeś sukces we wszystkich aspektach Objawienia, a jednak twoja aura zdaje się słaba. Obawiam się, że zostałeś splamiony przez technologię. Szkoda.}{Odniosłaś sukces we wszystkich aspektach Objawienia, a jednak twoja aura zdaje się słaba. Obawiam się, że zostałaś splamiona przez technologię. Szkoda.}{}{}{}{lf8 1}
+{90}{Czy sądzisz, że rozwój technologii może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{91}{Wolę zachować równowagę między magią a technologią.}{}{5}{}{46}{re-2}
+{92}{Sądzę, że z czasem technologia stanie się podstawą naszego życia.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, pani.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłbyś zainteresowany tym, by zostać Mistrzem Objawienia?}{Hmm... Wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłabyś zainteresowana tym, by zostać Mistrzynią Objawienia?}{}{}{}{lf61}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby stać się mistrzem, trzeba przejść trudny i niebezpieczny test. Wielu próbowało go zdać, jednakże tylko dla najbystrzejszych uczniów zakończył się on powodzeniem. Ci, którym się uda, są nagradzani wspaniałym darem... wysiłek, który muszą włożyć w każde z pięciu zaklęć, jest dwukrotnie mniejszy! Czy chcesz stać się mistrzem?}{Aby stać się mistrzem, trzeba przejść trudny i niebezpieczny test. Wielu próbowało go zdać, jednakże tylko dla najbystrzejszych uczniów zakończył się on powodzeniem. Ci, którym się uda, są nagradzani wspaniałym darem... wysiłek, który muszą włożyć w każde z pięciu zaklęć, jest dwukrotnie mniejszy! Czy chcesz stać się mistrzynią?}{}{}{}{}
+{102}{Tak, proszę pani.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się mistrzem Szkoły Objawienia, uznając ją za ważniejszą od wszystkich pozostałych?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się mistrzem Szkoły Objawienia, uznając ją za ważniejszą od wszystkich pozostałych?}{}{}{}{}
+{107}{Tak, tego chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Proszę. [Zdejmuje wiszący na jej szyi medalion.] Weź ten medalion. Kiedy będziesz gotów, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. W ten sposób rozpoczniesz swój test. @pcname@, życzę ci wszystkiego najlepszego.}{Doskonały wybór. Proszę. [Medalion nagle pojawia się w jej dłoni.] Weź ten medalion. Kiedy będziesz gotowa stawić czoła próbie, załóż go i przejdź przez portal na środku tej sali. W ten sposób rozpoczniesz próbę. Życzę ci powodzenia, @pcname@.}{}{}{}{in-2833, lf7 1, gf2411 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{}{}{}{}
+{116}{Dokończę przygotowania i wykonam ten test. Do widzenia.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Naprawdę rzadko miewam przyjemność gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech wolno mi będzie jeszcze raz ci pogratulować.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Naprawdę rzadko miewam przyjemność gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twa moc w zakresie naszej szkoły została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech wolno mi będzie jeszcze raz ci pogratulować.}{}{}{}{lf9 1}
+{120}{Dziękuję ci, Mistrzyni.}{}{5}{}{0}{}
+{121}{Dziękuję, pani Johanson. Czy mogę panią jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+

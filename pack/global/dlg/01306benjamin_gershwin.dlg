@@ -1,0 +1,184 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana. Kim pan jest?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Dobrze cię zobaczyć, Benjaminie. Czy mogę z tobą chwilę porozmawiać?}{}{5}{lf1 1, re 41}{63}{}
+{4}{Słucham? Czy tak należy się zwracać do obcej osoby?}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{Przepraszam, jeśli moja obecność pana denerwuje...}{}{5}{lf1 1, re -40}{11}{}
+{6}{Odezwij się tak raz jeszcze, a oderwę ci głowę od tułowia!}{}{5}{sk2 4, re-40}{135}{re41}
+{7}{Eee... kto ty?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Benji! Ja mieć pytania!}{}{-4}{lf1 1}{63}{}
+{9}{Proszę pana o zwracanie się do mnie z szacunkiem.}{}{5}{sk2 4, re-40}{135}{re45}
+{10}{E:}{}{1}{}{0}{}
+{11}{Zdenerwowałeś mnie... może lepiej wyjdź...}{Zdenerwowałaś mnie... może lepiej wyjdź...}{}{}{}{}
+{12}{Przykro mi... może powinien się pan jednak dokładniej przyjrzeć...}{}{5}{ch 10}{20}{re50}
+{13}{Proszę pana... spróbujmy się dogadać...}{}{5}{}{24}{re41}
+{14}{Będziesz jeszcze bardziej zdenerwowany, jak się nie zamkniesz...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Naprawdę? Nie podobają mi się twoje pogróżki, nieznajomy. Najmłodszy już nie jestem, ale gdy trzeba, wciąż umiem porządnie dołożyć...}{Naprawdę? Nie podobają mi się twoje pogróżki, nieznajoma. Najmłodszy już nie jestem, ale gdy trzeba, wciąż umiem porządnie dołożyć...}{}{}{}{}
+{17}{Nie mam zamiaru sprawiać kłopotów... Może się pogodzimy...?}{}{5}{}{24}{re +15}
+{18}{Sprawdźmy to, staruszku...}{}{5}{}{}{co, fl 23}
+{19}{E:}{}{5}{}{0}{}
+{20}{Hmm? Tak! Oczywiście! Kiedy się mylę, nie waham się do tego przyznać! Najwyraźniej jesteś osobą o wyjątkowym charakterze! Bardzo przepraszam!}{Hmm? Tak! Oczywiście! Kiedy się mylę, nie waham się do tego przyznać! Najwyraźniej jesteś osobą o wyjątkowym charakterze! Bardzo przepraszam!}{}{}{}{}
+{21}{To już zapomniane. Czy mogę spytać, kim pan jest?}{}{5}{}{27}{}
+{22}{To już przeszłość, Benjaminie. Czy mogę z tobą chwilę porozmawiać?}{}{5}{}{63}{}
+{23}{Dobra! Przygotuj się na zasłużoną lekcję!}{Dobra! Przygotuj się na zasłużoną lekcję!}{}{}{}{}
+{24}{Oczywiście, oczywiście... niech mi pan wybaczy. Zdawałoby się, że naukowiec umie panować nad własnym językiem i rozumem. Miło mi pana poznać! Nazywam się Benjamin Gershwin, doktor frenologii. Czym mogę panu służyć?}{Oczywiście, oczywiście... niech mi pani wybaczy. Zdawałoby się, że naukowiec umie panować nad własnym językiem i rozumem. Miło mi panią poznać! Nazywam się Benjamin Gershwin, doktor frenologii. Czym mogę pani służyć?}{}{}{}{}
+{25}{Miło cię poznać, Benjaminie! Wspomniałeś o frenologii?}{}{5}{}{33}{re +5}
+{26}{E:}{}{5}{}{0}{}
+{27}{Nazywam się Benjamin Gershwin, doktor frenologii. W czym ci mogę pomóc?}{Nazywam się Benjamin Gershwin, doktor frenologii. W czym ci mogę pomóc?}{}{}{}{}
+{28}{Miło cię poznać, Benjaminie! Wspomniałeś o frenologii?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Cześć! Co to fremnologia?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{Frenologia? To nauka dotycząca głowy! Głowa każdego mężczyzny i kobiety charakteryzuje się innym układem wypukłości i krzywizn. Badając je, usiłuję odgadnąć cechy charakteru posiadacza danej głowy. To potwornie interesujące i zadziwiająco dokładne...}{Frenologia? To nauka dotycząca głowy! Głowa każdego mężczyzny i kobiety charakteryzuje się innym układem wypukłości i krzywizn. Badając je, usiłuję odgadnąć cechy charakteru posiadacza danej głowy. To potwornie interesujące i zadziwiająco dokładne...}{}{}{}{}
+{34}{Hmm. Zbadasz MOJĄ głowę?}{}{5}{}{86}{}
+{35}{Nad czym obecnie pracujesz?}{}{5}{qu1154 0}{39}{}
+{36}{Eee... ty zbadać MOJA głowa!}{}{-4}{}{86}{}
+{37}{Nad czym ty teraz pracować?}{}{-4}{qu1154 0}{39}{}
+{39}{Ciekawe, że pytasz... Próbuję właśnie zdobyć do badań czaszki Jin i Xin, sławnych bliźniąt syjamskich z Ren'ar. Były elfkami debiutującymi w wyższych sferach, przez całe życie zrośniętymi w biodrze! Niezłe skandalistki... Opowieści o ich wyczynach wciąż krążą wśród elit towarzyskich Tarant...}{Ciekawe, że pytasz... Próbuję właśnie zdobyć do badań czaszki Jin i Xin, sławnych bliźniąt syjamskich z Ren'ar. Były elfkami debiutującymi w wyższych sferach, przez całe życie zrośniętymi w biodrze! Niezłe skandalistki... Opowieści o ich wyczynach wciąż krążą wśród elit towarzyskich Tarant...}{}{}{}{}
+{40}{Zdobyć? Gdzie je można znaleźć?}{}{5}{}{45}{re +5}
+{41}{No cóż. Każdy ma jakieś hobby. Nie będę ci przeszkadzać w twoim... }{}{5}{}{0}{}
+{42}{Ja chcieć zobaczyć czaszki!}{}{-4}{}{45}{re +5}
+{43}{Nuuudaaaa. Cześć! }{}{-4}{}{0}{re -5}
+{45}{To będzie trochę trudne... Może ty mi pomożesz? Spoczywają w mauzoleum na taranckim cmentarzu. Dostaniesz 100 sztuk złota za fatygę...}{To będzie trochę trudne... Może ty mi pomożesz? Spoczywają w mauzoleum na taranckim cmentarzu. Dostaniesz 100 sztuk złota za fatygę...}{}{}{}{qu1069 1, ru2209}
+{46}{Chwila. Mam okraść dla ciebie grób?}{}{5}{}{140}{}
+{47}{Oczywiście. Załatwię to i wrócę...}{}{5}{}{53}{qu1069 2}
+{48}{Już je mam. [Daj mu je.]}{}{5}{in 5629}{80}{in5629}
+{49}{Taaa! Ja przynieść czaszki!}{}{-4}{}{53}{qu1069 2}
+{50}{Ja już je mieć!}{}{-4}{in 5629}{80}{in5629}
+{51}{Nie wiedzieć. Może wrócić później.}{}{-4}{}{0}{}
+{52}{Przemyślę to. Życzę miłego dnia... }{}{5}{}{0}{}
+{53}{Ogromnie dziękuję. Informacje, jakie uzyskam dzięki badaniu tych czaszek, być może pozwolą na odkrycie ostatecznych tajemnic frenologii... pomogą nam w przyjrzeniu się pracy ludzkiego umysłu!}{Ogromnie dziękuję. Informacje, jakie uzyskam dzięki badaniu tych czaszek, być może pozwolą na odkrycie ostatecznych tajemnic frenologii... pomogą nam w przyjrzeniu się pracy ludzkiego umysłu!}{}{}{}{}
+{54}{Z pewnością. Do widzenia...}{}{5}{}{0}{}
+{55}{E:}{}{-4}{}{0}{}
+{63}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{64}{Czym się konkretnie zajmujesz?}{}{5}{qu1069 0, ni 5629}{33}{}
+{65}{Może uda mi się zdobyć dla ciebie te czaszki...}{}{5}{qu1069 1, ni 5629}{53}{qu1069 2}
+{66}{Jeszcze nie mam czaszek...}{}{5}{qu1069 2, ni 5629}{76}{}
+{67}{Mam te czaszki... [Daj mu je.]}{}{5}{qa1069 1, in 5629, qu1154 0}{80}{in 5629}
+{68}{Muszę z tobą pomówić o tych czaszkach...}{}{5}{qu1069 4, qa1154 1}{150}{}
+{69}{Co ty tu robić?}{}{-4}{qu1069 0, ni 5629}{33}{}
+{70}{Może ja znaleźć czaszki dla ciebie?}{}{-4}{qu1069 1, ni 5629}{53}{qu1069 2}
+{71}{Ja nie znaleźć czaszki!}{}{-4}{qu1069 2, ni 5629}{76}{}
+{72}{Ja mieć czaszki... [Daj mu je.]}{}{-4}{qu1069 2, in 5629}{80}{in 5629}
+{73}{Mam czaszki, ale musimy o nich pomówić...}{}{5}{qa1069 1, in 5629, qa1154 1}{195}{}
+{74}{Muszę z tobą pomówić o tych czaszkach...}{}{5}{qu1069 2, ni 5629, qa1154 1}{235}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Spiesz się! Im szybciej je dostanę, tym szybciej dobierzemy się do skrywanych przez nie sekretów!}{Spiesz się! Im szybciej je dostanę, tym szybciej dobierzemy się do skrywanych przez nie sekretów!}{}{}{}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{E:}{}{-4}{}{0}{}
+{80}{Wspaniale! Oto twoja zapłata. Natychmiast rozpocznę badania! Ogromnie dziękuję za pomoc...}{Wspaniale! Oto twoja zapłata. Natychmiast rozpocznę badania! Ogromnie dziękuję za pomoc...}{}{}{}{$$100, qu1069 4}
+{82}{E:}{}{1}{}{0}{}
+{86}{Oczywiście! Pochyl tylko głowę i obróć ją w prawo...}{Oczywiście! Pochyl tylko głowę i obróć ją w prawo...}{}{}{}{}
+{87}{[Zrób tak.]}{}{1}{ra 1}{96}{}
+{88}{[Zrób tak.]}{}{1}{ra 2}{100}{}
+{89}{[Zrób tak.]}{}{1}{ra 3}{104}{}
+{90}{[Zrób tak.]}{}{1}{ra 4}{108}{}
+{91}{[Zrób tak.]}{}{1}{ra 5}{112}{}
+{92}{[Zrób tak.]}{}{1}{ra 6}{116}{}
+{93}{[Zrób tak.]}{}{1}{ra 7}{120}{}
+{94}{[Zrób tak.]}{}{1}{ra 8}{124}{}
+{96}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście człowiekiem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście człowiekiem!}{}{}{}{}
+{97}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{98}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{100}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście krasnoludem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście krasnoludką!}{}{}{}{}
+{101}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{102}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{104}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście elfem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście elfką!}{}{}{}{}
+{105}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{106}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{108}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półelfem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półelfką!}{}{}{}{}
+{109}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{110}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{112}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście gnomem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście gnomką!}{}{}{}{}
+{113}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{114}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{116}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście niziołkiem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście niziołką!}{}{}{}{}
+{117}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{118}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{120}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półorkiem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półorczycą!}{}{}{}{}
+{121}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{122}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{124}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półogrem!}{Ooo! Bardzo interesujące! Przypuszczam z dużą pewnością, że jesteś rzeczywiście półogrem!}{}{}{}{}
+{125}{Twoje zdolności zadziwiają mnie, Benjaminie...}{}{5}{}{128}{}
+{126}{Eee... Taa! Ty mieć racja! Ty mądry!}{}{-4}{}{128}{}
+{128}{Tak, tak, wiem. Ale pamiętaj - to nie ja, to nauka! A frenologia jest nauką przyszłości...!}{Tak, tak, wiem. Ale pamiętaj - to nie ja, to nauka! A frenologia jest nauką przyszłości...!}{}{}{}{}
+{129}{Oczywiście. Nad czym obecnie pracujesz?}{}{5}{qu1154 0}{39}{}
+{130}{Mam do ciebie pytanie o pewne czaszki...}{}{5}{qa1154 1}{350}{}
+{131}{Dobra! Nad czym ty teraz pracować?}{}{-4}{qu1154 0}{39}{}
+{132}{E:}{}{1}{}{0}{}
+{135}{T-tak, proszę p-pana. Eee... proszę mi wybaczyć niegrzeczne zachowanie.}{T-tak, proszę p-pani. Eee... proszę mi wybaczyć niegrzeczne zachowanie.}{}{}{}{}
+{136}{Niewarte nawet wspomnienia. Masz chwilę?}{}{5}{}{63}{}
+{137}{Nie tak łatwo. Ktoś cię musi nauczyć manier.}{}{5}{}{16}{re-10}
+{140}{Wszystko w imię nauki, mój chłopcze, wszystko w imię nauki. Pomyśl tylko, jak wielki postęp może wyniknąć z tej małej... "niedyskrecji".}{Wszystko w imię nauki, moja panno, wszystko w imię nauki. Pomyśl tylko, jak wielki postęp może wyniknąć z tej małej... "niedyskrecji".}{}{}{}{}
+{141}{Skoro tak wymownie to ująłeś... zrobię to.}{}{5}{}{53}{qu1069 2}
+{149}{Muszę się nad tym jeszcze zastanowić. Do widzenia.}{}{5}{}{0}{}
+{150}{Tak, co z nimi?}{Tak, co z nimi?}{}{}{}{}
+{151}{Stanowią część czegoś, o czym nie wolno mi rozmawiać...}{}{5}{}{160}{}
+{160}{[Przez chwilę patrzy na ciebie podejrzliwie.] O co w tym wszystkim chodzi? Co sugerujesz?}{[Przez chwilę patrzy na ciebie podejrzliwie.] O co w tym wszystkim chodzi? Co sugerujesz?}{}{}{}{}
+{161}{Mówię, że muszę odzyskać od ciebie te czaszki. Nie mogę powiedzieć, dlaczego.}{}{5}{}{170}{}
+{170}{Co? Nigdy! Całe lata czekałem na tę okazję! Nie pozwolę, żeby mi je zabrano sprzed nosa na chwilę przed zostaniem największym frenologiem świata! Przecież już pobieżne ich obejrzenie zrodziło wiele fascynujących pytań, na które trzeba odpowiedzieć!}{Co? Nigdy! Całe lata czekałem na tę okazję! Nie pozwolę, żeby mi je zabrano sprzed nosa na chwilę przed zostaniem największym frenologiem świata! Przecież już pobieżne ich obejrzenie zrodziło wiele fascynujących pytań, na które trzeba odpowiedzieć!}{}{}{}{}
+{171}{Może jednak dałbyś się jakoś przekonać...}{}{5}{ps4}{180}{}
+{172}{Słuchaj, staruchu - oddawaj je, albo ci kark przetrącę!}{}{5}{sk2 12}{0}{re-10, in-5629, lf2 1, fl 179}
+{173}{Posiadanie ich wiąże się z niebezpieczeństwem. Nie wiesz, w co się mieszasz.}{}{5}{ps-3}{0}{gf2602 1, lf4 1, fl 190}
+{179}{Oto one! Proszę, nie rób mi krzywdy! Jestem naukowcem, nie barbarzyńcą!}{Oto one! Proszę, nie rób mi krzywdy! Jestem naukowcem, nie barbarzyńcą!}{}{}{}{}
+{180}{[Przez chwilę się waha.] Nie... nie. Mówimy tu o całym moim życiu. Nie pozwolę ci ich zabrać, nie pozwolę!}{[Przez chwilę się waha.] Nie... nie. Mówimy tu o całym moim życiu. Nie pozwolę ci ich zabrać, nie pozwolę!}{}{}{}{}
+{181}{Odpowiem na wszystkie twoje pytania...}{}{5}{}{250}{lf3 1}
+{182}{Posiadanie tych czaszek to wielkie zagrożenie.}{}{5}{}{260}{}
+{190}{Jednak zaryzykuję. Żegnam pana.}{Jednak zaryzykuję. Żegnam panią.}{}{}{}{}
+{191}{Nie odzyskasz czaszek, więc możesz sobie równie dobrze iść.}{Nie odzyskasz czaszek, więc możesz sobie równie dobrze iść.}{}{}{}{}
+{195}{A konkretnie? Proszę, daj mi te czaszki, są mi potrzebne. Badając je, mogę sobie wyrobić reputację w środowisku!}{A konkretnie? Proszę, daj mi te czaszki, są mi potrzebne. Badając je, mogę sobie wyrobić reputację w środowisku!}{}{}{}{}
+{196}{Nic nie rozumiesz. Posiadanie ich wiąże się z niebezpieczeństwem.}{}{5}{}{200}{}
+{200}{Nic mnie to nie obchodzi! Zapłacę podwójnie! 200 sztuk złota!}{Nic mnie to nie obchodzi! Zapłacę podwójnie! 200 sztuk złota!}{}{}{}{}
+{201}{Nie mogę ci ich dać z czystym sumieniem.}{}{5}{}{210}{}
+{202}{W takim razie masz.}{}{5}{}{80}{$$100, lf4 1, in 5629}
+{210}{300 sztuk złota! Muszę je mieć!}{300 sztuk złota! Muszę je mieć!}{}{}{}{}
+{211}{Sprzedane! [Daj mu czaszki.]}{}{5}{}{80}{$$200, lf4 1, in 5629}
+{212}{Przykro mi, ale nie. Żegnam.}{}{5}{}{0}{lf5 1}
+{220}{Wróciłeś sprzedać mi czaszki?}{Wróciłaś sprzedać mi czaszki?}{}{}{}{}
+{221}{Owszem. Cena wynosi 400 sztuk złota.}{}{5}{in 5629}{230}{}
+{222}{Nie.}{}{5}{}{0}{fl 229}
+{229}{W takim razie nie torturuj mnie swoją obecnością.}{W takim razie nie torturuj mnie swoją obecnością.}{}{}{}{}
+{230}{400 sztuk złota! [Przez chwilę przygryza nerwowo paznokcie.] Dobra! Kupię je!}{400 sztuk złota! [Przez chwilę przygryza nerwowo paznokcie.] Dobra! Kupię je!}{}{}{}{}
+{231}{Oto one. [Daj mu czaszki.]}{}{5}{}{80}{$$300, lf4 1, in 5629}
+{235}{Tak, co z nimi? Znalazłeś je?}{Tak, co z nimi? Znalazłaś je?}{}{}{}{}
+{236}{Nie... ale wiem coś o nich.}{}{5}{}{240}{}
+{240}{Co? Co wiesz?}{Co? Co wiesz?}{}{}{}{}
+{241}{Są częścią wielkiego spisku i są niebezpieczne.}{}{5}{}{0}{fl 249}
+{249}{[Macha na ciebie ręką.] E tam! Nic mi o tym nie mów! Nie zajmuję się polityką i nie obchodzą mnie takie rzeczy. Zależy mi tylko na zdobyciu tych czaszek!}{[Macha na ciebie ręką.] E tam! Nic mi o tym nie mów! Nie zajmuję się polityką i nie obchodzą mnie takie rzeczy. Zależy mi tylko na zdobyciu tych czaszek!}{}{}{}{}
+{250}{Co ty mi możesz powiedzieć? Jestem w tej dziedzinie autorytetem, a ty zaledwie amatorem!}{Co ty mi możesz powiedzieć? Jestem autorytetem w tej dziedzinie!}{}{}{}{}
+{251}{Na przykład to, że bliźnięta były wynikiem eksperymentu hodowlanego...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{252}{Stawką jest tu twoja reputacja.}{}{5}{}{335}{}
+{259}{Ha! A to dobre! Czaszki osób pełnej krwi rozpoznaję samym dotykiem i mogę ci powiedzieć, że w ich żyłach płynęła tylko i wyłącznie elfia krew! Nie wiem, po co zawracasz mi głowę tą farsą, ale mam jej już dość. Do widzenia.}{Ha! A to dobre! Czaszki osób pełnej krwi rozpoznaję samym dotykiem i mogę ci powiedzieć, że w ich żyłach płynęła tylko i wyłącznie elfia krew! Nie wiem, po co zawracasz mi głowę tą farsą, ale mam jej już dość. Do widzenia.}{}{}{}{}
+{260}{C-co masz na myśli, mówiąc "n-niebezpieczne"?}{C-co masz na myśli, mówiąc "n-niebezpieczne"?}{}{}{}{}
+{261}{Nawet w tej chwili szukają ich uzbrojeni ludzie!}{}{5}{}{270}{lf3 1}
+{262}{Są przepełnione czarną magią, która wyssie z ciebie siły życiowe!}{}{5}{}{325}{}
+{270}{Czy wyglądam ci na imbecyla? Nie przestraszysz mnie swoimi teoriami spiskowymi.}{Czy wyglądam ci na imbecyla? Nie przestraszysz mnie swoimi teoriami spiskowymi.}{}{}{}{}
+{271}{Po prostu wydawało mi się, że nie uwierzysz w prawdę...}{}{5}{}{280}{}
+{280}{A jakaż to prawda?}{A jakaż to prawda?}{}{}{}{}
+{281}{Na przykład to, że bliźnięta były wynikiem eksperymentu hodowlanego...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{283}{To podróbki, podmienione, aby zrobić z ciebie durnia.}{}{5}{}{290}{}
+{290}{Co? To dr von Felden, prawda? Prawda? Sukinsyn zawsze stara się mnie ośmieszyć! Zazdrości mi mojego geniuszu!}{Co? To dr von Felden, prawda? Prawda? Sukinsyn zawsze stara się mnie ośmieszyć! Zazdrości mi mojego geniuszu!}{}{}{}{}
+{291}{Daj mi czaszki, a znajdę sposób na pokrzyżowanie jego podłych planów...}{}{5}{}{315}{}
+{292}{Tak, przyznał to...}{}{5}{}{300}{}
+{300}{Chwileczkę, kiedy z nim rozmawiałeś?}{Chwileczkę, kiedy z nim rozmawiałaś?}{}{}{}{}
+{301}{Eee... Chwilę przed spotkaniem z tobą?}{}{5}{}{0}{gf2602 1, lf4 1, fl 310}
+{310}{Nie sądzę. Od ponad sześciu miesięcy przebywa na odległym kontynencie, usiłując dowieść swej najnowszej bzdurnej teorii. Nie wiem, czy w jakiś sposób dla niego pracujesz, ani o co ci chodzi, ale nie mam już zamiaru z tobą rozmawiać. Do widzenia.}{Nie sądzę. Od ponad sześciu miesięcy przebywa na odległym kontynencie, usiłując dowieść swej najnowszej bzdurnej teorii. Nie wiem, czy w jakiś sposób dla niego pracujesz, ani o co ci chodzi, ale nie mam już zamiaru z tobą rozmawiać. Do widzenia.}{}{}{}{}
+{315}{Tak, tak, oczywiście. Oto one. Dziękuję ci za pomoc, synku.}{Tak, tak, oczywiście. Oto one. Dziękuję ci za pomoc, młoda damo.}{}{}{}{in-5629, xp2, lf6 1}
+{316}{Niewarte nawet wspomnienia.}{}{5}{}{0}{}
+{325}{Na bogów! Czyj to podstępny plan... chwila, to sprawka dr. von Feldena, prawda?! Sukinsyn zawsze stara się mnie pokonać! Zazdrości mi mojego geniuszu!}{Na bogów! Czyj to podstępny plan... chwila, to sprawka dr. von Feldena, prawda?! Sukinsyn zawsze stara się mnie pokonać! Zazdrości mi mojego geniuszu!}{}{}{}{}
+{326}{Daj mi czaszki, a znajdę sposób na pokrzyżowanie jego podłych planów...}{}{5}{}{315}{}
+{327}{Tak, przyznał to...}{}{5}{}{300}{}
+{335}{Moja reputacja? Cóż możesz mieć na myśli?}{Moja reputacja? Cóż możesz mieć na myśli?}{}{}{}{}
+{336}{To podróbki, podmienione, aby zrobić z ciebie durnia.}{}{5}{}{290}{}
+{337}{Mroczne siły usiłują zapobiec ujawnieniu przez ciebie prawdy...}{}{5}{}{0}{gf2602 1, lf4 1, fl 344}
+{344}{Czy wyglądam ci na imbecyla? Nie przestraszysz mnie swoimi teoriami spiskowymi. Nie wiem, dlaczego próbujesz odebrać mi czaszki, ale nie rozstanę się z nimi pod żadnym pozorem. Do widzenia.}{Czy wyglądam ci na imbecyla? Nie przestraszysz mnie swoimi teoriami spiskowymi. Nie wiem, dlaczego próbujesz odebrać mi czaszki, ale nie rozstanę się z nimi pod żadnym pozorem. Do widzenia.}{}{}{}{}
+{345}{Proszę, zostaw mnie. Nie chcę mieć żadnych kłopotów.}{Proszę, zostaw mnie. Nie chcę mieć żadnych kłopotów.}{}{}{}{}
+{346}{Jeszcze raz dziękuję za pomoc.}{Jeszcze raz dziękuję za pomoc.}{}{}{}{}
+{350}{Tak, słucham?}{Tak, słucham?}{}{}{}{}
+{351}{Interesuję się czaszkami bliźniąt syjamskich z Ren'ar.}{}{5}{}{360}{}
+{360}{Aaa, tak... ciekawa sprawa. Były elfkami debiutującymi w wyższych sferach, przez całe życie zrośniętymi w biodrze! Niezłe skandalistki... Opowieści o ich wyczynach wciąż krążą wśród elit towarzyskich Tarant...}{Aaa, tak... ciekawa sprawa. Były elfkami debiutującymi w wyższych sferach, przez całe życie zrośniętymi w biodrze! Niezłe skandalistki... Opowieści o ich wyczynach wciąż krążą wśród elit towarzyskich Tarant...}{}{}{}{}
+{361}{Możesz mi powiedzieć o nich coś jeszcze?}{}{5}{}{370}{}
+{369}{E:}{}{1}{}{0}{}
+{370}{Słyszy się sporo ciekawych plotek o tym, że nie były elfkami czystej krwi, oraz sporo dziwacznych teorii spiskowych, które w jakiś sposób ich dotyczą. Miałem jednak okazję zbadać czaszki przed pochówkiem i mogę cię jednoznacznie zapewnić, że były elfkami czystej krwi. Wszystkie te plotki są z pewnością nieprawdziwe.}{Słyszy się sporo ciekawych plotek o tym, że nie były elfkami czystej krwi, oraz sporo dziwacznych teorii spiskowych, które w jakiś sposób ich dotyczą. Miałem jednak okazję zbadać czaszki przed pochówkiem i mogę cię jednoznacznie zapewnić, że były elfkami czystej krwi. Wszystkie te plotki są z pewnością nieprawdziwe.}{}{}{}{}
+{371}{Dziękuję za poświęcony czas.}{}{5}{}{0}{lf7 1}
+

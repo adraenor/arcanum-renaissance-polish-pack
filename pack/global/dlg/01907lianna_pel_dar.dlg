@@ -1,0 +1,128 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, pani. Czy mogę spytać, kim pani jest...?}{}{5}{me 0, re 41}{37}{}
+{3}{Proszę pani! Chyba nie mówi pani do mnie!}{}{5}{me 0, re -40}{11}{}
+{4}{Pozdrowienia, Lianno. Masz chwilkę?}{}{5}{me 1, re 41}{48}{}
+{5}{Pani Pel Dar! Co w moim zachowaniu panią uraziło?}{}{5}{me 1, re -40}{11}{}
+{7}{Ee... ty kto?}{}{-4}{me 0}{37}{}
+{8}{Cześć, Lianna! Zadać ci pytania?}{}{-4}{me 1}{48}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Bardzo mi przykro, ale mam niewiele czasu dla kogoś o tak... poślednich... przymiotach. Radzę, żeby poszedł pan swoją drogą...}{Bardzo mi przykro, ale mam niewiele czasu dla kogoś o tak... poślednich... przymiotach. Radzę, żeby poszła pani swoją drogą...}{}{}{}{}
+{15}{Słucham? Może zechciałaby pani zmienić zdanie...}{}{5}{ch 15}{32}{re +20}
+{16}{Proszę pani! Proszę! Czy nie moglibyśmy zachowywać się trochę grzeczniej?}{}{5}{}{27}{re +10}
+{17}{Niewiele brakuje, a dostaniesz lanie, dziewczyno...}{}{5}{}{20}{re -5}
+{18}{E:}{}{5}{}{0}{}
+{20}{Naprawdę? Dernholm może i jest upadającym królestwem, ale jego dzieci wciąż są wojownikami. Chcesz się ze mną zmierzyć, nieznajomy?}{Naprawdę? Dernholm może i jest upadającym królestwem, ale jego dzieci wciąż są wojownikami. Chcesz się ze mną zmierzyć, nieznajoma?}{}{}{}{}
+{21}{Chyba nie. Proszę przyjąć moje przeprosiny. Ale czy moglibyśmy porozmawiać, proszę pani?}{}{5}{}{27}{re +15}
+{22}{To królestwo jest żałosne. A jeszcze bardziej przez to, że tu jesteś...}{}{5}{}{}{co, fl 25}
+{23}{E:}{}{5}{lf1 1}{0}{}
+{25}{Ignorancki głupiec. Ku chwale Smoczych Rycerzy!}{Głupia ignorantka. Ku chwale Smoczych Rycerzy!}{}{}{}{}
+{27}{[Wzrusza ramionami.] Sądzę, że jednak będę w stanie przez kilka minut tolerować rozmowę z tobą...}{[Wzrusza ramionami.] Sądzę, że jednak będę w stanie przez kilka minut tolerować rozmowę z tobą...}{}{}{}{}
+{28}{Dziękuję. Czy wolno mi spytać, kim jesteś?}{}{5}{lf1 0}{37}{}
+{29}{Doceniam to, Lianno. Masz chwilkę?}{}{5}{lf1 1}{48}{}
+{30}{E:}{}{5}{lf1 1}{0}{}
+{32}{[Wydaje się zaskoczona.] Proszę... niech mi pan wybaczy. Najwyraźniej jest pan osobą o dobrym charakterze. Czy możemy zacząć od nowa?}{[Wydaje się zaskoczona.] Proszę... niech mi pani wybaczy. Najwyraźniej jest pani osobą o dobrym charakterze. Czy możemy zacząć od nowa?}{}{}{}{}
+{33}{Z przyjemnością. Czy wolno mi spytać, kim jesteś?}{}{5}{lf1 0}{37}{}
+{34}{Oczywiście, Lianno. Czy mogę zadać ci kilka pytań?}{}{5}{lf1 1}{48}{}
+{35}{E:}{}{5}{lf1 1}{0}{}
+{37}{Nazywam się Lianna...}{Nazywam się Lianna...}{}{}{}{}
+{38}{Witaj, Lianno. Masz chwilę?}{}{5}{}{48}{}
+{39}{Cześć, Lianna! Zadawać ci pytania...?}{}{-4}{}{48}{}
+{40}{E:}{}{1}{}{0}{}
+{42}{Warren Pel Dar? Mój ojciec? [Złość płonie w jej oczach.] Co za sprawy mogłyby wiązać cię z moim ojcem...?}{Warren Pel Dar? Mój ojciec? [Złość płonie w jej oczach.] Co za sprawy mogłyby wiązać cię z moim ojcem...?}{}{}{}{}
+{43}{Muszę dostarczyć mu wiadomość.}{}{5}{}{45}{}
+{45}{[Stoi przed tobą, groźnie spoglądając.] Przepraszam, ale mój ojciec nie żyje od wielu lat. Co za wiadomość miałeś mu przekazać?}{[Stoi przed tobą, groźnie patrząc.] Przepraszam, ale mój ojciec nie żyje od wielu lat. Co za wiadomość miałaś mu przekazać?}{}{}{}{}
+{46}{Lianno, ta wiadomość pochodzi od Maksymiliana...}{}{5}{}{124}{}
+{48}{Jak mogę ci pomóc?}{Jak mogę ci pomóc?}{}{}{}{}
+{49}{Czy możesz, Lianno, wyszkolić mnie do poziomu eksperckiego w rzucaniu?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
+{50}{Opowiedz mi o sobie, Lianno...}{}{5}{lf7 0}{59}{}
+{51}{Czy zechciałabyś porozmawiać ze mną o Kambrii?}{}{5}{lf7 0}{69}{}
+{52}{Lianno, przynoszę nowiny o Maksymilianie...}{}{5}{qa1072 1, qb1072 3, lf6 1, lf7 0}{124}{}
+{53}{Lianno, przynoszę nowiny o Maksymilianie...}{}{5}{qa1164 1, qb1164 3, lf6 1, lf7 0}{124}{}
+{54}{Jakieś nowiny o Maksymilianie, Lianno?}{}{5}{gf2447 1}{141}{}
+{55}{Wyszkolić mnie do rzucania rzeczy bardzo dobrze? Być ek-s-p-pertem?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
+{56}{Ee... Lianno, co tu robisz?}{}{-4}{}{59}{}
+{57}{E:}{}{5}{}{0}{}
+{59}{Co tu opowiadać? Jestem Kambryjką. Kocham mój kraj. Walczyłabym za ojczyznę do śmierci, używając wszystkich umiejętności przekazanych mi przez ojca. [Jej twarz staje się bardzo smutna.] Mogę tylko mieć nadzieję, że kiedyś zostanę równie wspaniałą wojowniczką jak on...}{Co tu opowiadać? Jestem Kambryjką. Kocham mój kraj. Walczyłabym za ojczyznę do śmierci, używając wszystkich umiejętności przekazanych mi przez ojca. [Jej twarz staje się bardzo smutna.] Mogę tylko mieć nadzieję, że kiedyś zostanę równie wspaniałą wojowniczką jak on...}{}{}{}{}
+{60}{Więc jesteś wojowniczką? Jakie umiejętności posiadasz?}{}{5}{}{63}{}
+{61}{Lubisz walczyć? Co ty wiesz...?}{}{-4}{}{63}{}
+{63}{Mój ojciec nauczył mnie wielu rzeczy, ale zawsze świetnie posługiwałam się bronią miotaną... nożami, toporami, czymkolwiek, co było pod ręką...}{Mój ojciec nauczył mnie wielu rzeczy, ale zawsze świetnie posługiwałam się bronią miotaną... nożami, toporami, czymkolwiek, co było pod ręką...}{}{}{}{lf8 1}
+{64}{Rozumiem. Mogłabyś wyszkolić mnie do poziomu eksperckiego w rzucaniu?}{}{5}{lf8 1, tr 3 -1}{165}{et 3 132}
+{65}{Wyszkolić mnie do rzucania rzeczy bardzo dobrze? Być ek-s-p-pertem?}{}{-4}{lf8 1, tr 3 -1}{165}{et 3 132}
+{66}{K:}{}{1}{}{48}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{Co chciałbyś wiedzieć?}{Co chciałabyś wiedzieć?}{}{}{}{}
+{70}{Opowiedz mi o Dernholmie...}{}{5}{}{76}{}
+{71}{Opowiedz mi o wojnie z Tarantem...}{}{5}{lf4 1}{93}{}
+{72}{Opowiedz mi jeszcze raz o Smoczych Rycerzach...}{}{5}{lf5 1}{119}{}
+{73}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{74}{E:}{}{1}{}{0}{}
+{76}{Dernholm? [Widzisz ból w jej oczach.] Dernholm był kiedyś najwspanialszym miastem Arcanum, a Kambria jego najwspanialszym królestwem. Rzeczy zmieniły się od... hmm...}{Dernholm? [Widzisz ból w jej oczach.] Dernholm był kiedyś najwspanialszym miastem Arcanum, a Kambria jego najwspanialszym królestwem. Rzeczy zmieniły się od... hmm...}{}{}{}{}
+{77}{Co? Od kiedy?}{}{5}{}{79}{}
+{79}{[Syczy przez zęby.] Od kiedy król Pretor doszedł do władzy. Jego ojciec, król Torren, był wspaniałym władcą i przyniósł Kambrii chwałę. Niestety poległ podczas wojny z Tarantem i nic nie było już takie samo...}{[Syczy przez zęby.] Od kiedy król Pretor doszedł do władzy. Jego ojciec, król Torren, był wspaniałym władcą i przyniósł Kambrii chwałę. Niestety poległ podczas wojny z Tarantem i nic nie było już takie samo...}{}{}{}{}
+{80}{Czemu? Co się stało?}{}{5}{}{82}{}
+{82}{Wiele lat temu król Torren zabronił używania techniki w obrębie murów miejskich. Nasza porażka z Tarantem pokazała nam, jak błędny był ten wybór... z jego powodu pochowaliśmy wielkiego króla. Na nasze nieszczęście Pretor doszedł do władzy. Tron nawet mu się nie należał...}{Wiele lat temu król Torren zabronił używania techniki w obrębie murów miejskich. Nasza porażka z Tarantem pokazała nam, jak błędny był ten wybór... z jego powodu pochowaliśmy wielkiego króla. Na nasze nieszczęście Pretor doszedł do władzy. Tron nawet mu się nie należał...}{}{}{}{lf3 1}
+{83}{Co masz na myśli? Pretor nie był synem Króla Torrena...?}{}{5}{}{88}{}
+{84}{Opowiedz mi o wojnie z Tarantem...}{}{5}{}{93}{}
+{85}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{86}{E:}{}{5}{}{0}{}
+{88}{Był... ale nie był jego pierworodnym synem. [Rozgląda się wokoło, ściszając głos.] Wybacz, ale zabronione jest mówienie o tych rzeczach. Już i tak powiedziałam za dużo...}{Był... ale nie był jego pierworodnym synem. [Rozgląda się wokoło, ściszając głos.] Wybacz, ale zabronione jest mówienie o tych rzeczach. Już powiedziałam za dużo...}{}{}{}{}
+{89}{Rozumiem. Opowiedz mi o wojnie z Tarantem...}{}{5}{}{93}{}
+{90}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{91}{E:}{}{5}{}{0}{}
+{93}{Wojna z Tarantem? To było tak dawno temu... z tego, co powiedział mi mój ojciec, był to zatarg o ziemię. O co innego walczą królestwa? To nie miało znaczenia... Kambria była silna, a Rada Przemysłowa właśnie doszła do władzy w Tarancie. Wybuch wojny był tylko kwestią czasu...}{Wojna z Tarantem? To było tak dawno temu... z tego, co powiedział mi mój ojciec, był to zatarg o ziemię. O co innego walczą królestwa? To nie miało znaczenia... Kambria była silna, a Rada Przemysłowa właśnie doszła do władzy w Tarancie. Wybuch wojny był tylko kwestią czasu...}{}{}{}{lf4 1}
+{94}{Co się stało?}{}{5}{}{98}{}
+{95}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{96}{E:}{}{5}{}{0}{}
+{98}{To była straszna bitwa. Smoczy Rycerze zostali wezwani do obrony Kambrii... i, jak zawsze, odpowiedzieli na wezwanie. Mój ojciec opowiadał mi o tym dniu. Rycerze na swych rumakach bojowych, odziani w złote i srebrne zbroje. Trąby zabrzmiały i rozpoczęli szarżę...}{To była straszna bitwa. Smoczy Rycerze zostali wezwani do obrony Kambrii... i, jak zawsze, odpowiedzieli na wezwanie. Mój ojciec opowiadał mi o tym dniu. Rycerze na swych rumakach bojowych, odziani w złote i srebrne zbroje. Trąby zabrzmiały i rozpoczęli szarżę...}{}{}{}{}
+{99}{[Słuchaj.]}{}{5}{}{101}{}
+{101}{...szarżowali, fala za falą najwspanialszych żołnierzy, jakich Arcanum kiedykolwiek znało. Szarżowali prosto pod ostrzał taranckiej piechoty. Smoczy Rycerze ani razu się nie zatrzymali. [Wzdryga się.] Mój ojciec mówił, że stosy poległych były jak wielkie metalowe góry wyłaniające się z oceanów krwi. To była masakra...}{...szarżowali, fala za falą najwspanialszych żołnierzy, jakich Arcanum kiedykolwiek znało. Szarżowali prosto pod ostrzał taranckiej piechoty. Smoczy Rycerze ani razu się nie zatrzymali. [Wzdryga się.] Mój ojciec mówił, że stosy poległych były jak wielkie metalowe góry wyłaniające się z oceanów krwi. To była masakra...}{}{}{}{}
+{102}{Kim był twój ojciec?}{}{5}{lf2 0}{107}{lf2 1}
+{103}{Kim byli Smoczy Rycerze?}{}{5}{}{119}{}
+{104}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{105}{E:}{}{5}{}{0}{}
+{107}{Mój ojciec nazywał się Warren Pel Dar. Był kapitanem Smoczych Rycerzy i największym wojownikiem, jakiego znałam. [Łzy napływają jej do oczu.] Od maleńkości uczył mnie zasad Smoczych Rycerzy. Uczył mnie kochać Kambrię i nosić w sercu wspomnienie jej dawnej wielkości...}{Mój ojciec nazywał się Warren Pel Dar. Był kapitanem Smoczych Rycerzy i największym wojownikiem, jakiego znałam. [Łzy napływają jej do oczu.] Od maleńkości uczył mnie zasad Smoczych Rycerzy. Uczył mnie kochać Kambrię i nosić w sercu wspomnienie jej dawnej wielkości...}{}{}{}{lf6 1, lf8 1, gf2750 1}
+{108}{Warren Pel Dar? Szukam Warrena Pel Dara...}{}{5}{qa1072 1}{42}{}
+{109}{Gdzie on jest?}{}{5}{}{114}{}
+{110}{Kim byli Smoczy Rycerze?}{}{5}{}{119}{}
+{111}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{112}{E:}{}{5}{}{0}{}
+{114}{On... on nie żyje. [Odwraca się.] Zmarł 10 lat temu. Był starym człowiekiem, ale sądzę, że jego dusza umarła wiele lat wcześniej. Mój ojciec kochał Kambrię bardziej niż cokolwiek innego i patrzenie, czym stało się królestwo, złamało mu serce...}{On... on nie żyje. [Odwraca się.] Zmarł 10 lat temu. Był starym człowiekiem, ale sądzę, że jego dusza umarła wiele lat wcześniej. Mój ojciec kochał Kambrię bardziej niż cokolwiek innego i patrzenie, czym stało się królestwo, złamało mu serce...}{}{}{}{}
+{115}{Kim byli Smoczy Rycerze?}{}{5}{}{119}{}
+{116}{Jeszcze kilka ogólnych pytań...}{}{5}{}{48}{}
+{117}{E:}{}{5}{}{0}{}
+{119}{Smoczy Rycerze byli elitarnymi żołnierzami Kambrii. Do ich szeregów przyjmowano tylko najzdolniejszych, a spośród nich jedynie najszlachetniejszych. Bano się ich w całej krainie, a w naszym królestwie darzono ich czcią. Mój ojciec... opowiadał mi mnóstwo historii o nich, o ich sile i odwadze. A on był najwspanialszy z nich wszystkich...}{Smoczy Rycerze byli elitarnymi żołnierzami Kambrii. Do ich szeregów przyjmowano tylko najzdolniejszych, a spośród nich jedynie najszlachetniejszych. Bano się ich w całej krainie, a w naszym królestwie darzono ich czcią. Mój ojciec... opowiadał mi mnóstwo historii o nich, o ich sile i odwadze. A on był najwspanialszy z nich wszystkich...}{}{}{}{lf5 1}
+{120}{Kim był twój ojciec?}{}{5}{lf2 0}{107}{lf2 1}
+{121}{Jeszcze kilka podstawowych pytań...}{}{5}{}{48}{}
+{122}{E:}{}{5}{}{0}{}
+{124}{[Jej oczy rozszerzają się z niedowierzania.] O mój Boże. Maksymilian...? Nawet przez myśl nam nie przeszło, że jeszcze żyje. Gdzie? Gdzie on jest...?}{[Jej oczy rozszerzają się z niedowierzania.] O mój Boże. Maksymilian...? Nawet przez myśl nam nie przeszło, że jeszcze żyje. Gdzie? Gdzie on jest...?}{}{}{}{}
+{125}{Jest na Wyspie Rozpaczy... [Opowiedz jej wszystko.]}{}{5}{qa1072 1, qb1072 3}{127}{}
+{126}{Jest na Wyspie Rozpaczy... [Opowiedz jej wszystko.]}{}{5}{qa1164 1, qb1164 3}{160}{}
+{127}{Rozumiem. [W jej oczach widać determinację i nadzieję.] Dziękuję ci, przyjacielu. Ojciec byłby taki szczęśliwy... bez końca opowiadał o Maksymilianie, mówiąc, o ile silniejsza byłaby Kambria, gdyby zajął on należne mu miejsce na tronie. [Patrzy na wschód.] Może jeszcze tak się stanie. Wyruszę i wrócę z prawdziwym Królem...}{Rozumiem. [W jej oczach widać determinację i nadzieję.] Dziękuję ci, przyjaciółko. Ojciec byłby taki szczęśliwy... bez końca opowiadał o Maksymilianie, mówiąc, o ile silniejsza byłaby Kambria, gdyby zajął on należne mu miejsce na tronie. [Patrzy na wschód.] Może jeszcze tak się stanie. Wyruszę i wrócę z prawdziwym Królem...}{}{}{}{qu1072 4, lf7 1}
+{128}{Żywię taką nadzieję. Żegnaj, Lianno...}{}{5}{}{-2}{}
+{132}{Tak, oczywiście. Zawsze chętnie szkolę innych wojowników. Jak wiesz, zgodnie z tradycją muszę pobrać opłatę w wysokości 500 sztuk złota...}{Tak, oczywiście. Zawsze chętnie szkolę inne wojowniczki. Jak wiesz, zgodnie z tradycją muszę pobrać opłatę w wysokości 500 sztuk złota...}{}{}{}{}
+{133}{Oczywiście. Tu są pieniądze... [Daj je jej.]}{}{5}{$$500}{146}{$$-500}
+{134}{Rozumiem. Może wrócę później. Jeszcze kilka pytań...}{}{5}{$$500}{48}{}
+{135}{Nie mam pieniędzy w tej chwili...}{}{5}{$$-499}{155}{}
+{136}{Taaak! Tu pieniądz...! [Daj je jej.]}{}{-4}{$$500}{146}{$$-500}
+{137}{Ee...może później. Mieć więcej pytań!}{}{-4}{$$500}{48}{}
+{138}{Nie mieć pieniędzy teraz...}{}{-4}{$$-499}{155}{}
+{139}{E:}{}{1}{}{0}{}
+{141}{Wysłałam oddział nowo zwerbowanych Smoczych Rycerzy, żeby uwolnili Maksymiliana z Wyspy Rozpaczy. Gdy wróci, zobaczymy, co Pretor będzie miał do powiedzenia. [Oczy Lianny płoną ogniem.]}{Wysłałam oddział nowo zwerbowanych Smoczych Rycerzy, żeby uwolnili Maksymiliana z Wyspy Rozpaczy. Gdy wróci, zobaczymy, co Pretor będzie miał do powiedzenia. [Oczy Lianny płoną ogniem.]}{}{}{}{}
+{142}{K:}{}{5}{}{48}{}
+{143}{E:}{}{5}{}{0}{}
+{146}{Tak... trzymaj obiekt właśnie tak, czekaj! Zwróć uwagę na kąt łokcia... tu! Teraz załapałeś! Łatwo ci to przychodzi...}{Tak... trzymaj obiekt właśnie tak, czekaj! Zwróć uwagę na kąt łokcia... tu! Teraz załapałaś! Łatwo ci to przychodzi...}{}{}{}{tr 3 2, rq2180}
+{147}{Powiedz mi, kto jest mistrzem w rzucaniu?}{}{5}{}{150}{}
+{148}{Ee... kto mistrz w rzucanie?}{}{-4}{}{150}{}
+{150}{[Uśmiecha się z przekąsem.] Ta kobieta nazywa się Clarissa Shalmo i mieszka w Czarnokorzeniu...}{[Uśmiecha się z przekąsem.] Ta kobieta nazywa się Clarissa Shalmo i mieszka w Czarnokorzeniu...}{}{}{}{ru 2165}
+{151}{Dziękuję, Lianno. Mogę zadać jeszcze kilka pytań?}{}{5}{}{48}{}
+{152}{Dobra, Lianno! Mogę zadać więcej pytań?}{}{-4}{}{48}{}
+{153}{E:}{}{1}{}{0}{}
+{155}{Hmm. Zapraszam do powrotu, kiedy zdobędziesz pieniądze...}{Hmm. Zapraszam do powrotu, kiedy zdobędziesz pieniądze...}{}{}{}{}
+{156}{K:}{}{1}{}{48}{}
+{157}{E:}{}{1}{}{0}{}
+{160}{Rozumiem. [W jej oczach widać determinację i nadzieję.] Dziękuję ci, przyjacielu. Ojciec byłby taki szczęśliwy... bez końca opowiadał o Maksymilianie, mówiąc, o ile silniejsza byłaby Kambria, gdyby zajął on należne mu miejsce na tronie. [Patrzy na wschód.] Może jeszcze tak się stanie. Wyruszę i wrócę z prawdziwym Królem...}{Rozumiem. [W jej oczach widać determinację i nadzieję.] Dziękuję ci, przyjaciółko. Ojciec byłby taki szczęśliwy... bez końca opowiadał o Maksymilianie, mówiąc, o ile silniejsza byłaby Kambria, gdyby zajął on należne mu miejsce na tronie. [Patrzy na wschód.] Może jeszcze tak się stanie. Wyruszę i wrócę z prawdziwym Królem...}{}{}{}{qu1164 4, lf7 1}
+{161}{Żywię taką nadzieję. Żegnaj, Lianno...}{}{5}{}{-2}{}
+{165}{Potrzebujesz czegoś jeszcze?}{Potrzebujesz czegoś jeszcze?}{}{}{}{}
+{166}{K:}{}{1}{}{48}{}
+{167}{E:}{}{1}{}{0}{}
+

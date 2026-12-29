@@ -1,0 +1,284 @@
+{1}{Umiesz grać w kości?}{Umiesz grać w kości?}{}{}{}{lf 17 1} 
+{2}{Tak. Znam już tę grę.}{}{5}{}{235}{ } 
+{3}{Nie. Powiedz mi, proszę, jak się w nią gra.}{}{5}{}{24}{ } 
+{4}{Tak tak tak.}{}{-4}{}{235}{ } 
+{5}{Ja nie wiedzieć jak. Ja chcieć wiedzieć jak. }{}{-4}{}{24}{ } 
+{6}{E:}{}{1}{}{0}{lf 17 1} 
+{9}{Straciłeś całkiem sporo pieniędzy. Chyba czas, żebyśmy skończyli grę, zanim stracisz jeszcze więcej.}{Straciłaś całkiem sporo pieniędzy. Chyba czas, żebyśmy skończyli grę, zanim stracisz jeszcze więcej.}{}{}{}{lf 16 1} 
+{10}{E:}{}{1}{}{-153}{lf 17 1} 
+{17}{Popaprane szczęście. Muszę przerwać, zanim wyląduję w przytułku dla ubogich!}{Popaprane szczęście. Muszę przerwać, zanim wyląduję w przytułku dla ubogich!}{}{}{}{lf 16 1} 
+{18}{E:}{}{1}{}{-153}{lf 17 1} 
+{24}{Gra toczy się dwiema kośćmi. Wykonujesz serię rzutów. W pierwszym, ustalasz CEL. Potem rzucasz ponownie. Jeśli ZNÓW osiągniesz swój cel, WYGRYWASZ.}{Gra toczy się dwiema kośćmi. Wykonujesz serię rzutów. W pierwszym, ustalasz CEL. Potem rzucasz ponownie. Jeśli ZNÓW osiągniesz swój cel, WYGRYWASZ.}{}{}{}{ } 
+{25}{Czy mógłbyś mi jeszcze wytłumaczyć parę kwestii odnośnie tej gry?}{}{5}{}{30}{ } 
+{26}{Tak, tak... Znam tę grę. Jakie są stawki?}{}{5}{}{235}{ } 
+{27}{Coooo ty mówić?}{}{-4}{}{30}{ } 
+{28}{Tak tak tak.}{}{-4}{}{235}{ } 
+{30}{Możesz WYGRAĆ w pierwszym rzucie. Jeśli suma oczek na obu kościach wyniesie SIEDEM albo JEDENAŚCIE, wtedy ZWYCIĘŻASZ już w PIERWSZYM RZUCIE. Jeśli wyrzucisz dwie jedynki, czyli DWA, przegrywasz. Jeśli nie wygrasz ani nie przegrasz w pierwszym rzucie, zapamiętujesz wyrzuconą liczbę. Czyli USTALASZ CEL.}{Możesz WYGRAĆ w pierwszym rzucie. Jeśli suma oczek na obu kościach wyniesie SIEDEM albo JEDENAŚCIE, wtedy ZWYCIĘŻASZ już w PIERWSZYM RZUCIE. Jeśli wyrzucisz dwie jedynki, czyli DWA, przegrywasz. Jeśli nie wygrasz ani nie przegrasz w pierwszym rzucie, zapamiętujesz wyrzuconą liczbę. Czyli USTALASZ CEL.}{}{}{}{ } 
+{31}{Tak.}{}{5}{}{33}{ } 
+{32}{Ugh!}{}{-4}{}{33}{ } 
+{33}{Po USTALENIU CELU próbujesz PONOWNIE wyrzucić DOKŁADNIE tę samą sumę, ale jeśli wyrzucisz SIEDEM albo dwie jedynki, DWA, ZANIM osiągniesz CEL, przegrywasz. Wygrana równa się stawce.}{Po USTALENIU CELU próbujesz PONOWNIE wyrzucić DOKŁADNIE tę samą sumę, ale jeśli wyrzucisz SIEDEM albo dwie jedynki, DWA, ZANIM osiągniesz CEL, przegrywasz. Wygrana równa się stawce.}{}{}{}{ } 
+{34}{Jakie są stawki?}{}{5}{}{235}{ } 
+{35}{O ile my grać?}{}{-4}{}{235}{ } 
+{36}{Pa.}{}{1}{}{0}{lf 17 1} 
+{37}{Wyrzuciłeś SZEŚĆ i SZEŚĆ.}{Wyrzuciłaś SZEŚĆ i SZEŚĆ.}{}{}{}{ } 
+{38}{Rzucaj ponownie.}{}{5}{lf1 1, lf12 0}{-6}{ } 
+{39}{DWANAŚCIE! Cholera! Nigdy tyle nie wyrzucę!}{}{5}{lf1 0}{-6}{lf1 1, lf12 1 } 
+{40}{Przykro mi, kolego. Nikt mnie nie pokona!}{}{5}{lf1 1,lf12 1}{-53}{ } 
+{41}{Rzucaj ponownie.}{}{-4}{lf1 1, lf12 0}{-6}{ } 
+{42}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf12 1 } 
+{43}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf12 1}{-53}{ } 
+{44}{Wyrzuciłeś SZEŚĆ i PIĘĆ.}{Wyrzuciłaś SZEŚĆ i PIĘĆ.}{}{}{}{ } 
+{45}{Rzucaj ponownie.}{}{5}{lf 7 0, lf1 1}{-6}{ } 
+{46}{JEDENAŚCIE wygrywa. Ależ to słodkie!}{}{5}{lf 7 0, lf1 0}{-53}{ } 
+{47}{NIE MA ODWAGI, NIE MA CHWAŁY. ZNOWU WYGRANA!}{}{5}{lf 7 1}{-53}{ } 
+{48}{Rzucaj ponownie.}{}{-4}{lf 7 0, lf1 1}{-6}{ } 
+{49}{Ja wygrać, jupiiii!}{}{-4}{lf 7 0, lf1 0}{-53}{ } 
+{50}{Ja wygrać, jupiiii!}{}{-4}{lf 7 1}{-53}{ } 
+{51}{Wyrzuciłeś SZEŚĆ i CZTERY.}{Wyrzuciłaś SZEŚĆ i CZTERY.}{}{}{}{ } 
+{52}{Rzucaj ponownie.}{}{5}{lf1 1, lf10 0}{-6}{ } 
+{53}{Mój cel to DZIESIĘĆ. Czuję, że szczęście mi sprzyja. Dalej, dziecinko!}{}{5}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{54}{O tak. O tak. Jestem najlepszy.}{}{5}{lf1 1,lf10 1}{-53}{ } 
+{55}{Rzucaj ponownie.}{}{-4}{lf1 1, lf10 0}{-6}{ } 
+{56}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{57}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf10 1}{-53}{ } 
+{58}{Wyrzuciłeś SZEŚĆ i TRZY.}{Wyrzuciłaś SZEŚĆ i TRZY.}{}{}{}{ } 
+{59}{Rzucaj ponownie.}{}{5}{lf1 1, lf9 0}{-6}{ } 
+{60}{A niech to! Cel DZIEWIĘĆ jest dość trudny do osiągnięcia.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{61}{Jiii piiii! Wygrana!}{}{5}{lf1 1,lf9 1}{-53}{ } 
+{62}{Rzucaj ponownie.}{}{-4}{lf1 1, lf9 0}{-6}{ } 
+{63}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{64}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf9 1}{-53}{ } 
+{65}{Wyrzuciłeś SZEŚĆ i DWA.}{Wyrzuciłaś SZEŚĆ i DWA.}{}{}{}{ } 
+{66}{Rzucaj ponownie.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{67}{OSIEM! To nie powinno być trudne do osiągnięcia.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{68}{Słodki smak sukcesu! Wygrałem.}{}{5}{lf1 1,lf8 1}{-53}{ } 
+{69}{Rzucaj ponownie.}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{70}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{71}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf8 1}{-53}{ } 
+{72}{Wyrzuciłeś SZEŚĆ i JEDEN.}{Wyrzuciłaś SZEŚĆ i JEDEN.}{}{}{}{ } 
+{73}{Wygląda, że jestem zwycięzcą!}{}{5}{lf 7 0, lf1 0}{-53}{ } 
+{74}{A niech to. Przegrałem.}{}{5}{lf 7 0, lf1 1}{-56}{ } 
+{75}{CHYBA SZCZĘŚCIE MI DOPISAŁO, PANIE!}{}{5}{lf 7 1}{-53}{ } 
+{76}{Ja wygrać, jupiiii!}{}{-4}{lf 7 0, lf1 0}{-53}{ } 
+{77}{Ja przegrać! O nieeeee!}{}{-4}{lf 7 0, lf1 1}{-56}{ } 
+{78}{Ja wygrać, jupiiii!}{}{-4}{lf 7 1}{-53}{ } 
+{79}{Wyrzuciłeś PIĘĆ i PIĘĆ.}{Wyrzuciłaś PIĘĆ i PIĘĆ.}{}{}{}{ } 
+{80}{Rzucaj ponownie.}{}{5}{lf1 1, lf10 0}{-6}{ } 
+{81}{Wygląda na to, że trudno będzie mi wygrać.}{}{5}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{82}{I oto i ona! Wygrana!}{}{5}{lf1 1,lf10 1}{-53}{ } 
+{83}{Rzucaj ponownie.}{}{-4}{lf1 1, lf10 0}{-6}{ } 
+{84}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{85}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf10 1}{-53}{ } 
+{86}{Wyrzuciłeś PIĘĆ i CZTERY.}{Wyrzuciłaś PIĘĆ i CZTERY.}{}{}{}{ } 
+{87}{Rzucaj ponownie.}{}{5}{lf1 1, lf9 0}{-6}{ } 
+{88}{Mój cel to DZIEWIĘĆ. Trudno będzie go osiągnąć.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{89}{Och, chodź do tatusia! Wygrałem!}{}{5}{lf1 1,lf9 1}{-53}{ } 
+{90}{Rzucaj ponownie.}{}{-4}{lf1 1, lf9 0}{-6}{ } 
+{91}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{92}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf9 1}{-53}{ } 
+{93}{Wyrzuciłeś PIĘĆ i TRZY.}{Wyrzuciłaś PIĘĆ i TRZY.}{}{}{}{ } 
+{94}{Rzucaj ponownie.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{95}{OSIEM! Kolejny łatwy cel!}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{96}{Mam nadzieję, że masz więcej pieniędzy. To takie proste!}{}{5}{lf1 1,lf8 1}{-53}{ } 
+{97}{Rzucaj ponownie.}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{98}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{99}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf8 1}{-53}{ } 
+{100}{Wyrzuciłeś PIĘĆ i DWA.}{Wyrzuciłaś PIĘĆ i DWA.}{}{}{}{ } 
+{101}{Fortuna się dziś do mnie uśmiecha! Wygrana.}{}{5}{lf1 0, lf 7 0}{-53}{ } 
+{102}{Popaprane szczęście. Przegrana.}{}{5}{lf1 1, lf 7 0}{-56}{ } 
+{103}{ZWYCIĘŻYŁEM. ZNOWU! PÓJDZIESZ NA DNO.}{}{5}{lf 7 1}{-53}{ } 
+{104}{Ja wygrać, jupiiii!}{}{-4}{lf1 0, lf 7 0}{-53}{ } 
+{105}{Ja przegrać! O nieeeee!}{}{-4}{lf1 1, lf 7 0}{-56}{ } 
+{106}{Ja wygrać, jupiiii!}{}{-4}{lf 7 1}{-53}{ } 
+{107}{Wyrzuciłeś PIĘĆ I JEDEN.}{Wyrzuciłaś PIĘĆ I JEDEN.}{}{}{}{ } 
+{108}{Rzucaj ponownie.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{109}{Przygotuj się, by oddać mi jeszcze trochę swoich pieniędzy!}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{110}{Czas płacić! Po prostu nie cierpię tak wygrywać.}{}{5}{lf1 1,lf6 1}{-53}{ } 
+{111}{Rzucaj ponownie.}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{112}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{113}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf6 1}{-53}{ } 
+{114}{Wyrzuciłeś CZTERY i CZTERY.}{Wyrzuciłaś CZTERY i CZTERY.}{}{}{}{ } 
+{115}{Rzucaj ponownie.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{116}{O tak. Łatwa ÓSEMKA. Już ją wyrzucę.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{117}{To było dość proste. Wygrałem!}{}{5}{lf1 1,lf8 1}{-53}{ } 
+{118}{Rzucaj ponownie.}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{119}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{120}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf8 1}{-53}{ } 
+{121}{Wyrzuciłeś CZTERY i TRZY.}{Wyrzuciłaś CZTERY i TRZY.}{}{}{}{ } 
+{122}{Szczęśliwa SIÓDEMKA! Wygląda, że jestem zwycięzcą!}{}{5}{lf1 0, lf 7 0}{-53}{ } 
+{123}{SIEDEM! A niech to diabli wezmą te kości! Przegrana.}{}{5}{lf1 1, lf 7 0}{-56}{ } 
+{124}{I KTO TERAZ JEST MISTRZEM!}{}{5}{lf 7 1}{-53}{} 
+{125}{Ja wygrać, jupiiii!}{}{-4}{lf1 0, lf 7 0}{-53}{ } 
+{126}{Ja przegrać! O nieeeee!}{}{-4}{lf1 1, lf 7 0}{-56}{ } 
+{127}{Ja wygrać, jupiiii!}{}{-4}{lf 7 1}{-53}{} 
+{128}{Wyrzuciłeś CZTERY i DWA.}{Wyrzuciłaś CZTERY i DWA.}{}{}{}{ } 
+{129}{Rzucaj ponownie.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{130}{SZEŚĆ. Łatwy cel! Zaraz ją wyrzucę.}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{131}{SZEŚĆ! Kolejna wygrana!}{}{5}{lf1 1,lf6 1}{-53}{ } 
+{132}{Rzucaj ponownie.}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{133}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{134}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf6 1}{-53}{ } 
+{135}{Wyrzuciłeś CZTERY i JEDEN.}{Wyrzuciłaś CZTERY i JEDEN.}{}{}{}{ } 
+{136}{Rzucaj ponownie.}{}{5}{lf1 1, lf5 0}{-6}{ } 
+{137}{PIĘĆ. Wygląda na to, że będziesz mieć u mnie dług.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{138}{PIĘĆ wygrywa! Szczęśliwy rzut! No proszę!}{}{5}{lf1 1,lf5 1}{-53}{ } 
+{139}{Rzucaj ponownie.}{}{-4}{lf1 1, lf5 0}{-6}{ } 
+{140}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{141}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf5 1}{-53}{ } 
+{142}{Wyrzuciłeś TRZY i TRZY.}{Wyrzuciłaś TRZY i TRZY.}{}{}{}{ } 
+{143}{Rzucaj ponownie.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{144}{SZEŚĆ. Czuję, że szczęście mi sprzyja.}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{145}{SZEŚĆ! Mój system zaczyna działać.}{}{5}{lf1 1,lf6 1}{-53}{ } 
+{146}{Rzucaj ponownie.}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{147}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{148}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf6 1}{-53}{ } 
+{149}{Wyrzuciłeś TRZY i DWA.}{Wyrzuciłaś TRZY i DWA.}{}{}{}{ } 
+{150}{Rzucaj ponownie.}{}{5}{lf1 1, lf5 0}{-6}{ } 
+{151}{To trudny cel do osiągnięcia.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{152}{PIĘĆ! Przykro mi, że znowu zabieram ci pieniądze!}{}{5}{lf1 1,lf5 1}{-53}{ } 
+{153}{Rzucaj ponownie.}{}{-4}{lf1 1, lf5 0}{-6}{ } 
+{154}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{155}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf5 1}{-53}{ } 
+{156}{Wyrzuciłeś TRZY i JEDEN.}{Wyrzuciłaś TRZY i JEDEN.}{}{}{}{ } 
+{157}{Rzucaj ponownie.}{}{5}{lf1 1, lf4 0}{-6}{ } 
+{158}{Tylko nie CZTERY! Ech, że też zawsze muszę sobie utrudniać życie.}{}{5}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{159}{CZTERY! Przykro mi, że znowu zabieram ci pieniądze!}{}{5}{lf1 1,lf4 1}{-53}{ } 
+{160}{Rzucaj ponownie.}{}{-4}{lf1 1, lf4 0}{-6}{ } 
+{161}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{162}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf4 1}{-53}{ } 
+{163}{Wyrzuciłeś DWA i DWA.}{Wyrzuciłaś DWA i DWA.}{}{}{}{ } 
+{164}{Rzucaj ponownie.}{}{5}{lf1 1, lf4 0}{-6}{ } 
+{165}{Oj, to będzie ciężki cel.}{}{5}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{166}{Tak! CZTERY znaczy wygrana!}{}{5}{lf1 1,lf4 1}{-53}{ } 
+{167}{Rzucaj ponownie.}{}{-4}{lf1 1, lf4 0}{-6}{ } 
+{168}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{169}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf4 1}{-53}{ } 
+{170}{Wyrzuciłeś DWA i JEDEN.}{Wyrzuciłaś DWA i JEDEN.}{}{}{}{ } 
+{171}{Rzucaj ponownie.}{}{5}{lf1 1, lf3 0}{-6}{ } 
+{172}{Niech to! Tylko nie TRZY! To kiepski cel.}{}{5}{lf1 0}{-6}{lf1 1, lf3 1 } 
+{173}{TRZY! Udało mi się! Choć wyglądało to na niemożliwe. }{}{5}{lf1 1,lf3 1}{-53}{ } 
+{174}{Rzucaj ponownie.}{}{-4}{lf1 1, lf3 0}{-6}{ } 
+{175}{Ja spróbować raz jeszcze.}{}{-4}{lf1 0}{-6}{lf1 1, lf3 1 } 
+{176}{Ja wygrać, jupiiii!}{}{-4}{lf1 1,lf3 1}{-53}{ } 
+{177}{Dwie jedynki! Wyrzuciłeś JEDEN i JEDEN.}{Wyrzuciłaś JEDEN i JEDEN.}{}{}{}{ } 
+{178}{A niech diabli wezmą te kości!}{}{5}{lf2 0}{-56}{ } 
+{179}{A niech diabli wezmą te kości!}{}{5}{lf2 1}{-56}{ } 
+{180}{O nieee!}{}{-4}{lf2 0}{-56}{ } 
+{181}{O nieee!}{}{-4}{lf2 1}{-56}{ } 
+{185}{Wygrałeś, mój drogi.}{Wygrałaś, moja droga.}{}{}{}{ } 
+{186}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 5}{-59}{$$ 5} 
+{187}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 10}{-59}{$$ 10} 
+{188}{Jeszcze raz!}{}{-4}{gv1019 5}{-59}{$$ 5} 
+{189}{Jeszcze raz!}{}{-4}{gv1019 10}{-59}{$$ 10} 
+{196}{Przegrałeś, mój drogi.}{Przegrałaś, moja droga.}{}{}{}{ } 
+{197}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 5, $$ 10}{-59}{$$ -5} 
+{198}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 10, $$ 20}{-59}{$$ -10} 
+{199}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 5, $$ -9}{231}{$$ -5} 
+{200}{Masz ochotę zagrać jeszcze raz?}{}{5}{gv1019 10, $$ -19}{231}{$$ -10} 
+{201}{Jeszcze raz! Jeszcze raz!}{}{-4}{gv1019 5, $$ 10}{-59}{$$ -5} 
+{202}{Jeszcze raz! Jeszcze raz!}{}{-4}{gv1019 10, $$ 20}{-59}{$$ -10} 
+{203}{Jeszcze raz! Jeszcze raz!}{}{-4}{gv1019 5, $$ -9}{231}{$$ -5} 
+{204}{Jeszcze raz! Jeszcze raz!}{}{-4}{gv1019 10, $$ -19}{231}{$$ -10} 
+{209}{Lubię sobie towarzysko zagrać raz czy dwa, o jakieś pięć monet. Jaką stawkę proponujesz?}{Lubię sobie towarzysko zagrać raz czy dwa, o jakieś pięć monet. Jaką stawkę proponujesz?}{}{}{}{ } 
+{210}{[5 monet na grę]}{}{5}{$$ 10}{216}{gv1019 5} 
+{211}{[10 monet na grę]}{}{5}{$$ 20}{216}{gv1019 10} 
+{212}{Nie mogę sobie na to pozwolić.}{}{5}{$$ -9}{231}{ } 
+{213}{[5 monet na grę]}{}{-4}{$$ 10}{216}{gv1019 5} 
+{214}{[10 monet na grę]}{}{-4}{$$ 20}{216}{gv1019 10} 
+{215}{Ja nie mieć pieniondz.}{}{-4}{$$ -9}{231}{ } 
+{216}{Dobra. Teraz wykonasz swój pierwszy rzut, aby wyznaczyć swój cel.}{Dobra. Teraz wykonasz swój pierwszy rzut, aby wyznaczyć swój cel.}{}{}{}{ } 
+{217}{Rzucaj.}{}{1}{lf 7 0}{-9}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0 } 
+{218}{Rzucaj.}{}{1}{lf 7 1, lc 2 0}{177}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lf 7 0 } 
+{219}{Rzucaj.}{}{1}{lf 7 1, lc 2 6}{72}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 7 } 
+{220}{Rzucaj.}{}{1}{lf 7 1, lc 2 7}{100}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 8 } 
+{221}{Rzucaj.}{}{1}{lf 7 1, lc 2 8}{44}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 9 } 
+{222}{Rzucaj.}{}{1}{lf 7 1, lc 2 9}{121}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 10 } 
+{223}{Zmień stawkę.}{}{1}{lf 7 0}{209}{ } 
+{224}{Zmień stawkę.}{}{1}{lf 7 1}{209}{ } 
+{225}{Muszę skończyć.}{}{5}{}{0}{lf 17 1} 
+{226}{Ja teraz iść.}{}{-4}{}{0}{lf 17 1} 
+{229}{Do licha! Czuję, że dziś szczęście mi sprzyja! Wróć, kiedy będziesz mógł, chcę z tobą spróbować szczęścia.}{Do licha! Czuję, że dziś szczęście mi sprzyja! Wróć, kiedy będziesz mogła, chcę z tobą spróbować szczęścia.}{}{}{}{ } 
+{230}{E:}{}{1}{}{0}{lf 17 1} 
+{231}{Gram na monety. Jeśli zabrakło ci monet, wypadasz z gry. Nie miał pan szczęścia.}{Gram na monety. Jeśli zabrakło ci monet, wypadasz z gry. Nie miała pani szczęścia.}{}{}{}{ } 
+{232}{Zmieńmy stawkę.}{}{5}{$$ 10}{209}{} 
+{233}{Monety, więcej monety!}{}{-4}{$$ 10}{209}{ } 
+{234}{E:}{}{1}{}{0}{lf 17 1} 
+{235}{Stawka może być taka, jaką zechcesz. Gram w kości tylko na monety. Przeważnie o nieduże pieniądze.}{Stawka może być taka, jaką zechcesz. Gram w kości tylko na monety. Przeważnie o nieduże pieniądze.}{}{}{}{ } 
+{236}{Prawie nie mam pieniędzy. Nie stać mnie, żeby spróbować szczęścia.}{}{5}{$$ -9}{229}{ } 
+{237}{Mam trochę monet. Chcę spróbować szczęścia.}{}{5}{$$ 10}{209}{ } 
+{238}{Ja nie mieć moneta.}{}{-4}{$$ -9}{229}{ } 
+{239}{Ja mieć moneta.}{}{-4}{$$ 10}{209}{ } 
+{240}{E:}{}{1}{}{0}{lf 17 1} 
+{241}{G:}{}{}{}{}{}
+{242}{Co wiesz, przyjacielu?}{}{5}{}{-179}{}
+{243}{Uch... co się dzieje?}{}{-4}{}{-179}{}
+{245}{Po prostu popijam sobie coś. Hej... może masz ochotę na pojedynek na rozum? Założę się o 500 monet, że nie będziesz znał odpowiedzi na moje pytanie. Co ty na to?}{Po prostu popijam sobie coś. Hej... może masz ochotę na pojedynek na rozum? Założę się o 500 monet, że nie będziesz znała odpowiedzi na moje pytanie. Co ty na to?}{}{}{}{}
+{246}{Pewnie.}{}{5}{$$500}{-208}{lf 17 1}
+{247}{Nie mam 500 monet. Może zamiast tego zagramy w kości?}{}{5}{$$-499, lf 16 0}{1}{}
+{248}{Zdecydowanie wolę zagrać w kości...}{}{5}{$$10, lf 16 0}{1}{}
+{249}{Um... pewnie!}{}{-4}{$$500}{-208}{lf 17 1}
+{250}{Nie mieć pieniędzy... może grać w kości?}{}{-4}{$$-499, lf 16 0}{1}{}
+{251}{Ty grać ze mną w kości?}{}{-4}{$$10, lf 16 0}{1}{}
+{252}{E:}{}{1}{}{-214}{lf 17 1}
+{253}{T: 8, 11}{}{1}{}{338}{}
+{257}{Och, niewiele. Straszna sprawa z tą katastrofą IFS Zefira, prawda? Wiesz coś może o tym, przyjacielu?}{Och, niewiele. Straszna sprawa z tą katastrofą IFS Zefira, prawda? Wiesz coś może o tym, przyjaciółko?}{}{}{}{}
+{258}{Pewnie. Jestem jedyną osobą, która przeżyła... [Opowiedz całą historię]}{}{5}{}{-198}{}
+{259}{Cóż, niestety, nic o tym nie wiem.}{}{5}{}{263}{}
+{260}{O, tak! Ja być w tym sterowiec! [Opowiedz całą historię]}{}{-4}{}{-198}{}
+{261}{Nie... ja nie wiedzieć nic o tym...}{}{-4}{}{263}{}
+{263}{Rozumiem. Cóż, straszna to była tragedia. Wiesz, słyszałem kiedyś, że ktoś przeżył ten wypadek... ale kto wie, czy to prawda? Prawdopodobnie to tylko plotka. Miłego dnia, panie...}{Rozumiem. Cóż, straszna to była tragedia. Wiesz, słyszałem kiedyś, że ktoś przeżył ten wypadek... ale kto wie, czy to prawda? Prawdopodobnie to tylko plotka. Miłego dnia, pani...}{}{}{}{}
+{264}{E:}{}{1}{}{-214}{lf 17 1}
+{277}{Hej! To ty jesteś tym facetem, który przeżył katastrofę sterowca! Czytałem o tobie w Kurierze Taranckim!}{Hej! To ty jesteś tą kobietą, która przeżyła katastrofę sterowca! Czytałem o tobie w Kurierze Taranckim!}{}{}{}{}
+{278}{Tak... to ja.}{}{5}{}{-198}{}
+{279}{Przepraszam... to chyba pomyłka...}{}{5}{ps 8}{287}{}
+{280}{Przepraszam... to chyba pomyłka...}{}{5}{ps -7}{290}{}
+{281}{O, tak! To ja!}{}{-4}{}{-198}{}
+{282}{To nie ja. Kto inny...}{}{-4}{ps 8}{287}{}
+{283}{To nie ja. Kto inny...}{}{-4}{ps -7}{290}{}
+{287}{Och. Może ma pan rację. Dziwne jednak to podobieństwo. Cóż, miłego dnia, proszę pana...}{Och. Może ma pani rację. Dziwne jednak to podobieństwo. Cóż, miłego dnia, proszę pani...}{}{}{}{}
+{288}{E:}{}{1}{}{-214}{lf 17 1}
+{290}{Nie, jestem tego pewien. I cholernie nie lubię, gdy mnie pan okłamuje. Proszę zająć się swoimi sprawami i zostawić mnie w spokoju...}{Nie, jestem tego pewien. I cholernie nie lubię, gdy mnie pani okłamuje. Proszę zająć się swoimi sprawami i zostawić mnie w spokoju...}{}{}{}{}
+{291}{E:}{}{1}{}{-214}{lf 17 1}
+{297}{To wprost fantastyczne! Cud! Gratuluję, przyjacielu! Czy mogę postawić ci drinka?}{To wprost fantastyczne! Cud! Gratuluję, przyjaciółko! Czy mogę postawić ci drinka?}{}{}{}{}
+{298}{Pewnie! [Wypij.]}{}{5}{}{-195}{}
+{299}{Wybacz, ale nie pijam alkoholi. Jednak dzięki za propozycję...}{}{5}{}{303}{}
+{300}{Pewnie! Ja piję! [Wypij to.]}{}{-4}{}{-195}{}
+{301}{Uch... Ja nie pić...}{}{-4}{}{303}{}
+{303}{Myślę, że masz do tego prawo. Tak, czy inaczej - niech szczęście dalej ci sprzyja!}{Myślę, że masz do tego prawo. Tak, czy inaczej - niech szczęście dalej ci sprzyja!}{}{}{}{}
+{304}{E:}{}{1}{}{-214}{lf 17 1}
+{306}{Zuch kompan! Dobrze się z tobą pije! I powodzenia, dokądkolwiek cię podróże zaprowadzą...}{Zuch dziewczyna! Dobrze się z tobą pije! I powodzenia, dokądkolwiek cię podróże zaprowadzą...}{}{}{}{}
+{307}{E:}{}{1}{}{-214}{lf 17 1}
+{309}{Cóż za fantastyczna historia! Z całą pewnością było to dla ciebie traumatyczne przeżycie. Proszę, pozwól mi nieco ci ulżyć. Oto 100 monet... podarunek od zatroskanego przyjaciela. [Dostajesz 100 monet.]}{Cóż za fantastyczna historia! Z całą pewnością było to dla ciebie traumatyczne przeżycie. Proszę, pozwól mi nieco ci ulżyć. Oto 100 monet... podarunek od zatroskanego przyjaciela. [Dostajesz 100 monet.]}{}{}{}{$$100}
+{310}{Dziękuję.}{}{5}{}{-214}{lf 17 1}
+{311}{Dzięki.}{}{-4}{}{-214}{lf 17 1}
+{313}{Ach! Wspaniale! Tak się cieszę, że się tym ze mną podzieliłeś! Mam nadzieję, że w przyszłości będziesz miał nieco więcej szczęścia!}{Ach! Wspaniale! Tak się cieszę, że się tym ze mną podzieliłaś! Mam nadzieję, że w przyszłości będziesz miała nieco więcej szczęścia!}{}{}{}{}
+{314}{Dziękuję.}{}{5}{}{-214}{lf 17 1}
+{315}{Dzięki.}{}{-4}{}{-214}{lf 17 1}
+{317}{Czy słyszałeś o panu Batesie? To straszne, co się z nim stało... jego nazwisko szargane w gazetach i takie tam...}{Czy słyszałaś o panu Batesie? To straszne, co się z nim stało... jego nazwisko szargane w gazetach i takie tam...}{}{}{}{}
+{318}{Nic o tym nie wiem...}{}{5}{}{323}{}
+{319}{Tak, naprawdę straszne...}{}{5}{}{333}{}
+{320}{Eee, ja nie wiedzieć, o co chodzi...}{}{-4}{}{323}{}
+{321}{Ta, prawda, to smutne...}{}{-4}{}{333}{}
+{323}{Cóż, tak czy inaczej. Za pana Batesa! Mogę ci postawić drinka, przyjacielu, żebyś wzniósł ze mną toast?}{Cóż, tak czy inaczej. Za pana Batesa! Mogę ci postawić drinka, przyjaciółko, żebyś wzniosła ze mną toast?}{}{}{}{}
+{324}{Pewnie, napiję się z tobą. [Wypij to.]}{}{5}{}{-195}{}
+{325}{Wybacz, ale nie pijam alkoholi. Jednak dzięki za propozycję...}{}{5}{}{303}{}
+{326}{Pewnie! Ja pić! [Wypij to.]}{}{-4}{}{-195}{}
+{327}{Uch... Ja nie pić...}{}{-4}{}{303}{}
+{329}{Delektuję się tylko moim drinkiem, mój drogi... Bez urazy, ale raczej wolałbym posiedzieć sam...}{Delektuję się tylko moim drinkiem, moja droga... Bez urazy, ale raczej wolałbym posiedzieć sam...}{}{}{}{}
+{330}{E:}{}{1}{}{0}{lf 17 1}
+{332}{Miłego dnia, przyjacielu...}{Miłego dnia, pani...}{}{}{}{}
+{333}{Tak, naprawdę straszne... Wie pan co... postawię panu drinka i wzniesiemy toast za pana Batesa. Dołączy pan do mnie?}{Tak, naprawdę straszne. Wie pani co... może to nie całkiem stosowne, ale postawię pani drinka i wzniesiemy toast za pana Batesa. Dołączy pani do mnie?}{}{}{}{}
+{334}{Pewnie, napiję się z tobą. [Wypij to.]}{}{5}{}{-195}{}
+{335}{Wybacz, ale nie pijam alkoholi. Jednak dzięki za propozycję...}{}{5}{}{303}{}
+{336}{Pewnie! Ja piję! [Wypij to.]}{}{-4}{}{-195}{}
+{337}{Uch... Ja nie pić...}{}{-4}{}{303}{}
+{338}{Masz ochotę na pojedynek na rozum? Założę się o 500 monet, że nie będziesz znał odpowiedzi na moje pytanie. Co ty na to?}{Masz ochotę na pojedynek na rozum? Założę się o 500 monet, że nie będziesz znała odpowiedzi na moje pytanie. Co ty na to?}{}{}{}{}
+{339}{Pewnie.}{}{5}{$$500}{-208}{lf 17 1}
+{340}{Nie mam 500 monet. Może zamiast tego zagramy w kości?}{}{5}{$$-499, lf 16 0}{1}{}
+{341}{Zdecydowanie wolę zagrać w kości...}{}{5}{$$10, lf 16 0}{1}{}
+{342}{Um... pewnie!}{}{-4}{$$500}{-208}{lf 17 1}
+{343}{Nie mieć pieniędzy... może gramy w kości?}{}{-4}{$$-499, lf 16 0}{1}{}
+{344}{Ty grać ze mną w kości?}{}{-4}{$$10, lf 16 0}{1}{}
+{345}{E:}{}{1}{}{-214}{lf 17 1}
+{346}{T: 8, 11}{}{1}{}{338}{}
+

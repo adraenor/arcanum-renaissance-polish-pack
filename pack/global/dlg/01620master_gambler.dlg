@@ -1,0 +1,330 @@
+{1}{G:}{G:}{}{}{}{lf 14 0 } 
+{2}{W:}{}{1}{lf 13 0, re41}{300}{}
+{3}{Miło pana znów spotkać, panie Rockharrow.}{}{5}{lf 15 0, lf 13 1, re41, tr 8 -2, tr 8 2}{463}{} 
+{4}{Miło pana znów spotkać, panie Rockharrow.}{}{5}{lf 15 1, lf 13 1, re41, tr 8 -2, tr 8 2}{304}{} 
+{5}{Miło cię znów spotkać.}{}{5}{lf 13 1, re41, tr 8 -1}{304}{} 
+{6}{Miło cię znów spotkać.}{}{5}{lf 13 1, re41, tr 8 3}{304}{} 
+{7}{Słucham? Chyba cię nie dosłyszałem...}{}{5}{re-40, ch9}{18}{re50}
+{8}{Proszę pana o wybaczenie. Moim zamiarem nie było pana urazić.}{}{5}{re-40, ch-8}{22}{}
+{9}{Jeszcze jedna uwaga podobna do tej może się okazać ostatnią.}{}{5}{re-40, sk2 10}{14}{re41}
+{10}{Ja mówić cześć!}{}{-4}{lf 13 0}{457}{lf 13 1} 
+{11}{Ja mówić cześć!}{}{-4}{lf 13 1}{304}{ } 
+{12}{E:}{}{1}{}{0}{} 
+{13}{Pomocy!  Straż! W klubie jest szaleniec!}{Pomocy!  Straż! W klubie jest wariatka!}{}{}{}{ } 
+{14}{[Zdaje się przez chwilę nad tym zastanawiać.] Hmm... Cóż, mój panie, cofam me uwagi ze względu na pańskie groźby użycia siły. Czego pan chce? Dysponuje pan moją niepodzielną uwagą. [Patrzy na ciebie sarkastycznie.] No już, niech pan to z siebie wydusi, o czym tak cholernie ważnym chciał pan rozmawiać?}{[Zdaje się przez chwilę nad tym zastanawiać.] Hmm... Cóż, moja pani, cofam me uwagi ze względu na groźby użycia siły. Czego pani chce? Dysponuje pani moją niepodzielną uwagą. [Patrzy na ciebie sarkastycznie.] No już, niech pani to z siebie wydusi, o czym tak cholernie ważnym chciała pani rozmawiać?}{}{}{}{}
+{15}{Za swój brak szacunku zapłacisz życiem.}{}{5}{}{}{co, fl 13}
+{16}{Proszę tylko o chwilę.}{}{5}{}{27}{} 
+{17}{F:}{}{5}{}{0}{ } 
+{18}{Przepraszam... Proszę mi wybaczyć porywczość, mój panie.  To w końcu Klub Dżentelmenów, powinienem zdać sobie sprawę, że nie wpuściliby...eee, powiedzmy tylko, że pomyliłem pana z kimś innym.}{Przepraszam... Proszę mi wybaczyć porywczość, moja pani.  To w końcu Klub Dżentelmenów, powinienem zdać sobie sprawę, że nie wpuściliby...eee, powiedzmy tylko, że pomyliłem panią z kimś innym.}{}{}{}{ } 
+{20}{Pańska uwaga już została zapomniana.}{}{5}{}{27}{ } 
+{21}{E:}{}{5}{}{0}{ } 
+{22}{Sama twoja obecność mnie obraża, proszę pana.}{Sama twoja obecność mnie obraża, kobieto.}{}{}{}{ } 
+{23}{Proszę pana, potrzebuję tylko chwili pańskiego czasu.}{}{5}{}{27}{re41} 
+{24}{Rozwiążę ten problem... Kończąc twoje cierpienia raz na zawsze.}{}{5}{}{}{co, fl 13}
+{26}{E:}{}{5}{}{0}{ } 
+{27}{Czego więc chcesz ode mnie?}{Czego więc chcesz ode mnie?}{}{}{}{ } 
+{28}{W:}{}{1}{lf 13 0}{300}{} 
+{29}{Pan się nazywa Gurin Rockharrow?}{}{5}{lf 13 0,  tr 8 2,  rp -1009}{300}{} 
+{30}{Pragnę pana powitać, panie Rockharrow.}{}{5}{lf 13 1,  rp -1009}{304}{} 
+{31}{Ty pan Rockharrow?}{}{-4}{lf 13 0,  tr 8 2,  rp -1009}{300}{} 
+{32}{Chcę pomówić o moim długu wobec ciebie.}{}{5}{rp 1009}{387}{ } 
+{33}{E:}{}{1}{}{0}{ } 
+{37}{Wyrzuciłeś SZEŚĆ i SZEŚĆ.}{Wyrzuciłaś SZEŚĆ i SZEŚĆ.}{}{}{}{ } 
+{38}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf12 0}{-6}{ } 
+{39}{DWANAŚCIE!  Niech to wszystkie demony! Nigdy tyle nie wyrzucę.}{}{1}{lf1 0}{-6}{lf1 1, lf12 1 } 
+{40}{Nie ma pan dzisiaj szczęścia. Wygląda na to, że dziś jestem nie do pokonania.}{}{1}{lf1 1,lf12 1}{-53}{ } 
+{44}{Wyrzuciłeś SZEŚĆ i PIĘĆ.}{Wyrzuciłaś SZEŚĆ i PIĘĆ.}{}{}{}{ } 
+{45}{Rzucaj jeszcze raz.}{}{1}{lf 7 0, lf1 1}{-6}{ } 
+{46}{JEDENAŚCIE to wygrana, jak słodki jest jej smak!}{}{1}{lf 7 0, lf1 0}{-53}{ } 
+{47}{KOLEJNE ZWYCIĘSTWO!}{}{1}{lf 7 1}{-53}{ } 
+{51}{Wyrzuciłeś SZEŚĆ i CZTERY.}{Wyrzuciłaś SZEŚĆ i CZTERY.}{}{}{}{ } 
+{52}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf10 0}{-6}{ } 
+{53}{Razem DZIESIĘĆ. Dobrze, czuję, że fortuna mi dziś sprzyja.}{}{1}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{54}{Obawiam się, że me rzuty są dziś niezrównane.}{}{1}{lf1 1,lf10 1}{-53}{ } 
+{58}{Wyrzuciłeś SZEŚĆ i TRZY.}{Wyrzuciłaś SZEŚĆ i TRZY.}{}{}{}{ } 
+{59}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf9 0}{-6}{ } 
+{60}{Niechaj to piekło pochłonie! DZIEWIĘĆ to trudny wynik do powtórzenia.}{}{1}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{61}{Na bogów! Kolejne zwycięstwo!}{}{1}{lf1 1,lf9 1}{-53}{ } 
+{65}{Wyrzuciłeś SZEŚĆ i DWA.}{Wyrzuciłaś SZEŚĆ i DWA.}{}{}{}{ } 
+{66}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf8 0}{-6}{ } 
+{67}{OSIEM!  To nie powinno być trudne.}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{68}{Słodkie zwycięstwo, wygrałem!}{}{1}{lf1 1,lf8 1}{-53}{ } 
+{72}{Wyrzuciłeś SZEŚĆ i JEDEN.}{Wyrzuciłaś SZEŚĆ i JEDEN.}{}{}{}{ } 
+{73}{Wygląda na to, że wygrałem tę rundę.}{}{1}{lf 7 0, lf1 0}{-53}{ } 
+{74}{Do diabła! Porażka!}{}{1}{lf 7 0, lf1 1}{-56}{ } 
+{75}{Mam najwyraźniej szczęście, drogi panie.}{}{1}{lf 7 1}{-53}{ } 
+{79}{Wyrzuciłeś PIĘĆ i PIĘĆ.}{Wyrzuciłaś PIĘĆ i PIĘĆ.}{}{}{}{ } 
+{80}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf10 0}{-6}{ } 
+{81}{Chyba niełatwo będzie wygrać tę rundę.}{}{1}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{82}{O to chodziło! Zwycięstwo!}{}{1}{lf1 1,lf10 1}{-53}{ } 
+{86}{Wyrzuciłeś PIĘĆ i CZTERY.}{Wyrzuciłaś PIĘĆ i CZTERY.}{}{}{}{ } 
+{87}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf9 0}{-6}{ } 
+{88}{Niechaj to piekło pochłonie! DZIEWIĘĆ to trudny wynik do powtórzenia.}{}{1}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{89}{Słodkie zwycięstwo, wygrałem!}{}{1}{lf1 1,lf9 1}{-53}{ } 
+{93}{Wyrzuciłeś PIĘĆ i TRZY.}{Wyrzuciłaś PIĘĆ i TRZY.}{}{}{}{ } 
+{94}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf8 0}{-6}{ } 
+{95}{OSIEM!  Kolejny łatwy cel!}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{96}{Mam nadzieję, że masz pełen portfel. Bo to ja mam dzisiaj szczęście.}{}{1}{lf1 1,lf8 1}{-53}{ } 
+{100}{Wyrzuciłeś PIĘĆ i DWA.}{Wyrzuciłaś PIĘĆ i DWA.}{}{}{}{ } 
+{101}{Fortuna mi dziś sprzyja! Zwycięstwo.}{}{1}{lf1 0, lf 7 0}{-53}{ } 
+{102}{Przeklęty pech! Porażka.}{}{1}{lf1 1, lf 7 0}{-56}{ } 
+{103}{I znów moim jest zwycięstwo!}{}{1}{lf 7 1}{-53}{ } 
+{107}{Wyrzuciłeś PIĘĆ i JEDEN.}{Wyrzuciłaś PIĘĆ i JEDEN.}{}{}{}{ } 
+{108}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf6 0}{-6}{ } 
+{109}{Przygotuj się na rozstanie z kolejną porcją swego cennego złota!}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{110}{Czas zapłaty... Takie zwycięstwo niemal boli, prawda, proszę pana?}{}{1}{lf1 1,lf6 1}{-53}{ } 
+{114}{Wyrzuciłeś CZTERY i CZTERY.}{Wyrzuciłaś CZTERY i CZTERY.}{}{}{}{ } 
+{115}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf8 0}{-6}{ } 
+{116}{Ładna, prosta ÓSEMKA. To już prawie zwycięstwo.}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{117}{To było dość proste.  Zwycięstwo.}{}{1}{lf1 1,lf8 1}{-53}{ } 
+{121}{Wyrzuciłeś CZTERY i TRZY.}{Wyrzuciłaś CZTERY i TRZY.}{}{}{}{ } 
+{122}{Szczęśliwa SIÓDEMKA! Najwyraźniej to ja teraz wygrywam!}{}{1}{lf1 0, lf 7 0}{-53}{ } 
+{123}{SIÓDEMKA! Diabelne kości! Porażka!}{}{1}{lf1 1, lf 7 0}{-56}{ } 
+{124}{I KTO TERAZ JEST MISTRZEM?!}{}{1}{lf 7 1}{-53}{qu1108 4, tr8 3, rq2168, rp1016} 
+{128}{Wyrzuciłeś CZTERY i DWA.}{Wyrzuciłaś CZTERY i DWA.}{}{}{}{ } 
+{129}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf6 0}{-6}{ } 
+{130}{SZÓSTKA. Łatwy cel! No to jazda...}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{131}{SZEŚĆ! Kolejne zwycięstwo!}{}{1}{lf1 1,lf6 1}{-53}{ } 
+{135}{Wyrzuciłeś CZTERY i JEDEN.}{Wyrzuciłaś CZTERY i JEDEN.}{}{}{}{ } 
+{136}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf5 0}{-6}{ } 
+{137}{PIĄTKA. Wygląda na to, że będziesz mi winien pieniądze.}{}{1}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{138}{PIĘĆ to zwycięska liczba!}{}{1}{lf1 1,lf5 1}{-53}{ } 
+{142}{Wyrzuciłeś TRZY i TRZY.}{Wyrzuciłaś TRZY i TRZY.}{}{}{}{ } 
+{143}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf6 0}{-6}{ } 
+{144}{SZÓSTKA. Czuję, że fortuna mi sprzyja.}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{145}{SZÓSTKA! Mój system się sprawdza...}{}{1}{lf1 1,lf6 1}{-53}{ } 
+{149}{Wyrzuciłeś TRZY i DWA.}{Wyrzuciłaś TRZY i DWA.}{}{}{}{ } 
+{150}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf5 0}{-6}{ } 
+{151}{Trudno będzie to powtórzyć.}{}{1}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{152}{CZWÓRKA! Przykro mi znów zabierać twoje pieniądze!}{}{1}{lf1 1,lf5 1}{-53}{ } 
+{156}{Wyrzuciłeś TRZY i JEDEN.}{Wyrzuciłaś TRZY i JEDEN.}{}{}{}{ } 
+{157}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf4 0}{-6}{ } 
+{158}{Tylko nie CZTERY! Mam kłopoty.}{}{1}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{159}{CZWÓRKA! Przykro mi znów zabierać twoje pieniądze!}{}{1}{lf1 1,lf4 1}{-53}{ } 
+{163}{Wyrzuciłeś DWA i DWA.}{Wyrzuciłaś DWA i DWA.}{}{}{}{ } 
+{164}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf4 0}{-6}{ } 
+{165}{Trudno to będzie powtórzyć!}{}{1}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{166}{Cudownie! Słodki jest smak zwycięstwa!}{}{1}{lf1 1,lf4 1}{-53}{ } 
+{170}{Wyrzuciłeś DWA i JEDEN.}{Wyrzuciłaś DWA i JEDEN.}{}{}{}{ } 
+{171}{Rzucaj jeszcze raz.}{}{1}{lf1 1, lf3 0}{-6}{ } 
+{172}{Ej! Tylko nie TRZY! To podły wynik.}{}{1}{lf1 0}{-6}{lf1 1, lf3 1 } 
+{173}{TRÓJKA! Niemożliwe, a jednak się udało! }{}{1}{lf1 1,lf3 1}{-53}{ } 
+{177}{Dwie jedynki! Wyrzuciłeś JEDEN i JEDEN.}{Wyrzuciłaś JEDEN i JEDEN.}{}{}{}{ } 
+{178}{Diabelne kości!}{}{1}{lf2 0}{-56}{ } 
+{179}{Diabelne kości!}{}{1}{lf2 1}{-56}{ } 
+{185}{Wygrałeś, przyjacielu.}{Wygrałaś, przyjaciółko.}{}{}{}{re 50} 
+{186}{Gramy jeszcze raz?}{}{1}{gv1019 5}{-59}{$$ 1 } 
+{187}{Gramy jeszcze raz?}{}{1}{gv1019 10}{-59}{$$ 10 } 
+{188}{Gramy jeszcze raz?}{}{1}{gv1019 100}{-59}{$$ 100 } 
+{189}{Gramy jeszcze raz?}{}{1}{gv1019 1000}{-59}{$$ 1000 } 
+{190}{Gramy jeszcze raz?}{}{1}{gv1019 2000}{-59}{$$ 2000 } 
+{196}{Przegrałeś, przyjacielu.}{Przegrałaś, przyjaciółko.}{}{}{}{lf 19 1, re 50} 
+{197}{Gramy jeszcze raz?}{}{1}{gv1019 5, $$ 10}{-59}{$$ -5 } 
+{198}{Gramy jeszcze raz?}{}{1}{gv1019 10, $$ 20}{-59}{$$ -10 } 
+{199}{Gramy jeszcze raz?}{}{1}{gv1019 100, $$ 200}{-59}{$$ -100 } 
+{200}{Gramy jeszcze raz?}{}{1}{gv1019 1000, $$ 2000}{-59}{$$ -1000 } 
+{201}{Gramy jeszcze raz?}{}{1}{gv1019 1, $$ -9}{358}{$$ -5 } 
+{202}{Gramy jeszcze raz?}{}{1}{gv1019 10, $$ -19}{358}{$$ -10 } 
+{203}{Gramy jeszcze raz?}{}{1}{gv1019 100, $$ -199}{358}{$$ -100 } 
+{204}{Gramy jeszcze raz?}{}{1}{gv1019 1000, $$ -1999}{358}{$$ -1000 } 
+{205}{Gramy jeszcze raz?}{}{1}{gv1019 2000, $$ 4000}{-59}{$$ -2000 } 
+{206}{Gramy jeszcze raz?}{}{1}{gv1019 2000, $$ -3999}{358}{$$ -2000 } 
+{209}{Zgadzasz się na takie stawki?}{Zgadzasz się na takie stawki?}{}{}{}{ } 
+{210}{Zgadzam się na 1000 sztuk złota za grę.}{}{1}{$$ 5000}{216}{gv1019 1000 } 
+{211}{Powiedzmy...2000 sztuk złota za grę.}{}{1}{$$ 5000}{216}{gv1019 2000 } 
+{212}{Nie mam wymaganej na początek sumy 5000 sztuk złota.}{}{1}{$$ -4999, rp -1009}{387}{ } 
+{213}{Nie mam wymaganej na początek sumy 5000 sztuk złota.}{}{1}{$$ -4999, rp 1009}{425}{ } 
+{216}{Dobra, to twój pierwszy rzut kośćmi, ustalający cel.}{Dobra, to twój pierwszy rzut kośćmi, ustalający cel.}{}{}{}{ } 
+{217}{Rzucaj.}{}{1}{lf 7 0}{-8}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0 } 
+{218}{Rzucaj.}{}{1}{lf 7 1, lc 2 0}{177}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lf 7 0 } 
+{219}{Rzucaj.}{}{1}{lf 7 1, lc 2 6}{72}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 7 } 
+{220}{Rzucaj.}{}{1}{lf 7 1, lc 2 7}{100}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 8 } 
+{221}{Rzucaj.}{}{1}{lf 7 1, lc 2 8}{44}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 9 } 
+{222}{Rzucaj.}{}{1}{lf 7 1, lc 2 9}{121}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 10 } 
+{223}{ Proponuję zmianę stawek.}{}{1}{lf 7 0}{209}{ } 
+{224}{ Proponuję zmianę stawek.}{}{1}{lf 7 1}{209}{ } 
+{225}{Wycofuję się.}{}{1}{}{0}{ } 
+{231}{Z radością udzielę ci małej pożyczki.}{Z radością udzielę ci małej pożyczki.}{}{}{}{ } 
+{232}{To bardzo miłe z pańskiej strony. Mam u pana dług.}{}{5}{rp -1009}{209}{$$ 5000 , rp 1009} 
+{233}{Wolę nie wpadać w długi.}{}{5}{}{237}{ } 
+{237}{Gra w kości z panem była prawdziwą przyjemnością. Mam nadzieję, że uda nam się to wkrótce powtórzyć. Dysponuje pan stylem i pewnymi umiejętnościami, więc nie mogę się doczekać przyszłych gier.}{Gra w kości z panią była prawdziwą przyjemnością. Mam nadzieję, że uda nam się to wkrótce powtórzyć. Dysponuje pani stylem i pewnymi umiejętnościami, więc nie mogę się doczekać przyszłych gier.}{}{}{}{ } 
+{238}{Z pewnością.}{}{5}{}{321}{ } 
+{243}{Jestem hazardzistą, mały, a tego nie uczą w szkole. Pozwolę ci zadawać się ze mną tu, w tym klubie. Będziemy razem grać w kości. Jeśliś mądry, to może nawet nauczysz się być tak dobry, jak ja, mimo że jeszcze takiego nie spotkałem. Jeśli taki dzień kiedyś nadejdzie, to osiągniesz status Mistrza Hazardu.}{Jestem hazardzistą, mała, a tego nie uczą w szkole. Pozwolę ci zadawać się ze mną tu, w tym klubie. Będziemy razem grać w kości. Jeśliś mądra, to może nawet nauczysz się być tak dobra, jak ja, mimo że jeszcze takiej osoby nie spotkałem. Jeśli taki dzień kiedyś nadejdzie, to osiągniesz status Mistrzyni Hazardu.}{}{}{}{qu 1108 1 } 
+{244}{To byłby dla mnie zaszczyt.}{}{5}{}{250}{qu 1108 2 } 
+{245}{Chyba nie stać mnie na taki układ.}{}{5}{}{304}{ } 
+{250}{Lubię twoją pewność siebie, mały. Ale jak dobry naprawdę jesteś? Co czyni cię wyjątkowym?}{Lubię twoją pewność siebie, mała. Ale jak dobra naprawdę jesteś? Co czyni cię wyjątkową?}{}{}{}{ } 
+{251}{Mam po prostu szczęście. Mnóstwo szczęścia.}{}{-12}{}{258}{lc 1 1 } 
+{252}{Jestem nie do pokonania, zawsze wygrywam.}{}{5}{}{258}{lc 1 2 } 
+{253}{Mam opracowany system, który z pewnością zapewni mi zwycięstwo.}{}{5}{}{273}{lc 1 3 } 
+{254}{Zauważam rzeczy, które innym umykają. Daje mi to przewagę.}{}{5}{pe 15}{281}{lc 1 4 } 
+{255}{Dysponuję ponadprzeciętną inteligencją.}{}{13}{}{258}{lc 1 5  } 
+{256}{Moja szybkość z reguły wystarcza.}{}{5}{sk 1 15}{268}{lc 1 6 } 
+{258}{Ha!  Gdybym dostawał sztukę złota za każdym razem, gdy to słyszę... [Wzdycha.] Ach, być znów młodym i naiwnym... @pcname@, jesteś jak dziecko w kołysce. Prawie żałuję, że wygram twoje pieniądze.}{Ha!  Gdybym dostawał sztukę złota za każdym razem, gdy to słyszę... [Wzdycha.] Ach, być znów młodym i naiwnym... @pcname@, jesteś jak dziecko w kołysce. Prawie żałuję, że wygram twoje pieniądze.}{}{}{}{ } 
+{259}{Zapewne niemal tak samo, jak ja będę żałować, wygrywając twoje.}{}{5}{}{278}{ } 
+{260}{Przestańmy gadać i zacznijmy grać, proszę pana.}{}{5}{}{278}{ } 
+{263}{Pewnie, każdy uważa, że jest mądrzejszy od innych. Może i jesteś mądry, ale tu liczy się odwaga, nie bystrość. Widziałem, jak różni ludzie nie wytrzymywali napięcia. Nie ma to nic wspólnego z tym, jak mądry lub jak głupi jesteś, @pcname@.}{Pewnie, każdy uważa, że jest mądrzejszy od innych. Może i jesteś mądra, ale tu liczy się odwaga, nie bystrość. Widziałem, jak różni ludzie nie wytrzymywali napięcia. Nie ma to nic wspólnego z tym, jak mądra lub jak głupia jesteś, @pcname@.}{}{}{}{ } 
+{264}{Mnie się to nigdy nie przydarzy.}{}{5}{}{278}{ } 
+{265}{Intelekt zwycięży, proszę pana.}{}{5}{}{278}{ } 
+{268}{Tak, pewnie, ale jak tu spróbujesz czegoś "szybkiego", to znajdą cię pływającego w kanałach, zmarłego z "nieznanych przyczyn". Rozumiemy się?}{Tak, pewnie, ale jak tu spróbujesz czegoś "szybkiego", to znajdą cię pływającą w kanałach, zmarłą z "nieznanych przyczyn". Rozumiemy się?}{}{}{}{ } 
+{269}{Oczywiście, oczywiście. Będę grać uczciwie.}{}{5}{}{278}{ } 
+{270}{Udam, że tego nie słyszę.}{}{5}{}{278}{ } 
+{273}{Znam każdy system, który istnieje, mały. Jeśli ci się wydaje, że to właśnie ty masz ten specjalny, to lepiej się jeszcze zastanów. Do hazardu potrzebna jest odwaga. Jeśli zawiodą cię nerwy, stracisz pieniądze - to proste. Żaden system nie da ci stalowych nerwów - albo je masz, albo nie.}{Znam każdy system, który istnieje, mała. Jeśli ci się wydaje, że to właśnie ty masz ten specjalny, to lepiej się jeszcze zastanów. Do hazardu potrzebna jest odwaga. Jeśli zawiodą cię nerwy, stracisz pieniądze - to proste. Żaden system nie da ci stalowych nerwów - albo je masz, albo nie.}{}{}{}{ } 
+{274}{To się jeszcze okaże!}{}{5}{}{278}{ } 
+{275}{Sprawdźmy to więc, hę?}{}{5}{}{278}{ } 
+{278}{Z pewnością słyszałeś o grze zwanej dżentelmeńskimi kośćmi. To jedyna gra, w której biorę udział.}{Z pewnością słyszałaś o grze zwanej dżentelmeńskimi kośćmi. To jedyna gra, w której biorę udział.}{}{}{}{ } 
+{279}{Zasady tak bardzo się różnią od siebie - jak się w to gra w Tarancie?}{}{5}{}{474}{ } 
+{281}{Mały, jesteś sprytniejszy, niż myślałem. Dobre oko z pewnością ci się przyda w tym fachu, ale tak naprawdę wszystko się sprowadza do odwagi podjęcia wielkiego ryzyka, gdy nadarza się okazja.  Gotów na grę?}{Mała, jesteś sprytniejsza, niż myślałem. Dobre oko z pewnością ci się przyda w tym fachu, ale tak naprawdę wszystko się sprowadza do odwagi podjęcia wielkiego ryzyka, gdy nadarzy się okazja.  Gotowa na grę?}{}{}{}{ } 
+{282}{Tak.}{}{5}{}{278}{ } 
+{285}{Z pewnością słyszałeś o grze zwanej dżentelmeńskimi kośćmi. To jedyna gra, w której biorę udział.}{Z pewnością słyszałaś o grze zwanej dżentelmeńskimi kośćmi. To jedyna gra, w której biorę udział.}{}{}{}{ } 
+{286}{Zasady tak bardzo się różnią od siebie - jak się w to gra w Tarancie?}{}{5}{}{474}{ } 
+{288}{Gram na wysokie stawki. Granie o mniej niż 1000 sztuk złota za grę to strata czasu. Aby tak grać, musisz mieć na początek co najmniej 5000 sztuk złota. Mam nadzieję, że nie masz zamiaru marnować mojego czasu, @pcname@. A może jesteś tanim blagierem, który nie umie poprzeć słów czynami?}{Gram na wysokie stawki. Granie o mniej niż 1000 sztuk złota za grę to strata czasu. Aby tak grać, musisz mieć na początek co najmniej 5000 sztuk złota. Mam nadzieję, że nie masz zamiaru marnować mojego czasu, @pcname@. A może jesteś tanią blagierką, która nie umie poprzeć słów czynami?}{}{}{}{lf 27 1} 
+{289}{Nie noszę ze sobą takiej gotówki.}{}{5}{$$ -4999}{387}{ } 
+{290}{Wrócę tu. Do widzenia.}{}{5}{$$ -4999}{0}{ } 
+{291}{Mam wystarczająco dużo pieniędzy na pańską grę, proszę pana.}{}{5}{$$ 5000}{209}{ } 
+{292}{To ty tu cały czas blagujesz...}{}{5}{$$ 5000}{209}{ } 
+{300}{Nazywam się Gurin Rockharrow. Chyba się jeszcze nie znamy...}{Nazywam się Gurin Rockharrow. Chyba się jeszcze nie znamy...}{}{}{}{ lf 13 1} 
+{301}{Nazywam się @pcname@, miło mi pana poznać.}{}{5}{tr 8 2}{463}{ } 
+{302}{Nazywam się @pcname@, miło mi pana poznać.}{}{5}{ tr 8 -1}{304}{ } 
+{303}{Ja być @pcname@ i cieszyć się, że ja tu być.}{}{-4}{}{304}{ } 
+{304}{Co mogę dla ciebie zrobić?}{Co mogę dla ciebie zrobić, @pcname@?}{}{}{}{ } 
+{305}{Co pan tu robi, panie Rockharrow?}{}{5}{lf 16 0}{350}{} 
+{306}{Proszę mi przypomnieć, czym się pan zajmuje?}{}{5}{lf 16 1}{350}{ } 
+{307}{Proszę mi coś powiedzieć o tym klubie.}{}{5}{lf 17 0}{504}{ } 
+{308}{R:$0, 1040-1049}{}{1}{ss -6 , lf 14 0}{321}{lf14 1 } 
+{309}{R:$0, 1040-1049}{}{1}{ss 7 , ss -13 , lf 14 0}{321}{lf14 1 } 
+{310}{R:$0, 1040-1049}{}{1}{ss 14, lf 14}{321}{lf14 1 } 
+{311}{Gurinie, mam twoje pieniądze.}{}{5}{rp 1009, $$ 5000}{433}{rp -1009, $$ -5000 } 
+{312}{Może mała partyjka kości?}{}{5}{tr 8 -2 , qu 1108 0}{449}{ } 
+{313}{Może mała partyjka kości?}{}{5}{lf 19 0, rp -1009, $$ 5000, qu1108 2}{380}{ } 
+{314}{Może mała partyjka kości?}{}{5}{lf 19 1, rp -1009, $$ 5000, qu1108 2}{498}{ } 
+{315}{Może mała partyjka kości?}{}{5}{rp -1009, $$ -4999, qu1108 2}{492}{ } 
+{316}{Może mała partyjka kości?}{}{5}{rp 1009, $$ -4999}{404}{ } 
+{317}{Twoja propozycja treningu dała mi do myślenia.}{}{5}{qu 1108 1}{488}{ } 
+{318}{Co ty robić?}{}{-4}{}{350}{} 
+{319}{Co to za miejsce?}{}{-4}{lf 11 0}{344}{lf11 1 } 
+{320}{E:}{}{1}{}{0}{ } 
+{321}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{ } 
+{322}{Co pan tu robi, panie Rockharrow?}{}{5}{lf 16 0}{350}{ } 
+{323}{Proszę mi przypomnieć, czym się pan zajmuje?}{}{5}{lf 16 1}{350}{ } 
+{324}{Proszę mi coś powiedzieć o tym klubie.}{}{5}{lf 17 0}{504}{ } 
+{325}{R:$0, 1040-1049}{}{1}{ss -6 , lf 14 0}{321}{lf14 1 } 
+{326}{R:$0, 1040-1049}{}{1}{ss 7 , ss -13 , lf 14 0}{321}{lf14 1 } 
+{327}{R:$0, 1040-1049}{}{1}{ss 14, lf 14}{321}{lf14 1 } 
+{328}{Co ty robić?}{}{-4}{}{350}{} 
+{329}{Co to za miejsce?}{}{-4}{lf 11 0}{344}{lf11 1 } 
+{330}{Gurinie, mam twoje pieniądze.}{}{5}{rp 1009, $$ 5000}{433}{rp -1009, $$ -5000 } 
+{331}{Może mała partyjka kości?}{}{5}{tr 8 -2 , qu 1108 0}{449}{ } 
+{332}{Może mała partyjka kości?}{}{5}{lf 19 0, rp -1009, $$ 5000, qu1108 2}{380}{ } 
+{333}{Może mała partyjka kości?}{}{5}{lf 19 1, rp -1009, $$ 5000, qu1108 2}{498}{ } 
+{334}{Może mała partyjka kości?}{}{5}{rp -1009, $$ -4999, qu1108 2}{492}{ } 
+{335}{Może mała partyjka kości?}{}{5}{rp 1009, $$ -4999}{404}{ } 
+{336}{Twoja propozycja treningu dała mi do myślenia.}{}{5}{qu 1108 1}{488}{ } 
+{337}{E:}{}{1}{}{0}{ } 
+{339}{Jednym z przywilejów członkostwa w tym klubie są gazety. W foyer znajdzie pan ich doskonały wybór. Niepisaną zasadą jest zostawianie gazet na użytek innych członków.}{Jednym z przywilejów członkostwa w tym klubie są gazety. W foyer znajdzie pani ich doskonały wybór. Niepisaną zasadą jest zostawianie gazet na użytek innych członków.}{}{}{}{lf 15 1} 
+{340}{Dziękuję. Rzucę na nie okiem.}{}{5}{}{504}{ } 
+{341}{Dziękuję, ale nie marnuję czasu na wiadomości.}{}{5}{}{504}{ } 
+{342}{K:}{}{5}{}{504}{ } 
+{343}{E:}{}{1}{}{0}{ } 
+{344}{To najlepszy klub w Tarancie. Otoczenie jest spokojne i wygodne. Obsługa jest zaś wspaniała - jednocześnie dyskretna i uprzejma. Cały klub jest po prostu cudowny!}{To najlepszy klub w Tarancie. Otoczenie jest spokojne i wygodne. Obsługa jest zaś wspaniała - jednocześnie dyskretna i uprzejma. Cały klub jest po prostu cudowny!}{}{}{}{lf 11 1} 
+{345}{Owszem, całkiem przyjemny.}{}{5}{}{504}{ } 
+{346}{K:}{}{5}{}{504}{ } 
+{347}{Ooooch.}{}{-4}{}{504}{ } 
+{348}{E:}{}{1}{}{0}{ } 
+{350}{Jestem zawodowym hazardzistą. Większość czasu spędzam właśnie tu, w Klubie. Prawie zawsze można mnie tu zastać. Moją ulubioną grą są dżentelmeńskie kości. Jestem w nie całkiem niezły. Prawdę mówiąc, to jeszcze nie spotkałem pogromcy.}{ Jestem zawodowym hazardzistą. Większość czasu spędzam właśnie tu, w Klubie. Prawie zawsze można mnie tu zastać. Moją ulubioną grą są dżentelmeńskie kości. Jestem w nie całkiem niezły. Prawdę mówiąc, to jeszcze nie spotkałem pogromcy.}{}{}{}{lf 16 1} 
+{351}{[Unieś brew z zainteresowaniem.] Fascynujące. Oby pańskie szczęście trwało nadal.}{}{5}{}{321}{ } 
+{352}{Proszę mi opowiedzieć o klubie.}{}{5}{lf11 0}{344}{lf11 1 } 
+{353}{Gdzie znajdę gazety?}{}{5}{lf15 0}{339}{lf15 1 } 
+{354}{Czy zechciałby pan pomóc mi osiągnąć mistrzostwo w hazardzie?}{}{5}{tr 8 -2 , tr 8 2, qb 1108 0}{243}{} 
+{355}{Ooooch.}{}{-4}{}{321}{ } 
+{356}{K:}{}{5}{}{321}{ } 
+{357}{E:}{}{1}{}{0}{ } 
+{358}{Wygląda na to, że kończy się panu gotówka. Miał pan ostatnio pecha. Czuję się zobowiązany do zaoferowania panu zwiększenia limitu kredytu, aby miał pan szansę odegrania się.}{Wygląda na to, że nie ma pani dość funduszy na kontynuację gry przy obecnych stawkach.}{}{}{}{ } 
+{359}{Jakie warunki pan proponuje?}{}{5}{rp -1009}{366}{ } 
+{360}{Już i tak mam u pana dług.}{}{5}{rp 1009}{425}{ } 
+{361}{Przyjmuję pana ofertę. Jest pan nad wyraz hojny.}{}{5}{rp -1009}{216}{lf7 1, $$ 5000, rp 1009 } 
+{362}{Pańska oferta jest nad wyraz hojna, ale muszę zakończyć grę.}{}{5}{}{237}{ } 
+{366}{Prosta dżentelmeńska umowa - spłaci pan, gdy będzie pan mógł. Jednak dopóki pan nie spłaci długu, nie zagramy ponownie. Nie jestem bankiem i nie naliczam odsetek, ale honor nakazuje dać panu szansę odegrania się. Proponuję sumę 5000 sztuk złota, abyśmy mogli kontynuować.}{Prosta dżentelmeńska umowa - spłaci pani, gdy będzie pani mogła. Jednak dopóki pani nie spłaci długu, nie zagramy ponownie. Nie jestem bankiem i nie naliczam odsetek, ale honor nakazuje dać pani szansę odegrania się. Proponuję sumę 5000 sztuk złota, abyśmy mogli kontynuować.}{}{}{}{ } 
+{367}{Wolę nie wpadać w długi, proszę pana.}{}{5}{}{373}{ } 
+{368}{Przyjmuję pana ofertę. Jest pan nad wyraz hojny.}{}{5}{rp -1009}{216}{lf7 1, $$ 5000, rp 1009 } 
+{373}{Mówiłem ci o tej chwili, mały. To właśnie teraz się okazuje, czy masz wystarczająco mocne nerwy, aby osiągnąć mistrzostwo. Albo masz, albo nie.}{Mówiłem ci o tej chwili, mała. To właśnie teraz się okazuje, czy masz wystarczająco mocne nerwy, aby osiągnąć mistrzostwo. Albo masz, albo nie.}{}{}{}{ } 
+{374}{Pańskie próby wpłynięcia na mnie są aż nadto widoczne.}{}{15}{}{237}{ } 
+{375}{Rozumiem, o co panu chodzi i przyjmuję pańską propozycję pożyczki.}{}{5}{}{216}{lf7 1, $$ 5000, rp 1009 } 
+{376}{Mimo wszystko, proszę pana, wolę nie wpadać w długi.}{}{5}{}{321}{ } 
+{380}{Jestem gotów, jeśli pan też.}{Jestem gotów, jeśli pani też.}{}{}{}{ } 
+{381}{Czuję, że sprzyja mi dziś szczęście. Pańskie pieniądze wkrótce będą moje.}{}{5}{}{288}{ } 
+{382}{To się okaże.}{}{5}{}{288}{ } 
+{383}{Takie gadanie nic nie kosztuje. Rzućmy może dla odmiany kośćmi.}{}{5}{}{288}{ } 
+{384}{E:}{}{1}{}{0}{ } 
+{387}{Proszę wrócić, gdy zdobędzie pan więcej pieniędzy. Z przyjemnością wtedy z panem zagram.}{Proszę wrócić, gdy zdobędzie pani więcej pieniędzy. Z przyjemnością wtedy z panią zagram.}{}{}{}{ } 
+{388}{K:}{}{5}{}{321}{ } 
+{389}{E:}{}{5}{}{0}{ } 
+{392}{Obawiam się, że nasze towarzyskie rozgrywki dobiegły końca.  Po prostu nie stać mnie już na tę przyjemność! Życzę panu szczęścia, @pcname@.}{Obawiam się, że nasze towarzyskie rozgrywki dobiegły końca.  Po prostu nie stać mnie już na tę przyjemność! Życzę pani szczęścia, @pcname@.}{}{}{}{ } 
+{393}{Dziękuję za trening, Gurinie.}{}{5}{}{0}{ } 
+{394}{Mam nadzieję, że jeszcze kiedyś zagramy.}{}{5}{}{0}{ } 
+{398}{Ależ proszę pana! Jeśli nie było pana stać na przegraną, to nie powinien pan stawiać swoich funduszy. Cóż za niewdzięczność! Do widzenia. }{Ależ proszę pani! Jeśli nie było pani stać na przegraną, to nie powinna pani stawiać swoich funduszy. Cóż za niewdzięczność! Do widzenia. }{}{}{}{ } 
+{399}{Wezmę je więc siłą. Giń, głupcze!}{}{5}{}{}{co , fl  13} 
+{400}{Krzyżyk na drogę, proszę pana!}{}{5}{}{0}{ } 
+{404}{Myślałem, że wyraziłem się jasno: NIE zagram z panem, dopóki nie spłaci pan swojego długu. Nie robię wyjątków od tej zasady.}{Myślałem, że wyraziłem się jasno: NIE zagram z panią, dopóki nie spłaci pani swojego długu. Nie robię wyjątków od tej zasady.}{}{}{}{ } 
+{405}{No cóż, nie mam zamiaru spłacać tego długu.}{}{5}{}{411}{ } 
+{406}{K:}{}{5}{}{321}{ } 
+{407}{E:}{}{5}{}{0}{ } 
+{411}{Jeśli pragnie pan zostać dłużnikiem uchylającym się od spłaty, to ja nie mogę pana powstrzymać. Nie mieszam się w bójki ani pojedynki. Myślałem, że jest pan człowiekiem honoru, ale najwyraźniej byłem w błędzie! Nie obchodzi mnie, co pan robi, gdyż ta cała sprawa zaczyna mnie irytować. Rozważam całkowite odwołanie naszej umowy.}{Jeśli pragnie pani zostać osobą uchylającą się od spłaty długów, to ja pani nie mogę powstrzymać. Nie mieszam się w bójki ani pojedynki. Myślałem, że jest pani kobietą honoru, ale najwyraźniej byłem w błędzie! Nie obchodzi mnie, co pani robi, gdyż ta cała sprawa zaczyna mnie irytować. Rozważam całkowite odwołanie naszej umowy.}{}{}{}{ } 
+{412}{Spróbuję zdobyć pieniądze dla pana. Do widzenia.}{}{5}{}{0}{ } 
+{413}{Nie mam wątpliwości, że pan mnie oszukał. Nie mam zamiaru płacić.}{}{5}{}{0}{rp 1010, re -10 } 
+{418}{Wystarczy już tego, mój panie! Jest pan niesamowity! W takim tempie niedługo zostanę bankrutem. Wyczerpał pan już moje fundusze - muszę przyznać, że spotkałem dziś równego sobie. Jest pan Mistrzem Hazardu. Gratuluję.}{Wystarczy już tego, moja pani! Jest pani niesamowita! W takim tempie niedługo zostanę bankrutem. Wyczerpała pani już moje fundusze - muszę przyznać, że spotkałem dziś kogoś równego sobie. Jest pani Mistrzynią Hazardu. Gratuluję.}{}{}{}{lc 2 0 } 
+{419}{Nie było dla mnie wątpliwości, że ten dzień nadejdzie.}{}{5}{}{392}{ } 
+{420}{Pańskie fundusze? Pieniądze, które pan wygrał ode mnie! Domagam się satysfakcji!}{}{5}{}{392}{ } 
+{425}{Już pan powiększył limit swojego kredytu i bardzo mi przykro, że nie udało się panu dzięki temu odegrać. Wydaje mi się, że najlepiej pan zrobi sprawdzając stan swoich finansów i wracając z gotówką.}{Już powiększyła pani limit swojego kredytu i bardzo mi przykro, że nie udało się pani dzięki temu odegrać. Wydaje mi się, że najlepiej pani zrobi sprawdzając stan swoich finansów i wracając z gotówką.}{}{}{}{ } 
+{426}{Spróbuję zdobyć pieniądze dla pana. Do widzenia.}{}{5}{}{0}{ } 
+{427}{Oszukiwał pan, nie płacę!}{}{5}{}{411}{ } 
+{433}{Cieszę się, że rozwiązaliśmy tę sprawę. Skoro pański dług został już spłacony, to czy ma pan ochotę na kolejną partyjkę?}{Cieszę się, że rozwiązaliśmy tę sprawę. Skoro pani dług został już spłacony, to czy ma pani ochotę na kolejną partyjkę?}{}{}{}{ } 
+{434}{Możemy zaczynać, jeśli pan też jest gotów.}{}{5}{$$ 5000 , tr 8 -2}{492}{ } 
+{435}{Nie mam wymaganej na początek sumy 5000 sztuk złota.}{}{5}{$$ -4999, tr 8 -2}{321}{ } 
+{436}{Możemy zaczynać, jeśli pan też jest gotów.}{}{5}{tr 8 3}{392}{ } 
+{437}{Mam zasadę, zgodnie z którą nie gram z osobami o wyraźnie niższych umiejętnościach.}{}{5}{tr 8 3}{0}{ } 
+{438}{E:}{}{5}{}{0}{ } 
+{440}{Wspaniała sugestia! Lubię pański styl, @pcname@.}{Doskonała sugestia. Lubię pani styl, @pcname@.}{}{}{}{ } 
+{441}{Nie da się dużo wygrać, jeśli się dużo nie ryzykuje.}{}{1}{re -60}{216}{re +10 } 
+{442}{Lubię, gdy robi się ciekawie.}{}{1}{re -60}{216}{re +5 } 
+{443}{Rzućmy może dla odmiany kośćmi.}{}{1}{}{216}{ } 
+{449}{[Uśmiecha się szeroko.] Ha! To bardzo śmieszne... Gram za wysokie stawki i wiem, że najlepiej nie zadawać się z graczami o umiejętnościach znacząco niższych od moich. Proszę wrócić, gdy nabierze pan nieco doświadczenia - wtedy do tego wrócimy.}{[Uśmiecha się szeroko.] Ha! To bardzo śmieszne... Gram za wysokie stawki i wiem, że najlepiej nie zadawać się z graczami o umiejętnościach znacząco niższych od moich. Proszę wrócić, gdy nabierze pani nieco doświadczenia - wtedy do tego wrócimy.}{}{}{}{ } 
+{450}{Dziękuję panu za szczerość.}{}{1}{re -80}{304}{re +5 } 
+{451}{To się jeszcze okaże.}{}{1}{}{304}{ } 
+{457}{Ej! Jak taki głupek jak ty dostał się tu, tego nigdy nie zgadnę. Co mogę dla ciebie zrobić, chłopcze? Szukasz toalety?}{Ej! Jak taka głupia osoba jak ty dostała się tu, tego nigdy nie zgadnę. Co mogę dla ciebie zrobić, panienko? Szukasz toalety?}{}{}{}{}
+{458}{Ja chcieć wiedzieć, co to za miejsce.}{}{-4}{}{344}{}
+{459}{Ja chcieć wiedzieć, kto ty.}{}{-4}{}{350}{}
+{460}{E:}{}{1}{}{0}{}
+{463}{[Coś sobie przypomina.] Czy to pan jest @pcname@, hazardzista?}{[Coś sobie przypomina.] Czy to pani jest @pcname@, hazardzistka?}{}{}{}{lf 15 1} 
+{464}{Owszem, to ja.}{}{5}{}{467}{ } 
+{467}{Proszę mi wybaczyć moją zwięzłość. Poznanie pana, @pcname@, jest wielką przyjemnością. Słyszałem o panu dobre rzeczy, podobno ma pan talent do zakładów... Co pana sprowadza do Klubu?}{Proszę mi wybaczyć moją zwięzłość. @pcname@, poznanie pani jest wielką przyjemnością. Słyszałem o pani dobre rzeczy, podobno ma pani talent do zakładów... Co panią sprowadza do Klubu?}{}{}{}{re +20 } 
+{468}{Jest pan Mistrzem. Jestem tu, aby się od pana uczyć.}{}{5}{sk 8 20}{243}{re+ 5 } 
+{469}{A pewnie, że tak! Jestem tu po twoje pieniądze!}{}{5}{sk 8 -19}{449}{re -5 } 
+{470}{K:}{}{5}{}{321}{ } 
+{474}{Dżentelmeńskie kości to gra losowa. Do gry używa się dwóch kości, wykonując za ich pomocą serię rzutów. Ustanawia się cel i próbuje go ponownie wyrzucić.}{Dżentelmeńskie kości to gra losowa. Do gry używa się dwóch kości, wykonując za ich pomocą serię rzutów. Ustanawia się cel i próbuje go ponownie wyrzucić.}{}{}{}{ } 
+{475}{Przydałoby się więcej informacji.}{}{5}{}{480}{ } 
+{476}{Tak, tak...Zasady nie różnią się zbytnio od tych, które znam.}{}{5}{tr 8 2}{288}{ } 
+{480}{Pierwszy rzut jest wyjątkowy. Jeśli jego suma wynosi SIEDEM lub JEDENAŚCIE, oznacza to natychmiastowe zwycięstwo. Wyrzucenie DWÓJKI oznacza natychmiastową porażkę. Inne rezultaty są USTALANE jako CEL.}{Pierwszy rzut jest wyjątkowy. Jeśli jego suma wynosi SIEDEM lub JEDENAŚCIE, oznacza to natychmiastowe zwycięstwo. Wyrzucenie DWÓJKI oznacza natychmiastową porażkę. Inne rezultaty są USTALANE jako CEL.}{}{}{}{ } 
+{481}{Proszę mówić dalej.}{}{1}{}{483}{ } 
+{483}{W następnych rzutach trzeba DOKŁADNIE powtórzyć CEL, ale wyrzucenie SIÓDEMKI lub DWÓJKI (dwie jedynki) oznacza przegraną. Wygrana wynosi tyle, ile stawka.}{W następnych rzutach trzeba dokładnie powtórzyć CEL, ale wyrzucenie SIÓDEMKI lub DWÓJKI (dwie jedynki) oznacza przegraną. Wygrana wynosi tyle, ile stawka. Rozumie pani?}{}{}{}{ } 
+{484}{Jakie są stawki?}{}{1}{}{288}{ } 
+{488}{O tak...zastanawiał się pan nad moją propozycją... Rzucimy więc kośćmi?  Może z czasem czegoś się pan nauczy...}{O tak... Zastanawiała się pani nad moją propozycją... Rzucimy więc kośćmi?  Może z czasem czegoś się pani nauczy...}{}{}{}{} 
+{489}{Przyjmuję wyzwanie. Grajmy.}{}{5}{}{250}{qu 1108 2 } 
+{490}{Chyba nie stać mnie na taki układ.}{}{5}{}{304}{ } 
+{492}{Jakie stawki pan proponuje?}{Jakie stawki pani proponuje?}{}{}{}{ } 
+{493}{Zgadzam się na 1000 sztuk złota za grę.}{}{1}{$$ 5000}{216}{gv1019 1000 } 
+{494}{Powiedzmy...2000 sztuk złota za grę.}{}{1}{$$ 5000}{216}{gv1019 2000 } 
+{495}{Nie mam wymaganej na początek sumy 5000 sztuk złota.}{}{1}{$$ -4999, rp -1009}{387}{ } 
+{496}{Nie mam wymaganej na początek sumy 5000 sztuk złota.}{}{1}{$$ -4999, rp 1009}{425}{ } 
+{498}{[Najwyraźniej napawa się zwycięstwem.] Wie pan z pewnością, jak wielkim bólem napełnia mnie ogrywanie pana... Wcale mi się to nie podoba.  To tylko interesy, zapewniam pana. [Zaśmiewa się.] Jestem gotów, jeśli pan też.}{[Najwyraźniej napawa się zwycięstwem.] Wie pani z pewnością, jak wielkim bólem napełnia mnie ogrywanie pani... Wcale mi się to nie podoba.  To tylko interesy, zapewniam panią. [Zaśmiewa się.] Jestem gotów, jeśli pani też.}{}{}{}{ } 
+{499}{Szczęście me jest dzisiaj zaiste wielkie.}{}{5}{}{492}{ } 
+{500}{To się okaże.}{}{5}{}{492}{ } 
+{501}{Takie gadanie nic nie kosztuje. Rzućmy może dla odmiany kośćmi.}{}{5}{}{492}{ } 
+{502}{E:}{}{1}{}{0}{ } 
+{504}{Co chce pan wiedzieć?}{Co chce pani wiedzieć?}{}{}{}{}
+{505}{Co może mi pan powiedzieć o tutejszej obsłudze?}{}{5}{lf 15 0 , lf 11 0}{344}{lf11 1 } 
+{506}{Co może mi pan powiedzieć o tutejszej obsłudze?}{}{5}{lf11 0 , lf 15 1}{344}{lf11 1 , lf 17 1} 
+{507}{Gdzie znajdę gazety?}{}{5}{lf 15 0 , lf 11 0}{339}{lf15 1 } 
+{508}{Gdzie znajdę gazety?}{}{5}{lf15 0 , lf 11 1}{339}{lf15 1 , lf 17 1} 
+{509}{Mam jeszcze tylko jedno pytanie.}{}{5}{}{321}{}
+{510}{E:}{}{1}{}{0}{}
+

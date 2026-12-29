@@ -1,0 +1,713 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Dzień dobry. Chcę zarezerwować miejsce na twoim statku.}{}{5}{lf6 0, lf15 0}{27}{}
+{3}{Szukam przeprawy na Wyspę Rozpaczy.}{}{5}{lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{4}{Czy możesz przewieźć mnie na Wyspę Rozpaczy?}{}{5}{lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{5}{Chcę płynąć na Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{6}{Czy mogę zamówić rejs na Thanatos?}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{7}{Szukam kogoś, kto przewiózłby mnie do Kaladonu.}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
+{8}{Szukam kogoś, kto przewiózłby mnie do Kaladonu.}{}{5}{lf4 0, ss 13}{44}{gv 1036 4}
+{9}{Tarant to z pewnością zdumiewające miasto!}{}{5}{lf21 1}{559}{}
+{10}{Co możesz mi powiedzieć o Ashbury?}{}{5}{lf8 1}{578}{}
+{11}{Stocznie Czarnokorzenia robią spore wrażenie.}{}{5}{lf3 1}{588}{}
+{12}{Co warto zobaczyć tu, w Kaladonie?}{}{5}{lf4 1}{595}{}
+{13}{Chcę dostać się na Wyspę Półogrów.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
+{14}{Chcę wrócić do Kaladonu, jeśli łaska.}{}{5}{lf6 1}{705}{}
+{15}{Chcę wrócić do Ashbury, jeśli można.}{}{5}{lf15 1}{705}{}
+{16}{Och! Tarant fajny!}{}{-4}{lf21 1}{559}{}
+{17}{Co ty mi powiedzieć o Aszbery?}{}{-4}{lf8 1}{578}{}
+{18}{Czarnykorzeń mieć dobre miejsce robić statki.}{}{-4}{lf3 1}{588}{}
+{19}{Co być fajne w Kaladon?}{}{-4}{lf4 1}{595}{}
+{20}{Ja chcieć na Tananos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{21}{Ja chcieć na Tananos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{22}{Ja z tobą na statek?}{}{-4}{lf6 0, lf15 0}{608}{}
+{23}{Ja tera wrócić Kalodom?}{}{-4}{lf6 1}{705}{}
+{24}{Ja tera wrócić Aszbery?}{}{-4}{lf15 1}{705}{}
+{25}{Ja tera wrócić Tu Rant?}{}{-4}{lf21 0, lf4 1}{711}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Dokąd chcesz płynąć?}{Dokąd chcesz płynąć?}{}{}{}{}
+{28}{Nie wiem? Dokąd mam płynąć?}{}{5}{ss -1}{0}{fl 516}
+{29}{Chcę płynąć do Tarantu.}{}{5}{lf21 0, ss 2}{44}{gv 1036 1}
+{30}{Ashbury byłoby dobrym celem podróży.}{}{5}{lf8 0, lf21 0,ss 5}{44}{gv 1036 2}
+{31}{Chcę płynąć do Ashbury.}{}{5}{lf21 1,ss 5}{520}{gv 1036 2}
+{32}{Co powiesz na Czarnokorzeń?}{}{5}{lf8 0, lf3 0, lf21 0, ss 3}{44}{gv 1036 3}
+{33}{Do Czarnokorzenia, proszę.}{}{5}{lf21 1, ss 3}{517}{gv 1036 3}
+{34}{Chcę wyruszyć do Kaladonu.}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
+{35}{Chcę wyruszyć do Kaladonu.}{}{5}{lf4 0,  ss13}{44}{gv 1036 4}
+{36}{Czy możemy popłynąć na Thanatos?}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
+{37}{Chcę płynąć na Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
+{38}{Ja chcieć na Tananos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
+{39}{Ja chcieć na Tananos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
+{40}{Na Wyspę Rozpaczy, proszę.}{}{5}{lf15 0, lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{41}{Chcę płynąć na Wyspę Rozpaczy.}{}{5}{lf15 0, lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{42}{Chcę płynąć na Wyspę Półogrów.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
+{43}{E:}{}{1}{}{0}{}
+{44}{Podróż będzie was kosztować 100 monet od głowy.}{Podróż będzie was kosztować 100 monet od głowy.}{}{}{}{}
+{45}{Poproszę tylko jeden bilet.}{}{1}{gv 1035 1}{81}{}
+{46}{Dwa bilety, proszę.}{}{1}{gv 1035 2}{119}{}
+{47}{Trzy bilety, proszę.}{}{1}{gv 1035 3}{157}{}
+{48}{Cztery bilety, proszę.}{}{1}{gv 1035 4}{195}{}
+{49}{Pięć biletów, proszę.}{}{1}{gv 1035 5}{233}{}
+{50}{Sześć biletów, proszę.}{}{1}{gv 1035 6}{271}{}
+{51}{Siedem biletów, proszę.}{}{1}{gv 1035 7}{309}{}
+{52}{Osiem biletów, proszę.}{}{1}{gv 1035 8}{347}{}
+{53}{Dziewięć biletów, proszę.}{}{1}{gv 1035 9}{385}{}
+{54}{Dziesięć biletów, proszę.}{}{1}{gv 1035 10}{404}{}
+{55}{Jedenaście biletów, proszę.}{}{1}{gv 1035 11}{423}{}
+{56}{Dwanaście biletów, proszę.}{}{1}{gv 1035 12}{442}{}
+{57}{Poproszę trzynaście lub więcej biletów.}{}{1}{gv 1035 13}{461}{}
+{58}{Strasznie drogo! Nie ma jakiejś lepszej ceny?}{}{5}{ha 12}{485}{}
+{59}{Strasznie drogo! Nie ma jakiejś lepszej ceny?}{}{5}{ha -11}{480}{}
+{60}{Chcę płynąć gdzieś indziej.}{}{5}{}{27}{}
+{61}{Eee... Ja tam nie chcieć. Płynonć gdzie indziej.}{}{-4}{}{27}{}
+{62}{Jak umiesz rachować, to wiesz, że należy się 50 monet.}{Jak umiesz rachować, to wiesz, że należy się 50 monet.}{}{}{}{}
+{63}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 50}{-20}{$$ -50}
+{64}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 50}{-22}{$$ -50}
+{65}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 50}{-24}{$$ -50}
+{66}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 50}{-26}{$$ -50}
+{67}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 50}{-30}{$$ -50}
+{68}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{69}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -49}{514}{}
+{70}{Nie stać mnie na ten rejs.}{}{5}{$$ -49}{644}{}
+{71}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{72}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 50}{-20}{$$ -50}
+{73}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 50}{-22}{$$ -50}
+{74}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 50}{-24}{$$ -50}
+{75}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 50}{-26}{$$ -50}
+{76}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 50}{-30}{$$ -50}
+{77}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{78}{Ja płynąć tera.}{}{-4}{$$ -49}{514}{}
+{79}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -49}{644}{}
+{80}{Ja być tu potem.}{}{-4}{}{0}{}
+{81}{Jak umiesz rachować, to wiesz, że należy się 100 monet.}{Jak umiesz rachować, to wiesz, że należy się 100 monet.}{}{}{}{}
+{82}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 100}{-20}{$$ -100}
+{83}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 100}{-22}{$$ -100}
+{84}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 100}{-24}{$$ -100}
+{85}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 100}{-26}{$$ -100}
+{86}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 100}{-30}{$$ -100}
+{87}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{88}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -99}{514}{}
+{89}{Nie stać mnie na ten rejs.}{}{5}{$$ -99}{644}{}
+{90}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{91}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 100}{-20}{$$ -100}
+{92}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 100}{-22}{$$ -100}
+{93}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 100}{-24}{$$ -100}
+{94}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 100}{-26}{$$ -100}
+{95}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 100}{-30}{$$ -100}
+{96}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{97}{Ja płynąć tera.}{}{-4}{$$ -99}{514}{}
+{98}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -99}{644}{}
+{99}{Ja być tu potem.}{}{-4}{}{0}{}
+{100}{Jak umiesz rachować, to wiesz, że będzie 150 monet.}{Jak umiesz rachować, to wiesz, że będzie 150 monet.}{}{}{}{}
+{101}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 150}{-20}{$$ -150}
+{102}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 150}{-22}{$$ -150}
+{103}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 150}{-24}{$$ -150}
+{104}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 150}{-26}{$$ -150}
+{105}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 150}{-30}{$$ -150}
+{106}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{107}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -149}{514}{}
+{108}{Nie stać mnie na ten rejs.}{}{5}{$$ -149}{644}{}
+{109}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{110}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 150}{-20}{$$ -150}
+{111}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 150}{-22}{$$ -150}
+{112}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 150}{-24}{$$ -150}
+{113}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 150}{-26}{$$ -150}
+{114}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 150}{-30}{$$ -150}
+{115}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{116}{Ja płynąć tera.}{}{-4}{$$ -149}{514}{}
+{117}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -149}{644}{}
+{118}{Ja tu znowu być.}{}{-4}{}{0}{}
+{119}{Jak umiesz rachować, to wiesz, że będzie 200 monet.}{Jak umiesz rachować, to wiesz, że będzie 200 monet.}{}{}{}{}
+{120}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 200}{-20}{$$ -200}
+{121}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 200}{-22}{$$ -200}
+{122}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 200}{-24}{$$ -200}
+{123}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 200}{-26}{$$ -200}
+{124}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 200}{-30}{$$ -200}
+{125}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{126}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -199}{514}{}
+{127}{Nie stać mnie na ten rejs.}{}{5}{$$ -199}{644}{}
+{128}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{129}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 200}{-20}{$$ -200}
+{130}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 200}{-22}{$$ -200}
+{131}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 200}{-24}{$$ -200}
+{132}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 200}{-26}{$$ -200}
+{133}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 200}{-30}{$$ -200}
+{134}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{135}{Ja płynąć tera.}{}{-4}{$$ -199}{514}{}
+{136}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -199}{644}{}
+{137}{Ja tu znowu być.}{}{-4}{}{0}{}
+{138}{Jak umiesz rachować, to wiesz, że będzie 250 monet.}{Jak umiesz rachować, to wiesz, że będzie 250 monet.}{}{}{}{}
+{139}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 250}{-20}{$$ -250}
+{140}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 250}{-22}{$$ -250}
+{141}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 250}{-24}{$$ -250}
+{142}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 250}{-26}{$$ -250}
+{143}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 250}{-30}{$$ -250}
+{144}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{145}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -249}{514}{}
+{146}{Nie stać mnie na ten rejs.}{}{5}{$$ -249}{644}{}
+{147}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{148}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 250}{-20}{$$ -250}
+{149}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 250}{-22}{$$ -250}
+{150}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 250}{-24}{$$ -250}
+{151}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 250}{-26}{$$ -250}
+{152}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 250}{-30}{$$ -250}
+{153}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{154}{Ja płynąć tera.}{}{-4}{$$ -249}{514}{}
+{155}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -249}{644}{}
+{156}{Ja tu znowu być.}{}{-4}{}{0}{}
+{157}{Jak umiesz rachować, to wiesz, że będzie 300 monet.}{Jak umiesz rachować, to wiesz, że będzie 300 monet.}{}{}{}{}
+{158}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 300}{-20}{$$ -300}
+{159}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 300}{-22}{$$ -300}
+{160}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 300}{-24}{$$ -300}
+{161}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 300}{-26}{$$ -300}
+{162}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 300}{-30}{$$ -300}
+{163}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{164}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -299}{514}{}
+{165}{Nie stać mnie na ten rejs.}{}{5}{$$ -299}{644}{}
+{166}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{167}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 300}{-20}{$$ -300}
+{168}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 300}{-22}{$$ -300}
+{169}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 300}{-24}{$$ -300}
+{170}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 300}{-26}{$$ -300}
+{171}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 300}{-30}{$$ -300}
+{172}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{173}{Ja płynąć tera.}{}{-4}{$$ -299}{514}{}
+{174}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -299}{644}{}
+{175}{Ja tu znowu być.}{}{-4}{}{0}{}
+{176}{Jak umiesz rachować, to wiesz, że będzie 350 monet.}{Jak umiesz rachować, to wiesz, że będzie 350 monet.}{}{}{}{}
+{177}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 350}{-20}{$$ -350}
+{178}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 350}{-22}{$$ -350}
+{179}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 350}{-24}{$$ -350}
+{180}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 350}{-26}{$$ -350}
+{181}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 350}{-30}{$$ -350}
+{182}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{183}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -349}{514}{}
+{184}{Nie stać mnie na ten rejs.}{}{5}{$$ -349}{644}{}
+{185}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{186}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 350}{-20}{$$ -350}
+{187}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 350}{-22}{$$ -350}
+{188}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 350}{-24}{$$ -350}
+{189}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 350}{-26}{$$ -350}
+{190}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 350}{-30}{$$ -350}
+{191}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{192}{Ja płynąć tera.}{}{-4}{$$ -349}{514}{}
+{193}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -349}{644}{}
+{194}{Ja tu znowu być.}{}{-4}{}{0}{}
+{195}{Jak umiesz rachować, to wiesz, że będzie 400 monet.}{Jak umiesz rachować, to wiesz, że będzie 400 monet.}{}{}{}{}
+{196}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 400}{-20}{$$ -400}
+{197}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 400}{-22}{$$ -400}
+{198}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 400}{-24}{$$ -400}
+{199}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 400}{-26}{$$ -400}
+{200}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 400}{-30}{$$ -400}
+{201}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{202}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -399}{514}{}
+{203}{Nie stać mnie na ten rejs.}{}{5}{$$ -399}{644}{}
+{204}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{205}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 400}{-20}{$$ -400}
+{206}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 400}{-22}{$$ -400}
+{207}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 400}{-24}{$$ -400}
+{208}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 400}{-26}{$$ -400}
+{209}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 400}{-30}{$$ -400}
+{210}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{211}{Ja płynąć tera.}{}{-4}{$$ -399}{514}{}
+{212}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -399}{644}{}
+{213}{Ja tu znowu być.}{}{-4}{}{0}{}
+{214}{Jak umiesz rachować, to wiesz, że będzie 450 monet.}{Jak umiesz rachować, to wiesz, że będzie 450 monet.}{}{}{}{}
+{215}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 450}{-20}{$$ -450}
+{216}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 450}{-22}{$$ -450}
+{217}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 450}{-24}{$$ -450}
+{218}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 450}{-26}{$$ -450}
+{219}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 450}{-30}{$$ -450}
+{220}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{221}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -449}{514}{}
+{222}{Nie stać mnie na ten rejs.}{}{5}{$$ -449}{644}{}
+{223}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{224}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 450}{-20}{$$ -450}
+{225}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 450}{-22}{$$ -450}
+{226}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 450}{-24}{$$ -450}
+{227}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 450}{-26}{$$ -450}
+{228}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 450}{-30}{$$ -450}
+{229}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{230}{Ja płynąć tera.}{}{-4}{$$ -449}{514}{}
+{231}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -449}{644}{}
+{232}{Ja tu znowu być.}{}{-4}{}{0}{}
+{233}{Jak umiesz rachować, to wiesz, że będzie 500 monet.}{Jak umiesz rachować, to wiesz, że będzie 500 monet.}{}{}{}{}
+{234}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 500}{-20}{$$ -500}
+{235}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 500}{-22}{$$ -500}
+{236}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 500}{-24}{$$ -500}
+{237}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 500}{-26}{$$ -500}
+{238}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 500}{-30}{$$ -500}
+{239}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{240}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -499}{514}{}
+{241}{Nie stać mnie na ten rejs.}{}{5}{$$ -499}{644}{}
+{242}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{243}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 500}{-20}{$$ -500}
+{244}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 500}{-22}{$$ -500}
+{245}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 500}{-24}{$$ -500}
+{246}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 500}{-26}{$$ -500}
+{247}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 500}{-30}{$$ -500}
+{248}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{249}{Ja płynąć tera.}{}{-4}{$$ -499}{514}{}
+{250}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -499}{644}{}
+{251}{Ja tu znowu być.}{}{-4}{}{0}{}
+{252}{Jak umiesz rachować, to wiesz, że będzie 550 monet.}{Jak umiesz rachować, to wiesz, że będzie 550 monet.}{}{}{}{}
+{253}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 550}{-20}{$$ -550}
+{254}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 550}{-22}{$$ -550}
+{255}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 550}{-24}{$$ -550}
+{256}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 550}{-26}{$$ -550}
+{257}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 550}{-30}{$$ -550}
+{258}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{259}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -549}{514}{}
+{260}{Nie stać mnie na ten rejs.}{}{5}{$$ -549}{644}{}
+{261}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{262}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 550}{-20}{$$ -550}
+{263}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 550}{-22}{$$ -550}
+{264}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 550}{-24}{$$ -550}
+{265}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 550}{-26}{$$ -550}
+{266}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 550}{-30}{$$ -550}
+{267}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{268}{Ja płynąć tera.}{}{-4}{$$ -549}{514}{}
+{269}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -549}{644}{}
+{270}{Ja tu znowu być.}{}{-4}{}{0}{}
+{271}{Jak umiesz rachować, to wiesz, że będzie 600 monet.}{Jak umiesz rachować, to wiesz, że będzie 600 monet.}{}{}{}{}
+{272}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 600}{-20}{$$ -600}
+{273}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 600}{-22}{$$ -600}
+{274}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 600}{-24}{$$ -600}
+{275}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 600}{-26}{$$ -600}
+{276}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 600}{-30}{$$ -600}
+{277}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{278}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -599}{514}{}
+{279}{Nie stać mnie na ten rejs.}{}{5}{$$ -599}{644}{}
+{280}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{281}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 600}{-20}{$$ -600}
+{282}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 600}{-22}{$$ -600}
+{283}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 600}{-24}{$$ -600}
+{284}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 600}{-26}{$$ -600}
+{285}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 600}{-30}{$$ -600}
+{286}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{287}{Ja płynąć tera.}{}{-4}{$$ -599}{514}{}
+{288}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -599}{644}{}
+{289}{Ja tu znowu być.}{}{-4}{}{0}{}
+{290}{Jak umiesz rachować, to wiesz, że będzie 650 monet.}{Jak umiesz rachować, to wiesz, że będzie 650 monet.}{}{}{}{}
+{291}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 650}{-20}{$$ -650}
+{292}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 650}{-22}{$$ -650}
+{293}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 650}{-24}{$$ -650}
+{294}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 650}{-26}{$$ -650}
+{295}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 650}{-30}{$$ -650}
+{296}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{297}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -649}{514}{}
+{298}{Nie stać mnie na ten rejs.}{}{5}{$$ -649}{644}{}
+{299}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{300}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 650}{-20}{$$ -650}
+{301}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 650}{-22}{$$ -650}
+{302}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 650}{-24}{$$ -650}
+{303}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 650}{-26}{$$ -650}
+{304}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 650}{-30}{$$ -650}
+{305}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{306}{Ja płynąć tera.}{}{-4}{$$ -649}{514}{}
+{307}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -649}{644}{}
+{308}{Ja tu znowu być.}{}{-4}{}{0}{}
+{309}{Jak umiesz rachować, to wiesz, że będzie 700 monet.}{Jak umiesz rachować, to wiesz, że będzie 700 monet.}{}{}{}{}
+{310}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 700}{-20}{$$ -700}
+{311}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 700}{-22}{$$ -700}
+{312}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 700}{-24}{$$ -700}
+{313}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 700}{-26}{$$ -700}
+{314}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 700}{-30}{$$ -700}
+{315}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{316}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -699}{514}{}
+{317}{Nie stać mnie na ten rejs.}{}{5}{$$ -699}{644}{}
+{318}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{319}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 700}{-20}{$$ -700}
+{320}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 700}{-22}{$$ -700}
+{321}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 700}{-24}{$$ -700}
+{322}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 700}{-26}{$$ -700}
+{323}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 700}{-30}{$$ -700}
+{324}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{325}{Ja płynąć tera.}{}{-4}{$$ -699}{514}{}
+{326}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -699}{644}{}
+{327}{Ja tu znowu być.}{}{-4}{}{0}{}
+{328}{Jak umiesz rachować, to wiesz, że będzie 750 monet.}{Jak umiesz rachować, to wiesz, że będzie 750 monet.}{}{}{}{}
+{329}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 750}{-20}{$$ -750}
+{330}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 750}{-22}{$$ -750}
+{331}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 750}{-24}{$$ -750}
+{332}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 750}{-26}{$$ -750}
+{333}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 750}{-30}{$$ -750}
+{334}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{335}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -749}{514}{}
+{336}{Nie stać mnie na ten rejs.}{}{5}{$$ -749}{644}{}
+{337}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{338}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 750}{-20}{$$ -750}
+{339}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 750}{-22}{$$ -750}
+{340}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 750}{-24}{$$ -750}
+{341}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 750}{-26}{$$ -750}
+{342}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 750}{-30}{$$ -750}
+{343}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{344}{Ja płynąć tera.}{}{-4}{$$ -749}{514}{}
+{345}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -749}{644}{}
+{346}{Ja tu znowu być.}{}{-4}{}{0}{}
+{347}{Jak umiesz rachować, to wiesz, że będzie 800 monet.}{Jak umiesz rachować, to wiesz, że będzie 800 monet.}{}{}{}{}
+{348}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 800}{-20}{$$ -800}
+{349}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 800}{-22}{$$ -800}
+{350}{Możemy już wypływać do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 800}{-24}{$$ -800}
+{351}{Możemy już wypływać do Kaladonu.}{}{5}{gv 1036 4,$$ 800}{-26}{$$ -800}
+{352}{Możemy już wypływać na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 800}{-30}{$$ -800}
+{353}{Możemy już wypływać na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{354}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -799}{514}{}
+{355}{Nie stać mnie na ten rejs.}{}{5}{$$ -799}{644}{}
+{356}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{357}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 800}{-20}{$$ -800}
+{358}{Ja do Asszszbury.}{}{-4}{gv 1036 2,$$ 800}{-22}{$$ -800}
+{359}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 800}{-24}{$$ -800}
+{360}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 800}{-26}{$$ -800}
+{361}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 800}{-30}{$$ -800}
+{362}{Ja na Wyspa Rośpaczy.}{}{-4}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{363}{Ja płynąć tera.}{}{-4}{$$ -799}{514}{}
+{364}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -799}{644}{}
+{365}{Ja tu znowu być.}{}{-4}{}{0}{}
+{366}{Jak umiesz rachować, to wiesz, że będzie 850 monet.}{Jak umiesz rachować, to wiesz, że będzie 850 monet.}{}{}{}{}
+{367}{Możemy już wypływać do Tarantu.}{}{5}{gv 1036 1,$$ 850}{-20}{$$ -850}
+{368}{Możemy już wypływać do Ashbury.}{}{5}{gv 1036 2,$$ 850}{-22}{$$ -850}
+{369}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 850}{-24}{$$ -850}
+{370}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 850}{-26}{$$ -850}
+{371}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 850}{-30}{$$ -850}
+{372}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{373}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -849}{514}{}
+{374}{Nie stać mnie na ten rejs.}{}{5}{$$ -849}{644}{}
+{375}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{376}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 850}{-20}{$$ -850}
+{377}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 850}{-22}{$$ -850}
+{378}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 850}{-24}{$$ -850}
+{379}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 850}{-26}{$$ -850}
+{380}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 850}{-30}{$$ -850}
+{381}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{382}{Ja płynąć tera.}{}{-4}{$$ -849}{514}{}
+{383}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -849}{644}{}
+{384}{Ja być tu potem.}{}{-4}{}{0}{}
+{385}{Jak umiesz rachować, to wiesz, że należy się 900 monet.}{Jak umiesz rachować, to wiesz, że należy się 900 monet.}{}{}{}{}
+{386}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 900}{-20}{$$ -900}
+{387}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 900}{-22}{$$ -900}
+{388}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 900}{-24}{$$ -900}
+{389}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 900}{-26}{$$ -900}
+{390}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 900}{-30}{$$ -900}
+{391}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{392}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -899}{514}{}
+{393}{Nie stać mnie na ten rejs.}{}{5}{$$ -899}{644}{}
+{394}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{395}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 900}{-20}{$$ -900}
+{396}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 900}{-22}{$$ -900}
+{397}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 900}{-24}{$$ -900}
+{398}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 900}{-26}{$$ -900}
+{399}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 900}{-30}{$$ -900}
+{400}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{401}{Ja płynąć tera.}{}{-4}{$$ -899}{514}{}
+{402}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -899}{644}{}
+{403}{Ja być tu potem.}{}{-4}{}{0}{}
+{404}{Jak umiesz rachować, to wiesz, że należy się 1000 monet.}{Jak umiesz rachować, to wiesz, że należy się 1000 monet.}{}{}{}{}
+{405}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
+{406}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
+{407}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
+{408}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
+{409}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
+{410}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{411}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -999}{514}{}
+{412}{Nie stać mnie na ten rejs.}{}{5}{$$ -999}{644}{}
+{413}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{414}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
+{415}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
+{416}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
+{417}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
+{418}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
+{419}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{420}{Ja płynąć tera.}{}{-4}{$$ -999}{514}{}
+{421}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -999}{644}{}
+{422}{Ja być tu potem.}{}{-4}{}{0}{}
+{423}{Jak umiesz rachować, to wiesz, że należy się 1100 monet.}{Jak umiesz rachować, to wiesz, że należy się 1100 monet.}{}{}{}{}
+{424}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
+{425}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
+{426}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
+{427}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
+{428}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
+{429}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{430}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -1099}{514}{}
+{431}{Nie stać mnie na ten rejs.}{}{5}{$$ -1099}{644}{}
+{432}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{433}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
+{434}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
+{435}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
+{436}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
+{437}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
+{438}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{439}{Ja płynąć tera.}{}{-4}{$$ -1099}{514}{}
+{440}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -1099}{644}{}
+{441}{Ja być tu potem.}{}{-4}{}{0}{}
+{442}{Jak umiesz rachować, to wiesz, że należy się 1200 monet.}{Jak umiesz rachować, to wiesz, że należy się 1200 monet.}{}{}{}{}
+{443}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
+{444}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
+{445}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
+{446}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
+{447}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
+{448}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{449}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -1199}{514}{}
+{450}{Nie stać mnie na ten rejs.}{}{5}{$$ -1199}{644}{}
+{451}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{452}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
+{453}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
+{454}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
+{455}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
+{456}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
+{457}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{458}{Ja płynąć tera.}{}{-4}{$$ -1199}{514}{}
+{459}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -1199}{644}{}
+{460}{Ja być tu potem.}{}{-4}{}{0}{}
+{461}{Jak umiesz rachować, to wiesz, że należy się 1300 monet.}{Jak umiesz rachować, to wiesz, że należy się 1300 monet.}{}{}{}{}
+{462}{Mogę już płynąć do Tarantu.}{}{5}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
+{463}{Mogę już płynąć do Ashbury.}{}{5}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
+{464}{Mogę już płynąć do Czarnokorzenia.}{}{5}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
+{465}{Mogę już płynąć do Kaladonu.}{}{5}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
+{466}{Mogę już płynąć na Wyspę Półogrów.}{}{5}{gv 1036 6,$$ 1300}{-30}{$$-1300}
+{467}{Mogę już płynąć na Wyspę Rozpaczy.}{}{5}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{468}{Zgoda, wypływajmy natychmiast.}{}{5}{$$ -1299}{514}{}
+{469}{Nie stać mnie na ten rejs.}{}{5}{$$ -1299}{644}{}
+{470}{Wrócę, jak tylko przygotuję się do podróży.}{}{5}{}{0}{}
+{471}{Ja do Tarant.}{}{-4}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
+{472}{Ja do Aszbrrry.}{}{-4}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
+{473}{Ja do Czarnykorzeń.}{}{-4}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
+{474}{Ja do Kalodom.}{}{-4}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
+{475}{Ja na Wyspa Półogra.}{}{-4}{gv 1036 6,$$ 1300}{-30}{$$ -1300}
+{476}{Ja na Wyspa Rospaczy.}{}{-4}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{477}{Ja płynąć tera.}{}{-4}{$$ -1299}{514}{}
+{478}{Ja nie mieć pieniędzy, ja chcieć płynąć staaatkiem.}{}{-4}{$$ -1299}{644}{}
+{479}{Ja być tu potem.}{}{-4}{}{0}{}
+{480}{Tyle to kosztuje.  Możesz płynąć lub nie... Mnie to nie obchodzi... No to jak?}{Tyle to kosztuje, paniusiu.  Możesz płynąć lub nie... Mnie to nie obchodzi...}{}{}{}{}
+{481}{Rozumiem.  ...Mógłbyś powtórzyć cenę?}{}{5}{}{44}{}
+{482}{F:}{}{5}{}{0}{}
+{483}{Eee...  Ile moneta?}{}{-4}{}{44}{}
+{484}{F:}{}{-4}{}{0}{}
+{485}{Masz w sobie coś, mój panie. Może przyniesiesz nam szczęście na morzu. Zgodzę się na 50 od głowy... tym razem... Ani monety mniej! To moja ostatnia oferta. Lepiej ją przyjmij, nim się rozmyślę.}{Masz w sobie coś, paniusiu. Może przyniesiesz nam szczęście na morzu. Zgodzę się na 50 od głowy... tym razem... Ani monety mniej! To moja ostatnia oferta. Lepiej ją przyjmij, nim się rozmyślę.}{}{}{}{}
+{486}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 1}{62}{}
+{487}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 2}{81}{}
+{488}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 3}{100}{}
+{489}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 4}{119}{}
+{490}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 5}{138}{}
+{491}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 6}{157}{}
+{492}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 7}{176}{}
+{493}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 8}{195}{}
+{494}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 9}{214}{}
+{495}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 10}{233}{}
+{496}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 11}{252}{}
+{497}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 12}{271}{}
+{498}{Dobry interes, kapitanie. Nie będziesz go żałował!}{}{5}{gv 1035 13}{290}{}
+{499}{F:}{}{5}{}{0}{}
+{500}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 1}{62}{}
+{501}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 2}{81}{}
+{502}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 3}{100}{}
+{503}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 4}{119}{}
+{504}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 5}{138}{}
+{505}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 6}{157}{}
+{506}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 7}{176}{}
+{507}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 8}{195}{}
+{508}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 9}{214}{}
+{509}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 10}{233}{}
+{510}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 11}{252}{}
+{511}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 12}{271}{}
+{512}{Mondry kapitan. Tera my mieć dobry interes!}{}{-4}{gv 1035 13}{290}{}
+{513}{F:}{}{-4}{}{0}{}
+{514}{A niech to! Nie masz pieniędzy na rejs! Jeśli przez to, że marnujesz mój czas, nie zdążę wypłynąć z odpowiednim pływem... dorwę cię... masz to jak w banku! A teraz wynocha z mojego statku!}{A niech to! Nie masz pieniędzy na rejs! Jeśli przez to, że marnujesz mój czas, nie zdążę wypłynąć z odpowiednim pływem... dorwę cię... masz to jak w banku! A teraz wynocha z mojego statku!}{}{}{}{re -5}
+{515}{E:}{}{5}{}{0}{}
+{516}{Wynocha z mojego statku! I nie wracaj, dopóki nie zdecydujesz się, gdzie chcesz płynąć.}{Wynocha z mojego statku! I nie wracaj, dopóki nie zdecydujesz się, gdzie chcesz płynąć.}{}{}{}{}
+{517}{Co?! Odbiło ci? Ten statek nigdy tam nie popłynie!}{Co?! Odbiło ci? Ten statek nigdy tam nie popłynie!}{}{}{}{}
+{518}{Cóż... no to może gdzie indziej...}{}{5}{}{27}{}
+{519}{Czy mógłbyś mi powiedzieć, gdzie jest Czarnokorzeń?}{}{5}{}{535}{}
+{520}{Ech! Przez tę przeklętą kolej parową mój statek nie jest już w Ashbury potrzebny! Ten diabelski wynalazek jeszcze będzie moją zgubą! Zapamiętaj moje słowa!}{Ech! Przez tę przeklętą kolej parową mój statek nie jest już w Ashbury potrzebny! Ten diabelski wynalazek jeszcze będzie moją zgubą! Zapamiętaj moje słowa!}{}{}{}{}
+{521}{Może więc lepiej popłynąć gdzie indziej...}{}{5}{}{27}{}
+{522}{Czy mógłbyś mi powiedzieć, gdzie jest Ashbury?}{}{5}{}{524}{}
+{523}{E:}{}{1}{}{0}{}
+{524}{Dokładnie tu. [Wskazuje punkt na twojej mapie.]}{Dokładnie tu.  [Wskazuje punkt na twojej mapie.]}{}{}{}{mm 8}
+{525}{Czy mogę wykupić rejs do innego miejsca?}{}{5}{}{27}{}
+{526}{E:}{}{1}{}{0}{}
+{527}{Thanatos! Nie znajdziesz tu nikogo aż tak głupiego, żeby tam płynąć!  Spróbuj w Czarnokorzeniu. Tam pełno jest zdesperowanych głupców!}{Thanatos! Nie znajdziesz tu nikogo aż tak głupiego, żeby tam płynąć! Spróbuj w Czarnokorzeniu.  Tam pełno jest zdesperowanych głupców!}{}{}{}{}
+{529}{Czy mogę w takim razie wykupić rejs gdzie indziej?}{}{5}{}{27}{}
+{530}{Eee... Ja płynąć łódką?}{}{-4}{}{608}{}
+{531}{E:}{}{1}{}{0}{}
+{532}{Oczywiście. Pozwól, że spojrzę na twoją mapę...}{Oczywiście. Pozwól, że spojrzę na twoją mapę...}{}{}{}{}
+{533}{[Pokaż mu swoją mapę]}{}{5}{}{535}{}
+{534}{F:}{}{1}{}{0}{}
+{535}{O, tu. [Wskazuje miejsce na twojej mapie.]}{O, tu. [Wskazuje miejsce na twojej mapie.]}{}{}{}{mm 3}
+{536}{Czy mogę płynąć gdzie indziej?}{}{5}{}{27}{}
+{537}{E:}{}{1}{}{0}{}
+{538}{Thanatos? Odbiło ci? Ten statek nigdy tam nie popłynie!}{Thanatos? Odbiło ci? Ten statek nigdy tam nie popłynie!}{}{}{}{}
+{539}{Czy mogę w takim razie wykupić rejs gdzie indziej?}{}{5}{}{27}{}
+{540}{Eee... Ja płynąć łódką?}{}{-4}{}{608}{}
+{541}{E:}{}{1}{}{0}{}
+{542}{Wyspa Rozpaczy? Jeśli masz choć trochę rozumu, unikaj lądowania na tej skale!}{Wyspa Rozpaczy? Jeśli masz choć trochę rozumu, unikaj lądowania na tej skale!}{}{}{}{}
+{543}{Dlaczego? Co to za miejsce?}{}{5}{}{545}{}
+{544}{E:}{}{1}{}{0}{}
+{545}{Powiadają, że nikt z próbujących opuścić tę wyspę nie przeżył. Poranny przypływ wyrzuca ciała śmiałków na brzeg...}{Powiadają, że nikt z próbujących opuścić tę wyspę nie przeżył. Poranny przypływ wyrzuca ciała śmiałków na brzeg...}{}{}{}{}
+{546}{Ojej... Czy w takim razie mogę zamówić rejs do innego portu?}{}{5}{}{27}{}
+{547}{Naprawdę muszę się dostać na tę wyspę.}{}{5}{}{647}{}
+{548}{Wyduś to wreszcie! Nie mogę czekać tu cały dzień, aż skończysz się gapić!}{Wyduś to wreszcie! Nie mogę czekać tu cały dzień, aż skończysz się gapić!}{}{}{}{}
+{549}{Chcę wykupić rejs na twoim statku.}{}{5}{}{555}{}
+{550}{Szukam kogoś, kto przewiózłby mnie na Wyspę Rozpaczy.}{}{5}{lf8 0, ss 5, ss -6}{542}{}
+{551}{Szukam kogoś, kto przewiózłby mnie na Wyspę Rozpaczy.}{}{5}{lf8 1, ss 5, ss -6}{654}{}
+{552}{Szukam kogoś, kto przewiózłby mnie na Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{553}{Szukam kogoś, kto przewiózłby mnie na Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{554}{Szukam kogoś, kto przewiózłby mnie do Kaladonu.}{}{5}{lf4 0, ss 12, ss -12}{555}{}
+{555}{Nie mam dla ciebie czasu! Muszę rozładować statek, a ty mi zawadzasz.  Przyjdź później.}{Nie mam dla ciebie czasu! Muszę rozładować statek, a ty mi zawadzasz. Przyjdź później.}{}{}{}{}
+{556}{E:}{}{1}{}{0}{}
+{557}{S:}{}{1}{}{0}{re 2}
+{558}{I:}{}{1}{}{0}{re -5}
+{559}{A jakże... Udało ci się zobaczyć tę wielką żelazną bestię... pociąg?}{A jakże... Udało ci się zobaczyć tę wielką żelazną bestię... pociąg?}{}{}{}{}
+{560}{Udało mi się go zobaczyć. To prawdziwy cud nowoczesnej mechaniki.}{}{5}{}{566}{}
+{561}{Udało mi się go zobaczyć. Ale większość czasu upłynęła mi w Wellingtonie.}{}{5}{}{575}{}
+{562}{Nie, brakowało mi czasu. Podobno doskonale się nim podróżuje.}{}{5}{}{571}{}
+{563}{Taa. Ja widzieć. Duży... i huczy! }{}{-4}{}{566}{}
+{564}{Nie. Ja nie widzieć pociong. Mówią on dobra jazda.}{}{-4}{}{571}{}
+{565}{E:}{}{1}{}{0}{}
+{566}{A jakże, a jakże. Ale nie daje takiego poczucia przygody jak żeglowanie po otwartym morzu. Przynajmniej nie dla mnie.}{A jakże, a jakże. Ale nie daje takiego poczucia przygody jak żeglowanie po otwartym morzu. Przynajmniej nie dla mnie.}{}{}{}{}
+{567}{Ale zapewnia masom bezpieczną i wygodną podróż.}{}{5}{}{571}{}
+{568}{W pełni się z tobą zgadzam. Mogę wykupić u ciebie rejs?}{}{5}{}{27}{}
+{569}{Taa... Ja płynąć łódką?}{}{-4}{}{608}{}
+{570}{E:}{}{1}{}{0}{}
+{571}{O ile w pobliżu nie ma magów... nie. Według mnie długie dystanse najlepiej pokonywać pod żaglami.}{O ile w pobliżu nie ma magów... nie. Według mnie długie dystanse najlepiej pokonywać pod żaglami.}{}{}{}{}
+{572}{Rozumiem twój punkt widzenia. Mogę wykupić u ciebie rejs?}{}{5}{}{27}{}
+{573}{E:}{}{1}{}{0}{}
+{574}{Taa... Ja płynąć łódką?}{}{-4}{}{608}{}
+{575}{Widzę, że umiesz docenić to, co wartościowe...}{Widzę, że umiesz docenić to, co wartościowe...}{}{}{}{}
+{576}{Zaiste... Czy mogę wykupić rejs twoim statkiem?}{}{5}{}{27}{}
+{577}{E:}{}{1}{}{0}{}
+{578}{Ashbury... To dość spokojne miejsce. Chyba najbardziej interesujący jest tam nawiedzony zamek.}{Ashbury... To dość spokojne miejsce. Chyba najbardziej interesujący jest tam nawiedzony zamek.}{}{}{}{}
+{579}{Nawiedzony zamek? A gdzie on jest?}{}{5}{}{584}{}
+{580}{Tak. To było przeżycie. Mogę wykupić u ciebie rejs?}{}{5}{}{27}{}
+{581}{Gdzie to?}{}{-4}{}{584}{}
+{582}{Taa... Ja płynąć łódką?}{}{-4}{}{608}{}
+{583}{E:}{}{1}{}{0}{}
+{584}{Spytaj w mieście. Wytłumaczą ci, jak tam trafić.}{Spytaj w mieście. Wytłumaczą ci, jak tam trafić.}{}{}{}{}
+{585}{Może później. Szukam możliwości wykupienia rejsu statkiem.}{}{5}{}{27}{}
+{586}{E:}{}{1}{}{0}{}
+{587}{Taa... Ja płynąć łódką?}{}{-4}{}{608}{}
+{588}{A jakże! Nie znajdziesz lepszego statku niż zbudowany tutaj, w Czarnokorzeniu... Ba, właśnie tu zbudowano ten statek. Nigdy nie pływałem lepszym...}{A jakże! Nie znajdziesz lepszego statku niż zbudowany tutaj, w Czarnokorzeniu... Ba, właśnie tu zbudowano ten statek. Nigdy nie pływałem lepszym...}{}{}{}{}
+{589}{Wygląda na całkiem solidny. Mogę wykupić rejs tym statkiem?}{}{5}{}{27}{}
+{590}{E:}{}{1}{}{0}{}
+{591}{Wygląda na dość nowy. Długo go masz?}{}{5}{re -80}{592}{re +5}
+{592}{Pływa po morzu już prawie 8 lat. Staram się utrzymywać go w doskonałym stanie. Masz dobre oko, skoro dostrzegasz jego jakość.}{Pływa po morzu już prawie 8 lat. Staram się utrzymywać go w doskonałym stanie. Masz dobre oko, skoro dostrzegasz jego jakość.}{}{}{}{}
+{593}{Dobrze o niego dbasz. Mogę wykupić u ciebie rejs?}{}{5}{}{27}{}
+{594}{E:}{}{1}{}{0}{}
+{595}{Większość przybywa odwiedzić świątynię. To centrum religijne Panarii. }{Większość przybywa odwiedzić świątynię. To centrum religijne Panarii. }{}{}{}{}
+{596}{Tak. Pewnie widujesz wielu pielgrzymów.}{}{5}{}{599}{}
+{597}{Aha... Ty wozić tam dużo piegrzym?}{}{-4}{}{599}{}
+{598}{E:}{}{1}{}{0}{}
+{599}{Pielgrzymów... ostatnimi czasy niewielu. Za to, jak sądzę, sporo tam głupców, którzy chcą tylko pogapić się na jej przepych.}{Pielgrzymów... ostatnimi czasy niewielu. Za to, jak sądzę, sporo tam głupców, którzy chcą tylko pogapić się na jej przepych.}{}{}{}{}
+{600}{Rozumiem, że nie jesteś gorliwym wyznawcą?}{}{5}{}{603}{}
+{601}{Taa... ładna. Ty nie lubić Panarii?}{}{-4}{}{603}{}
+{602}{E:}{}{1}{}{0}{}
+{603}{Morze... to moja bogini. Ma wszystko, czego człowiekowi potrzeba. Wyznawcy Panarii [milknie na chwilę i spluwa za burtę] nie mają nic do zaoferowania komuś takiemu jak ja...}{Morze... to moja bogini. Ma wszystko, czego człowiekowi potrzeba. Wyznawcy Panarii [milknie na chwilę i spluwa za burtę] nie mają nic do zaoferowania komuś takiemu jak ja...}{}{}{}{}
+{604}{Wiem, o co ci chodzi. Mogę wykupić u ciebie rejs?}{}{5}{}{27}{}
+{605}{Szkoda... Czy mogę wykupić rejs twoim statkiem?}{}{5}{}{27}{}
+{606}{Taa... Ja płynąć łódką?}{}{-4}{}{608}{}
+{607}{E:}{}{1}{}{0}{}
+{608}{Nie, nie. Obawiam się, że nie mogę cię tak po prostu zabrać. Na pokład mojego pięknego statku wchodzą tylko płacący pasażerowie.}{Nie, nie. Obawiam się, że nie mogę cię tak po prostu zabrać. Na pokład mojego pięknego statku wchodzą tylko płacący pasażerowie.}{}{}{}{}
+{609}{Ja zapłacić!}{}{-4}{ss-4}{619}{}
+{610}{Ja zapłacić!}{}{-4}{ss7, ss-11}{619}{}
+{611}{Ja zapłacić!}{1}{-4}{ss5, ss-6}{621}{}
+{612}{Ja zapłacić!}{0}{-4}{ss5, ss-6}{-37}{}
+{613}{Ja zapłacić!}{0}{-4}{ss12, lf4 0}{-37}{}
+{614}{Ja zapłacić!}{1}{-4}{ss12, ss-12, lf4 0}{621}{ss 13}
+{615}{Ja zapłacić!}{1}{-4}{ss13, lf4 0}{621}{}
+{616}{Ja zapłacić!}{}{-4}{lf 6 0, qa1143 2}{621}{}
+{617}{Ja zapłacić!}{}{-4}{ss13, lf4 1}{695}{}
+{618}{E:}{}{1}{}{0}{}
+{619}{Och! Teraz rozumiem... (Biedny głupol.) Chyba jednak nie..}{Och!  Teraz rozumiem... (Co za durna baba!)  Chyba jednak nie...}{}{}{}{}
+{620}{E:}{}{1}{}{0}{}
+{621}{Och! Teraz rozumiem... (Biedny głupol.) Chcesz odpracować opłatę podczas rejsu! Cóż... wydajesz się być dość silny.  Myślę, że możesz zapracować na przeprawę. Właśnie wypływam do Kaladonu. Jeśli możesz wyruszyć natychmiast, to pozwolę ci odpracować swoją przeprawę po drodze.}{Och! Teraz rozumiem...  (Co za głupia baba!) Chcesz odpracować opłatę podczas rejsu! Cóż...  wydajesz się być dość silna, a kuk ucieszy się z pomocy w kambuzie. Chyba nawet taka ciemnota jak ty poradzi sobie z myciem garów... [z wahaniem] No dobrze, możesz odpracować swoją przeprawę po drodze. Właśnie wypływam do Kaladonu.   Możesz płynąć natychmiast?}{}{}{}{}
+{622}{Uch... Dobra. Ja tera płynonć.}{1}{-4}{ss13}{-26}{}
+{623}{Uch... Dobra. Ja tera płynonć.}{0}{-4}{ss13}{-26}{}
+{624}{Uch... Ja tera płynonć.}{0}{-4}{ss12, ss-12}{665}{ss 13}
+{625}{Uch... Płynonć Wyspa Półogra?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{626}{Uch... Płynonć Wyspa Rospaczy?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{627}{Uch... Płynonć Wyspa Rospaczy?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{628}{Uch... Płynonć do Czarnykorzeń?}{}{-4}{lf3 0}{700}{}
+{629}{Och! Teraz rozumiem... (Biedny głupol.) Chcesz odpracować opłatę podczas rejsu! ...Cóż...  wydajesz się być dość silny. Myślę, że możesz zapracować na przeprawę. Właśnie wypływam do Kaladonu. Jeśli możesz wyruszyć natychmiast, to pozwolę ci odpracować swoją przeprawę po drodze.}{Och! Teraz rozumiem...  chcesz odpracować opłatę podczas rejsu! ...Cóż...  chyba mogłabyś być, um... pomocna. Może mogłabyś "popracować" podczas rejsu. Jeśli wiesz co mam na myśli. Właśnie wypływam do Kaladonu. Możesz zapłacić za rejs zajmując się mną i moją załogą. [Wygląda jakby spieszyło mu się wypływać] Możesz ruszać natychmiast?}{}{}{}{}
+{630}{Uch... Dobra. Ja tera płynonć.}{1}{-4}{ss13}{-26}{}
+{631}{Uch... Dobra. Ja tera płynonć.}{0}{-4}{ss13}{-26}{re +10}
+{632}{Uch... Ja tera płynonć.}{0}{-4}{ss12, ss-12}{665}{ss 13, re +10}
+{633}{Uch... Płynonć Wyspa Półogra?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{634}{Uch... Płynonć Wyspa Rospaczy?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{635}{Uch... Płynonć Wyspa Rospaczy?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{636}{Uch... Płynonć do Czarnykorzeń?}{}{-4}{lf 3 0}{700}{}
+{637}{Och! Teraz rozumiem... (Biedny głupol.) Chcesz odpracować opłatę podczas rejsu! ...Cóż... wydajesz się być dość silny. Myślę, że możesz zapracować na przeprawę. Właśnie wypływam na Wyspę Półogrów. Jeśli możesz wyruszyć natychmiast, to pozwolę ci odpracować swoją przeprawę po drodze.}{Och! Teraz rozumiem... (Co za głupia baba!) chcesz odpracować opłatę podczas rejsu! ...Cóż... wydajesz się być dość silna, a kuk ucieszy się z pomocy w kambuzie. Chyba nawet taka ciemnota jak ty poradzi sobie z myciem garów... [z wahaniem] No dobrze, możesz odpracować swoją przeprawę po drodze. Właśnie wypływam na Wyspę Półogrów. Możesz płynąć natychmiast?}{}{}{}{}
+{638}{Uch... Dobra. Ja tera płynonć.}{}{-4}{}{-30}{}
+{639}{E:}{}{1}{}{0}{}
+{640}{Wyspa Rozpaczy? Nikt nie jest na tyle szalony, żeby tam płynąć. Nikt stamtąd nie wraca żywy! Chcesz płynąć do Kaladonu czy nie?}{Wyspa Rozpaczy? Nikt nie jest na tyle szalony, żeby tam płynąć. Nikt stamtąd nie wraca żywy! Chcesz płynąć do Kaladonu czy nie?}{}{}{}{}
+{641}{Uch... Dobra. Ja tera płynonć.}{}{-4}{ss13}{-26}{}
+{642}{Płynonć Wyspa Rospaczy!}{}{-4}{ss5, ss-6}{647}{}
+{643}{E:}{}{1}{}{0}{}
+{644}{Jak cię nie stać na podróż, to i mnie nie stać, żeby cię zabrać. Wróć, jak będziesz mieć monety... Żegnaj.}{Jak cię nie stać na podróż, to i mnie nie stać, żeby cię zabrać. Wróć, jak będziesz mieć monety... Żegnaj.}{}{}{}{}
+{645}{Ja zapłacić, ja zapłacić!}{}{-4}{}{608}{}
+{646}{E:}{}{1}{}{0}{}
+{647}{Ty naprawdę jesteś stuknięty! Cóż... spróbuj w Ashbury. Może znajdziesz tam kogoś równie stukniętego. Grrr... A teraz skończ marnować mój czas!}{Ty naprawdę jesteś stuknięta! Cóż... spróbuj w Ashbury. Może znajdziesz tam kogoś równie stukniętego. Grrr... A teraz skończ marnować mój czas!}{}{}{}{}
+{648}{Czy zabierzesz mnie do Ashbury?}{}{5}{}{520}{}
+{649}{Uch... Ty wieźć mnie do Ashbury?}{}{-4}{}{651}{}
+{650}{E:}{}{1}{}{0}{}
+{651}{Ech! Przez tę przeklętą kolej parową mój statek nie jest już w Ashbury potrzebny! Ten diabelski wynalazek jeszcze będzie moją zgubą! Zapamiętaj moje słowa!}{Ech! Przez tę przeklętą kolej parową mój statek nie jest już w Ashbury potrzebny! Ten diabelski wynalazek jeszcze będzie moją zgubą! Zapamiętaj moje słowa!}{}{}{}{}
+{652}{E:}{}{1}{}{0}{}
+{653}{Gdzie być Ashbury?}{}{-4}{}{698}{}
+{654}{Wyspa Rozpaczy? Jeśli masz choć trochę rozumu, unikaj lądowania na tej skale!}{Wyspa Rozpaczy? Jeśli masz choć trochę rozumu, unikaj lądowania na tej skale!}{}{}{}{}
+{655}{Ojej... Czy w takim razie mogę zamówić rejs do innego portu?}{}{5}{}{27}{}
+{656}{Naprawdę muszę się dostać na tę wyspę.}{}{5}{gf2470 0}{661}{}
+{657}{Naprawdę muszę się dostać na tę wyspę.}{}{5}{gf2470 1}{668}{}
+{658}{Płynonć Wyspa Rospaczy!}{}{-4}{gf2470 0}{661}{}
+{659}{Płynonć Wyspa Rospaczy!}{}{-4}{gf2470 1}{668}{}
+{660}{E:}{}{1}{}{0}{}
+{661}{Idź pogadaj z Teachem. Jest kapitanem drugiego statku zacumowanego tutaj. Podejrzewam, że byłby na tyle szalony, by ryzykować swój statek... i własną skórę!}{Idź pogadaj z Teachem. Jest kapitanem drugiego statku zacumowanego tutaj. Podejrzewam, że byłby na tyle szalony, by ryzykować swój statek... i własną skórę!}{}{}{}{}
+{662}{Dziękuję, tak zrobię.}{}{5}{}{0}{}
+{663}{Uch... Dobra. Dzienki.}{}{-4}{}{0}{}
+{664}{E:}{}{1}{}{0}{}
+{665}{Rozumiesz, prawda? [Podnosi głos, gestykulując rękami.] Zabiorę cię do Kaladonu. Ale musisz pracować dla mnie i mojej załogi.}{Rozumiesz, prawda? [Podnosi głos, gestykulując rękami.] Zabiorę cię do Kaladonu. Ale musisz pracować dla mnie i mojej załogi.}{}{}{}{}
+{666}{Uch... Taa. Ja pracować. Ja płynonć statek... tera.}{}{-4}{}{-26}{}
+{667}{F:}{}{1}{}{0}{}
+{668}{Uparciuch z ciebie, co? Kapitan Teach znał tę trasę. Ale teraz już nie. Biedny drań dał się zabić. Co za strata.}{Uparciuch z ciebie, co? Kapitan Teach znał tę trasę. Ale teraz już nie. Biedny drań dał się zabić. Co za strata.}{}{}{}{}
+{669}{Co się stało?}{}{5}{}{672}{}
+{670}{Co być?}{}{-4}{}{672}{}
+{671}{E:}{}{1}{}{0}{}
+{672}{Nie wiem dokładnie. Ponoć pokłócił się z jakimś nieznajomym o pieniądze. Teach był z tych nieokrzesanych typów, ot co. Prędzej czy później musiało do tego dojść. Cholernie szkoda, moim zdaniem.}{Nie wiem dokładnie. Ponoć pokłócił się z jakimś nieznajomym o pieniądze. Teach był z tych nieokrzesanych typów, ot co. Prędzej czy później musiało do tego dojść. Cholernie szkoda, moim zdaniem.}{}{}{}{}
+{673}{Czy znasz kogoś innego, kto mógłby mnie zabrać na tę wyspę?}{}{5}{}{677}{}
+{674}{Muszę się tam dostać!}{}{5}{}{677}{}
+{675}{Jak ja tera dostać się na wysypka?}{}{-4}{}{677}{}
+{676}{E:}{}{1}{}{0}{}
+{677}{Cóż... z Teachem nieraz gadaliśmy... przy paru kielichach w tawernie. Powiedział mi, jak tam dopłynąć. Może zdołałbym cię tam zabrać. Ale będzie cię to kosztować. Na pewno będzie cię kosztować...}{Cóż... z Teachem nieraz gadaliśmy... przy paru kielichach w tawernie. Powiedział mi, jak tam dopłynąć. Może zdołałbym cię tam zabrać. Ale będzie cię to kosztować. Na pewno będzie cię kosztować...}{}{}{}{}
+{678}{Ile?}{}{5}{}{681}{}
+{679}{Ile moneta?}{}{-4}{}{681}{}
+{680}{F:}{}{1}{}{0}{}
+{681}{[Przygląda ci się uważnie.] Prosisz mnie o niebezpieczną rzecz, mój panie. Teach był jedynym draniem, jakiego znałem, który miał dość hartu ducha, by powrócić z tej przeklętej wyspy żywy...}{[Przygląda ci się uważnie.] Prosisz mnie o niebezpieczną rzecz, paniusiu. Teach był jedynym draniem, jakiego znałem, który miał dość hartu ducha, by powrócić z tej przeklętej wyspy żywy...}{}{}{}{}
+{682}{Ile!}{}{5}{}{685}{}
+{683}{Ile moneta!}{}{-4}{}{685}{}
+{684}{F:}{}{1}{}{0}{}
+{685}{Za narażenie statku, własnego życia i mojej załogi... pięć tysięcy monet. Ani jednej mniej.}{Za narażenie statku, własnego życia i mojej załogi... pięć tysięcy monet. Ani jednej mniej.}{}{}{}{}
+{686}{To niedorzeczne!}{}{5}{}{691}{}
+{687}{To rozbój w biały dzień! W porządku! Masz tu monety. Ruszajmy w drogę!}{}{5}{$$5000}{-32}{$$ -5000}
+{688}{Za drogo!}{}{-4}{}{691}{}
+{689}{Och! Dużo... [Chwila zastanowienia.] Dobra. Masz. My płynonć.}{}{-4}{$$5000}{-32}{$$ -5000}
+{690}{F:}{}{1}{}{0}{}
+{691}{To moja jedyna propozycja. Wątpię, by udało ci się znaleźć lepszą. Więc jak będzie?}{To moja jedyna propozycja. Wątpię, by udało ci się znaleźć lepszą. Więc jak będzie?}{}{}{}{}
+{692}{W porządku! Masz tu monety. Ruszajmy w drogę!}{}{5}{$$5000}{-32}{$$ -5000}
+{693}{[Zastanawiasz się.] Dobra. Masz. My tera płynonć.}{}{-4}{$$5000}{-32}{$$ -5000}
+{694}{F:}{}{1}{}{0}{}
+{695}{Och! Teraz rozumiem... (Biedny głupol.) Chcesz odpracować podróż podczas rejsu! Cóż...  wydajesz się być dość silny.  Myślę, że możesz zapracować na przeprawę. Właśnie wypływam do Tarantu. Jeśli możesz wyruszyć natychmiast, to pozwolę ci odpracować swoją przeprawę po drodze.}{Och! Teraz rozumiem...  Chcesz odpracować opłatę podczas rejsu! Cóż... chyba mogłabyś być, um... pomocna. Może mogłabyś "popracować" podczas rejsu. Jeśli wiesz co mam na myśli. Właśnie wypływam do Tarantu. Możesz zapłacić za rejs zajmując się mną i moją załogą. Możesz płynąć natychmiast, paniusiu?}{}{}{}{}
+{696}{Uch... Dobra. Ja tera płynonć.}{}{-4}{}{-20}{}
+{697}{E:}{}{1}{}{0}{}
+{698}{Dokładnie tu. [Wskazuje punkt na twojej mapie.]}{Dokładnie tu.  [Wskazuje punkt na twojej mapie.]}{}{}{}{mm 8}
+{699}{E:}{}{1}{}{0}{}
+{700}{Co?! Odbiło ci? Ten statek nigdy tam nie popłynie!}{Co?! Odbiło ci? Ten statek nigdy tam nie popłynie!}{}{}{}{}
+{701}{Gdzie być Czarnykorzeń?}{}{-4}{}{703}{}
+{702}{E:}{}{1}{}{0}{}
+{703}{O, tu. [Wskazuje miejsce na twojej mapie.]}{O, tu. [Wskazuje miejsce na twojej mapie.]}{}{}{}{mm 3}
+{704}{E:}{}{1}{}{0}{}
+{705}{Ech... pływ sprzyja wypłynięciu. Możesz już ruszać?}{Ech... pływ sprzyja wypłynięciu. Możesz już ruszać?}{}{}{}{}
+{706}{Tak, mogę ruszać.}{}{5}{lf6 1}{-26}{}
+{707}{Tak, mogę ruszać.}{}{5}{lf15 1}{-22}{}
+{708}{Uch... Ta. My tera płynonć.}{}{-4}{lf6 1}{-26}{}
+{709}{Uch... Ta. My tera płynonć.}{}{-4}{lf15 1}{-22}{}
+{710}{F:}{}{1}{}{0}{}
+{711}{Ech... płynę właśnie w tamtą stronę. Warunki pracy takie same jak podczas poprzedniego rejsu... Co ty na to?}{Ech... płynę właśnie w tamtą stronę. Warunki pracy takie same jak podczas poprzedniego rejsu... Co ty na to?}{}{}{}{}
+{712}{Uch... Dobra. Ja tera płynonć.}{}{-4}{}{-20}{}
+{713}{F:}{}{1}{}{0}{}
+

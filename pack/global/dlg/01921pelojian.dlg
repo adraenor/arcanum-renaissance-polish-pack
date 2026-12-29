@@ -1,0 +1,38 @@
+{1}{Witaj, wędrowcze. Długo oczekiwałem na twoje przybycie.}{Witaj, wędrowczyni. Długo oczekiwałem na twoje przybycie.}{}{}{}{qu1139 4}
+{2}{Co? Co masz na myśli?}{}{5}{}{5}{}
+{3}{Hee? Co ty myśleć?}{}{-4}{}{5}{}
+{5}{Znaki wędrowcze, znaki. Odczytywałeś je wszystkie, prawda? Malowidło Oświecenia, Poezje Wędrowca, przedmioty, które tu dzisiaj poskładałeś... wszystko to były znaki zostawione dla ciebie przeze mnie. Ale to były także znaki i dla mnie... bym cię rozpoznał, gdy przybędziesz.}{Znaki, podróżniczko, znaki. Odczytywałaś je wszystkie, prawda? Malowidło Oświecenia, Poezje Wędrowca, przedmioty, które tu dzisiaj poskładałaś... wszystko to były znaki zostawione dla ciebie przeze mnie. Ale to były także znaki i dla mnie... abym cię rozpoznał, gdy przybędziesz.}{}{}{}{}
+{6}{Tak więc wiedziałeś? Przez cały ten czas po prostu na mnie czekałeś?}{}{5}{}{9}{}
+{7}{Uch... ty czekać tutaj na mnie ciągle?}{}{-4}{}{9}{}
+{9}{Tak, panie. Zostałem obdarzony darem przewidywania przyszłości. Wiedziałem, że przyjdzie taki dzień, kiedy będziesz potrzebować mojej pomocy. Tak więc jestem tutaj, jak i ty. Czy mogę ci pomóc?}{Tak, pani. Zostałem obdarzony darem przewidywania przyszłości. Wiedziałem, że przyjdzie taki dzień, kiedy będziesz potrzebować ode mnie odpowiedzi. Tak więc jestem tutaj, jak i ty. Pytaj, a moje odpowiedzi będą tak dokładne, jak to tylko w mojej mocy.}{}{}{}{}
+{10}{Tak się składa, że mam kilka pytań...}{}{5}{}{16}{}
+{11}{Mieć mnóstwo dużo pytań!}{}{-4}{}{16}{}
+{16}{A ja uczynię wszystko, aby na nie odpowiedzieć...}{A ja uczynię wszystko, aby na nie odpowiedzieć...}{}{}{}{}
+{17}{Gdzie znajdują się Ruiny Vendigroth?}{}{5}{}{25}{lf1 1}
+{18}{Czy możesz mi coś opowiedzieć o Urządzeniu z Vendigroth?}{}{5}{}{36}{}
+{19}{Nie rozumiem. Jaką rolę w tym wszystkim odgrywam?}{}{5}{}{42}{}
+{20}{Jeśli potrafisz przewidywać przyszłość, to jak się to wszystko zakończy...?}{}{5}{}{45}{}
+{21}{Myślę, że to wszystko. Dziękuję ci, Pelojianie.}{}{5}{lf1 1}{48}{}
+{22}{Gdzie ruiny Vendigroth?}{}{-4}{}{25}{}
+{23}{Ja musieć iść!}{}{-4}{}{48}{}
+{25}{Ruiny Vendigroth? Bardzo łatwo tam trafić, wędrowcze. [Widmo pokazuje na mapie lokalizację ruin.] Miejsce wielkiego smutku. Miejsce śmierci.}{Ruiny Vendigroth? Bardzo łatwo tam trafić, wędrowczyni. [Widmo pokazuje na mapie lokalizację ruin.] Miejsce wielkiego smutku. Miejsce śmierci.}{}{}{}{mm 22}
+{26}{Co możesz mi powiedzieć o tym miejscu?}{}{5}{}{30}{}
+{27}{Mam jeszcze kilka pytań...}{}{5}{}{16}{}
+{28}{Mieć więcej pytań!}{}{-4}{}{16}{}
+{30}{Vendigroth było niezwykłym miejscem. I w waszych czasach są cuda... ale powiadam ci, Vendigroth było miastem dziwów i cudów. To coś, co wy nazywacie technologią... ludzie z Vendigroth opanowali ją długo przed krasnoludami. Nie mogę znaleźć słów, aby opisać te wszystkie rzeczy, które stworzyli...}{Vendigroth było niezwykłym miejscem. I w waszych czasach są cuda... ale powiadam ci, Vendigroth było miastem dziwów i cudów. To coś, co wy nazywacie technologią... ludzie z Vendigroth opanowali ją długo przed krasnoludami. Nie mogę znaleźć słów, aby opisać te wszystkie rzeczy, które stworzyli...}{}{}{}{}
+{31}{Ale wtedy rozzłościł się na nich Arronax. Czuł lęk przed techniką...}{}{5}{}{33}{}
+{33}{Tak, tak... właśnie dlatego ich zniszczył. Wędrowcze, poruszaj się ostrożnie w starych ruinach Vendigroth. Ciągle słychać, jak krew mieszkańców tego miasta woła o odpłatę... o zemstę. To złe miejsce. Wypaczone przez ból i wściekłość. Twoja podróż nie będzie łatwa.}{Tak, tak... właśnie dlatego ich zniszczył. Wędrowczyni, poruszaj się ostrożnie w starych ruinach Vendigroth. Ciągle słychać, jak krew mieszkańców tego miasta woła o odpłatę... o zemstę. To złe miejsce. Wypaczone przez ból i wściekłość. Twoja podróż nie będzie łatwa.}{}{}{}{}
+{34}{Mam jeszcze kilka pytań...}{}{5}{}{16}{}
+{36}{Było to urządzenie stworzone, by go zniszczyć. I naprawdę by go zniszczyło, wędrowcze. Jeśli jakakolwiek machina może być określona mianem złej, to nic na to bardziej nie zasługiwało niż ta maszyna z Vendigroth...}{Było to urządzenie stworzone, by go zniszczyć. I naprawdę by go zniszczyło, wędrowczyni. Jeśli jakakolwiek machina może być określona mianem złej, to nic na to bardziej nie zasługiwało niż ta maszyna z Vendigroth...}{}{}{}{}
+{37}{Co dokładnie robi?}{}{5}{}{39}{}
+{39}{Ujmując rzecz najprościej, oddziela na zawsze duszę od tego świata. Jeśli jakaś osoba zostałaby nim zabita, już nigdy nie mogłaby wrócić do świata żywych. To prawdziwa i ostateczna śmierć... ostatni krok w mrocznej podróży...}{Ujmując rzecz najprościej, oddziela na zawsze duszę od tego świata. Jeśli jakaś osoba zostałaby nim zabita, już nigdy nie mogłaby wrócić do świata żywych. To prawdziwa i ostateczna śmierć... ostatni krok w mrocznej podróży...}{}{}{}{}
+{40}{Mam jeszcze kilka pytań...}{}{5}{}{16}{}
+{42}{Dziwną jest twoja rola. Z jednej strony można by powiedzieć, że jesteś tylko marionetką w rękach przeznaczenia. Taką, która musi posłusznie grać, co jej się każe. Ale z drugiej strony, zdajesz się być jedyną istotą, która ma jakiekolwiek możliwości wolnego wyboru... a wszyscy inni tańczą, jak im się zagra. Ostatecznie to tylko i wyłącznie od ciebie zależy, jak postrzegasz różne rzeczy...}{Dziwną jest twoja rola. Z jednej strony można by powiedzieć, że jesteś tylko marionetką w rękach przeznaczenia. Taką, która musi posłusznie grać, co jej się każe. Ale z drugiej strony, zdajesz się być jedyną istotą, która ma jakiekolwiek możliwości wolnego wyboru... a wszyscy inni tańczą, jak im się zagra. Ostatecznie to tylko i wyłącznie od ciebie zależy, jak postrzegasz różne rzeczy...}{}{}{}{}
+{43}{Ciekawy punkt widzenia. Mam jeszcze kilka pytań...}{}{5}{}{16}{}
+{45}{[Pelojian śmieje się.] Wiedziałem, że będziesz chciał zadać to pytanie. Naprawdę spodziewasz się, że ci odpowiem?}{[Pelojian śmieje się.] Wiedziałem, że będziesz chciała zadać to pytanie. Naprawdę spodziewasz się, że ci odpowiem?}{}{}{}{}
+{46}{Przypuszczam, że nie. Cóż. Mam jeszcze kilka pytań...}{}{5}{}{16}{}
+{48}{Tak, ja także muszę iść. Długie oczekiwanie dobiegło końca. Mogę się teraz udać na zasłużony odpoczynek. Przeznaczenie jeszcze nie wybrało, a Śmierć czeka. Żegnaj...}{Tak, ja także muszę iść. Długie oczekiwanie dobiegło końca. Mogę się teraz udać na zasłużony odpoczynek. Przeznaczenie jeszcze nie wybrało, a Śmierć czeka. Żegnaj...}{}{}{}{lf2 1}
+{49}{E:}{}{1}{}{0}{gf2553 1}
+{51}{Udaję się teraz na spoczynek...}{Udaję się teraz na spoczynek...}{}{}{}{}
+{52}{[Widmo przed tobą milczy jak zaklęte.]}{[Widmo przed tobą milczy jak zaklęte.]}{}{}{}{}
+

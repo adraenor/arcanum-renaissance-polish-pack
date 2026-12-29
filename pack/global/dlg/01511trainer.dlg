@@ -1,0 +1,198 @@
+{1}{G:}{}{}{}{}{}
+{2}{Bojowe}{}{1}{}{8}{}
+{3}{Złodziejskie}{}{1}{}{14}{}
+{4}{Społeczne}{}{1}{}{20}{}
+{5}{Technologiczne}{}{1}{}{26}{}
+{6}{Dodatkowe - Charakter, Uzdolnienie Techniczne, Uzdolnienie Magiczne, Mistrzostwo}{}{1}{}{128}{}
+{7}{}{}{}{}{}{}
+{8}{Przyspieszony Trening Bojowy}{Przyspieszony Trening Bojowy}{}{}{}{}
+{9}{Łucznictwo}{}{1}{}{32}{}
+{10}{Uniki}{}{1}{}{38}{}
+{11}{Walka Wręcz}{}{1}{}{44}{}
+{12}{Rzucanie}{}{1}{}{50}{}
+{13}{Inny rodzaj treningu}{}{1}{}{1}{}
+{14}{Przyspieszony Trening Złodziejski}{Przyspieszony Trening Złodziejski}{}{}{}{}
+{15}{Ukrywanie}{}{1}{}{56}{}
+{16}{Kradzież Kieszonkowa}{}{1}{}{62}{}
+{17}{Skradanie się}{}{1}{}{68}{}
+{18}{Wykrywanie Pułapek}{}{1}{}{74}{}
+{19}{Inny rodzaj treningu}{}{1}{}{1}{}
+{20}{Przyspieszony Trening Społeczny}{Przyspieszony Trening Społeczny}{}{}{}{}
+{21}{Hazard}{}{1}{}{80}{}
+{22}{Targowanie się}{}{1}{}{86}{}
+{23}{Leczenie}{}{1}{}{92}{}
+{24}{Perswazja}{}{1}{}{98}{}
+{25}{Inny rodzaj treningu}{}{1}{}{1}{}
+{26}{Instytut Technologii Arcanum.}{Instytut Technologii Arcanum.}{}{}{}{}
+{27}{Naprawianie}{}{1}{}{104}{}
+{28}{Broń palna}{}{1}{}{110}{}
+{29}{Włamywanie się}{}{1}{}{116}{}
+{30}{Uzbrajanie pułapek}{}{1}{}{122}{}
+{31}{Inny rodzaj treningu}{}{1}{}{1}{}
+{32}{Trening Łucznictwa}{Trening Łucznictwa}{}{}{}{}
+{33}{T:0}{}{1}{}{32}{}
+{34}{Ekspert}{}{1}{}{32}{tr 0 2}
+{35}{Mistrz}{}{1}{}{32}{tr 0 3}
+{36}{Inny trening bojowy}{}{1}{}{8}{}
+{37}{E:}{}{1}{}{}{}
+{38}{Uniki}{Uniki}{}{}{}{}
+{39}{T:1}{}{1}{}{38}{}
+{40}{Ekspert}{}{1}{}{38}{tr 1 2}
+{41}{Mistrz}{}{1}{}{38}{tr 1 3}
+{42}{Inny trening bojowy}{}{1}{}{8}{}
+{43}{E:}{}{1}{}{}{}
+{44}{Walka Wręcz}{Walka Wręcz}{}{}{}{}
+{45}{T:2}{}{1}{}{44}{}
+{46}{Ekspert}{}{1}{}{44}{tr 2 2}
+{47}{Mistrz}{}{1}{}{44}{tr 2 3}
+{48}{Inny trening bojowy}{}{1}{}{8}{}
+{49}{E:}{}{1}{}{}{}
+{50}{Rzucanie}{Rzucanie}{}{}{}{}
+{51}{T:3}{}{1}{}{50}{}
+{52}{Ekspert}{}{1}{}{50}{tr 3 2}
+{53}{Mistrz}{}{1}{}{50}{tr 3 3}
+{54}{Inny trening bojowy}{}{1}{}{8}{}
+{55}{E:}{}{1}{}{}{}
+{56}{Ukrywanie}{Ukrywanie}{}{}{}{}
+{57}{T:4}{}{1}{}{56}{}
+{58}{Ekspert}{}{1}{}{56}{tr 4 2}
+{59}{Mistrz}{}{1}{}{56}{tr 4 3}
+{60}{Inny trening złodziejski}{}{1}{}{14}{}
+{61}{E:}{}{1}{}{}{}
+{62}{Kradzież Kieszonkowa}{Kradzież Kieszonkowa}{}{}{}{}
+{63}{T:5}{}{1}{}{62}{}
+{64}{Ekspert}{}{1}{}{62}{tr 5 2}
+{65}{Mistrz}{}{1}{}{62}{tr 5 3}
+{66}{Inny trening złodziejski}{}{1}{}{14}{}
+{67}{E:}{}{1}{}{}{}
+{68}{Skradanie się}{Skradanie się}{}{}{}{}
+{69}{T:6}{}{1}{}{68}{}
+{70}{Ekspert}{}{1}{}{68}{tr 6 2}
+{71}{Mistrz}{}{1}{}{68}{tr 6 3}
+{72}{Inny trening złodziejski}{}{1}{}{14}{}
+{73}{E:}{}{1}{}{}{}
+{74}{Wykrywanie Pułapek}{Wykrywanie Pułapek}{}{}{}{}
+{75}{T:7}{}{1}{}{74}{}
+{76}{Ekspert}{}{1}{}{74}{tr 7 2}
+{77}{Mistrz}{}{1}{}{74}{tr 7 3}
+{78}{Inny trening złodziejski}{}{1}{}{14}{}
+{79}{E:}{}{1}{}{}{}
+{80}{Hazard}{Hazard}{}{}{}{}
+{81}{T:8}{}{1}{}{80}{}
+{82}{Ekspert}{}{1}{}{80}{tr 8 2}
+{83}{Mistrz}{}{1}{}{80}{tr 8 3}
+{84}{Inny trening społeczny}{}{1}{}{20}{}
+{85}{E:}{}{1}{}{}{}
+{86}{Targowanie się}{Targowanie się}{}{}{}{}
+{87}{T:9}{}{1}{}{86}{}
+{88}{Ekspert}{}{1}{}{86}{tr 9 2}
+{89}{Mistrz}{}{1}{}{86}{tr 9 3}
+{90}{Inny trening społeczny}{}{1}{}{20}{}
+{91}{E:}{}{1}{}{}{}
+{92}{Leczenie}{Leczenie}{}{}{}{}
+{93}{T:10}{}{1}{}{92}{}
+{94}{Ekspert}{}{1}{}{92}{tr 10 2}
+{95}{Mistrz}{}{1}{}{92}{tr 10 3}
+{96}{Inny trening społeczny}{}{1}{}{20}{}
+{97}{E:}{}{1}{}{}{}
+{98}{Perswazja}{Perswazja}{}{}{}{}
+{99}{T:11}{}{1}{}{98}{}
+{100}{Ekspert}{}{1}{}{98}{tr 11 2}
+{101}{Mistrz}{}{1}{}{98}{tr 11 3}
+{102}{Inny trening społeczny}{}{1}{}{20}{}
+{103}{E:}{}{1}{}{}{}
+{104}{Naprawianie}{Naprawianie}{}{}{}{}
+{105}{T:12}{}{1}{}{104}{}
+{106}{Ekspert}{}{1}{}{104}{tr 12 2}
+{107}{Mistrz}{}{1}{}{104}{tr 12 3}
+{108}{Inny trening technologiczny}{}{1}{}{26}{}
+{109}{E:}{}{1}{}{}{}
+{110}{Broń palna}{Broń palna}{}{}{}{}
+{111}{T:13}{}{1}{}{110}{}
+{112}{Ekspert}{}{1}{}{110}{tr 13 2}
+{113}{Mistrz}{}{1}{}{110}{tr 13 3}
+{114}{Inny trening technologiczny}{}{1}{}{26}{}
+{115}{E:}{}{1}{}{}{}
+{116}{Włamywanie się}{Włamywanie się}{}{}{}{}
+{117}{T:14}{}{1}{}{116}{}
+{118}{Ekspert}{}{1}{}{116}{tr 14 2}
+{119}{Mistrz}{}{1}{}{116}{tr 14 3}
+{120}{Inny trening technologiczny}{}{1}{}{26}{}
+{121}{E:}{}{1}{}{}{}
+{122}{Uzbrajanie pułapek}{Uzbrajanie pułapek}{}{}{}{}
+{123}{T:15}{}{1}{}{122}{}
+{124}{Ekspert}{}{1}{}{122}{tr 15 2}
+{125}{Mistrz}{}{1}{}{122}{tr 15 3}
+{126}{Inny trening technologiczny}{}{1}{}{26}{}
+{127}{E:}{}{1}{}{}{}
+{128}{Dodatkowe efekty dialogu}{Dodatkowe efekty dialogu}{}{}{}{}
+{129}{Zmień mój charakter}{}{1}{}{134}{}
+{130}{Daj mi Mistrzostwo Szkoły Zaklęć}{}{1}{}{168}{}
+{131}{Zrób ze mnie Magika}{}{1}{}{150}{}
+{132}{Zrób ze mnie Technika}{}{1}{}{156}{}
+{133}{Daj mi Reputację}{}{1}{}{162}{}
+{134}{Będziesz Dobry :)  czy Zły :(  ??????}{Będziesz Dobra :)  czy Zła :(  ??????}{}{}{}{}
+{135}{Zrób mnie Złym}{}{1}{}{138}{}
+{136}{Zrób mnie Dobrym}{}{1}{}{144}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Dobro}{Dobro}{}{}{}{}
+{139}{ustaw na 200}{}{1}{}{138}{al +200}
+{140}{ustaw na 400}{}{1}{}{138}{al +400}
+{141}{ustaw na 600}{}{1}{}{138}{al +600}
+{142}{ustaw na 800}{}{1}{}{138}{al +800}
+{143}{E:}{}{1}{}{}{}
+{144}{Zło}{Zło}{}{}{}{}
+{145}{ustaw na 200}{}{1}{}{144}{al -200}
+{146}{ustaw na 400}{}{1}{}{144}{al -400}
+{147}{ustaw na 600}{}{1}{}{144}{al -600}
+{148}{ustaw na 800}{}{1}{}{144}{al -800}
+{149}{E:}{}{1}{}{}{}
+{150}{Uzdolnienie Magiczne}{Uzdolnienie Magiczne}{}{}{}{}
+{151}{ustaw na 200}{}{1}{}{150}{ma + 200}
+{152}{ustaw na 400}{}{1}{}{150}{ma + 400}
+{153}{ustaw na 600}{}{1}{}{150}{ma + 600}
+{154}{ustaw na 800}{}{1}{}{150}{ma + 800}
+{155}{E:}{}{1}{}{}{}
+{156}{Uzdolnienie Technologiczne}{Uzdolnienie Technologiczne}{}{}{}{}
+{157}{ustaw na 200}{}{1}{}{156}{ta + 200}
+{158}{ustaw na 400}{}{1}{}{156}{ta + 400}
+{159}{ustaw na 600}{}{1}{}{156}{ta + 600}
+{160}{ustaw na 800}{}{1}{}{156}{ta + 800}
+{161}{E:}{}{1}{}{}{}
+{162}{Uzdolnienie Technologiczne}{Uzdolnienie Technologiczne}{}{}{}{}
+{163}{Gildia Złodziei}{}{1}{}{162}{rp 1001}
+{164}{ustaw na 400}{}{1}{}{162}{}
+{165}{ustaw na 600}{}{1}{}{162}{}
+{166}{ustaw na 800}{}{1}{}{162}{}
+{167}{E:}{}{1}{}{}{}
+{168}{Mistrzostwo której Szkoły}{}{}{}{}{}
+{169}{Szkoła 0 (Przenoszenie)}{}{1}{}{-2}{}
+{170}{Szkoła 1 (Objawienie)}{}{1}{}{-4}{}
+{171}{Szkoła 2 (Powietrze)}{}{1}{}{-6}{}
+{172}{Szkoła 3 (Ziemia)}{}{1}{}{-8}{}
+{173}{Mistrzostwo innej Szkoły lub Wyjście}{}{1}{}{174}{}
+{174}{Mistrzostwo której Szkoły}{}{}{}{}{}
+{175}{Szkoła 4 (Ogień)}{}{1}{}{-10}{}
+{176}{Szkoła 5 (Woda)}{}{1}{}{-12}{}
+{177}{Szkoła 6 (Siła)}{}{1}{}{-14}{}
+{178}{Szkoła 7 (Umysł)}{}{1}{}{-16}{}
+{179}{Mistrzostwo innej Szkoły lub Wyjście}{}{1}{}{180}{}
+{180}{Mistrzostwo której Szkoły}{}{}{}{}{}
+{181}{Szkoła 8 (Meta)}{}{1}{}{-18}{}
+{182}{Szkoła 9 (Przemiana)}{}{1}{}{-20}{}
+{183}{Szkoła 10 (Natura)}{}{1}{}{-22}{}
+{184}{Szkoła 11 (Czarna Nekromancja)}{}{1}{}{-24}{}
+{185}{Mistrzostwo innej Szkoły lub Wyjście}{}{1}{}{186}{}
+{186}{Mistrzostwo której Szkoły}{}{}{}{}{}
+{187}{Szkoła 12 (Biała Nekromancja)}{}{1}{}{-26}{}
+{188}{Szkoła 13 (Iluzja)}{}{1}{}{-28}{}
+{189}{Szkoła 14 (Przyzywanie)}{}{1}{}{-30}{}
+{190}{Szkoła 15 (Czasowe)}{}{1}{}{-32}{}
+{191}{Wyjście}{}{1}{}{0}{}
+{192}{Którą flagę ustawić?}{}{}{}{}{}
+{193}{Zabij Caleba Malloya}{}{1}{}{192}{gf2187 1}
+{194}{Wskrześ Caleba Malloya}{}{1}{}{192}{gf2187 0}
+{195}{Ustaw Zadanie jako Wspomniane}{}{1}{}{192}{qu 1089 1}
+{196}{Ustaw Zadanie jako Zaakceptowane}{}{1}{}{192}{qu 1089 2}
+{197}{E:}{}{1}{}{}{}
+

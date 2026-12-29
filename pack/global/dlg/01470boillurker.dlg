@@ -1,0 +1,67 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Co możesz powiedzieć mi o Kotle?}{}{5}{re 41, lf1 0}{14}{lf1 1}
+{3}{Co to Kocioł?}{}{-4}{re41, lf1 0}{14}{lf1 1}
+{4}{Ja przykro.}{}{-4}{re-40}{43}{re+10}
+{5}{Mówiłeś coś o okazjach?}{}{5}{lf1 1, lf5 0}{24}{}
+{6}{Proszę pana o wybaczenie.}{}{5}{re-40, ch-13}{53}{re+10}
+{7}{Słucham?}{}{5}{re-40, ch14}{100}{re+15}
+{8}{Moja decyzja: przyłączam się do Klanu Mauga.}{}{5}{lf5 1}{33}{}
+{9}{Ja przyłączać się do was.}{}{-4}{lf1 1}{33}{}
+{10}{Już niejeden zginął z mojej ręki za odzywanie się do mnie takim tonem.}{}{5}{re-40, sk2 15}{60}{}
+{11}{Już niejeden zginął z mojej ręki za odzywanie się do mnie takim tonem.}{}{5}{re-40, sk13 15, sk2 -14}{60}{}
+{12}{Już niejeden zginął z mojej ręki za odzywanie się do mnie takim tonem.}{}{5}{re-40, sk13 -14, sk2 -14}{70}{re-10}
+{13}{E:}{}{1}{}{0}{}
+{14}{Kocioł jest pełen wspaniałych okazji dla wtajemniczonych. Ma pan szczęście, że zdecydował się porozmawiać ze mną, a nie z którymś z innych tutejszych typków. [Rzuca nieufne spojrzenie w stronę baru.]}{Kocioł jest pełen wspaniałych okazji dla wtajemniczonych. Ma pani szczęście, że zdecydowała się porozmawiać ze mną, a nie z którymś z innych tutejszych typków. [Rzuca nieufne spojrzenie w stronę baru.]}{}{}{}{}
+{15}{Co ma pan na myśli?}{}{5}{}{24}{}
+{16}{Hę?}{}{-4}{}{24}{}
+{17}{Sądząc po twoim smrodzie, nie mam aż takiego szczęścia.}{}{5}{ch15}{110}{}
+{18}{Sądząc po twoim smrodzie, nie mam aż takiego szczęścia.}{}{5}{ch-14}{70}{}
+{22}{E:}{}{-4}{}{0}{}
+{23}{Bez wątpienia, ale muszę już iść. Do widzenia.}{}{5}{}{0}{}
+{24}{My z Klanu Mauga rządzimy w Kotle. Dobrze zrobisz przyłączając się do nas. Zainteresowany?}{My z Klanu Mauga rządzimy w Kotle. Dobrze zrobisz przyłączając się do nas. Zainteresowana?}{}{}{}{}
+{25}{Może.}{}{5}{}{33}{}
+{26}{Hę?}{}{-4}{}{33}{}
+{27}{Nie chcę podejmować pochopnych decyzji. Jeszcze tu wrócę.}{}{5}{}{0}{lf5 1}
+{28}{Nie.}{}{-4}{}{0}{lf5 1}
+{33}{W takim razie musisz porozmawiać z tym tam Muggsem. [Wskazuje na stojącego w pobliżu dobrze ubranego krasnoluda.] Zawsze ma robotę dla tych, którzy chcą się sprawdzić w Klanie Mauga.}{W takim razie musisz porozmawiać z tym tam Muggsem. [Wskazuje na stojącego w pobliżu dobrze ubranego krasnoluda.] Zawsze ma robotę dla tych, którzy chcą się sprawdzić w Klanie Mauga.}{}{}{}{gf2169 1, ru2136}
+{34}{Tak zrobię. Do widzenia.}{}{5}{}{0}{}
+{35}{Ym.}{}{-4}{}{0}{}
+{43}{Przypuszczam, że nic na to nie poradzisz, w końcu jesteś kretynem.}{Przypuszczam, że nic na to nie poradzisz, w końcu jesteś kretynką.}{}{}{}{}
+{44}{Dobra. Ty mieć praca?}{}{-4}{}{14}{}
+{45}{Echem.}{}{-4}{}{0}{}
+{53}{Dlaczego miałbym?}{Dlaczego miałbym?}{}{}{}{}
+{54}{Bo nawet za mniejsze przewiny ludzie ginęli z mojej ręki.}{}{5}{sk2 15, sk13 15}{60}{}
+{55}{Bo nawet za mniejsze przewiny ludzie ginęli z mojej ręki.}{}{5}{sk13 15, sk2 -14}{60}{}
+{56}{Mogę tylko mieć nadzieję, że w swojej uprzejmości postanowisz tak zrobić.}{}{5}{}{80}{re+5}
+{57}{Bo nawet za mniejsze przewiny ludzie ginęli z mojej ręki.}{}{5}{sk13 -14, sk2 -14}{70}{re-10}
+{58}{Bo nawet za mniejsze przewiny ludzie ginęli z mojej ręki.}{}{5}{sk13 -14, sk2 15}{60}{}
+{59}{Przykro mi, że odbierasz to w ten sposób. Do widzenia.}{}{5}{}{0}{}
+{60}{Dobra, dobra, nie chcę mieć kłopotów z kimś takim jak ty. To był tylko mały żart, to wszystko.}{Dobra, dobra, nie chcę mieć kłopotów z kimś takim jak ty. To był tylko mały żart, to wszystko.}{}{}{}{}
+{61}{Co możesz powiedzieć mi o Kotle?}{}{5}{lf1 0}{14}{lf1 1}
+{62}{Już na to za późno. Przygotuj się na nieznany ci wcześniej ból, po którym nastąpi zgon.}{}{5}{}{0}{fl 109 ,co}
+{63}{Moja decyzja: przyłączam się do Klanu Mauga.}{}{5}{lf1 1}{33}{}
+{70}{Wynoś się zanim obetnę ci uszy i wepchnę ci je do gardła, gnido.}{Wynoś się zanim obetnę ci uszy i wepchnę ci je do gardła, gnido.}{}{}{}{}
+{71}{To był tylko test twojej stanowczości. Proszę o wybaczenie.}{}{5}{ch13}{90}{re+10}
+{72}{Wybacz mi proszę. Wiem, że w porównaniu z tobą jestem niczym.}{}{5}{}{80}{re+5}
+{73}{Przepraszam za zbryzganie twoich butów krwią, ale śmierć bywa krwawa.}{}{5}{}{0}{fl 109 ,co}
+{79}{Nie mam ochoty na obraźliwości. Do widzenia.}{}{5}{}{0}{}
+{80}{Ktoś z mojej klasy społecznej powinien chyba wybaczyć takim ludziom z rynsztoka jak ty.}{Ktoś z mojej klasy społecznej powinien chyba wybaczyć takim ludziom z rynsztoka jak ty.}{}{}{}{}
+{81}{Dziękuję. Co możesz powiedzieć mi o Kotle?}{}{5}{lf1 0}{14}{lf1 1}
+{82}{Już na to za późno. Przygotuj się na nieznany ci wcześniej ból, po którym nastąpi zgon.}{}{5}{}{0}{fl 109 ,co}
+{83}{Moja decyzja: przyłączam się do Klanu Mauga.}{}{5}{lf5 1}{33}{}
+{84}{Mówiłeś coś o okazjach?}{}{5}{lf1 1, lf5 0}{24}{}
+{89}{Nie mam ochoty na obraźliwości. Do widzenia.}{}{5}{}{0}{}
+{90}{Oczywiście, wiedziałem. He he. Tylko żartowałem z tymi uszami, rozumiesz.}{Oczywiście, wiedziałem. He he. Tylko żartowałem z tymi uszami, rozumiesz.}{}{}{}{}
+{91}{Co możesz powiedzieć mi o Kotle?}{}{5}{lf1 0}{14}{lf1 1}
+{92}{Już na to za późno. Przygotuj się na nieznany ci wcześniej ból, po którym nastąpi zgon.}{}{5}{}{0}{fl 109 ,co}
+{93}{Moja decyzja: przyłączam się do Klanu Mauga.}{}{5}{lf1 1}{33}{}
+{100}{Najmocniej przepraszam, proszę pana, najmocniej. Nie wiedziałem, że pochodzi pan z wyższych sfer. W czym mogę panu pomóc?}{Najmocniej przepraszam, proszę pani, najmocniej. Nie wiedziałem, że pochodzi pani z wyższych sfer. W czym mogę pani pomóc?}{}{}{}{}
+{101}{Co możesz powiedzieć mi o Kotle?}{}{5}{lf1 0}{14}{lf1 1}
+{102}{Już na to za późno. Przygotuj się na nieznany ci wcześniej ból, po którym nastąpi zgon.}{}{5}{}{0}{fl 109 ,co}
+{103}{Moja decyzja: przyłączam się do Klanu Mauga.}{}{5}{lf1 1}{33}{}
+{109}{Wybrałeś sobie bolesne zejście, świnio!}{Wybrałaś sobie bolesne zejście, świnio!}{}{}{}{}
+{110}{Ha! Pana dowcip mnie zabija. Ale z pewnością słyszał pan już o Klanie Mauga.}{Ha! Pani dowcip mnie zabija. Ale z pewnością słyszała pani już o Klanie Mauga.}{}{}{}{}
+{111}{Jasne. Możesz mi przypomnieć, co to za jedni?}{}{5}{}{24}{}
+{112}{Zdaje się, że okładanie pałą zaraz zajmie miejsce dowcipu.}{}{5}{}{0}{fl 109 ,co}
+{120}{Jak leci, bracie?}{Jak leci, siostro?}{}{}{}{}
+

@@ -1,0 +1,22 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Proszę pana, czy mogę zadać pytanie?}{}{5}{re-40}{10}{ }
+{3}{Czy mogę pana o coś zapytać?}{}{5}{re41}{28}{ }
+{4}{Uch... ja o coś zapytać... proooszę?}{}{-4}{re-40}{10}{ }
+{5}{Eee... ja o coś zapytać?}{}{-4}{re41}{28}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Chyba tak... Tylko nie sprawiaj tu kłopotów. Czego chcesz?}{Chyba tak... Tylko nie sprawiaj tu kłopotów. Czego chcesz?}{}{}{}{ }
+{11}{R:$0,1070-1089}{}{1}{}{39}{ }
+{12}{C:}{}{1}{}{39}{ }
+{13}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{15}{F:}{}{1}{}{0}{ }
+{28}{Możesz. Czego chcesz?}{Możesz. Czego chcesz?}{}{}{}{ }
+{29}{R:$0,1070-1089}{}{1}{}{39}{ }
+{30}{C:}{}{1}{}{39}{ }
+{31}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{33}{F:}{}{1}{}{0}{ }
+{39}{[Wygląda na rozdrażnionego.] Coś jeszcze?}{[Wygląda na rozdrażnionego.] Coś jeszcze?}{}{}{}{ }
+{40}{R:$0,1070-1089}{}{1}{}{39}{ }
+{41}{C:}{}{1}{}{39}{ }
+{42}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{44}{Nie, dziękuję. Żegnam.}{}{1}{}{0}{ }
+

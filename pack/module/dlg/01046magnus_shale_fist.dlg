@@ -1,0 +1,464 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Magnusie! Udało mi się odkryć tajemnicę Schuylerów!}{}{5}{ss 2, lf7 1, lf15 0, lf19 0}{300}{lf15 1}
+{3}{Witaj, Magnusie. Wiem, że jesteś zły, ale czy mogę z tobą porozmawiać?}{}{5}{lf14 1}{60}{re -5}
+{6}{My się jeszcze chyba nie znamy? Jak się nazywasz?}{}{5}{me 0, re 41, lf14 0}{13}{}
+{7}{Ależ panie! My się nawet nie znamy! W czym problem?}{}{5}{me 0, re -40, lf14 0}{252}{}
+{8}{Chyba źle zaczęliśmy naszą znajomość. A ty jesteś?}{}{5}{lf5 1, lf6 0, lf14 0}{39}{}
+{9}{Miło mi cię znowu widzieć, Magnusie. Czy masz chwilkę?}{}{5}{me 1, lf6 1, re 41, lf14 0}{60}{}
+{10}{Magnusie, co cię martwi?}{}{5}{me 1, lf6 1, re -40, lf14 0}{252}{}
+{11}{Eee... Ja niezbyt mądry. Ty kto?}{}{-4}{me 0}{237}{}
+{12}{Te! Krasnolud! Hej!}{}{-4}{me 1}{}{fl 249}
+{13}{Kimże jesteś, by pytać krasnoluda o imię? Rzekłbym, że cholernym niedouczonym przybyszem. Jakby krasnolud miał ot tak podać swe imię!}{Kimże jesteś, by pytać krasnoluda o imię? Rzekłbym, że cholerną niedouczoną przybyszką. Jakby krasnolud miał ot tak podać swe imię!}{}{2}{}{gf2333 1}
+{14}{Wybacz. Nie przyszło mi do głowy, że to takie faux pas.}{}{5}{pa 6409, lf12 0}{-40}{lf12 1}
+{15}{Wybacz. Nie przyszło mi do głowy, że to takie faux pas.}{}{5}{pa 6409, lf12 1}{39}{}
+{16}{Wybacz. Nie przyszło mi do głowy, że to takie faux pas.}{}{5}{pa -6409, ra -2}{39}{}
+{17}{Wybacz, ale nawet będąc krasnoludem, nie widzę w tym nic obraźliwego.}{}{5}{pa -6409, ra 2}{42}{}
+{18}{Nie będę tolerować takich odzywek od krasnoluda. Pilnuj swego języka.}{}{5}{pa -6409, ra -2}{34}{re -5}
+{19}{Twym manierom należy się lanie, miejski krasnoludzie.}{}{5}{pa -6409, ra 2}{27}{re -5}
+{20}{Widzę, że jesteś w złym nastroju. Wybacz.}{}{5}{}{0}{lf5 1}
+{21}{Mówiłem, że to cholernie niegrzeczne pytać mnie, krasnoluda, o imię. Nie jest to coś, co można ot tak wyrzucić jak zwykłe śmieci!}{Mówiłem, że to cholernie niegrzeczne pytać mnie, krasnoluda, o imię. Nie jest to coś, co można ot tak wyrzucić jak zwykłe śmieci!}{}{3}{}{lf12 1}
+{22}{Wybacz. Nie przyszło mi do głowy, że to takie faux pas.}{}{5}{ra -2}{39}{}
+{23}{Wybacz, ale nawet będąc krasnoludem, nie widzę w tym nic obraźliwego.}{}{5}{ra 2}{42}{}
+{24}{Nie będę tolerować takich odzywek od krasnoluda. Pilnuj swego języka.}{}{5}{ra -2}{34}{re -5}
+{25}{Twym manierom należy się lanie, miejski krasnoludzie.}{}{5}{ra 2}{27}{re -5}
+{26}{Widzę, że jesteś w złym nastroju. Wybacz.}{}{5}{}{0}{lf5 1}
+{27}{Miejski krasnolud! Jak śmiesz? Należę do jednego z najstarszych klanów w całym Arcanum! Odwołaj swe słowa, natychmiast! Nie kwapię się do przelewania krasnoludzkiej krwi, lecz zrobię to w obronie honoru!}{Miejski krasnolud! Jak śmiesz? Należę do jednego z najstarszych klanów w całym Arcanum! Odwołaj swe słowa, natychmiast! Nie kwapię się do przelewania krasnoludzkiej krwi, lecz zrobię to w obronie honoru!}{}{4}{}{}
+{28}{Spokojnie, bracie. Może faktycznie zdarzyło mi się trochę przesadzić...}{}{5}{}{39}{}
+{29}{Czy to broda, czy zapomniałeś dziś umyć twarz?}{}{5}{}{}{re +10, co, fl 32}
+{30}{Mam już ciebie dość. Odejdę.}{}{5}{}{0}{re -5, lf5 1}
+{32}{Co? Obrażasz mą brodę? Złamię cię wpół! Giń!}{Co? Obrażasz mą brodę? Złamię cię wpół! Giń!}{}{5}{}{}
+{34}{Myślisz, cudzoziemcze, że masz w sobie dość siły, by pomóc mi się pohamować? Lepiej bądź tego pewien. Krasnolud walczy w każdej bitwie, jakby była jego ostatnią...}{Myślisz, cudzoziemko, że masz w sobie dość siły, by pomóc mi się pohamować? Lepiej bądź tego pewna. Krasnolud walczy w każdej bitwie, jakby była jego ostatnią...}{}{6}{}{}
+{35}{Wybacz... Może faktycznie zdarzyło mi się trochę przesadzić...}{}{5}{}{39}{}
+{36}{Ty jesteś krasnoludem? Z TAKĄ brodą wyglądasz bardziej na niziołka.}{}{5}{}{}{re +10, co, fl 32}
+{37}{Mam już ciebie dość. Odejdę.}{}{5}{}{0}{re -5, lf5 1}
+{39}{Hmm. Chyba nie można cię winić, nieznajomy. Może i ja jestem nieco porywczy. Wybacz, proszę, moje ostre słowa. Możesz mówić mi Magnus.}{Hmm. Chyba nie można cię winić, nieznajoma. Może i ja jestem nieco porywczy. Wybacz, proszę, moje ostre słowa. Możesz mówić mi Magnus.}{}{7}{}{lf6 1}
+{40}{Przyjemność po mojej stronie, mój panie. A co mówiłeś o krasnoludzkich imionach?}{}{5}{}{45}{}
+{42}{Hmm. Zdaje się, że różne klany mogą mieć odmienne tradycje. Może byłem trochę zbyt porywczy. Proszę, mów mi Magnus.}{Hmm. Zdaje się, że różne klany mogą mieć odmienne tradycje. Może byłem trochę zbyt porywczy. Proszę, mów mi Magnus.}{}{8}{}{lf6 1}
+{43}{Przyjemność po mojej stronie, mój panie. Opowiedz mi więcej o tym twoim przekonaniu...}{}{5}{}{45}{}
+{45}{Cóż, krasnoludy to pradawna rasa, a nasze tradycje są głęboko zakorzenione. PRAWDZIWE imię krasnoluda, jego imię rodowe, jest świętością, czymś tajemniczym i pełnym mocy. Magnus to moje imię powszednie. Gdybym cię dobrze znał, zdradziłbym ci także moje imię rodowe. Ale na razie wystarczy Magnus...}{Cóż, krasnoludy to pradawna rasa, a nasze tradycje są głęboko zakorzenione. PRAWDZIWE imię krasnoluda, jego imię rodowe, jest świętością, czymś tajemniczym i pełnym mocy. Magnus to moje imię powszednie. Gdybym cię dobrze znał, zdradziłbym ci także moje imię rodowe. Ale na razie wystarczy Magnus...}{}{9}{}{}
+{46}{Czemu tak strzeżesz swego imienia rodowego?}{}{5}{}{49}{}
+{49}{Krasnoludzkie imiona mają znaczenie symboliczne... Są odbiciem naszej historii, tego, kim jesteśmy. Krasnolud, który podaje swoje imię byle komu, nie szanuje tej historii...}{Krasnoludzkie imiona mają znaczenie symboliczne... Są odbiciem naszej historii, tego, kim jesteśmy. Krasnolud, który podaje swoje imię byle komu, nie szanuje tej historii...}{}{10}{}{gf2712 1}
+{50}{Rozumiem. Dziękuję ci za tę lekcję, Magnusie.}{}{5}{ra -2}{54}{}
+{51}{Dziękuję ci za podzielenie się ze mną wierzeniami twojego klanu...}{}{5}{ra 2}{57}{}
+{54}{Miło poznać cudzoziemca, który stara się zrozumieć nasze zwyczaje. Witaj, przyjacielu! A teraz jak mogę ci pomóc?}{Miło poznać cudzoziemkę, która stara się zrozumieć nasze zwyczaje. Witaj, przyjaciółko! A teraz jak mogę ci pomóc?}{}{11}{}{}
+{55}{Czy mogę zadać ci parę pytań?}{}{5}{}{60}{}
+{57}{Może zbyt szybko cię osądziłem, bracie. Wybacz mi. Miło mi cię poznać! Jak mogę ci pomóc?}{Może zbyt szybko cię osądziłem, bracie. Wybacz mi. Miło mi cię poznać! Jak mogę ci pomóc?}{}{12}{}{}
+{58}{Czy mogę zadać ci parę pytań?}{}{5}{}{60}{}
+{60}{Co chcesz wiedzieć?}{Co chcesz wiedzieć?}{}{13}{}{}
+{61}{Czemu stoisz przed tym sklepem?}{}{5}{ss 2, lf18 0, lf4 0, lf14 0}{119}{lf18 1}
+{62}{Czy wiesz, co to za firma?}{}{5}{lf1 0, lf4 0, ss -1}{74}{lf 1 1}
+{63}{Co mi możesz powiedzieć o firmie P.Schuyler i Synowie?}{}{5}{lf4 0, lf1 1, ss -1}{80}{}
+{64}{Czemu stoisz przed tym sklepem?}{}{5}{lf2 1, lf4 0, lf7 0, ss -1}{119}{}
+{65}{Jeszcze raz. Czemu stoisz przed tym sklepem?}{}{5}{lf7 1, lf4 0, ss -1}{224}{}
+{66}{Czy chcesz się do mnie przyłączyć?}{}{5}{lf4 1, lf14 0}{201}{jo 0 198}
+{67}{Czy nie chciałbyś się do mnie przyłączyć?}{}{5}{ss 2, lf14 1}{342}{}
+{69}{E:}{}{5}{}{0}{}
+{74}{Tak, wiem. I przeklinam dzień, w którym spotkałem te diabły, które go prowadzą. To bezbożne stado... Mogę jedynie przypuszczać, co się dzieje za tymi drzwiami. Ten budynek jest kwaterą główną niesławnej firmy P. Schuyler i Synowie...}{Tak, wiem. I przeklinam dzień, w którym spotkałem te diabły, które go prowadzą. To bezbożne stado... Mogę jedynie przypuszczać, co się dzieje za tymi drzwiami. Ten budynek jest kwaterą główną niesławnej firmy P. Schuyler i Synowie...}{}{14}{}{}
+{75}{Co możesz mi zdradzić o firmie P. Schuyler i Synowie?}{}{5}{}{80}{}
+{76}{Magnusie, czemu tak przesiadujesz przed tym sklepem?}{}{5}{lf2 0}{119}{lf2 1}
+{77}{Rozumiem. Mam jeszcze kilka ogólnych pytań...}{}{5}{}{60}{}
+{78}{E:}{}{5}{}{0}{}
+{80}{Pytasz mnie, co mogę zdradzić? Od czego chcesz, żebym zaczął? P. Schuyler i Synowie to najstarsza firma w Tarancie. Handlują biżuterią, a od czasu do czasu także rzadkimi lub poszukiwanymi błyskotkami. Ich reputacja handlowa jest nieskazitelna i nie ma sobie równych...}{Pytasz mnie, co mogę zdradzić? Od czego chcesz, żebym zaczął? P. Schuyler i Synowie to najstarsza firma w Tarancie. Handlują biżuterią, a od czasu do czasu także rzadkimi lub poszukiwanymi błyskotkami. Ich reputacja handlowa jest nieskazitelna i nie ma sobie równych...}{}{15}{}{}
+{81}{Mniemam, że jednak jest w nich coś dziwnego?}{}{5}{}{85}{}
+{82}{Magnusie, czemu tak przesiadujesz przed tym sklepem?}{}{5}{lf2 0}{119}{lf2 1}
+{83}{Jeszcze kilka ogólnych pytań, jeśli pozwolisz...}{}{5}{}{60}{}
+{84}{E:}{}{5}{}{0}{}
+{85}{Dziwnego? Słowo "dziwny" nawet w połowie nie oddaje tego, kim oni są. Czy wiesz, że nikt od ponad 15 lat nie widział tak zwanego "właściciela", Peloniousa Schuylera ANI jego synów? Ponadto dżentelmen, który ich widział, handlarz kamieniami szlachetnymi z Arlandu, zmarł tydzień później. Przyczynę śmierci potrafiono opisać jedynie jako "suchoty"...}{Dziwnego? Słowo "dziwny" nawet w połowie nie oddaje tego, kim oni są. Czy wiesz, że nikt od ponad 15 lat nie widział tak zwanego "właściciela", Peloniousa Schuylera ANI jego synów? Ponadto dżentelmen, który ich widział, handlarz kamieniami szlachetnymi z Arlandu, zmarł tydzień później. Przyczynę śmierci potrafiono opisać jedynie jako "suchoty"...}{}{16}{}{gf1025 1, ru 2032}
+{86}{Co jeszcze się o nich mówi?}{}{5}{ss -1}{90}{}
+{87}{Ze Schuylerami sprawa już załatwiona. Znalazło się tam kilka dziwnych rzeczy...}{}{5}{ss 2}{300}{}
+{90}{Czy słyszałeś o Bezokiej Piątce? Osiem lat temu na aukcji prowadzonej przez P. Schuylera i Synów sprzedano pięć rubinowych wisiorków... Każda z pań, która nosiła taki wisiorek, została zamordowana, a jej oczy zostały wyszarpane!}{Czy słyszałaś o Bezokiej Piątce? Osiem lat temu na aukcji prowadzonej przez P. Schuylera i Synów sprzedano pięć rubinowych wisiorków... Każda z pań, która nosiła taki wisiorek, została zamordowana, a jej oczy zostały wyszarpane!}{}{17}{}{}
+{91}{Dlaczego firma P. Schuyler i Synowie miałaby knuć spisek, by pozabijać własnych klientów?}{}{5}{lf11 0}{108}{lf11 1}
+{92}{To mógł być też dziwny zbieg okoliczności, Magnusie.}{}{5}{}{113}{}
+{93}{Co jeszcze o nich słyszałeś?}{}{5}{lf10 0}{96}{lf10 1}
+{94}{Może jeszcze kilka ogólnych pytań?}{}{5}{}{60}{}
+{95}{E:}{}{5}{}{0}{}
+{96}{Kto wie, jakie nieludzkie czyny są popełniane w tym budynku? Ludzie przysięgają, że słyszą dziwne hałasy dochodzące z tego budynku po zmroku. Szczęk łańcuchów, zawodzenie, przytłumione krzyki. Czy widzisz ten symbol wyryty ponad ich nazwą? Ten ptak z głową węża? Czy wiesz, co to jest? To Derian-Ka. Starożytny Zakon Umarłych!}{Kto wie, jakie nieludzkie czyny są popełniane w tym budynku? Ludzie przysięgają, że słyszą dziwne hałasy dochodzące z tego budynku po zmroku. Szczęk łańcuchów, zawodzenie, przytłumione krzyki. Czy widzisz ten symbol wyryty ponad ich nazwą? Ten ptak z głową węża? Czy wiesz, co to jest? To Derian-Ka. Starożytny Zakon Umarłych!}{}{18}{}{gf1087 1}
+{97}{Czy jesteś pewien, że to głowa węża? Mnie to wygląda na gryfa...}{}{5}{}{102}{}
+{98}{Rozumiem. Czemu czekasz przed ich sklepem?}{}{5}{lf2 0}{119}{lf2 1}
+{99}{Może jeszcze kilka ogólnych pytań?}{}{5}{}{60}{}
+{100}{E:}{}{5}{}{0}{}
+{102}{Gryf? Przyjrzyj się, człowieku! To przecież wyjątkowo mroczny i przerażający talizman...}{Gryf? Spójrz, kobieto! Przecież widać, że jest to wyjątkowo mroczny i przerażający talizman...}{}{19}{}{}
+{103}{Ale czemu mieliby zabijać własnych klientów?}{}{5}{lf11 0}{108}{lf11 1}
+{104}{Rozumiem. W takim razie, co TY tu robisz?}{}{5}{}{119}{}
+{108}{Czemu szaleńcy robią to, co robią? Bo są cholernymi szaleńcami! Jeśli nie masz zamiaru korzystać z danego ci rozumu, nie będę dalej mówił... Dość powiedzieć, że P. Schuyler i Synowie to niezmiernie osobliwa firma, i nie tylko ja tak sądzę.}{Czemu szaleńcy robią to, co robią? Bo są cholernymi szaleńcami! Jeśli nie masz zamiaru korzystać z danego ci rozumu, nie będę dalej mówił... Dość powiedzieć, że P. Schuyler i Synowie to niezmiernie osobliwa firma, i nie tylko ja tak sądzę.}{}{20}{}{}
+{109}{Rozumiem, Magnusie. Co tu robisz?}{}{5}{lf2 0}{119}{lf2 1}
+{110}{Co jeszcze o nich słyszałeś?}{}{5}{lf10 0}{96}{lf10 1}
+{111}{W takim razie mam jeszcze kilka ogólnych pytań.}{}{5}{}{60}{}
+{112}{E:}{}{5}{}{0}{}
+{113}{Zbieg okoliczności? Ułóż cegły, a powstanie ceglany mur... Jakże inaczej to nazwać? Nieważne. Popytaj... Przekonasz się, że nie tylko ja sądzę, że za tymi drzwiami dzieje się coś dziwnego.}{Zbieg okoliczności? Ułóż cegły, a powstanie ceglany mur... Jakże inaczej to nazwać? Nieważne. Popytaj... Przekonasz się, że nie tylko ja sądzę, że za tymi drzwiami dzieje się coś dziwnego.}{}{21}{}{}
+{114}{Ale czemu mieliby zabijać własnych klientów?}{}{5}{}{108}{}
+{115}{Co jeszcze o nich słyszałeś?}{}{5}{lf10 0}{96}{lf10 1}
+{116}{Rozumiem. Co tu robisz?}{}{5}{lf2 0}{119}{lf2 1}
+{117}{W takim razie mam jeszcze kilka ogólnych pytań.}{}{5}{}{60}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Mógłbym zapytać cię o to samo, przyjacielu. Wygląda na to, że strasznie ciekawi cię firma P. Schuyler i Synowie. Co cię tu sprowadza?}{Mógłbym zapytać cię o to samo, przyjaciółko. Wygląda na to, że strasznie ciekawi cię firma P. Schuyler i Synowie. Co cię tu sprowadza?}{}{22}{}{ru 2032}
+{120}{Tak właściwie to konfrontację ze Schuylerami mam właśnie za sobą...}{}{5}{ss 2}{300}{lf19 1}
+{121}{Mam swoje powody. I to nie JA robię z siebie rzucającego się w oczy głupca.}{}{5}{ss -1}{124}{re -5}
+{122}{Badam sprawę pewnego pierścienia. Wygląda na to, że to oni go sprzedali.}{}{5}{ss -1}{129}{}
+{123}{Wróćmy do tego później. Jeszcze kilka ogólnych pytań...}{}{5}{ss -1}{60}{}
+{124}{Co? Nie muszę tego wysłuchiwać od kogoś takiego, jak ty. Mówi się, że cierpliwość krasnoluda jest tak długa jak rękojeść jego topora. Może chcesz się o tym przekonać?}{Co? Nie muszę tego wysłuchiwać od kogoś takiego, jak ty. Mówi się, że cierpliwość krasnoluda jest tak długa jak rękojeść jego topora. Może chcesz się o tym przekonać?}{}{23}{}{}
+{125}{Staruszku, ja tylko żartuję. Badam pierścień.}{}{5}{}{129}{}
+{126}{Nie jesteś wart mojego czasu. Żegnaj.}{}{5}{}{0}{}
+{129}{Ciekawe. Ja również badam jeden z ich wyrobów. Widziałem go na sprzedaż w lombardzie w dzielnicy kupieckiej; miał ich znak firmowy. Chcesz go zobaczyć?}{Ciekawe. Ja również badam jeden z ich wyrobów. Widziałem go na sprzedaż w lombardzie w dzielnicy kupieckiej; miał ich znak firmowy. Chcesz go zobaczyć?}{}{24}{}{}
+{130}{Tak, bardzo.}{}{5}{}{134}{}
+{131}{Nie bardzo, ale mam kilka ogólnych pytań.}{}{5}{}{60}{}
+{132}{Chyba już wystarczająco dużo mi opowiedziałeś, Magnusie. Naprawdę muszę iść.}{}{5}{}{0}{}
+{134}{[Krasnolud pokazuje ci raczej niespecjalną bransoletę wykonaną z brązu, z ledwo widocznymi zadrapaniami na zewnętrznej powierzchni. Na wewnętrznej części widać znak firmowy P. Schuyler i Synowie.]}{[Krasnolud pokazuje ci raczej niespecjalną bransoletę wykonaną z brązu, z ledwo widocznym grawerunkiem na zewnętrznej powierzchni. Na wewnętrznej części widać znak firmowy P. Schuyler i Synowie.]}{}{25}{}{}
+{135}{Raczej niepozorny przedmiot, jak sądzę. Jakie ma znaczenie?}{}{5}{}{139}{}
+{136}{Co to, wyryte znaki? Nie bardzo potrafię je rozpoznać...}{}{5}{}{144}{}
+{137}{E:}{}{5}{}{0}{}
+{139}{Niepozorny? Ta bransoleta jest starożytna! Niewiarygodne znalezisko! I ostatni element zagadki, którą próbuję rozwiązać przez całe życie...}{Niepozorny? Ta bransoleta jest starożytna! Niewiarygodne znalezisko! I ostatni element zagadki, którą próbuję rozwiązać przez całe życie...}{}{26}{}{}
+{140}{Wyrzuć to z siebie! Nie każ mi dłużej czekać w niepewności!}{}{5}{}{153}{}
+{141}{E:}{}{5}{}{180}{}
+{144}{Nie widzisz? Tam... krzyż... a tam... rozbłysk słońca...! To wszystko stare krasnoludzkie znaki, symbole zaginionego języka. To ważne punkty w historii mego ludu, kamienie milowe krasnoludzkiej ery...}{Nie widzisz? Tam... krzyż... a tam... rozbłysk słońca...! To wszystko stare krasnoludzkie znaki, symbole zaginionego języka. To ważne punkty w historii mego ludu, kamienie milowe krasnoludzkiej ery...}{}{27}{}{}
+{145}{Znaki? Te wyglądają jak dziecięce bazgroły...}{}{5}{}{149}{}
+{146}{Jak myślisz, jakie znaczenie ma ta bransoleta?}{}{5}{}{153}{}
+{147}{E:}{}{5}{}{0}{}
+{149}{Bazgroły? Czy ty jesteś ślepy? Te znaki zostały wyryte! Tyle że czas zmazał ich piękno!}{Bazgroły? Czy ty jesteś ślepa? Te znaki zostały wyryte! Tyle że czas zmazał ich piękno!}{}{28}{}{}
+{150}{Uwierzę ci na słowo. Czemu to jest takie ważne?}{}{5}{}{153}{}
+{151}{E:}{}{5}{}{0}{}
+{153}{Widzisz te krasnoludzkie rękawice, które noszę? [Pokazuje ci je.] Dostałem je od dziadka, a on z kolei od swojego. Widzisz wyryty na nich znak? To ten sam znak, co na bransolecie! Te rękawice są moim jedynym łącznikiem z przodkami, z klanem, z którym mój ród stracił kontakt tak dawno, że żaden z nas tego nie pamięta!}{Widzisz te krasnoludzkie rękawice, które noszę? [Pokazuje ci je.] Dostałem je od dziadka, a on z kolei od swojego. Widzisz wyryty na nich znak? To ten sam znak, co na bransolecie! Te rękawice są moim jedynym łącznikiem z przodkami, z klanem, z którym mój ród stracił kontakt tak dawno, że żaden z nas tego nie pamięta!}{}{29}{}{}
+{154}{Który to był klan? Czemu twój ród został od niego oddzielony?}{}{5}{lf8 0}{158}{lf8 1}
+{155}{Czy rozmawiałeś o tym z firmą P. Schuyler i Synowie?}{}{5}{}{180}{}
+{158}{NIGDY nie pytaj krasnoluda o nazwę jego klanu! Prędzej obetnę sobie brodę, niż zdradzę świętą nazwę mego ludu! Można by to uznać za bluźnierstwo! A co do mego rodu... To nie twoja sprawa. Zostaliśmy rozdzieleni, a ja przez ostatnie 200 lat próbowałem ustalić, dokąd mogli się udać...}{NIGDY nie pytaj krasnoluda o nazwę jego klanu! Prędzej obetnę sobie brodę, niż zdradzę świętą nazwę mego ludu! Można by to uznać za bluźnierstwo! A co do mego rodu... To nie twoja sprawa. Zostaliśmy rozdzieleni, a ja przez ostatnie 200 lat próbowałem ustalić, dokąd mogli się udać...}{}{30}{}{}
+{159}{Bardzo mi przykro. Rozmawiałeś o tym ze Schuylerami?}{}{5}{}{180}{}
+{160}{200 lat? To ile ty masz lat?}{}{5}{lf3 0}{163}{lf3 1}
+{161}{E:}{}{5}{}{0}{}
+{163}{Cóż... to, eee... kolejna krasnoludzka tradycja. Nie mówimy przybyszom o swoim wieku...}{Cóż... to, eee... kolejna krasnoludzka tradycja. Nie mówimy przybyszom o swoim wieku...}{}{31}{}{}
+{164}{Przesądny z was lud, prawda?}{}{5}{}{175}{re -5}
+{165}{Zabawne, nie było mi wiadomo, że nasz wiek to pilnie strzeżona tajemnica.}{}{5}{ra 2}{170}{}
+{166}{Rozumiem. Czemu nie zapytasz Schuylerów o tę bransoletę?}{}{5}{}{180}{}
+{167}{Który to był klan? Czemu twój ród został od niego oddzielony?}{}{5}{lf8 0}{158}{lf8 1}
+{168}{E:}{}{5}{}{0}{}
+{170}{Tak, cóż... Być może wywodzisz się z... eee... klanu mniej ortodoksyjnego niż mój. To musi być to...}{Tak, cóż... Być może wywodzisz się z... eee... klanu mniej ortodoksyjnego niż mój. To musi być to...}{}{32}{}{}
+{171}{Być może. Co się wydarzyło między twoim klanem a twoją rodziną?}{}{5}{lf8 0}{158}{lf8 1}
+{172}{To bardzo możliwe. Czy rozmawiałeś ze Schuylerami?}{}{5}{}{180}{}
+{175}{Przesądy! To odwieczne krasnoludzkie rytuały! Okaż trochę szacunku!}{Przesądy! To odwieczne krasnoludzkie rytuały! Okaż trochę szacunku!}{}{33}{}{}
+{176}{Oczywiście. Czy pytałeś Schuylerów o tę bransoletę?}{}{5}{}{180}{}
+{177}{Mam już tego dość. Pożegnam się już.}{}{5}{}{0}{}
+{180}{Właśnie w tym rzecz, przyjacielu... Wiele razy próbowałem rozmawiać ze Schuylerami o tej bransolecie, a także o tym, skąd ją wzięli, ale od samego początku ich pracownicy mnie zbywali. Oni coś ukrywają! Wiem o tym!}{Właśnie w tym rzecz, przyjaciółko... Wiele razy próbowałem rozmawiać ze Schuylerami o tej bransolecie, a także o tym, skąd ją wzięli, ale od samego początku ich pracownicy mnie zbywali. Oni coś ukrywają! Wiem o tym! }{}{34}{}{lf7 1}
+{181}{Co oni mogliby ukrywać?}{}{5}{}{192}{}
+{182}{Mnie potraktowali tak samo, kiedy usłyszeli moje pytanie o pierścień!}{}{5}{gf1018 1, ss 1}{186}{}
+{183}{E:}{}{5}{}{0}{}
+{186}{Na kamienie i krew! Oni NAPRAWDĘ próbują coś ukryć!}{Na kamienie i krew! Oni NAPRAWDĘ próbują coś ukryć!}{}{35}{}{}
+{187}{Ale co? Na czym polega ich oszustwo?}{}{5}{}{192}{}
+{192}{Skąd biorą towary, dlaczego stronią od ludzi... Kto wie? Ale jedno wiem: dowiem się, skąd mają tę bransoletę, bez względu na to, co trzeba będzie zrobić.}{Skąd biorą towary, dlaczego stronią od ludzi... Kto wie? Ale jedno wiem: dowiem się, skąd mają tę bransoletę, bez względu na to, co trzeba będzie zrobić.}{}{36}{}{lf9 1, lf4 1}
+{193}{Właściwie... Magnusie, konfrontację ze Schuylerami mam już za sobą...}{}{5}{ss 2}{300}{}
+{194}{Rozumiem. Cóż, może moglibyśmy współpracować?}{}{5}{ss -1}{201}{lf4 1, jo 0 198}
+{195}{Hmm. Mam jeszcze kilka pytań...}{}{5}{ss -1}{60}{}
+{196}{E:}{}{5}{ss -1}{0}{}
+{198}{Hmm. Być może. Dostrzegam w tobie potencjał, przyjacielu, i wydajesz się godny zaufania. Zgoda! Chodźmy rzucić trochę światła na tę tajemnicę...}{Hmm. Być może. Dostrzegam w tobie potencjał, przyjaciółko, i wydajesz się godna zaufania. Zgoda! Chodźmy rzucić trochę światła na tę tajemnicę...}{}{37}{}{ru 2033}
+{199}{Dobrze powiedziane. Miło mieć cię w drużynie, Magnusie.}{}{5}{}{0}{}
+{201}{Krasnolud zawsze rozsądnie dobiera sobie kompanów, a do ciebie nie jestem przekonany. Lecz mimo wszystko życzę ci powodzenia w twych poszukiwaniach. Jeśli się czegoś dowiem, dam ci znać.}{Krasnolud zawsze rozsądnie dobiera sobie kompanów, a do ciebie nie jestem przekonany. Lecz mimo wszystko życzę ci powodzenia w twych poszukiwaniach. Jeśli się czegoś dowiem, dam ci znać.}{}{38}{}{}
+{202}{Docenię wszelkie informacje, jakie uda ci się odkryć. Żegnaj.}{}{5}{}{0}{}
+{204}{Przyjacielu, poczekaj! Mam pomysł. Co powiesz na to, byśmy współpracowali w tej sprawie? Co dwie głowy, to nie jedna. Być może obaj uzyskamy odpowiedzi, i to szybciej...}{Przyjaciółko, poczekaj! Mam pomysł. Co powiesz na to, byśmy współpracowali przy tej sprawie? Co dwie głowy, to nie jedna. Być może oboje uzyskamy odpowiedzi, a w ten sposób będzie szybciej...}{}{39}{}{}
+{205}{Widzę sens w twojej sugestii. Tak, połączmy siły.}{}{5}{}{201}{lf4 1, jo 0 198}
+{206}{Dobry pomysł, ale wolę działać w pojedynkę.}{}{5}{}{212}{}
+{209}{Wspaniale! Ruszajmy więc razem i odkryjmy, cokolwiek kryje się za tymi murami. Naprzód!}{Wspaniale! Ruszajmy więc razem i odkryjmy, cokolwiek kryje się za tymi murami. Naprzód!}{}{40}{}{}
+{210}{Dobrze powiedziane. Miło mieć cię w drużynie, Magnusie.}{}{5}{}{0}{}
+{212}{Całkowicie rozumiem, przyjacielu. Jeśli zmienisz zdanie, będę się tu kręcił. W każdym razie, powodzenia w twoich poszukiwaniach, gdziekolwiek cię one zawiodą.}{Całkowicie rozumiem, przyjaciółko. Jeśli zmienisz zdanie, będę się tu kręcił. W każdym razie, powodzenia w twoich poszukiwaniach, gdziekolwiek cię one zawiodą.}{}{41}{}{}
+{213}{Dziękuję, Magnusie. Żegnaj.}{}{5}{}{0}{}
+{215}{Może rzeczywiście, przyjacielu. Wydajesz się wytrwały, a z każdym spotkaniem budzisz coraz większe zaufanie. Świetnie! Razem rozwiążemy tę tajemnicę!}{Może rzeczywiście, przyjaciółko. Wydajesz się wytrwała, a z każdym spotkaniem budzisz coraz większe zaufanie. Świetnie! Razem rozwiążemy tę tajemnicę!}{}{42}{}{}
+{216}{Dobrze powiedziane. Miło mieć cię w drużynie, Magnusie.}{}{5}{}{0}{}
+{218}{Przykro mi, ale jak już ci wcześniej mówiłem, nie.}{Przykro mi, ale jak ci już wcześniej mówiłem, nie. }{}{43}{}{}
+{219}{Życzę więc miłego dnia.}{}{5}{}{0}{}
+{221}{Oczywiście, przyjacielu! Dobrze cię znów widzieć. W końcu wyjaśnijmy tę sprawę firmy P. Schuyler i Synowie.}{Oczywiście, przyjaciółko! Dobrze cię znów widzieć. W końcu wyjaśnijmy tę sprawę firmy P. Schuyler i Synowie.}{}{44}{}{}
+{222}{Dobrze! Ustalone. Rozpocznijmy.}{}{5}{}{0}{}
+{224}{Mówiłem ci: znalazłem starożytną bransoletę, którą, jak sądzę, wykonał zaginiony klan mego rodu. Wybito na niej znak P. Schuyler i Synowie, ale dotąd nie udało mi się uzyskać od nich żadnych wiadomości o bransolecie. Czekam tylko na okazję, by dowiedzieć się więcej...}{Mówiłem ci: znalazłem starożytną bransoletę, którą, jak sądzę, wykonał zaginiony klan mego rodu. Wybito na niej znak P. Schuyler i Synowie, ale dotąd nie udało mi się uzyskać od nich żadnych wiadomości o bransolecie. Czekam tylko na okazję, by dowiedzieć się więcej...}{}{45}{}{}
+{225}{Rozumiem. Może będziemy razem nad tym pracować?}{}{5}{lf9 0}{201}{lf4 1, jo 0 198}
+{229}{Dzięki za przypomnienie. Jeszcze kilka pytań, jeśliś łaskaw...}{}{5}{}{60}{}
+{237}{Jesteś tępy jak ćwok, przyjacielu. Szkoda... Nie przetrwasz długo w Tarancie. Czy jest coś, w czym mogę pomóc?}{Jesteś tępa jak ćwok, przyjaciółko. Szkoda... Nie przetrwasz długo w Tarancie. Czy jest coś, w czym mogę pomóc?}{}{46}{}{}
+{238}{Uggh... puuu... GAAAH!}{}{-4}{}{240}{}
+{240}{Co? Z tobą gorzej niż przypuszczałem. Jeszcze raz?}{Co? Z tobą gorzej niż przypuszczałem. Jeszcze raz?}{}{47}{}{}
+{241}{Peee Skuuu-ler?}{}{-4}{}{243}{}
+{243}{Eee... TAK! To sklep firmy P. Schuyler i Synowie (plugawe dranie...). Czemu chcesz z nimi rozmawiać?}{Eee... TAK! To sklep firmy P. Schuyler i Synowie (plugawe dranie...). Czemu chcesz z nimi rozmawiać?}{}{48}{}{}
+{244}{P-p-p-ierścień. Musieć mówić o p-ie-r-śc-ie-niu.}{}{-4}{}{246}{}
+{246}{Nie rozumiem nic z tego, co próbujesz powiedzieć. Chyba nie ma już dla ciebie ratunku. Niech bogowie okażą łaskę twej niedoli i rychło cię do siebie zabiorą. Dobrego dnia.}{Nie rozumiem nic z tego, co próbujesz powiedzieć. Chyba nie ma już dla ciebie ratunku. Niech bogowie okażą łaskę twej niedoli i rychło cię do siebie zabiorą. Dobrego dnia.}{}{49}{}{}
+{247}{Pa-pa. }{}{-4}{}{0}{}
+{249}{Nie mam dla ciebie czasu, mój tępy przyjacielu. Proszę, idź zawracać głowę komuś innemu.}{Nie mam dla ciebie czasu, moja tępa przyjaciółko. Proszę, idź zawracać głowę komuś innemu.}{}{50}{}{}
+{252}{Sprawiłeś, że nie przepadam już za tobą. Najlepiej będzie, jeśli zostawisz tego krasnoluda w spokoju.}{Sprawiłaś, że nie przepadam już za tobą. Najlepiej będzie, jeśli zostawisz tego krasnoluda w spokoju.}{}{51}{}{}
+{253}{Przepraszam pana, ale czy jest pan całkiem pewien słuszności tej opinii...?}{}{5}{ch 10}{279}{re +15}
+{254}{Proszę... Spróbujmy to jakoś załatwić...}{}{5}{}{257}{re +10}
+{255}{Dla CIEBIE najlepiej będzie, jeśli wyciągniesz swój topór.}{}{5}{}{}{re -10, co, fl 277}
+{256}{Widzę, że nie ma sposobu na to, żebyś zmienił zdanie. Żegnaj.}{}{5}{}{0}{lf5 1}
+{257}{Godna pochwały próba pojednania, ale nie wydaje mi się, żebym mógł zapomnieć o moich żalach do ciebie...}{Godna pochwały próba pojednania, ale nie wydaje mi się, żebym mógł zapomnieć o moich żalach do ciebie...}{}{52}{}{}
+{258}{Zrobię, co będzie trzeba, żeby odzyskać twoją przychylność...}{}{5}{}{262}{re +10}
+{259}{A będziesz mieć do mnie żal, jeśli rozpłatam ci czaszkę?}{}{5}{}{}{re -10, co, fl 277}
+{260}{Przykro mi, że tak to widzisz. Pożegnam się już.}{}{5}{}{0}{lf5 1}
+{262}{Jesteś całkiem zdeterminowany. No dobrze! Nie pozostaje mi nic innego, jak wybaczyć ci te oczywiste wady charakteru...}{Jesteś całkiem zdeterminowana. No dobrze! Nie pozostaje mi nic innego, jak wybaczyć ci te oczywiste wady charakteru...}{}{53}{}{}
+{263}{No, tak już lepiej! Czy mogę zapytać, jak ci na imię?}{}{5}{me 0}{13}{}
+{264}{Wyśmienicie. Może źle zaczęliśmy naszą znajomość...}{}{5}{me 1, lf5 1, lf6 0}{39}{}
+{265}{No, tak już lepiej, Magnusie! Czy mogę zadać ci parę pytań?}{}{5}{me 1, lf6 1, re 40}{60}{}
+{266}{E:}{}{5}{me 1}{0}{}
+{277}{Twój język kosztował cię dziś życie, nieznajomy. Żegnaj, bez żalu.}{Twój język kosztował cię dziś życie, nieznajoma. Żegnaj, bez żalu.}{}{54}{}{}
+{279}{Hmm... Rozumiem, o co ci chodzi, nieznajomy. Bardzo się co do ciebie myliłem... Teraz to dla mnie oczywiste. Proszę, wybacz mi ten wybuch...}{Hmm... Rozumiem, o co ci chodzi, nieznajoma. Bardzo się co do ciebie myliłem... Teraz to dla mnie oczywiste. Proszę, wybacz mi ten wybuch...}{}{55}{}{}
+{280}{No, tak już lepiej! Czy mogę zapytać, jak ci na imię?}{}{5}{me 0}{13}{}
+{281}{Wyśmienicie. Może źle zaczęliśmy naszą znajomość...}{}{5}{me 1, lf5 1, lf6 0}{39}{}
+{282}{No, tak już lepiej, Magnusie! Czy mogę zadać ci parę pytań?}{}{5}{me 1, lf6 1, re 40}{60}{}
+{283}{E:}{}{5}{me 1}{0}{}
+{300}{Co? Co znalazłeś?}{Co? Co znalazłaś?}{}{56}{}{lf13 1}
+{301}{Zginęli z mojej ręki... [Opowiedz mu o tym.]}{}{5}{gf2367 1, lf7 1}{306}{}
+{302}{Udało mi się porozmawiać z nimi... [Opowiedz mu o tym.]}{}{5}{gf1022 1, gf2367 0, lf7 1}{327}{}
+{303}{Na dole zdarzyło mi się zobaczyć dziwne rzeczy... [Opowiedz mu o tym.]}{}{5}{gf1022 0, gf2367 0, lf7 1}{309}{}
+{304}{Czemu, Magnusie? Czemu jesteś tak ciekaw tych Schuylerów...?}{}{5}{lf7 0}{331}{}
+{305}{Przepraszam. Nie mogę powiedzieć. Miłego dnia...}{}{5}{}{0}{}
+{306}{Rozumiem. A więc był tam krasnoludzki grobowiec, a oni go bezcześcili. Dziękuję ci, przyjacielu. Schuylerowie dostali to, na co zasłużyli...}{Rozumiem. A więc był tam krasnoludzki grobowiec, a oni go bezcześcili. Dziękuję ci, przyjaciółko. Schuylerowie dostali to, na co zasłużyli...}{}{57}{}{}
+{307}{Czy myślisz, że to był twój zaginiony lud...?}{}{5}{}{312}{}
+{309}{Niezła historia. Zaiste, całkiem niezła. [Magnus wzdycha.] Cieszę się, przyjacielu, że znalazłeś odpowiedzi. Wygląda na to, że moje poszukiwania trwają dalej... Powodzenia...}{Niezła historia. Zaiste, całkiem niezła. [Magnus wzdycha.] Cieszę się, przyjaciółko, że znalazłaś odpowiedzi. Wygląda na to, że moje poszukiwania trwają dalej... Powodzenia...}{}{58}{}{}
+{310}{Czy nie uważasz, że te krasnoludy to był twój zaginiony lud...?}{}{5}{}{312}{}
+{312}{Nie... [Magnus spuszcza głowę.] To znaczy, chyba nie. Ach, równie dobrze mogę ci powiedzieć. Nie mam pojęcia, kim byli członkowie mojego klanu, a ta stara bransoleta mi tego nie wyjawi. Spójrz na nią... To nawet nie są rzeźbione znaki... To cholerne zadrapania! Ale tak bardzo chciałem coś ujrzeć... Cokolwiek znaleźć. Ach, po prostu zapomnij...}{Nie... [Magnus spuszcza głowę.] To znaczy, chyba nie. Ach, równie dobrze mogę ci powiedzieć. Nie mam pojęcia, kim byli członkowie mojego klanu, a ta stara bransoleta mi tego nie wyjawi. Spójrz na nią... To nawet nie są rzeźbione znaki... To cholerne zadrapania! Ale tak bardzo chciałem coś ujrzeć... Cokolwiek znaleźć. Ach, po prostu zapomnij...}{}{59}{}{}
+{313}{No dalej, Magnusie... Nie trać nadziei.}{}{5}{}{316}{}
+{314}{Tak, może tak będzie najlepiej. Miłego dnia...}{}{5}{}{0}{}
+{316}{Och, postaram się, przyjacielu. Jestem pewien, że wszystko się ułoży. Powodzenia...}{Och, postaram się, przyjaciółko. Jestem pewien, że wszystko się ułoży. Powodzenia...}{}{60}{}{}
+{317}{Hmm. Może chciałbyś pójść ze mną, Magnusie?}{}{5}{}{320}{lf4 1, jo 0 324}
+{318}{E:}{}{5}{}{0}{lf4 1}
+{320}{Czy było tam coś jeszcze...?}{Czy było tam coś jeszcze...?}{}{61}{}{}
+{321}{E:}{}{5}{}{0}{}
+{324}{Hmm. Tak... Nie wydajesz się tak złą osobą. Może lepiej byłoby podróżować razem... W końcu co dwie głowy, to nie jedna, zwłaszcza jeśli choć jedna jest krasnoludzka! Ha! Ruszajmy zatem...}{Hmm. Tak... Nie wydajesz się tak złą osobą. Może lepiej byłoby podróżować razem... W końcu co dwie głowy, to nie jedna, zwłaszcza jeśli choć jedna jest krasnoludzka! Ha! Ruszajmy zatem...}{}{62}{}{}
+{325}{E:}{}{5}{}{0}{}
+{327}{Co? Układałeś się z tymi potworami? Po tym, co zrobili temu krasnoludzkiemu grobowcowi? Nie mogę w to uwierzyć! Nie jesteś moim przyjacielem. Tego jestem pewien. Miłego dnia.}{Co? Układałaś się z tymi potworami? Po tym, co zrobili temu krasnoludzkiemu grobowcowi? Nie mogę w to uwierzyć! Nie jesteś moją przyjaciółką. Tego jestem pewien. Miłego dnia.}{}{63}{}{lf14 1}
+{328}{E:}{}{5}{}{0}{}
+{331}{Cóż... Byłem tu, bo myślałem, że Schuylerowie mogą coś wiedzieć o moim klanie... Ja, cóż, tak naprawdę jestem krasnoludem bez domu... Mój ród dawno temu stracił kontakt ze swoim klanem. Jedyny trop to para starych krasnoludzkich rękawic, które dostałem od dziadka... Widzisz, oto znak mego klanu, ale nikt nie wie, kim byli jego członkowie...}{Cóż... Byłem tu, bo myślałem, że Schuylerowie mogą coś wiedzieć o moim klanie... Ja, cóż, tak naprawdę jestem krasnoludem bez domu... Mój ród dawno temu stracił kontakt ze swoim klanem. Jedyny trop to para starych krasnoludzkich rękawic, które dostałem od dziadka... Widzisz, oto znak mego klanu, ale nikt nie wie, kim byli jego członkowie...}{}{64}{}{lf7 1}
+{332}{Co Schuylerowie mają z tym wspólnego...?}{}{5}{}{334}{}
+{334}{Kilka tygodni temu znalazłem tę bransoletę... [Pokazuje ci bransoletę.] Próbowałem wmówić sobie, że znaki wyryte na jej powierzchni są być może symbolem mojego zaginionego klanu. Był na niej również znak firmowy Schuylerów, pomyślałem więc, że mogą wiedzieć, skąd pochodzi...}{Kilka tygodni temu znalazłem tę bransoletę... [Pokazuje ci bransoletę.] Próbowałem wmówić sobie, że znaki wyryte na jej powierzchni są być może symbolem mojego zaginionego klanu. Był na niej również znak firmowy Schuylerów, pomyślałem więc, że mogą wiedzieć, skąd pochodzi...}{}{65}{}{}
+{335}{Hmm. To ciekawa historia w świetle tego, co wiem...}{}{5}{}{337}{}
+{337}{Dlaczego? Co się stało ze Schuylerami?}{Dlaczego? Co się stało ze Schuylerami?}{}{66}{}{}
+{338}{Zginęli z mojej ręki... [Opowiedz mu o tym.]}{}{5}{gf2367 1}{306}{}
+{339}{Udało mi się porozmawiać z nimi... [Opowiedz mu o tym.]}{}{5}{gf1022 1, gf2367 0}{342}{}
+{340}{Na dole zdarzyło mi się zobaczyć dziwne rzeczy... [Opowiedz mu o tym.]}{}{5}{gf1022 0, gf2367 0}{309}{}
+{341}{Przepraszam. Nie mogę powiedzieć. Miłego dnia...}{}{5}{}{0}{}
+{342}{Co? Czyś oszalał? Zaprzyjaźniłeś się z tymi hienami cmentarnymi z firmy P. Schuyler i Synowie! Przykro mi, ale krasnoludy nie zadają się z takimi ludźmi. Dobrego dnia...}{Co? Czyś oszalała? Zaprzyjaźniłaś się z tymi hienami cmentarnymi z firmy P. Schuyler i Synowie! Przykro mi, ale krasnoludy nie zadają się z takimi ludźmi. Dobrego dnia...}{}{67}{}{lf14 1}
+{343}{Zginęli z mojej ręki, Magnusie. Wszyscy nie żyją...}{}{5}{gf2367 1}{346}{lf14 0}
+{344}{E:}{}{5}{}{0}{}
+{346}{Och. Cóż... Może nie jesteś z nimi tak blisko, jak myślałem. A więc postanowiłeś wyhodować sobie trochę rozumu w tej czaszce, co? Może mamy ze sobą więcej wspólnego, niż początkowo sądziłem...}{Och. Cóż... Może nie jesteś z nimi tak blisko, jak myślałem. A więc postanowiłaś wyhodować sobie trochę rozumu w tej czaszce, co? Może mamy ze sobą więcej wspólnego, niż początkowo sądziłem...}{}{68}{}{}
+{347}{Więc przyłączysz się do mnie?}{}{5}{}{320}{lf4 1, jo 0 324}
+{400}{Jak ci mogę pomóc?}{Jak ci mogę pomóc?}{}{69}{}{}
+{401}{B:}{}{5}{wa 0}{}{}
+{402}{Mam do ciebie kilka pytań, Magnusie...}{}{5}{wa 0}{440}{}
+{403}{Chcę, żebyś coś dla mnie zrobił, Magnusie...}{}{5}{wa 0}{521}{}
+{404}{Jakie rzeczy możesz dla mnie wytworzyć, Magnusie?}{}{5}{wa 0}{}{su}
+{405}{Magnusie, możesz już przestać czekać...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2, wa 1}{629}{}
+{406}{Magnusie, możesz już przestać czekać...}{}{5}{pa -6616, gf1022 0, ss 2, wa 1}{559}{uw 0 530}
+{407}{Magnusie, możesz już przestać czekać...}{}{5}{pa -6616, ss -1, wa 1, lf16 0}{559}{uw 0 530}
+{408}{Magnusie, możesz już przestać czekać...}{}{5}{pa 6616, wa 1}{544}{}
+{409}{Magnusie, nie musisz już czekać...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2, wa 1}{559}{uw 0 530}
+{410}{Zdaje się, że jesteś na mnie zły, Magnusie. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{490}{}
+{411}{E:}{}{5}{wa 0}{0}{}
+{412}{No, baa...}{}{-4}{}{420}{}
+{420}{[Magnus mierzy cię gniewnym wzrokiem, zniesmaczony twoim stanem umysłowym.]}{[Magnus mierzy cię gniewnym wzrokiem, zniesmaczony twoim stanem umysłowym.]}{}{}{}{}
+{421}{E:}{}{1}{}{0}{}
+{440}{Co chcesz wiedzieć?}{Co chcesz wiedzieć?}{}{70}{}{}
+{441}{Chcę się o tobie czegoś dowiedzieć, Magnusie...}{}{5}{}{}{ce}
+{442}{Czy wiesz coś jeszcze o firmie P. Schuyler i Synowie?}{}{5}{ss 1, ss -1}{700}{}
+{443}{Magnusie, czy wiesz coś o Gilbercie Batesie?}{}{5}{ss 2, ss -2}{704}{}
+{444}{Magnusie, czy wiesz coś o Gilbercie Batesie?}{}{5}{ss 3, ss -3}{704}{}
+{445}{Co możesz mi powiedzieć o Wyspie Rozpaczy, Magnusie?}{}{5}{ss 5, ss -5}{708}{}
+{447}{Magnusie, czy możesz mi opowiedzieć coś o Wyspie Rozpaczy?}{}{5}{ss 6, ss -6}{712}{}
+{448}{Co możesz mi powiedzieć o Klanie Koła, Magnusie?}{}{5}{ss 7, ss -7}{720}{}
+{449}{Wiesz, jak dostać się do Qintarry?}{}{5}{ss 8, ss -8}{716}{}
+{455}{Magnusie, co możesz mi opowiedzieć o Mrocznych Elfach?}{}{5}{ss 14, ss -14}{724}{}
+{456}{Czy wiesz coś o tym całym Arronaksie?}{}{5}{ss 15, ss -15}{728}{}
+{457}{Nasrudin, Magnusie? Czy wiesz o nim coś użytecznego?}{}{5}{ss 16, ss -16}{732}{}
+{458}{Czy wiesz coś o Wyspie Thanatos, Magnusie?}{}{5}{ss 17, ss -17}{736}{}
+{460}{Magnusie, co wiesz o Pierścieniu Brodgara?}{}{5}{ss 19, ss -19}{740}{}
+{461}{Jak mamy znaleźć Arronaksa?}{}{5}{ss 20, ss -20}{744}{}
+{462}{Magnusie, czy wiesz COKOLWIEK o tej Otchłani?}{}{5}{ss 21, ss -21}{748}{}
+{464}{Magnusie, co wiesz o Kerghanie?}{}{5}{ss 22, ss -22}{752}{}
+{465}{Magnusie! Co teraz zrobimy?}{}{5}{ss 24, ss -24}{756}{}
+{466}{Co wiesz o tym miejscu?}{}{5}{ia 1}{577}{}
+{467}{Co wiesz o tym miejscu?}{}{5}{ia 21}{581}{}
+{468}{Co wiesz o tym miejscu?}{}{5}{ia 3}{585}{}
+{469}{Co wiesz o tym miejscu?}{}{5}{ia 4}{589}{}
+{470}{Co wiesz o tym miejscu?}{}{5}{ia 5}{593}{}
+{471}{Co wiesz o tym miejscu?}{}{5}{ia 6}{597}{}
+{472}{Co wiesz o tym miejscu?}{}{5}{ia 7}{601}{}
+{474}{Co wiesz o tym miejscu?}{}{5}{ia 9}{605}{}
+{475}{Co wiesz o tym miejscu?}{}{5}{ia 10}{609}{}
+{476}{Co wiesz o tym miejscu?}{}{5}{ia 11}{613}{}
+{479}{Co wiesz o tym miejscu?}{}{5}{ia 16}{617}{}
+{483}{Co wiesz o tym miejscu?}{}{5}{ia 23}{625}{}
+{484}{Magnusie, wyglądasz na rozgniewanego na mnie. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{490}{}
+{485}{E:}{}{5}{}{0}{}
+{490}{No cóż, krasnolud nie ma zwyczaju narzekać, ale muszę przyznać, że przez twoje zachowanie jestem w paskudnym nastroju. Jest jednak coś... Każdy krasnolud lubi niuch dobrej krasnoludzkiej tabaki... nazwijmy to darem na zgodę...}{No cóż, krasnolud nie ma zwyczaju narzekać, ale muszę przyznać, że przez twoje zachowanie jestem w paskudnym nastroju. Jest jednak coś... Każdy krasnolud lubi niuch dobrej krasnoludzkiej tabaki... nazwijmy to darem na zgodę...}{}{124}{}{}
+{491}{Oj, Magnusie... Czy to jest naprawdę konieczne?}{}{5}{ch 20}{497}{re +20}
+{492}{Oczywiście, Magnusie... Mam tu troszeczkę...}{}{5}{in 3614, ch -19}{-49}{re +20}
+{493}{Postaram się zdobyć dla ciebie trochę tabaki, Magnusie...}{}{5}{ni 3614, ch -19}{510}{}
+{494}{Nikt w MOJEJ drużynie nie będzie tego robił. Ruszajmy więc...}{}{5}{}{}{re -5, fl 513}
+{497}{[Magnus wydaje się walczyć z twoją charyzmatyczną osobowością, ale w końcu się poddaje.] Ach, nie wiem, czemu się z tobą zadaję... Ale jakoś nie mogę ci niczego odmówić. Od tej pory uważaj na swoje zachowanie... Nie dam z siebie robić głupca!}{[Magnus wydaje się walczyć z twoją charyzmatyczną osobowością, ale w końcu się poddaje.] Ach, nie wiem, czemu się z tobą zadaję... Ale jakoś nie mogę ci niczego odmówić. Od tej pory uważaj na swoje zachowanie... Nie dam z siebie robić głupca!}{}{125}{}{}
+{498}{Dobrze, Magnusie. Chodźmy...}{}{5}{}{0}{}
+{500}{[Magnus bierze od ciebie tabakę i zażywa dużą szczyptę.] Niuch... ach! O wiele lepiej! Dziękuję ci, przyjacielu! Powiedzmy, że wszystko zostało zapomniane...}{[Magnus bierze od ciebie tabakę i zażywa dużą szczyptę.] Niuch... ach! O wiele lepiej! Dziękuję ci, przyjaciółko! Powiedzmy, że wszystko zostało zapomniane...}{}{126}{}{}
+{501}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa 6616, pa -6411}{544}{}
+{502}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, gf1022 0, ss 2, pa -6411}{559}{jo 0 530}
+{503}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2, pa -6411}{629}{}
+{504}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, ss -1, pa -6411}{559}{jo 0 530}
+{505}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2, pa -6411}{559}{jo 0 530}
+{506}{E:}{}{5}{pa -6411}{0}{}
+{507}{Cieszę się, że ci smakowała, Magnusie. Ruszamy...?}{}{5}{pa 6411}{0}{}
+{510}{Tak... i sprężaj się! Nie dam się wykorzystywać! Krasnolud ma swoje potrzeby, tak jak każdy inny!}{Tak... i sprężaj się! Nie dam się wykorzystywać! Krasnolud ma swoje potrzeby, tak jak każdy inny!}{}{127}{}{}
+{511}{Rozumiem, Magnusie. Chodźmy...}{}{5}{}{0}{}
+{513}{[Gderając.] Ha! Nie będę długo brać udziału w tej przygodzie, przyjacielu! Tyle ci powiem!}{[Gderając.] Ha! Nie będę długo brać udziału w tej przygodzie, przyjaciółko! Tyle ci powiem!}{}{128}{}{}
+{521}{Co chcesz, żebym zrobił?}{Co chcesz, żebym zrobił?}{}{71}{}{}
+{522}{Odsuń się trochę, Magnusie}{}{5}{}{0}{so}
+{523}{Chodź trochę bliżej, Magnusie}{}{5}{}{0}{sc}
+{524}{Poczekaj tu chwilę...}{}{5}{wa 0}{532}{wa}
+{525}{Magnusie, możesz już przestać czekać...}{}{5}{gf1022 1, ss 2, wa 1}{629}{}
+{526}{Magnusie, możesz już przestać czekać...}{}{5}{gf1022 0, ss 2, wa 1}{559}{uw 0 530}
+{527}{Magnusie, możesz już przestać czekać...}{}{5}{ss -1, wa 1}{559}{uw 0 530}
+{528}{Myślę, że będzie najlepiej, jak opuścisz grupę.}{}{5}{}{535}{lv}
+{529}{[Wstecz]}{}{5}{}{400}{}
+{530}{No, nareszcie. Krasnolud nigdy nie lubi czekać. Chodźmy...}{No, nareszcie. Krasnolud nigdy nie lubi czekać. Chodźmy...}{}{72}{}{}
+{531}{E:}{}{5}{}{0}{}
+{532}{[Magnus rzuca ci zniecierpliwione spojrzenie.] Poczekam tu... Ale lepiej nie każ mi długo czekać. Krasnolud ma lepsze rzeczy do zrobienia niż czekanie na kogoś takiego jak ty... }{[Magnus rzuca ci zniecierpliwione spojrzenie.] Poczekam tu... Ale lepiej nie każ mi długo czekać. Krasnolud ma lepsze rzeczy do zrobienia niż czekanie na kogoś takiego jak ty... }{}{73}{}{}
+{533}{E:}{}{5}{}{0}{}
+{535}{Ha! Tak jakbym chciał podróżować z takim ignorantem spoza naszych ziem jak ty. [Nie jesteś pewien, ale wydaje ci się, że wygląda na zasmuconego.] Dobrze, może się kiedyś znowu spotkamy. Życzę panu miłego dnia.}{Ha! Tak jakbym chciał podróżować z taką ignorantką spoza naszych ziem jak ty. [Nie jesteś pewna, ale wydaje ci się, że wygląda na zasmuconego.] Dobrze, może się kiedyś znowu spotkamy. Życzę pani miłego dnia.}{}{74}{}{lf31 1}
+{536}{E:}{}{5}{}{0}{}
+{544}{[Spogląda gniewnie na Toriana Kel.] Przykro mi, przyjacielu, ale nigdzie nie pójdę z tą kreaturą...}{[Spogląda gniewnie na Toriana Kel.] Przykro mi, przyjaciółko, ale nigdzie nie pójdę z tą kreaturą...}{}{76}{}{}
+{545}{Magnusie... Co się stało?}{}{1}{lf16 0}{554}{lf16 1}
+{546}{Magnusie, na pewno możesz zrobić dla mnie wyjątek...}{}{1}{lf16 1, ch 20}{552}{}
+{547}{Rozumiem twój punkt widzenia. Poczekaj chwilę, a pozbędę się Toriana Kel...}{}{1}{lf16 1, pa 6616}{0}{}
+{548}{Dobra, Magnusie. Zostawimy go tutaj.}{}{1}{lf16 1}{0}{}
+{549}{Wygląda na to, że będziesz musiał odejść, Magnusie...}{}{1}{lf16 1}{535}{lv}
+{550}{E:}{}{1}{lf16 1}{0}{}
+{552}{[Magnus rzuca gniewne spojrzenie, ale kiwa głową.] To ZŁY pomysł, ale myślę, że mogę z tobą zostać. Krasnolud nie jest cholernym dezerterem! Ale myślę, że popełniasz błąd...}{[Magnus rzuca gniewne spojrzenie, ale kiwa głową.] To ZŁY pomysł, ale myślę, że mogę z tobą zostać. Krasnolud nie jest cholernym dezerterem! Ale myślę, że popełniasz błąd...}{}{77}{}{}
+{553}{Tak, tak. Więc przyłączysz się do mnie, Magnusie?}{}{1}{}{559}{jo 0 561}
+{554}{On był kiedyś sługą cholernego Derian-Ka! Czy nie pamiętasz tych przeklętych Schuylerów? Nie możesz ufać takim jak on... Mroczna magia i okradanie grobów... To nie są rzeczy dla krasnoluda. Obawiam się, że będziesz musiał wybrać, przyjacielu. Wybierz dobrze...}{On był kiedyś sługą cholernego Derian-Ka! Czy nie pamiętasz tych przeklętych Schuylerów? Nie możesz ufać takim jak on... Mroczna magia i okradanie grobów... To nie są rzeczy dla krasnoluda. Obawiam się, że będziesz musiała wybrać, przyjaciółko. Wybierz dobrze...}{}{78}{}{}
+{555}{Magnusie, na pewno możesz zrobić dla mnie wyjątek...}{}{1}{ch 20}{552}{}
+{556}{Oczywiście, że wybieram ciebie. Zapomnijmy, że w ogóle padło to pytanie...}{}{1}{pa -6616}{0}{}
+{557}{To oczywiste, że wybieram ciebie... Pozbędę się Toriana Kel...}{}{1}{pa 6616}{0}{}
+{558}{Rozumiem. Przykro mi, Magnusie. Tu nasze drogi się rozchodzą...}{}{1}{}{535}{lv}
+{559}{Coś jeszcze?}{Coś jeszcze?}{}{79}{}{}
+{560}{E:}{}{5}{}{0}{}
+{561}{No cóż, dobrze. Krasnolud zawsze lubi być w ruchu! I wydaje mi się, że twojej drużynie przyda się krasnoludzka mądrość. Ruszajmy więc...}{No cóż, dobrze. Krasnolud zawsze lubi być w ruchu! I wydaje mi się, że twojej drużynie przyda się krasnoludzka mądrość. Ruszajmy więc...}{}{80}{}{lf31 0}
+{562}{E:}{}{5}{}{0}{}
+{564}{[Magnus rzuca ci gniewne spojrzenie.] Gdzie do cholery byłeś? Czekałem całą wieczność i jeden dzień dłużej! Tacy jak ty nie będą kazali mi czekać!}{[Magnus rzuca ci gniewne spojrzenie.] Gdzie do cholery byłaś? Czekałem całą wieczność i jeden dzień dłużej! Takie jak ty nie będą kazały mi czekać!}{}{81}{}{}
+{565}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa 6616}{544}{}
+{566}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, gf1022 0, ss 2}{559}{jo 0 572}
+{567}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2}{629}{}
+{568}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, ss -1}{559}{jo 0 572}
+{569}{Zastanawiam się, Magnusie, czy nie chciałbyś znów się do mnie przyłączyć...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2}{559}{jo 0 572}
+{570}{Magnusie, wyglądasz na rozgniewanego na mnie. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{490}{}
+{571}{E:}{}{5}{}{0}{}
+{572}{No cóż, ech... Myślę, że mogę iść z tobą. Nie, żebym zapomniał, jak źle zostałem potraktowany! Wiedz, że oczekuję nieco więcej szacunku w przyszłości! Ruszajmy więc...}{No cóż, ech... Myślę, że mogę iść z tobą. Nie, żebym zapomniał, jak źle zostałem potraktowany! Wiedz, że oczekuję nieco więcej szacunku w przyszłości! Ruszajmy więc...}{}{82}{}{}
+{573}{E:}{}{5}{}{0}{}
+{574}{Nigdy nie byłem poza miastem... Er, znaczy się... Ta kraina nie jest mi znana...}{Nigdy nie byłem poza miastem... Er, znaczy się... Ta kraina nie jest mi znana...}{}{83}{}{}
+{575}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{576}{E:}{}{5}{}{0}{}
+{577}{Nigdy nie byłem poza miastem... Er, znaczy się... Ta kraina nie jest mi znana...}{Nigdy nie byłem poza miastem... Er, znaczy się... Ta kraina nie jest mi znana...}{}{84}{}{}
+{578}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{579}{E:}{}{5}{}{0}{}
+{581}{To jest Tarant, mój przyjacielu. Nie mogę powiedzieć, żebym wiedział o nim dużo. Ale wiem jedno. Jeśli chcesz znaleźć konkretną osobę, powinieneś wstąpić do Archiwum Danych Osobowych. To właśnie zrobiłem, szukając firmy P. Schuyler i Synowie.}{To jest Tarant, moja przyjaciółko. Nie mogę powiedzieć, żebym wiedział o nim dużo. Ale wiem jedno. Jeśli chcesz znaleźć konkretną osobę, powinnaś wstąpić do Archiwum Danych Osobowych. To właśnie zrobiłem, szukając firmy P. Schuyler i Synowie.}{}{85}{}{}
+{582}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{583}{E:}{}{5}{}{0}{}
+{585}{To chyba Czarnokorzeń. Wydaje mi się, że czytałem coś o tym, że chce dołączyć do Zjednoczonego Królestwa. Poza tym znane jest głównie jako miasto portowe, wiesz, statki przypływające, odpływające i takie tam. Nic, co mogłoby interesować krasnoluda...}{To chyba Czarnokorzeń. Wydaje mi się, że czytałem coś o tym, że chce dołączyć do Zjednoczonego Królestwa. Poza tym znane jest głównie jako miasto portowe, wiesz, statki przypływające, odpływające i takie tam. Nic, co mogłoby interesować krasnoluda...}{}{86}{}{}
+{586}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{587}{E:}{}{5}{}{0}{}
+{589}{Kaladon? Tak! Właśnie stąd pochodzę! Żyłem tu przez wiele... er, znaczy, ja ODWIEDZAŁEM to miejsce wiele razy, podróżując podczas mych poszukiwań. To piękne miasto... Polecam zobaczyć Królewski Pałac. To kawał dobrej architektonicznej roboty. Bardzo możliwe, że krasnoludy miały coś z tym wspólnego... }{Kaladon? Tak! Właśnie stąd pochodzę! Żyłem tu przez wiele... er, znaczy, ja ODWIEDZAŁEM to miejsce wiele razy, podróżując podczas mych poszukiwań. To piękne miasto... Polecam zobaczyć Królewski Pałac. To kawał dobrej architektonicznej roboty. Bardzo możliwe, że krasnoludy miały coś z tym wspólnego... }{}{87}{}{}
+{590}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{591}{E:}{}{5}{}{0}{}
+{593}{Dernholm? Wymierające królestwo, delikatnie mówiąc. Król Pretor podjął kilka, nazwijmy to, wątpliwych decyzji dotyczących stosowania technologii w jego królestwie. To tylko pokazuje, co się dzieje, gdy pokładasz zbyt wielką wiarę w magię...}{Dernholm? Wymierające królestwo, delikatnie mówiąc. Król Pretor podjął kilka, nazwijmy to, wątpliwych decyzji dotyczących stosowania technologii w jego królestwie. To tylko pokazuje, co się dzieje, gdy pokładasz zbyt wielką wiarę w magię...}{}{88}{}{}
+{594}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{595}{E:}{}{5}{}{0}{}
+{597}{Qintarra? Ojczyzna elfów? Nic o niej nie wiem i wiedzieć nie chcę, dziękuję bardzo. Wolałbym więcej o niej nie mówić...}{Qintarra? Ojczyzna elfów? Nic o niej nie wiem i wiedzieć nie chcę, dziękuję bardzo. Wolałbym więcej o niej nie mówić...}{}{89}{}{}
+{598}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{599}{E:}{}{5}{}{0}{}
+{601}{Klan Czarnej Góry? Och, to bardzo sławny klan! Powiedziałbym ci... uch... coś więcej, ale... ech, krasnoludy nie rozmawiają o innych klanach za ich plecami... uch... wiesz, krasnoludzka tradycja. Przykro mi, nie mogę powiedzieć nic więcej...}{Klan Czarnej Góry? Och, to bardzo sławny klan! Powiedziałbym ci... uch... coś więcej, ale... ech, krasnoludy nie rozmawiają o innych klanach za ich plecami... uch... wiesz, krasnoludzka tradycja. Przykro mi, nie mogę powiedzieć nic więcej...}{}{90}{}{}
+{602}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{603}{E:}{}{5}{}{0}{}
+{605}{Tak... To jest Klan Koła, dom króla Loghaire'a Grzmiącego Kamienia. Uważaj, co tu robisz, do cholery, i postaraj się nie narobić mi wstydu! Bardzo prawdopodobnie... uch... wpadnę tu na kogoś znajomego... Poza tym... uch... Pewnie mam tu kilku krewnych...}{Tak... To jest Klan Koła, dom króla Loghaire'a Grzmiącego Kamienia. Uważaj, co tu robisz, do cholery, i postaraj się nie narobić mi wstydu! Bardzo prawdopodobnie... uch... wpadnę tu na kogoś znajomego... Poza tym... uch... Pewnie mam tu kilku krewnych...}{}{91}{}{}
+{606}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{607}{E:}{}{5}{}{0}{}
+{609}{Oto miasto Stillwater. Robią tu niezłą broń, jeśli interesują cię takie rzeczy. Niejeden mistrz wyrobu mieczy pochodzi z tego miasteczka...}{Oto miasto Stillwater. Robią tu niezłą broń, jeśli interesują cię takie rzeczy. Niejeden mistrz wyrobu mieczy pochodzi z tego miasteczka...}{}{92}{}{}
+{610}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{611}{E:}{}{5}{}{0}{}
+{613}{Tak... To cholerna Tulia, Miasto Magów. Eeechh! Aż wyczuwa się w tym miejscu magię. Sprawia, że na samą myśl o tym chcę zwrócić śniadanie...}{Tak... To cholerna Tulia, Miasto Magów. Eeechh! Aż wyczuwa się w tym miejscu magię. Sprawia, że na samą myśl o tym chcę zwrócić śniadanie...}{}{93}{}{}
+{614}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{615}{E:}{}{5}{}{0}{}
+{617}{Co powinienem wiedzieć? Jest pełne elfów i to w dodatku bardzo nieprzyjemnych. Mówiąc bez ogródek, wiem jedno: Nie podoba mi się tu wcale i im szybciej się stąd zabierzemy, tym lepiej. Jeszcze jakieś cholerne pytania?}{Co powinienem wiedzieć? Jest pełne elfów i to w dodatku bardzo nieprzyjemnych. Mówiąc bez ogródek, wiem jedno: Nie podoba mi się tu wcale i im szybciej się stąd zabierzemy, tym lepiej. Jeszcze jakieś cholerne pytania?}{}{94}{}{}
+{618}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{619}{E:}{}{5}{}{0}{}
+{625}{Thanatos? Cholerna wyspa potworów! Miejsce śmierci! I z jakiegoś powodu zgodziłem się tu przyjść! Przypomnij mi, że jak wrócimy na kontynent, to powinienem zbadać swoją głowę. JEŚLI wrócimy...}{Thanatos? Cholerna wyspa potworów! Miejsce śmierci! I z jakiegoś powodu zgodziłem się tu przyjść! Przypomnij mi, że jak wrócimy na kontynent, to powinienem zbadać swoją głowę. JEŚLI wrócimy...}{}{96}{}{}
+{626}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{627}{E:}{}{5}{}{0}{}
+{629}{Poczekaj chwilę... Gdzie do cholery byłeś?}{Poczekaj chwilę... Gdzie do cholery byłaś?}{}{97}{}{}
+{630}{O co ci chodzi?}{}{5}{}{632}{}
+{632}{O co mi chodzi? Chodzi mi o to, że wiem, że poszedłeś gadać z tymi Schuylerami! I myślałeś, że uda ci się to za moimi plecami! Tak jakbym ja miał nie wiedzieć!}{O co mi chodzi? Chodzi mi o to, że wiem, że poszłaś gadać z tymi Schuylerami! I myślałaś, że uda ci się to za moimi plecami! Tak jakbym ja miał nie wiedzieć!}{}{98}{}{}
+{633}{Magnusie...}{}{5}{}{635}{lv}
+{635}{Nie! Nie będę tego słuchać! Zostaw mnie!}{Nie! Nie będę tego słuchać! Zostaw mnie!}{}{99}{}{lf14 1}
+{636}{E:}{}{5}{}{0}{}
+{700}{Poza pogłoskami o morderstwach, mistycyzmie i niegodziwych czynach? Nie, to chyba mniej więcej wszystko, co wiem, przyjacielu...}{Poza pogłoskami o morderstwach, mistycyzmie i niegodziwych czynach? Nie, to chyba mniej więcej wszystko, co wiem, przyjaciółko...}{}{100}{}{}
+{701}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{702}{E:}{}{5}{}{0}{}
+{704}{Gilbert Bates? A kto go nie zna? On wynalazł silnik parowy! Jest całkiem bystry, jak na człowieka. Oczywiście to krasnoludy są najbardziej uzdolnionymi technologami. No, ale wszyscy o tym wiedzą...}{Gilbert Bates? A kto go nie zna? On wynalazł silnik parowy! Jest całkiem bystry, jak na człowieka. Oczywiście to krasnoludy są najbardziej uzdolnionymi technologami. No, ale wszyscy o tym wiedzą...}{}{101}{}{}
+{705}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{706}{E:}{}{5}{}{0}{}
+{708}{Co? Wyspa? Żaden szanujący się krasnolud nie będzie interesował się wyspami! Za dużo cholernej wody dookoła! Daj krasnoludowi góry i doliny, ale trzymaj go z dala od wody! Uuuch! Ta myśl...!}{Co? Wyspa? Żaden szanujący się krasnolud nie będzie interesował się wyspami! Za dużo cholernej wody dookoła! Daj krasnoludowi góry i doliny, ale trzymaj go z dala od wody! Uuuch! Ta myśl...!}{}{102}{}{}
+{709}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{710}{E:}{}{5}{}{0}{}
+{712}{Czy my już tego nie przerabialiśmy? Do cholery, nie wiem nic o wyspach, a nawet jeśli bym wiedział cokolwiek, to już na pewno nie o miejscu, które nazywa się Wyspą Rozpaczy! Znam takich, co to się wolno uczą, ale.... [Mamrocze.]}{Czy my już tego nie przerabialiśmy? Do cholery, nie wiem nic o wyspach, a nawet jeśli bym wiedział cokolwiek, to już na pewno nie o miejscu, które nazywa się Wyspą Rozpaczy! Znam takich, co to się wolno uczą, ale.... [Mamrocze.]}{}{103}{}{}
+{713}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{714}{E:}{}{5}{}{0}{}
+{716}{Czy mówisz poważnie? Ja, Magnus Potężna Pięść, miałbym wiedzieć, jak dostać się do Qintarry? CZEMU DO CHOLERY MIAŁBYM WIEDZIEĆ, JAK SIĘ DOSTAĆ DO QINTARRY? Prędzej dałbym sobie obciąć brodę, niż miałbym się pokazać w takim miejscu! Qintarra? Elfy! Ueeech!}{Czy mówisz poważnie? Ja, Magnus Potężna Pięść, miałbym wiedzieć, jak dostać się do Qintarry? CZEMU DO CHOLERY MIAŁBYM WIEDZIEĆ, JAK SIĘ DOSTAĆ DO QINTARRY? Prędzej dałbym sobie obciąć brodę, niż miałbym się pokazać w takim miejscu! Qintarra? Elfy! Ueeech!}{}{104}{}{}
+{717}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{718}{E:}{}{5}{}{0}{}
+{720}{Aaa... tak. Klan Koła jest klanem rządzącym WSZYSTKIMI krasnoludami w Arcanum. Wodzem klanu i naszym Królem jest Loghaire Grzmiący Kamień. Jest zaciekłym wojownikiem i mądrym krasnoludem. Oczywiście, nie żeby te cechy były rzadkie wśród krasnoludów. }{Aaa... tak. Klan Koła jest klanem rządzącym WSZYSTKIMI krasnoludami w Arcanum. Wodzem klanu i naszym Królem jest Loghaire Grzmiący Kamień. Jest zaciekłym wojownikiem i mądrym krasnoludem. Oczywiście, nie żeby te cechy były rzadkie wśród krasnoludów. }{}{105}{}{}
+{721}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{722}{E:}{}{5}{}{0}{}
+{724}{Mroczne Elfy? Nie znam żadnych. Ale skoro nie lubię ZWYKŁYCH elfów, nie sądzę, żebym miał ich polubić.}{Mroczne Elfy? Nie znam żadnych. Ale skoro nie lubię ZWYKŁYCH elfów, nie sądzę, żebym miał ich polubić.}{}{106}{}{}
+{725}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{726}{E:}{}{5}{}{0}{}
+{728}{Arronax? Nie wiem zbyt wiele poza tym, że on chyba za tobą nie przepada. Ja raczej bym się do niego nie zbliżał...}{Arronax? Nie wiem zbyt wiele poza tym, że on chyba za tobą nie przepada. Ja raczej bym się do niego nie zbliżał...}{}{107}{}{}
+{729}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{730}{E:}{}{5}{}{0}{}
+{732}{Nasrudin? Czy to nie ten koleś, o którym ci cholerni Panarii śpiewają psalmy? Nas, krasnoludów, nie interesują dawno nieżyjące elfy, jak pewnie możesz sobie wyobrazić. [Patrzy na ciebie z ukosa.] Czekaj... Czy ty nie miałeś być nim, czy inne takie bzdury? Ta cała sprawa przyprawia mnie o ból głowy...}{Nasrudin? Czy to nie ten koleś, o którym ci cholerni Panarii śpiewają psalmy? Nas, krasnoludów, nie interesują dawno nieżyjące elfy, jak pewnie możesz sobie wyobrazić. [Patrzy na ciebie z ukosa.] Czekaj... Czy ty nie miałaś być nim, czy inne takie bzdury? Ta cała sprawa przyprawia mnie o ból głowy...}{}{108}{}{}
+{733}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{734}{E:}{}{5}{}{0}{}
+{736}{Czy ja się przesłyszałem? Czy znowu pytasz mnie o wyspy? WIEM, że nie pytasz mnie o wyspy.}{Czy ja się przesłyszałem? Czy znowu pytasz mnie o wyspy? WIEM, że nie pytasz mnie o wyspy.}{}{109}{}{}
+{737}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{738}{E:}{}{5}{}{0}{}
+{740}{Pierścień Brodgara? Kiedy byłem młodszy, moja rodzina złożyła tam wizytę. Z tego, co pamiętam, mają tam fajny sklep z pamiątkami... Ale przez cały pobyt nie czułem się najlepiej. Myślę, że całe to przeklęte miejsce jest przesiąknięte magią, w każdym razie to głosi legenda...}{Pierścień Brodgara? Kiedy byłem młodszy, moja rodzina złożyła tam wizytę. Z tego, co pamiętam, mają tam fajny sklep z pamiątkami... Ale przez cały pobyt nie czułem się najlepiej. Myślę, że całe to przeklęte miejsce jest przesiąknięte magią, w każdym razie to głosi legenda...}{}{110}{}{}
+{741}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{742}{E:}{}{5}{}{0}{}
+{744}{Czemu, do jasnej cholery, myślisz, że miałbym to wiedzieć? Już i tak trudno mi uchronić cię przed kłopotami. A teraz chcesz, żebym znalazł tego Arronaksa? Wiem, że krasnoludy są zaradne, ale nawet ja mam pewne ograniczenia!}{Czemu, do jasnej cholery, myślisz, że miałbym to wiedzieć? Już i tak trudno mi uchronić cię przed kłopotami. A teraz chcesz, żebym znalazł tego Arronaksa? Wiem, że krasnoludy są zaradne, ale nawet ja mam pewne ograniczenia!}{}{111}{}{}
+{745}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{746}{E:}{}{5}{}{0}{}
+{748}{Co wiem o tej cholernej Otchłani? Wiem, że mi się tu NIE PODOBA ANI TROCHĘ, DO CHOLERY! Zróbmy, co mamy do zrobienia, i wracajmy do Arcanum... Mam już po dziurki w nosie legend, przepowiedni i wszystkiego w tym rodzaju...}{Co wiem o tej cholernej Otchłani? Wiem, że mi się tu NIE PODOBA ANI TROCHĘ, DO CHOLERY! Zróbmy, co mamy do zrobienia, i wracajmy do Arcanum... Mam już po dziurki w nosie legend, przepowiedni i wszystkiego w tym rodzaju...}{}{112}{}{}
+{749}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{750}{E:}{}{5}{}{0}{}
+{752}{Kerghan? Zobaczmy. Poza tym, że jest jedną z najniegodziwszych istot, jakie kiedykolwiek zostały wygnane z Arcanum, to nie mogę powiedzieć, żebym o nim wiele wiedział. Może oczekujesz, że będę się z nim przyjaźnił? CO TO ZA GŁUPIE PYTANIE?}{Kerghan? Zobaczmy. Poza tym, że jest jedną z najniegodziwszych istot, jakie kiedykolwiek zostały wygnane z Arcanum, to nie mogę powiedzieć, żebym o nim wiele wiedział. Może oczekujesz, że będę się z nim przyjaźnił? CO TO ZA GŁUPIE PYTANIE?}{}{113}{}{}
+{753}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{754}{E:}{}{5}{}{0}{}
+{756}{Co teraz robimy? To koniec gry! Idź do domu! Wyłącz ten cholerny komputer! Zacznij oszczędzać pieniąchy na Arcanum 2!}{Co teraz robimy? To koniec gry! Idź do domu! Wyłącz ten cholerny komputer! Zacznij oszczędzać pieniąchy na Arcanum 2!}{}{114}{}{}
+{757}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{400}{}
+{758}{E:}{}{5}{}{0}{}
+{800}{No proszę, wędrowny cudzoziemiec we własnej osobie. Czego ode mnie chcesz?}{No proszę, wędrowna cudzoziemka we własnej osobie. Czego ode mnie chcesz?}{}{75}{}{}
+{801}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa 6616}{544}{}
+{802}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa -6616, gf1022 0, ss 2}{559}{jo 0 530}
+{803}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2}{629}{}
+{804}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa -6616, ss -1}{559}{jo 0 530}
+{805}{Może zechciałbyś znowu do mnie dołączyć, Magnusie...?}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2}{559}{jo 0 530}
+{806}{Zdaje się, że masz mi coś za złe, Magnusie. Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{490}{}
+{807}{E:}{}{5}{}{0}{}
+{1000}{Jak śmiesz mówić o traktatach z tymi kreaturami? Czy zignorujesz zbrodnie, których dopuściły się wobec mego ludu? Czy przyjaźń, którą ci zaoferowałem, cokolwiek dla ciebie znaczy?}{Jak śmiesz mówić o traktatach z tymi kreaturami? Czy zignorujesz zbrodnie, których dopuściły się wobec mego ludu? Czy przyjaźń, którą ci zaoferowałem, cokolwiek dla ciebie znaczy?}{}{115}{}{}
+{1001}{Magnusie, proszę... Przemyślmy to...}{}{5}{}{1003}{}
+{1002}{Oczywiście! Wybacz chwilową słabość, Magnusie. Do ataku!}{}{5}{}{-19}{}
+{1003}{Dobrze. Jeśli muszę, będę z nimi walczył, nawet sam. Ale proszę cię po raz ostatni... błagam! Stań ze mną przeciw tym potworom i pomóż mi pomścić mój lud! Walczyliśmy razem jak bracia, jak przyjaciele! Krwawiłem u twego boku! Nie odwracaj się teraz ode mnie!}{Dobrze. Jeśli muszę, będę z nimi walczył, nawet sam. Ale proszę cię po raz ostatni... błagam! Stań ze mną przeciw tym potworom i pomóż mi pomścić mój lud! Walczyliśmy razem jak bracia, jak przyjaciele! Krwawiłem u twego boku! Nie odwracaj się teraz ode mnie!}{}{116}{}{}
+{1004}{Tak mi przykro, Magnusie. Decyzja już zapadła.}{}{5}{}{-13}{fp, rp 1075}
+{1005}{Masz rację! Gdzie mam głowę? Do ataku!}{}{5}{}{-19}{fp}
+{1007}{Spójrz! To pradawne krasnoludzkie miejsce pochówku!}{Spójrz! To pradawne krasnoludzkie miejsce pochówku!}{}{117}{}{}
+{1008}{Nie mogę uwierzyć w to, co tu uczyniono! To profanacja!}{Nie mogę uwierzyć w to, co tu uczyniono! To profanacja!}{}{118}{}{}
+{1009}{Bogowie! Używają krasnoludzkich zombie do tej makabrycznej pracy! To naprawdę mój zaginiony lud, a jego miejsce spoczynku zostało zbezczeszczone!}{Bogowie! Używają krasnoludzkich zombie do tej makabrycznej pracy! To naprawdę mój zaginiony lud, a jego miejsce spoczynku zostało zbezczeszczone!}{}{119}{}{}
+{1010}{Magnusie... Czy jesteś pewien? Te krasnoludy wyglądają dziwnie...}{}{1}{pa -6409}{1013}{}
+{1011}{Magnusie... Czy jesteś pewien? Te krasnoludy wyglądają dziwnie...}{}{1}{pa 6409}{-25}{}
+{1013}{Dziwnie? Oczywiście, że wyglądają dziwnie! Wskrzeszono ich, by pracowali jak bezrozumni robotnicy! Też wyglądałbyś dziwnie, gdyby ktoś zrobił ci to samo! Gdy znajdę winnych, zapłacą za to...}{Dziwnie? Oczywiście, że wyglądają dziwnie! Wskrzeszono ich, by pracowali jak bezrozumni robotnicy! Też wyglądałabyś dziwnie, gdyby ktoś zrobił ci to samo! Gdy znajdę winnych, zapłacą za to...}{}{120}{}{}
+{1014}{Najpierw dowiedzmy się, o co tu chodzi...}{}{1}{}{}{fl 1017}
+{1015}{Jestem z tobą, Magnusie. Coś trzeba zrobić...}{}{1}{}{}{fl 1018}
+{1017}{Rób, co chcesz. Ja zrobię to, co uznam za konieczne.}{Rób, co chcesz. Ja zrobię to, co uznam za konieczne.}{}{121}{}{}
+{1018}{Dobrze! Więc mogę liczyć, że będziesz walczył u mego boku...}{Dobrze! Więc mogę liczyć, że będziesz walczyła u mego boku...}{}{122}{}{}
+{1020}{Co? Kim jesteś, żeby oceniać krasnoludzką kamieniarkę? Nie jesteś nawet krasnoludem! I do tego jesteś cholernie głupi! Prymitywne krasnoludy... ba!}{Co? Kim jesteś, żeby oceniać krasnoludzką kamieniarkę? Nie jesteś nawet krasnoludem! I do tego jesteś cholernie głupia! Prymitywne krasnoludy... ba!}{}{123}{}{}
+{1021}{Nie martw się, Magnusie. Naprawimy wyrządzone krzywdy...}{}{1}{}{}{fl 1018}
+{1022}{Nie wiem, Magnusie... W nich jest coś dziwnego...}{}{1}{}{1013}{}
+{1023}{Mam dość tej paplaniny. Miejcie oboje oczy i uszy szeroko otwarte...}{}{1}{}{0}{}
+{1024}{}{}{}{}{}{}
+{1025}{}{}{}{}{}{}
+{1026}{}{}{}{}{}{}
+

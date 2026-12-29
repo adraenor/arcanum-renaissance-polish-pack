@@ -1,0 +1,357 @@
+// This file contains NPC responses to being asked about the current
+// story state. Each block begins at a multiple of 100, based on
+// the story state. Within each block, there is one line for each
+// race.
+
+0 human
+1 dwarf
+2 elf
+3 half elf
+4 gnome
+5 halfling
+6 half orc
+7 half ogre
+8 dark elf
+9 ogre
+10 orc
+
+// Story state is 0
+
+{0}{Nie znam się na tym.  Lepiej chyba zrobisz, jeśli spytasz jakiegoś kupca.}
+{1}{Wygląda na wykonany ze srebra wysokiej próby...}
+{2}{Wiem, że nie jest elfiego pochodzenia. Poza tym niewiele mogę ci powiedzieć.}
+{3}{Wygląda na ładną błyskotkę.}
+{4}{Doprawdy przepiękny pierścień, mój drogi! Zatrzymaj go!}
+{5}{Wiesz, nie interesują mnie tego typu rzeczy...}
+{6}{Nic.  Absolutnie nic.}
+{7}{Nie mam bladego pojęcia.}
+{8}{Zadaj te pytania komuś innemu.}
+{9}{Chciałabym móc ci w tym pomóc.}
+{10}{Nic.  Absolutnie nic.}
+
+// Story state is 1
+
+{100}{To chyba jakaś firma, nie wiem jednak, gdzie mają siedzibę.}
+{101}{Przedsiębiorstwo. LUDZKIE przedsiębiorstwo, jak sądzę.}
+{102}{Hmmm.  Ciekawa nazwa firmy.  Bardzo STARA nazwa...}
+{103}{Nie wiem tak od ręki... Strzelałabym, że to jakieś przedsiębiorstwo.}
+{104}{No, to bardzo poważana firma.  Nie wiem jednak dokładnie, gdzie mają siedzibę.}
+{105}{To coś, co mi się z jakimś dużym miastem kojarzy...}
+{106}{Bogate dranie, powiedziałabym. Tak to przynajmniej brzmi.}
+{107}{Nie mam pojęcia.}
+{108}{Nie interesują mnie tego typu sprawy.}
+{109}{Nie mam pojęcia.}
+{110}{Bogate dranie, powiedziałabym. Tak to przynajmniej brzmi.}
+
+// Story state is 2
+{200}{Bates! To geniusz! Wynalazł silnik parowy!}
+{201}{Nie będziemy już o nim rozmawiać, rozumiesz?}
+{202}{Technolog, który wtrąca się, gdzie nie trzeba. Spójrz, co zrobił z tą ziemią...}
+{203}{Całkiem mądry jak na człowieka... Zajmuje się maszynami i takimi tam.}
+{204}{Genialny technolog. Dzięki niemu zbiłam w zeszłym roku majątek...}
+{205}{Zapracowany człowiek, ciągle buduje te hałaśliwe maszyny.}
+{206}{Podobno źle się obchodzi z pracownikami. Tak mówią.}
+{207}{Mam przyrodniego brata, który kiedyś dla niego pracował.}
+{208}{Wolałabym nie mówić o panu Batesie.}
+{209}{Mam przyrodniego brata, który kiedyś dla niego pracował.}
+{210}{Podobno źle się obchodzi z pracownikami. Tak mówią.}
+
+
+// Story state is 3
+{300}{Co za tragedia! Niedawno go zabito...}
+{301}{Biedny pan Bates.  Jak widać, w końcu każdy odpowiada za swoje czyny.}
+{302}{Technolog, który wtrącał się, gdzie nie trzeba. Dostał to, na co sobie zasłużył...}
+{303}{Doprawdy przykra historia.  Wygląda na to, że ktoś go musiał bardzo nie lubić.}
+{304}{To był czarny dzień dla przemysłu, gdy znaleziono jego ciało. Pan Bates był prawdziwym tytanem.}
+{305}{Wiem tylko, że został niedawno zamordowany w niewyjaśnionych okolicznościach.}
+{306}{Właśnie przeczytałam w gazecie sensacyjny artykuł o jego śmierci. Fascynująca historia!}
+{307}{Ciekawe, komu zapisał cały majątek?}
+{308}{Pan Bates. Wygląda na to, że los nie jest pozbawiony poczucia sprawiedliwości.}
+{309}{Ciekawe, komu zapisał cały majątek?}
+{310}{Właśnie przeczytałam w gazecie sensacyjny artykuł o jego śmierci. Fascynująca historia!}
+
+
+// Story state is 4
+{400}{Klan Czarnej Góry?  Pachnie mi to krasnoludami.}
+{401}{Radzę ci, nigdy nie pytaj krasnoluda o klany.  A już POD ŻADNYM POZOREM o ten.}
+{402}{Wiesz, to trochę niekulturalnie wypytywać się o czyjeś domostwo...}
+{403}{Nie wiem... Krasnoludy zwykle trzymają się na uboczu.}
+{404}{Krasnoludy.  Bogowie!  Koszmarnie prowadzi się z nimi interesy.}
+{405}{Wydaje mi się, że coś kiedyś słyszałam o jakimś klanie...}
+{406}{Krasnoludy raczej niechętnie opowiadają o swych domostwach...}
+{407}{Mnie nie pytaj. Zapytaj krasnoluda.}
+{408}{Następne pytanie.}
+{409}{Mnie nie pytaj. Zapytaj krasnoluda.}
+{410}{Krasnoludy raczej niechętnie opowiadają o swych domostwach...}
+
+
+// Story state is 5
+{500}{Chodzi ci o Czarną Wyspę? Nie jestem całkiem pewna...}
+{501}{Nasz lud niewiele wie o tym, co znajduje się za morzem...}
+{502}{To miejsce, o którym lepiej nie wspominać... Trzymaj się od niego z daleka.}
+{503}{Wydaje mi się, że leży gdzieś u wschodniego wybrzeża...}
+{504}{Nie mam pojęcia. Nie ma tam interesów do zrobienia, więc kogo to obchodzi?}
+{505}{Wyspa?  Ach, wyspa!  Brrr... Pełno wokół wody...}
+{506}{Znałam kiedyś robotnika portowego, który twierdził, że tam był. Szkoda, że utonął.}
+{507}{Nie wiem.}
+{508}{Zajmij się lepiej własnymi sprawami, nieznajomy.}
+{509}{Nie wiem.}
+{510}{Znałam kiedyś robotnika portowego, który twierdził, że tam był. Szkoda, że utonął.}
+
+// Story state is 6
+{600}{Niewiele. Coś chyba o więzieniu?}
+{601}{To kolonia karna.  Złe miejsce, jak mniemam.}
+{602}{Doprawdy dziwny temat do uprzejmej rozmowy.}
+{603}{Żadne szczegóły nie przychodzą mi do głowy.}
+{604}{Praktycznie bez bogactw naturalnych, bez pieniądza...}
+{605}{Coś poza tym, że to straszne miejsce?  Raczej nic.}
+{606}{Bez powodu zesłano tam mojego kuzyna... Niczym nie zawinił...}
+{607}{Nic.}
+{608}{Nic ci o niej nie powiem.}
+{609}{Nic.}
+{610}{Bez powodu zesłano tam mojego kuzyna... Niczym nie zawinił...}
+
+
+// Story state is 7
+{700}{Nie znam się zbytnio na krasnoludach.}
+{701}{To nie są informacje, których potrzebujesz, mój drogi.}
+{702}{To przywódcy krasnoludzkich klanów. Raczej stronią od innych.}
+{703}{Starają się trzymać od innych z daleka...}
+{704}{Próbowałam kiedyś, bez powodzenia, zawrzeć z nimi umowę w sprawie wydobycia...}
+{705}{Sądzę, że to jakaś kolejna grupka krasnoludów.}
+{706}{Pierwsze słyszę.}
+{707}{Niscy goście.}
+{708}{Nic.  Absolutnie nic.  Więcej mnie o to nie pytaj.}
+{709}{Niscy goście.}
+{710}{Pierwsze słyszę.}
+
+
+// Story state is 8
+{800}{Nie mam pojęcia.  Elfy milczą, gdy się ich spyta o ich ojczyste tereny...}
+{801}{W głębi Migotliwego Lasu.  Nie uda ci się jej odnaleźć.}
+{802}{Nie rozmawiamy o tego typu sprawach.}
+{803}{Wydaje mi się, że mieszkała tam moja praprababka...}
+{804}{Chciałabym się dowiedzieć... Wspaniałe tereny do wyrębu drewna...}
+{805}{Nie bardzo wiem... Mam problemy z trafieniem nawet do WŁASNEGO domu...}
+{806}{Nie znam nikogo, kto by choćby SKŁAMAŁ, że wie, gdzie to jest.}
+{807}{Nie wiem.}
+{808}{NIGDY nie pytaj elfa o jego dom. NIGDY.}
+{809}{Nie wiem.}
+{810}{Nie znam nikogo, kto by choćby SKŁAMAŁ, że wie, gdzie to jest.}
+
+
+// Story state is 9
+{900}{Wiem, że żyją tam ponoć elfy...}
+{901}{Prawie nic, co mnie bardzo cieszy.}
+{902}{Nic. Nigdy nie pisnę słówka o ojczyźnie elfów.}
+{903}{Jedynie to, że stamtąd pochodzą moi przodkowie...}
+{904}{Obawiam się, że niezbyt wiele.}
+{905}{Na pewno piękne drzewa.  No i elfy, całkiem miły lud.}
+{906}{Nie mogę powiedzieć, żebym wiedziała COKOLWIEK o tym miejscu.}
+{907}{Spytaj się jakiegoś elfa.}
+{908}{Nie rozmawiamy o tego typu sprawach.}
+{909}{Spytaj się jakiegoś elfa.}
+{910}{Nie mogę powiedzieć, żebym wiedziała COKOLWIEK o tym miejscu.}
+
+
+// Story state is 10
+{1000}{Hmmm... Byłeś już na cmentarzu? Możesz też sprawdzić w Archiwum Danych Osobowych. Czasem pomagają w takich sprawach.}
+{1001}{To mnie przerasta.}
+{1002}{Tak, słyszałam już to nazwisko. Chyba zginął tragiczną śmiercią, czy jakoś tak. Ma ładny nagrobek na cmentarzu.}
+{1003}{Doprawdy, nie mam pojęcia.  Chwila...  Obawiam się, że trzeba sprawdzić na cmentarzu.  Albo w Archiwum Danych Osobowych.  Mają tam informacje o zmarłych mieszkańcach Tarantu.}
+{1004}{Terwilliger... Terwilliger... Brzmi tak jakoś znajomo.  A!  Sprawdzałeś na cmentarzu?}
+{1005}{To chyba jakieś ludzkie nazwisko....}
+{1006}{Nie mam bladego pojęcia.}
+{1007}{Zbytnio się nie znam na ludziach.}
+{1008}{Nawet się nie waż wymawiać przy mnie tego nazwiska...}
+{1009}{Nie mam bladego pojęcia.}
+{1010}{Zbytnio się nie znam na ludziach.}
+
+
+// Story state is 11
+{1100}{Nie wiem... Ale w Bibliotece Taranckiej mają naprawdę dużo książek.}
+{1101}{Co, to jakaś książka?  Nie mam pojęcia...}
+{1102}{A sprawdzałeś już w miejscowej księgarni lub bibliotece?}
+{1103}{To chyba coś, co można znaleźć w bibliotece...}
+{1104}{Sama się nad tym zastanawiałam...}
+{1105}{Brzmi przerażająco!  Nawet się z nią do mnie nie zbliżaj, jeśli ją znajdziesz!}
+{1106}{Sprawdź w bibliotece.  Gdzież indziej można by szukać książek?}
+{1107}{Nie czytam zbyt wiele.}
+{1108}{[Przebiegle.] Nie... Daj mi jednak znać, jeśli znajdziesz egzemplarz.}
+{1109}{Nie czytam zbyt wiele.}
+{1110}{Sprawdź w bibliotece.  Gdzie indziej można by szukać książek?}
+
+// Story state is 12
+{1200}{To stary port morski na południowym krańcu kontynentu. Z tego, co słyszałam, to dość długi rejs.}
+{1201}{O tym porcie?  Raczej nic.}
+{1202}{Wiem, że to centrum tej dziwnej religii Panarii.  Ale jeśli chcesz się tam dostać, będziesz potrzebował naprawdę solidnego statku.}
+{1203}{To chyba gdzieś na zachodnim wybrzeżu.  Całkiem przyjemne miasto.}
+{1204}{Trudno prowadzić z tym miastem handel... Nie ma połączenia kolejowego. Jedynie statkiem można się tam dostać.}
+{1205}{Za daleko, jak na mój gust.  Nie nadaję się na morskie wojaże.}
+{1206}{Nie moja sprawa.}
+{1207}{Raczej niewiele.}
+{1208}{Nie mogłabym o nim powiedzieć niczego dobrego.}
+{1209}{Raczej niewiele.}
+{1210}{Nie moja sprawa.}
+
+// Story state is 13
+{1300}{To imię brzmi znajomo.  Chyba mi się z jakąś książką kojarzy...}
+{1301}{Nic mi nie przychodzi do głowy.}
+{1302}{Nie znam tego człowieka.}
+{1303}{Coś było w wiadomościach... Kaladon, może...?}
+{1304}{Było o nim ostatnio głośno... W związku z jakimś cennym przedmiotem...?}
+{1305}{Kompletnie nic.}
+{1306}{Nic a nic.}
+{1307}{Niewiele o nim wiem.}
+{1308}{Tak. Słyszałam o panu Misku. Nie. Nie podzielę się z tobą tym, co wiem.}
+{1309}{Niewiele o nim wiem.}
+{1310}{Nic a nic.}
+
+
+// Story state is 14
+{1400}{Nic.  W ogóle to wątpię, czy naprawdę istnieją.}
+{1401}{Cholerni wichrzyciele.}
+{1402}{To nie jest coś, o co powinieneś pytać elfa, przyjacielu.}
+{1403}{Opowiada o nich wiele mitów i legend.  Sądzę jednak, że to głównie domysły.}
+{1404}{To oni w ogóle istnieją?}
+{1405}{Nic o nich nie wiem i nawet nie chcę wiedzieć.}
+{1406}{Nic... Jakby naprawdę istnieli.}
+{1407}{Prawie nic.}
+{1408}{Zapytaj jeszcze raz, a już ja ci POKAŻĘ coś na ich temat...}
+{1409}{Prawie nic.}
+{1410}{Nic... Jakby naprawdę istnieli.}
+
+// Story state is 15
+{1500}{Spytaj lepiej któregoś z tych fanatyków Panarii...}
+{1501}{To jakieś elfie religijne brednie.}
+{1502}{Mogłabym ci wiele powiedzieć.  Nie powiem ci nic.}
+{1503}{Jakaś postać religijna?  Zapytaj kapłana Panarii...}
+{1504}{Nic. Miejscowa świątynia Panarii może ci bardziej pomóc.}
+{1505}{Nie jestem pewna, czy znam tego dżentelmena.}
+{1506}{Mnie o to pytasz?  Nie mam pojęcia.}
+{1507}{Nic a nic.}
+{1508}{Mówiłeś coś do mnie?}
+{1509}{Nic a nic.}
+{1510}{Mnie o to pytasz?  Nie mam pojęcia.}
+
+
+// Story state is 16
+{1600}{Spytaj lepiej któregoś z tych fanatyków Panarii...}
+{1601}{Postać z elfich legend... Chyba jakieś bóstwo.}
+{1602}{Mogłabym ci wiele powiedzieć.  Nie powiem ci nic.}
+{1603}{Jakaś postać religijna?  Zapytaj kapłana Panarii...}
+{1604}{Nic. Miejscowa świątynia Panarii może ci bardziej pomóc.}
+{1605}{Nie jestem pewna, czy znam tego dżentelmena.}
+{1606}{Mnie o to pytasz?  Nie mam pojęcia.}
+{1607}{Nic a nic.}
+{1608}{Mówiłeś coś do mnie?}
+{1609}{Nic a nic.}
+{1610}{Mnie o to pytasz?  Nie mam pojęcia.}
+
+
+// Story state is 17
+{1700}{Co prawda nie znam się zbytnio na geografii, ale to będzie gdzieś daleko na wschodzie.}
+{1701}{To gdzieś daleko za oceanem, na wschodzie.  Nic więcej nie wiem.}
+{1702}{To dziwna wyspa, pełna różnych bestii i kto wie czego jeszcze...?}
+{1703}{Chyba kiedyś coś o niej wiedziałam... Coś o jakichś potworach...?}
+{1704}{Statki tam nie pływają.  Zaginęło już parę ekspedycji...}
+{1705}{Nigdy o niej nie słyszałam.}
+{1706}{Nic o tym miejscu nie wiem.}
+{1707}{Hmm.  Chyba sobie nic nie przypominam.}
+{1708}{Nic, czym chciałabym się z tobą podzielić.}
+{1709}{Hmm.  Chyba sobie nic nie przypominam.}
+{1710}{Nic o tym miejscu nie wiem.}
+
+
+// Story state is 18
+{1800}{Ruiny?  Wiem, że PUSTKOWIA Vendigroth leżą daleko na północnym wschodzie.}
+{1801}{To złe miejsce, przesiąknięte złą krwią.  Gdzieś na północnym wschodzie.}
+{1802}{Vendigroth to STARE miasto.  Nie wiedziałam, że zostały tam jakieś ruiny.}
+{1803}{Sądzę, że to gdzieś na północnym wschodzie.}
+{1804}{Nic mi ta nazwa nie mówi.}
+{1805}{Vendigroth?  Jasne!  To gdzieś tuż na północ od Leahbo!}
+{1806}{Na północnym wschodzie, jak sądzę. Weź ze sobą przyjaciół. WIELU.}
+{1807}{Eee... nic.  Zupełnie nic.}
+{1808}{Dlaczego TY chcesz to wiedzieć? Nic ci nie powiem.}
+{1809}{Eee... nic.  Zupełnie nic.}
+{1810}{Na północnym wschodzie, jak sądzę. Weź ze sobą przyjaciół. WIELU.}
+
+
+// Story state is 19
+{1900}{Przeklęta pułapka na turystów!  Trzymaj się z daleka od Sklepu z Pamiątkami!}
+{1901}{Kupka kamieni tuż na północ od Kaladonu.  Jakieś miejsce kultu...?}
+{1902}{To miejsce o długiej historii i wielkiej potędze.  Tuż na północ od Kaladonu.}
+{1903}{Tuż na północ od starego Kaladonu, w pobliżu Czarnej Iglicy...}
+{1904}{To się wiąże z tą całą sprawą Panarii, nieprawdaż?}
+{1905}{Nie mam pojęcia, o czym mówisz.}
+{1906}{Niedaleko Kaladonu.  Miałam krewnego, który pracował w Sklepie z Pamiątkami...}
+{1907}{Pierścień?  Nie znam się na biżuterii...}
+{1908}{Nie pytaj o to miejsce.  I tak nie zrozumiesz.}
+{1909}{Pierścień?  Nie znam się na biżuterii...}
+{1910}{Niedaleko Kaladonu.  Miałam krewnego, który pracował w Sklepie z Pamiątkami...}
+
+// Story state is 20
+{2000}{Jego warownia leży tuż na wschód od rozstajów...}
+{2001}{Nie wiem, ale to on jest wszystkiemu winien...}
+{2002}{Starzec przebywa niedaleko, ale nie może przyjmować gości...}
+{2003}{Gdy dojdziesz do rozstajów, wybierz lewą odnogę... Potwór...}
+{2004}{Jego warownia leży niedaleko rozstajów...}
+{2005}{Trzymam się z daleka od takich spraw.}
+{2006}{To cholerny elfi szaleniec!  Nic nie wiem i nie obchodzi mnie to.}
+{2007}{Kto?}
+{2008}{Mistrz przebywa niedaleko, ale nikogo nie przyjmie...}
+{2009}{Kto?}
+{2010}{To cholerny elfi szaleniec!  Nic nie wiem i nie obchodzi mnie to.}
+
+
+// Story state is 21
+{2100}{Żyje się tu cholernie trudno....}
+{2101}{Nie ma tu nic prócz śmierci i rozpaczy, nieznajomy.}
+{2102}{Los gorszy od śmierci.}
+{2103}{NIKT nie zasługuje na życie, jakie tu wiodziemy.}
+{2104}{Nie ma gorszego losu niż zesłanie tutaj.}
+{2105}{Okropne miejsce.  Jak ja tęsknię za domem...}
+{2106}{Rozejrzyj się wokół.  Witaj w piekle.}
+{2107}{Straszne, straszne miejsce.}
+{2108}{Gdybym tylko wiedziała, że TAKA będzie nagroda...}
+{2109}{Straszne, straszne miejsce.}
+{2110}{Rozejrzyj się wokół.  Witaj w piekle.}
+
+// Story state is 22
+{2200}{Pokonał Arronaksa, sprowadzając tym samym na nas zgubę...}
+{2201}{To zła, bardzo zła istota.  Boże, dopomóż nam wszystkim.}
+{2202}{To potężny czarodziej.  Trzymaj się od niego z daleka.}
+{2203}{To on rozpętał tu wojnę, tyle lat temu. Szaleniec!}
+{2204}{Niewiele, poza tym, że to on tu rządzi...}
+{2205}{Nic!  Nic nie wiem!}
+{2206}{Przeklęty tyran!  Ktoś musi go w końcu powstrzymać!}
+{2207}{Eeee... A kto to?}
+{2208}{Obecnie to on sprawuje władzę w Otchłani.}
+{2209}{Eeee... A kto to?}
+{2210}{Przeklęty tyran!  Ktoś musi go w końcu powstrzymać!}
+
+// Story state is 23
+{2300}{Sądzę, że gdzieś pośród ruin [Void City]...}
+{2301}{Magia. Uważam, że bezpieczniej trzymać się od niej z daleka...}
+{2302}{Pradawna magia, starsza nawet niż elfy...}
+{2303}{Słyszałam coś o tym... Zakopany jest gdzieś w [Void City]...}
+{2304}{Przeszukaj ruiny pradawnego [Void City].}
+{2305}{Nie mam pojęcia, nieznajomy.  Przykro mi.}
+{2306}{Może gdzieś w [Void City]?}
+{2307}{Coś mi się miesza...}
+{2308}{Słyszałam, że zaginął, ale sprawdź w [Void City].}
+{2309}{Coś mi się miesza...}
+{2310}{Może gdzieś w [Void City]?}
+
+// Story state is 24
+{2400}{Zacznij wreszcie żyć, człowieku, przecież gra się skończyła.}
+{2401}{Spróbuj tego.  Zacznijże grę od nowa.}
+{2402}{Co ty robisz, idioto? Gra się skończyła.}
+{2403}{Skończ z tą grą i zacznij inną.}
+{2404}{Och, jakie to smutne, bardzo smutne. Po prostu wyłącz grę, synu.}
+{2405}{Chyba żartujesz. Przecież już wygrałeś! Idź spać!}
+{2406}{Słuchasz, co się do ciebie mówi?  TO JUŻ KONIEC GRY!}
+{2407}{Eee?  Wydawało mi się, że to już koniec gry.}
+{2408}{Potrzebujesz życia towarzyskiego.}
+{2409}{Eee?  Wydawało mi się, że to już koniec gry.}
+{2410}{Słuchasz, co się do ciebie mówi?  TO JUŻ KONIEC GRY!}

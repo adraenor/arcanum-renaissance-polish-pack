@@ -1,0 +1,119 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, wielki magu?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Tak więc, czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Wybacz mi, jeśli poczułeś się urażony, wielki magu. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię, panie?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Dość nieuprzejmy jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Jerrylu? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Panie Jerrylu, czy mógłby mi pan poświęcić chwilkę czasu?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Proszę wybaczyć, że zawracam głowę, panie Jerrylu. Czy mogę o coś spytać?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Panie Jerrylu, czy mógłby mi pan poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja o coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja o coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Jerrylu, moje umiejętności w Szkole Umysłu się poprawiły.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{19}{Mistrzu Jerrylu, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Umysłu.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, panie Jerrylu.}{}{5}{LF7 1, gf2419 0}{115}{}
+{22}{Test ukończony! Mistrzostwo w Szkole Umysłu zdobyte!}{}{5}{gf2419 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jam jest Edgar Jerryl, Mistrz Szkoły Umysłu.}{Jam jest Edgar Jerryl, Mistrz Szkoły Umysłu.}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt cię poznać, panie.}{}{5}{sc7 1, sc7 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt cię poznać, panie.}{}{5}{sc7 5, lf5 0}{78}{}
+{31}{Co pan sądzi o technologii?}{}{5}{sc7 0, lf3 0}{65}{}
+{32}{Proszę objaśnić mi arkana Szkoły Umysłu...}{}{5}{sc7 0, lf2 0}{57}{}
+{33}{Ty mówić o umyślu?}{}{-4}{sc7 0, lf2 0}{57}{}
+{34}{Ty co myśleć o technika?}{}{-4}{sc7 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc7 0}{0}{}
+{36}{Czego potrzebujesz?}{Czego potrzebujesz?}{}{}{}{}
+{37}{Mistrzu Jerrylu, moje umiejętności w Szkole Umysłu się poprawiły.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{38}{Mistrzu Jerrylu, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Umysłu.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{40}{Co pan sądzi o technologii?}{}{5}{lf3 0}{65}{}
+{41}{Proszę objaśnić mi arkana Szkoły Umysłu...}{}{5}{lf2 0}{57}{}
+{42}{Ty mówić o umyślu?}{}{-4}{lf2 0}{57}{}
+{43}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Hmm... Coś jeszcze, @pcname@?}{Coś jeszcze, @pcname@?}{}{}{}{}
+{47}{Mistrzu Jerrylu, moje umiejętności w Szkole Umysłu się poprawiły.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{48}{Mistrzu Jerrylu, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Umysłu.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{50}{Co pan sądzi o technologii?}{}{5}{lf3 0}{65}{}
+{51}{Proszę objaśnić mi arkana Szkoły Umysłu...}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony mi czas.}{}{5}{}{0}{}
+{53}{Ty mówić o umyślu?}{}{-4}{lf2 0}{57}{}
+{54}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Oczywiście. Szkoła Umysłu zajmuje się manipulowaniem umysłem innej osoby, a nawet zwierzęcia. ...Niezwykle przydatne przeciw przeciwnikowi. Moc Umysłu potrafi odurzyć... Łatwo jej nadużyć.}{Oczywiście. Szkoła Umysłu zajmuje się manipulowaniem umysłem innej osoby, a nawet zwierzęcia. ...Niezwykle przydatne przeciw przeciwnikowi. Moc Umysłu potrafi odurzyć... Łatwo jej nadużyć.}{}{}{}{lf2 1}
+{58}{Tak... Rozumiem, jak łatwo można jej nadużyć...}{}{5}{}{46}{}
+{59}{Hmm... Bardzo interesująca forma magii, panie.}{}{5}{}{46}{}
+{60}{Taka moc! Manipulować cudzym umysłem! Fascynujące...}{}{5}{}{46}{re+2}
+{61}{Co pan sądzi o technologii?}{}{5}{lf3 0}{65}{}
+{62}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Moim zdaniem to bezsensowna strata czasu. Nie mogę pojąć tego zafascynowania, które technika budzi w wielu osobach. To jasne, że magia jest potężniejszym narzędziem. Cóż, nie bez przyczyny mówi się, że w każdej chwili rodzi się głupiec...}{Moim zdaniem to bezsensowna strata czasu. Nie mogę pojąć tego zafascynowania, które technika budzi w wielu osobach. To jasne, że magia jest potężniejszym narzędziem. Cóż, nie bez przyczyny mówi się, że w każdej chwili rodzi się głupiec...}{}{}{}{lf3 1}
+{66}{Całym sercem się z tobą zgadzam, Mistrzu Jerrylu.}{}{5}{}{46}{re+3}
+{67}{Obraża mnie nazywanie mnie "głupcem", magu...}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Proszę objaśnić mi arkana Szkoły Umysłu...}{}{5}{lf2 0}{57}{}
+{70}{Ty mówić o umyślu?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Czuję, że jesteś adeptem Szkoły Umysłu. Dokonałeś, panie, znakomitego wyboru dziedziny studiów. Ja również czuję się zaszczycony, że mogę cię poznać.}{Ach... Czuję, że jesteś adeptką Szkoły Umysłu. Dokonałaś, pani, znakomitego wyboru dziedziny studiów. Ja również czuję się zaszczycony, że mogę cię poznać.}{}{}{}{lf4 1}
+{74}{Dziękuję. Co pan sądzi o technologii?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję. Proszę mi jeszcze coś powiedzieć o Szkole Umysłu.}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, Mistrzu.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że opanowałeś wszystkie czary Umysłu. Gratuluję ci z całego serca. Czy nauka dominacji nad wolą innych stanowiła dla ciebie duży problem?}{Widzę, że opanowałaś wszystkie czary Umysłu. Gratuluję ci z całego serca. Czy nauka dominacji nad wolą innych stanowiła dla ciebie duży problem?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Opanowałeś całą Szkołę Umysłu, a jednak twoja aura magiczna jest słaba. Wygląda na to, że spędziłeś wiele czasu w towarzystwie techniki. Szkoda. Możesz jeszcze wiele się nauczyć, jeśli kiedyś zdecydujesz się wzmocnić swoje zdolności magiczne...}{Opanowałaś wszystkie aspekty Szkoły Umysłu, a jednak twoja magiczna aura wydaje się słaba. Obawiam się, że skaziła cię kapryśna moda na technikę. Szkoda. ...Jeśli kiedykolwiek wzmocnisz swoje umiejętności magiczne, wróć do mnie. Być może będę miał dla ciebie propozycję.}{}{}{}{lf8 1}
+{90}{Czy czujesz się zagrożony rozwojem techniki, panie?}{}{5}{lf3 0}{65}{}
+{91}{Pragnę zachować aurę w równowadze, panie.}{}{5}{}{46}{re-2}
+{92}{Moim zdaniem, panie, technologia wyprzedza magię.}{}{5}{}{46}{re-3}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłbyś zainteresowany tym, by zostać Mistrzem Umysłu?}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłabyś zainteresowana tym, by zostać Mistrzynią Umysłu?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby zostać mistrzem, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają w nagrodę wspaniały dar... zdolność rzucania dowolnego zaklęcia ze Szkoły Umysłu z połową zwykłego wysiłku! Czy to cię interesuje, panie?}{Aby zostać mistrzynią, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają w nagrodę wspaniały dar... zdolność rzucania dowolnego zaklęcia ze Szkoły Umysłu z połową zwykłego wysiłku! Czy to cię interesuje, panie?}{}{}{}{}
+{102}{Tak, panie, interesuje mnie to.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Umysłu ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Umysłu ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, tego chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Proszę. [Zdejmuje medalion, który miał na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{Doskonały wybór. Proszę. [Zdejmuje medalion, który miał na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{}{}{}{in-2839, gf2411 1, lf7 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i przystąpię do próby. Do widzenia.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Rzadko mam okazję gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Rzadko mam okazję gratulować komuś takiego osiągnięcia. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{}{}{}{lf9 1}
+{120}{Dziękuję ci, Mistrzu.}{}{5}{}{0}{}
+{121}{Dziękuję, panie Jerrylu. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Pytałeś o moje zdanie... Nie obrażaj się, kiedy je usłyszysz! Żegnam, panie!}{Pytałaś o moje zdanie... Nie obrażaj się, kiedy je usłyszysz! Żegnam, pani!}{}{}{}{}
+

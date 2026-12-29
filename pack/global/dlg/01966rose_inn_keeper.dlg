@@ -1,0 +1,113 @@
+{1}{G:}{}{}{}{}{lf 13 0, lf 14 0}
+{2}{Witaj. }{}{5}{lf1 0, re 41}{25}{}
+{3}{Czy zawsze witasz nowych klientów w taki sposób?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Witaj, karczmarko. Czy mogę zająć ci chwilę?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Hmm... Czy mogę ci zadać pytanie, karczmarko?}{}{5}{lf1 1, re -40}{25}{}
+{13}{Czy możesz mi coś powiedzieć o tym pudełku zapałek?}{}{5}{in5671}{93}{}
+{14}{Kto ty być?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{Kto ty być, niedobra?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{Ja gadać z karczmarz?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Eee... Ja spytać karczmarz o coś?}{}{-4}{lf1 1, re -40}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Nie obsługujemy tutaj takich jak ty. Opuść to pomieszczenie dobrowolnie, nie zmuszaj mnie do wzywania straży.}{Nie obsługujemy tutaj takich jak ty. Opuść to pomieszczenie dobrowolnie, nie zmuszaj mnie do wzywania straży.}{}{}{}{}
+{20}{Hmm... Ale ja "mam" pieniądze...}{}{5}{}{83}{}
+{21}{Cóż, w takim razie zaniosę swoje pieniądze gdzie indziej!}{}{5}{}{83}{}
+{22}{Ale... Ja mieć piniondz...}{}{-4}{}{83}{}
+{23}{Phi! Ja zabrać piniondz gdzieś, gdzie być lepiej!}{}{-4}{}{83}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{Jak mogę ci pomóc?}{Jak mogę ci pomóc?}{}{}{}{}
+{26}{Potrzebuję pokoju na noc.}{}{5}{lf 10 0}{45}{}
+{27}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{30}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{32}{C:}{}{1}{}{35}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{}
+{36}{Potrzebuję pokoju na noc.}{}{5}{lf 10 0}{45}{}
+{37}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{40}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{42}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{43}{E:}{}{1}{}{0}{}
+{44}{}{}{}{}{}{}
+{45}{Ależ oczywiście, panie. 25 monet, jeśli można.}{Ależ oczywiście, miła pani. 25 monet, jeśli można.}{}{}{}{}
+{46}{Proszę bardzo.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{47}{Och! Nieco drogo... [Westchnienie] Proszę.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{48}{Uch... masz.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{49}{Och! To dużo... [Westchnienie] Proszę.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{50}{Dobra, ale teraz mam kilka innych pytań... }{}{5}{}{35}{}
+{51}{Eee... Ja mieć więcej pytań.}{}{-4}{}{35}{}
+{52}{Ależ oczywiście, proszę pana! To byłby dla mnie zaszczyt gościć pana w moim lokalu przez dłuższy czas. Hmm... [Zastanawia się przez chwilę.] Za taki wybór obniżę cenę do 130 monet za cały tydzień.}{Ależ oczywiście, proszę pani! To byłby dla mnie zaszczyt gościć panią w moim lokalu przez dłuższy czas. Hmm... [Zastanawia się przez chwilę.] Za taki wybór obniżę cenę do 130 monet za cały tydzień.}{}{}{}{}
+{53}{Dziękuję. Oto pieniądze.}{}{5}{$$ 130}{-5}{$$-130, lf 10 1}
+{54}{Eee... Dziękować. Masz piniondz.}{}{-4}{$$ 130}{-5}{$$-130, lf 10 1}
+{55}{Dobra, ale teraz mam kilka innych pytań...}{}{5}{}{35}{}
+{56}{Eee... Ja mieć więcej pytań.}{}{-4}{}{35}{}
+{57}{Ależ oczywiście, proszę pana. Opłata za cały tydzień wynosi 175 monet.}{Ależ oczywiście, proszę pani. Opłata za cały tydzień wynosi 175 monet.}{}{}{}{}
+{58}{Dziękuję. Oto pieniądze.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{59}{Co! Nie oferuje pani zniżki za zapłatę z góry?}{}{5}{}{78}{}
+{60}{Eee... Dziękować. Masz piniondz.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{61}{Co? To nie być taniej jak ja spać dłużej?}{}{-4}{}{78}{}
+{62}{Dobra, ale teraz mam kilka innych pytań. }{}{5}{}{35}{}
+{63}{Eee... Ja mieć więcej pytań.}{}{-4}{}{35}{}
+{64}{Dziękuję panu! Pokój znajduje się kawałek dalej w korytarzu. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt będzie przyjemny.}{Dziękuję pani! Pokój znajduje się kawałek dalej w korytarzu. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt będzie przyjemny.}{}{}{}{}
+{65}{Dziękuję.}{}{5}{}{0}{}
+{66}{Dzięki.}{}{-4}{}{0}{}
+{67}{K:}{}{1}{}{35}{}
+{68}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{69}{E:}{}{1}{}{0}{}
+{71}{Dziękuję panu! Pokój znajduje się kawałek dalej w korytarzu. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt będzie przyjemny.}{Dziękuję pani! Pokój znajduje się kawałek dalej w korytarzu. Drzwi nie będą zamknięte na klucz. Mam nadzieję, że pobyt będzie przyjemny.}{}{}{}{}
+{72}{Dziękuję.}{}{5}{}{0}{}
+{73}{Dzięki.}{}{-4}{}{0}{}
+{74}{K:}{}{1}{}{35}{}
+{75}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{76}{E:}{}{1}{}{0}{}
+{78}{Przykro mi, proszę pana. Ostatnio mamy mnóstwo rezerwacji. Sama się dziwię, że w ogóle mamy wolny pokój. Jeśli pan go nie weźmie, z pewnością długo wolny nie będzie.}{Przykro mi, proszę pani. Ostatnio mamy mnóstwo rezerwacji. Sama się dziwię, że w ogóle mamy wolny pokój. Jeśli pani go nie weźmie, z pewnością długo wolny nie będzie.}{}{}{}{}
+{79}{[Westchnienie] Proszę.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{80}{[Westchnienie] Masz piniondz.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{81}{Dobra, ale teraz mam kilka innych pytań...}{}{5}{}{35}{}
+{82}{Eee... Ja mieć więcej pytań.}{}{-4}{}{35}{}
+{83}{Och!... Proszę przyjąć moje przeprosiny! Pomyliłam pana z kimś innym. W czym mogę panu pomóc?}{Och!... Proszę przyjąć moje przeprosiny! Pomyliłam panią z kimś innym. W czym mogę pani pomóc?}{}{}{}{}
+{84}{Potrzebuję pokoju na noc.}{}{5}{lf 10 0}{45}{}
+{85}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{Zamierzam trochę pobyć w mieście. Poproszę pokój na cały tydzień.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{Ja tu zostać na noc?}{}{-4}{lf 10 0}{45}{}
+{88}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Ja tu być długo. Ja dostać pokój na tydzień?}{}{-4}{ha-6, lf 10 0}{57}{}
+{90}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{91}{E:}{}{1}{}{0}{}
+{93}{Pudełko zapałek? [Ogląda je.] Tak, to pudełko po naszych firmowych zapałkach. O co chce pan zapytać?}{Pudełko zapałek? [Ogląda je.] Tak, to pudełko po naszych firmowych zapałkach. O co chce pani zapytać?}{}{}{}{}
+{94}{Mam je ze zwłok mężczyzny na miejscu katastrofy IFS Zefira. Znałaś go?}{}{5}{}{97}{}
+{95}{E:}{}{1}{}{0}{}
+{97}{Nie... Nie znałam nikogo takiego... Nie, chwileczkę... Tak! Tak. Był jeden taki...}{Nie... Nie znałam nikogo takiego... Nie, chwileczkę... Tak! Tak. Był jeden taki...}{}{}{}{}
+{98}{Kto?}{}{5}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Cóż... doprawdy dziwna historia. Pewnej nocy, późną porą, zauważyłam najróżniejsze dziwne światła i dźwięki dochodzące z Pierścienia. Niedługo po ustaniu hałasu przybył tu wymizerowany i potargany mężczyzna, pytając o pokój na noc. Biedak był w opłakanym stanie.}{Cóż... doprawdy dziwna historia. Pewnej nocy, późną porą, zauważyłam najróżniejsze dziwne światła i dźwięki dochodzące z Pierścienia. Niedługo po ustaniu hałasu przybył tu wymizerowany i potargany mężczyzna, pytając o pokój na noc. Biedak był w opłakanym stanie.}{}{}{}{}
+{101}{Naprawdę? Co było w nim takiego dziwnego?}{}{5}{}{104}{}
+{102}{Jak on wyglądał?}{}{5}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Wyglądał dziwacznie. Był chudy i gładko ogolony, ale miał rysy twarzy i ubiór krasnoluda. Ale to nie mógł być krasnolud! Żaden z nich nie dałby sobie ściąć brody... Do dzisiaj nie umiem określić jego rasy.}{Wyglądał dziwacznie. Był chudy i gładko ogolony, ale miał rysy twarzy i ubiór krasnoluda. Ale to nie mógł być krasnolud! Żaden z nich nie dałby sobie ściąć brody... Do dzisiaj nie umiem określić jego rasy.}{}{}{}{}
+{105}{Bardzo dziwne...}{}{5}{}{108}{}
+{106}{Możesz mi o nim powiedzieć coś jeszcze?}{}{5}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Nie miał przy sobie monet. Już miałam go odprawić, kiedy zaproponował mi w zamian wyjątkowo kunsztowne krasnoludzkie ostrze. Piękny to był okaz, z wyrytymi inicjałami "K.C.G.". Uzyskałam za nie niezłą cenę, kiedy je sprzedałam...}{Nie miał przy sobie monet. Już miałam go odprawić, kiedy zaproponował mi w zamian wyjątkowo kunsztowne krasnoludzkie ostrze. Piękny to był okaz, z wyrytymi inicjałami "K.C.G.". Uzyskałam za nie niezłą cenę, kiedy je sprzedałam...}{}{}{}{}
+{109}{Na pewno był krasnoludem! Czy możesz powiedzieć o nim coś jeszcze?}{}{5}{}{112}{}
+{110}{Czy powiedział ci cokolwiek?}{}{5}{}{112}{}
+{111}{E:}{}{1}{}{0}{}
+{112}{Prócz prośby o pokój zapytał mnie tylko o najszybszą drogę do Tarantu. Powiedziałam mu, że to zazwyczaj dość długa podróż, ale ma szczęście, bo właśnie miał się odbyć dziewiczy lot IFS Zefira z Kaladonu. Z pewnością nie było innej, równie szybkiej metody, aby dostać się do Tarantu.}{Prócz prośby o pokój zapytał mnie tylko o najszybszą drogę do Tarantu. Powiedziałam mu, że to zazwyczaj dość długa podróż, ale ma szczęście, bo właśnie miał się odbyć dziewiczy lot IFS Zefira z Kaladonu. Z pewnością nie było innej, równie szybkiej metody, aby dostać się do Tarantu.}{}{}{}{}
+{113}{To nie szczęście sprowadziło ludzi na pokład tego przeklętego statku...}{}{5}{}{116}{}
+{114}{...albo najszybsza droga do śmierci.}{}{5}{}{116}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Tak... to była straszna tragedia, ta sprawa Zefira... Powiedziałam mu, że aby się dostać na pokład, potrzebuje jakiegoś dowodu tożsamości. Nie wyglądał na kogoś, kto miałby coś takiego, więc poleciłam mu jednego człowieka z Kaladonu nazwiskiem Razzia. To typ spod ciemnej gwiazdy, ale bardzo pomocny, jeśli idzie o paszporty...}{Tak... to była straszna tragedia, ta sprawa Zefira... Powiedziałam mu, że aby się dostać na pokład, potrzebuje jakiegoś dowodu tożsamości. Nie wyglądał na kogoś, kto miałby coś takiego, więc poleciłam mu jednego człowieka z Kaladonu nazwiskiem Razzia. To typ spod ciemnej gwiazdy, ale bardzo pomocny, jeśli idzie o paszporty...}{}{}{}{gf2410 1}
+{117}{Powiedział więc, że zamierza wejść na pokład IFS Zefira? Jesteś pewna?}{}{5}{}{120}{}
+{118}{Tak więc wyruszył w stronę IFS Zefira... Jesteś tego pewna?}{}{5}{}{120}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Podziękował mi i udał się do swojego pokoju, a kiedy obudziłam się następnego ranka, już go nie było. Nie powiedział ani słowa... po prostu odszedł. Cóż, jak mówiłam, był naprawdę dziwny. Tak czy inaczej, to jedyna znana mi osoba, która mogła być na pokładzie tego przeklętego sterowca.}{Podziękował mi i udał się do swojego pokoju, a kiedy obudziłam się następnego ranka, już go nie było. Nie powiedział ani słowa... po prostu odszedł. Cóż, jak mówiłam, był naprawdę dziwny. Tak czy inaczej, to jedyna znana mi osoba, która mogła być na pokładzie tego przeklętego sterowca.}{}{}{}{}
+{121}{Bardzo dziękuję za informację.}{}{5}{}{0}{}
+{122}{K:}{}{5}{}{35}{}
+{123}{E:}{}{1}{}{0}{}
+

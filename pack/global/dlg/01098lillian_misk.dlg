@@ -1,0 +1,210 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Miło mi panią poznać. Kim pani jest?}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Dzień dobry, pani Misk. Czy ma pani chwilę?}{}{5}{lf1 1}{20}{}
+{4}{Cześć pani! Kto ty?}{}{-4}{lf1 0}{10}{lf1 1}
+{5}{Cześć, pani Misk! Mam pytania!}{}{-4}{lf1 1}{20}{}
+{6}{E:}{}{1}{}{0}{}
+{10}{[Młoda kobieta przed tobą ma na sobie ciemnoniebieską suknię, mały kapelusz i woalkę. Jest uderzająco piękna - jej włosy mają barwę ciemnego bursztynu, a lodowato błękitne oczy są nieco opuchnięte i zaczerwienione... Przypuszczasz, że płakała.] Nazywam się Lillian Misk, jestem wdową po Victorze Misku.}{[Młoda kobieta przed tobą ma na sobie ciemnoniebieską suknię, mały kapelusz i woalkę. Jest uderzająco piękna - jej włosy mają barwę ciemnego bursztynu, a lodowato błękitne oczy są nieco opuchnięte i zaczerwienione... Przypuszczasz, że płakała.] Nazywam się Lillian Misk, jestem wdową po Victorze Misku.}{}{}{}{gf2521 1}
+{11}{Wdową po panu Misku? To on nie żyje? }{}{5}{}{15}{}
+{12}{Hę...? Misk trup?}{}{-4}{}{15}{}
+{15}{Tak... niedawno od nas odszedł... Nie minęły cztery dni, odkąd złożyliśmy go do grobu.}{Tak... niedawno od nas odszedł... Nie minęły cztery dni, odkąd złożyliśmy go do grobu.}{}{}{}{qu1048 4}
+{16}{Współczuję pani. Czy ma pani chwilę?}{}{5}{}{20}{}
+{17}{Eee...umm...pytać?}{}{-4}{}{20}{}
+{20}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{21}{Interesuje mnie ta książka w gablocie...}{}{5}{lf14 0, gf2653 1, lf15 0}{227}{}
+{22}{Eee... co to za książka w gablocie?}{}{-4}{lf14 0, gf2653 1, lf15 0}{227}{}
+{23}{Chcę porozmawiać o "Księdze Prawdy Durina"...}{}{5}{lf14 0, gf2653 1, lf15 1}{207}{}
+{24}{Musieć pomówić o "Zębie Durina!"}{}{-4}{lf14 0, gf2653 1, lf15 1}{207}{}
+{25}{Czy mogę zadać kilka pytań o Victora?}{}{5}{lf4 0}{38}{}
+{26}{Ja pytać o Wiktor Mi-s-sk?}{}{-4}{lf4 0}{38}{}
+{27}{Co może mi pani powiedzieć o "Grozie wśród Mrocznych Elfów"?}{}{5}{lf4 0}{50}{}
+{28}{Eee... Ja potrzebować wiedzieć o książce ze Złe Elfy...}{}{-4}{lf4 0}{50}{}
+{29}{Co pani wie o Roseburgu lub tamtejszym sklepie z pamiątkami?}{}{5}{ru2002, lf4 0}{164}{lf4 1}
+{30}{Co ty wiedzieć o Ro-ze-burg?}{}{-4}{ru2002, lf4 0}{164}{lf4 1}
+{31}{Musi się pani teraz czuć samotna... może by panią, eee... pocieszyć?}{}{5}{lf4 1, ch 18, qu1052 4, lf16 0}{174}{lf16 1}
+{32}{Musi się pani teraz czuć samotna... może by panią, eee... pocieszyć?}{}{5}{lf4 1, ch -17, qu1052 4, lf16 0}{171}{lf16 1}
+{33}{Wiem już, kto sprzedał informacje dotyczące Victora...}{}{5}{ru2194, lf12 0}{195}{lf12 1}
+{34}{E:}{}{1}{}{0}{}
+{38}{Co chcesz o nim wiedzieć?}{Co chcesz o nim wiedzieć?}{}{}{}{}
+{39}{Co mu się stało?}{}{5}{lf2 0}{59}{lf2 1}
+{40}{Co się stać Wiktor...?}{}{-4}{lf2 0}{59}{lf2 1}
+{41}{Jakich urojeń doświadczał?}{}{5}{lf2 1}{84}{}
+{42}{U-ro-jenia? Co to u-ro-jenia?}{}{-4}{lf2 1}{84}{}
+{43}{Co się stało jego ojcu?}{}{5}{lf2 1}{121}{}
+{44}{Co z ojciec Wiktora?}{}{-4}{lf2 1}{121}{}
+{45}{Gdzie pochowano Victora?}{}{5}{lf3 1}{137}{}
+{46}{Gdzie Wiktor pochowany?}{}{-4}{lf3 1}{137}{}
+{47}{E:}{}{1}{}{0}{}
+{50}{Co chcesz o niej wiedzieć?}{Co chcesz o niej wiedzieć?}{}{}{}{}
+{51}{Czy wciąż ma pani jej egzemplarz?}{}{5}{}{113}{}
+{52}{Masz książkę ze Złe Elfy?}{}{-4}{}{113}{}
+{53}{Skąd wypłynęła informacja, że Victor wciąż dysponuje egzemplarzem...?}{}{5}{qb1052 1}{96}{}
+{54}{E:}{}{1}{}{0}{}
+{59}{Utonął... [W oczach zbierają jej się łzy.] Znaleźli go przy dokach, wyrzuconego na brzeg. Nie widzieliśmy go od kilku dni, ale był... taki... od kilku miesięcy.}{Utonął... [W oczach zbierają jej się łzy.] Znaleźli go przy dokach, wyrzuconego na brzeg. Nie widzieliśmy go od kilku dni, ale był... taki... od kilku miesięcy.}{}{}{}{}
+{60}{Co ma pani na myśli, mówiąc "taki"?}{}{5}{}{66}{}
+{61}{Co Ty mieć na myśli? On zwariować?}{}{-4}{}{66}{}
+{62}{Uspokój się, kobieto!}{}{5}{}{155}{}
+{63}{E:}{}{1}{}{0}{}
+{66}{Victor stał się... [szloch] niezrównoważony... w ostatnich miesiącach życia. Zaczął mieć urojenia i częste napady lęku... od kiedy wydali tę przeklętą książkę...}{Victor stał się... [szloch] niezrównoważony... w ostatnich miesiącach życia. Zaczął mieć urojenia i częste napady lęku... od kiedy wydali tę przeklętą książkę...}{}{}{}{}
+{67}{Ma pani na myśli "Klątwę T'sen-Ang" Kendricka Walesa?}{}{5}{}{74}{}
+{68}{Ty mówić o książka ze Złe Elfy?}{}{-4}{}{74}{}
+{74}{Tak... Gdy wydano tę książkę tu, w Kaladonie, nabrał przekonania, że będzie następną ofiarą tej rzekomej klątwy. Próbowałam go pocieszyć, mówiąc, że to tylko domysły autora, ale nie chciał mnie słuchać. Zwykł mawiać: "dorwali mojego ojca, a teraz idą po mnie..." Miesiąc później go pochowaliśmy...}{Tak... Gdy wydano tę książkę tu, w Kaladonie, nabrał przekonania, że będzie następną ofiarą tej rzekomej klątwy. Próbowałam go pocieszyć, mówiąc, że to tylko domysły autora, ale nie chciał mnie słuchać. Zwykł mawiać: "dorwali mojego ojca, a teraz idą po mnie..."}{}{}{}{ru 2091, lf3 1}
+{75}{Gdzie odbył się pogrzeb?}{}{5}{}{137}{}
+{76}{Gdzie on w ziemi?}{}{-4}{}{137}{}
+{77}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{78}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{79}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{80}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{81}{E:}{}{1}{}{0}{}
+{84}{Mówił, że jest śledzony... że wszędzie dookoła pojawiały się zakapturzone postacie w szatach, które go obserwowały, gapiły się... Mówił, że podchodziły do niego, żądając książki i grożąc potwornościami, jeśli im jej nie da. Prawie dokładnie to samo, co według opisów działo się z poprzednimi jej właścicielami...}{Mówił, że jest śledzony... że wszędzie dookoła pojawiały się zakapturzone postacie w szatach, które go obserwowały, gapiły się... Mówił, że podchodziły do niego, żądając książki i grożąc potwornościami, jeśli im jej nie da. Prawie dokładnie to samo, co według opisów działo się z poprzednimi jej właścicielami...}{}{}{}{}
+{85}{A pani nic nie zauważyła?}{}{5}{}{88}{}
+{86}{Ty też widzieć straszne ludzie?}{}{-4}{}{88}{}
+{88}{Nie... Sądzę, że to te wszystkie historie doprowadziły biednego Victora do szaleństwa. Oczywiście pojawiła się niewyobrażalna liczba kolekcjonerów, którzy zaczęli przychodzić, gdy dowiedzieli się, że wciąż ma egzemplarz tej książki... Ale oni wszyscy zachowywali się uprzejmie i z pełnym profesjonalizmem. Ani jednego złego człowieka.}{Nie... Sądzę, że to te wszystkie historie doprowadziły biednego Victora do szaleństwa. Oczywiście pojawiła się niewyobrażalna liczba kolekcjonerów, którzy zaczęli przychodzić, gdy dowiedzieli się, że wciąż ma egzemplarz tej książki... Ale oni wszyscy zachowywali się uprzejmie i z pełnym profesjonalizmem. Ani jednego złego człowieka.}{}{}{}{}
+{89}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{90}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{91}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{92}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{93}{E:}{}{1}{}{0}{}
+{96}{[W oczach błyska jej gniew.] Nie wiem! Tak długo utrzymywaliśmy to w tajemnicy... Tylko Victor i ja o tym wiedzieliśmy, a także kilkoro naszych służących... Ale żadne z nich nic by nigdy nie powiedziało... Są dla nas jak rodzina, tak dobrze ich traktowaliśmy...}{[W oczach błyska jej gniew.] Nie wiem! Tak długo utrzymywaliśmy to w tajemnicy... Tylko Victor i ja o tym wiedzieliśmy, a także kilkoro naszych służących... Ale żadne z nich nic by nigdy nie powiedziało... Są dla nas jak rodzina, tak dobrze ich traktowaliśmy...}{}{}{}{ru 2093}
+{97}{Może pan Wales zapłacił któremuś z nich sporą sumę za informację...?}{}{5}{}{100}{}
+{100}{Tak, tak, wiem. Pytaliśmy ich wszystkich, ale wszyscy zaprzeczyli, że mieli z tym cokolwiek wspólnego. Ufam im wszystkim... Poza tym nie mam dowodów, że jest inaczej. Byłabym wdzięczna, gdyby ktoś przyjrzał się tej sprawie...}{Tak, tak, wiem. Pytaliśmy ich wszystkich, ale wszyscy zaprzeczyli, że mieli z tym cokolwiek wspólnego. Ufam im wszystkim... Poza tym nie mam dowodów, że jest inaczej. Byłabym wdzięczna, gdyby ktoś przyjrzał się tej sprawie...}{}{}{}{qu1052 1}
+{101}{Zaszczytem dla mnie będzie możliwość rozwikłania tej sprawy...}{}{5}{qb1052 1}{105}{qu1052 2}
+{102}{Być może... Przemyślę to...}{}{5}{qb1052 1}{105}{}
+{103}{K:}{}{1}{}{20}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Będę wdzięczna za każdą pomoc. Służących znajdziesz w domu... możesz z nimi porozmawiać...}{Będę wdzięczna za każdą pomoc. Służących znajdziesz w domu... możesz z nimi porozmawiać...}{}{}{}{}
+{106}{Może tak zrobię. Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{107}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{108}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{109}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{110}{E:}{}{1}{}{0}{}
+{113}{Nie... Jeszcze dwa tygodnie temu Victor zawsze nosił ją przy sobie. Potem pewnego dnia wrócił do domu i powiedział nam, że schował ją "w miejscu znanym tylko jemu i jego ojcu". Wydało nam się to bardzo dziwne, ale wtedy niewiele w zachowaniu Victora nie było dziwne.}{Nie... Jeszcze dwa tygodnie temu Victor zawsze nosił ją przy sobie. Potem pewnego dnia wrócił do domu i powiedział nam, że schował ją "w miejscu znanym tylko jemu i jego ojcu". Wydało nam się to bardzo dziwne, ale wtedy niewiele w zachowaniu Victora nie było dziwne.}{}{}{}{}
+{114}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{115}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{116}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{117}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{118}{E:}{}{1}{}{0}{}
+{121}{Ojciec Victora, Phillip Misk, był zapalonym kolekcjonerem książek... W pewnym momencie jego kolekcja była największa w całym Kaladonie. Zginął w pożarze... Wywnioskowano, że zasnął w gabinecie, paląc cygaro... coś się zajęło ogniem, a on stamtąd nie wyszedł. Ogień strawił większą część jego kolekcji...}{Ojciec Victora, Phillip Misk, był zapalonym kolekcjonerem książek... W pewnym momencie jego kolekcja była największa w całym Kaladonie. Zginął w pożarze... Wywnioskowano, że zasnął w gabinecie, paląc cygaro... coś się zajęło ogniem, a on stamtąd nie wyszedł. Ogień strawił większą część jego kolekcji...}{}{}{}{}
+{122}{Ale nie "Grozę wśród Mrocznych Elfów"...}{}{5}{}{125}{}
+{123}{Ale nie książkę ze Złe Elfy?}{}{-4}{}{125}{}
+{125}{Nie... ale Victor przez wiele lat nie mógł jej znaleźć... była ukryta w starej skrzyni na strychu domku letniskowego. Wygląda na to, że paranoja Victora mogła być dziedziczna...}{Nie... ale Victor przez wiele lat nie mógł jej znaleźć... była ukryta w starej skrzyni na strychu domku letniskowego. Wygląda na to, że paranoja Victora mogła być dziedziczna...}{}{}{}{}
+{126}{Nie wydaje się pani dziwne, że obaj zginęli w dość tajemniczych okolicznościach...?}{}{5}{}{129}{}
+{127}{Eee... Oni obaj zabici! To bardzo dziwne!}{}{-4}{}{129}{}
+{129}{Nie podzielam tego zdania, proszę pana. [Znów łzy.] Nie jestem przesądna. Tęsknię za moim Victorem bardziej niż za czymkolwiek innym, ale nie wierzę w takie bzdury. Zarówno Victor, jak i jego ojciec padli ofiarą przypadku i okoliczności. Nie chcę już o tym słyszeć.}{Nie podzielam tego zdania, proszę pani. [Znów łzy.] Nie jestem przesądna. Tęsknię za moim Victorem bardziej niż za czymkolwiek innym, ale nie wierzę w takie bzdury. Zarówno Victor, jak i jego ojciec padli ofiarą przypadku i okoliczności. Nie chcę już o tym słyszeć.}{}{}{}{}
+{130}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{131}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{132}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{133}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{134}{E:}{}{1}{}{0}{}
+{137}{Na kaladońskim cmentarzu. Znajdziesz go na północny zachód stąd, w pobliżu świątyni Panarii...}{Na kaladońskim cmentarzu. Znajdziesz go na północny zachód stąd, w pobliżu świątyni Panarii...}{}{}{}{gf2006 1, ru 2092}
+{138}{Czy na pogrzebie pojawił się ktoś dziwny?}{}{5}{}{147}{}
+{139}{Kto na pogrzebie? Dziwne ludzie?}{}{-4}{}{147}{}
+{140}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{141}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{142}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{143}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{144}{E:}{}{1}{}{0}{}
+{147}{Nie przypominam sobie. Było kilkoro naszych przyjaciół, służba i kilkoro krewnych.}{Nie przypominam sobie. Było kilkoro naszych przyjaciół, służba i kilkoro krewnych.}{}{}{}{}
+{148}{Jeszcze kilka pytań o Victora?}{}{5}{}{38}{}
+{149}{Więcej pytań o Wiktora?}{}{-4}{}{38}{}
+{150}{Jeszcze kilka pytań dotyczących książki?}{}{5}{}{50}{}
+{151}{Więcej pytań o książka!}{}{-4}{}{50}{}
+{152}{E:}{}{1}{}{0}{}
+{155}{Co? Właśnie straciłam męża! On oszalał! Czy pan nie ma serca?}{Co? Właśnie straciłam męża! On oszalał! Czy pani nie ma serca?}{}{}{}{}
+{156}{Niewątpliwie to szaleństwo spowodowała właśnie pani...}{}{5}{}{}{lf5 1, fl 161}
+{157}{Bardzo przepraszam... Jeszcze parę pytań o Victora?}{}{5}{}{38}{}
+{158}{Bardzo przepraszam... Jeszcze parę pytań o książkę?}{}{5}{}{50}{}
+{159}{E:}{}{1}{}{0}{}
+{161}{Jak pan śmie! Kochałam Victora! Proszę opuścić mój dom. Nie chcę mieć z panem nic więcej do czynienia!}{Jak pani śmie! Kochałam Victora! Proszę opuścić mój dom. Nie chcę mieć z panią nic więcej do czynienia!}{}{}{}{}
+{164}{Roseburg? Byłam tam tylko raz... Pojechaliśmy tam z Victorem na grób jego ojca. Od tamtej pory tam nie byłam. Małe miasteczko, dosyć nudne. Pokażę ci, gdzie jest...}{Roseburg? Byłam tam tylko raz... Pojechaliśmy tam z Victorem na grób jego ojca. Od tamtej pory tam nie byłam. Małe miasteczko, dosyć nudne. Pokażę ci, gdzie jest...}{}{}{}{ru 2094, mm 13, ss 13}
+{165}{Rozumiem. Dziękuję pani za pomoc.}{}{5}{}{}{fl 168}
+{166}{Eee... Dobra. Cześć, pani Misk!}{}{-4}{}{}{fl 168}
+{168}{Dziękuję panu. Powodzenia w podróży...}{Dziękuję pani. Powodzenia w podróży...}{}{}{}{}
+{171}{[Patrzy na ciebie przenikliwie.] Proszę mi wybaczyć. Może i jestem młoda, ale dobrze znam sztuczki złych mężczyzn. Niezła próba, ale moja żałoba wciąż trwa...}{[Patrzy na ciebie, nieco zaskoczona.] Proszę mi wybaczyć. Nic do pani nie mam, ale moja żałoba wciąż trwa. Poza tym nie stanowiłaby pani, że tak powiem...mojego pierwszego wyboru.}{}{}{}{}
+{172}{Rozumiem. W takim razie opuszczę panią...}{}{5}{}{0}{lf6 1}
+{174}{[Patrzy na ciebie z namysłem. Potem wyciąga ku tobie dłoń...] Tak, wiele mnie to... kosztowało. Może razem znajdziemy sposób, bym przestała o tym myśleć...}{[Patrzy na ciebie szeroko otwartymi oczyma, zastanawiając się. Potem podaje ci dłoń...] Tak, miałam ostatnio sporo na głowie. Być może coś... nowego... sprawi, że zapomnę o tym wszystkim...}{}{}{}{}
+{175}{Na pewno coś wymyślimy...}{}{5}{}{-12}{}
+{180}{[Tuli się do ciebie, całując delikatnie w policzek.] Byłeś dla mnie wielką... "pociechą", @PCNAME@. Może będziesz mógł do mnie wrócić, gdy wypełnisz swoje zadanie? Przecież moja żałoba nie będzie trwała wiecznie... [patrzy na ciebie z nadzieją...]}{[Pochyla się ku tobie, całując delikatnie w policzek.] Byłaś dla mnie wielką... "pociechą". Będę... miło wspominać nasze wspólne chwile...}{}{}{}{}
+{181}{Ja również, proszę pani... Do widzenia.}{0}{5}{}{}{lf7 1}
+{182}{Może właśnie tak zrobię, Lillian. Miłego dnia...}{1}{5}{}{}{lf 8 1, fl 185}
+{183}{Wątpię. Mam długą listę innych osób, którym muszę poświęcić uwagę...}{1}{5}{}{}{lf9 1, fl 187}
+{185}{Z niecierpliwością oczekuję twojego powrotu, @PCNAME@...}{Z niecierpliwością oczekuję twojego powrotu, @PCNAME@...}{}{}{}{}
+{187}{Łajdaku! Odsuń się ode mnie! Mam nadzieję, że już cię nigdy nie ujrzę!}{Łajdaczko! Odsuń się ode mnie! Mam nadzieję, że już cię nigdy nie ujrzę!}{}{}{}{}
+{189}{Nauczyłeś mnie... wielu rzeczy, @PCNAME@. Nigdy cię nie zapomnę...}{Nauczyłaś mnie... wielu rzeczy, @PCNAME@. Nigdy cię nie zapomnę...}{}{}{}{}
+{191}{Żegnam pana.}{Żegnam panią.}{}{}{}{}
+{193}{Bardzo mi przykro, ale w naszej rodzinie przeżywamy... trudny okres. Nie mam teraz czasu na rozmowę...}{Bardzo mi przykro, ale w naszej rodzinie przeżywamy... trudny okres. Nie mam teraz czasu na rozmowę...}{}{}{}{}
+{195}{Tak? Kto to zrobił?}{Tak? Kto to zrobił?}{}{}{}{}
+{196}{A któżby inny? Kamerdyner... [Opowiedz jej, co się stało.]}{}{5}{}{199}{}
+{199}{Rozumiem. [W jej oczach widzisz wielki smutek.] To tylko pokazuje, jak mało wiemy o ludziach. Nawet tych najbliższych. Może w jego przedwczesnej śmierci było jednak coś sprawiedliwego. Dziękuję panu za pomoc.}{Rozumiem. [W jej oczach widzisz wielki smutek.] To tylko pokazuje, jak mało wiemy o ludziach. Nawet tych najbliższych. Może w jego przedwczesnej śmierci było jednak coś sprawiedliwego. Dziękuję pani za pomoc.}{}{}{}{qu1052 4}
+{200}{Cała przyjemność po mojej stronie. Jeszcze kilka pytań, jeśli nie ma pani nic przeciwko...}{}{5}{gf2522 1}{20}{}
+{201}{Co ma pani na myśli, mówiąc o "przedwczesnej śmierci"?}{}{5}{gf2522 0}{204}{}
+{202}{E:}{}{1}{}{0}{}
+{204}{Nie słyszał pan? Kilka dni temu znaleziono go z nożem w sercu w jego domu. Może rzeczywiście coś jest w tej historii z klątwą. Dziękuję panu za pomoc w tej sprawie...}{Nie słyszała pani? Kilka dni temu znaleziono go z nożem w sercu w jego domu. Może rzeczywiście coś jest w tej historii z klątwą. Dziękuję pani za pomoc w tej sprawie...}{}{}{}{}
+{205}{Cała przyjemność po mojej stronie. Jeszcze kilka pytań, jeśli nie ma pani nic przeciwko...}{}{5}{}{20}{}
+{206}{E:}{}{1}{}{0}{}
+{207}{"Księga Prawdy Durina"? O czym chciał pan rozmawiać?}{"Księga Prawdy Durina"? O czym chciała pani rozmawiać?}{}{}{}{}
+{208}{Rozumiem. Czy jest na sprzedaż?}{}{5}{ru -2215}{237}{}
+{209}{Eee...czy mogiem jom kupić?}{}{-4}{ru -2215}{237}{}
+{210}{Potrzebuję tej książki. W jaki sposób mogę ją zdobyć?}{}{5}{ru 2215, lf8 0, lf9 0, lf10 0, lf11 0}{242}{}
+{211}{Potrzebuję jej! Potrzebuję jej!}{}{-4}{ru 2215, lf8 0, lf9 0, lf10 0, lf11 0}{242}{}
+{212}{Mam umówioną sumę, proszę pani...}{}{5}{lf8 1, $$2000}{298}{$$-2000}
+{215}{Jeszcze nie mam 2000 sztuk złota na książkę, proszę pani...}{}{5}{lf8 1, $$-1999}{288}{}
+{216}{Mam umówioną sumę, proszę pani...}{}{5}{lf9 1, $$1750}{298}{$$-1750}
+{217}{Jeszcze nie mam 1750 sztuk złota na książkę, proszę pani...}{}{5}{lf9 1, $$-1749}{288}{}
+{218}{Mam umówioną sumę, proszę pani...}{}{5}{lf10 1, $$1500}{298}{$$-1500}
+{219}{Jeszcze nie mam 1500 sztuk złota na książkę, proszę pani...}{}{5}{lf10 1, $$-1499}{288}{}
+{220}{Mam umówioną sumę, proszę pani...}{}{5}{lf11 1, $$1250}{298}{$$-1250}
+{221}{Jeszcze nie mam 1250 sztuk złota na książkę, proszę pani...}{}{5}{lf11 1, $$-1249}{288}{}
+{222}{Ja mieć kasę na książka!}{}{-4}{$$2000, lf13 1}{298}{$$-2000}
+{223}{Ja jeszcze nie mieć 2000 złota na książkę, pani...}{}{-4}{$$-1999, lf13 1}{288}{}
+{224}{K:}{}{1}{}{20}{}
+{225}{E:}{}{1}{}{0}{}
+{227}{Ach, to "Księga Prawdy Durina", starożytny krasnoludzki tom, jak sądzę. To jedna z najcenniejszych rzeczy, jakie Victor posiadał... [Roni parę łez i ociera oczy chusteczką.]}{Ach, to "Księga Prawdy Durina", starożytny krasnoludzki tom, jak sądzę. To jedna z najcenniejszych rzeczy, jakie Victor posiadał... [Roni parę łez i ociera oczy chusteczką.]}{}{}{}{lf15 1}
+{228}{Rozumiem. Czy jest na sprzedaż?}{}{5}{ru -2215}{237}{}
+{229}{Eee...czy mogiem jom kupić?}{}{-4}{ru -2215}{237}{}
+{230}{Potrzebuję tej książki. W jaki sposób mogę ją zdobyć?}{}{5}{ru 2215}{242}{}
+{231}{Potrzebuję jej! Potrzebuję jej!}{}{-4}{ru 2215}{242}{}
+{232}{K:}{}{1}{}{20}{}
+{233}{E:}{}{1}{}{0}{}
+{237}{Nie, niestety. Przechowuję ją tutaj jako pamiątkę...}{Nie, niestety. Przechowuję ją tutaj jako pamiątkę...}{}{}{}{}
+{238}{K:}{}{1}{}{20}{}
+{239}{E:}{}{1}{}{0}{}
+{242}{Po co ci u licha akurat ta książka?}{Po co ci u licha akurat ta książka?}{}{}{}{}
+{243}{Szukam Klanu Żelaza... [Opowiedz całą historię.]}{}{5}{}{252}{}
+{244}{Ja musieć znaleźć Żelazna Klan! [Opowiedz całą historię.]}{}{-4}{}{252}{}
+{245}{K:}{}{1}{}{20}{}
+{246}{E:}{}{1}{}{0}{}
+{252}{Hmm. Ciekawe zadanie, przyjacielu. Może jednak ją sprzedam. Chcesz ją kupić?}{Hmm. Ciekawe zadanie, przyjaciółko. Może jednak ją sprzedam. Chcesz ją kupić?}{}{}{}{}
+{253}{Oczywiście. O jakiej cenie pani myśli?}{}{5}{}{258}{}
+{254}{Taaa! Ile?}{}{-4}{}{258}{}
+{255}{Kupić? Pani! Ta książka to część dziedzictwa kulturowego! Czy nie ma pani wstydu?}{}{5}{}{278}{}
+{256}{Eee... Ja nie chcieć kupić! Daj mi książka!}{}{-4}{}{278}{}
+{257}{E:}{}{1}{}{0}{}
+{258}{Ustalmy cenę na 2000 sztuk złota. To więcej niż uczciwa cena, biorąc pod uwagę wartość książki...}{Ustalmy cenę na 2000 sztuk złota. To więcej niż uczciwa cena, biorąc pod uwagę wartość książki...}{}{}{}{}
+{259}{Załatwione. [Daj jej pieniądze.]}{}{5}{ha -6, $$2000}{298}{$$-2000}
+{260}{Załatwione.}{}{5}{ha -6, $$-1999}{288}{lf8 1}
+{261}{Wydaje mi się, że cena 1750 sztuk złota byłaby bardziej realistyczna...[Daj jej pieniądze.]}{}{5}{ha 7, ha -10, $$1750}{298}{$$-1750}
+{262}{Wydaje mi się, że cena 1750 sztuk złota byłaby bardziej realistyczna...}{}{5}{ha 7, ha -10, $$-1749}{288}{lf9 1}
+{263}{A czemu nie 1500...[Daj jej pieniądze.]}{}{5}{ha 11, ha -14, $$1500}{298}{$$-1500}
+{264}{A czemu nie 1500...}{}{5}{ha 11, ha -14, $$-1499}{288}{lf10 1}
+{265}{Może 1250 byłoby właściwszą ceną... [Daj jej pieniądze.]}{}{5}{ha 15, $$1250}{298}{$$-1250}
+{266}{Może 1250 byłoby właściwszą ceną.}{}{5}{ha 15, $$-1249}{288}{lf11 1}
+{267}{Dobra! [Daj jej pieniądze.]}{}{-4}{$$2000}{298}{$$-2000}
+{268}{Dobra!}{}{-4}{$$-1999}{288}{lf13 1}
+{269}{Chyba wcale nie podoba mi się ta cena, proszę pani...}{}{5}{}{278}{}
+{270}{Mi się to nie podobać!}{}{-4}{}{278}{}
+{271}{E:}{}{1}{}{0}{}
+{278}{[Patrzy na ciebie przenikliwie.] Interesy to interesy, przyjacielu. I nie myśl o zdobyciu książki w inny sposób... gablota ma wyjątkowo paskudny mechanizm zamka. Kupujesz ją czy nie? Teraz cena dla ciebie to 2000 sztuk złota. Bierzesz albo nie.}{[Patrzy na ciebie przenikliwie.] Interesy to interesy, przyjaciółko. I nie myśl o zdobyciu książki w inny sposób... gablota ma wyjątkowo paskudny mechanizm zamka. Kupujesz ją czy nie? Teraz cena dla ciebie to 2000 sztuk złota. Bierzesz albo nie.}{}{}{}{lf8 1}
+{279}{Załatwione. [Daj jej pieniądze.]}{}{5}{$$2000}{298}{$$-2000}
+{280}{Załatwione.}{}{5}{$$-1999}{288}{}
+{281}{Dobra! [Daj jej pieniądze.]}{}{-4}{$$2000}{298}{$$-2000}
+{282}{Dobra!}{}{-4}{$$-1999}{288}{lf13 1}
+{283}{K:}{}{1}{}{20}{}
+{284}{E:}{}{1}{}{0}{}
+{288}{Widzę, że nie starcza ci pieniędzy, przyjacielu. Wróć, gdy będziesz je mieć...}{Widzę, że nie starcza ci pieniędzy, przyjaciółko. Wróć, gdy będziesz je mieć...}{}{}{}{}
+{289}{K:}{}{1}{}{20}{}
+{290}{E:}{}{1}{}{0}{}
+{298}{Dziękuję. Oto klucz do gabloty. Weź książkę, kiedy zechcesz.}{Dziękuję. Oto klucz do gabloty. Weź książkę, kiedy zechcesz.}{}{}{}{in -4422, lf14 1}
+{299}{K:}{}{1}{}{20}{}
+{300}{E:}{}{1}{}{0}{}
+

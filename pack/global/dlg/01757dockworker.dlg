@@ -1,0 +1,286 @@
+{1}{Umiesz grać w kości?}{Umiesz grać w kości?}{}{}{}{ } 
+{2}{Tak. Zdarzało mi się już wcześniej grać.}{}{5}{}{235}{ } 
+{3}{Nie, powiedz mi jak w to się gra.}{}{5}{}{24}{ } 
+{4}{Taa taa taa!}{}{-4}{}{235}{ } 
+{5}{Nie wiedzieć jak. Ja chcieć wiedzieć jak.}{}{-4}{}{24}{ } 
+{6}{E:}{}{1}{}{0}{ } 
+{9}{Mój portfel jest pusty! Niech cię szlag! Więcej z tobą nie gram.}{Mój portfel jest pusty! Niech cię szlag! Więcej z tobą nie gram.}{}{}{}{lf 16 1} 
+{10}{E:}{}{1}{}{-153}{} 
+{24}{Gra się dwiema kostkami. Wykonuje się nimi serię rzutów. Najpierw USTALASZ CEL, a potem musisz PONOWNIE wyrzucić tę samą sumę, aby WYGRAĆ.}{Gra się dwiema kostkami. Wykonuje się nimi serię rzutów. Najpierw USTALASZ CEL, a potem musisz PONOWNIE wyrzucić tę samą sumę, aby WYGRAĆ.}{}{}{}{ } 
+{25}{Możesz wyjaśnić dokładniej?}{}{5}{}{30}{ } 
+{26}{Tak, tak. Znam tę grę. Jakie są stawki?}{}{5}{}{235}{ } 
+{27}{Co? Ja nie rozumieć.}{}{-4}{}{30}{ } 
+{28}{Taa taa taa!}{}{-4}{}{235}{ } 
+{30}{Można WYGRAĆ za pierwszym rzutem. Jeśli suma kropek na obu kostkach wynosi SIEDEM lub JEDENAŚCIE, to masz szczęście i WYGRYWASZ za PIERWSZYM RZUTEM. Jeśli wyrzucisz dwie jedynki, DWÓJKĘ, przegrywasz. Jeśli nie wygrasz ani nie przegrasz za pierwszym rzutem, zapamiętujesz numer, czyli USTALASZ swój CEL.}{Można WYGRAĆ za pierwszym rzutem. Jeśli suma kropek na obu kostkach wynosi SIEDEM lub JEDENAŚCIE, to masz szczęście i WYGRYWASZ za PIERWSZYM RZUTEM. Jeśli wyrzucisz dwie jedynki, DWÓJKĘ, przegrywasz. Jeśli nie wygrasz ani nie przegrasz za pierwszym rzutem, zapamiętujesz numer, czyli USTALASZ swój CEL.}{}{}{}{ } 
+{31}{Rozumiem.}{}{5}{}{33}{ } 
+{32}{Arg.}{}{-4}{}{33}{ } 
+{33}{Po USTALENIU CELU próbujesz PONOWNIE wyrzucić DOKŁADNIE tę samą sumę, ale jeśli wyrzucisz SIEDEM albo dwie jedynki, DWA, ZANIM osiągniesz CEL, przegrywasz. Wygrana równa się stawce.}{Po USTALENIU CELU próbujesz PONOWNIE wyrzucić DOKŁADNIE tę samą sumę, ale jeśli wyrzucisz SIEDEM albo dwie jedynki, DWA, ZANIM osiągniesz CEL, przegrywasz. Wygrana równa się stawce.}{}{}{}{ } 
+{34}{Jakie są stawki?}{}{5}{}{235}{ } 
+{35}{Na co my grać?}{}{-4}{}{235}{ } 
+{36}{F:}{}{1}{}{0}{ } 
+{37}{Wyrzuciłeś SZEŚĆ i SZEŚĆ.}{Wyrzuciłaś SZEŚĆ i SZEŚĆ.}{}{}{}{ } 
+{38}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf12 0}{-6}{ } 
+{39}{DWANAŚCIE! Holender! Nigdy mi się to nie uda.}{}{5}{lf1 0}{-6}{lf1 1, lf12 1 } 
+{40}{Twój pech. Wygląda na to, że nie można mnie dziś pokonać.}{}{5}{lf1 1,lf12 1}{-53}{re -4} 
+{41}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf12 0}{-6}{ } 
+{42}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf12 1 } 
+{43}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf12 1}{-53}{re -4} 
+{44}{Wyrzuciłeś SZEŚĆ i PIĘĆ.}{Wyrzuciłaś SZEŚĆ i PIĘĆ.}{}{}{}{ } 
+{45}{Rzucaj jeszcze raz.}{}{5}{lf 7 0, lf1 1}{-6}{ } 
+{46}{JEDENAŚCIE wygrywa, jak fajnie!}{}{5}{lf 7 0, lf1 0}{-53}{re -4} 
+{47}{ZNOWU ZWYCIĘSTWO!}{}{5}{lf 7 1}{-53}{re -4} 
+{48}{Ja rzucać jeszcze raz!}{}{-4}{lf 7 0, lf1 1}{-6}{ } 
+{49}{Ja wygrać! Huraaa!}{}{-4}{lf 7 0, lf1 0}{-53}{re -4} 
+{50}{Ja wygrać! Huraaa!}{}{-4}{lf 7 1}{-53}{re -4} 
+{51}{Wyrzuciłeś SZEŚĆ i CZTERY.}{Wyrzuciłaś SZEŚĆ i CZTERY.}{}{}{}{ } 
+{52}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf10 0}{-6}{ } 
+{53}{DZIESIĘĆ. To dobrze, czuję że szczęście mi sprzyja.}{}{5}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{54}{Obawiam się, że jestem nie do pokonania.}{}{5}{lf1 1,lf10 1}{-53}{re -4} 
+{55}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf10 0}{-6}{ } 
+{56}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{57}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf10 1}{-53}{re -4} 
+{58}{Wyrzuciłeś SZEŚĆ i TRZY.}{Wyrzuciłaś SZEŚĆ i TRZY.}{}{}{}{ } 
+{59}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf9 0}{-6}{ } 
+{60}{Niech to szlag! DZIEWIĘĆ jest trudne do wyrzucenia.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{61}{Na bogów! Znowu zwycięstwo!}{}{5}{lf1 1,lf9 1}{-53}{re -4} 
+{62}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf9 0}{-6}{ } 
+{63}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{64}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf9 1}{-53}{re -4} 
+{65}{Wyrzuciłeś SZEŚĆ i DWA.}{Wyrzuciłaś SZEŚĆ i DWA.}{}{}{}{ } 
+{66}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{67}{ÓSEMKA! To nie powinno być trudne.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{68}{Sukces! Wygrywam.}{}{5}{lf1 1,lf8 1}{-53}{re -4} 
+{69}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{70}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{71}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf8 1}{-53}{re -4} 
+{72}{Wyrzuciłeś SZEŚĆ i JEDEN.}{Wyrzuciłaś SZEŚĆ i JEDEN.}{}{}{}{ } 
+{73}{Wygląda na to, że ja tym razem wygrywam.}{}{5}{lf 7 0, lf1 0}{-53}{re -4} 
+{74}{Niech to cholera. Przegrywam.}{}{5}{lf 7 0, lf1 1}{-56}{re +1} 
+{75}{Chyba mam dobrą passę.}{}{5}{lf 7 1}{-53}{re -4} 
+{76}{Ja wygrać! Huraaa!}{}{-4}{lf 7 0, lf1 0}{-53}{re -4} 
+{77}{Aaaaaa! Ja przegrywać! Ja nie chcieć przegrywać!}{}{-4}{lf 7 0, lf1 1}{-56}{re +1} 
+{78}{Ja wygrać! Huraaa!}{}{-4}{lf 7 1}{-53}{re -4} 
+{79}{Wyrzuciłeś PIĘĆ i PIĘĆ.}{Wyrzuciłaś PIĘĆ i PIĘĆ.}{}{}{}{ } 
+{80}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf10 0}{-6}{ } 
+{81}{Wygląda na to, że mogę mieć kłopoty z wygraniem.}{}{5}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{82}{No i proszę! Zwycięstwo!}{}{5}{lf1 1,lf10 1}{-53}{re -4} 
+{83}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf10 0}{-6}{ } 
+{84}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf10 1 } 
+{85}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf10 1}{-53}{re -4} 
+{86}{Wyrzuciłeś PIĘĆ i CZTERY.}{Wyrzuciłaś PIĘĆ i CZTERY.}{}{}{}{ } 
+{87}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf9 0}{-6}{ } 
+{88}{Niech to szlag! DZIEWIĘĆ jest trudne do wyrzucenia.}{}{5}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{89}{Sukces, wygrywam!}{}{5}{lf1 1,lf9 1}{-53}{re -4} 
+{90}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf9 0}{-6}{ } 
+{91}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf9 1 } 
+{92}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf9 1}{-53}{re -4} 
+{93}{Wyrzuciłeś PIĘĆ i TRZY.}{Wyrzuciłaś PIĘĆ i TRZY.}{}{}{}{ } 
+{94}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{95}{OSIEM! Znowu łatwy cel!}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{96}{Mam nadzieję, że masz pełny portfel, bo chyba mam dziś dobrą passę.}{}{5}{lf1 1,lf8 1}{-53}{re -4} 
+{97}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{98}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{99}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf8 1}{-53}{re -4} 
+{100}{Wyrzuciłeś PIĘĆ i DWA.}{Wyrzuciłaś PIĘĆ i DWA.}{}{}{}{ } 
+{101}{Fortuna mi dzisiaj dopisuje! Zwycięstwo!}{}{5}{lf1 0, lf 7 0}{-53}{re -4} 
+{102}{Cholerny pech! Przegrywam.}{}{5}{lf1 1, lf 7 0}{-56}{re +1} 
+{103}{Znów wygrywam!}{}{5}{lf 7 1}{-53}{re -4} 
+{104}{Ja wygrać! Huraaa!}{}{-4}{lf1 0, lf 7 0}{-53}{re -4} 
+{105}{Aaaaaa! Ja przegrywać! Ja nie chcieć przegrywać!}{}{-4}{lf1 1, lf 7 0}{-56}{re +1} 
+{106}{Ja wygrać! Huraaa!}{}{-4}{lf 7 1}{-53}{re -4} 
+{107}{Wyrzuciłeś PIĘĆ i JEDEN.}{Wyrzuciłaś PIĘĆ i JEDEN.}{}{}{}{ } 
+{108}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{109}{Przygotuj się na pożegnanie ze swoimi pieniędzmi!}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{110}{Czas płacić. Wygrywać w ten sposób, to aż niemal boli, prawda, mój panie?}{}{5}{lf1 1,lf6 1}{-53}{re -4} 
+{111}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{112}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{113}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf6 1}{-53}{re -4} 
+{114}{Wyrzuciłeś CZTERY i CZTERY.}{Wyrzuciłaś CZTERY i CZTERY.}{}{}{}{ } 
+{115}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf8 0}{-6}{ } 
+{116}{Łatwa ÓSEMKA. To już niemal wygrana.}{}{5}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{117}{To było łatwe. Wygrywam.}{}{5}{lf1 1,lf8 1}{-53}{re -4} 
+{118}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf8 0}{-6}{ } 
+{119}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf8 1 } 
+{120}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf8 1}{-53}{re -4} 
+{121}{Wyrzuciłeś CZTERY i TRZY.}{Wyrzuciłaś CZTERY i TRZY.}{}{}{}{ } 
+{122}{Szczęśliwa SIÓDEMKA! Wygląda na to, że wygrywam!}{}{5}{lf1 0, lf 7 0}{-53}{re -4} 
+{123}{SIÓDEMKA! Cholerne kości! Przegrywam.}{}{5}{lf1 1, lf 7 0}{-56}{re +1} 
+{124}{KTO JEST TERAZ MISTRZEM?!}{}{5}{lf 7 1}{-53}{re -4} 
+{125}{Ja wygrać! Huraaa!}{}{-4}{lf1 0, lf 7 0}{-53}{re -4} 
+{126}{Aaaaaa! Ja przegrywać! Ja nie chcieć przegrywać!}{}{-4}{lf1 1, lf 7 0}{-56}{re +1} 
+{127}{Ja wygrać! Huraaa!}{}{-4}{lf 7 1}{-53}{re -4} 
+{128}{Wyrzuciłeś CZTERY i DWA.}{Wyrzuciłaś CZTERY i DWA.}{}{}{}{ } 
+{129}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{130}{SZÓSTKA. Łatwy cel! Zaraz ją wyrzucę...}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{131}{SZEŚĆ! Znowu zwycięstwo!}{}{5}{lf1 1,lf6 1}{-53}{re -4} 
+{132}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{133}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{134}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf6 1}{-53}{re -4} 
+{135}{Wyrzuciłeś CZTERY i JEDEN.}{Wyrzuciłaś CZTERY i JEDEN.}{}{}{}{ } 
+{136}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf5 0}{-6}{ } 
+{137}{PIĄTKA. Chyba trochę schudnie ci portfel.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{138}{PIĄTKA wygrywa! Szczęśliwy rzut!}{}{5}{lf1 1,lf5 1}{-53}{re -4} 
+{139}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf5 0}{-6}{ } 
+{140}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{141}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf5 1}{-53}{re -4} 
+{142}{Wyrzuciłeś TRZY i TRZY.}{Wyrzuciłaś TRZY i TRZY.}{}{}{}{ } 
+{143}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf6 0}{-6}{ } 
+{144}{SZÓSTKA. Czuję, że mam dziś szczęście.}{}{5}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{145}{SZÓSTKA! Moja metoda zaczyna przynosić efekty...}{}{5}{lf1 1,lf6 1}{-53}{re -4} 
+{146}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf6 0}{-6}{ } 
+{147}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf6 1 } 
+{148}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf6 1}{-53}{re -4} 
+{149}{Wyrzuciłeś TRZY i DWA.}{Wyrzuciłaś TRZY i DWA.}{}{}{}{ } 
+{150}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf5 0}{-6}{ } 
+{151}{To trudny cel.}{}{5}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{152}{PIĄTKA! Przykro mi, przegrywasz!}{}{5}{lf1 1,lf5 1}{-53}{re -4} 
+{153}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf5 0}{-6}{ } 
+{154}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf5 1 } 
+{155}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf5 1}{-53}{re -4} 
+{156}{Wyrzuciłeś TRZY i JEDEN.}{Wyrzuciłaś TRZY i JEDEN.}{}{}{}{ } 
+{157}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf4 0}{-6}{ } 
+{158}{Tylko nie CZWÓRKA! Będzie mi trudno wygrać.}{}{5}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{159}{CZWÓRKA! Znowu muszę pozbawić cię pieniędzy!}{}{5}{lf1 1,lf4 1}{-53}{re -4} 
+{160}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf4 0}{-6}{ } 
+{161}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{162}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf4 1}{-53}{re -4} 
+{163}{Wyrzuciłeś DWA i DWA.}{Wyrzuciłaś DWA i DWA.}{}{}{}{ } 
+{164}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf4 0}{-6}{ } 
+{165}{To będzie trudne!}{}{5}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{166}{Wspaniale! Zwycięstwo jest słodkie!}{}{5}{lf1 1,lf4 1}{-53}{re -4} 
+{167}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf4 0}{-6}{ } 
+{168}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf4 1 } 
+{169}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf4 1}{-53}{re -4} 
+{170}{Wyrzuciłeś DWA i JEDEN.}{Wyrzuciłaś DWA i JEDEN.}{}{}{}{ } 
+{171}{Rzucaj jeszcze raz.}{}{5}{lf1 1, lf3 0}{-6}{ } 
+{172}{Kurczę! Tylko nie TRÓJKA! To fatalny cel.}{}{5}{lf1 0}{-6}{lf1 1, lf3 1 } 
+{173}{TRÓJKA! To było niemożliwe, ale i tak mi się udało!}{}{5}{lf1 1,lf3 1}{-53}{re -4} 
+{174}{Ja rzucać jeszcze raz!}{}{-4}{lf1 1, lf3 0}{-6}{ } 
+{175}{Ja próbować znowu.}{}{-4}{lf1 0}{-6}{lf1 1, lf3 1 } 
+{176}{Ja wygrać! Huraaa!}{}{-4}{lf1 1,lf3 1}{-53}{re -4} 
+{177}{Dwie jedynki! Wyrzuciłeś JEDEN i JEDEN.}{Wyrzuciłaś JEDEN i JEDEN.}{}{}{}{ } 
+{178}{Cholerne kości!}{}{5}{lf2 0}{-56}{re +1} 
+{179}{Cholerne kości!}{}{5}{lf2 1}{-56}{re +1} 
+{180}{O nieee!}{}{-4}{lf2 0}{-56}{re +1} 
+{181}{O nieee!}{}{-4}{lf2 1}{-56}{re +1} 
+{185}{Wygrywasz, przyjacielu.}{Wygrywasz, przyjaciółko.}{}{}{}{ } 
+{186}{Chcesz jeszcze raz?}{}{5}{gv1019 25}{-59}{$$ 25} 
+{187}{Chcesz jeszcze raz?}{}{5}{gv1019 50}{-59}{$$ 50} 
+{188}{Gramy dalej!!!}{}{-4}{gv1019 25}{-59}{$$ 25} 
+{189}{Gramy dalej!!!}{}{-4}{gv1019 50}{-59}{$$ 50} 
+{196}{Przegrywasz, przyjacielu.}{Przegrywasz, przyjaciółko.}{}{}{}{ } 
+{197}{Chcesz jeszcze raz?}{}{5}{gv1019 25, $$ 50}{-59}{$$ -25} 
+{198}{Chcesz jeszcze raz?}{}{5}{gv1019 50, $$ 100}{-59}{$$ -50} 
+{199}{Chcesz jeszcze raz?}{}{5}{gv1019 25, $$ -49}{231}{$$ -25} 
+{200}{Chcesz jeszcze raz?}{}{5}{gv1019 50, $$ -99}{231}{$$ -50} 
+{201}{Gramy dalej!!!}{}{-4}{gv1019 25, $$ 50}{-59}{$$ -25} 
+{202}{Gramy dalej!!!}{}{-4}{gv1019 50, $$ 100}{-59}{$$ -50} 
+{203}{Gramy dalej!!!}{}{-4}{gv1019 25, $$ -49}{231}{$$ -25} 
+{204}{Gramy dalej!!!}{}{-4}{gv1019 50, $$ -99}{231}{$$ -50} 
+{209}{Może przyjacielska gra o 25 monet. Co ty proponujesz?}{Może przyjacielska gra o 25 monet. Co ty proponujesz? }{}{}{}{ } 
+{210}{[25 monet za grę]}{}{5}{$$ 50}{216}{gv1019 25} 
+{211}{[50 monet za grę]}{}{5}{$$ 100}{216}{gv1019 50} 
+{212}{Nie stać mnie...}{}{5}{$$ -49}{231}{ } 
+{213}{[25 monet za grę]}{}{-4}{$$ 50}{216}{gv1019 25} 
+{214}{[50 monet za grę]}{}{-4}{$$ 100}{216}{gv1019 50} 
+{215}{Ja nie mieć piniondz.}{}{-4}{$$ -49}{231}{ } 
+{216}{Dobrze, pierwszym rzutem ustalamy cel.}{Dobrze, pierwszym rzutem ustalamy cel.}{}{}{}{ } 
+{217}{Rzucaj.}{}{1}{re 31}{-9}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0 } 
+{218}{Rzucaj.}{}{1}{re -30}{224}{} 
+{219}{Chcę najpierw zmienić stawkę, jeśli wolno.}{}{5}{}{209}{} 
+{220}{Ja zmieniać ile moneta... Urrrg!}{}{-4}{}{209}{} 
+{221}{Rezygnuję.}{}{5}{}{0}{} 
+{222}{Ja teraz iść!}{}{-4}{}{0}{} 
+{224}{Aaaaaa! Nie rzucaj więcej kośćmi! Szczęście mnie opuściło, a ty wystawiasz moją cierpliwość na próbę! Czas się wycofać, zanim powiesz, że nie umiem przegrywać.}{Aaaaaa! Nie rzucaj więcej kośćmi! Szczęście mnie opuściło, a ty wystawiasz moją cierpliwość na próbę! Czas się wycofać, zanim powiesz, że nie umiem przegrywać.}{}{}{}{ } 
+{225}{E:}{}{1}{}{0}{ } 
+{226}{Aaaaaa! Masz mnie za głupca? Więcej nie zamierzam przegrywać! Muszę dokończyć swoją pracę. Do widzenia.}{Aaaaaa! Masz mnie za głupca? Więcej nie zamierzam przegrywać! Muszę dokończyć swoją pracę. Do widzenia.}{}{}{}{ } 
+{227}{Aaaaaa! Więcej z tobą nie gram. Mój parszywy humor odstraszył moje szczęście!}{Aaaaaa! Więcej z tobą nie gram. Mój parszywy humor odstraszył moje szczęście!}{}{}{}{lf 15 1} 
+{228}{Chyba żartujesz! Nigdy nie zagram w kości z kimś takim jak ty!}{Chyba żartujesz! Nigdy nie zagram w kości z kimś takim jak ty!}{}{}{}{} 
+{229}{Szkoda, że nie masz pieniędzy. Dzisiaj na pewno miałbym szczęście! Wróć, jeśli coś wykombinujesz, zmierzę się z tobą.}{Szkoda, że nie masz pieniędzy. Dzisiaj na pewno miałbym szczęście! Wróć, jeśli coś wykombinujesz, zmierzę się z tobą.}{}{}{}{ } 
+{230}{E:}{}{1}{}{0}{ } 
+{231}{Cóż panie, gramy na gotówkę. Jeśli nie masz pieniędzy, to nie grasz. Twój pech.}{Cóż panienko, gramy na gotówkę. Jeśli nie masz pieniędzy, to nie grasz. Twój pech.}{}{}{}{ } 
+{232}{Chcę zmienić stawkę.}{}{5}{$$ 50}{209}{} 
+{233}{Chcę więcej monet! Więcej monet teraz!}{}{-4}{$$ 50}{209}{ } 
+{234}{E:}{}{1}{}{0}{ } 
+{235}{Stawki jakie tylko zechcesz. Gramy w kości tylko na monety. Żadnych "dżentelmeńskich umów", bo żadni z nas dżentelmeni i przywalę każdemu, kto powie inaczej! He, he... Żadnych żetonów kredytowych, weksli ani pokwitowań długu, tylko monety. Przeważnie gramy o małe stawki.}{Stawki jakie tylko zechcesz. Gramy w kości tylko na monety. Żadnych "dżentelmeńskich umów", bo żadni z nas dżentelmeni i przywalę każdemu, kto powie inaczej! He, he... Żadnych żetonów kredytowych, weksli ani pokwitowań długu, tylko monety. Przeważnie gramy o małe stawki.}{}{}{}{ } 
+{236}{Jestem bez grosza, nie mam za co spróbować.}{}{5}{$$ -24}{229}{ } 
+{237}{Mam trochę pieniędzy. Chcę spróbować szczęścia.}{}{5}{$$ 25}{209}{ } 
+{238}{Ja nie mieć pieniądze!}{}{-4}{$$ -24}{229}{ } 
+{239}{Ja mieć pieniądze!}{}{-4}{$$ 25}{209}{ } 
+{240}{E:}{}{1}{}{0}{ } 
+{241}{Hej, nieznajomy.}{Hej, nieznajoma.}{}{}{}{}
+{242}{Witaj. W jaki sposób można zarezerwować podróż na statku?}{1}{5}{re 41}{261}{}
+{243}{Witam, panie. Czy możesz mi pomóc zarezerwować podróż na statku?}{0}{5}{re 41}{277}{}
+{244}{Jak ja wejść na łódź?}{1}{-4}{re 41}{261}{}
+{245}{Ja wejść na łódź?}{0}{-4}{re 41}{282}{}
+{246}{Przepraszam, muszę się dowiedzieć, jak można zarezerwować miejsce na statku.}{}{5}{re-40}{288}{}
+{247}{Jak ja wejść na łódź?}{}{-4}{re-40}{288}{}
+{252}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{253}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{254}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{255}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{256}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{257}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{258}{Masz ochotę na partyjkę kości?}{}{5}{lf 14 0, re -30}{}{fl  228}
+{259}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 14 0, re -30}{}{fl  228}
+{260}{E:}{}{1}{}{0}{}
+{261}{Rozmawiasz, panie, z niewłaściwą osobą. Wejdź na pokład i porozmawiaj z kapitanem. To jego potrzebujesz.}{Rozmawiasz, pani, z niewłaściwą osobą. Wejdź na pokład i porozmawiaj z kapitanem. To jego potrzebujesz.}{}{}{}{}
+{262}{Dziękuję za pomoc. Tak zrobię.}{}{5}{}{0}{}
+{263}{Dobra! Ja teraz iść.}{}{-4}{}{0}{}
+{264}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{265}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{266}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{267}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{268}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{269}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{270}{Masz ochotę na partyjkę kości?}{}{5}{lf 14 0, re -30}{}{fl  228}
+{271}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 14 0, re -30}{}{fl  228}
+{272}{E:}{}{1}{}{0}{}
+{277}{Rozmawiasz, panie, z niewłaściwą osobą. Wspinaj się na pokład i porozmawiaj z kapitanem. To jego potrzebujesz.}{Rozmawiasz, pani, z niewłaściwą osobą. Wspinaj się na pokład i porozmawiaj z kapitanem. To jego potrzebujesz.}{}{}{}{}
+{278}{Dziękuję panu.}{}{5}{}{0}{}
+{279}{Czy zechciałby pan spróbować szczęścia w grze w kości z przedstawicielką płci pięknej?}{}{5}{lf 16 0}{1}{}
+{280}{Czy zechciałby pan spróbować szczęścia w grze w kości z przedstawicielką płci pięknej?}{}{5}{lf 16 1}{}{fl  226}
+{281}{E:}{}{1}{}{0}{}
+{282}{Rozmawiasz panie z niewłaściwą osobą. Wejdź na pokład i porozmawiaj z kapitanem. To jego potrzebujesz.}{Hej, mam coś dla ciebie siostrzyczko. A może poszlibyśmy za doki?}{}{}{}{}
+{283}{Yyy... Cooo? Ja nie siostra...}{}{-4}{}{286}{}
+{284}{Łódź! Ja chcieć łódź... idź precz.}{}{-4}{}{286}{}
+{285}{E:}{}{1}{}{0}{}
+{286}{Wejdź na pokład i pogadaj z kapitanem, jeśli chcesz podróżować na jego statku.}{Idiotka... Wejdź na pokład i pogadaj z kapitanem, jeśli chcesz podróżować na jego statku.}{}{}{}{}
+{287}{E:}{}{1}{}{0}{}
+{288}{Słuchaj, kretynie... Czy wyglądam na kapitana?! Właź na pokład i pogadaj z nim, jeśli chcesz płynąć!}{Słuchaj, kretynko... Czy wyglądam na kapitana?! Właź na pokład i pogadaj z nim, jeśli chcesz płynąć!}{}{}{}{}
+{289}{Dobrze.}{}{5}{}{0}{}
+{290}{Yyy... Dobra!}{}{-4}{}{0}{}
+{291}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{292}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{293}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{294}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{295}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{296}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{297}{Masz ochotę na partyjkę kości?}{}{5}{lf 14 0, re -30}{}{fl  228}
+{298}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 14 0, re -30}{}{fl  228}
+{299}{E:}{}{1}{}{0}{}
+{300}{Przykro mi. Mam za dużo roboty. Do widzenia.}{Przykro mi. Mam za dużo roboty. Do widzenia.}{}{}{}{}
+{301}{Przydałoby mi się jeszcze trochę pieniędzy... zagrajmy.}{Przydałoby mi się jeszcze trochę pieniędzy... zagrajmy.}{}{}{}{}
+{302}{Thanatos! Nikt nie jest aż tak głupi, żeby chcieć się tam udać! Spróbuj poszukać kogoś w Czarnokorzeniu.}{Thanatos! Nikt nie jest aż tak głupi, żeby chcieć się tam udać! Spróbuj poszukać kogoś w Czarnokorzeniu.}{}{}{}{}
+{303}{Czarnokorzeń? Gdzie to jest?}{}{5}{}{306}{}
+{304}{Gdzie korzeń?}{}{-4}{}{306}{}
+{305}{E:}{}{1}{}{0}{}
+{306}{Pokaż mi swoją mapę...}{Pokaż mi swoją mapę...}{}{}{}{}
+{307}{[Pokaż mu mapę]}{}{1}{}{309}{}
+{308}{F:}{}{1}{}{0}{}
+{309}{Czarnokorzeń jest tutaj. [Pokazuje miejsce na mapie.]}{Czarnokorzeń jest tutaj. [Pokazuje miejsce na mapie.]}{}{}{}{mm 3}
+{310}{Dziękuję.}{}{5}{}{0}{}
+{311}{Dzięki. Ja iść.}{}{-4}{}{0}{}
+{312}{Thanatos? Żaden statek tam nie płynie! Spróbuj w pubie. Może tam znajdzie się jakiś głupiec, który podejmie się takiej podróży.}{Thanatos? Żaden statek tam nie płynie! Spróbuj w pubie. Może tam znajdzie się jakiś głupiec, który podejmie się takiej podróży.}{}{}{}{}
+{313}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{314}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, lf 14 0, re 31}{1}{lf 14 1}
+{315}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{316}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 1, re 31, lf 14 1}{}{fl  226}
+{317}{Masz ochotę na partyjkę kości?}{}{5}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{318}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 16 0, re -30, lf 14 1}{}{fl  227}
+{319}{Masz ochotę na partyjkę kości?}{}{5}{lf 14 0, re -30}{}{fl  228}
+{320}{Ty grasz w kości? Ja gram w kości! My gramy w kości?!}{}{-4}{lf 14 0, re -30}{}{fl  228}
+{321}{E:}{}{1}{}{0}{}
+{322}{}{}{}{}{}{}
+{323}{}{}{}{}{}{}
+

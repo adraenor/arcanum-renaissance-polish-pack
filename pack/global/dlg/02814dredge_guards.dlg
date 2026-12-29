@@ -1,0 +1,25 @@
+{1}{Stój! Co cię tutaj sprowadza, przybyszu?}{Stój! Co cię tutaj sprowadza, przybyszko?}{}{}{}{}
+{2}{Rozglądam się tylko. Dokąd prowadzą te schody?}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Uch... tylko patrzę. Gdzie te schody iść?}{}{-4}{lf1 0}{10}{lf1 1}
+{4}{Chcę zejść do Głębi...}{}{5}{lf1 1, gf2650 0}{35}{}
+{5}{Ja chcieć zejść do Głębi!}{}{-4}{lf1 1, gf2650 0}{35}{}
+{6}{Chcę zejść do Głębi...}{}{5}{lf1 1, gf2650 1}{20}{}
+{7}{Ja chcieć zejść do Głębi!}{}{-4}{lf1 1, gf2650 1}{20}{}
+{8}{E:}{}{1}{}{0}{}
+{10}{To są jaskinie Głębi, czyli stara sieć kopalni.}{To są jaskinie Głębi, czyli stara sieć kopalni.}{}{}{}{}
+{11}{Ach... Cóż, chcę się tutaj rozejrzeć, jeśli ci to nie przeszkadza...}{}{5}{gf2650 0}{35}{}
+{12}{Uch... dobra! Ja iść obejrzeć!}{}{-4}{gf2650 0}{35}{}
+{13}{Randver Grzmiący Kamień pozwolił mi je przeszukać...}{}{5}{gf2650 1}{20}{}
+{14}{Randy mówić, że ja móc zejść do Głębi!}{}{-4}{gf2650 1}{20}{}
+{15}{Być może wrócę później.}{}{5}{}{0}{}
+{16}{Wrócić później.}{}{-4}{}{0}{}
+{20}{Tak, Randver przysłał mi wiadomość o tobie. Chcesz teraz zejść na dół?}{Tak, Randver przysłał mi wiadomość o tobie. Chcesz teraz zejść na dół?}{}{}{}{}
+{21}{Tak, jeśli ci to nie przeszkadza...}{}{5}{}{30}{}
+{22}{Być może później...}{}{5}{}{0}{}
+{23}{Pewnie!}{}{-4}{}{30}{}
+{24}{Uch... może wrócić ja później..}{}{-4}{}{0}{}
+{30}{Możesz przejść...}{Możesz przejść...}{}{}{}{}
+{31}{E:}{}{1}{}{-2}{}
+{35}{Przykro mi, ale z rozkazu Randvera Grzmiącego Kamienia nikomu nie wolno schodzić do Głębi. Jeśli masz z tym problem, musisz porozmawiać z nim...}{Przykro mi, ale z rozkazu Randvera Grzmiącego Kamienia nikomu nie wolno schodzić do Głębi. Jeśli masz z tym problem, musisz porozmawiać z nim...}{}{}{}{}
+{36}{E:}{}{1}{}{0}{}
+

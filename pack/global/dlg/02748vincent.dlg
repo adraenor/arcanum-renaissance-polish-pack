@@ -1,0 +1,19 @@
+{1}{[Ten porządnie ubrany elf zdaje się cierpieć wielki ból.] Proszę... zostaw mnie. Jesteś... [Krzywi się z bólu.] ...w wielkim niebezpieczeństwie...}{[Ten porządnie ubrany elf zdaje się cierpieć wielki ból.] Proszę... zostaw mnie. Jesteś... [Krzywi się z bólu.] ...w wielkim niebezpieczeństwie...}{}{}{}{}
+{2}{O czym ty mówisz?}{}{5}{qu1103 0}{10}{}
+{3}{To ty jesteś Vincent, prawda? Jestem tu, żeby cię zabić.}{}{5}{qa1103 1}{15}{}
+{4}{O czym ty mówić?}{}{-4}{qu1103 0}{10}{}
+{5}{Ty być ten Vincent? Ja tu zabić ciebie!}{}{-4}{qa1103 1}{15}{}
+{8}{Dzięki za ostrzeżenie. Mam nadzieję... że poczujesz się lepiej.}{}{5}{}{0}{}
+{9}{E:}{}{-4}{}{0}{}
+{10}{[Opiera się o ścianę.] Żądza krwi... pochłania mnie bez reszty... nie wiem, jak długo zdołam się jej opierać... musisz odejść...}{[Opiera się o ścianę.] Żądza krwi... pochłania mnie bez reszty... nie wiem, jak długo zdołam się jej opierać... musisz odejść...}{}{}{}{}
+{11}{Co jest nie tak z tobą? Co masz na myśli?}{}{5}{}{0}{fl 14}
+{12}{Co ty mieć na myśli?}{}{-4}{}{0}{fl 14}
+{13}{E:}{}{1}{}{0}{}
+{14}{[Nie zwraca na ciebie uwagi, gdy zgina się wpół z bólu. Po chwili prostuje się i wpatruje w dal, a z czoła spływa mu pot. Zdaje się już nie dostrzegać twojej obecności.]}{[Nie zwraca na ciebie uwagi, gdy zgina się wpół z bólu. Po chwili prostuje się i wpatruje w dal, a z czoła spływa mu pot. Zdaje się już nie dostrzegać twojej obecności.]}{}{}{}{}
+{15}{[Opiera się o ścianę.] Mam nadzieję... że przyniosłeś ostrze...}{[Opiera się o ścianę.] Mam nadzieję... że przyniosłaś ostrze...}{}{}{}{}
+{16}{Nie mam go akurat przy sobie...}{}{5}{ni2021}{0}{fl 14, lf1 1}
+{17}{Ja go nie mieć.}{}{-4}{ni2021}{0}{fl 14, lf1 1}
+{18}{Oczywiście, mam je przy sobie.}{}{5}{in2021}{0}{fl 20, lf2 1}
+{19}{Ja mieć ostrze! Ja mieć ostrze!}{}{-4}{in2021}{0}{fl 20, lf2 1}
+{20}{[Nie zwraca na ciebie uwagi, gdy zgina się wpół z bólu. Po chwili prostuje się i wpatruje w dal.] Spróbuję powstrzymać bestię wewnątrz mnie aż... aż do końca... ale musisz się spieszyć... jestem słaby...}{[Nie zwraca na ciebie uwagi, gdy zgina się wpół z bólu. Po chwili prostuje się i wpatruje w dal.] Spróbuję powstrzymać bestię wewnątrz mnie aż... aż do końca... ale musisz się spieszyć... jestem słaby...}{}{}{}{}
+

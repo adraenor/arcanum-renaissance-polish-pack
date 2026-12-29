@@ -1,0 +1,157 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, sc5 -4}{15}{lf1 1 }
+{3}{W:}{}{5}{lf1 0, gf2411 0, sc5 5}{260}{lf1 1 }
+{4}{W:}{}{5}{gf2411 1, lf1 0}{15}{lf1 1 }
+{5}{Moja decyzja jest taka: porozmawiam z twoim uczniem w twoim imieniu.}{}{5}{qu1142 1, ni5680}{100}{qu1142 2 }
+{6}{Co to był za problem, o którym mi opowiadałeś?}{}{5}{lf2 1}{60}{ }
+{7}{Mistrzu Eckes, pragnę porozmawiać z tobą o magii wody.}{}{5}{lf1 1, gf2411 0, sc5 5}{415}{ }
+{8}{Test ukończony, mistrzostwo w Szkole Wody zdobyte.}{}{5}{gf2417 1}{380}{ }
+{9}{W:}{}{-4}{qu1142 0}{15}{ }
+{10}{Ja gadać z tym uczniakiem. [Daj mu klejnot.]}{}{-4}{qb1142 3, in5680}{250}{qu1142 4, in5680 }
+{11}{Ja... hm... udało mi się porozmawiać z twoim uczniem przy bramie. [Daj mu klejnot.]}{}{5}{qb1142 3, in5680}{180}{qu1142 4, in5680 }
+{12}{Ja zdecydować pogadać z tym uczniakiem.}{}{-4}{qu1142 1}{0}{qu1142 2, fl 245}
+{13}{Nie mam jeszcze ukończonej próby mistrzowskiej w Szkole Wody.}{}{5}{gf2417 0, lf7 1}{410}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Jestem V'ed Eckes, Mistrz Hydromancji z Tulii.}{Jestem V'ed Eckes, Mistrz Hydromancji z Tulii.}{}{}{}{ }
+{16}{Hydromancja?}{}{5}{}{40}{ }
+{17}{Fedeks? Hy-do-manacja? Nic nie rozumieć.}{}{-4}{}{200}{ }
+{19}{E:}{}{1}{}{0}{lf1 0 }
+{20}{To, jak zdobywam wiedzę, jest bez znaczenia. [Przerywa na chwilę, zamyślając się.] W swoich rozległych podróżach pokonałeś wiele przeciwności, nieprawdaż?}{To, jak zdobywam wiedzę, jest bez znaczenia. [Przerywa na chwilę, zamyślając się.] W swoich rozległych podróżach pokonałaś wiele przeciwności, nieprawdaż?}{}{}{}{ }
+{21}{Tak, tak było.}{}{5}{}{25}{ }
+{25}{[Zaczyna chodzić z rękami założonymi z tyłu.] Cóż, podczas twojego pobytu tutaj pojawił się pewien problem. Nie jesteśmy do tego przygotowani... Nie bez powodu przyjmujemy tylko bardzo młodych uczniów lub takich, którzy wiedli życie w odosobnieniu. Wędrowcy tacy jak ty zdarzają się rzadko, a twój wpływ na naszych uczniów łatwo kontrolować...}{[Zaczyna chodzić z rękami założonymi z tyłu.] Cóż, podczas twojego pobytu tutaj pojawił się pewien problem. Nie jesteśmy do tego przygotowani... Nie bez powodu przyjmujemy tylko bardzo młodych uczniów lub takich, którzy nie byli w miastach. Wędrowcy tacy jak ty zdarzają się rzadko, a twój wpływ na naszych uczniów łatwo kontrolować...}{}{}{}{ }
+{26}{Do czego zmierzasz?}{}{5}{}{30}{ }
+{30}{Nie możemy pozwolić, żeby mieszkały tutaj niedojrzałe umysły, które znajdowały się pod wpływem świata zewnętrznego. Tulia musi zachować swoją... swoją filozoficzną czystość, aby nadal skutecznie służyć za schronienie dla czystej magii. Od czasu, kiedy przebywasz w Tulii, powstał problem z jednym z naszych byłych studentów...}{Nie możemy pozwolić, żeby mieszkały tutaj niedojrzałe umysły, które znajdowały się pod wpływem świata zewnętrznego. Tulia musi zachować swoją... swoją filozoficzną czystość, aby nadal skutecznie służyć za schronienie dla czystej magii. Od czasu, kiedy przebywasz w Tulii, powstał problem z jednym z naszych byłych studentów...}{}{}{}{ }
+{31}{Co to ma wspólnego ze mną?}{}{5}{}{50}{ }
+{32}{Filozoficzna czystość? Brzmi to dla mnie nieco arogancko.}{}{5}{}{160}{ }
+{37}{E:}{}{1}{}{0}{lf2 1 }
+{40}{Magia związana z najczystszym z żywiołów, wodą. To ty musisz być wędrowcem.}{Magia związana z najczystszym z żywiołów, wodą. To ty musisz być wędrowczynią.}{}{}{}{ }
+{41}{Skąd wiedziałeś?}{}{5}{}{25}{ }
+{50}{Ja... my, tutaj, w Tulii, nie chcemy żadnego otwartego konfliktu. W tej sytuacji negocjacje mogłyby być nieco trudne. Zastanawiałem się, czy nie miałbyś ochoty trochę nam w tej kwestii pomóc?}{Ja... my, tutaj, w Tulii, nie chcemy żadnego otwartego konfliktu. W tej sytuacji negocjacje mogłyby być nieco trudne. Zastanawiałem się, czy nie miałabyś ochoty trochę nam w tej kwestii pomóc?}{}{}{}{ }
+{51}{Możliwe. Co trzeba by było zrobić?}{}{5}{}{60}{ }
+{59}{Nie sądzę. Miłego dnia.}{}{5}{}{0}{lf2 1 }
+{60}{Podjąłem nieco wątpliwą decyzję, ażeby wysłać jednego z naszych uczniów po pewien klejnot, który byłby przydatny w mojej magii wody. To było ponad sto dwadzieścia dni temu.}{Podjąłem nieco wątpliwą decyzję, ażeby wysłać jednego z naszych uczniów po pewien klejnot, który byłby przydatny w mojej magii wody. To było ponad sto dwadzieścia dni temu.}{}{}{}{lf2 0 }
+{61}{Czy mam spróbować go odnaleźć?}{}{5}{}{70}{ }
+{70}{[Wzdycha.] Nie ma takiej potrzeby. On już tu wrócił i czeka teraz przed bramą frontową. Ale nie było go zbyt długo i w żadnym razie nie możemy pozwolić, by powrócił tu studiować - został skażony przez świat zewnętrzny! Na bogów, w dodatku ma na sobie technicznie "ulepszoną" zbroję!}{[Wzdycha.] Nie ma takiej potrzeby. On już tu wrócił i czeka teraz przed bramą frontową. Ale nie było go zbyt długo i w żadnym razie nie możemy pozwolić, by powrócił tu studiować - został skażony przez świat zewnętrzny! Na bogów, w dodatku ma na sobie technicznie "ulepszoną" zbroję!}{}{}{}{ }
+{71}{Mów dalej.}{}{5}{}{80}{ }
+{80}{Jak już mówiłem, nie mamy ochoty na otwarty spór. Chcemy, abyś się z nim spotkał i przekonał go, aby oddał nam ten klejnot, a następnie odszedł w pokoju. Tu nie ma już dla niego miejsca. Jako wyraz uznania za pomoc w tej kwestii, dam ci Szaty Ochrony Przed Ogniem.}{Jak już mówiłem, nie mamy ochoty na otwarty spór. Chcemy, abyś się z nim spotkała i przekonała go, aby oddał nam ten klejnot, a następnie odszedł w pokoju. Tu nie ma już dla niego miejsca. Jako wyraz uznania za pomoc w tej kwestii, dam ci Szaty Ochrony Przed Ogniem.}{}{}{}{qu1142 1, gf2394 1 }
+{81}{Dobrze, zrobię to.}{}{5}{}{100}{qu1142 2 }
+{82}{A co, jeśli nie posłucha głosu rozsądku?}{}{5}{}{110}{ }
+{90}{Po tym wszystkim, przez co przeszedł, by zdobyć dla ciebie klejnot? Ty draniu!}{}{5}{}{140}{ }
+{91}{Nie sądzę, żeby było to z twojej strony słuszne. Nie po tym wszystkim, co dla ciebie zrobił.}{}{5}{}{140}{ }
+{99}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{100}{Wspaniale! Czeka przy głównej bramie. Wróć z klejnotem, a otrzymasz szaty.}{Wspaniale! Czeka przy głównej bramie. Wróć z klejnotem, a otrzymasz szaty.}{}{}{}{ }
+{101}{A co, jeśli nie posłucha głosu rozsądku?}{}{5}{}{110}{ }
+{102}{Zrobi się.}{}{5}{}{0}{ }
+{110}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu.}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu.}{}{}{}{ }
+{111}{W porządku, wrócę z klejnotem.}{}{5}{}{0}{qu1142 2 }
+{112}{A co, jeśli zrobi się agresywny?}{}{5}{}{120}{ }
+{113}{Nie mogę uwierzyć w twoją bezduszność.}{}{5}{}{130}{ }
+{119}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{120}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu. Nie obchodzi mnie, czy on zakceptuje swoje przeznaczenie, czy nie. To i tak jest mu pisane. Albert wiedział o ryzyku, gdy zgłaszał się na ochotnika.}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu. Nie obchodzi mnie, czy on zakceptuje swoje przeznaczenie, czy nie. To i tak jest mu pisane. Albert wiedział o ryzyku, gdy zgłaszał się na ochotnika.}{}{}{}{gf2396 1 }
+{121}{W porządku, wrócę z klejnotem.}{}{5}{}{0}{qu1142 2 }
+{129}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{130}{Światło rzeczywistości bywa bezlitosne. Trzeba zachować czystość szkoły tutaj, w Tulii. Albert wiedział o ryzyku, kiedy zgłaszał się na ochotnika.}{Światło rzeczywistości bywa bezlitosne. Trzeba zachować czystość szkoły tutaj, w Tulii. Albert wiedział o ryzyku, kiedy zgłaszał się na ochotnika.}{}{}{}{gf2396 1 }
+{131}{W porządku, wrócę z klejnotem.}{}{5}{}{0}{qu1142 2 }
+{139}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{140}{Światło rzeczywistości bywa bezlitosne. Trzeba zachować czystość szkoły tutaj, w Tulii. Albert wiedział o ryzyku, kiedy zgłaszał się na ochotnika.}{Światło rzeczywistości bywa bezlitosne. Trzeba zachować czystość szkoły tutaj, w Tulii. Albert wiedział o ryzyku, kiedy zgłaszał się na ochotnika.}{}{}{}{gf2396 1 }
+{141}{W porządku, wrócę z klejnotem.}{}{5}{}{0}{qu1142 2 }
+{142}{A co, jeśli on zrobi się agresywny?}{}{5}{}{150}{ }
+{149}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{150}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu.}{Jedyne, co mnie obchodzi, to odzyskanie tego klejnotu.}{}{}{}{ }
+{151}{W porządku, wrócę z klejnotem.}{}{5}{}{0}{qu1142 2 }
+{159}{Nie interesuje mnie wykonywanie prac tego rodzaju.}{}{5}{}{0}{ }
+{160}{Prawda może zdawać się arogancka tym, którzy są nieoswojeni z mówieniem wprost.}{Prawda może zdawać się arogancka tym, którzy są nieoswojeni z mówieniem wprost.}{}{}{}{ }
+{161}{Dlaczego więc mi to mówisz?}{}{5}{}{50}{ }
+{162}{Nie, myślę, że jesteś po prostu bezdusznym draniem.}{}{5}{}{170}{ }
+{170}{Czy musimy ciągnąć tę dziecinną sprzeczkę, czy też możemy przejść do istotniejszych kwestii?}{Czy musimy ciągnąć tę dziecinną sprzeczkę, czy też możemy przejść do istotniejszych kwestii?}{}{}{}{ }
+{171}{Przejdźmy więc. Co mówiłeś?}{}{5}{}{50}{ }
+{172}{Osobiście nad dziecinną sprzeczkę przedkładam brutalną bijatykę.}{}{5}{}{0}{lf2 1, fl 179}
+{179}{Dziecko, proszę, wróć, kiedy zdecydujesz, że masz ochotę na poważną rozmowę.}{Dziecko, proszę, wróć, kiedy zdecydujesz, że masz ochotę na poważną rozmowę.}{}{}{}{ }
+{180}{To niesamowite! [Przez chwilę ogląda klejnot.] Dziękuję, że mi go przyniosłeś. Tutaj są szaty, które ci obiecałem.}{To niesamowite! [Przez chwilę ogląda klejnot.] Dziękuję, że mi go przyniosłaś. Tutaj są szaty, które ci obiecałem.}{}{}{}{in-2831 }
+{181}{Dziękuję.}{}{5}{}{0}{ }
+{182}{Nie obchodzi cię, co stało się z twoim uczniem?}{}{5}{}{190}{ }
+{190}{Nie za bardzo. Wiedział o ryzyku, jakie niesie zaplątanie się w sprawy świata zewnętrznego.}{Nie za bardzo. Wiedział o ryzyku, jakie niesie zaplątanie się w sprawy świata zewnętrznego.}{}{}{}{ }
+{191}{Rozumiem. Wobec tego, miłego dnia. }{}{5}{}{0}{ }
+{200}{[Wyraz twarzy tego mężczyzny zmienia się z zadumanej powagi w ledwo skrywane rozbawienie.] Tak. JESTEM FACET OD MAGII WODY. CHCESZ COŚ DLA MNIE ZROBIĆ?}{[Wyraz twarzy tego mężczyzny zmienia się z zadumanej powagi w ledwo skrywane rozbawienie.] Tak. JESTEM FACET OD MAGII WODY. CHCESZ COŚ DLA MNIE ZROBIĆ?}{}{}{}{ }
+{201}{Taa?}{}{-4}{}{210}{ }
+{202}{Nie.}{}{-4}{}{0}{ }
+{210}{Jest student, który zdobył... eee, przyniósł nam ładny, świecący kamyk. Weźmiesz go od niego, dobra? Powiedz mu też przy okazji, żeby się wynosił...}{Jest student, który zdobył... eee, przyniósł nam ładny, świecący kamyk. Weźmiesz go od niego, dobra? Powiedz mu też przy okazji, żeby się wynosił...}{}{}{}{qu1142 1, gf2394 1 }
+{211}{Dobra.}{}{-4}{}{220}{qu1142 2 }
+{212}{Czemu?}{}{-4}{}{230}{ }
+{219}{Nie.}{}{-4}{}{0}{ }
+{220}{Przynieś go tutaj, a dostaniesz ładne szaty magiczne! Dzięki nim gorący ogień już cię nie będzie parzył!}{Przynieś go tutaj, a dostaniesz ładne szaty magiczne! Dzięki nim gorący ogień już cię nie będzie parzył!}{}{}{}{ }
+{221}{Dobra.}{}{-4}{}{0}{ }
+{230}{To złożona i różnorodna spra... ech, przynieś go tutaj, a dam ci ładne szaty magiczne! Dzięki nim gorący ogień już cię nie będzie parzył!}{To złożona i różnorodna spra... ech, przynieś go tutaj, a dam ci ładne szaty magiczne! Dzięki nim gorący ogień już cię nie będzie parzył!}{}{}{}{ }
+{231}{Dobra.}{}{-4}{}{0}{qu1142 2 }
+{232}{Eee, nie.}{}{-4}{}{0}{fl 240}
+{240}{Dobrze, wróć tu, jeśli zmienisz zdanie. Miłego dnia.}{Dobrze, wróć tu, jeśli zmienisz zdanie. Miłego dnia.}{}{}{}{ }
+{245}{Cudownie. Przynieś tu klejnot, a dam ci ładne magiczne szaty! Dzięki nim gorący ogień już cię nie będzie parzył!}{Cudownie. Przynieś tu klejnot, a dam ci ładne magiczne szaty! Dzięki nim gorący ogień już cię nie będzie parzył!}{}{}{}{ }
+{250}{To niesamowite! [Ogląda klejnot przez chwilę.] Dziękuję, że mi go przyniosłeś. Tutaj są szaty, które ci obiecałem.}{To niesamowite! [Ogląda klejnot przez chwilę.] Dziękuję, że mi go przyniosłaś. Tutaj są szaty, które ci obiecałem.}{}{}{}{in-2831 }
+{251}{Yyych.}{}{-4}{}{0}{ }
+{260}{Jestem V'ed Eckes, tuliański Mistrz Hydromancji.}{Jestem V'ed Eckes, tuliański Mistrz Hydromancji.}{}{}{}{ }
+{261}{Hydromancja? Ja także studiuję magię wody.}{}{5}{ma-29}{270}{ }
+{262}{Hydromancja? Ja także studiuję magię wody.}{}{5}{ma30}{330}{ }
+{270}{Tak, znasz wszystkie aspekty Wody, a jednak czuję, że twoja magiczna aura jest słaba. Obawiam się, że zostałeś splamiony przez tę lekkomyślną ideę techniki. Wielka szkoda. Gdybyś kiedykolwiek poprawił swoje umiejętności magiczne, wróć do mnie. Mogę zaoferować ci dalsze nauki.}{Tak, znasz wszystkie aspekty Wody, a jednak czuję, że twoja magiczna aura jest słaba. Obawiam się, że zostałaś splamiona przez tę lekkomyślną ideę techniki. Wielka szkoda. Gdybyś kiedykolwiek poprawiła swoje umiejętności magiczne, wróć do mnie. Mogę zaoferować ci dalsze nauki.}{}{}{}{ }
+{271}{Wolę zachować równowagę między magią a technologią.}{}{5}{}{280}{re-2 }
+{272}{Sądzę, że z czasem technologia stanie się podstawą naszego życia.}{}{5}{}{320}{re-5 }
+{273}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{310}{re+5 }
+{274}{E:}{}{1}{}{0}{ }
+{280}{Takie jest oczywiście twoje prawo. Droga mężczyzny należy tylko do niego. Ale dopóki nie oddasz się całkowicie sztukom magicznym, nie możesz liczyć na osiągnięcie mistrzostwa.}{Takie jest oczywiście twoje prawo. Droga mężczyzny, eee, kobiety należy do niej samej. Ale dopóki nie oddasz się całkowicie sztukom magicznym, nie możesz liczyć na osiągnięcie mistrzostwa.}{}{}{}{ }
+{281}{Co mi da osiągnięcie mistrzostwa?}{}{5}{}{290}{ }
+{290}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy!}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy!}{}{}{}{lf3 1 }
+{291}{Rozumiem.}{}{5}{}{300}{ }
+{300}{[Zastanawia się przez chwilę.] Jesteś wędrowcem, nieprawdaż?}{[Zastanawia się przez chwilę.] Jesteś podróżniczką, nieprawdaż?}{}{}{}{ }
+{301}{Skąd wiedziałeś?}{}{5}{}{25}{ }
+{310}{To dobrze. Jeśli jesteś w stanie wyzbyć się skażenia technologią, ciągle możesz osiągnąć mistrzostwo w sztuce hydromancji.}{To dobrze. Jeśli jesteś w stanie wyzbyć się skażenia technologią, ciągle możesz osiągnąć mistrzostwo w sztuce hydromancji.}{}{}{}{ }
+{311}{Co mi da osiągnięcie mistrzostwa?}{}{5}{}{290}{ }
+{320}{Ach, ignorancja młodych. Cóż, droga i opinie mężczyzny należą tylko do niego. Ale dopóki nie oddasz się całkowicie sztukom magicznym, nie możesz liczyć na osiągnięcie mistrzostwa.}{Ach, ignorancja młodych. Cóż, droga i opinie mężczyzny, eee, kobiety należą do niej samej. Ale dopóki nie oddasz się całkowicie sztukom magicznym, nie możesz liczyć na osiągnięcie mistrzostwa.}{}{}{}{ }
+{321}{Co mi da osiągnięcie mistrzostwa?}{}{5}{}{290}{ }
+{330}{Tak, widzę... twoja aura jest silna. Może chciałbyś spróbować osiągnąć mistrzostwo w Szkole Wody?}{Tak, widzę... twoja aura jest silna. Może chciałabyś spróbować osiągnąć mistrzostwo w Szkole Wody?}{}{}{}{ }
+{331}{Co mi da osiągnięcie mistrzostwa?}{}{5}{}{340}{ }
+{340}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowany przystąpieniem do tej próby?}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowana przystąpieniem do tej próby?}{}{}{}{ }
+{341}{Tak, chcę.}{}{5}{}{360}{ }
+{349}{Nie sądzę. A przynajmniej nie w tej chwili.}{}{5}{}{350}{ }
+{350}{Bardzo dobrze... [Ocenia cię przez chwilę.] Jesteś wędrowcem, nieprawdaż?}{Bardzo dobrze... [Ocenia cię przez chwilę.] Jesteś podróżniczką, nieprawdaż?}{}{}{}{ }
+{351}{Skąd wiedziałeś?}{}{5}{}{25}{ }
+{360}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Wody ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Wody ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{ }
+{361}{Tak.}{}{5}{}{370}{ }
+{369}{Nie sądzę. A przynajmniej nie w tej chwili.}{}{5}{}{350}{ }
+{370}{Wspaniały wybór. Proszę. [Nagle w jego ręku pojawia się medalion.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci wszystkiego najlepszego.}{Wspaniały wybór. Proszę. [Nagle w jego ręku pojawia się medalion.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci wszystkiego najlepszego.}{}{}{}{in-2837, lf7 1, gf2411 1 }
+{371}{Dziękuję.}{}{5}{}{0}{ }
+{380}{Gratuluję! Naprawdę gratuluję! Tylko niewielu mogłem pogratulować osiągnięcia takiego sukcesu. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie zwiększona. Dzięki temu do rzucenia czarów będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{Gratuluję! Naprawdę gratuluję! Tylko niewielu mogłem pogratulować osiągnięcia takiego sukcesu. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{}{}{}{ }
+{381}{Dziękuję.}{}{5}{qu1142 0}{390}{ }
+{382}{Dziękuję.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{390}{Jest... coś innego...}{Jest... coś innego...}{}{}{}{ }
+{391}{Co to takiego?}{}{5}{}{25}{ }
+{400}{A jak przebiega... ta druga sprawa?}{A jak przebiega... ta druga sprawa?}{}{}{}{ }
+{401}{Moja decyzja jest taka: porozmawiam z twoim uczniem w twoim imieniu.}{}{5}{qu1142 1, ni5680}{100}{qu1142 2 }
+{402}{Ja... hm... udało mi się porozmawiać z twoim uczniem przy bramie. [Daj mu klejnot.]}{}{5}{in5680}{180}{qu1142 4 }
+{403}{Ciągle pracuję nad tym, panie.}{}{5}{}{0}{fl 405}
+{405}{Doskonale. Więc rób to dalej...}{Doskonale. Więc rób to dalej...}{}{}{}{ }
+{410}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{ }
+{411}{Dokończę przygotowania i wykonam ten test.}{}{5}{}{0}{ }
+{415}{Tak, co w tej sprawie?}{Tak, co w tej sprawie?}{}{}{}{ }
+{416}{Chcę osiągnąć mistrzostwo w Szkole Wody.}{}{5}{lf3 1, ma30}{425}{ }
+{417}{Chcę osiągnąć mistrzostwo w Szkole Wody.}{}{5}{lf3 1,ma-29}{435}{ }
+{418}{Co to oznacza, że ktoś staje się Mistrzem Wody?}{}{5}{lf3 0, ma30, gf2411 0}{445}{ }
+{419}{Co to oznacza, że ktoś staje się Mistrzem Wody?}{}{5}{lf3 0, ma-29}{460}{ }
+{424}{Nic. Muszę iść.}{}{5}{}{0}{ }
+{425}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowany przystąpieniem do tej próby?}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowana przystąpieniem do tej próby?}{}{}{}{ }
+{426}{Tak, chcę.}{}{5}{}{360}{ }
+{428}{Nie w tej chwili.}{}{5}{qu1142 0}{390}{ }
+{429}{Nie w tej chwili.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{435}{Wykazujesz znajomość wszystkich aspektów Wody, a jednak czuję, że twoja magiczna aura jest słaba. Obawiam się, że zostałeś splamiony przez tę lekkomyślną ideę techniki. Jakaż szkoda... Gdybyś kiedykolwiek podniósł swe umiejętności magiczne, wróć do mnie.}{Wykazujesz znajomość wszystkich aspektów Wody, a jednak czuję, że twoja aura magiczna jest słaba.  Obawiam się, że zostałaś splamiona przez tę lekkomyślną ideę techniki. Jakaż szkoda... Gdybyś kiedykolwiek podniosła swoje umiejętności magiczne, wróć do mnie.}{}{}{}{ }
+{436}{Dobrze.}{}{5}{qu1142 0}{390}{ }
+{437}{Dobrze.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{445}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowany przystąpieniem do tej próby?}{Aby osiągnąć mistrzostwo, musisz najpierw przejść trudny i niebezpieczny test. Ci, którzy go zdadzą, otrzymają wspaniały dar... wysiłek potrzebny do rzucenia każdego zaklęcia w opanowanej szkole magii znacznie się zmniejszy! Czy jesteś zainteresowana przystąpieniem do tej próby?}{}{}{}{ }
+{446}{Tak.}{}{5}{}{450}{ }
+{448}{Nie sądzę.}{}{5}{qu1142 0}{390}{ }
+{449}{Nie sądzę.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{450}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Wody ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Wody ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{ }
+{451}{Tak, tego chcę.}{}{5}{}{370}{ }
+{453}{Zanim podejmę jakąkolwiek decyzję, muszę to jeszcze rozważyć.}{}{5}{qu1142 0}{390}{ }
+{454}{Zanim podejmę jakąkolwiek decyzję, muszę to jeszcze rozważyć.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+{460}{Ci, którzy zdadzą trudny test, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze szkoły, w której osiągną mistrzostwo, zostanie znacznie zmniejszony! Ale twoja magiczna aura jest słaba. Obawiam się, że zostałeś splamiony przez tę lekkomyślną ideę techniki. Jeśli jesteś zainteresowany, wróć do mnie, gdy porzucisz te praktyki.}{Ci, którzy zdadzą trudny test, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze szkoły, w której osiągną mistrzostwo, zostanie znacznie zmniejszony! Ale twoja magiczna aura jest słaba. Obawiam się, że zostałaś splamiona przez tę lekkomyślną ideę techniki. Jeśli jesteś zainteresowana, wróć do mnie, gdy porzucisz te praktyki.}{}{}{}{lf3 1 }
+{461}{Dobrze.}{}{5}{qu1142 0}{390}{ }
+{462}{Dobrze.}{}{5}{qa1142 1, qb1142 4}{400}{ }
+

@@ -1,0 +1,40 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj. Czy jesteś panią Halster?}{}{5}{qu1127 2}{7}{}
+{3}{Hę... Cześć. Ty pani Halster?}{}{-4}{qu1127 2}{7}{}
+{4}{Pani Halster?}{}{5}{qu1134 2, in5243}{30}{}
+{5}{Hę... Pani Halster?}{}{-4}{qu1134 2, in5243}{30}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{Tak... Tak.}{Tak... Tak.}{}{}{}{}
+{8}{Dobrze. Mam coś dla pani.}{}{5}{}{27}{}
+{9}{Mam dla pani prezent.}{}{5}{}{24}{}
+{10}{Witam panią. Mam dla pani prezent. Proszę.}{}{5}{}{15}{in 5667}
+{11}{Dobra... Ja mieć cuś dla ciebie...}{}{-4}{}{27}{}
+{12}{Ja mieć prezent dla ciebie...}{}{-4}{}{24}{}
+{13}{Hę... Cześć. Ja dostarczyć ci prezent. Proszę.}{}{-4}{}{15}{in 5667}
+{14}{E:}{}{1}{}{0}{}
+{15}{Och! Rety! Prezent? ...Dla mnie? Od kogo?}{Och! Rety! Prezent? ...Dla mnie? Od kogo?}{}{}{}{}
+{16}{[Udajesz, że przeglądasz trzymane w dłoni papiery]}{}{1}{}{17}{}
+{17}{A więc?}{A więc?}{}{}{}{}
+{18}{Ach! Mam. Od pana Halstera. Z wyrazami miłości.}{}{5}{}{20}{}
+{19}{O. Tu być. Od pan Halster. Z całą jego miłościom.}{}{-4}{}{20}{}
+{20}{Och! To takie kochane z jego strony! I takie niezwykłe! Musi naprawdę chcieć naprawić swój błąd. [Uśmiecha się szczęśliwie] Dziękuję panu. A tutaj drobiazg za fatygę. Do widzenia.}{Och! To takie kochane z jego strony! I takie niezwykłe! Musi naprawdę chcieć naprawić swój błąd. [Uśmiecha się szczęśliwie] Dziękuję pani. A tutaj drobiazg za fatygę. Do widzenia.}{}{}{}{qu1127 3, $$20}
+{21}{Dziękuję pani. Do widzenia.}{}{5}{}{0}{}
+{22}{Dzięki. Pa pa.}{}{-4}{}{0}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Ty? Czemu miałbyś przynosić mi prezent? Nie znam cię.}{Ty? Czemu miałabyś przynosić mi prezent? Nie znam cię.}{}{}{}{}
+{25}{Hę... Nie, proszę pani. Proszę mi wybaczyć... Dostarczam prezent. Proszę.}{}{5}{}{15}{in 5667}
+{26}{Hę... Nie pani. Ja przykro. Ja dostarczać prezent. Proszę.}{}{-4}{}{15}{in 5667}
+{27}{Masz coś dla mnie? Co masz na myśli? Czy próbujesz mnie okraść, młody człowieku?!}{Masz coś dla mnie? Co masz na myśli? Czy próbujesz mnie okraść, młoda damo?!}{}{}{}{}
+{28}{O nie! ...nie. Eem... ja tylko przynoszę prezent.}{}{5}{}{24}{}
+{29}{Hę... Nie! Nie! ...Uch... ja tylko przynieść prezent.}{}{-4}{}{24}{}
+{30}{Tak?}{Tak?}{}{}{}{}
+{31}{Pan Wright mnie przysłał...}{}{5}{}{33}{}
+{32}{Pan Wright mnie przysłać...}{}{-4}{}{33}{}
+{33}{Pan Wright? Ach tak... Zapłata. Czy masz rachunek?}{Pan Wright? Ach tak... Zapłata. Czy masz rachunek?}{}{}{}{}
+{34}{Tak. Proszę.}{}{5}{}{36}{in 5243}
+{35}{Taa. Proszę.}{}{-4}{}{36}{in 5243}
+{36}{[Ogląda rachunek] Tak. Wszystko zdaje się być w najlepszym porządku. Proszę, tu drobiazg za fatygę. Do widzenia.}{[Ogląda rachunek] Tak. Wszystko zdaje się być w najlepszym porządku. Proszę, panienko, tu drobiazg za fatygę. Do widzenia.}{}{}{}{$$ 5, qu1134 3}
+{37}{Dziękuję pani. Do widzenia.}{}{5}{}{0}{}
+{38}{Dzięki. Pa pa.}{}{-4}{}{0}{}
+{39}{}{}{}{}{}{}
+

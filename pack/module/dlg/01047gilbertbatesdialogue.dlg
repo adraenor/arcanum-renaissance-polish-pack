@@ -1,0 +1,627 @@
+{1}{Pozwól, że się przedstawię. Jak się zapewne domyślasz, nazywam się Gilbert Bates. Chciałbym ci podziękować, drogi panie, za położenie kresu trudnościom w mojej fabryce. Słyszałem, że chciałeś o czymś ze mną porozmawiać?}{Pozwól, że się przedstawię. Jak się zapewne domyślasz, nazywam się Gilbert Bates. Chciałbym ci podziękować, droga pani, za położenie kresu trudnościom w mojej fabryce. Słyszałem, że chciałaś o czymś ze mną porozmawiać?}{}{1}{}{ }
+{2}{To prawda. Mam pytanie na temat tego pierścienia.}{}{5}{in 2804,  lf13 0}{10}{lf13 1 }
+{3}{ Mam pytanie o pierścień, który był kiedyś w moim posiadaniu. [Opisujesz pierścień.]}{}{5}{ni 2804,  lf13 0}{10}{lf13 1 }
+{4}{Czy mógłbyś mi coś powiedzieć o niedawnej próbie zamachu na twoje życie?}{}{5}{gf1028 1, lf15 0}{1100}{lf15 1 }
+{9}{To prawda, ale to musi poczekać. Do widzenia, proszę pana.}{}{5}{}{0}{ }
+{10}{O niebiosa! Skąd masz ten pierścień?}{O niebiosa! Skąd masz ten pierścień?}{}{2}{}{ }
+{11}{Dał mi go umierający gnom.}{}{5}{ra -5, ra -2}{20}{ }
+{12}{Dał mi go dziwnie wyglądający jegomość.}{}{5}{ra 5}{30}{ }
+{13}{Dał mi go tuż przed śmiercią dziwnie wyglądający gnom.}{}{5}{ra 2}{30}{ }
+{14}{Wolę o tym nie mówić.}{}{5}{}{1070}{ }
+{20}{Gnom! Cóż to za brednie? Czy na pewno to nie był krasnolud?}{Gnom! Cóż to za brednie? Czy na pewno to nie był krasnolud?}{}{3}{}{ }
+{21}{Oczywiście. Nigdy nie zdarzyło mi się widzieć chudego krasnoluda bez brody.}{}{5}{}{60}{ }
+{22}{Dlaczego krasnolud miałby mieć twój pierścień?}{}{5}{}{1090}{ }
+{30}{Dziwny? Cóż masz na myśli? Mów, proszę.}{Dziwny? Cóż masz na myśli? Mów, proszę.}{}{4}{}{ }
+{31}{No cóż, był brzydki jak na gnoma, wyglądał prawie jak krasnolud.}{}{5}{ra 5}{40}{ }
+{32}{Gnomy mają zwykle takie paciorkowate oczy, ale jego spojrzenie było przenikliwe, krasnoludzkie.}{}{5}{ra 2}{50}{ }
+{40}{Wyglądał jak krasnolud? Może to był krasnolud?}{Wyglądał jak krasnolud? Może to był krasnolud?}{}{5}{}{ }
+{41}{Za wątły i bez brody. Wiesz, jakie znaczenie krasnoludy przywiązują do bród.}{}{5}{}{60}{ }
+{50}{A więc jesteś pewien, że to nie był krasnolud?}{A więc jesteś pewna, że to nie był krasnolud?}{}{6}{}{ }
+{51}{Bez brody. Prędzej poderżnęlibyśmy sobie gardła, niż zgolili brody.}{}{5}{}{60}{ }
+{60}{Tak. Znam... krasnoludy i ich zwyczaje. Powiedz mi, czy ów jegomość miał jakieś cechy szczególne?}{Tak. Znam... krasnoludy i ich zwyczaje. Powiedz mi, czy ów jegomość miał jakieś cechy szczególne?}{}{7}{}{ }
+{61}{Miał bliznę przecinającą lewe oko.}{}{5}{}{70}{ }
+{70}{Na Albericha! W głębi serca wiedziałem, że to nie był żaden gnom. To był Stennar Kamieniarz. [Jest wyraźnie wstrząśnięty tym odkryciem.]}{Na Albericha! W głębi serca wiedziałem, że to nie był żaden gnom. To był Stennar Kamieniarz. [Jest wyraźnie wstrząśnięty tym odkryciem.]}{}{8}{}{ru2016 }
+{71}{Krasnolud? Gładko ogolony? Niemożliwe!}{}{5}{ra 2}{80}{ }
+{72}{Przypuszczam, że mógł to być jakiś chory krasnolud, ale ten brak brody...}{}{5}{ra -2}{80}{ }
+{73}{Kim jest Stennar? Po co krasnolud miałby zgolić sobie brodę?}{}{5}{ra -2}{1095}{ }
+{74}{Kim jest Stennar? Krasnolud nigdy by nie zgolił swojej brody!}{}{5}{ra 2}{1095}{ }
+{80}{Tak, wiem. To szaleństwo... ale powiedz mi, proszę, czy przed śmiercią powiedział ci cokolwiek? Czy mówił coś o, eee... o mnie?}{Tak, wiem. To szaleństwo... ale powiedz mi, proszę, czy przed śmiercią powiedział ci cokolwiek? Czy mówił coś o, eee... o mnie?}{}{9}{}{ }
+{81}{Powiedział, że uciekł, aby ostrzec nas przed złem...}{}{5}{}{1330}{ }
+{90}{Nie wiem. Choć krasnoludy inaczej niż ludzie rachują czas, musiał zdawać sobie sprawę, że jestem już starcem. Może dlatego, że tyle lat temu byłem ledwie chłopcem, kiedy... kiedy zawiodłem jego zaufanie.}{Nie wiem. Choć krasnoludy inaczej niż ludzie rachują czas, musiał zdawać sobie sprawę, że jestem już starcem. Może dlatego, że tyle lat temu byłem ledwie chłopcem, kiedy... kiedy zawiodłem jego zaufanie.}{}{10}{}{ }
+{91}{Jak to się stało, że go zdradziłeś? }{}{5}{}{1260}{ }
+{92}{Wiem o wszystkim. Muszę się przyznać do przeczytania twojego dziennika.}{}{5}{qu1014 2}{100}{re -5 }
+{100}{Rozumiem. Przypuszczam, że jest jakiś powód, dla którego nie powinienem natychmiast wezwać strażników, by złoić ci skórę?}{Rozumiem. Przypuszczam, że jest jakiś powód, dla którego nie powinienem natychmiast wezwać strażników, by złoić ci skórę?}{}{11}{}{ }
+{101}{Proszę, pozwól mi go zwrócić. Widzę swój błąd.}{}{5}{qb1039 1}{230}{re +5 }
+{102}{Appleby wynajął mnie, by go ukraść, ale teraz mam inne zamiary.}{}{5}{qa1039 2}{110}{gf1012 1 }
+{103}{Jeżeli chcesz, żeby oglądali, jak wycieram tobą podłogę, to proszę bardzo.}{}{5}{}{0}{fl  1050 ,co}
+{110}{Jego zdradziecka natura jest mi dobrze znana. Zaczyna mnie to męczyć. Chyba nadszedł już czas, żebym wysłał na rozmowę do pana Appleby'ego paru ludzi. A jeśli chodzi o ciebie, to mam pracę dla takiej obrotnej osoby.}{Jego zdradziecka natura jest mi dobrze znana. Zaczyna mnie to męczyć. Chyba nadszedł już czas, żebym wysłał na rozmowę do pana Appleby'ego paru ludzi. A jeśli chodzi o ciebie, to mam pracę dla takiej obrotnej osoby.}{}{12}{}{np1060 1 }
+{111}{Czyli?}{}{5}{}{120}{ }
+{112}{Dlaczego Appleby tak bardzo cię nienawidzi?}{}{5}{lf11 0}{1055}{lf11 1 }
+{119}{Przykro mi, nie interesuje mnie to.}{}{5}{}{140}{re -10 }
+{120}{Z mojego dziennika wiesz o moich powiązaniach z Klanem Czarnej Góry. Chciałbym, żebyś przeszukał ich kopalnie i znalazł jakąś wskazówkę co do ich miejsca pobytu.}{Z mojego dziennika wiesz o moich powiązaniach z Klanem Czarnej Góry. Chciałbym, żebyś przeszukała ich kopalnie i znalazła jakąś wskazówkę co do ich miejsca pobytu.}{}{13}{}{ }
+{121}{Udało ci się mnie zaciekawić. Postaram się wrócić z jakimiś wiadomościami.}{}{5}{}{130}{ }
+{122}{Przykro mi, nie interesuje mnie to.}{}{5}{}{140}{re -10 }
+{130}{Twój zapał dodaje sił staremu człowiekowi. Pozwól, że zaznaczę ci to miejsce na mapie. Wróć, gdy tylko zdobędziesz jakieś informacje, a dobrze ci to wynagrodzę.}{Twój zapał dodaje sił staremu człowiekowi. Pozwól, że zaznaczę ci to miejsce na mapie. Wróć, gdy tylko zdobędziesz jakieś informacje, a dobrze ci to wynagrodzę.}{}{176}{}{mm 7, ss 4, gf1024 1 }
+{131}{Wrócę z informacjami, o które prosisz.}{}{5}{}{170}{qu 1013 2 }
+{132}{Dziękuję. Zapomniałeś o swoim dzienniku, oddaję ci go.}{}{5}{}{160}{re +10, al +25 }
+{140}{Masz czelność odmawiać mi po tym, jak mnie okradłeś? Lepiej się zastanów.}{Masz czelność odmawiać mi po tym, jak mnie okradłaś? Lepiej się zastanów.}{}{177}{}{ }
+{141}{Twoje argumenty są przekonujące. Przyjmuję twoją propozycję.}{}{5}{}{130}{re +5 }
+{142}{Radzę ci dobrze przemyśleć swój ton, starcze.}{}{5}{}{150}{re -10 }
+{150}{Choć może i podziwiam twój tupet, nie zniosę go dłużej. Przyjmij moją ofertę albo ponieś konsekwencje.}{Choć może i podziwiam twój tupet, nie zniosę go dłużej. Przyjmij moją ofertę albo ponieś konsekwencje.}{}{178}{}{ }
+{151}{Jak mogę odmówić tak elegancko sformułowanej prośbie?}{}{5}{}{130}{re +5 }
+{152}{To ty się przygotuj na konsekwencje swojej impertynencji!}{}{5}{}{0}{fl  1050 ,co}
+{160}{Ach, temu starcowi umysł już szwankuje... Zatrzymaj go, może kryje wskazówkę, o której przez mgłę lat zapomniałem. Radzę ci jednak dobrze go pilnować, bo utrata mogłaby się okazać... niezdrowa.}{Ach, temu starcowi umysł już szwankuje... Zatrzymaj go, może kryje wskazówkę, o której przez mgłę lat zapomniałem. Radzę ci jednak dobrze go pilnować, bo utrata mogłaby się okazać... niezdrowa.}{}{179}{}{ }
+{161}{Wrócę z informacjami, o które prosisz.}{}{5}{}{170}{ }
+{162}{Chcesz mi zaufać? Twój słaby umysł musiał już zupełnie zmurszeć.}{}{5}{}{0}{fl  1050 ,co}
+{170}{Ach, jeszcze jedno... Chciałbym odkupić od ciebie mój pierścień. Dam ci 200 sztuk złota. Wiele on dla mnie znaczy, podarował mi go ojciec przed śmiercią.}{Ach, jeszcze jedno... Chciałbym odkupić od ciebie mój pierścień. Dam ci 200 sztuk złota. Wiele on dla mnie znaczy, podarował mi go ojciec przed śmiercią.}{}{180}{}{ }
+{171}{Oczywiście. Oto on.}{}{5}{in 2804}{180}{in 2804, $$200, re+10 }
+{172}{Nie mam go ze sobą, ale przyniosę go następnym razem.}{}{5}{ni2804}{180}{lf 2 1 }
+{173}{To za mało.}{}{5}{in 2804, ha -11}{190}{re -10 }
+{174}{Bardziej odpowiadałoby mi 300 sztuk.}{}{5}{in 2804, ha 12}{220}{ }
+{180}{Bardzo dziękuję. Porozmawiamy, kiedy wrócisz.}{Bardzo dziękuję. Porozmawiamy, kiedy wrócisz.}{}{14}{}{ }
+{181}{K:}{}{5}{}{1290}{ }
+{182}{E:}{}{5}{}{0}{ }
+{190}{Musisz wybaczyć starcowi, który traci słuch. To niemożliwe, żebym usłyszał, jak odrzucasz moją wspaniałomyślną ofertę.}{Musisz wybaczyć starcowi, który traci słuch. To niemożliwe, żebym usłyszał, jak odrzucasz moją wspaniałomyślną ofertę.}{}{15}{}{ }
+{191}{Jakże mogę odmówić takiej oferty? [Podajesz mu pierścień]}{}{5}{in 2804}{180}{in 2804, $$200 }
+{192}{Nie mam go ze sobą, ale przyniosę go, gdy wrócę.}{}{5}{}{180}{lf2 1 }
+{193}{Nie próbuj ze mną pogrywać, starcze. Twoja oferta była obraźliwa.}{}{5}{}{200}{re -10 }
+{200}{Jak śmiesz! Za mniejsze przewinienia kazałem bić mężczyzn niemal na śmierć! Oddaj mi pierścień NATYCHMIAST - nic nie dostaniesz!}{Jak śmiesz! Za mniejsze przewinienia zdarzało mi się bić kobiety niemal na śmierć! Oddaj mi pierścień NATYCHMIAST - nic nie dostaniesz!}{}{16}{}{ }
+{201}{Proszę, nie każ mnie bić! Oto twój pierścień.}{}{5}{}{210}{in 2804 }
+{202}{Dostaniesz coś ode mnie - kopniaka w krocze!}{}{5}{}{0}{fl  1050 ,co}
+{210}{A teraz zabieraj sprzed moich oczu swój żałosny, nic niewarty tyłek i przynieś mi odpowiedzi!}{A teraz zabieraj sprzed moich oczu swój żałosny, nic niewarty tyłek i przynieś mi odpowiedzi!}{}{17}{}{ }
+{211}{Oczywiście, proszę pana. Dziękuję panu.}{}{5}{}{0}{ }
+{212}{Twój problem polega na tym, że za długo już żyjesz. Zaraz to naprawię.}{}{5}{}{0}{fl  1050 ,co}
+{220}{Tak, masz rację. To całkiem rozsądna cena.}{Tak, masz rację. To całkiem rozsądna cena.}{}{18}{}{ }
+{221}{Oto twój pierścień.}{}{5}{}{180}{in 2804, $$300 }
+{230}{Wkradłeś się do mojego domu niezauważony? Hmm. Sądzę, że mam zadanie dla kogoś takiego jak ty.}{Wkradłaś się do mojego domu niezauważona? Hmm. Sądzę, że mam zadanie dla kogoś takiego jak ty.}{}{19}{}{ }
+{231}{To znaczy?}{}{5}{}{120}{ }
+{232}{Dzięki, ale to mnie nie interesuje.}{}{5}{}{140}{re -10 }
+{240}{ Nie poznaję cię, jesteś tu nowy?}{ Nie poznaję cię, jesteś tu nowa?}{}{20}{}{ }
+{241}{Tak właściwie to nie jestem ze służby, ale koniecznie muszę z tobą porozmawiać.}{}{5}{ni 2804}{250}{gf1024 1 }
+{242}{Nie jestem ze służby. Muszę porozmawiać z tobą o tym pierścieniu.}{}{5}{in 2804}{10}{gf1024 1 }
+{249}{Tak, proszę pana. Proszę wybaczyć, że przeszkadzam, już sobie idę.}{}{5}{}{0}{ }
+{250}{Co to za podstęp? Jak się tu dostałeś?}{Co to za podstęp? Jak się tu dostałaś?}{}{21}{}{ }
+{251}{To nieważne. Musimy porozmawiać o pewnym pierścieniu. [Opisujesz pierścień.]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{252}{Cedric Appleby przysłał mnie po coś, czym można by cię zdemaskować.}{}{5}{qu1039 1, in 5202}{260}{re - 10 }
+{253}{Cedric Appleby przysłał mnie po coś, czym można by cię zdemaskować.}{}{5}{qu1039 2}{260}{re - 10 }
+{254}{Powód mojej wizyty jest znacznie ważniejszy. Appleby chce cię zrujnować.}{}{5}{qu1039 1, gf1006 0}{260}{gf1012 1 }
+{255}{To nieważne. Jestem tu, by porozmawiać o tym pierścieniu. [Pokazujesz pierścień.]}{}{5}{in 2804, lf13 0}{10}{lf3 1 }
+{256}{Powód mojej wizyty jest znacznie ważniejszy. Appleby chce cię zrujnować.}{}{5}{ gf1006 1}{290}{gf1012 1 }
+{260}{Po co dzielisz się ze mną tymi informacjami? Może życie ci się już znudziło?}{Po co dzielisz się ze mną tymi informacjami? Może życie ci się już znudziło?}{}{22}{}{ }
+{261}{Chodziło mi o możliwość porozmawiania z tobą o tym pierścieniu.}{}{5}{in 2804, lf13 0}{10}{lf13 1 }
+{262}{Muszę z tobą porozmawiać o pewnym pierścieniu. [Opisujesz pierścień]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{263}{Wręcz przeciwnie! To tobie się zaraz znudzi życie, jak będziesz się tak do mnie odzywać!}{}{5}{ch 14}{270}{re -10 }
+{264}{Chodziło mi o ostrzeżenie cię przed jego zdradą.}{}{5}{}{290}{gf1012 1 }
+{270}{Twoja błyskotliwość może cię zgubić, drogi panie!}{Twoja błyskotliwość może cię zgubić, droga pani!}{}{23}{}{ }
+{271}{Wiedziałem, że ktoś twojego pokroju doceni odrobinę słownej szermierki!}{}{5}{re -59}{280}{re 60 }
+{272}{Wiedziałem, że ktoś twojego pokroju doceni odrobinę słownej szermierki!}{}{5}{re 60}{280}{re +15 }
+{273}{Jeżeli traktujesz moje groźby jako żart, to się mylisz. Wybiła twoja ostatnia godzina.}{}{5}{}{0}{fl  1050 ,co}
+{280}{To prawda. Rzadko spotykam ludzi, którzy nie boją się pożartować sobie z kimś o mojej pozycji. Powiedz mi jednak, co cię tu sprowadza?}{To prawda. Rzadko spotykam ludzi, którzy nie boją się pożartować sobie z kimś o mojej pozycji. Powiedz mi jednak, co cię tu sprowadza?}{}{24}{}{ }
+{281}{Chodziło mi o możliwość porozmawiania z tobą o tym pierścieniu.}{}{5}{in 2804, lf13 0}{10}{lf13 1 }
+{282}{Muszę z tobą porozmawiać o pewnym pierścieniu. [Opisujesz pierścień]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{283}{Obawiam się, że to musi poczekać. Do widzenia.}{}{5}{}{0}{ }
+{290}{Dobrze znam jego knowania i zaczynają mnie męczyć. Chyba czas wysłać kilku moich ludzi na rozmowę z panem Applebym.}{Dobrze znam jego knowania i zaczynają mnie męczyć. Chyba czas wysłać kilku moich ludzi na rozmowę z panem Applebym.}{}{25}{}{np1060 1 }
+{291}{Chcę zapytać cię o ten pierścień.}{}{5}{in 2804, lf13 0}{10}{lf13 1 }
+{292}{Chcę porozmawiać z tobą o pewnym pierścieniu. [Opisujesz pierścień.]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{293}{Dlaczego Appleby tak bardzo cię nienawidzi?}{}{5}{lf12 0}{1055}{lf12 1 }
+{299}{Cóż, chodziło mi tylko o ostrzeżenie cię. Do widzenia.}{}{5}{}{0}{lf 1 1, re +10 }
+{300}{Zdumiewa mnie twoja impertynencja! Jak śmiesz się do mnie zbliżać, służący!}{Zdumiewa mnie twoja impertynencja! Jak śmiesz się do mnie zbliżać, służąca!}{}{26}{}{ }
+{301}{Mam jeszcze coś, co cię zdumieje. [Pokazujesz mu pierścień.]}{}{5}{ch 14, in 2804}{10}{re 50, gf1024 1 }
+{302}{Wiem, że nie zasługuję nawet na to, by czyścić ci buty, ale muszę z tobą porozmawiać.}{}{5}{}{310}{re +5, gf1024 1 }
+{303}{To zaskoczy cię jeszcze bardziej. [Opisujesz pierścień]}{}{5}{ch 14, ni 2804}{10}{re 50, gf1024 1 }
+{304}{Mam jeszcze coś, co cię zdumieje. [Rozpoczynasz walkę.]}{}{5}{}{0}{fl  1050 ,co}
+{305}{Oczywiście, proszę pana, wybaczy pan. Już się oddalam, proszę pana.}{}{5}{}{0}{ }
+{310}{Mam nadzieję, że to nie będzie strata czasu, bo inaczej srogo mi za to zapłacisz!}{Mam nadzieję, że to nie będzie strata czasu, bo inaczej srogo mi za to zapłacisz!}{}{27}{}{ }
+{311}{Proszę o cierpliwość. Sądzę, że zainteresuje pana ten pierścień.}{}{5}{in 2804, lf13 0}{10}{re +5, lf13 1 }
+{312}{Przepraszam, ale muszę zapytać o pierścień, który był w moim posiadaniu. [Opisujesz pierścień.]}{}{5}{ni 2804, lf13 0}{10}{re +5, lf13 1 }
+{313}{Chcę jeszcze porozmawiać z tobą na temat twojego pierścienia.}{}{5}{lf13 1}{1245}{ }
+{314}{Mam dość twojego buńczucznego tonu. Pokażę ci, co znaczy "srogo zapłacić".}{}{5}{}{0}{fl  1050 ,co}
+{320}{[Starszy pan podchodzi do ciebie z ręką wyciągniętą na powitanie.] Dzień dobry, drogi panie. Jestem Gilbert Bates, jak się zapewne domyślasz. Moi strażnicy mówią, że chcesz o czymś ze mną pomówić?}{[Starszy pan podchodzi do ciebie z ręką wyciągniętą na powitanie.] Dzień dobry, droga pani. Jestem Gilbert Bates, jak się zapewne domyślasz. Moi strażnicy mówią, że chcesz o czymś ze mną pomówić?}{}{28}{}{ }
+{321}{To prawda. Mam pytanie na temat tego pierścienia.}{}{5}{in 2804, gf1007 0, lf13 0}{10}{lf13 1 }
+{322}{ Chcę zapytać o pierścień, który był w moim posiadaniu. [Opisujesz pierścień.]}{}{5}{ni 2804, gf1007 0, lf13 0}{10}{lf13 1 }
+{323}{Jaki jest twój związek z Klanem Czarnej Góry?}{}{5}{gf1007 1}{360}{ }
+{324}{Czy mógłbyś mi coś powiedzieć o niedawnej próbie zamachu na twoje życie?}{}{5}{gf1028 1}{1195}{lf15 1 }
+{329}{To prawda, ale to musi poczekać. Do widzenia, proszę pana.}{}{5}{}{0}{ }
+{330}{Stennar! Zaraz, zaraz, to nie ty... Gdy strażnicy powiedzieli mi, że przyszedł krasnolud z pierścieniem, pomyślałem... Czy to on cię przysłał?}{Stennar! Zaraz, zaraz, to nie ty... Gdy strażnicy powiedzieli mi, że przyszedł krasnolud z pierścieniem, pomyślałem... Czy to on cię przysłał?}{}{29}{}{ }
+{331}{Nie, chyba że jest gnomem. Stennar to krasnoludzkie imię.}{}{5}{}{350}{ }
+{332}{Nie, nie przysłał mnie. Przepraszam, ale muszę już iść.}{}{5}{}{340}{ }
+{340}{Proszę, nie odchodź jeszcze. Muszę pomówić z tobą o Stennarze. Upłynęło już tyle czasu... Co się z nim stało?}{Proszę, nie odchodź jeszcze. Muszę pomówić z tobą o Stennarze. Upłynęło już tyle czasu... Co się z nim stało?}{}{30}{}{ }
+{341}{Nie wiem. Chcę porozmawiać o pierścieniu, który udało mi się znaleźć. [Opisujesz pierścień.]}{}{5}{ni 2804}{10}{ }
+{342}{Nie znam żadnego Stennara, ale chcę pomówić o tym pierścieniu.}{}{5}{in 2804}{10}{ }
+{349}{Przepraszam, ale muszę już iść.}{}{5}{}{0}{ }
+{350}{Oczywiście, że nie jest gnomem. Ale jeżeli go nie znasz, to skąd masz ten pierścień? Krasnoludy mają zwykle zbyt wiele godności, żeby zniżać się do kradzieży.}{Oczywiście, że nie jest gnomem. Ale jeżeli go nie znasz, to skąd masz ten pierścień? Krasnoludy mają zwykle zbyt wiele godności, żeby zniżać się do kradzieży.}{}{31}{}{ }
+{351}{Dał mi go tuż przed śmiercią dziwnie wyglądający gnom.}{}{5}{}{30}{ }
+{352}{Jak śmiesz oskarżać mnie o kradzież! Nie jestem żadnym gnomem! Do widzenia!}{}{5}{}{340}{ }
+{360}{C-co... Co powiedziałeś? Ja, hm, nigdy... to znaczy, nic nie wiem o... o nich...}{C-co... Co powiedziałaś? Ja, hm, nigdy... to znaczy, nic nie wiem o... o nich...}{}{32}{}{ }
+{361}{Udało mi się dotrzeć na dno ich kopalń. Wiem, że miałeś w tym udział.}{}{5}{}{370}{ }
+{362}{Więc to chyba pomyłka. Do widzenia.}{}{5}{}{0}{ }
+{370}{Byłeś tam? Czy wiesz, co się z nimi stało?}{Byłaś tam? Czy wiesz, co się z nimi stało?}{}{33}{}{ }
+{371}{Z twojej winy zostali zesłani na Wyspę Rozpaczy.}{}{5}{}{1065}{ }
+{380}{A po cóż ten wiejski idiota się do mnie zwraca?}{A po cóż ta wiejska idiotka się do mnie zwraca?}{}{34}{}{ }
+{381}{Ja zabić sabo... sabotażysów.}{}{-4}{gf1007 0, qu1040 4}{390}{ }
+{382}{Czarna Klan być wygnana przez ciebie.}{}{-4}{me 0, gf1007 1}{480}{ }
+{383}{To twój pierścionek? [Pokazujesz pierścień.]}{}{-4}{gf1007 0, qb1040 3, in 2804, lf13 0}{400}{lf13 1 }
+{384}{Ja mieć pierścionek... [Nieudolnie próbujesz opisać pierścień.]}{}{-4}{gf1007 0, qb1040 3, ni 2804, lf13 0}{400}{lf13 1 }
+{389}{Heee?}{}{-4}{}{0}{ }
+{390}{Kiedy moi strażnicy informowali mnie, że chcesz ze mną mówić, niestety nie powiedzieli mi, że jesteś idiotą.}{Kiedy moi strażnicy informowali mnie, że chcesz ze mną mówić, niestety nie powiedzieli mi, że jesteś idiotką.}{}{35}{}{ }
+{391}{To twój pierścionek?}{}{-4}{in 2804, lf13 0}{400}{lf13 1 }
+{392}{Ja mieć pierścionek... [Nieudolnie próbujesz opisać pierścień.]}{}{-4}{ni 2804, lf13 0}{400}{lf13 1 }
+{399}{Eeee.}{}{-4}{}{0}{ }
+{400}{Skąd masz ten pierścień? Czy dał ci go krasnolud?}{Skąd masz ten pierścień? Czy dał ci go krasnolud?}{}{36}{}{ }
+{401}{Nie. Gupi gnom z bliznom dać. Potem umrzeć.}{}{-4}{}{405}{ }
+{405}{Blizna? Gdzie była ta blizna? Mów, niedouczony idioto!}{Blizna? Gdzie była ta blizna? Mów, niedouczona idiotko!}{}{37}{}{ }
+{406}{Oko.}{}{-4}{}{410}{ }
+{410}{Do diabła z nimi wszystkimi! Stennar, co oni ci zrobili?}{Do diabła z nimi wszystkimi! Stennar, co oni ci zrobili?}{}{38}{}{ }
+{411}{Ja nie być Stennar.}{}{-4}{}{415}{ }
+{415}{Wiem, że nie jesteś Stennarem, głupcze. Udawaj, że nie jesteś kompletnym imbecylem, i słuchaj. Muszę się tym z kimś podzielić, a na szczęście i tak nie zrozumiesz nawet połowy.}{Wiem, że nie jesteś Stennarem, głupia. Udawaj, że nie jesteś kompletną idiotką, i słuchaj. Muszę się tym z kimś podzielić, a na szczęście i tak nie zrozumiesz nawet połowy.}{}{39}{}{ }
+{416}{Aha.}{}{-4}{}{-42}{ru2017 }
+{417}{Ja ukraść książka. Bez opowieści.}{}{-4}{qu1014 2}{420}{ }
+{420}{(Hmm. Może jest akurat dość głupi, żeby coś dla mnie zrobić.) TY IDŹ DO KOPALŃ CZARNEJ GÓRY I DOWIEDZ SIĘ, DOKĄD KLAN POSZEDŁ, DOBRZE?}{(Hmm. Może jest akurat dość głupia, żeby coś dla mnie zrobić.) TY IDŹ DO KOPALŃ CZARNEJ GÓRY I DOWIEDZ SIĘ, DOKĄD KLAN POSZEDŁ, DOBRZE?}{}{40}{}{ }
+{421}{Tak?}{}{-4}{qu1014 2}{425}{ }
+{422}{Tak?}{}{-4}{qb1014 1}{425}{qu1013 2 }
+{423}{Nie!}{}{-4}{}{430}{ }
+{425}{Zaznaczę ci to na mapie. A teraz wynoś się. Wróć, jak skończysz.}{Zaznaczę ci to na mapie. A teraz wynoś się. Wróć, jak skończysz.}{}{41}{}{mm 7, ss 4, gf1024 1 }
+{426}{Do widzenka.}{}{-4}{}{0}{ }
+{430}{Jak śmiesz?! Lepiej zmień zdanie, prostaku!}{Jak śmiesz?! Lepiej zmień zdanie, prostaczko!}{}{42}{}{ }
+{431}{Tak!}{}{-4}{qu1014 2}{425}{ }
+{432}{Tak!}{}{-4}{qb1014 1}{425}{qu1013 2 }
+{433}{Nie?}{}{-4}{}{0}{fl  1050 ,co}
+{440}{Żaden nie wrócił z wartościowymi informacjami, a niektórzy w ogóle nie wrócili. Ci, którzy wrócili, opowiadali o okrutnych pułapkach i stworach atakujących ich z cienia. W miarę jak rozchodziły się wieści o tych niepowodzeniach, coraz trudniej było znaleźć śmiałków gotowych podjąć wyzwanie.}{Żaden nie wrócił z wartościowymi informacjami, a niektórzy w ogóle nie wrócili. Ci, którzy wrócili, opowiadali o okrutnych pułapkach i stworach atakujących ich z cienia. W miarę jak rozchodziły się wieści o tych niepowodzeniach, coraz trudniej było znaleźć śmiałków gotowych podjąć wyzwanie.}{}{43}{}{qu1012 4 }
+{441}{Ale dlaczego przysłał mnie tu z twoim pierścieniem?}{}{5}{}{1270}{ }
+{442}{Co teraz robić?}{}{-4}{gf1007 0}{420}{ }
+{446}{Krasnoludki być na wyspa złych ludzia.}{}{-4}{gf1007 1}{850}{ }
+{450}{Widzę, że stało się konieczne ustalenie, jaki los spotkał Klan Czarnej Góry. Dziękuję za zwrócenie mi na to uwagi. Muszę się jednak wycofać, by obmyślić następny krok. Do widzenia.}{Widzę, że stało się konieczne ustalenie, jaki los spotkał Klan Czarnej Góry. Dziękuję za zwrócenie mi na to uwagi. Muszę się jednak wycofać, by obmyślić następny krok. Do widzenia.}{}{44}{}{ }
+{451}{Mnie również interesuje rozwiązanie tej zagadki.}{}{5}{gf1007 0}{460}{ }
+{452}{Sądzę, że następnym krokiem jest wyprawa na Wyspę Rozpaczy.}{}{5}{gf1007 1}{680}{ }
+{459}{Powodzenia. Do zobaczenia.}{}{5}{}{0}{qu1013 1 }
+{460}{Sprawiasz wrażenie całkiem zaradnego. Chciałbym zatrudnić cię do tego zadania. Zapewniam cię, że sowicie cię wynagrodzę.}{Sprawiasz wrażenie całkiem zaradnej. Chciałbym zatrudnić cię do tego zadania. Zapewniam cię, że sowicie cię wynagrodzę.}{}{45}{}{ }
+{461}{Przyjmuję twoją ofertę.}{}{5}{qb1014 1}{470}{qu1013 2 }
+{462}{Przyjmuję twoją ofertę.}{}{5}{qu1014 2}{470}{ }
+{468}{Moja odpowiedź była zbyt pochopna. Muszę już iść.}{}{5}{qu1014 2}{0}{ }
+{469}{Moja odpowiedź była zbyt pochopna. Muszę już iść.}{}{5}{qb1014 1}{0}{qu1013 1 }
+{470}{Wspaniale! Pozwól, że zaznaczę ci na mapie kopalnie Czarnej Góry. Jestem pewien, że jest tam coś, co mogłoby nam pomóc. Wróć, jak tylko coś znajdziesz.}{Wspaniale! Pozwól, że zaznaczę ci na mapie kopalnie Czarnej Góry. Jestem pewien, że jest tam coś, co mogłoby nam pomóc. Wróć, jak tylko coś znajdziesz.}{}{46}{}{mm 7, ss 4, gf1024 1 }
+{471}{Wrócę z informacjami, o które prosisz.}{}{5}{in2804}{170}{ }
+{472}{Czy zanim wyruszę, mogę ci zadać jeszcze parę pytań?}{}{5}{}{1290}{ }
+{473}{Wrócę z informacjami, o które prosisz.}{}{5}{ni2804}{0}{ }
+{480}{Wygnani? Dokąd?}{Wygnani? Dokąd?}{}{47}{}{ }
+{481}{Wyspa Rospaczy?}{}{-4}{}{-42}{ }
+{490}{Wróciłeś! Jakie masz wieści?}{Wróciłaś! Jakie masz wieści?}{}{48}{}{ }
+{491}{Krasnoludy zostały wygnane na Wyspę Rozpaczy, bo... eee...}{}{5}{gf1007 1, lf1 0}{500}{lf1 1  }
+{492}{Mam dla ciebie pierścień. [Podajesz mu pierścień.]}{}{5}{lf2 1, in 2804}{620}{in 2804 }
+{493}{Wyruszam na Wyspę Rozpaczy. Jak mogę się tam dostać?}{}{5}{qu1013 4, qu1015 1, gf2542 1}{530}{qu1015 2 }
+{494}{Nie ma ich na Wyspie Rozpaczy. Nigdy ich tam nie było.}{}{5}{qu1015 4, qb1017 3, lf5 0}{630}{ }
+{495}{Udało mi się porozmawiać z Loghairem z Klanu Koła.}{}{5}{qu1016 2, lf7 0}{690}{lf7 1 }
+{496}{Muszę z tobą porozmawiać o czymś naprawdę istotnym.}{}{5}{ qu1013 0, qb1014 1}{600}{ }
+{497}{Przeszukam dla ciebie kopalnie Czarnej Góry.}{}{5}{qu1013 1}{470}{qu1013 2 }
+{498}{Klan Czarnej Góry został wygnany w Otchłań przez Mroczne Elfy.}{}{5}{qa1016 3, lf10 0}{970}{ }
+{499}{Nie mam żadnych nowych informacji od naszej ostatniej rozmowy.}{}{5}{}{0}{ }
+{500}{Na miłość bogów, mów, człowieku!}{Na miłość bogów, mów, kobieto!}{}{49}{}{ }
+{501}{Nieodpowiedzialnie pozwolili, by ich technologia rozpowszechniła się wśród ludzi.}{}{5}{}{510}{qu1013 4 }
+{502}{Twoja bezduszna zdrada i kradzież ich technologii doprowadziły ich do zguby.}{}{5}{re 39}{1030}{re -5, qu1013 4 }
+{503}{Twoja bezduszna zdrada i kradzież ich technologii doprowadziły ich do zguby.}{}{5}{re -38}{0}{qu1013 4, fl  1050 ,co}
+{504}{Nieodpowiedzialnie pozwolili, by ich technologia rozpowszechniła się wśród ludzi.}{}{5}{qu1014 4}{510}{ }
+{510}{[Wydaje się wstrząśnięty tymi informacjami.] Na bogów, stało się to, czego zawsze się obawiałem! Doprowadziłem ich wszystkich do zguby! [Gilbert otwarcie szlocha.] Co ja zrobiłem? Mój młodzieńczy tupet... Ja... tu... oto zapłata za twój wysiłek. [Próbuje się pozbierać.] Czy mógłbyś... coś... coś jeszcze dla mnie zrobić?}{[Wydaje się wstrząśnięty tymi informacjami.] Na bogów, stało się to, czego zawsze się obawiałem! Doprowadziłem ich wszystkich do zguby! [Gilbert otwarcie szlocha.] Co ja zrobiłem? Mój młodzieńczy tupet... Ja... tu... oto zapłata za twój wysiłek. [Próbuje się pozbierać.] Czy mogłabyś... coś... coś jeszcze dla mnie zrobić?}{}{50}{}{$$ 300 }
+{511}{Mam udać się na Wyspę Rozpaczy?}{}{5}{}{520}{ }
+{512}{Przykro mi, ale 300 sztuk złota nawet nie pokrywa moich wydatków.}{}{5}{ps 15}{570}{ }
+{514}{Co ja zrobić?}{}{-4}{}{850}{ }
+{520}{Jeśli mógłbyś... Wiem, że już wiele od ciebie wymagałem, ale ten starzec musi wreszcie odzyskać spokój ducha.}{Jeśli mogłabyś... Wiem, że już wiele od ciebie wymagałem, ale ten starzec musi wreszcie odzyskać spokój ducha.}{}{51}{}{gf2542 1 }
+{521}{Oczywiście. Jak mogę się tam dostać?}{}{5}{}{530}{qu1015 2 }
+{522}{Co to jest Wyspa Rozpaczy?}{}{5}{}{580}{ }
+{523}{Przepraszam, ale nie wybieram się na żadną Wyspę Rozpaczy.}{}{5}{}{0}{ }
+{530}{Udaj się na nabrzeże w Ashbury, miasto znajdziesz na mapie. Popytaj o Edwarda Teacha, starego wilka morskiego. Dowodzi jedną z łodzi, których używam do zadań "specjalnych".}{Udaj się na nabrzeże w Ashbury, miasto znajdziesz na mapie. Popytaj o Edwarda Teacha, starego wilka morskiego. Dowodzi jedną z łodzi, których używam do zadań "specjalnych".}{}{52}{}{mm 8, gf 1008 1 }
+{531}{I on mnie zawiezie? Czy można temu człowiekowi zaufać?}{}{5}{}{540}{ }
+{540}{Mam do niego pełne zaufanie. Chodzą słuchy o jego niezbyt prawej morskiej karierze, ale jest niezastąpiony w przypadku jakichkolwiek problemów.}{Mam do niego pełne zaufanie. Chodzą słuchy o jego niezbyt prawej morskiej karierze, ale jest niezastąpiony w przypadku jakichkolwiek problemów.}{}{53}{}{ru2018 }
+{541}{To pocieszające.}{}{5}{ch12}{-48}{ }
+{542}{To pocieszające.}{}{5}{ch -11}{560}{ }
+{550}{Zatelegrafuję do Teacha, żeby uprzedzić go o twoim przybyciu. [Spogląda na swojego ochroniarza.] Dobrze mieć Chukkę przy sobie, gdy potrzeba ochrony. Jeżeli jesteś zainteresowany, może uda ci się przekonać go, by towarzyszył ci w podróży.}{Zatelegrafuję do Teacha, żeby uprzedzić go o twoim przybyciu. [Spogląda na swojego ochroniarza.] Dobrze mieć Chukkę przy sobie, gdy potrzeba ochrony. Jeżeli jesteś zainteresowana, może uda ci się przekonać go, by towarzyszył ci w podróży.}{}{54}{}{gf1008 1, gf1020 1 }
+{551}{K:}{}{5}{}{1290}{ }
+{559}{Dziękuję za hojność. Powiadomię cię o swoich ustaleniach.}{}{5}{}{0}{qu1015 2 }
+{560}{Wyślę telegram do Teacha i uprzedzę go, żeby się ciebie spodziewał.}{Wyślę telegram do Teacha i uprzedzę go, żeby się ciebie spodziewał.}{}{55}{}{gf1008 1 }
+{561}{K:}{}{5}{}{1290}{ }
+{569}{Dziękuję za hojność. Powiadomię cię o swoich ustaleniach.}{}{5}{}{0}{qu1015 2 }
+{570}{Oczywiście, oczywiście, oto dodatkowe 100 sztuk. Czy mógłbyś udać się na Wyspę Rozpaczy?}{Oczywiście, oczywiście, oto dodatkowe 100 sztuk. Czy mogłabyś udać się na Wyspę Rozpaczy?}{}{56}{}{$$ 100, qu1015 1, gf2542 1 }
+{571}{Oczywiście.}{}{5}{}{520}{ }
+{572}{Co to jest Wyspa Rozpaczy?}{}{5}{}{580}{ }
+{573}{Może innym razem. Do widzenia.}{}{5}{}{0}{ }
+{580}{Wyspa Rozpaczy to kolonia karna. Niezwykle niebezpieczna. Przestępców bezceremonialnie zostawia się na jej brzegach na pastwę żywiołów i pozostałych "więźniów". Byłbym ci oczywiście bardzo wdzięczny.}{Wyspa Rozpaczy to kolonia karna. Niezwykle niebezpieczna. Przestępców bezceremonialnie zostawia się na jej brzegach na pastwę żywiołów i pozostałych "więźniów". Byłbym ci oczywiście bardzo wdzięczny.}{}{57}{}{ }
+{581}{Zrobię to, ale jak mam się tam dostać?}{}{5}{}{530}{qu1015 2 }
+{582}{Czy twoja wdzięczność będzie tym razem warta więcej niż 300 sztuk złota?}{}{5}{ps 12, lf6 0}{590}{ }
+{589}{Nie mam wątpliwości, że dopilnujesz oprawy mojego pogrzebu. Nie, dzięki.}{}{5}{}{0}{ }
+{590}{Z całą pewnością. Sądzę, że to powinno wystarczyć na wszelkie wydatki, jakie mógłbyś ponieść w związku z trudnościami po drodze.}{Z całą pewnością. Sądzę, że to powinno wystarczyć na wszelkie wydatki, jakie mogłabyś ponieść w związku z trudnościami po drodze.}{}{58}{}{$$450 }
+{591}{Wspaniale. Jak mogę się tam dostać?}{}{5}{}{530}{qu1015 2 }
+{600}{Czego to dotyczy?}{Czego to dotyczy?}{}{59}{}{ }
+{601}{Chcę zapytać cię o ten pierścień.}{}{5}{in 2804}{10}{ }
+{602}{Chcę zapytać o ten pierścień, który był w moim posiadaniu. [Opisujesz pierścień.]}{}{5}{ni 2804}{10}{ }
+{609}{F:}{}{5}{}{0}{ }
+{610}{Przynosisz jakieś wieści?}{Przynosisz jakieś wieści?}{}{60}{}{ }
+{611}{Krasnoludy zostały wygnane na Wyspę Rozpaczy, bo... eee...}{}{5}{gf1007 1, lf11 0}{500}{lf11 1 }
+{612}{Wyruszam na Wyspę Rozpaczy. Jak mogę się tam dostać?}{}{5}{qu1013 4, qu1015 1, gf2542 1}{530}{qu1015 2 }
+{613}{Nie ma ich na Wyspie Rozpaczy. Nigdy ich tam nie było.}{}{5}{qu1015 4, qb1017 3, lf5 0}{630}{ }
+{614}{Udało mi się porozmawiać z Loghairem z Klanu Koła.}{}{5}{qu1016 2, lf7 0}{690}{lf7 1 }
+{615}{Przeszukam dla ciebie kopalnie Czarnej Góry.}{}{5}{qu1013 1}{470}{ }
+{616}{Klan Czarnej Góry został wygnany w Otchłań przez Mroczne Elfy.}{}{5}{qa1016 3}{970}{ }
+{617}{Czy mógłbyś mi coś powiedzieć o niedawnej próbie zamachu na twoje życie?}{}{5}{gf1028 1, lf15 0}{1225}{lf15 1 }
+{619}{Nie mam żadnych nowych informacji od naszej ostatniej rozmowy.}{}{5}{}{0}{ }
+{620}{Wspaniale! Oto twoje złoto.}{Wspaniale! Oto twoje złoto.}{}{61}{}{$$200 }
+{621}{300 sztuk bardziej by mi pasowało.}{}{5}{ps 15}{625}{ }
+{622}{A:}{}{5}{}{610}{ }
+{625}{Tak, masz rację. To całkiem rozsądna cena.}{Tak, masz rację. To całkiem rozsądna cena.}{}{62}{}{$$100 }
+{626}{A:}{}{5}{}{610}{ }
+{630}{Cóż to za złowieszczy plan? Jesteś tego pewien?}{Cóż to za złowieszczy plan? Jesteś tego pewna?}{}{63}{}{ }
+{631}{To jest Thorvald. Był tam więźniem przez 100 lat.}{}{5}{pa6410}{640}{ }
+{632}{Udało mi się porozmawiać z krasnoludem, który był tam przez 100 lat.}{}{5}{pa-6410}{640}{ }
+{640}{O niebiosa! To straszne! I co my mamy teraz zrobić?}{O niebiosa! To straszne! I co my mamy teraz zrobić?}{}{64}{}{ }
+{641}{Wyruszam porozmawiać z Loghairem z Klanu Koła.}{}{5}{}{650}{ }
+{649}{Mnie też brakuje pomysłów. Daj mi znać, jeśli ich znajdziesz. Do widzenia.}{}{5}{}{0}{ }
+{650}{Tak, tak. To logiczny następny krok. Powiedz, czy mogę ci jakoś pomóc?}{Tak, tak. To logiczny następny krok. Powiedz, czy mogę ci jakoś pomóc?}{}{65}{}{ }
+{651}{Eee, zapomniałeś mi zapłacić za przeszukanie Wyspy Rozpaczy.}{}{5}{ps 15}{660}{ }
+{652}{Eee, zapomniałeś mi zapłacić za przeszukanie Wyspy Rozpaczy.}{}{5}{ps -14}{670}{ }
+{660}{Ach, kaprysy starczej pamięci... Wybacz moje zapominalstwo, oto twoje złoto.}{Ach, kaprysy starczej pamięci... Wybacz moje zapominalstwo, oto twoje złoto.}{}{66}{}{$$500, lf5 1 }
+{661}{K:}{}{5}{}{1290}{ }
+{669}{Wrócę po uzyskaniu audiencji u Loghaira.}{}{5}{}{0}{ }
+{670}{Ach, kaprysy starzejącego się umysłu... Wybacz moje roztargnienie, oto złoto.}{Ach, kaprysy starzejącego się umysłu... Wybacz moje roztargnienie, oto złoto.}{}{67}{}{$$400, lf5 1 }
+{671}{K:}{}{5}{}{1290}{ }
+{679}{Wrócę po uzyskaniu audiencji u Loghaira.}{}{5}{}{0}{ }
+{680}{Znakomity pomysł. Nigdy nie mógłbym prosić kogoś o coś tak niebezpiecznego, ale skoro byłeś tak uprzejmy i sam to zaproponowałeś...}{Znakomity pomysł. Nigdy nie mógłbym prosić kogoś o coś tak niebezpiecznego, ale skoro byłaś tak uprzejma i sama to zaproponowałaś...}{}{68}{}{qu1015 1, gf2542 1 }
+{681}{Jak mogę się tam dostać?}{}{5}{}{530}{qu1015 2 }
+{682}{Niebezpieczne? Czym dokładnie jest Wyspa Rozpaczy?}{}{5}{}{580}{lf6 1  }
+{683}{Przepraszam, ale nie wybieram się na żadną Wyspę Rozpaczy.}{}{5}{}{0}{ }
+{690}{Co ci powiedział?}{Co ci powiedział?}{}{69}{}{ }
+{691}{Powiedział, że to właśnie elfy ich wygnały.}{}{5}{}{700}{ }
+{700}{Pozwolili, żeby elfy wygnały krasnoludów?! Co, na wszystkie świętości, dzieje się na tym świecie?}{Pozwolili, żeby elfy wygnały krasnoludów?! Co, na wszystkie świętości, dzieje się na tym świecie?}{}{70}{}{ }
+{701}{On również był tym bardzo poruszony.}{}{5}{}{710}{ }
+{710}{A co elfy na to?}{A co elfy na to?}{}{71}{}{ }
+{711}{Właśnie wyruszam, by z nimi pomówić.}{}{5}{qb1018 2, re 49}{720}{ }
+{712}{Zrzucają winę na Mroczne Elfy.}{}{5}{qa1020 3}{730}{ }
+{713}{Mam nadzieję, że wiesz, że ja z tymi elfami nie mam nic wspólnego.}{}{5}{ra 3, re 49, qa1020 3}{750}{ }
+{714}{Mam nadzieję, że wiesz, że ja z tymi elfami nie mam nic wspólnego.}{}{5}{ra 3, re -48, qa1020 3}{830}{ }
+{715}{Właśnie wyruszam, by z nimi pomówić.}{}{5}{qb1018 2, re -48}{820}{ }
+{720}{Wspaniale! Tu masz jeszcze trochę złota na drogę.}{Tu masz jeszcze trochę złota na drogę.}{}{72}{}{$$400 }
+{721}{K:}{}{5}{}{1290}{ }
+{729}{A:}{}{5}{}{0}{ }
+{730}{Oczywiście! Ta plątanina mylących tropów i podstępów wystarczy, by doprowadzić człowieka do szaleństwa! Musimy odkryć prawdę kryjącą się za tymi kłamstwami!}{Oczywiście! Ta plątanina mylących tropów i podstępów wystarczy, by doprowadzić człowieka do szaleństwa! Musimy odkryć prawdę kryjącą się za tymi kłamstwami!}{}{73}{}{ }
+{731}{Zgadzam się. Nie spocznę, póki cała sprawa się nie wyjaśni.}{}{5}{}{740}{ }
+{732}{Mam nadzieję, że wiesz, że ja z tymi elfami nie mam nic wspólnego.}{}{5}{ra 3, lf8 0, re 49, qa1020 3}{750}{lf8 1 }
+{733}{Mam nadzieję, że wiesz, że ja z tymi elfami nie mam nic wspólnego.}{}{5}{ra 3, lf8 0, re -48, qa1020 3}{820}{lf8 1 }
+{740}{Co teraz zrobisz?}{Co teraz zrobisz?}{}{74}{}{ }
+{741}{Pogadam z Mrocznymi Elfami.}{}{5}{re 49}{720}{ }
+{742}{Pogadam z Mrocznymi Elfami.}{}{5}{re -48}{820}{ }
+{750}{Oczywiście, przyjacielu, oczywiście. Powiedz mi jednak, jaką wymówkę próbowali nam wcisnąć niczym naiwnym pensjonarkom?}{Oczywiście, moja droga, oczywiście. Powiedz mi jednak, jaką wymówkę próbowali nam wcisnąć niczym naiwnym pensjonarkom?}{}{75}{}{ }
+{751}{Jeszcze nie udało mi się z nimi porozmawiać. Właśnie wyruszam, by z nimi pomówić.}{}{5}{qb1018 2}{720}{ }
+{752}{Zrzucają winę na Mroczne Elfy.}{}{5}{qa1018 3}{730}{ }
+{760}{Co w imię niebios spowodowało, że raczyłeś się do mnie odezwać? Zakładam, że masz dla mnie jakieś ważne informacje.}{Co w imię niebios spowodowało, że raczyłaś się do mnie odezwać? Zakładam, że masz dla mnie jakieś ważne informacje.}{}{76}{}{ }
+{761}{Krasnoludy zostały wygnane na Wyspę Rozpaczy, bo... eee...}{}{5}{gf1007 1, lf11 0}{500}{lf11 1 }
+{762}{Mam dla ciebie pierścień. [Podajesz mu pierścień.]}{}{5}{lf2 1, in 2804}{770}{re +10 }
+{763}{Wyruszam na Wyspę Rozpaczy. Jak mogę się tam dostać?}{}{5}{qu1013 4, qu1015 1, gf2542 1}{780}{re +10, qu1015 2 }
+{764}{Nie ma ich na Wyspie Rozpaczy. Nigdy ich tam nie było.}{}{5}{qu1015 4, qb1017 3, lf5 0}{630}{re +10 }
+{765}{Udało mi się porozmawiać z Loghairem z Klanu Koła.}{}{5}{qu1016 2, lf7 0}{690}{re +10 }
+{766}{Muszę omówić z tobą coś ważnego.}{}{5}{ qu1013 0}{310}{ }
+{767}{Przeszukam dla ciebie kopalnie Czarnej Góry.}{}{5}{qu1013 1}{780}{re +10 }
+{768}{Klan Czarnej Góry został wygnany w Otchłań przez Mroczne Elfy.}{}{5}{qa1016 3}{970}{ }
+{769}{Proszę, wybacz mi, lecz nie mam nic do przekazania.}{}{5}{}{0}{re -5 }
+{770}{Chyba należą ci się za to podziękowania. Oto dowód mojej wdzięczności. [Podaje ci trochę złota.]}{Chyba należą ci się za to podziękowania. Oto dowód mojej wdzięczności. [Podaje ci trochę złota.]}{}{77}{}{$$100 }
+{771}{A:}{}{5}{}{610}{ in2804 }
+{772}{Co za dusigrosz! 100 monet to zniewaga!}{}{5}{}{1020}{re -15 }
+{780}{Nie jestem pewien, czy w ogóle powinienem zatrudniać cię jako mojego wysłannika. Nie lubię cię, a tym bardziej nie podobają mi się uczucia, jakie wzbudzałbyś w ludziach, reprezentując nazwisko Bates.}{Nie jestem pewien, czy w ogóle powinienem zatrudniać cię jako moją wysłanniczkę. Nie lubię cię, a tym bardziej nie podobają mi się uczucia, jakie wzbudzałabyś w ludziach, reprezentując nazwisko Bates.}{}{78}{}{ }
+{781}{Proszę, daj mi sposobność udowodnienia swojej wartości.}{}{5}{ch 14}{800}{re +15 }
+{782}{Proszę, daj mi sposobność udowodnienia swojej wartości.}{}{5}{ch -14}{790}{ }
+{784}{Nie wiem, czy wypruć ci flaki, czy obciąć głowę.}{}{5}{}{0}{fl  1050 ,co}
+{790}{Jak sobie życzysz, wieśniaku. Ale zapamiętaj moje ostrzeżenie - jeśli zhańbisz mój dom, każę cię wytropić i zabić jak psa.}{Jak sobie życzysz, wieśniaczko. Ale zapamiętaj moje ostrzeżenie - jeśli zhańbisz mój dom, każę cię wytropić i zabić jak psa.}{}{79}{}{ }
+{791}{Dziękuję za tę szansę, proszę pana.}{}{5}{qu1013 1}{810}{ }
+{792}{Dziękuję za tę szansę, proszę pana.}{}{5}{qu1013 4, qb1015 3, gf2542 1}{530}{ }
+{799}{Przypomnę sobie twoje ostrzeżenie, dłubiąc w zębach twoimi kośćmi.}{}{5}{}{0}{fl  1050 ,co}
+{800}{Oczywiście. Nie jesteś jednak aż tak zły, jak mi się początkowo wydawało.}{Oczywiście. Nie jesteś jednak aż tak zła, jak mi się początkowo wydawało.}{}{80}{}{ }
+{801}{Rozmawialiśmy o mojej wyprawie do Klanu Czarnej Góry dla ciebie, prawda?}{}{5}{qu1013 1}{470}{ }
+{802}{Rozmawialiśmy o mojej wyprawie na Wyspę Rozpaczy, prawda?}{}{5}{qu1013 4, qb1015 2, gf2542 1}{530}{ }
+{803}{Za późno cofać raz wypowiedziane słowa. Walczmy na śmierć i życie.}{}{5}{}{0}{fl  1050 ,co}
+{810}{Co do kopalń Czarnej Góry, pozwól, że zaznaczę ci je na mapie. Wróć, gdy tylko coś odkryjesz, a może dam ci parę monet za twój trud.}{Co do kopalń Czarnej Góry, pozwól, że zaznaczę ci je na mapie. Wróć, gdy tylko coś odkryjesz, a może dam ci parę monet za twój trud.}{}{81}{}{mm 7, ss 4, gf1024 1 }
+{811}{Wrócę z informacjami, o które prosisz.}{}{5}{qb1014 2}{170}{qu1013 2 }
+{812}{Wrócę z informacjami, o które prosisz.}{}{5}{qu1014 2}{170}{ }
+{820}{Nie jestem tak pewien ani ciebie, ani tego, komu jesteś wierny. Będę cię obserwował, tego możesz być pewien.}{Nie jestem tak pewien ani ciebie, ani tego, komu jesteś wierna. Będę cię obserwował, tego możesz być pewna.}{}{82}{}{ }
+{821}{Dziękuję za zaufanie. Żegnam.}{}{5}{}{0}{ }
+{822}{Udało ci się mnie rozgryźć! Na potępienie i ognie piekielne, teraz zginiesz!}{}{5}{}{0}{fl  1050 ,co}
+{830}{Czas pokaże, czas pokaże. Jakie elfie kłamstwa kazano ci mi przekazać?}{Czas pokaże, czas pokaże. Jakie elfie kłamstwa kazano ci mi przekazać?}{}{83}{}{ }
+{831}{Jeszcze nie udało mi się z nimi porozmawiać. Właśnie wyruszam, by z nimi pomówić.}{}{5}{qb1018 2}{820}{ }
+{832}{Zrzucają winę na Mroczne Elfy.}{}{5}{qa1018 3}{730}{ }
+{840}{I cóż masz mi teraz do powiedzenia, imbecylu?}{I cóż masz mi teraz do powiedzenia, imbecylko?}{}{84}{}{ }
+{841}{Twoja wina, że krasnoludki być wygnane na Wyspa Rospaczy.}{}{-4}{gf1007 1, lf11 0}{510}{lf11 1, qu1013 4 }
+{843}{Jak ja iść na Wyspa Rośpaczy?}{}{-4}{qu1013 4, qb1015 3, gf2542 1}{860}{qu1015 2 }
+{844}{Krasnoludy nie być na wyspa. Nigdy.}{}{-4}{qu1015 4, qb1017 3, lf5 0}{870}{lf5 1 }
+{845}{Ja gadać z tym Logiem. Główna krasnolud.}{}{-4}{qu1016 2, lf7 0}{900}{ }
+{846}{Impotentna gadka.}{}{-4}{ qu1013 0}{380}{ }
+{847}{Ja iść do Klan Czarna Góra?}{}{-4}{qu1013 1}{425}{ }
+{848}{KRASNOLUDY BYĆ WYGNANE W OTYCHŁAŃ! KRASNOLUDY BYĆ WYGNANE OTYCHŁAŃ!!}{}{-4}{qa1016 3, lf9 0}{920}{lf9 1 }
+{849}{Ja nic nie wiedzieć.}{}{-4}{}{0}{ }
+{850}{(Jak mogłem zapomnieć, z kim rozmawiam?) TY IDŹ NA WYSPĘ, GDZIE BYĆ ŹLI LUDZIE.}{(Jak mogłem zapomnieć, z kim rozmawiam?) TY IDŹ NA WYSPĘ, GDZIE BYĆ ŹLI LUDZIE.}{}{85}{}{ }
+{851}{Dobra-dobrusia. Jak tam iść?}{}{-4}{}{860}{ }
+{860}{TU MASZ ASHBURY NA MAPIE. IDŹ ZNALEŹĆ KAPITANA TEACHA. ON CIĘ ZABIERZE.}{TU MASZ ASHBURY NA MAPIE. IDŹ ZNALEŹĆ KAPITANA TEACHA. ON CIĘ ZABIERZE.}{}{86}{}{mm 8, gf1008 1, qu1015 2, ru2018 }
+{861}{Taaa.}{}{-4}{}{0}{ }
+{870}{TAK?}{TAK?}{}{87}{}{ }
+{871}{Ja iść. Rozmawiać z główny krasnolud Log.}{}{-4}{}{880}{ }
+{880}{Tak zrób.}{Tak zrób.}{}{88}{}{ }
+{881}{Ja dostać piniondz?}{}{-4}{}{890}{ }
+{890}{Jasne, czemu nie. Masz tu trochę złota. Proszę, zostaw mnie samego.}{Jasne, czemu nie. Masz tu trochę złota. Proszę, zostaw mnie samego.}{}{89}{}{$$100 }
+{891}{Hu-hu! 100 złota! Pa!}{}{-4}{}{0}{ }
+{900}{Nie mam na to czasu. Tak naprawdę to nie masz mi nic ważnego do powiedzenia, prawda?}{Nie mam na to czasu. Tak naprawdę to nie masz mi nic ważnego do powiedzenia, prawda?}{}{90}{}{ }
+{901}{Log też nic nie wiedzieć.}{}{-4}{}{910}{ }
+{910}{Tak jak myślałem. IDŹ JUŻ. DOBRZE?}{Tak jak myślałem. IDŹ JUŻ. DOBRZE?}{}{91}{}{ }
+{911}{Piniondz?}{}{-4}{}{915}{ }
+{915}{Masz tu parę monet. Idź już.}{Masz tu parę monet. Idź już.}{}{92}{}{$$50 }
+{916}{Dzienki.}{}{-4}{}{0}{ }
+{920}{NA BOGÓW, CZŁOWIEKU, CO TY MÓWISZ?}{NA BOGÓW, KOBIETO, CO TY MÓWISZ?}{}{93}{}{ }
+{921}{Nie wiedzieć.}{}{-4}{}{925}{ }
+{925}{Dziękuję, naprawdę, byłeś niezwykle pomocny, ty PRZEKLĘTY IDIOTO!!!!!}{Dziękuję, naprawdę, byłaś niezwykle pomocna, ty PRZEKLĘTA IDIOTKO!!!!!}{}{94}{}{ }
+{926}{Piniondz? Ja zrobić dobrze?}{}{-4}{}{930}{ }
+{927}{Ty złyyyy. Ty teraz umrzeć.}{}{-4}{}{0}{fl  1050 ,co}
+{930}{Dam ci te monety w zamian za to, że nigdy więcej tu nie wrócisz, dobrze?}{Dam ci te monety w zamian za to, że nigdy więcej tu nie wrócisz, dobrze?}{}{95}{}{$$250 }
+{931}{Dobra!}{}{-4}{}{0}{gf1011 1 }
+{940}{Czego chcesz się dowiedzieć?}{Czego chcesz się dowiedzieć?}{}{96}{}{ }
+{941}{Opowiedz mi swoją historię. I co z tym pierścieniem?}{}{5}{in 2804, ss 2}{-42}{qu1012 4 }
+{942}{Gdzie leżą kopalnie Klanu Czarnej Góry?}{}{5}{qb1013 2, qu1012 4}{960}{ }
+{943}{Jak mogę się dostać na Wyspę Rozpaczy?}{}{5}{qu1012 4, gf1007 1, qb1015 2}{965}{ }
+{944}{Opowiedz mi swoją historię. A co z twoim pierścieniem, który mi podarowano?}{}{5}{ni 2804, ss 2}{-42}{qu1012 4 }
+{949}{Uwalniam cię.}{}{5}{}{0}{ }
+{950}{Dałem ten pierścień Stennarowi, kiedy widziałem go po raz ostatni. A teraz obaj nie żyjemy...}{ Dałem ten pierścień Stennarowi, kiedy widziałem go po raz ostatni. A teraz obaj nie żyjemy...}{}{97}{}{ }
+{951}{Gdzie leżą kopalnie Klanu Czarnej Góry?}{}{5}{qb1013 2, qu1012 4}{960}{ }
+{952}{Jak mogę się dostać na Wyspę Rozpaczy?}{}{5}{qu1012 4, gf1007 1, qu1015 1}{965}{ }
+{953}{E:}{}{5}{}{0}{ }
+{960}{Klan Czarnej Góry jest zaznaczony na twojej mapie.}{Klan Czarnej Góry jest zaznaczony na twojej mapie.}{}{98}{}{mm 7, ss 4, gf1024 1 }
+{961}{Jak mogę się dostać na Wyspę Rozpaczy?}{}{5}{qu1012 4, gf1007 1, qu1015 1}{965}{ }
+{962}{E:}{}{5}{}{0}{ }
+{965}{Kapitan Edward Teach. Ashbury. Masz to już zaznaczone na mapie.}{Kapitan Edward Teach. Ashbury. Masz to już zaznaczone na mapie.}{}{99}{}{mm 8, gf1008 1 }
+{966}{E:}{}{5}{}{0}{ }
+{970}{To... niemożliwe. Jakiemuż celowi mogło to służyć?}{To... niemożliwe. Jakiemuż celowi mogło to służyć?}{}{100}{}{ }
+{971}{Mroczne Elfy tylko czekały na pretekst, dzięki któremu mogłyby wygnać krasnoludy.}{}{5}{}{1000}{ }
+{972}{Nie wiem. No nic, do widzenia.}{}{5}{}{980}{ }
+{980}{Musisz mi powiedzieć! Nie możesz mnie tak zostawić!}{Musisz mi powiedzieć! Nie możesz mnie tak zostawić!}{}{101}{}{ }
+{981}{Przepraszam, ale nie mam już nic do powiedzenia.}{}{5}{}{0}{al -50 }
+{982}{Nie mogę? Po co było mi przemierzać cały ten kontynent? Na nic!}{}{5}{}{990}{ }
+{983}{Mroczne Elfy tylko czekały na pretekst, dzięki któremu mogłyby wygnać krasnoludy.}{}{5}{}{1000}{ }
+{990}{Jesteś szalony! Nie pozwolę ci odejść, dopóki nie powiesz mi, dlaczego to wszystko się wydarzyło!}{Jesteś szalona! Nie pozwolę ci odejść, dopóki nie powiesz mi, dlaczego to wszystko się wydarzyło!}{}{102}{}{ }
+{991}{Mroczne Elfy tylko czekały na pretekst, dzięki któremu mogłyby wygnać krasnoludy.}{}{5}{}{1000}{ }
+{992}{Spróbuj mnie zatrzymać, staruszku.}{}{5}{}{0}{fl  1050 ,co}
+{1000}{Ale dlaczego?}{Ale dlaczego?}{}{103}{}{ }
+{1001}{[Opowiadasz mu całą historię.]}{}{5}{}{1010}{gf1011 1 }
+{1002}{Sam się tego dowiedz, Ebenezerze. Żegnam.}{}{5}{}{0}{fl  1050 ,co}
+{1010}{I pomyśleć, że całe życie pozostawałem w cieniu poczucia winy tylko dlatego, że służyło to haniebnym machinacjom mrocznych elfów. Muszę to przemyśleć... ale proszę, przyjmij te monety w zamian za wszystkie swoje trudy.}{I pomyśleć, że całe życie pozostawałem w cieniu poczucia winy tylko dlatego, że służyło to haniebnym machinacjom mrocznych elfów. Muszę to przemyśleć... ale proszę, przyjmij te monety w zamian za wszystkie swoje trudy.}{}{104}{}{$$500 }
+{1011}{A:}{}{5}{}{0}{lf10 1 }
+{1020}{Daleki jestem od obrażania cię, więc po prostu zatrzymam pieniądze. Moja kolejna zniewaga będzie się wiązała z obrażeniami ciała. Twojego.}{Daleki jestem od obrażania cię, więc po prostu zatrzymam pieniądze. Moja kolejna zniewaga będzie się wiązała z obrażeniami ciała. Twojego.}{}{105}{}{re -15 }
+{1021}{Wybacz proszę. Oto twój pierścień.}{}{5}{}{610}{in2804 }
+{1022}{Nie, twojego. Zaczynajmy walkę.}{}{5}{}{0}{fl  1050 ,co}
+{1030}{Jak pan śmie? Czy mam pana nauczyć, jak należy zachowywać się w towarzystwie?}{Jak pani śmie? Czy mam panią nauczyć, jak należy zachowywać się w towarzystwie?}{}{106}{}{ }
+{1031}{Może zabrzmiało to ostrzej niż powinno, przepraszam.}{}{5}{ch 14}{510}{ }
+{1032}{Cóż za bezmyślna głupota z mojej strony. Proszę, zlituj się nad mym brakiem manier.}{}{5}{}{510}{ }
+{1033}{Ależ proszę, spróbuj udzielić mi lekcji dobrych manier, w czasie gdy ja udzielę ci lekcji bólu.}{}{5}{}{0}{fl  1050 ,co}
+{1035}{ W istocie nigdy nie twierdziłem, że go wynalazłem. Ludzie po prostu tak założyli. Wynalazłem wiele urządzeń działających na tej samej zasadzie, ale nie ten pierwszy silnik.}{ W istocie nigdy nie twierdziłem, że go wynalazłem. Ludzie po prostu tak założyli. Wynalazłem wiele urządzeń działających na tej samej zasadzie, ale nie ten pierwszy silnik.}{}{107}{}{ }
+{1036}{Czy to nie jest nieuczciwe? Przypisywanie sobie cudzych zasług?}{}{5}{}{1038}{ }
+{1037}{Jak myślałeś, co się stanie, kiedy sprzedałeś maszynę parową?}{}{5}{}{1310}{ }
+{1038}{Tak, to nieuczciwe i co dzień mnie to prześladuje. Byłem dzieckiem, gdy odziani w szaty ludzie udzielili mi groźnych ostrzeżeń, byłem przerażony. Powiedzieli mi wyraźnie, że nie wolno mi wyjawiać pochodzenia maszyny parowej.}{Tak, to nieuczciwe i co dzień mnie to prześladuje. Byłem dzieckiem, gdy odziani w szaty ludzie udzielili mi groźnych ostrzeżeń, byłem przerażony. Powiedzieli mi wyraźnie, że nie wolno mi wyjawiać pochodzenia maszyny parowej.}{}{108}{}{ }
+{1039}{K:}{}{5}{}{1290}{ }
+{1040}{Tak, bajeczne bogactwo musi być dla ciebie ciężarem.}{}{5}{ch 14}{1042}{ }
+{1042}{Całe to bogactwo jest mi kamieniem u szyi. Każdego dnia przypomina mi o haniebnym błędzie z młodości.}{Całe to bogactwo jest mi kamieniem u szyi. Każdego dnia przypomina mi o haniebnym błędzie z młodości. }{}{109}{}{ }
+{1043}{K:}{}{5}{}{1290}{ }
+{1044}{Możesz na mnie liczyć. Zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
+{1045}{Możesz na mnie liczyć. Zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
+{1049}{Muszę się już pożegnać, szanowny panie.}{}{5}{}{0}{ }
+{1050}{Chukka! Atakuj!}{Chukka! Atakuj!}{}{110}{}{ }
+{1051}{Odmawiam rozmowy z kimkolwiek w takim stanie roznegliżowania. Proszę, ubierz się.}{Odmawiam rozmowy z kimkolwiek w takim stanie roznegliżowania. Proszę, ubierz się.}{}{111}{}{ }
+{1052}{Nie jestem w nastroju na twoje magiczne sztuczki. Nie będę z tobą rozmawiał, dopóki nie zaprzestaniesz praktyk magicznych.}{Nie jestem w nastroju na twoje magiczne sztuczki. Nie będę z tobą rozmawiał, dopóki nie zaprzestaniesz praktyk magicznych.}{}{112}{}{ }
+{1053}{Kto tu wpuścił to zwierzę?}{Kto tu wpuścił to zwierzę?}{}{113}{}{ }
+{1054}{Dziękuję za całą pomoc. Chcę zostać sam, by przemyśleć swoje życie.}{Dziękuję za całą pomoc. Chcę zostać sam, by przemyśleć swoje życie.}{}{114}{}{ }
+{1055}{Appleby to zaburzony dureń. Znamy się od małego, kiedy to byliśmy przyjaciółmi. Jednak kiedy zacząłem patentować swoje wynalazki, stawał się wobec mnie coraz bardziej wrogi.}{Appleby to zaburzony dureń. Znamy się od małego, kiedy to byliśmy przyjaciółmi. Jednak kiedy zacząłem patentować swoje wynalazki, stawał się wobec mnie coraz bardziej wrogi.}{}{115}{}{ }
+{1056}{Czemu?}{}{5}{}{1058}{ }
+{1058}{Zawsze opowiadał, jak to zostanie bajecznie bogatym przemysłowcem, ale nigdy nie był zbyt bystry. Na początku było to po prostu smutne, ale ostatnio stał się niebezpiecznie niezrównoważony.}{Zawsze opowiadał, jak to zostanie bajecznie bogatym przemysłowcem, ale nigdy nie był zbyt bystry. Na początku było to po prostu smutne, ale ostatnio stał się niebezpiecznie niezrównoważony.}{}{116}{}{ }
+{1059}{A co do tej pracy, o której mówiłeś...}{}{5}{lf11 1}{120}{ }
+{1060}{Mam pytanie na temat tego pierścienia.}{}{5}{in 2804, lf12 1}{10}{ }
+{1061}{Muszę porozmawiać z tobą o pewnym pierścieniu. [Opisz pierścień.]}{}{5}{ni 2804, lf12 1}{10}{ }
+{1062}{Chcę cię tylko ostrzec i to wszystko. Do zobaczenia.}{}{5}{lf12 1}{0}{lf 1 1, re +10 }
+{1065}{Wygnani... o niebiosa... i to moja wina. [Zaczyna cicho płakać.] Zawsze obawiałem się najgorszego...}{Wygnani... o niebiosa... i to moja wina. [Zaczyna cicho płakać.] Zawsze obawiałem się najgorszego...}{}{117}{}{ }
+{1066}{W jaki sposób związałeś się z krasnoludami?}{}{5}{}{-42}{ }
+{1070}{Czyżbyś miał coś do ukrycia? Może go ukradłeś - mów, skąd go masz?}{Czyżbyś miała coś do ukrycia? Może go ukradłaś - mów, skąd go masz?}{}{118}{}{ }
+{1071}{Uspokój się, to nie była kradzież. W jaki sposób go straciłeś?}{}{5}{}{1075}{ }
+{1072}{Nie podobają mi się twoje oskarżenia, starcze.}{}{5}{}{1082}{re -5 }
+{1075}{To nie twój interes. Pytam po raz ostatni, skąd masz ten pierścień?}{To nie twój interes. Pytam po raz ostatni, skąd masz ten pierścień?}{}{119}{}{ }
+{1076}{Dał mi go umierający gnom.}{}{5}{ra -5, ra -2}{20}{ }
+{1077}{Dał mi go dziwnie wyglądający jegomość.}{}{5}{ra 5}{30}{ }
+{1078}{Dał mi go tuż przed śmiercią dziwnie wyglądający gnom.}{}{5}{ra 2}{30}{ }
+{1079}{Lepiej uważaj na ton. To ja zadaję tu pytania.}{}{5}{}{1082}{re -5 }
+{1082}{Tym razem puszczę twoją bezczelność płazem - pod warunkiem, że powiesz mi, skąd masz ten pierścień.}{Tym razem puszczę twoją bezczelność płazem - pod warunkiem, że powiesz mi, skąd masz ten pierścień.}{}{120}{}{ }
+{1083}{Dał mi go umierający gnom.}{}{5}{ra -5, ra -2}{20}{ }
+{1084}{Dał mi go dziwnie wyglądający jegomość.}{}{5}{ra 5}{30}{ }
+{1085}{Dał mi go tuż przed śmiercią dziwnie wyglądający gnom.}{}{5}{ra 2}{30}{ }
+{1086}{Chłosta szybko pozbawi cię tej arogancji, psie.}{}{5}{}{0}{fl 1050 ,co}
+{1090}{To długa historia, która nie dotyczy ciebie. Wystarczy jeśli powiem, że powinien on być w posiadaniu pewnego krasnoluda.}{To długa historia, która nie dotyczy ciebie. Wystarczy jeśli powiem, że powinien on być w posiadaniu pewnego krasnoluda.}{}{121}{}{ }
+{1091}{No cóż, to nie był krasnolud. Był zbyt chudy i nie miał brody.}{}{5}{}{60}{ }
+{1095}{Stennar był moim starym przyjacielem... ale żeby obciął brodę? Niebiosa! To nie do pomyślenia. [Przerywa na chwilę.] Ale powiedz mi, proszę, czy przed śmiercią powiedział ci cokolwiek? Czy mówił coś o, eeee... o mnie?}{Stennar był moim starym przyjacielem... ale żeby obciął brodę? Niebiosa! To nie do pomyślenia. [Przerywa na chwilę.] Ale powiedz mi, proszę, czy przed śmiercią powiedział ci cokolwiek? Czy mówił coś o, eeee... o mnie?}{}{122}{}{ }
+{1096}{Powiedział, że uciekł, aby nas ostrzec przed złem...}{}{5}{}{1330}{ }
+{1100}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{}{123}{}{gf1085 1 }
+{1101}{Ręka Molochańska?}{}{5}{}{1110}{lf15 1 }
+{1110}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{}{124}{}{ru2019 }
+{1111}{Zdaje się, że ja też jestem na ich liście.}{}{5}{gf1045 1}{1120}{ }
+{1112}{Mam pytanie na temat tego pierścienia.}{}{5}{in 2804,  lf13 0}{10}{lf13 1 }
+{1113}{Ciekawe. Mam pytanie na temat pewnego pierścienia. [Opisz pierścień.]}{}{5}{ni 2804,  lf13 0}{10}{lf13 1 }
+{1119}{E:}{}{5}{}{0}{ }
+{1120}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{}{125}{}{ }
+{1121}{Mam pytanie na temat tego pierścienia.}{}{5}{in 2804,  lf13 0}{10}{lf13 1 }
+{1122}{Ciekawe. Mam pytanie na temat pewnego pierścienia. [Opisz pierścień.]}{}{5}{ni 2804,  lf13 0}{10}{lf13 1 }
+{1123}{K:}{}{5}{lf13 1}{1290}{ }
+{1124}{Jak myślisz, dlaczego próbowali nas zabić?}{}{5}{lf13 1}{1380}{ }
+{1129}{A więc będę uważać. Żegnam.}{}{5}{}{0}{ }
+{1130}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{}{126}{}{gf1085 1 }
+{1131}{Ręka Molochańska?}{}{5}{}{1140}{lf15 1 }
+{1140}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{}{127}{}{ru2019 }
+{1141}{Zdaje się, że ja też jestem na ich liście.}{}{5}{gf1045 1}{1150}{ }
+{1144}{E:}{}{5}{}{0}{ }
+{1150}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{}{128}{}{ }
+{1151}{Jak myślisz, dlaczego próbowali nas zabić?}{}{5}{}{1380}{ }
+{1152}{K:}{}{5}{}{1290}{ }
+{1153}{Będę więc uważać. Żegnam.}{}{5}{}{0}{ }
+{1160}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{}{129}{}{gf1085 1 }
+{1161}{Ręka Molochańska?}{}{5}{}{1170}{lf15 1 }
+{1170}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{}{130}{}{ru2019 }
+{1171}{Zdaje się, że ja też jestem na ich liście.}{}{5}{gf1045 1}{1180}{ }
+{1174}{To ciekawe, ale musimy porozmawiać o pewnym pierścieniu. [Opisz pierścień.]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{1175}{Rozumiem. Ale ważniejsze jest to, że Appleby wynajął mnie, by cię zdemaskować.}{}{5}{qu1039 1, in 5202}{260}{re - 10 }
+{1176}{Rozumiem. Ważniejsze jest to, że Appleby próbował wynająć mnie w celu zdemaskowania cię.}{}{5}{qu1039 2}{260}{re - 10 }
+{1177}{Tak naprawdę jestem tu, żeby cię ostrzec, że Appleby chce cię zrujnować.}{}{5}{qu1039 1, gf1006 0, ni5202}{260}{gf1012 1 }
+{1178}{To ciekawe, ale jestem tu, by porozmawiać o tym pierścieniu. [Pokaż pierścień.]}{}{5}{in 2804, lf13 0}{10}{lf3 1 }
+{1179}{Tak naprawdę jestem tu, żeby cię ostrzec, że Appleby chce cię zrujnować.}{}{5}{ gf1006 1}{290}{gf1012 1 }
+{1180}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{}{131}{}{ }
+{1183}{To ciekawe, ale musimy porozmawiać o pewnym pierścieniu. [Opisz pierścień.]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
+{1184}{Rozumiem. Ale ważniejsze jest to, że Appleby wynajął mnie, by cię zdemaskować.}{}{5}{qu1039 1, in 5202}{260}{re - 10 }
+{1185}{Rozumiem. Ważniejsze jest to, że Appleby próbował mnie wynająć, żeby cię zdemaskować.}{}{5}{qu1039 2}{260}{re - 10 }
+{1186}{Tak naprawdę jestem tu, żeby cię ostrzec, że Appleby chce cię zrujnować.}{}{5}{qu1039 1, gf1006 0, ni5202}{260}{gf1012 1 }
+{1187}{To ciekawe, ale jestem tu, by porozmawiać o tym pierścieniu. [Pokaż pierścień.]}{}{5}{in 2804, lf13 0}{10}{lf3 1 }
+{1188}{Tak naprawdę jestem tu, żeby cię ostrzec, że Appleby chce cię zrujnować.}{}{5}{ gf1006 1}{290}{gf1012 1 }
+{1190}{Jak myślisz, dlaczego próbowali nas zabić?}{}{5}{lf13 1}{1380}{ }
+{1194}{Będę więc uważać. Żegnam.}{}{5}{}{0}{ }
+{1195}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{}{132}{}{gf1085 1 }
+{1196}{Ręka Molochańska?}{}{5}{}{1205}{lf15 1 }
+{1205}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{}{133}{}{ru2019 }
+{1206}{Zdaje się, że ja też jestem na ich liście.}{}{5}{gf1045 1}{1215}{ }
+{1207}{Mam pytanie na temat tego pierścienia.}{}{5}{in 2804,  lf13 0}{10}{lf13 1 }
+{1208}{Ciekawe. Mam pytanie na temat pewnego pierścienia. [Opisz pierścień.]}{}{5}{ni 2804,  lf13 0}{10}{lf13 1 }
+{1209}{Jaki jest twój związek z Klanem Czarnej Góry?}{}{5}{gf1007 1}{360}{ }
+{1214}{E:}{}{5}{}{0}{ }
+{1215}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{}{134}{}{ }
+{1216}{Mam pytanie na temat tego pierścienia.}{}{5}{in 2804,  lf13 0}{10}{lf13 1 }
+{1217}{Ciekawe. Mam pytanie na temat pewnego pierścienia. [Opisz pierścień.]}{}{5}{ni 2804,  lf13 0}{10}{lf13 1 }
+{1218}{Jaki jest twój związek z Klanem Czarnej Góry?}{}{5}{gf1007 1}{360}{ }
+{1223}{Jak myślisz, dlaczego próbowali nas zabić?}{}{5}{lf13 1}{1380}{ }
+{1224}{Będę więc uważać. Żegnam.}{}{5}{}{0}{ }
+{1225}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{Niewiele, prawdę mówiąc, ponieważ Chukka bywa nadgorliwy w ochronie mojej osoby. Zabił intruza, zanim zdążyłem go przesłuchać. Miał przy sobie jedynie amulet ze znakiem Ręki Molochańskiej, okiem w heksagramie.}{}{135}{}{gf1085 1 }
+{1226}{Ręka Molochańska?}{}{5}{}{1235}{lf15 1 }
+{1235}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{Przed jakimiś 500 laty byli religijnym zakonem zabójców. Co pewien czas pojawiają się pogłoski o ich dalszym istnieniu, ale zwykle okazują się mistyfikacją. Podejrzewam, że to nowa grupa, która próbuje wykorzystać prestiż tej nazwy.}{}{136}{}{gf1085 1, ru2019 }
+{1236}{Zdaje się, że ja też jestem na ich liście.}{}{5}{gf1045 1}{1240}{ }
+{1239}{To bardzo interesujące.}{}{5}{}{610}{ }
+{1240}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{Miejmy nadzieję, dla dobra nas obojga, że jedynie podszywają się pod tę nazwę. Nie chciałbym, żeby prawdziwi Molochańczycy czyhali na moje życie.}{}{137}{}{ }
+{1244}{A więc będę uważać.}{}{5}{}{610}{ }
+{1245}{Czemu znowu zawracasz mi tym głowę?}{Czemu znowu zawracasz mi tym głowę?}{}{138}{}{ }
+{1246}{Chcę wiedzieć, jakie związki łączyły cię ze Stennarem Kamieniarzem.}{}{5}{}{1250}{ }
+{1247}{Przepraszam za najście. Żegnam.}{}{5}{}{0}{ }
+{1250}{Stennar? Poznałem go, gdy byłem młody. To całkiem niezła opowieść.}{Stennar? Poznałem go, gdy byłem młody. To całkiem niezła opowieść.}{}{139}{}{ }
+{1251}{Słucham.}{}{5}{}{-42}{ }
+{1252}{Błagam cię o przebaczenie i żegnam.}{}{5}{}{0}{ }
+{1260}{To... to dość długa opowieść. Opowieść o mojej hańbie.}{To... to dość długa opowieść. Opowieść o mojej hańbie.}{}{140}{}{ }
+{1261}{Słucham.}{}{5}{}{-42}{ru2017 }
+{1270}{On wiedział, że ten pierścień będzie potwierdzeniem twych słów. Dałem ten pierścień Stennarowi, kiedy widziałem go po raz ostatni. A teraz on nie żyje... [Przerywa na chwilę, może by się opanować.] Gdybyśmy tylko wiedzieli, co miał na myśli, mówiąc o "złu".}{On wiedział, że ten pierścień będzie potwierdzeniem twych słów. Dałem ten pierścień Stennarowi, kiedy widziałem go po raz ostatni. A teraz on nie żyje... [Przerywa na chwilę, może by się opanować.] Gdybyśmy tylko wiedzieli, co miał na myśli, mówiąc o "złu".}{}{141}{}{ }
+{1272}{Panarii uważają, że "zło" oznacza kogoś o imieniu Arronax.}{}{5}{gf2344 1}{1480}{ }
+{1273}{Podczas rozmowy z pewnym akolitą Panarii wyszło na jaw, że przypisuje temu znaczenie religijne.}{}{5}{gf2004 1, gf2344 0, pa-6409}{1490}{ }
+{1274}{Obecny tu Virgil sądzi, że jest to powiązane z jego religią.}{}{5}{gf2344 0, pa6409}{1490}{ }
+{1278}{Co możemy teraz zrobić?}{}{5}{gf1007 0, gf2004 0, gf2344 0, pa-6409}{1280}{ }
+{1279}{Co możemy teraz zrobić?}{}{5}{gf1007 1, gf2004 0, gf2344 0}{450}{ }
+{1280}{Jestem pewien, że jakiś ślad pozostał w kopalniach Czarnej Góry. Wydajesz się zaradny. Czy podejmiesz się znalezienia w tych kopalniach czegoś wskazującego na ich obecne miejsce pobytu? Zapewniam cię, że sowicie cię wynagrodzę.}{Jestem pewien, że jakiś ślad pozostał w kopalniach Czarnej Góry. Wydajesz się zaradna. Czy podejmiesz się znalezienia w tych kopalniach czegoś wskazującego na ich obecne miejsce pobytu? Zapewniam cię, że sowicie cię wynagrodzę.}{}{142}{}{ }
+{1281}{Mnie również zależy na rozwiązaniu tej zagadki. Zgadzam się.}{}{5}{qb1014 1}{470}{qu1013 2 }
+{1282}{Mnie również zależy na rozwiązaniu tej zagadki. Zgadzam się.}{}{5}{qu1014 2}{470}{ }
+{1283}{Zanim podejmę decyzję, chcę zadać ci jeszcze kilka pytań.}{}{5}{qb1014 1}{1290}{qu1013 1 }
+{1284}{Zanim podejmę decyzję, chcę zadać ci jeszcze kilka pytań.}{}{5}{qu1014 2}{1290}{ }
+{1288}{To dla mnie trochę zbyt niebezpieczne. Żegnam, proszę pana.}{}{5}{qu1014 2}{0}{ }
+{1289}{To dla mnie trochę zbyt niebezpieczne. Żegnam, proszę pana.}{}{5}{qb1014 1}{0}{qu1013 1 }
+{1290}{Oczywiście. Pytaj, o co chcesz.}{Oczywiście. Pytaj, o co chcesz.}{}{143}{}{ }
+{1291}{Tak naprawdę to nie ty wynalazłeś maszynę parową?}{}{5}{}{1035}{ }
+{1292}{Czemu chcesz zaimponować krasnoludom, po tym jak cię odrzucili?}{}{5}{}{1320}{ }
+{1293}{Czy mógłbyś mi coś powiedzieć o niedawnej próbie zamachu na twoje życie?}{}{5}{gf1028 1, lf15 0}{1130}{lf15 1 }
+{1294}{Jak myślisz, dlaczego Ręka Molochańska próbowała nas zabić?}{}{5}{lf15 1}{1380}{ }
+{1295}{Czy możesz opowiedzieć mi o swoich interesach?}{}{5}{}{1395}{ }
+{1307}{Już wiem, co zrobię: zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
+{1308}{Już wiem, co zrobię: zbadam dla ciebie kopalnie Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
+{1309}{E:}{}{5}{}{0}{ }
+{1310}{Przepełniony młodzieńczym entuzjazmem, a może impulsywnością, nie przemyślałem konsekwencji moich czynów. Dostrzegałem jedynie możliwość pozyskania szacunku krasnoludów. Tylko to się liczyło.}{Przepełniony młodzieńczym entuzjazmem, a może impulsywnością, nie przemyślałem konsekwencji moich czynów. Dostrzegałem jedynie możliwość pozyskania szacunku krasnoludów. Tylko to się liczyło.}{}{144}{}{ }
+{1311}{Tyle pochwał za maszynę parową musi budzić w tobie niepokój.}{}{5}{}{1038}{ }
+{1320}{Nie rozumiesz, zostałem... W młodym wieku zostałem sierotą. Krasnoludy ucieleśniały wszystko, czym chciałem, by była moja rodzina - zżyty ze sobą klan. A jakże podziwiałem ich geniusz techniczny... Popełniłem błąd typowy dla młodości: sądziłem, że inteligencja oznacza współczucie. Potrzebowałem poczucia przynależności, przekonania, że jestem coś wart.}{Nie rozumiesz, zostałem... W młodym wieku zostałem sierotą. Krasnoludy ucieleśniały wszystko, czym chciałem, by była moja rodzina - zżyty ze sobą klan. A jakże podziwiałem ich geniusz techniczny... Popełniłem błąd typowy dla młodości: sądziłem, że inteligencja oznacza współczucie. Potrzebowałem poczucia przynależności, przekonania, że jestem coś wart.}{}{145}{}{ }
+{1321}{Zostałeś osierocony? Jak to się stało?}{}{5}{}{1350}{ }
+{1322}{K:}{}{5}{}{1290}{ }
+{1329}{Muszę się już pożegnać, szanowny panie.}{}{5}{}{0}{ }
+{1330}{Zło? Jakie zło? I skąd on uciekł?}{Zło? Jakie zło? I skąd on uciekł?}{}{146}{}{ }
+{1331}{Nie powiedział. Nadzieję dawała mi myśl, że będziesz wiedział, co to znaczy.}{}{5}{}{1340}{ }
+{1340}{Coś strasznego musiało się wydarzyć po tym, jak ja... po tym, jak ja... [Jego głos zamiera. Najwyraźniej jest zbyt wzburzony, by mówić dalej.] Czy on... czy powiedział coś jeszcze?}{Coś strasznego musiało się wydarzyć po tym, jak ja... po tym, jak ja... [Jego głos zamiera. Najwyraźniej jest zbyt wzburzony, by mówić dalej.] Czy on... czy powiedział coś jeszcze?}{}{147}{}{ }
+{1341}{Mówił o tobie jako o chłopcu. Dlaczego?}{}{5}{}{90}{ }
+{1350}{Moja matka umarła, wydając mnie na świat. Wtedy też tak naprawdę umarł mój ojciec, mimo że pozostał na tym świecie jeszcze przez jakieś osiem lat. Kiedy nie mógł już znieść życia, sam je sobie odebrał.}{Moja matka umarła, wydając mnie na świat. Wtedy też tak naprawdę umarł mój ojciec, mimo że pozostał na tym świecie jeszcze przez jakieś osiem lat. Kiedy nie mógł już znieść życia, sam je sobie odebrał.}{}{148}{}{ }
+{1351}{Ale żeby cię w ten sposób porzucić...}{}{5}{}{1360}{ }
+{1360}{Zapewnił mi środki do życia. Sądzę, że z każdym dniem coraz bardziej tracąc kontakt z rzeczywistością, uznał, iż będę bezpieczniejszy pod opieką innych. [Potrząsa smutno głową.] Ostatnią rzeczą, którą zrobił w życiu, było podarowanie mi tego pierścienia.}{Zapewnił mi środki do życia. Sądzę, że z każdym dniem coraz bardziej tracąc kontakt z rzeczywistością, uznał, iż będę bezpieczniejszy pod opieką innych. [Potrząsa smutno głową.] Ostatnią rzeczą, którą zrobił w życiu, było podarowanie mi tego pierścienia.}{}{149}{}{ }
+{1361}{A ty podarowałeś go Stennarowi?}{}{5}{}{1370}{ }
+{1362}{To bardzo smutne. Zbadam dla pana sprawę Klanu Czarnej Góry.}{}{5}{qu1014 2, qb1013 1}{470}{ }
+{1363}{To bardzo smutne. Zbadam dla pana sprawę Klanu Czarnej Góry.}{}{5}{qb1014 1, qb1013 1}{470}{qu1013 2 }
+{1370}{Jego przyjaźń znaczyła dla mnie naprawdę dużo. Gdy zniknął z resztą klanu, byłem zrozpaczony. Chyba czułem się bardziej porzucony i osamotniony niż wtedy, gdy ojciec odebrał sobie życie.}{Jego przyjaźń znaczyła dla mnie naprawdę dużo. Gdy zniknął z resztą klanu, byłem zrozpaczony. Chyba czułem się bardziej porzucony i osamotniony niż wtedy, gdy ojciec odebrał sobie życie.}{}{150}{}{ }
+{1371}{K:}{}{5}{}{1290}{ }
+{1379}{Muszę się już pożegnać, szanowny panie.}{}{5}{}{0}{ }
+{1380}{Nie wiem. Zaczynam wierzyć, że to oni stoją za śmiercią Stennara. Wszystko to zdaje się wskazywać na mój związek z Klanem Czarnej Góry, czyż nie? Dlatego też uważam, że trzeba koniecznie dowiedzieć się, jaki los ich spotkał. Właściwie to chyba od tego zależy nasze życie.}{Nie wiem. Zaczynam wierzyć, że to oni stoją za śmiercią Stennara. Wszystko to zdaje się wskazywać na mój związek z Klanem Czarnej Góry, czyż nie? Dlatego też uważam, że trzeba koniecznie dowiedzieć się, jaki los ich spotkał. Właściwie to chyba od tego zależy nasze życie.}{}{151}{}{ }
+{1381}{K:}{}{5}{}{1290}{ }
+{1382}{Życie niektórych z nas bardziej niż innych, co?}{}{5}{}{1390}{ }
+{1389}{E:}{}{5}{}{0}{ }
+{1390}{[Spogląda na swojego ogromnego ochroniarza.] Tak, może się wydawać, że jestem tu bezpieczny, ale im więcej ktoś ma służby, tym łatwiej kogoś przekupić albo podstawić zabójcę. Poza tym, moja sława czyni ze mnie więźnia własnego domu. Zawsze będą wiedzieli, gdzie mnie szukać. Natomiast ty możesz wtopić się w tłum.}{[Spogląda na swojego ogromnego ochroniarza.] Tak, może się wydawać, że jestem tu bezpieczny, ale im więcej ktoś ma służby, tym łatwiej kogoś przekupić albo podstawić zabójcę. Poza tym, moja sława czyni ze mnie więźnia własnego domu. Zawsze będą wiedzieli, gdzie mnie szukać. Natomiast ty możesz wtopić się w tłum.}{}{152}{}{ }
+{1391}{K:}{}{5}{}{1290}{ }
+{1394}{E:}{}{5}{}{0}{ }
+{1395}{Jak wiesz, jestem przodującym producentem maszyn parowych w Arcanum, nie mam prawie żadnej konkurencji. Pracuję obecnie nad prototypem mniejszej i wydajniejszej maszyny parowej. Interesuję się też innymi przedsięwzięciami technologicznymi.}{Jak wiesz, jestem przodującym producentem maszyn parowych w Arcanum, nie mam prawie żadnej konkurencji. Pracuję obecnie nad prototypem mniejszej i wydajniejszej maszyny parowej. Interesuję się też innymi przedsięwzięciami technologicznymi.}{}{153}{}{ }
+{1396}{W jaki sposób do tego stopnia pozbyłeś się konkurencji?}{}{5}{}{1405}{ }
+{1397}{Masz jakieś problemy z robotnikami w swoich fabrykach?}{}{5}{ra7}{1430}{re-5 }
+{1398}{Masz jakieś problemy z robotnikami w swoich fabrykach?}{}{5}{ra-7}{1460}{ }
+{1399}{K:}{}{5}{}{1290}{ }
+{1404}{E:}{}{5}{}{0}{ }
+{1405}{To żadne osiągnięcie. Nie, kiedy największym konkurentem jest stary Cedric Appleby. Biedny Cedric. Zawsze miał w sobie coś z nieudolnego głupca. Naprawdę żałuję, że nie zdołałem go przekonać, żeby pracował dla mnie...}{To żadne osiągnięcie. Nie, kiedy największym konkurentem jest stary Cedric Appleby. Biedny Cedric. Zawsze miał w sobie coś z nieudolnego głupca. Naprawdę żałuję, że nie zdołałem go przekonać, żeby pracował dla mnie...}{}{154}{}{ }
+{1406}{Dlaczego? To znaczy - po co, skoro jest takim idiotą?}{}{5}{}{1410}{ }
+{1407}{K:}{}{5}{}{1290}{ }
+{1409}{E:}{}{5}{}{0}{ }
+{1410}{W dzieciństwie byliśmy z Cedrikiem bliskimi przyjaciółmi. Był wściekły, że nie chciałem go przedstawić krasnoludom... możesz sobie wyobrazić? Miałem dość kłopotów starając się zdobyć ich szacunek, nawet bez tak ograniczonego towarzysza. Po tym, jak "wynalazłem" maszynę parową, zaczął mną gardzić. Może to dziwne, ale czasem chciałbym, żebyśmy nadal byli przyjaciółmi.}{W dzieciństwie byliśmy z Cedrikiem bliskimi przyjaciółmi. Był wściekły, że nie chciałem go przedstawić krasnoludom... możesz sobie wyobrazić? Miałem dość kłopotów starając się zdobyć ich szacunek, nawet bez tak ograniczonego towarzysza. Po tym, jak "wynalazłem" maszynę parową, zaczął mną gardzić. Może to dziwne, ale czasem chciałbym, żebyśmy nadal byli przyjaciółmi.}{}{155}{}{ }
+{1411}{Appleby próbował mnie wynająć do kradzieży czegoś, co by cię zdemaskowało.}{}{5}{qa1039 1, gf1012 0}{1420}{gf1012 1 }
+{1414}{K:}{}{5}{}{1290}{ }
+{1419}{E:}{}{5}{}{0}{ }
+{1420}{Cedric, ty łajdaku! Męczą mnie jego gierki... Stwierdzam z przykrością, że to najwyższy czas, by ktoś złożył mu wizytę, zanim ośmieli się wynająć zabójców.}{Cedric, ty łajdaku! Męczą mnie jego gierki... Stwierdzam z przykrością, że to najwyższy czas, by ktoś złożył mu wizytę, zanim ośmieli się wynająć zabójców.}{}{156}{}{ }
+{1421}{Masz jakieś problemy z robotnikami w swoich fabrykach?}{}{5}{ra7}{1430}{re-5 }
+{1422}{Masz jakieś problemy z robotnikami w swoich fabrykach?}{}{5}{ra-7}{1460}{ }
+{1423}{K:}{}{5}{}{1290}{ }
+{1429}{E:}{}{5}{}{0}{ }
+{1430}{[Patrzy na ciebie podejrzliwie.] Czemu o to pytasz, [robi wymowną pauzę]... półorku? Czyżbyś sympatyzował z robotnikami? Może jesteś "związkowcem"? Zapewniam cię, że moi pracownicy cieszą się z pracy, którą im zapewniam. Traktuję twój lud lepiej niż jakikolwiek inny właściciel fabryki, możesz być tego pewien.}{[Patrzy na ciebie podejrzliwie.] Czemu o to pytasz, [robi wymowną pauzę]... półorczyco? Czyżbyś sympatyzowała z robotnikami? Może jesteś "związkowczynią"? Zapewniam cię, że moi pracownicy cieszą się z pracy, którą im zapewniam. Traktuję twój lud lepiej niż jakikolwiek inny właściciel fabryki, możesz być tego pewna.}{}{157}{}{ }
+{1431}{Nie chodziło mi o żadne sugestie, panie. To tylko ciekawość.}{}{5}{}{1440}{re+5 }
+{1432}{Z pewnością tak ci się wydaje, ty rasistowski oprawco.}{}{5}{}{1450}{re-10 }
+{1433}{K:}{}{5}{}{1290}{ }
+{1439}{E:}{}{5}{}{0}{ }
+{1440}{Tak, rozumiem cię, przy tych wszystkich doniesieniach gazet o sporach pracowniczych i protestach. Ale odpowiadając na twoje pierwotne pytanie, mam szczęście, że ominęło mnie wiele problemów, których inni doświadczają ze swoimi robotnikami. Myślę, że to dlatego, że traktuję ich lepiej niż większość pracodawców. Cóż, ich warunki pracy są niemal ludzkie.}{Tak, rozumiem cię, przy tych wszystkich doniesieniach gazet o sporach pracowniczych i protestach. Ale odpowiadając na twoje pierwotne pytanie, mam szczęście, że ominęło mnie wiele problemów, których inni doświadczają ze swoimi robotnikami. Myślę, że to dlatego, że traktuję ich lepiej niż większość pracodawców. Cóż, ich warunki pracy są niemal ludzkie.}{}{158}{}{ }
+{1441}{K:}{}{5}{}{1290}{ }
+{1442}{Ani chwili dłużej nie zniosę twojej pompatyczności! Śmierć burżuazji!}{}{5}{}{0}{fl 1050 ,co}
+{1449}{E:}{}{5}{}{0}{ }
+{1450}{Jak pan śmie! Nie pozwolę, żeby podludzki agitator robotniczy obrażał mnie we własnym domu!}{Jak pani śmie! Nie pozwolę, żeby podludzka agitatorka robotnicza obrażała mnie we własnym domu!}{}{159}{}{ }
+{1451}{Proszę o wybaczenie. Podludzie tacy jak ja bywają nadmiernie porywczy.}{}{5}{}{1455}{re+10 }
+{1452}{Ani chwili dłużej nie zniosę twojej pompatyczności! Śmierć burżuazji!}{}{5}{}{0}{fl 1050 ,co}
+{1455}{Tak, tak, to prawda. Niższym rasom brakuje opanowania. Przypuszczam, że twoje rasowe niedostatki nie są twoją winą.}{Tak, tak, to prawda. Niższym rasom brakuje opanowania. Przypuszczam, że twoje rasowe niedostatki nie są twoją winą.}{}{160}{}{ }
+{1456}{Muszę cię ukarać dla przykładu, ty burżuazyjna świnio!}{}{5}{}{0}{fl 1050 ,co}
+{1457}{K:}{}{5}{}{1290}{ }
+{1459}{E:}{}{5}{}{0}{ }
+{1460}{[Patrzy na ciebie podejrzliwie.] Czemu o to pytasz? Czyżbyś sympatyzował z robotnikami? Może jesteś "związkowcem"? Zapewniam cię, że moi pracownicy cieszą się z pracy, którą im zapewniam. Wszystkich orków, tak czystej krwi, jak i mieszańców, traktuję lepiej niż jakikolwiek inny właściciel fabryki. Zapewniam cię o tym.}{[Patrzy na ciebie podejrzliwie.] Czemu o to pytasz? Czyżbyś sympatyzowała z robotnikami? Może jesteś "związkowczynią"? Zapewniam cię, że moi pracownicy cieszą się z pracy, którą im zapewniam. Wszystkich orków, tak czystej krwi, jak i mieszańców, traktuję lepiej niż jakikolwiek inny właściciel fabryki. Zapewniam cię o tym.}{}{161}{}{ }
+{1461}{Nie chodziło mi o żadne sugestie, panie. To tylko ciekawość.}{}{5}{}{1440}{re+5 }
+{1462}{Z pewnością tak ci się wydaje, ty rasistowski oprawco.}{}{5}{}{1470}{re-10 }
+{1463}{K:}{}{5}{}{1290}{ }
+{1469}{E:}{}{5}{}{0}{ }
+{1470}{Jak śmiesz! Nie pozwolę, żeby agitator robotniczy obrażał mnie we własnym domu!}{Jak śmiesz! Nie pozwolę, żeby agitatorka robotnicza obrażała mnie we własnym domu!}{}{162}{}{ }
+{1471}{Proszę o wybaczenie, panie. Mój wybuch był nieuzasadniony.}{}{5}{}{1475}{ }
+{1472}{Ani chwili dłużej nie zniosę twojej pompatyczności! Śmierć burżuazji!}{}{5}{}{0}{fl 1050 ,co}
+{1475}{Tym razem wybaczę ci twe grubiaństwo.}{Tym razem wybaczę ci twe grubiaństwo.}{}{163}{}{ }
+{1476}{K:}{}{5}{}{1290}{ }
+{1479}{Doceniam pańską łaskę. Jednak teraz muszę już iść. Żegnam.}{}{5}{}{0}{ }
+{1480}{Nie obchodzi mnie religijny bełkot. Bardziej mnie interesuje, kto i dlaczego zabił Stennara i co to wszystko ma wspólnego z moimi związkami z Klanem Czarnej Góry.}{Nie obchodzi mnie religijny bełkot. Bardziej mnie interesuje, kto i dlaczego zabił Stennara i co to wszystko ma wspólnego z moimi związkami z Klanem Czarnej Góry.}{}{164}{}{ }
+{1481}{Co więc można teraz zrobić?}{}{5}{gf1007 1}{450}{ }
+{1482}{Co więc można teraz zrobić?}{}{5}{gf1007 0}{1280}{ }
+{1490}{Mnie też mało interesuje religijny bełkot. Ale jeżeli uważasz, że może ci to pomóc w uzyskaniu informacji o Panarii, to udaj się do ich świątyni na północnym krańcu placu Lion's Head Circle. Bardziej mnie interesuje, kto i dlaczego zabił Stennara i co to wszystko ma wspólnego z moimi związkami z Klanem Czarnej Góry.}{Mnie też mało interesuje religijny bełkot. Ale jeżeli uważasz, że może ci to pomóc w uzyskaniu informacji o Panarii, to udaj się do ich świątyni na północnym krańcu placu Lion's Head Circle. Bardziej mnie interesuje, kto i dlaczego zabił Stennara i co to wszystko ma wspólnego z moimi związkami z Klanem Czarnej Góry.}{}{165}{}{ru2154 }
+{1491}{Co więc można teraz zrobić?}{}{5}{gf1007 1}{450}{ }
+{1492}{Co więc można teraz zrobić?}{}{5}{gf1007 0}{1280}{ }
+{1500}{Jakie to ironiczne, że to właśnie dzięki mojemu największemu błędowi jestem dziś tak bogaty. W czasach młodości byłem zauroczony wszystkim, co miało związek z krasnoludami, znalazłem więc najbliższy klan i starałem się zrobić na nich wrażenie swoją znajomością ich technologii. Wyśmiali mnie.}{Jakie to ironiczne, że to właśnie dzięki mojemu największemu błędowi jestem dziś tak bogaty. W czasach młodości byłem zauroczony wszystkim, co miało związek z krasnoludami, znalazłem więc najbliższy klan i starałem się zrobić na nich wrażenie swoją znajomością ich technologii. Wyśmiali mnie.}{}{166}{}{ }
+{1501}{[Dalej]}{}{1}{}{1502}{ }
+{1502}{Najwyraźniej nowością była dla nich komiczna ludzka istota z wrodzonym zacięciem do technologii. Fakt, że miałem tylko 14 lat, bynajmniej nie był pomocny. Pobłażali mi chyba dla własnej rozrywki.}{Najwyraźniej nowością była dla nich komiczna ludzka istota z wrodzonym zacięciem do technologii. Fakt, że miałem tylko 14 lat, bynajmniej nie był pomocny. Pobłażali mi chyba dla własnej rozrywki.}{}{167}{}{ }
+{1503}{[Dalej]}{}{1}{}{1504}{ }
+{1504}{Stennar był jedynym, który przez wszystkie te lata naprawdę nazywał mnie przyjacielem, a odpłaciłem mu za to zdradą. To on pokazał mi ich maszynę parową, wiedząc, że potrafię docenić zachwycającą złożoność jej budowy.}{Stennar był jedynym, który przez wszystkie te lata naprawdę nazywał mnie przyjacielem, a odpłaciłem mu za to zdradą. To on pokazał mi ich maszynę parową, wiedząc, że potrafię docenić zachwycającą złożoność jej budowy.}{}{168}{}{ }
+{1505}{[Dalej]}{}{1}{}{1506}{ }
+{1506}{Porzucili ją na pastwę rdzy, jako że mieli niewielki pożytek z urządzenia, które ograniczało potrzebę używania samej siły fizycznej. Wyobraź sobie krasnoluda wykorzystującego maszynę, by za niego kopała! To niedorzeczne.}{Porzucili ją na pastwę rdzy, jako że mieli niewielki pożytek z urządzenia, które ograniczało potrzebę używania samej siły fizycznej. Wyobraź sobie krasnoluda wykorzystującego maszynę, by za niego kopała! To niedorzeczne.}{}{169}{}{ }
+{1507}{[Dalej]}{}{1}{}{1508}{ }
+{1508}{Spytałem go, czy mogę przy niej trochę pomajstrować, może ją usprawnić, wiedząc, że to właśnie był klucz do stania się częścią świata krasnoludów. Szybko wymyśliłem, jak używać maszyny parowej do zasilania pompy osuszającej kopalnie.}{Spytałem go, czy mogę przy niej trochę pomajstrować, może ją usprawnić, wiedząc, że to właśnie był klucz do stania się częścią świata krasnoludów. Szybko wymyśliłem, jak używać maszyny parowej do zasilania pompy osuszającej kopalnie.}{}{170}{}{ }
+{1509}{[Dalej]}{}{1}{}{1510}{ }
+{1510}{Gdy gorączkowo próbowałem im to wyjaśnić, raz jeszcze odpowiedzieli wyłącznie śmiechem. Wiedziałem, że muszę jakoś zyskać ich szacunek, więc pośpiesznie naszkicowałem kilka schematów i zabrałem się do udowodnienia swojej teorii.}{Gdy gorączkowo próbowałem im to wyjaśnić, raz jeszcze odpowiedzieli wyłącznie śmiechem. Wiedziałem, że muszę jakoś zyskać ich szacunek, więc pośpiesznie naszkicowałem kilka schematów i zabrałem się do udowodnienia swojej teorii.}{}{171}{}{ }
+{1511}{[Dalej]}{}{1}{}{1512}{ }
+{1512}{Borykająca się z trudnościami ludzka firma górnicza, do której zaniosłem plany, zaoferowała mi udział w swoich kopalniach w zamian za pompę parową! Byłem zachwycony - nie obchodziły mnie ich kopalnie ani pieniądze, pragnąłem dowieść swojej racji!}{Borykająca się z trudnościami ludzka firma górnicza, do której zaniosłem plany, zaoferowała mi udział w swoich kopalniach w zamian za pompę parową! Byłem zachwycony - nie obchodziły mnie ich kopalnie ani pieniądze, pragnąłem dowieść swojej racji!}{}{172}{}{ }
+{1513}{[Dalej]}{}{1}{}{1514}{ }
+{1514}{Kiedy wróciłem do krasnoludów, by pochwalić się osiągnięciami i zostać przyjętym do ich klanu... już ich nie było. Odtąd wynalazki przychodziły szybko, napędzane moim gniewem i zagubieniem.}{Kiedy wróciłem do krasnoludów, by pochwalić się osiągnięciami i zostać przyjętym do ich klanu... już ich nie było. Odtąd wynalazki przychodziły szybko, napędzane moim gniewem i zagubieniem.}{}{173}{}{ }
+{1515}{[Dalej]}{}{1}{}{1516}{ }
+{1516}{Jak mogli odmówić mi miejsca wśród siebie po wszystkich moich trudach? Jakoś wciąż czułem, że mogę im dowieść swojej wartości. Szukałem ich w każdej wolnej chwili, lecz na próżno. Aż wreszcie przyszli oni - Zakapturzeni.}{Jak mogli odmówić mi miejsca wśród siebie po wszystkich moich trudach? Jakoś wciąż czułem, że mogę im dowieść swojej wartości. Szukałem ich w każdej wolnej chwili, lecz na próżno. Aż wreszcie przyszli oni - Zakapturzeni.}{}{174}{}{ }
+{1517}{[Dalej]}{}{1}{}{1518}{ }
+{1518}{Zjawili się u mnie pewnej późnej nocy i ostrzegli, bym nigdy więcej nie mówił o krasnoludach ani nie próbował ich odnaleźć. Byłem wtedy ledwie chłopcem; wyobraź sobie, jak bardzo mnie to przeraziło. W miarę jak rosły moje bogactwo i wpływy, otrząsnąłem się z części młodzieńczych lęków i wynająłem pierwszego z długiego szeregu śledczych, którzy mieli odnaleźć Stennara i jego klan.}{Zjawili się u mnie pewnej późnej nocy i ostrzegli, bym nigdy więcej nie mówił o krasnoludach ani nie próbował ich odnaleźć. Byłem wtedy ledwie chłopcem; wyobraź sobie, jak bardzo mnie to przeraziło. W miarę jak rosły moje bogactwo i wpływy, otrząsnąłem się z części młodzieńczych lęków i wynająłem pierwszego z długiego szeregu śledczych, którzy mieli odnaleźć Stennara i jego klan.}{}{175}{}{ }
+{1519}{[Dalej]}{}{1}{}{-46}{ }
+

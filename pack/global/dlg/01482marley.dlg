@@ -1,0 +1,96 @@
+{1}{[Wydaje się, że z tym gościem coś jest nie do końca w porządku. Jest bardzo piękny w jakiś dziwny sposób, ale to właśnie z jakiegoś powodu wydaje się dziwne.] Dzień dobry panu.}{[Wydaje się, że z tym gościem coś jest nie do końca w porządku. Jest bardzo piękny w jakiś dziwny sposób, ale to właśnie z jakiegoś powodu wydaje się dziwne.] Dzień dobry pani.}{}{}{}{ }
+{2}{Właśnie podziwiam ten posążek bożka. Co możesz mi o nim powiedzieć?}{}{5}{gf2200 1, qa1095 1}{10}{re -10, lf0 0 }
+{3}{Jestem tu by odebrać posążek.}{}{5}{gf2200 1, qa1095 1}{20}{re -10, lf0 0 }
+{4}{Może znajdzie się tu jakaś praca?}{}{5}{gf2200 0}{0}{fl 320}
+{5}{Może znajdzie się tu jakaś praca?}{}{5}{gf2200 1, qu1095 0}{0}{fl 320}
+{6}{Gdy się na ciebie patrzy to jest oczywiste, że masz ten skradziony posążek.}{}{10}{qa1095 1}{10}{re -10, lf0 0 }
+{7}{Jestem tu by odebrać posążek.}{}{10}{qa1095 1}{20}{re -10, lf0 0 }
+{9}{E:}{}{5}{}{0}{lf0 1 }
+{10}{[Zaczyna się pocić i podejrzliwie rozglądać dookoła.] Co ty niby masz na myśli?}{[Zaczyna się pocić i podejrzliwie rozglądać dookoła.] Co ty niby masz na myśli?}{}{}{}{ }
+{11}{Wiem, że ukradłeś posążek. Przychodzę go odzyskać, żeby go zwrócić.}{}{5}{}{20}{re-10 }
+{12}{Dlaczego ukradłeś posążek?}{}{5}{}{60}{ }
+{20}{Nie pozwolę ci go zabrać! Nie wolno ci tego robić! Zabiję cię!}{Nie pozwolę ci go zabrać! Nie wolno ci tego robić! Zabiję cię!}{}{}{}{ }
+{21}{Nie ma potrzeby uciekać się do przemocy. Możemy przecież o tym porozmawiać, czyż nie?}{}{5}{}{30}{ }
+{23}{Podaj mi imiona twoich bliskich, muszę zawiadomić ich o twojej śmierci.}{}{5}{}{80}{re-10 }
+{29}{W porządku, uspokój się. Wrócę innym razem.}{}{5}{}{70}{ }
+{30}{[Trochę się uspokaja.] Chyba możemy porozmawiać. Ale go nie dostaniesz!}{[Trochę się uspokaja.] Chyba możemy porozmawiać. Ale go nie dostaniesz!}{}{}{}{ }
+{31}{Dlaczego jesteś do niego aż tak przywiązany? Przecież to tylko figurka.}{}{5}{}{40}{ }
+{40}{Nie, wcale nie. Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{Nie, wcale nie. Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{}{}{}{gf2201 1 }
+{41}{W jaki sposób cię odrzucano?}{}{5}{}{50}{ }
+{42}{Ale posążek nie jest twój. Należy do miasta.}{}{5}{}{90}{ }
+{43}{Nie obchodzą mnie twoje kłopoty. Odnoszę posążek z powrotem.}{}{5}{}{100}{ }
+{44}{Może jednak dasz się przekonać do oddania figurki.}{}{5}{ps8, gf2205 1}{110}{ }
+{50}{Cóż, udawali że jestem mile widziany na ich festiwalach i zebraniach, ale nikt nigdy nie chciał spędzać ze mną czasu ani nawet chwilę ze mną porozmawiać. Nigdy nie czułem dotyku kobiety! [Nie może się powstrzymać i zaczyna szlochać.]}{Cóż, udawali że jestem mile widziany na ich festiwalach i zebraniach, ale nikt nigdy nie chciał spędzać ze mną czasu ani nawet chwilę ze mną porozmawiać. Nigdy nie czułem dotyku kobiety! [Nie może się powstrzymać i zaczyna szlochać.]}{}{}{}{gf2201 1 }
+{52}{Rozumiem. W takim razie powinieneś zatrzymać posążek. Do widzenia.}{}{5}{}{0}{lf1 1 }
+{53}{Jesteś tak żałosny, że muszę cię zabić dla twojego własnego dobra.}{}{5}{}{0}{fl 158 ,co}
+{54}{Współczuję ci, ale posążek musi zostać zwrócony.}{}{5}{}{100}{re-10 }
+{55}{Może jednak dasz się przekonać do oddania figurki.}{}{5}{ps8, gf2205 1}{110}{ }
+{60}{Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{}{}{}{gf2201 1 }
+{61}{To nie moje zmartwienie. Zabieram go.}{}{5}{}{100}{ }
+{62}{Rozumiem. W takim razie powinieneś zatrzymać posążek. Do widzenia.}{}{5}{}{0}{lf1 1 }
+{63}{Jesteś tak żałosny, że muszę cię zabić dla twojego własnego dobra.}{}{5}{}{0}{fl 158 ,co}
+{64}{Może jednak dasz się przekonać do oddania figurki.}{}{5}{ps8, gf2205 1}{110}{ }
+{70}{Nie mogę pozwolić ci odejść. Powiesz wszystkim, że to ja go mam. Nikt nie może mi zabrać posążka. Tylko on sprawia, że moje życie jest znośne.}{Nie mogę pozwolić ci odejść. Powiesz wszystkim, że to ja go mam. Nikt nie może mi zabrać posążka. Tylko on sprawia, że moje życie jest znośne.}{}{}{}{ }
+{71}{Co przez to rozumiesz? Przecież to tylko figurka.}{}{5}{}{40}{ }
+{72}{Nie martw się, zabiję cię, zanim wyjdę.}{}{5}{}{80}{re-10 }
+{80}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{}{}{}{ }
+{81}{O co ci chodzi z tym posążkiem? Przecież to tylko figurka!}{}{5}{}{40}{ }
+{82}{Zabiję cię dla czystej przyjemności.}{}{5}{}{0}{fl 158 ,co}
+{90}{Oni nie zasługują, by go mieć! Głupi, piękni ludzie, co oni mogą wiedzieć o cierpieniu?}{Oni nie zasługują, by go mieć! Głupi, piękni ludzie, co oni mogą wiedzieć o cierpieniu?}{}{}{}{ }
+{91}{Współczuję ci, ale posążek musi zostać zwrócony.}{}{5}{}{100}{ }
+{92}{Jeśli spróbujesz mnie powstrzymać, pokażę ci, co znaczy prawdziwy ból!}{}{5}{}{0}{fl 158 ,co}
+{100}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{}{}{}{ }
+{101}{Rozumiem. W takim razie pozwolę ci zatrzymać posążek. Do widzenia.}{}{5}{}{0}{lf1 1 }
+{102}{Zabiję cię dla czystej przyjemności.}{}{5}{}{0}{fl 158 ,co}
+{103}{Może jednak dasz się przekonać do oddania figurki.}{}{5}{ps8, gf2205 1}{110}{ }
+{110}{Nic, co możesz zaoferować mi w zamian, nie sprawi, że zmienię zdanie.}{Nic, co możesz zaoferować mi w zamian, nie sprawi, że zmienię zdanie.}{}{}{}{ }
+{111}{Namówię kapłankę, by cię pobłogosławiła.}{}{5}{lf5 0}{280}{gf2203 1 }
+{112}{Namówię kapłankę, by cię pobłogosławiła.}{}{5}{lf5 1}{290}{gf2203 1 }
+{120}{Zabierając mi ten posążek zniszczyłeś moje życie! Zabiję cię!}{Zabierając mi ten posążek zniszczyłaś moje życie! Zabiję cię!}{}{}{}{ }
+{158}{Sprawię, że cały świat poczuje mój ból, poczynając od ciebie!}{Sprawię, że cały świat poczuje mój ból, poczynając od ciebie!}{}{}{}{ }
+{170}{Dzień dobry wędrowcze.}{Dzień dobry, wędrowczyni.}{}{}{}{ }
+{171}{Mam dla ciebie złe nowiny. Muszę zabrać posążek.}{}{5}{gf2206 1}{180}{re-10 }
+{172}{Zabieram posążek. Czy będzie trzeba cię zabić w tym celu?}{}{5}{}{190}{re-20 }
+{179}{E:}{}{5}{}{0}{ }
+{180}{Ale powiedziałeś, że mogę go zatrzymać!}{Ale powiedziałaś, że mogę go zatrzymać!}{}{}{}{ }
+{181}{Nie udało mi się przekonać kapłanki.}{}{5}{}{190}{re-10 }
+{182}{Nieważne, co wtedy padło z moich ust. Odsuń się, albo zginiesz!}{}{5}{}{0}{fl 158 ,co}
+{183}{Na pewno jest jakiś sposób, by przekonać cię, żebyś się z nim pożegnał.}{}{5}{ps8, gf2205 1}{110}{ }
+{190}{[Zaczyna się trząść z wściekłości.] NIKT MI GO NIE ZABIERZE! NAJPIERW CIĘ ZABIJĘ!}{[Zaczyna się trząść z wściekłości.] NIKT MI GO NIE ZABIERZE! NAJPIERW CIĘ ZABIJĘ!}{}{}{}{ }
+{191}{W porządku, uspokój się. Możesz go zatrzymać.}{}{5}{}{0}{lf3 1, lf6 1, lf1 1 }
+{192}{A więc czas na twoją śmierć.}{}{5}{}{0}{fl 158 ,co}
+{201}{Lepiej nie próbuj ukraść posążka.}{Lepiej nie próbuj ukraść posążka.}{}{}{}{ }
+{210}{Dzień dobry... [przygląda ci się podejrzliwie] ...Hej! Masz posążek! Oddaj go, albo będę zmuszony cię zabić!}{Dzień dobry... [przygląda ci się podejrzliwie] ...Hej! Masz posążek! Oddaj go, albo będę zmuszony cię zabić!}{}{}{}{ }
+{211}{Skąd wiedziałeś?}{}{5}{}{270}{ }
+{212}{Nic ci nie oddam, gadzino!}{}{5}{}{220}{re-20 }
+{213}{Dobra, przyłapałeś mnie. [Oddajesz mu posążek.]}{}{5}{}{0}{lf1 1, in5657, fl 310 ,lf6 1, lf15 1}
+{220}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby odzyskać tę figurkę!}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby odzyskać tę figurkę!}{}{}{}{ }
+{221}{Uspokój się, oto on.}{}{5}{}{0}{lf6 1, lf15 1, lf1 1, in5657, fl 310}
+{222}{Zabiję cię dla czystej przyjemności.}{}{5}{}{0}{fl 158 ,co}
+{223}{Nie możesz go dostać. Muszę go zwrócić kapłance.}{}{5}{qa1095 1}{230}{ }
+{230}{Oni go nie dostaną! Nie potrzebują go tak jak ja, wszyscy są piękni!}{Oni go nie dostaną! Nie potrzebują go tak jak ja, wszyscy są piękni!}{}{}{}{ }
+{231}{O czym ty mówisz? Przecież to tylko figurka!}{}{5}{}{240}{ }
+{232}{Nie lubię takich biadolących głupców jak ty. Myślę, że cię zabiję.}{}{5}{}{0}{fl 158 ,co}
+{240}{Nie, wcale nie. Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{Nie, wcale nie. Ma... jakąś moc. Nie jest magiczny, ale przemienia osobę, która go posiada. Byłem brzydki i znienawidzony. W mieście, w którym wszyscy są kochani i mile widziani, mnie odrzucano! Ale teraz, gdy mam posążek, ludzie darzą mnie miłością i szacunkiem.}{}{}{}{gf2201 1 }
+{241}{W jaki sposób cię odrzucano?}{}{5}{}{250}{ }
+{243}{Nie obchodzą mnie twoje kłopoty. Odnoszę posążek z powrotem.}{}{5}{}{260}{re-20 }
+{244}{Może jednak uda mi się przekonać cię, żebyś wypuścił mnie razem z posążkiem.}{}{5}{ps8, gf2205 1}{110}{lf5 1 }
+{250}{Cóż, udawali że jestem mile widziany na ich festiwalach i zebraniach, ale nikt nigdy nie chciał spędzać ze mną czasu, ani nawet chwilę ze mną porozmawiać. Nigdy nie czułem dotyku kobiety! [Nie może się powstrzymać i zaczyna szlochać.]}{Cóż, udawali że jestem mile widziany na ich festiwalach i zebraniach, ale nikt nigdy nie chciał spędzać ze mną czasu, ani nawet chwilę ze mną porozmawiać. Nigdy nie czułem dotyku kobiety! [Nie może się powstrzymać i zaczyna szlochać.]}{}{}{}{gf2201 1 }
+{252}{Rozumiem. W takim razie powinieneś zatrzymać posążek. Do widzenia.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{253}{Jesteś tak żałosny, że muszę cię zabić dla twojego własnego dobra.}{}{5}{}{0}{fl 158 ,co}
+{254}{Współczuję ci, ale posążek musi zostać zwrócony.}{}{5}{}{260}{re-10 }
+{260}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{Nie kpij ze mnie! Mówię poważnie, zabiję, żeby zatrzymać ten posążek!}{}{}{}{ }
+{261}{Rozumiem. Oddaję ci posążek, możesz go zatrzymać.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{262}{Zabiję cię dla czystej przyjemności.}{}{5}{}{0}{fl 158 ,co}
+{270}{Posążek cię pobłogosławił, jestem pewien!}{Posążek cię pobłogosławił, jestem pewien!}{}{}{}{ }
+{271}{O czym ty mówisz? Przecież to tylko figurka!}{}{5}{}{240}{ }
+{280}{Zrobisz to? To byłoby wspaniałe! Wreszcie mnie zaakceptują! Oto klucz do pokoju, w którym trzymam posążek.}{Zrobisz to? To byłoby wspaniałe! Wreszcie mnie zaakceptują! Oto klucz do pokoju, w którym trzymam posążek.}{}{}{}{in-4412 }
+{281}{Dziękuję.}{}{5}{}{0}{lf4 1 }
+{290}{Zrobisz to? To byłoby wspaniałe! Wreszcie mnie zaakceptują!}{Zrobisz to? To byłoby wspaniałe! Wreszcie mnie zaakceptują!}{}{}{}{ }
+{291}{Muszę już iść.}{}{5}{}{0}{lf4 1 }
+{299}{Dziękuję panu za odmienienie mojego życia.}{Dziękuję pani za odmienienie mojego życia.}{}{}{}{ }
+{300}{Witaj, wędrowcze.}{Witaj, wędrowczyni.}{}{}{}{ }
+{310}{Lepiej żebyś nie wracał, żeby ukraść posążek.}{Lepiej żebyś nie wracała, żeby ukraść posążek.}{}{}{}{ }
+{311}{Zabiję cię za kradzież mojej ukochanej figurki!}{Zabiję cię za kradzież mojej ukochanej figurki!}{}{}{}{ }
+{320}{Hmm. Nic mi nie przychodzi na myśl. Cóż, dzięki za odwiedziny, do widzenia. [Wskazuje w kierunku drzwi.]}{Hmm. Nic mi nie przychodzi na myśl. Cóż, dzięki za odwiedziny, do widzenia. [Wskazuje w kierunku drzwi.]}{}{}{}{ }
+

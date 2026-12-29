@@ -1,0 +1,128 @@
+{1}{A... ten chłoptaś, co robi tyle hałasu w Kotle. [Widzisz przed sobą ogromnego półogra o twarzy poszarpanej bliznami.]}{A... ta pannica, co robi tyle hałasu w Kotle. [Widzisz przed sobą ogromnego półogra o twarzy poszarpanej bliznami.]}{}{}{}{}
+{2}{Jesteś Pollock, jak przypuszczam?}{}{5}{}{142}{}
+{3}{Uch... ty Pollock?}{}{-4}{}{142}{}
+{5}{Ja być przywódca tego gangu. [Ogląda cię uważnie, zaciskając raz po raz pięści.] Lubisz robić hałas? Pollock nie lubić ludzi robiące za dużo hałas. Ja być przywódca tego gangu. Ty kapować?}{Tak. Ja Pollock. I ja być przywódca tego gangu. [Ogląda cię uważnie, zaciskając raz po raz pięści.] Lubisz robić hałas? Pollock nie lubić ludzi robiące za dużo hałas. Ja być przywódca tego gangu. Ty kapować?}{}{}{}{}
+{6}{Jasne, Pollock. Nie przychodzę tu, by robić zamieszanie...}{}{5}{}{32}{re +5}
+{7}{To JA decyduję, kiedy i gdzie hałasuję. TY kapujesz...?}{}{5}{}{-8}{}
+{9}{Jeszcze jedna taka pogróżka, a zabiję cię, przysięgam na Boga...}{}{5}{ch 15}{27}{re +10}
+{10}{Jeszcze jedna taka pogróżka, a wszyscy bogowie mi świadkami, że cię zabiję...  }{}{5}{ch -14}{}{co, fl 49}
+{11}{Może lepiej już pójdę...}{}{5}{lf6 0}{123}{lf6 1, lc1 1}
+{12}{Może lepiej już pójdę...}{}{5}{lf6 1}{}{co, fl 51}
+{13}{Ech... Dobra, Pollock. Ja już nie robić duży hałas...}{}{-4}{}{32}{}
+{14}{Ty mnie wkurzać. Może po prostu cię zabić...}{}{-4}{}{}{co, fl 49}
+{15}{Iść sobie już.}{}{-4}{lf6 0}{123}{lf6 1, lc1 1}
+{16}{Iść sobie już.}{}{-4}{lf6 1}{}{co, fl 51}
+{18}{Hmm. [Przygląda ci się przez chwilę, jakby porównywał twoją siłę ze swoją.] Ty być silny chłopak. Pollock szanować silny chłopak, który być mocny w gębie. Ale to być MÓJ gang, kapujesz?}{Hmm. [Przygląda ci się przez chwilę, jakby porównywał twoją siłę ze swoją.] Ty być silna dziewczyna. Pollock szanować silna dziewczyna, która być mocna w gębie. Ale to być MÓJ gang, kapujesz?}{}{}{}{}
+{19}{Tak, Pollock. Co mogę dla ciebie zrobić?}{}{5}{}{32}{re +5}
+{20}{Może czas przejąć władzę. Zgładzenie ciebie nie sprawi mi problemu.}{}{5}{}{}{co, fl 49}
+{23}{[Staje nad tobą, grożąc uniesionymi pięściami.] Ty nie być wystarczająco silny, żeby mówić do Pollock tym tonem. My wyjaśnić to teraz... to być mój gang, a ja nie tolerować takiej gadki od chłoptasi takich jak ty. Kapujesz?}{[Staje nad tobą, grożąc uniesionymi pięściami.] Ty nie być wystarczająco silna, żeby mówić do Pollock tym tonem. My wyjaśnić to teraz... to być mój gang, a ja nie tolerować takiej gadki od panienek takich jak ty. Kapujesz?}{}{}{}{}
+{24}{Przepraszam, Pollock. Nie przychodzę tu, by robić zamieszanie...}{}{5}{}{32}{re -5}
+{25}{Dość twojego prężenia muskułów, ogrze. Zamknij się i usiądź.}{}{5}{}{}{co, fl 49}
+{27}{[Śmieje się.] Ty być chłopak z prawdziwymi jajami. To pewne. Widzę, że Miranda mieć racja co do ciebie. Ja mieć robota dla kogoś z jajami...}{[Śmieje się.] Ty być panienka z ikrą. To pewne. Widzę, że Miranda mieć racja co do ciebie. Ja mieć robota dla kogoś z ikrą...}{}{}{}{}
+{28}{Dlatego tu jestem.}{}{5}{}{32}{}
+{29}{Nie, dziękuję. Do widzenia.}{}{5}{lf6 0}{123}{lf6 1, lc1 2}
+{30}{Nie, dziękuję. Do widzenia.}{}{5}{lf6 1}{}{co, fl 51}
+{32}{[Chrząka z szyderczym uśmiechem.] Dobrze, jesteś sprytny. Ty być dalej sprytny, a ty nie umrzeć, kapujesz? Pollock mieć dla ciebie robota, spryciarzu. Ty myśleć, że ty mieć dosyć jaj na jeszcze jedna robota?}{[Chrząka z szyderczym uśmiechem.] Dobrze, jesteś sprytna. Ty być dalej sprytna, a ty nie umrzeć, kapujesz? Pollock mieć dla ciebie robota, spryciarko. Ty myśleć, że ty mieć dosyć ikry na jeszcze jedna robota?}{}{}{}{}
+{33}{Nie radzę ci podważać moich możliwości, ogrze...}{}{5}{ch 15}{42}{re -10}
+{34}{Nie radzę ci podważać moich możliwości, ogrze...}{}{5}{ch -14}{45}{re -5}
+{35}{Z chęcią zrobię wszystko, czego potrzebujesz...}{}{5}{}{53}{}
+{36}{Jeżeli nie masz nic przeciwko, to już sobie pójdę...  }{}{5}{lf6 0}{123}{lf6 1, lc1 3}
+{37}{Jeżeli nie masz nic przeciwko, to już sobie pójdę...  }{}{5}{lf6 1}{}{co, fl 51}
+{38}{Ta! Ja robić więcej robota!}{}{-4}{}{53}{}
+{39}{Ja nie chcieć robotać... ja iść już...}{}{-4}{lf6 0}{123}{lf6 1, lc1 3}
+{40}{Ja nie chcieć robotać... ja iść już...}{}{-4}{lf6 1}{}{co, fl 51}
+{42}{[Wygląda na zaskoczonego, ale widać, że jest pod wrażeniem.] Ty mówić językiem Kotła, chłopcze. Ty szybko się uczyć. Jak ty pracować tak dobrze jak mówić, to ty może nie umrzeć...}{[Wygląda na zaskoczonego, ale widać, że jest pod wrażeniem.] Ty mówić językiem Kotła, panienko. Ty szybko się uczyć. Jak ty pracować tak dobrze jak mówić, to ty może nie umrzeć...}{}{}{}{}
+{43}{Co to za praca, Pollock?}{}{5}{}{53}{}
+{45}{Ty być twardy, chłopcze, ale nie dosyć twardy. Jak ty jeszcze raz pyskować do Pollocka, to Pollock cię zakopać. Kapujesz?}{Ty być twarda, panienko, ale nie dosyć twarda. Jak ty jeszcze raz pyskować do Pollocka, to Pollock cię zakopać. Kapujesz?}{}{}{}{}
+{46}{Wybacz mi, Pollock. Proszę... opowiedz mi o tej pracy...}{}{5}{}{53}{}
+{47}{Nudzą mnie twoje pogróżki. Szykuj się na śmierć, ogrze...}{}{5}{}{}{co, fl 49}
+{49}{Co? Nikt nie mówić tak do Pollock, chłopcze! Ty umrzeć!}{Co? Nikt nie mówić tak do Pollock, panienko! Ty umrzeć!}{}{}{}{}
+{51}{Ja ostrzegać cię, chłopiec. Jak ty próbować opuścić gang Pollocka, to ty umierać...}{Ja ostrzegać cię, panienka. Jak ty próbować opuścić gang Pollocka, to ty umierać...}{}{}{}{}
+{53}{Dobry chłopiec. Sprytny chłopiec. Ty słuchać Pollock, a ty nie umierać. Jest taki, co ty masz zabić... nazywa się Damian Maug. Znasz Damiana Mauga, chłopcze?}{Dobra dziewczynka. Sprytna dziewczynka. Ty słuchać Pollock, a ty nie umierać. Jest taki, co ty masz zabić... nazywa się Damian Maug. Znasz Damiana Mauga, panienko?}{}{}{}{}
+{54}{Tak... kojarzę pana Mauga...  }{}{5}{}{71}{}
+{55}{Nie... co to za jeden?}{}{5}{}{63}{}
+{56}{Nie sądzę, żeby ta praca mi się spodobała. Do widzenia...}{}{5}{lf6 0}{123}{lf6 1, lc1 4}
+{57}{Nie sądzę, żeby ta praca mi się spodobała. Do widzenia...}{}{5}{lf6 1}{}{co, fl 51}
+{58}{Ech... Ta! Wiedzieć kto Maug!}{}{-4}{}{71}{}
+{59}{Nie... nie wiedzieć kto to...}{}{-4}{}{63}{}
+{60}{Nie podobać mi się to... ja już iść.}{}{-4}{lf6 0}{123}{lf6 1, lc1 4}
+{61}{Nie podobać mi się to... ja już iść.}{}{-4}{lf6 1}{}{co, fl 51}
+{63}{Każdy, kto znać Kocioł, znać Darian Maug. Półorkowy śmieć... on i jego klan panoszyć się w Kocioł, jakby był ich własny. Ale to Pollock rządzić w Kocioł, chłopcze. A Darian Maug przekonać się o tym boleśnie. Ty kapować, chłopcze?}{Każdy, kto znać Kocioł, znać Darian Maug. Półorkowy śmieć... on i jego klan panoszyć się w Kocioł, jakby był ich własny. Ale to Pollock rządzić w Kocioł, panienko. A Darian Maug przekonać się o tym boleśnie. Ty kapować, panienko?}{}{}{}{}
+{64}{Tak, oczywiście. Co mam zrobić?}{}{5}{}{71}{}
+{65}{Nie, dziękuję. Nie chcę się w to mieszać. Do widzenia...}{}{5}{lf6 0}{123}{lf6 1, lc1 5}
+{66}{Nie, dziękuję. Nie chcę się w to mieszać. Do widzenia...}{}{5}{lf6 1}{}{co, fl 51}
+{67}{Uch... dobra. Jak zabić Maug?}{}{-4}{}{71}{}
+{68}{Ech... Ja tego nie robić. Iść już...}{}{-4}{lf6 0}{123}{lf6 1, lc1 5}
+{69}{Ech... Ja tego nie robić. Iść już...}{}{-4}{lf6 1}{}{co, fl 51}
+{71}{Więc tak... Maug mieszkać w dużym budynku na północy Kotła... budynek nazywać się Bentley. On myśleć, że jest król Kotła... Pollock pokazać mu, kto być król...}{Więc tak... Maug mieszkać w dużym budynku na północy Kotła... budynek nazywać się Bentley. On myśleć, że jest król Kotła... Pollock pokazać mu, kto być król...}{}{}{}{}
+{72}{Rozumiem. Czy jest coś, co przydałoby się wiedzieć?}{}{5}{}{75}{}
+{73}{Uch... dobra. Jak ja tam wejść?}{}{-4}{}{75}{}
+{75}{Bentley zamknięte na wszystkie spusty. Dużo orkowe śmieci stać na straży na zewnątrz i w środku. Musisz być sprytny, chłopcze, nie robić hałas. Musisz wkraść się, bądź sprytny, ty go zabić. Kapujesz? Mam coś co ci pomóc, chłopcze... może ci pomóc nie umierać. Ty magyk czy technyk?}{Bentley zamknięte na wszystkie spusty. Dużo orkowe śmieci stać na straży na zewnątrz i w środku. Musisz być sprytna, panienko, nie robić hałas. Musisz wkraść się, bądź sprytna, ty go zabić. Kapujesz? Mam coś co ci pomóc, dziewczynko... może ci pomóc nie umierać. Ty magyk czy technyk?}{}{}{}{}
+{76}{Raczej skłaniam się w stronę technologii...  }{}{5}{}{-21}{}
+{77}{Raczej skłaniam się w stronę magii...}{}{5}{}{-26}{}
+{78}{Eee... magyk!}{}{-4}{}{-26}{}
+{79}{Teknologia! Teknologia!}{}{-4}{}{-21}{}
+{81}{Technyk, tak? Mam coś, co pomóc technyk. [Daje ci trzy przedmioty.] Użyj ich dobrze, chłopcze. Ty mieć tylko jedna szansa. Ty nie wracać dopóki Maug nie być martwym orkiem... jeżeli ja cię tu zobaczyć wcześniej, to ja sam cię zabić. Kapujesz?}{Technyk, tak? Mam coś, co pomóc technyk. [Daje ci trzy przedmioty.] Użyj ich dobrze, dziewczynko. Ty mieć tylko jedna szansa. Ty nie wracać dopóki Maug nie być martwym orkiem... jeżeli ja cię tu zobaczyć wcześniej, to ja sam cię zabić. Kapujesz?}{}{}{}{}
+{82}{Tak. A co dostanę w zamian?}{}{5}{}{89}{}
+{83}{Uch... dobra! Co ty mi dać za martwy Maug?}{}{-4}{}{89}{}
+{85}{Magyk, tak? Mam coś, co pomóc Magyk. [Daje ci trzy rzeczy.] Użyj ich dobrze, chłopcze. Ty mieć tylko jedna szansa. Ty nie wracać dopóki Maug nie być martwym orkiem... jeżeli ja cię tu zobaczyć wcześniej, to ja sam cię zabić. Kapujesz?}{Magyk, tak? Mam coś, co pomóc Magyk. [Daje ci trzy rzeczy.] Użyj ich dobrze, dziewczynko. Ty mieć tylko jedna szansa. Ty nie wracać dopóki Maug nie być martwym orkiem... jeżeli ja cię tu zobaczyć wcześniej, to ja sam cię zabić. Kapujesz?}{}{}{}{}
+{86}{Tak. A co dostanę w zamian?}{}{5}{}{89}{}
+{87}{Uch... dobra! Co ty mi dać za martwy Maug?}{}{-4}{}{89}{}
+{89}{Ty móc zatrzymać rzeczy, które ja ci dać, a jeśli wrócić żywy to dostać 1500 sztuk złoto. To wszystko, co ty dostać od Pollock, kapujesz?}{Ty móc zatrzymać rzeczy, które ja ci dać, a jeśli wrócić żywa to dostać 1500 sztuk złoto. To wszystko, co ty dostać od Pollock, kapujesz?}{}{}{}{qu1089 1}
+{90}{Zgoda.}{}{5}{ha -9}{105}{lf1 1, qu 1089 2}
+{91}{1600 i dobijemy targu.}{}{5}{ha 10, ha -13}{105}{lf2 1, qu 1089 2}
+{92}{1700, ani grosza mniej.}{}{5}{ha 14, ha -14}{105}{lf3 1, qu 1089 2}
+{93}{Nie zgodzę się na mniej niż 1800.}{}{5}{ha 15}{105}{lf4 1, qu 1089 2}
+{94}{Chyba jednak nie. Rezygnuję z tego interesu.}{}{5}{lf6 0}{123}{lf6 1, lc1 6}
+{95}{Chyba jednak nie. Rezygnuję z tego interesu.}{}{5}{lf6 1}{}{co, fl 51}
+{96}{Wolę cię po prostu zabić i zaoszczędzić sobie kłopotu...}{}{5}{}{}{co, fl 49}
+{97}{Dobra!}{}{-4}{ha -9}{105}{lf1 1, qu 1089 2}
+{98}{Ja chcieć 1600!}{}{-4}{ha 10, ha -13}{105}{lf2 1, qu 1089 2}
+{99}{Ja chcieć 1700!}{}{-4}{ha 14, ha -14}{105}{lf3 1, qu 1089 2}
+{100}{Ja chcieć 1800!}{}{-4}{ha 15}{105}{lf4 1, qu 1089 2}
+{101}{Ech... Ja to nie chcieć robić. Ja iść już...}{}{-4}{lf6 0}{123}{lf6 1, lc1 6}
+{102}{Ech... Ja to nie chcieć robić. Ja iść już...}{}{-4}{lf6 1}{}{co, fl 51}
+{103}{Ja chyba zamiast tego zabić ciebie...}{}{-4}{}{}{co, fl 49}
+{105}{Dobra, to się dogadaliśmy, chłopcze. A teraz się stąd wynosić. Tak jak mówiłem... jak zobaczyć cię, zanim Maug nieżywy, to ja sam cię zabić...}{Dobra, to się dogadaliśmy, dziewczyno. A teraz się stąd wynosić. Tak jak mówiłem... jak zobaczyć cię, zanim Maug nieżywy, to ja sam cię zabić...}{}{}{}{}
+{106}{E:}{}{5}{}{0}{lf7 1 }
+{107}{E:}{}{-4}{}{0}{lf7 1 }
+{109}{A więc. Ty wrócić. Słyszeć ty zabić Maug. Dobra robota, chłopcze.}{A więc. Ty wrócić. Słyszeć ty zabić Maug. Dobra robota, panienko.}{}{}{}{}
+{110}{Tak. Przychodzę po swoją zapłatę...}{}{5}{lf1 1}{119}{$$1500}
+{111}{Tak. Przychodzę po swoją zapłatę...}{}{5}{lf2 1}{119}{$$1600}
+{112}{Tak. Przychodzę po swoją zapłatę...}{}{5}{lf3 1}{119}{$$1700}
+{113}{Tak. Jestem tu po swoją zapłatę...}{}{5}{lf4 1}{119}{$$1800}
+{114}{Ja chcieć piniondz!}{}{-4}{lf1 1}{119}{$$1500}
+{115}{Ja chcieć piniondz!}{}{-4}{lf2 1}{119}{$$1600}
+{116}{Ja chcieć piniondz!}{}{-4}{lf3 1}{119}{$$1700}
+{117}{Ja chcieć piniondz!}{}{-4}{lf4 1}{119}{$$1800}
+{118}{}{}{}{}{}{}
+{119}{Tak... ty zasłużyć na zapłatę. Tutaj forsa. [Podaje ci ją.] Ty zrobić dobry kawał roboty, chłopcze. Ty być na zawsze członek gangu Pollocka...}{Tak... ty zasłużyć na zapłatę. Tutaj forsa. [Podaje ci ją.] Ty zrobić dobry kawał roboty, panienko. Ty być na zawsze członkini gangu Pollocka...}{}{}{}{qu1089 4, lf5 1}
+{120}{E:}{}{5}{}{0}{}
+{123}{Przykro mi, chłopcze. Nikt nie odchodzić od gang Pollocka. Jeszcze słowo o tym, a ja cię zaraz wypatroszyć. Kapujesz?}{Przykro mi, panienko. Nikt nie odchodzić od gang Pollocka. Jeszcze słowo o tym, a ja cię zaraz wypatroszyć. Kapujesz?}{}{}{}{}
+{124}{Wybacz tę obrazę. Proszę, kontynuujmy...}{}{5}{lc1 1}{32}{}
+{125}{Rozumiem. O co ci chodzi, Pollock?}{}{5}{lc1 2}{32}{}
+{126}{Zrobię wszystko, czego potrzebujesz, Pollock...}{}{5}{lc1 3}{53}{}
+{127}{Dobrze. Kojarzę pana Mauga...}{}{5}{lc1 4}{71}{}
+{128}{Powiedz mi o panu Maugu...}{}{5}{lc1 4}{63}{}
+{129}{W jaki sposób mam zabić Damiana Mauga?}{}{5}{lc1 5}{71}{}
+{130}{Dobra, dobra. Powiedz mi jeszcze raz, co dostanę w zamian...}{}{5}{lc1 6}{89}{}
+{131}{To robi się nudne, Pollock. Chyba jednak rozwalę ci czaszkę...}{}{5}{}{}{co, fl 49}
+{132}{Uch... dobra. Co ty chcieć?}{}{-4}{lc1 1}{32}{}
+{133}{Ja gotowe do robota!}{}{-4}{lc1 3}{53}{}
+{134}{Ta! Ja słyszeć o Maug...}{}{-4}{lc1 4}{71}{}
+{135}{Nie znać Maug...}{}{-4}{lc1 4}{63}{}
+{136}{Jak ja zabić Maug?}{}{-4}{lc1 5}{71}{}
+{137}{Uch... co ja dostać za martwy Maug, powtórzyć?}{}{-4}{lc1 6}{89}{}
+{138}{Ty mówić głupoty. Zaraz rozbić ci głowa i mózg...}{}{-4}{}{}{co, fl 49}
+{140}{Ty być z Klan Mauga! Zaraz cię zabić!}{Ty być z Klan Mauga! Zaraz cię zabić!}{}{}{}{}
+{142}{Ta... ja być Pollock. To imię, które ty zapamiętać, chłopcze...}{Ta... ja być Pollock. To imię, które ty zapamiętać, panienko...}{}{}{}{}
+{143}{Tak... zapewne...}{}{5}{pa 6409}{148}{}
+{144}{Tak... zapewne...}{}{5}{pa -6409}{5}{}
+{145}{Uch... dobra!}{}{-4}{pa 6409}{148}{}
+{146}{Uch... dobra!}{}{-4}{pa -6409}{5}{}
+{148}{[Podejrzliwie spogląda na Virgila.] Słuchaj... czy ja cię nie znać skądś? Pollock nigdy nie zapominać twarzy... wiedzieć, że widział gdzieś twoja. Może ty już być wcześniej w Kocioł...?}{[Podejrzliwie spogląda na Virgila.] Słuchaj... czy ja cię nie znać skądś? Pollock nigdy nie zapominać twarzy... wiedzieć, że widział gdzieś twoja. Może ty już być wcześniej w Kocioł...?}{}{}{}{}
+{149}{Virgilu...?}{}{5}{}{-13}{}
+{150}{Virgil, o czym on mówić?}{}{-4}{}{-13}{}
+{152}{Wynosić się stąd, chłopcze. Nie chcieć cię widzieć, póki Maug nie być martwy, kapujesz?}{Wynosić się stąd, panienko. Nie chcieć cię widzieć, póki Maug nie być martwy, kapujesz?}{}{}{}{}
+{153}{Zawsze ty być jeden z nas, chłopcze...}{Zawsze ty być jedna z nas, panienko...}{}{}{}{}
+

@@ -1,0 +1,33 @@
+{1}{Dzień dobry. Witam w Banku Zamglonych Wzgórz. W czym mogę dziś pomóc?}{Dzień dobry. Witam w Banku Zamglonych Wzgórz. W czym mogę dziś pomóc?}{}{}{}{}
+{2}{Jestem tylko przejazdem, dziękuję. Do widzenia.}{}{5}{}{0}{}
+{3}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{4}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{5}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{6}{Nic... cześć...}{}{-4}{}{0}{}
+{7}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{8}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{9}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
+{10}{[Na widok broni opada jej szczęka.] Dobrze... cokolwiek rozkażesz. Proszę... oto klucz do zaplecza... kombinacja do sejfu to 12-03-70! [Wręcza ci klucz i szepcze.] Tylko proszę, nie rób mi krzywdy...}{[Na widok broni opada jej szczęka.] Dobrze... cokolwiek rozkażesz. Proszę... oto klucz do zaplecza... kombinacja do sejfu to 12-03-70! [Wręcza ci klucz i szepcze.] Tylko proszę, nie rób mi krzywdy...}{}{}{}{rp-1049, rp1050}
+{11}{Dobry wybór, moja pani. A teraz siedź cicho - żegnam...}{}{5}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{12}{Dzięki, pani! Cześć!}{}{-4}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{13}{[Kasjerka patrzy na ciebie i uśmiecha się kpiąco.] Co, chcesz nas obrabować wielkim mieczem, a może rzucić zaklęcie? Słuchaj, chłopcze... wynoś się stąd natychmiast, a nawet nie powiem strażnikom, jakie głupstwa wyprawiasz.}{[Kasjerka patrzy na ciebie i uśmiecha się kpiąco.] Co, chcesz nas obrabować wielkim mieczem, a może rzucić zaklęcie? Słuchaj, dziewczyno... wynoś się stąd natychmiast, a nawet nie powiem strażnikom, jakie głupstwa wyprawiasz.}{}{}{}{}
+{14}{Rozumiem. Zatem żegnam.}{}{5}{}{0}{}
+{15}{Pożałujesz tego...}{}{5}{}{-25}{}
+{16}{Eee... Dobra. Ja teraz iść.}{}{-4}{}{0}{}
+{17}{Za to ciem rozwalić...}{}{-4}{}{-25}{}
+{18}{Straż! Straż! Ten mężczyzna mi grozi! }{Przykro mi, że muszę to zrobić. Straż! Zająć się tą kobietą!}{}{}{}{}
+{19}{}{}{}{}{}{}
+{20}{Ty tchórzliwy sukinsynu! NIKT nie tknie moich pieniędzy!}{Ty tchórzliwa dziewko! NIKT nie tknie moich pieniędzy!}{}{}{}{}
+{21}{}{}{}{}{}{}
+{22}{Złodziej! To złodziej! Pomocy! Pomocy! }{Złodziejka! To złodziejka! Pomocy! Pomocy!}{}{}{}{}
+{23}{}{}{}{}{}{}
+{24}{BARDZO dziękuję! Jesteś bohaterem! Czy mogę zrobić dla ciebie coś jeszcze?}{BARDZO dziękuję! Jesteś bohaterką! Czy mogę zrobić dla ciebie coś jeszcze?}{}{}{}{lf3 1}
+{25}{Jestem tylko przejazdem, dziękuję. Do widzenia.}{}{5}{}{0}{}
+{26}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{27}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{28}{Chcę wypłacić trochę gotówki. ŁAPY W GÓRĘ!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{29}{Nic... cześć...}{}{-4}{}{0}{}
+{30}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{31}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{32}{JA OKRADAĆ BANK! Ręce w górę!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
+

@@ -1,0 +1,33 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witam pana. Czy mogę zadać kilka pytań?}{}{5}{re 41, lf1 0}{13}{}
+{3}{Witaj. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{24}{}
+{4}{Eee... Czy mogę zadać ci kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{13}{}
+{5}{Uch... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{24}{}
+{6}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{13}{}
+{7}{Uch... ja jeszcze o coś zapytać?}{}{-4}{re 41, lf1 1}{24}{}
+{8}{Hej! To nie było miłe... Uch... ja o coś zapytać?}{}{-4}{re -40, lf1 0}{13}{}
+{9}{Uch... ja jeszcze o coś zapytać?}{}{-4}{re -40, lf1 1}{24}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{Oczywiście. Czego potrzebujesz?}{Oczywiście. Czego potrzebujesz?}{}{}{}{lf1 1}
+{14}{T:0, 6}{}{1}{}{19}{}
+{15}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{16}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{17}{R:$0, 1020-1033}{}{1}{}{19}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Czy jest jeszcze coś?}{Czy jest jeszcze coś?}{}{}{}{}
+{20}{T:0, 6}{}{1}{}{19}{}
+{21}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{22}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Oczywiście, @pcname@.}{Oczywiście, @pcname@.}{}{}{}{}
+{25}{T:0, 6}{}{1}{}{19}{}
+{26}{Kto może mnie wyszkolić do poziomu eksperckiego w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{27}{Uch... ja jeszcze o coś zapytać?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{28}{R:$0, 1020-1033}{}{1}{}{19}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Na pewno nie znajdziesz nikogo stąd! Po takie szkolenie trzeba się udać do Dernholmu albo Kaladonu. Powodzenia, proszę pana.}{Na pewno nie znajdziesz nikogo stąd! Po takie szkolenie trzeba się udać do Dernholmu albo Kaladonu. Powodzenia, proszę pani.}{}{}{}{lf3 1}
+{31}{K:}{}{1}{}{19}{}
+{32}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,89 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj. Czy mogę cię o coś zapytać?}{}{5}{lf1 0, re 41}{25}{}
+{3}{Czy zawsze w taki sposób witasz swoich potencjalnych "gości"?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Witaj. Czy mogę cię o coś zapytać?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Emm... Ja móc ci zadać pytanie?}{}{5}{lf1 1, re -40}{25}{}
+{14}{Kto ty być?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{Kto ty być, niedobry ty?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{Ja o coś zapytać?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Uch... Ja o coś zapytać?}{}{-4}{lf1 1, re -40}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{[Z wyraźnym sarkazmem] Ha! Gość! ...Nie lubimy tu takich jak ty, panie...}{[Z wyraźnym sarkazmem] Ha! Gość! ...Nie lubimy tu takich jak ty, panienko...}{}{}{}{}
+{20}{Uch... "Mam" monety...}{}{5}{}{76}{}
+{21}{Cóż! Z pewnością gdzie indziej docenią moje pieniądze! Żegnaj!}{}{5}{}{0}{}
+{22}{Uch... Ja mieć moneta...}{}{-4}{}{76}{}
+{23}{Phi! Ja wtedy zanieść moneta gdzie indziej!}{}{-4}{}{0}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{Czego chcesz?}{Czego chcesz?}{}{}{}{lf1 1}
+{26}{Poproszę o łóżko na noc.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{27}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{28}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{29}{Ja tu zostać jedna noc?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{30}{Ja dostać łóżko na tydzień?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{31}{Ja dostać łóżko na tydzień?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{32}{Chcę uzyskać stopień Eksperta w kradzieży kieszonkowej.}{}{5}{tr5 -1}{35}{et5 86}
+{33}{Uch... Ja chcieć być ekspert od kradzież kiszonkowa.}{}{-4}{tr5 -1}{35}{et5 86}
+{34}{E:}{}{1}{}{0}{}
+{35}{Czy chcesz coś jeszcze?}{Czy chcesz coś jeszcze?}{}{}{}{}
+{36}{Poproszę o łóżko na noc.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{37}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{38}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{39}{Ja tu zostać jedna noc?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{40}{Ja dostać łóżko na tydzień?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{41}{Ja dostać łóżko na tydzień?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{42}{Chcę uzyskać stopień Eksperta w kradzieży kieszonkowej.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{43}{Uch... Ja chcieć być ekspert od kradzież kiszonkowa.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{Cena to 13 monet. Bierzesz albo nie, kolego...}{Cena to 13 monet. Bierzesz albo nie, panienko...}{}{}{}{}
+{46}{Proszę bardzo. [Wręcz mu monety]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{47}{[Rozglądając się] To trochę drogo... ale trzymaj. [Wręcz mu monety]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{48}{Uch... dobra. [Wręcz mu monety]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{49}{Za to! To dużo... [Westchnienie] Proszę. [Wręcz mu monety]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{50}{K:}{}{1}{}{35}{}
+{51}{F:}{}{1}{}{0}{re-2}
+{52}{Poszczęściło ci się w dokach, co? Pewnie fajnie jest mieć tyle pieniędzy. Hmm... [Przez chwilę intensywnie się zastanawia] Nigdy nie byłem dobry w bardziej skomplikowanych obliczeniach... Pomyślmy... [Myśli jeszcze chwilę] Pełen tydzień kosztowałby cię 67 monet.}{Poszczęściło ci się w dokach, co? Pewnie fajnie jest mieć tyle pieniędzy. Hmm... [Przez chwilę intensywnie się zastanawia] Nigdy nie byłem dobry w bardziej skomplikowanych obliczeniach... Pomyślmy... [Myśli jeszcze chwilę] Pełen tydzień kosztowałby cię 67 monet.}{}{}{}{}
+{53}{Masz. [wręcz mu monety]}{}{5}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
+{54}{Uch... Dzięki. [wręcz mu monety]}{}{-4}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
+{55}{K:}{}{1}{}{35}{}
+{56}{F:}{}{1}{}{0}{re-2}
+{57}{Poszczęściło ci się w dokach, co? Pewnie fajnie jest mieć tyle pieniędzy. Hmm... [Przez chwilę intensywnie się zastanawia] Nigdy nie byłem dobry w bardziej skomplikowanych obliczeniach... Pomyślmy... [Myśli jeszcze chwilę] Pełen tydzień kosztowałby cię 90 monet.}{Poszczęściło ci się w dokach, co? Pewnie fajnie jest mieć tyle pieniędzy. Hmm... [Przez chwilę intensywnie się zastanawia] Nigdy nie byłem dobry w bardziej skomplikowanych obliczeniach... Pomyślmy... [Myśli jeszcze chwilę] Pełen tydzień kosztowałby cię 90 monet.}{}{}{}{}
+{58}{Dziękuję, oto pieniądze. [Wręcz mu monety]}{}{5}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
+{59}{Uch... Dzięki. [Wręcz mu monety]}{}{-4}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
+{60}{K:}{}{1}{}{35}{}
+{61}{F:}{}{1}{}{0}{re-2}
+{62}{Dobra. Zajmij sobie jedną z wolnych prycz. Za te pieniądze śpisz tylko jedną noc. Tylko pamiętaj... w mojej gospodzie nie znoszę bijatyk ani kradzieży, jasne? Nie wtrącaj się w cudze sprawy, a nic złego się nie stanie.}{Dobra. Zajmij sobie jedną z wolnych prycz. Za te pieniądze śpisz tylko jedną noc. Tylko pamiętaj... w mojej gospodzie nie znoszę bijatyk ani kradzieży, jasne? Nie wtrącaj się w cudze sprawy, a nic złego się nie stanie.}{}{}{}{}
+{63}{Dziękuję.}{}{5}{}{0}{}
+{64}{Uch... Dzięki.}{}{-4}{}{0}{}
+{65}{K:}{}{1}{}{35}{}
+{66}{Chcę uzyskać stopień Eksperta w kradzieży kieszonkowej.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{67}{Uch... Ja chcieć być ekspert od kradzież kiszonkowa.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Dobra. Zajmij sobie jedną z wolnych prycz. Opłaciłeś siedem noclegów. Tylko pamiętaj... w mojej gospodzie nie znoszę bijatyk ani kradzieży, jasne? Nie wtrącaj się w cudze sprawy, a nic złego się nie stanie.}{Dobra. Zajmij sobie jedną z wolnych prycz. Opłaciłaś siedem noclegów. Tylko pamiętaj... w mojej gospodzie nie znoszę bijatyk ani kradzieży, jasne? Nie wtrącaj się w cudze sprawy, a nic złego się nie stanie.}{}{}{}{}
+{70}{Dziękuję.}{}{5}{}{0}{}
+{71}{Uch... Dzięki.}{}{-4}{}{0}{}
+{72}{K:}{}{1}{}{35}{}
+{73}{Chcę uzyskać stopień Eksperta w kradzieży kieszonkowej.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{74}{Uch... Ja chcieć być ekspert od kradzież kiszonkowa.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Cóż! W takim przypadku... Co mogę dla ciebie zrobić?}{Cóż! W takim przypadku... Co mogę dla ciebie zrobić?}{}{}{}{}
+{77}{Poproszę o łóżko na noc.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{78}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{79}{Ile kosztuje pobyt przez tydzień?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{80}{Ja tu zostać jedna noc?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{81}{Ja dostać łóżko na tydzień?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{82}{Ja dostać łóżko na tydzień?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{83}{Chcę uzyskać stopień Eksperta w kradzieży kieszonkowej.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{84}{Uch... Ja chcieć być ekspert od kradzież kiszonkowa.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Tia. Mogę to zrobić... Ale chcę 500 monet za naukę. Masz tyle?}{Tia. Mogę to zrobić... Ale chcę 500 monet za naukę. Masz tyle?}{}{}{}{}
+{87}{Tak. Oto monety. [Wręcz mu monety]}{}{5}{$$500}{92}{}
+{88}{Muszę wpierw zebrać jeszcze trochę monet. Wkrótce tu wrócę.}{}{5}{$$-499}{0}{}
+{89}{Uch... dobra. Oto moneta. [Wręcz mu monety]}{}{-4}{$$500}{92}{}
+{90}{Ja nie mam moneta. Ja wrócę.}{}{-4}{$$-499}{0}{}
+{91}{F:}{}{1}{}{0}{}
+{92}{[Wygląda na zaskoczonego.] Hej, koleś, dzięki. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności, a następnie pokazuje ci pewne nowe techniki.] No, już. Od teraz możesz się uważać za eksperta w kradzieży kieszonkowej. Jeśli kiedyś zechcesz zostać mistrzem, musisz się spotkać z Sammim White'em. Kręci się gdzieś nieopodal Stacji Metra.}{[Wygląda na zaskoczonego.] Hej, panienko, dzięki. [Przez kilka chwil ocenia twoje dotychczasowe umiejętności, a następnie pokazuje ci pewne nowe techniki.] No, już. Od teraz możesz się uważać za ekspertkę w kradzieży kieszonkowej. Jeśli kiedyś zechcesz zostać mistrzynią, musisz się spotkać z Sammim White'em. Kręci się gdzieś nieopodal Stacji Metra.}{}{}{}{$$-500, tr5 2, ru2160}
+{93}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{94}{K:}{}{1}{}{35}{}
+{95}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{96}{E:}{}{1}{}{0}{}
+

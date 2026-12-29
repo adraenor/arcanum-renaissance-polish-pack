@@ -1,0 +1,65 @@
+{1}{Jeszcze nie. Powiem ci, kiedy będzie bezpiecznie.}{Jeszcze nie. Powiem ci, kiedy będzie bezpiecznie.}{}{}{}{ }
+{2}{Dobra, tu możemy rozmawiać.}{Dobra, tu możemy rozmawiać.}{}{}{}{lf1 1 }
+{3}{Co tu się dzieje? Kim ty jesteś?}{}{5}{}{95}{ }
+{12}{Cóż, może to zabrzmi dziwnie, ale przybyłem do Tarantu, by odzyskać czaszki bliźniąt syjamskich Ren'ar. Ich czaszki są dowodem, że... cóż, opowiem ci wszystko, jeśli mi je przyniesiesz.}{Cóż, może to zabrzmi dziwnie, ale przybyłem do Tarantu, by odzyskać czaszki bliźniąt syjamskich Ren'ar. Ich czaszki są dowodem, że... cóż, opowiem ci wszystko, jeśli mi je przyniesiesz.}{}{}{}{qu1154 1 }
+{13}{Już je mam. Oto one. [Podaj mu je.]}{}{5}{in5629}{22}{in5629, qu1154 4 }
+{14}{Udało mi się je znaleźć, ale już ktoś inny je ode mnie dostał.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{15}{Gdzie mogę znaleźć te czaszki?}{}{5}{}{60}{ }
+{21}{Muszę jeszcze nad tym pomyśleć. Do widzenia.}{}{5}{}{0}{ }
+{22}{Ha! Cóż za niewiarygodne szczęście! Przepraszam, że wcześniej w ciebie wątpiłem.}{Ha! Cóż za niewiarygodne szczęście! Przepraszam, że wcześniej w ciebie wątpiłem.}{}{}{}{ }
+{23}{Teraz powiesz mi chyba, o co tu chodzi?}{}{5}{}{160}{ }
+{30}{Co? Komu je dałeś?}{Co? Komu je dałaś?}{}{}{}{ }
+{31}{Doktorowi Gershwinowi, temu frenologowi.}{}{5}{}{40}{ }
+{40}{Frenolog? Cholera! Jeśli zna się choć trochę na swoim fachu, zorientuje się, że z tymi czaszkami coś jest nie tak!}{Frenolog? Cholera! Jeśli zna się choć trochę na swoim fachu, zorientuje się, że z tymi czaszkami coś jest nie tak!}{}{}{}{ }
+{41}{Dziwnego? Co masz na myśli?}{}{5}{}{50}{ }
+{50}{Bliźnięta były częścią dziwacznego, wynaturzonego eksperymentu hodowlanego... ale teraz nie w tym rzecz. Muszę odzyskać te czaszki! Myślisz, że mógłbyś je dla mnie zdobyć?}{Bliźnięta były częścią dziwacznego, wynaturzonego eksperymentu hodowlanego... ale teraz nie w tym rzecz. Muszę odzyskać te czaszki! Myślisz, że mogłabyś je dla mnie zdobyć?}{}{}{}{ }
+{51}{Mogę spróbować.}{}{5}{}{0}{qu1154 2, fl 59}
+{58}{Muszę to przemyśleć. Do widzenia.}{}{5}{}{0}{ }
+{59}{Dobrze! Będę tu czekał...}{Dobrze! Będę tu czekał...}{}{}{}{ }
+{60}{Cóż, tu zaczynają się schody. Czaszki pochowano w mauzoleum na cmentarzu w Tarancie, ale kiedy poszedłem ich szukać, już ich tam nie było.}{Cóż, tu zaczynają się schody. Czaszki pochowano w mauzoleum na cmentarzu w Tarancie, ale kiedy poszedłem ich szukać, już ich tam nie było.}{}{}{}{ }
+{61}{Więc gdzie mam ich szukać?}{}{5}{}{70}{ }
+{70}{Nie wiem. Myślę, że nadal są w Tarancie, w jakimś magazynie, czekając na wysyłkę.}{Nie wiem. Myślę, że nadal są w Tarancie, w jakimś magazynie, czekając na wysyłkę.}{}{}{}{ }
+{71}{Dobrze, podejmę się tego. Wrócę z czaszkami.}{}{5}{}{0}{qu1154 2 }
+{79}{Muszę jeszcze nad tym pomyśleć. Do widzenia.}{}{5}{}{0}{ }
+{80}{Jakie masz nowiny?}{Jakie masz nowiny?}{}{}{}{ }
+{81}{Poszukam dla ciebie tych czaszek. Gdzie one mogą być?}{}{5}{qu1154 1, qb1069 2}{60}{qu1154 2 }
+{82}{Jeszcze nie udało mi się znaleźć czaszek.}{}{5}{qu1154 2, ni5629, gf2604 0}{0}{fl 105}
+{84}{Przynoszę ci te czaszki. [Podaj mu je.]}{}{5}{qa1154 1, qb1154 3, in5629}{150}{in5629, qu1154 4 }
+{85}{Zaniosę dla ciebie czaszki do Tyrona. Gdzie on jest?}{}{5}{qu1155 1}{190}{in-5629, qu1155 2 }
+{86}{Tyrona nie ma w Czarnokorzeniu.}{}{5}{gf2605 0, lf2 0, qu1155 2, gf2603 1}{130}{lf2 1 }
+{87}{Jeszcze nie udało mi się znaleźć Tyrona.}{}{5}{gf2605 0, lf2 1}{0}{fl 119}
+{88}{Nie mogę odzyskać czaszek od doktora Gershwina.}{}{5}{gf2602 1, ni5629}{120}{ }
+{89}{Chcę się dowiedzieć, w co właściwie przyszło mi się wplątać...}{}{5}{qu1154 0}{12}{ }
+{90}{Udało mi się znaleźć czaszki, ale już ktoś inny je ode mnie dostał.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{91}{Nie powiodło mi się odnalezienie czaszek, ale udało mi się porozmawiać z Tyronem w...}{}{5}{ni5629, gf2605 1, lf2 1, qb1069 3}{210}{ }
+{94}{E:}{}{1}{}{0}{ }
+{95}{Nie mogę ci udzielić tych odpowiedzi... jeszcze nie. Wystarczy powiedzieć, że jestem częścią czegoś, czego... cóż, nawet sam nie znam w pełni. Tak jest bezpieczniej, na wypadek gdybym wpadł... ale wiem parę rzeczy, którymi mogę się z tobą podzielić, jeśli udowodnisz mi, że można ci zaufać. Wygląda na to, że teraz, gdy ujawniono moją obecność tutaj, będę potrzebował twojej pomocy.}{Nie mogę ci udzielić tych odpowiedzi... jeszcze nie. Wystarczy powiedzieć, że jestem częścią czegoś, czego... cóż, nawet sam nie znam w pełni. Tak jest bezpieczniej, na wypadek gdybym wpadł... ale wiem parę rzeczy, którymi mogę się z tobą podzielić, jeśli udowodnisz mi, że można ci zaufać. Wygląda na to, że teraz, gdy ujawniono moją obecność tutaj, będę potrzebował twojej pomocy.}{}{}{}{lf1 1 }
+{96}{W jaki sposób mam to zrobić?}{}{5}{}{12}{ }
+{104}{Nie interesuje mnie ta cała historia. Do widzenia.}{}{5}{}{0}{ }
+{105}{Cóż, próbuj dalej... to niezwykle ważne.}{Cóż, próbuj dalej... to niezwykle ważne.}{}{}{}{ }
+{119}{Proszę, nie przestawaj go szukać. Musi koniecznie otrzymać te czaszki.}{Proszę, nie przestawaj go szukać. Musi koniecznie otrzymać te czaszki.}{}{}{}{ }
+{120}{Musisz użyć wszelkich koniecznych środków, by przekonać go do oddania ci czaszek. Nie wolno nikomu stanąć na drodze tego dochodzenia!}{Musisz użyć wszelkich koniecznych środków, by przekonać go do oddania ci czaszek. Nie wolno nikomu stanąć na drodze tego dochodzenia!}{}{}{}{ }
+{121}{"Wszelkich" środków?}{}{5}{}{0}{fl 129}
+{128}{E:}{}{1}{}{0}{ }
+{129}{Tak powiedziałem i to dokładnie miałem na myśli. WSZELKICH środków.}{Tak powiedziałem i to dokładnie miałem na myśli. WSZELKICH środków.}{}{}{}{ }
+{130}{Nie ma? Czy znalazłeś coś należącego do niego?}{Nie ma? Czy znalazłaś coś należącego do niego?}{}{}{}{ }
+{131}{Notkę z napisem: "Kruk jest w niebezpieczeństwie".}{}{5}{}{140}{ }
+{140}{Hmm. Tego się obawiałem. Są bliżej nas, niż sądziłem. Tak blisko, że nawet nie zaszyfrował w tej notce informacji o swoim nowym miejscu pobytu...}{Hmm. Tego się obawiałem. Są bliżej nas, niż sądziłem. Tak blisko, że nawet nie zaszyfrował w tej notce informacji o swoim nowym miejscu pobytu...}{}{}{}{ru2211 }
+{141}{Co mam teraz robić?}{}{5}{}{0}{fl 119}
+{150}{Wspaniale! To właśnie przełom, na który czekaliśmy.}{Wspaniale! To właśnie przełom, na który czekaliśmy.}{}{}{}{ }
+{151}{Teraz powiesz mi chyba, o co tu chodzi?}{}{5}{}{160}{ }
+{160}{Mogę ci powiedzieć, co sam wiem, a o reszcie opowie ci niejaki Arthur Tyron.}{Mogę ci powiedzieć, co sam wiem, a o reszcie opowie ci niejaki Arthur Tyron.}{}{}{}{ }
+{161}{Mów dalej, proszę.}{}{5}{}{170}{ }
+{170}{Kilka lat temu potajemnie rozpoczęto osobliwe eksperymenty hodowlane, które z czasem miały zmienić układ sił tutaj, w Tarancie. Bliźnięta Ren'ar były pierwszym zdolnym do życia potomstwem uzyskanym w tych eksperymentach. Ich czaszki to zaledwie pierwsze ogniwo w długim łańcuchu dowodów, które zbieramy, by ich wszystkich zdemaskować!}{Kilka lat temu potajemnie rozpoczęto osobliwe eksperymenty hodowlane, które z czasem miały zmienić układ sił tutaj, w Tarancie. Bliźnięta Ren'ar były pierwszym zdolnym do życia potomstwem uzyskanym w tych eksperymentach. Ich czaszki to zaledwie pierwsze ogniwo w długim łańcuchu dowodów, które zbieramy, by ich wszystkich zdemaskować!}{}{}{}{ }
+{171}{Kto to wszystko robi? Jaki był cel tych eksperymentów?}{}{5}{}{180}{ }
+{180}{Powiedziałem ci już wszystko, na co mogę się odważyć... Tyron powie ci resztę. Potrzebuję, żebyś zaniósł mu te czaszki, jeśli zechcesz. Szukanie go osobiście byłoby dla mnie zbyt niebezpieczne...}{Powiedziałem ci już wszystko, na co mogę się odważyć... Tyron powie ci resztę. Potrzebuję, żebyś zaniosła mu te czaszki, jeśli zechcesz. Szukanie go osobiście byłoby dla mnie zbyt niebezpieczne...}{}{}{}{qu1155 1 }
+{181}{Zgoda, zrobię to.}{}{5}{gf2605 0}{190}{in-5629, qu1155 2 }
+{182}{Mam już za sobą rozmowę z nim. Jest w...}{}{5}{gf2605 1}{200}{in-5629, qu1155 2 }
+{189}{Nie mam ochoty dalej się w to mieszać. Do widzenia.}{}{5}{}{0}{ }
+{190}{Dobrze! Z tego, co wiem, ostatnio był w Czarnokorzeniu. Może tam go znajdziesz.}{Dobrze! Z tego, co wiem, ostatnio był w Czarnokorzeniu. Może tam go znajdziesz.}{}{}{}{mm3 }
+{191}{W porządku. Ruszam w drogę.}{}{5}{}{0}{ }
+{200}{[Przerywa ci w pół słowa.] Nie chcę wiedzieć - tak będzie lepiej. Proszę, jak najszybciej zanieś mu czaszki... [Wygląda na zmartwionego.] Jeśli tobie udało się go odnaleźć, to im też mogło się udać.}{[Przerywa ci w pół słowa.] Nie chcę wiedzieć - tak będzie lepiej. Proszę, jak najszybciej zanieś mu czaszki... [Wygląda na zmartwionego.] Jeśli tobie udało się go odnaleźć, to im też mogło się udać.}{}{}{}{ }
+{201}{Ruszam więc w drogę.}{}{5}{}{0}{ }
+{210}{[Przerywa ci w pół słowa.] Nie chcę wiedzieć - tak będzie lepiej. Musisz znaleźć te czaszki jak najszybciej... [Wygląda na zmartwionego.] Jeśli tobie udało się go odnaleźć, to im też mogło się udać.}{[Przerywa ci w pół słowa.] Nie chcę wiedzieć - tak będzie lepiej. Musisz znaleźć te czaszki jak najszybciej... [Wygląda na zmartwionego.] Jeśli tobie udało się go odnaleźć, to im też mogło się udać.}{}{}{}{ }
+{211}{Ruszam więc w drogę.}{}{5}{}{0}{ }
+

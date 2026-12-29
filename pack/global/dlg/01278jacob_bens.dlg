@@ -1,0 +1,121 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Kim jesteś?}{}{5}{re 41, lf1 0}{30}{}
+{3}{Nie bardzo mi się podoba twój ton, pijanico...}{}{5}{re -40}{25}{re +10}
+{4}{Proszę pana! Nie zrobiłem nic, aby pana obrazić! Czy nie moglibyśmy porozmawiać?}{}{5}{re -40}{17}{re +10}
+{5}{Czy mogę z tobą chwilę porozmawiać, Jacobie?}{}{5}{lf1 1, lf3 0, lf4 0}{17}{}
+{6}{Witaj, Jacobie Bens. Pomówmy znów o twojej ofercie...}{}{5}{lf1 1, lf3 1}{85}{}
+{7}{Jeszcze nie włamałem się do sejfu w banku, Jacobie...}{}{5}{qu1059 2, gf2106 0}{}{fl 112}
+{8}{Jacobie, zadanie wykonane, ale trochę brakuje mi gotówki...}{}{5}{$$-249, gf2106 1, qu1059 2}{93}{}
+{9}{Wróciłem z twoimi pieniędzmi, Jacobie... Masz, weź je...}{}{5}{$$250, gf2106 1, qu1059 2}{108}{$$-250}
+{10}{Eee... kto ty?}{}{-4}{lf1 0}{30}{}
+{11}{Eee... cześć, Jakob! Ja chcieć pogadać...}{}{-4}{lf1 1, lf3 0, lf4 0}{17}{}
+{12}{Cześć, Jakob! Ja chcieć pomówić o napad na bank...}{}{-4}{lf1 1, lf3 1}{85}{}
+{13}{Ja wciąż nie ukraść pieniądze, Jakob!}{}{-4}{qu1059 2, gf2106 0}{}{fl 112}
+{14}{Ja już obrabować bank, Jakob, ale nie mieć dość złota...}{}{-4}{$$-249, gf2106 1, qu1059 2}{93}{}
+{15}{Masz piniondz, Jakob!}{}{-4}{$$250, gf2106 1, qu1059 2}{108}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{[Patrzy na ciebie podejrzliwie. Potem wypija kolejny łyk piwa.] Może jednak i mamy o czym pogadać, nieznajomy. Szukasz roboty? Chcesz szybko zarobić trochę grosza?}{[Patrzy na ciebie podejrzliwie. Potem wypija kolejny łyk piwa.] Może jednak i mamy o czym pogadać, kobieto. Szukasz roboty? Chcesz szybko zarobić trochę grosza?}{}{}{}{}
+{18}{A pan nazywa się...?}{}{5}{lf1 0}{30}{}
+{19}{Eee... Kto ty?}{}{-4}{lf1 0}{30}{}
+{20}{Pewnie. Zawsze szukam roboty...}{}{5}{}{47}{}
+{21}{Taaa! Piniondz!}{}{-4}{}{47}{}
+{22}{Nie chcę mieć nic do czynienia z wami, pijanicami...}{}{5}{}{39}{re -5}
+{23}{Chiba nie. Ty pijany i śmierdzieć... ja cię nie lubić...}{}{-4}{}{39}{re -5}
+{24}{E:}{}{1}{}{0}{}
+{25}{[Przygląda ci się przez chwilę, po czym ustępuje.] Przepraszam. Musiałem cię pomylić z innym mężczyzną. Ale może mimo wszystko mamy coś do obgadania...}{[Przygląda ci się przez chwilę, po czym ustępuje.] Przepraszam. Musiałem cię pomylić z inną kobietą. Ale może mimo wszystko mamy coś do obgadania...}{}{}{}{}
+{26}{Tak też sądzę. Kim pan jest...?}{}{5}{lf1 0}{30}{}
+{27}{Może. Mów szybko.}{}{5}{}{47}{re +5}
+{28}{Chyba nie obchodzi mnie nic, co mógłbyś mi powiedzieć.}{}{5}{}{39}{re -5}
+{29}{E:}{}{5}{}{0}{}
+{30}{Nazywam się Jacob Bens. Z reguły nie strzępię pyska dla obcych, ale wyglądasz na mężczyznę, którego mogę potrzebować...}{Nazywam się Jacob Bens. Z reguły nie strzępię pyska dla obcych, ale wyglądasz na kobietę, której mogę potrzebować...}{}{}{}{lf1 1}
+{31}{Hmm. Może. Mów szybko...}{}{5}{}{47}{re +5}
+{32}{Chyba nie obchodzi mnie nic, co mógłbyś mi powiedzieć.}{}{5}{}{39}{re -5}
+{33}{E:}{}{5}{}{0}{}
+{34}{Eee... Co ty potrzebować, Jakob?}{}{-4}{}{47}{re +5}
+{35}{E:}{}{-4}{}{0}{}
+{39}{Naprawdę? [Przenosi wzrok z ciebie na swój kufel.] Pewnie masz rację, panie Obcy. Z pewnością nie mam nic ciekawego do powiedzenia komuś takiemu jak pan...}{Naprawdę? [Przenosi wzrok z ciebie na swój kufel.] Pewnie masz rację, pani Obca. Z pewnością nie mam nic ciekawego do powiedzenia komuś takiemu jak pani...}{}{}{}{}
+{40}{Może jednak mamy coś do obgadania...}{}{5}{}{47}{re +5}
+{41}{Nie zapomnij tego, pijanico. Miłego dnia...}{}{5}{}{}{lf2 1, fl 45}
+{42}{Eee... może my jednak POGADAĆ...}{}{-4}{}{47}{re +5}
+{43}{Ja mówić, że ja cię nie lubić, śmierdziel. Cześć...}{}{-4}{}{}{lf2 1, fl 45}
+{45}{[Przygaszony gapi się w swój kufel.] Twój wybór, nieznajomy. Ale nie nachodź więcej starego Jacoba...}{[Przygaszony gapi się w swój kufel.] Twój wybór, nieznajoma. Ale nie nachodź więcej starego Jacoba...}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{Lubię mężczyznę, który słyszy, kiedy okazja puka do drzwi. Posłuchaj, nieznajomy, i dopilnuj, żeby to zostało między nami...}{[Mruga do ciebie.] Lubię kobietę, która słyszy, kiedy okazja puka do drzwi. Powiem ci coś, ale dopilnuj, żeby to zostało między nami...}{}{}{}{}
+{48}{No już, mów...}{1}{5}{}{51}{}
+{49}{Ręce przy sobie i mów...}{0}{5}{}{51}{}
+{50}{Eeee... że co?}{}{-4}{}{51}{}
+{51}{[Zniża głos, pochylając się ku tobie.] Powiem krótko. Uważasz się za złodzieja, nieznajomy?}{[Zniża głos, pochylając się ku tobie.] Powiem krótko. Uważasz się za złodziejkę?}{}{}{}{}
+{52}{Jestem człowiekiem o wielu talentach, przyjacielu. Mów dalej...}{1}{5}{}{57}{re +5}
+{53}{Jestem kobietą, która wie, jak otworzyć zamek...}{0}{5}{}{57}{re +5}
+{54}{Chyba nie jestem osobą, której szukasz. Do widzenia...}{}{5}{}{0}{re -5}
+{55}{Pewnie! Ja umieć robić złodziejskie rzeczy!}{}{-4}{}{57}{}
+{56}{E:}{}{-4}{}{0}{}
+{57}{[Uśmiecha się i rozgląda, a z brody skapuje mu piwo.] Wiedziałem, że dobrze cię oceniłem. Słuchaj... Nie jestem złodziejem, ale mam pewne informacje, które mogą nas obu uczynić bogatymi...}{[Uśmiecha się i rozgląda, a z brody skapuje mu piwo.] Wiedziałem, że dobrze cię oceniłem. Słuchaj... Nie jestem złodziejem, ale mam pewne informacje, które mogą nas oboje uczynić bogatymi...}{}{}{}{}
+{58}{Słucham...}{}{5}{}{60}{}
+{59}{Taaa! Bogaty!}{}{-4}{}{60}{}
+{60}{W mieście jest bank, a wczoraj zdeponowano w nim pieniądze na wypłaty w kopalni Bessie Toone. W tej chwili w sejfie jest co najmniej 500 sztuk złota. [Sięga do kieszeni i wyciąga świstek papieru.] Oto kombinacja otwierająca sejf. Czy to jasne, nieznajomy?}{W mieście jest bank, a wczoraj zdeponowano w nim pieniądze na wypłaty w kopalni Bessie Toone. W tej chwili w sejfie jest co najmniej 500 sztuk złota. [Sięga do kieszeni i wyciąga świstek papieru.] Oto kombinacja otwierająca sejf. Czy to jasne, nieznajoma?}{}{}{}{}
+{61}{Jak najbardziej, mój drogi. A gdzie haczyk?}{}{5}{gf2482 0}{67}{}
+{62}{Ja myśleć, że... eee... he?}{}{-4}{gf2482 0}{67}{}
+{63}{To już zrobione...}{}{5}{gf2482 1}{}{lf6 1, fl 135}
+{64}{Ja już mieć piniondz!}{}{-4}{gf2482 1}{}{lf6 1, fl 135}
+{65}{Nie mówmy już o tym. Żegnam pana...}{}{5}{}{0}{}
+{66}{Eee... ja teraz iść. Cześć...}{}{-4}{}{0}{}
+{67}{Oto, co zrobimy... łup dzielimy po połowie. Mówi się, że Gang Bowena napadnie na bank lada chwila, więc lepiej (beknięcie) zrób to jak najszybciej. A jeśli dowiem się, że próbujesz (czknięcie) zmyć się z miasta, napuszczę na ciebie starego doktorka...}{Oto, co zrobimy... łup dzielimy po połowie. Mówi się, że Gang Bowena napadnie na bank lada chwila, więc lepiej (beknięcie) zrób to jak najszybciej. A jeśli dowiem się, że próbujesz (czknięcie) zmyć się z miasta, napuszczę na ciebie starego doktorka...}{}{}{}{}
+{68}{Już się rozprawiłem z chłopakami Bowena...}{}{5}{qu1060 4}{130}{}
+{69}{Ja już zabić Bowenów w banku!}{}{-4}{qu1060 4}{130}{}
+{71}{Kim jest "doktorek"?}{}{5}{}{78}{}
+{72}{Gang Bowena?}{}{1}{}{113}{}
+{73}{Rozumiem. Myślę, że możemy się dogadać, Jacobie.}{}{5}{}{85}{}
+{74}{Zobaczymy. Może pomówimy o tym później...}{}{5}{}{0}{lf3 1 }
+{75}{Kto dok-torek?}{}{-4}{}{78}{}
+{76}{Tak! Ja ukraść pieniądze z bank!}{}{-4}{}{85}{}
+{77}{Może... my pomówić później...}{}{-4}{}{0}{lf3 1 }
+{78}{Doktorek? Stary Doktor Roberts to jedyny prawdziwy stróż prawa w okolicy... Wszyscy wiedzą, że posterunkowy Owens jest zbyt wielkim tchórzem, żeby cokolwiek zrobić... Jeśli ktoś potrzebuje czegoś związanego z prawem, to idzie do doktora Robertsa, a ten pomaga mu, jeśli akurat ma na to ochotę. Z pewnością sam trzyma pieniądze w banku, więc zainteresowałoby go, gdyby ktoś go próbował okraść...}{Doktorek? Stary Doktor Roberts to jedyny prawdziwy stróż prawa w okolicy... Wszyscy wiedzą, że posterunkowy Owens jest zbyt wielkim tchórzem, żeby cokolwiek zrobić... Jeśli ktoś potrzebuje czegoś związanego z prawem, to idzie do doktora Robertsa, a ten pomaga mu, jeśli akurat ma na to ochotę. Z pewnością sam trzyma pieniądze w banku, więc zainteresowałoby go, gdyby ktoś go próbował okraść...}{}{}{}{}
+{79}{Gang Bowena?}{}{5}{}{113}{}
+{80}{Rozumiem. A zatem jakie są warunki naszej umowy, Jacobie?}{}{5}{}{85}{}
+{81}{Muszę to przemyśleć. Wrócę tu...}{}{5}{}{0}{lf3 1 }
+{82}{Kto Gang Bowena?}{}{-4}{}{113}{}
+{83}{Eee... ja się bać. Co ja teraz robić?}{}{-4}{}{85}{}
+{84}{Ja to przemyśleć... My pomówić później...}{}{-4}{}{0}{lf3 1 }
+{85}{Dobra. Daję ci kombinację otwierającą sejf, a ty włamujesz się do banku i kradniesz pieniądze na wypłaty. Spotykasz się ze mną tutaj przed południem następnego dnia i dajesz mi moje 250 sztuk złota. Jeśli nie zobaczę tu twojej twarzy (czknięcie), idę prosto do Robertsa i mówię mu, kto ukradł jego pieniądze...}{Dobra. Daję ci kombinację otwierającą sejf, a ty włamujesz się do banku i kradniesz pieniądze na wypłaty. Spotykasz się ze mną tutaj przed południem następnego dnia i dajesz mi moje 250 sztuk złota. Jeśli nie zobaczę tu twojej twarzy (czknięcie), idę prosto do Robertsa i mówię mu, kto ukradł jego pieniądze...}{}{}{}{qu1059 1}
+{86}{Umowa stoi.}{}{5}{}{90}{lf3 0, lf4 1, qu1059 2}
+{87}{Może... Wrócę tu... Do widzenia...}{}{5}{}{0}{lf3 1 }
+{88}{Pewnie!}{}{-4}{}{90}{lf3 0, lf4 1, qu1059 2}
+{89}{Ja to przemyśleć... My pomówić później...}{}{-4}{}{0}{lf3 1 }
+{90}{Dobrze, dobrze. [Wręcza ci świstek papieru.] Będę tu czekał do południa następnego dnia po wykonaniu zadania. (Beknięcie). Nie próbuj mnie wykiwać, nieznajomy...}{Dobrze, dobrze. [Wręcza ci świstek papieru.] Będę tu czekał do południa następnego dnia po wykonaniu zadania. (Beknięcie). Nie próbuj mnie wykiwać, nieznajoma...}{}{}{}{in -5218, gf2126 1}
+{91}{Do zobaczenia, Jacobie.}{}{5}{}{0}{}
+{92}{Cześć, Jake!}{}{-4}{}{0}{}
+{93}{Co? [Syczy pod nosem.] Radzę ci czym prędzej znaleźć te pieniądze, przyjacielu. W przeciwnym razie wiesz, komu złożę przyjacielską wizytę. Rozumiesz, o co mi chodzi?}{Co? [Syczy pod nosem.] Radzę ci czym prędzej znaleźć te pieniądze, przyjaciółko. W przeciwnym razie wiesz, komu złożę przyjacielską wizytę. Rozumiesz, o co mi chodzi?}{}{}{}{}
+{94}{Oczywiście. W takim razie idę.}{}{5}{}{0}{}
+{95}{Chyba zmieniłem zdanie. Nie można ci ufać, Bens...}{}{5}{}{98}{re -5}
+{96}{D-dobra... cześć...}{}{-4}{}{0}{}
+{97}{Ja mieć dość twoja śmierdząca oddech. Może ja zamknąć twoja gupia morda...}{}{-4}{}{98}{re -5}
+{98}{Taak? [Bens wstaje niepewnie, w oddechu czuć smród piwa.] Planujesz coś z tym zrobić, nieznajomy? [Mówi głośno; kilku klientów patrzy na ciebie. To oczywiste, że to nie ty jesteś tu u siebie.] }{Taak? [Bens wstaje niepewnie, w oddechu czuć smród piwa.] Planujesz coś z tym zrobić, nieznajoma? [Mówi głośno; kilku klientów patrzy na ciebie. To oczywiste, że to nie ty jesteś tu u siebie.] }{}{}{}{}
+{99}{Wymsknęło mi się. Idę...}{}{5}{}{105}{}
+{100}{Słyszałeś, Bens. Zaraz z tobą skończę...}{}{5}{}{}{co, fl 103}
+{101}{Dobra, Jakob... ja teraz iść...}{}{-4}{}{105}{}
+{102}{Ja cię teraz zabić, Jakob. Ty mnie wkurzać...}{}{-4}{}{}{co, fl 103}
+{103}{Zdradziecki pies. Niech no ja cię tylko dorwę...!}{Zdradziecka bestia. Niech no ja cię tylko dorwę...!}{}{}{}{}
+{105}{[Szepcze.] Tak już lepiej, obcy. Niewiele czasu zostało ci do południa... Radzę ci znaleźć te pieniądze i przywlec tu z powrotem swój tyłek...}{[Szepcze.] Tak już lepiej, kobieto. Niewiele czasu zostało ci do południa... Radzę ci znaleźć te pieniądze i przywlec tu z powrotem swój śliczny tyłeczek...}{}{}{}{}
+{106}{E:}{}{5}{}{0}{}
+{107}{E:}{}{-4}{}{0}{}
+{108}{Tak... Dobra robota, nieznajomy. Słyszałem, że nieźle sobie poradziłeś. Dziękuję (hik). Dobrze się z tobą robiło interesy... (Bek).}{Tak... Dobra robota, nieznajoma. Słyszałem, że nieźle sobie poradziłaś. Dziękuję (hik). Dobrze się z tobą robiło interesy... (Bek).}{}{}{}{qu1059 4}
+{109}{Do widzenia, Jacobie...}{}{5}{}{0}{lf5 1}
+{110}{Cześć, Jakob!}{}{-4}{}{0}{lf5 1}
+{111}{[Jacob mruga do ciebie.] Nie lokuj pieniędzy w miejscowym banku, nieznajomy. To darmowa rada...}{[Jacob mruga do ciebie.] Nie lokuj pieniędzy w miejscowym banku, nieznajoma. To darmowa rada...}{}{}{}{}
+{112}{Szszszsz! Zamknij gębę, człowieku! Chcesz rozpowiedzieć o tym całemu cholernemu miastu? (hik) A teraz wynoś się stąd i nie wracaj (bek), póki nie będziesz miał moich pieniędzy...}{Szszszsz! Zamknij gębę, kobieto! Chcesz rozpowiedzieć o tym całemu cholernemu miastu? (hik) A teraz wynoś się stąd i nie wracaj (bek), póki nie będziesz miała moich pieniędzy...}{}{}{}{}
+{113}{Bowenowie? To banda rozrabiaków, którzy wpadają tu od czasu do czasu, gdy im się wydaje, że stary doktor Roberts nie patrzy. Chyba im się skończyły (hik) pieniądze na picie i wpadają wypłacić sobie gotówkę...}{Bowenowie? To banda rozrabiaków, którzy wpadają tu od czasu do czasu, gdy im się wydaje, że stary doktor Roberts nie patrzy. Chyba im się skończyły (hik) pieniądze na picie i wpadają wypłacić sobie gotówkę...}{}{}{}{}
+{114}{Rozumiem. Kim jest doktor Roberts?}{}{5}{}{78}{}
+{115}{Rozumiem. Myślę, że możemy się dogadać, Jacobie.}{}{5}{}{85}{}
+{116}{Zobaczymy. Może pomówimy o tym później...}{}{5}{}{0}{lf3 1 }
+{117}{Kto dok-tor?}{}{-4}{}{78}{}
+{118}{Tak! Ja obrabować bank dla pieniędzy!}{}{-4}{}{85}{}
+{119}{Może... my pomówić później...}{}{-4}{}{0}{lf3 1 }
+{130}{Ty to zrobiłeś? Niezła robota. [Jacob śmieje się, opluwając się piwem.] Najpierw ratujesz bank, a teraz zamierzasz go obrabować! Ha! Zdecydowanie cię lubię! [Klepie cię po plecach, niemal się przy tym przewracając.]}{Ty to zrobiłaś? Niezła robota. [Jacob śmieje się, opluwając się piwem.] Najpierw ratujesz bank, a teraz zamierzasz go obrabować! Ha! Zdecydowanie cię lubię! [Klepie cię po plecach, niemal się przy tym przewracając.]}{}{}{}{}
+{131}{Rozumiem. Myślę, że możemy się dogadać, Jacobie.}{}{5}{}{85}{}
+{132}{Zobaczymy. Może pomówimy o tym później...}{}{5}{}{0}{lf3 1 }
+{133}{Tak! Ja obrabować bank dla pieniędzy!}{}{-4}{}{85}{}
+{134}{Może... my pomówić później...}{}{-4}{}{0}{lf3 1 }
+{135}{[Jacob wygląda na przybitego i wraca do swego napitku.] Chyba nie mamy już o czym rozmawiać. Do widzenia...}{[Jacob wygląda na przybitego i wraca do swego napitku.] Chyba nie mamy już o czym rozmawiać. Do widzenia...}{}{}{}{}
+{136}{Ty oszukańczy, zdradliwy psie! Poczekaj, aż cię dorwie Doktor Roberts!}{Ty oszukańcza, zdradliwa bestio! Poczekaj, aż cię dorwie Doktor Roberts!}{}{}{}{}
+

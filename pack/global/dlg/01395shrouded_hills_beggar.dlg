@@ -1,0 +1,47 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{R:($0, 1020-1027)}{}{5}{}{1}{}
+{3}{S:}{}{5}{}{1}{}
+{4}{I:}{}{5}{re -35}{1}{re -5 , rp -2}
+{5}{Wydaje się, że cierpisz. Czy mogę jakoś ci pomóc?}{}{5}{pe 13 , lf0 0}{14}{}
+{6}{R:($0, 1020-1027)}{}{-4}{}{1}{}
+{7}{I:}{}{-4}{re -35}{1}{re -5 , rp -2}
+{8}{E:}{}{5}{}{}{}
+{9}{E:}{}{-4}{}{}{}
+{10}{}{}{}{}{}{}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{}{}{}{}{}{}
+{14}{Miło, że zauważyłeś. Stopa utkwiła mi w jednej z tych pomp parowych. Ależ to bolało! Doktorek mnie poskładał i jeszcze policzył za to swoje. Teraz nie mam pieniędzy, żeby znowu do niego pójść. Dopóki nie wyzdrowieję i nie wrócę do pracy, muszę, niestety, żyć z dobroci obcych ludzi takich jak ty.}{Miło, że zauważyłaś. Stopa utkwiła mi w jednej z tych pomp parowych. Ależ to bolało! Doktorek mnie poskładał i jeszcze policzył za to swoje. Teraz nie mam pieniędzy, żeby znowu do niego pójść. Dopóki nie wyzdrowieję i nie wrócę do pracy, muszę, niestety, żyć z dobroci obcych ludzi takich jak ty.}{}{}{}{}
+{15}{Czy mogę jakoś ci pomóc? }{}{5}{}{22}{}
+{16}{Ja ci pomóc?}{}{-4}{}{22}{}
+{17}{Masz tu dziesiątaka, może pozwoli ci się na razie utrzymać.}{}{5}{$$10}{28}{lf0 1,$$ -10 , rp 2 , re +10}
+{18}{Masz dziesienć monet dla ty.}{}{-4}{$$20}{28}{lf0 1, $$ -10, rp 2 , re +10}
+{19}{E:}{}{5}{}{}{}
+{20}{E:}{}{-4}{}{}{}
+{21}{}{}{}{}{}{}
+{22}{Wiesz, chodzi o te bandaże. Potwornie mnie swędzą! Ale doktor zabronił mi je zdejmować przez kolejny tydzień!}{Wiesz, chodzi o te bandaże. Potwornie mnie swędzą! Ale doktor zabronił mi je zdejmować przez kolejny tydzień!}{}{}{}{}
+{23}{Pomogę ci z tymi swędzącymi, tygodniowymi bandażami.}{}{5}{}{-4}{ lf0 1,rp 2 , re +10}
+{24}{Ja to poprawić.}{}{-4}{}{-4}{lf0 1,rp 2 , re +10}
+{25}{Chyba powinieneś zastosować się do zaleceń doktora.}{}{5}{}{1}{}
+{26}{Nie dotykać, nie, nie, nie, nie!}{}{-4}{}{1}{}
+{27}{}{}{}{}{}{}
+{28}{Dziękuję ci bardzo. Ponieważ mi pomogłeś, opowiem ci wszystko, co wiem o tych stronach.}{Dziękuję ci bardzo. Ponieważ mi pomogłaś, opowiem ci wszystko, co wiem o tych stronach.}{}{}{}{}
+{29}{R:($0, 1020-1027)}{}{5}{}{35}{}
+{30}{R:($0, 1020-1027)}{}{-4}{}{35}{}
+{31}{E:}{}{5}{}{}{}
+{32}{E:}{}{-4}{}{}{}
+{33}{}{}{}{}{}{}
+{34}{}{}{}{}{}{}
+{35}{Ostatnio nie jest tu już tak spokojnie, jak dawniej. }{Ostatnio nie jest tu już tak spokojnie, jak dawniej. }{}{}{}{}
+{36}{R:($0, 1020-1027)}{}{5}{}{41}{}
+{37}{R:($0, 1020-1027)}{}{-4}{}{41}{}
+{38}{E:}{}{5}{}{}{}
+{39}{E:}{}{-4}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{Doszły mnie ostatnio słuchy o bardzo dziwnych sprawach.}{Doszły mnie ostatnio słuchy o bardzo dziwnych sprawach.}{}{}{}{}
+{42}{R:($0, 1020-1027)}{}{5}{}{}{}
+{43}{R:($0, 1020-1027)}{}{-4}{}{}{}
+{44}{E:}{}{5}{}{}{}
+{45}{E:}{}{-4}{}{}{}
+{46}{}{}{}{}{}{}
+

@@ -1,0 +1,66 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam cię, panie. Czy mogę poznać twoje imię?}{}{5}{me 0, re 41}{33}{}
+{3}{Witaj, Herzod. Masz chwilę?}{}{5}{me 1, re 41}{86}{}
+{4}{Ależ panie! Czemu mnie obrażasz!}{}{5}{me 0, re -40}{11}{}
+{5}{Herzod! Skąd takie niemiłe słowa?}{}{5}{me 1, re -40}{11}{}
+{7}{Ooo... Cześć! Kto ty?}{}{-4}{me 0}{33}{}
+{8}{Cześć, Herzod! My porozmawiać?}{}{-4}{me 1}{86}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Może tu w Tulii jestem tylko studentem, ale nawet ja dostrzegam oczywiste wady pana charakteru! Proszę mi pozwolić wrócić do nauki!}{Może tu w Tulii jestem tylko studentem, ale nawet ja dostrzegam oczywiste wady pani charakteru! Proszę mi pozwolić wrócić do nauki!}{}{}{}{}
+{12}{Chwileczkę, proszę pana. Jest pan całkiem pewien, że się co do mnie nie myli...?}{}{5}{ch 17}{18}{re +15}
+{13}{Nie chcę sprawiać kłopotu. Mógłbyś je na razie pominąć?}{}{5}{me 0}{29}{re +10}
+{14}{Herzod, proszę tylko o chwilę cierpliwości.}{}{5}{me 1}{29}{re +10}
+{15}{Mów tak dalej, a nie ukończysz nauki...}{}{5}{}{23}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[Młody mężczyzna przygląda się panu i kiwa głową.] Tak, widzę, że ma pan rację. Proszę wybaczyć mi moją krótkowzroczność i pochopne słowa. Jak mógłbym dziś panu pomóc?}{[Młody mężczyzna przygląda się pani i kiwa głową.] Tak, widzę, że ma pani rację. Proszę wybaczyć mi moją krótkowzroczność i pochopne słowa. Jak mógłbym dziś pani pomóc?}{}{}{}{}
+{19}{Dziękuję. Kim wobec tego jesteś?}{}{5}{}{86}{}
+{20}{Doceniam to, Herzodzie. Czy mogę zająć ci chwilę?}{}{5}{}{86}{}
+{21}{E:}{}{5}{}{0}{}
+{23}{Och, doprawdy? Jest dla mnie oczywiste, że nie masz doświadczenia z magią ani z ludźmi, którzy jej używają! Nie uwierzyłbyś w rzeczy, których się nauczyłem! Mógłbym cię zniszczyć pstryknięciem palców!}{Och, doprawdy? Jest dla mnie oczywiste, że nie masz doświadczenia z magią ani z ludźmi, którzy jej używają! Nie uwierzyłabyś w rzeczy, których się nauczyłem! Mógłbym cię zniszczyć pstryknięciem palców!}{}{}{}{}
+{24}{Nie unośmy się zbytnio. Wybacz mi mój wybuch...}{}{5}{}{29}{re +10}
+{25}{Z przyjemnością dam ci lekcję...}{}{5}{}{}{co, fl 27}
+{26}{E:}{}{5}{}{0}{}
+{27}{Głupiec! Zniszczę cię! (Jeśli, eee, przypomnę sobie ten czar...)}{Głupia! Zniszczę cię! (Jeśli, eee, przypomnę sobie ten czar...)}{}{}{}{}
+{29}{[Młody mężczyzna mierzy cię oceniającym wzrokiem.] Sądzę, że mógłbym spróbować pominąć twoje liczne niedoskonałości. Czego chcesz?}{[Młody mężczyzna mierzy cię oceniającym wzrokiem.] Sądzę, że mógłbym spróbować pominąć twoje liczne niedoskonałości. Czego chcesz?}{}{}{}{}
+{30}{Dziękuję. Kim w takim razie jesteś?}{}{5}{me 0}{33}{re +5}
+{31}{Doceniam to, Herzodzie. Czy mogę zająć ci chwilę?}{}{5}{me 1}{86}{}
+{32}{E:}{}{5}{}{0}{}
+{33}{Jestem Herzod Munk, uczeń magii w Szkole Iluzji! Witam pana!}{Jestem Herzod Munk, uczeń magii w Szkole Iluzji! Witam panią!}{}{}{}{}
+{34}{Bardzo dobrze, dziękuję. Czy mogę zadać ci kilka pytań, Herzodzie?}{}{5}{}{86}{}
+{36}{Oo... Cześć! Zadać ci pytania?}{}{-4}{}{86}{}
+{37}{E:}{}{1}{}{0}{}
+{39}{Tulia? Ooo, to cudowne miejsce! Pełne dziwnych rzeczy i interesujących ludzi. Gdybym tylko nie musiał robić wszystkich tych przeklętych zadań szkolnych! Jak ktoś ma się cieszyć życiem, jeśli musi siedzieć z nosem w książkach?}{Tulia? Ooo, to cudowne miejsce! Pełne dziwnych rzeczy i interesujących ludzi. Gdybym tylko nie musiał robić wszystkich tych przeklętych zadań szkolnych! Jak ktoś ma się cieszyć życiem, jeśli musi siedzieć z nosem w książkach?}{}{}{}{}
+{40}{Dużo nauki jeszcze ci zostało?}{}{5}{}{46}{}
+{42}{Ee... Dużo łowców?}{}{-4}{}{46}{}
+{43}{E:}{}{1}{}{0}{}
+{46}{Nie, raczej nie. Kilka kłopotliwych prac pisemnych, jakieś iluzjonistyczne prezentacje... nic specjalnie trudnego. No i oczywiście egzamin końcowy...}{Nie, raczej nie. Kilka kłopotliwych prac pisemnych, jakieś iluzjonistyczne prezentacje... nic specjalnie trudnego. No i oczywiście egzamin końcowy...}{}{}{}{}
+{47}{Czego wymaga?}{}{5}{}{56}{}
+{48}{Co to?}{}{-4}{}{56}{}
+{49}{E:}{}{1}{}{0}{}
+{56}{Pod Tulią znajduje się labirynt. Został zbudowany wieki temu przez pewnego iluzjonistę... starego elfa imieniem Fa'al Kin. Żeby zdać egzamin, muszę zdobyć platynowy kielich z wnętrza labiryntu Fa'al Kina i przynieść go Mistrzowi Iluzji. To nie tak, że nie czuję się na siłach, ale jest tyle rzeczy, którymi wolałbym się zająć...}{Pod Tulią znajduje się labirynt. Został zbudowany wieki temu przez pewnego iluzjonistę... starego elfa imieniem Fa'al Kin. Żeby zdać egzamin, muszę zdobyć platynowy kielich z wnętrza labiryntu Fa'al Kina i przynieść go Mistrzowi Iluzji. To nie tak, że nie czuję się na siłach, ale jest tyle rzeczy, którymi wolałbym się zająć...}{}{}{}{}
+{57}{Cóż, nikt nigdy nie twierdził, że w szkole jest łatwo. Powodzenia...}{}{5}{}{75}{re -5}
+{58}{Hmm. Może mogę ci pomóc?}{}{5}{}{78}{re +5}
+{60}{Może ja pomóc!}{}{-4}{}{71}{}
+{61}{E:}{}{1}{}{0}{}
+{71}{[Powstrzymuje śmiech.] Nie, nie sądzę, żebyś nadawał się do tego zadania, kolego. Bez obrazy, ale wyglądasz na trochę tępego. Mimo to dzięki za ofertę...}{[Powstrzymuje śmiech.] Nie, nie sądzę, żebyś nadawała się do tego zadania, koleżanko. Bez obrazy, ale wyglądasz na trochę tępą osobę. Mimo to dzięki za ofertę...}{}{}{}{}
+{72}{E:}{}{1}{}{0}{}
+{75}{To niezbyt współczująca postawa. Najwidoczniej nie zdajesz sobie sprawy, pod jaką jestem presją. Żegnam ozięble...}{To niezbyt współczująca postawa. Najwidoczniej nie zdajesz sobie sprawy, pod jaką jestem presją. Żegnam ozięble...}{}{}{}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[Spogląda na ciebie chytrze.] Ależ istnieje taka możliwość. Tak, to mogłoby być całkiem miłe. Dzięki temu mógłbym wyjść później z chłopakami... po południu rozgrywa się turniej ognistej kuli, w którym bardzo chciałbym wziąć udział. Dobrze! Gdzieś tu mam zwój Iluzorycznego Potwora... możemy nazwać to twoją zapłatą?}{[Spogląda na ciebie chytrze.] Ależ istnieje taka możliwość. Tak, to mogłoby być całkiem miłe. Dzięki temu mógłbym wyjść później z chłopakami... po południu rozgrywa się turniej ognistej kuli, w którym bardzo chciałbym wziąć udział. Dobrze! Gdzieś tu mam zwój Iluzorycznego Potwora... możemy nazwać to twoją zapłatą?}{}{}{}{qu1150 1}
+{79}{Umowa stoi.}{}{5}{}{84}{qu1150 2}
+{80}{Być może. Dobrego dnia...}{}{5}{}{0}{}
+{84}{Bardzo dobrze! Zwój będzie twój, jak tylko przyniesiesz kielich. Wejście do Labiryntu znajduje się tuż obok, na dziedzińcu... to kamienny łuk. Żeby przejść do Labiryntu, będziesz potrzebował tej monety. [Wręcza ci monetę.] Będę tu czekał!}{Bardzo dobrze! Zwój będzie twój, jak tylko przyniesiesz kielich. Wejście do Labiryntu znajduje się tuż obok, na dziedzińcu... to kamienny łuk. Żeby przejść do Labiryntu, będziesz potrzebowała tej monety. [Wręcza ci monetę.] Będę tu czekał!}{}{}{}{in -5695}
+{85}{E:}{}{5}{}{0}{}
+{86}{Pewnie! Co musisz wiedzieć?}{Pewnie! Co musisz wiedzieć?}{}{}{}{}
+{88}{Herzodzie, co możesz mi powiedzieć o Tulii?}{}{5}{qu1150 0}{39}{}
+{89}{Myślę, że potrafię wynieść kielich z Labiryntu Fa'al Kina...}{}{5}{qu1150 1}{78}{}
+{91}{Jeszcze nie mam kielicha z Labiryntu Fa'al Kina...}{}{5}{qu1150 2, ni 5694}{107}{}
+{92}{Mam kielich... [Daj mu go.]}{}{5}{ qu1150 2, in 5694}{-4}{in 5694}
+{94}{Opowiedzieć o Tulia, Herzod!}{}{-4}{qu1150 0}{39}{}
+{95}{E:}{}{1}{}{0}{}
+{107}{Powodzenia! Będę tu, kiedy zdobędziesz kielich...}{Powodzenia! Będę tu, kiedy zdobędziesz kielich...}{}{}{}{}
+{108}{E:}{}{1}{}{0}{}
+{113}{Masz go! To wspaniale! Weź ten zwój, który ci obiecałem. [Wręcza ci go.] Słuchaj... zachowajmy to między nami, co? Nie sądzę, żeby dziekan zaaprobował moje metody...}{Masz go! To wspaniale! Weź ten zwój, który ci obiecałem. [Wręcza ci go.] Słuchaj... zachowajmy to między nami, co? Nie sądzę, żeby dziekan zaaprobował moje metody...}{}{}{}{qu1150 4, lf1 1}
+{114}{E:}{}{1}{}{0}{}
+{116}{Jeszcze raz dziękuję za pomoc! Nauka zawsze powinna być taka łatwa!}{Jeszcze raz dziękuję za pomoc! Nauka zawsze powinna być taka łatwa!}{}{}{}{}
+

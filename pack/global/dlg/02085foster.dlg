@@ -1,0 +1,91 @@
+{1}{Cieszę się, że tu jesteś. Pracowałeś z Tyronem, prawda?}{Cieszę się, że tu jesteś. Pracowałaś z Tyronem, prawda?}{}{}{}{ }
+{2}{Kim jesteś? Gdzie jest Tyron?}{}{5}{}{15}{ }
+{3}{Nie wiem, o czym mówisz.}{}{5}{}{65}{ }
+{4}{Ja nie pamiętać.}{}{-4}{}{45}{ }
+{15}{Nie wiem. Miałem się tu z nim spotkać w celu wymiany informacji.}{Nie wiem. Miałem się tu z nim spotkać w celu wymiany informacji.}{}{}{}{ }
+{16}{Nie wierzę ci. Co z nim zrobiłeś?}{}{5}{}{55}{ }
+{17}{Doprawdy? A jakie to miały być informacje?}{}{5}{}{25}{ }
+{25}{Informacje, które niebezpiecznie jest posiadać. Prowadziłem takie same poszukiwania jak Tyron i jego koledzy, ale sądzę, że dotarłem znacznie dalej.}{Informacje, które niebezpiecznie jest posiadać. Prowadziłem takie same poszukiwania jak Tyron i jego koledzy, ale sądzę, że dotarłem znacznie dalej.}{}{}{}{ }
+{26}{Co odkryłeś?}{}{5}{}{35}{ }
+{34}{Nie ufam ci. Odchodzę.}{}{5}{}{225}{lf2 1, lf3 1 }
+{35}{To ja powinienem zadać ci to pytanie. Ostatnio wszedłeś w posiadanie czegoś... obciążającego dla niektórych osób, czyż nie?}{To ja powinienem zadać ci to pytanie. Ostatnio weszłaś w posiadanie czegoś... obciążającego dla niektórych osób, czyż nie?}{}{}{}{ }
+{36}{Może.}{}{5}{}{45}{ }
+{44}{Nie. Dlaczego tak myślisz?}{}{5}{}{45}{ }
+{45}{Aha... Widzę, że jesteś ostrożny. To mądre, bo stąpamy po cienkim lodzie. [Myśli przez chwilę.] Więc dobrze, podzielę się z tobą informacjami, które udało mi się zebrać, żebyś mógł sam zadecydować, czy w nie wierzyć, czy nie. Sam nie jestem pewien, w jak dużą część tego wszystkiego wierzę, ale oto czego się dowiedziałem.}{Aha... Widzę, że jesteś ostrożna. To mądre, bo stąpamy po cienkim lodzie. [Myśli przez chwilę.] Więc dobrze, podzielę się z tobą informacjami, które udało mi się zebrać, żebyś mogła sama zadecydować, czy w nie wierzyć, czy nie. Sam nie jestem pewien, w jak dużą część tego wszystkiego wierzę, ale oto czego się dowiedziałem.}{}{}{}{ }
+{46}{Słucham.}{}{5}{}{75}{ }
+{47}{Ja słuchać.}{}{-4}{}{75}{ }
+{48}{Ja musieć iść. Pa.}{}{-4}{}{225}{lf1 1, lf3 1 }
+{54}{Nie interesują mnie twoje opowieści. Miłego dnia.}{}{5}{}{225}{lf1 1, lf3 1 }
+{55}{Mógłbym ci zadać to samo pytanie, skoro wtargnąłeś nieproszony do jego domu. Współpracuję z nim już od dłuższego czasu, ale nigdy o tobie nie wspominał... ale wiem, kim jesteś i co ostatnio wpadło w twoje ręce. Coś, co może być... obciążające dla pewnych osób, prawda?}{Mógłbym ci zadać to samo pytanie, skoro wtargnęłaś nieproszona do jego domu. Współpracuję z nim już od dłuższego czasu, ale nigdy o tobie nie wspominał... ale wiem, kim jesteś i co ostatnio wpadło w twoje ręce. Coś, co może być... obciążające dla pewnych osób, prawda?}{}{}{}{ }
+{56}{Może.}{}{5}{}{45}{ }
+{57}{Nie. Dlaczego tak myślisz?}{}{5}{}{45}{ }
+{65}{Więc chcesz, bym uwierzył, że zawędrowałeś do domu pana Tyrona przez przypadek? Daj spokój, obaj wiemy, że to nieprawda. Proszę, powiedz mi, gdzie on jest. Miałem się tu z nim spotkać, mieliśmy wymienić... ważne informacje.}{Więc chcesz, bym uwierzył, że zawędrowałaś do domu pana Tyrona przez przypadek? Daj spokój, oboje wiemy, że to nieprawda. Proszę, powiedz mi, gdzie on jest. Miałem się tu z nim spotkać, mieliśmy wymienić... ważne informacje.}{}{}{}{ }
+{66}{Nie wierzę ci. Co z nim zrobiłeś?}{}{5}{}{55}{ }
+{67}{Doprawdy? A jakie to miały być informacje?}{}{5}{}{25}{ }
+{75}{Jakieś pięćdziesiąt, pięćdziesiąt pięć lat temu grupa gnomów z różnych stron Arcanum zaczęła czerpać ogromne zyski z inwestycji w nowe technologie. Gdy rosły ich bogactwo i domniemane wpływy, powróciły odwieczne uprzedzenia. Gnomy uważano za skąpych złodziei. Inne rasy nie ufały im na tyle, by powierzyć im władzę.}{Jakieś pięćdziesiąt, pięćdziesiąt pięć lat temu grupa gnomów z różnych stron Arcanum zaczęła czerpać ogromne zyski z inwestycji w nowe technologie. Gdy rosły ich bogactwo i domniemane wpływy, powróciły odwieczne uprzedzenia. Gnomy uważano za skąpych złodziei. Inne rasy nie ufały im na tyle, by powierzyć im władzę.}{}{}{}{lf1 0, lf2 0 }
+{76}{Mów dalej.}{}{5}{}{85}{ }
+{77}{Powiedz mi więcej historia.}{}{-4}{}{85}{ }
+{85}{Zaczęły się kradzieże, pobicia i pogróżki. Dziwne listy dostarczane w środku nocy, ostrzegające "małe gnomy", żeby znały swoje miejsce. Gnomy próbowały zatrudniać ludzi jako ochroniarzy, ale nic to nie dało. Każdy człowiek, który w tamtym czasie pracował jako ochroniarz gnoma, z definicji był niegodnym zaufania, leniwym typkiem. Z początku próbowały, zresztą bez sukcesu, stworzyć krzyżówkę elfów i orków, magiczną hybrydę o zwierzęcej naturze na ich posyłki...}{Zaczęły się kradzieże, pobicia i pogróżki. Dziwne listy dostarczane w środku nocy, ostrzegające "małe gnomy", żeby znały swoje miejsce. Gnomy próbowały zatrudniać ludzi jako ochroniarzy, ale nic to nie dało. Każdy człowiek, który w tamtym czasie pracował jako ochroniarz gnoma, z definicji był niegodnym zaufania, leniwym typkiem. Z początku próbowały, zresztą bez sukcesu, stworzyć krzyżówkę elfów i orków, magiczną hybrydę o zwierzęcej naturze na ich posyłki...}{}{}{}{ }
+{86}{Bliźnięta syjamskie.}{}{5}{}{255}{ }
+{87}{Ueee.}{}{-4}{}{95}{ }
+{95}{Kolejnym oczywistym wyborem wydawały się półogry. Zmęczone tym, że na nie polowano, skuszone obietnicą dużych ilości jedzenia stały się niezwykle lojalnymi ochroniarzami gnomów. Ale był pewien problem. Półogry były w tamtych czasach rzadkością, i to z uzasadnionych przyczyn naukowych. Gnomy pozbawione ochroniarzy wykorzystywano do wywierania nacisku na te, które miały ochronę.}{Kolejnym oczywistym wyborem wydawały się półogry. Zmęczone tym, że na nie polowano, skuszone obietnicą dużych ilości jedzenia stały się niezwykle lojalnymi ochroniarzami gnomów. Ale był pewien problem. Półogry były w tamtych czasach rzadkością, i to z uzasadnionych przyczyn naukowych. Gnomy pozbawione ochroniarzy wykorzystywano do wywierania nacisku na te, które miały ochronę.}{}{}{}{ }
+{96}{Proszę, mów dalej.}{}{5}{}{105}{ }
+{97}{Więcej historia!}{}{-4}{}{105}{ }
+{105}{Największe skupisko tych gnomów znajdowało się w Tarancie, który wówczas wciąż był monarchią. Gnomy błagały króla o pomoc, ale ostatnią rzeczą, której życzył sobie w swoim królestwie, była grupa bogatych gnomów-bankierów mających władzę. Pobicia trwały dalej, a król i jego dwór przymykali oko na ich niedolę. To właśnie wtedy ktoś zdecydował się działać... nazwijmy go panem X.}{Największe skupisko tych gnomów znajdowało się w Tarancie, który wówczas wciąż był monarchią. Gnomy błagały króla o pomoc, ale ostatnią rzeczą, której życzył sobie w swoim królestwie, była grupa bogatych gnomów-bankierów mających władzę. Pobicia trwały dalej, a król i jego dwór przymykali oko na ich niedolę. To właśnie wtedy ktoś zdecydował się działać... nazwijmy go panem X.}{}{}{}{ }
+{106}{Pan X?}{}{5}{}{115}{ }
+{107}{Paniks?}{}{-4}{}{115}{ }
+{115}{Tak. Któregoś wieczoru zapłacił prostytutce, żeby poszła z nim do jego domu i zamknął ją w piwnicy, gdzie przetrzymywał również pełnokrwistego ogra. Możesz sobie wyobrazić, co nastąpiło później. Umarła przy porodzie, jak można się było spodziewać, ale pan X miał teraz swojego przyszłego ochroniarza. Zwerbował też inne gnomy i wkrótce porwania zaczęły się na dobre.}{Tak. Któregoś wieczoru zapłacił prostytutce, żeby poszła z nim do jego domu i zamknął ją w piwnicy, gdzie przetrzymywał również pełnokrwistego ogra. Możesz sobie wyobrazić, co nastąpiło później. Umarła przy porodzie, jak można się było spodziewać, ale pan X miał teraz swojego przyszłego ochroniarza. Zwerbował też inne gnomy i wkrótce porwania zaczęły się na dobre.}{}{}{}{ }
+{116}{Co było dalej?}{}{5}{}{125}{ }
+{117}{I co?}{}{-4}{}{125}{ }
+{125}{Dla bezpieczeństwa założyli "laboratorium hodowlane" na wyspie, którą odwiedziłeś. Ich plan nie sprawdzał się tak dobrze, jak tego oczekiwali, bo wszystkie kobiety umierały przy porodzie. A im więcej prostytutek znikało, tym bardziej władze interesowały się sprawą. Zdecydowali się więc spróbować chirurgicznego rozwiązania porodu, ale kobiety były zbyt chorowite, aby to przeżyć.}{Dla bezpieczeństwa założyli "laboratorium hodowlane" na wyspie, którą odwiedziłaś. Ich plan nie sprawdzał się tak dobrze, jak tego oczekiwali, bo wszystkie kobiety umierały przy porodzie. A im więcej prostytutek znikało, tym bardziej władze interesowały się sprawą. Zdecydowali się więc spróbować chirurgicznego rozwiązania porodu, ale kobiety były zbyt chorowite, aby to przeżyć.}{}{}{}{ }
+{126}{Mów dalej.}{}{5}{}{135}{ }
+{127}{Więcej historia!}{}{-4}{}{135}{ }
+{135}{Wtedy ludzie króla odkryli, co się dzieje. Na nieszczęście dla niego gnomy zdążyły się w tym czasie niewyobrażalnie wzbogacić, i to na tyle, by zapłacić za zabójstwo króla oraz porwanie królowej i jej małego syna. Natychmiast rozeszły się pogłoski, jakoby to królowa zabiła własnego męża.}{Wtedy ludzie króla odkryli, co się dzieje. Na nieszczęście dla niego gnomy zdążyły się w tym czasie niewyobrażalnie wzbogacić, i to na tyle, by zapłacić za zabójstwo króla oraz porwanie królowej i jej małego syna. Natychmiast rozeszły się pogłoski, jakoby to królowa zabiła własnego męża.}{}{}{}{ }
+{136}{Królową zabrano na wyspę, prawda?}{}{5}{}{145}{ }
+{137}{Królowa zabrana na wyspa?}{}{-4}{}{145}{ }
+{145}{Tak, była pacjentką podczas pierwszej udanej operacji. O ile pamiętam, urodziła troje dzieci, zanim zmarła. Wkrótce po dojściu Rady Przemysłowej do władzy w Tarancie prostytutki zaczęły znikać rzadziej, lecz rozpoczęła się tajemnicza fala zaginięć żon i córek politycznych wrogów Rady.}{Tak, była pacjentką podczas pierwszej udanej operacji. O ile pamiętam, urodziła troje dzieci, zanim zmarła. Wkrótce po dojściu Rady Przemysłowej do władzy w Tarancie prostytutki zaczęły znikać rzadziej, lecz rozpoczęła się tajemnicza fala zaginięć żon i córek politycznych wrogów Rady.}{}{}{}{ }
+{146}{To okropne!}{}{5}{}{155}{ }
+{147}{To być bardzo złe.}{}{-4}{}{155}{ }
+{155}{Trwało to jednak krótko, ponieważ wyhodowali już wystarczająco dużo samic półogrów, by uniezależnić się od ludzkich matek. Teraz mają ich setki, trzymane w klatkach gdzieś na farmie hodowlanej. Otaczają to wszystko mgłą tajemnicy, rozpowszechniając półprawdy, kłamstwa, a nawet prawdziwe informacje za pośrednictwem niezrównoważonych osób, takich jak Tyron.}{Trwało to jednak krótko, ponieważ wyhodowali już wystarczająco dużo samic półogrów, by uniezależnić się od ludzkich matek. Teraz mają ich setki, trzymane w klatkach gdzieś na farmie hodowlanej. Otaczają to wszystko mgłą tajemnicy, rozpowszechniając półprawdy, kłamstwa, a nawet prawdziwe informacje za pośrednictwem niezrównoważonych osób, takich jak Tyron.}{}{}{}{ }
+{156}{Więc nikt w to nie wierzy...}{}{5}{}{165}{ }
+{157}{Nikt w to nie wierzyć.}{}{-4}{}{165}{ }
+{165}{Właśnie tak. Wszyscy uważają to za wymysły szaleńców i paranoików.}{Właśnie tak. Wszyscy uważają to za wymysły szaleńców i paranoików.}{}{}{}{ }
+{166}{Czy to wszystko prawda?}{}{5}{}{175}{ }
+{167}{To być prawda?}{}{-4}{}{175}{ }
+{175}{To dobre pytanie. Nie powinniśmy zbyt chętnie w to wierzyć tylko dlatego, że chcemy, aby to była prawda, ani zbyt chętnie odrzucać, ponieważ chcemy, aby było to nieprawdą. Musimy pozostać neutralni w naszym poglądzie na sprawę.}{To dobre pytanie. Nie powinniśmy zbyt chętnie w to wierzyć tylko dlatego, że chcemy, aby to była prawda, ani zbyt chętnie odrzucać, ponieważ chcemy, aby było to nieprawdą. Musimy pozostać neutralni w naszym poglądzie na sprawę.}{}{}{}{ }
+{176}{Co? To absurd! Albo coś jest prawdą, albo nie!}{}{5}{}{185}{ }
+{177}{Heee?}{}{-4}{}{185}{ }
+{185}{Hmm. Zatem nic z tego nie jest prawdą. Cóż, może jednak coś jest.}{Hmm. Zatem nic z tego nie jest prawdą. Cóż, może jednak coś jest.}{}{}{}{gf2446 1, lf3 1 }
+{186}{Dostarczę prasie dowodów! Nagłośnię całą sprawę!}{}{5}{gf2408 0}{195}{ }
+{187}{Dowody już trafiły ode mnie do prasy. Cała sprawa wyjdzie na jaw!}{}{5}{gf2408 1}{210}{ }
+{188}{Nie-e. Ja powiedzieć wszystkim!}{}{-4}{gf2408 0}{195}{ }
+{189}{Nie-e. Ja powiedzieć facetowi z gazety!}{}{-4}{gf2408 1}{210}{ }
+{195}{A co masz? Nic! Masz "dziennik", który zostawiono specjalnie, abyś go znalazł, a który mógł powstać w zeszłym tygodniu. Co widziałeś? Cóż, moim zdaniem tylko opuszczony magazyn, nic ponadto, prócz tego, co dopowiedziała sobie twoja wypaczona wyobraźnia.}{A co masz? Nic! Masz "dziennik", który zostawiono specjalnie, abyś go znalazła, a który mógł powstać w zeszłym tygodniu. Co widziałaś? Cóż, moim zdaniem tylko opuszczony magazyn, nic ponadto, prócz tego, co dopowiedziała sobie twoja wypaczona wyobraźnia.}{}{}{}{ }
+{196}{Czemu to robisz?}{}{5}{}{205}{ }
+{197}{Ja nie rozumieć.}{}{-4}{}{205}{ }
+{198}{Dość już tego słuchania. Teraz wyładuję swoją frustrację, zabijając cię.}{}{5}{}{0}{co }
+{199}{Ja zabić głupi szybko gadający gupek.}{}{-4}{}{0}{co }
+{205}{Wciąż potrzebujemy nowych "nawróconych", którzy będą o tym opowiadać. Może nawet były w twoim posiadaniu prawdziwe informacje, ale teraz nic nie wiesz. Co z tego, co ci powiedziałem, jest prawdą? Możesz śmiało rozpowiadać każdemu wszystko, co ci powiedziałem. Z pewnością prasa chętnie wysłucha twojej opowieści. Być może. Życzę miłego dnia, proszę pana. To była przyjemność.}{Wciąż potrzebujemy nowych "nawróconych", którzy będą o tym opowiadać. Może nawet były w twoim posiadaniu prawdziwe informacje, ale teraz nic nie wiesz. Co z tego, co ci powiedziałem, jest prawdą? Możesz śmiało rozpowiadać każdemu wszystko, co ci powiedziałem. Z pewnością prasa chętnie wysłucha twojej opowieści. Być może. Życzę miłego dnia, proszę pani. To była przyjemność.}{}{}{}{ }
+{206}{Moja przyjemność dopiero się zacznie. Będziesz cierpieć potworne męki!}{}{5}{}{0}{co }
+{207}{Ja zabić ty!}{}{-4}{}{0}{co }
+{209}{E:}{}{1}{}{0}{ }
+{210}{Ach tak? Jesteś tego pewien? Nie sądzę, byś to zrobił, niezależnie od tego, co pamiętasz. Tak to już jest z pamięcią, zawsze płata nam figle. Na przykład nie sądzę, by ten człowiek, z którym rozmawiałeś, pracował dla gazety, ale mogę się mylić.}{Ach tak? Jesteś tego pewna? Nie sądzę, byś to zrobiła, niezależnie od tego, co pamiętasz. Tak to już jest z pamięcią, zawsze płata nam figle. Na przykład nie sądzę, by ten człowiek, z którym rozmawiałaś, pracował dla gazety, ale mogę się mylić.}{}{}{}{ }
+{211}{Czemu to robisz?}{}{5}{}{0}{fl 220}
+{212}{Ja nie rozumieć.}{}{-4}{}{0}{fl 220}
+{213}{Dość już tego słuchania. Teraz wyładuję swoją frustrację, zabijając cię.}{}{5}{}{0}{co }
+{214}{Ja zabić głupi szybko gadający gupek.}{}{-4}{}{0}{co }
+{220}{Wciąż potrzebujemy nowych "nawróconych", którzy będą o tym opowiadać. Może nawet były w twoim posiadaniu prawdziwe informacje, ale teraz nic nie masz. Co z tego, co ci powiedziałem, jest prawdą? Możesz śmiało rozpowiadać każdemu wszystko, co ci powiedziałem. Z pewnością nikt nie uzna cię za szalonego. Być może. Życzę miłego dnia, proszę pana. To była przyjemność.}{Wciąż potrzebujemy nowych "nawróconych", którzy będą o tym opowiadać. Może nawet były w twoim posiadaniu prawdziwe informacje, ale teraz nic nie masz. Co z tego, co ci powiedziałem, jest prawdą? Możesz śmiało rozpowiadać każdemu wszystko, co ci powiedziałem. Z pewnością nikt nie uzna cię za szaloną. Być może. Życzę miłego dnia, proszę pani. To była przyjemność.}{}{}{}{ }
+{225}{Oczywiście. Ale proszę, bądź ostrożny. Jak już mówiłem, lód pod naszymi nogami jest bardzo cienki.}{Oczywiście. Ale proszę, bądź ostrożna. Jak już mówiłem, lód pod naszymi nogami jest bardzo cienki.}{}{}{}{ }
+{226}{Hmm. Dobrze, jaka jest twoja historia?}{}{5}{lf1 1}{75}{lf1 0 }
+{227}{Co masz na myśli, mówiąc "cienki lód"?}{}{5}{lf2 1}{35}{lf2 0 }
+{234}{Dziękuję za ostrzeżenie. Miłego dnia.}{}{5}{}{0}{ }
+{235}{E:}{}{-4}{}{0}{ }
+{245}{Tak, o co chodzi?}{Tak, o co chodzi?}{}{}{}{ }
+{246}{Co mówiłeś o cienkim lodzie?}{}{5}{lf2 1}{35}{lf2 0 }
+{247}{Proszę, powiedz mi, co odkryłeś.}{}{5}{lf1 1}{75}{lf1 0 }
+{250}{Wracam, żeby cię zabić, zdradziecki psie!}{}{5}{gf2446 1}{0}{co }
+{251}{Ja zabić głupi szybko gadający gupek.}{}{-4}{gf2446 1}{0}{co }
+{254}{E:}{}{1}{}{0}{ }
+{255}{Właśnie tak. Ale wiesz już, co się z nimi stało, prawda? Zresztą od początku był to lekkomyślny pomysł. Orki z natury nie lubią gnomów, a gnomy potrzebowały czegoś znacznie potulniejszego.}{Właśnie tak. Ale wiesz już, co się z nimi stało, prawda? Zresztą od początku był to lekkomyślny pomysł. Orki z natury nie lubią gnomów, a gnomy potrzebowały czegoś znacznie potulniejszego.}{}{}{}{ }
+{256}{Słucham.}{}{5}{}{95}{ }
+

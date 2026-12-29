@@ -1,0 +1,79 @@
+// WorldMap Info
+//
+
+
+
+{499}{Akcja}
+
+{500}{Pióro Wiadomości}
+{501}{Mapa} // WorldMap View
+{502}{Mapa Kontynentu} // Zoom View
+{503}{Mapa Obszaru} // Town View
+{510}{Przewiń Mapę}
+{511}{Usuń bieżący punkt nawigacyjny}
+{512}{Przełącz marsz wyznaczoną trasą}
+{520}{Przełącz widok znaczników ogólnych}
+{521}{Włącz Widok Znaczników 1}
+{522}{Włącz Widok Znaczników 2}
+{523}{Włącz Widok Znaczników 3}
+
+{600}{Nie możesz przejść do Mapy Świata podczas walki.}
+{601}{Nie możesz tędy przejść. Znajdź most, przejście lub jakiś środek transportu, aby dostać się w to miejsce.}
+
+{602}{Nie możesz otworzyć mapy świata podczas spotkania losowego.}
+
+{605}{Mapa Świata jest niedostępna.}
+
+// Used by TownMap Waypoint-UI
+{610}{Nie możesz tędy przejść. Spróbuj kliknąć bliżej poprzedniego punktu nawigacyjnego.}
+{611}{Osiągnięto maksymalną liczbę punktów nawigacyjnych. Nie możesz dodać kolejnego.}
+
+
+// Used for Teleport-blocked regions
+{640}{Nie możesz przeteleportować się do tej lokacji - coś cię blokuje.}
+
+
+{650}{Zaklęcie nie dało żadnych widocznych efektów.}
+
+
+// Used for Worldmap System Font Color -- Don't translate!
+{655}{254, 248, 236}   // Default is all 250's
+
+
+// Note: This file is currently NOT IN USE 4/14/00 JLR
+//   Everything has been moved to module-specific worldmap files
+
+// No Longer in USE!
+// World Latitude/Longitude Offsets (Base Values for (0, 0))
+{20}{0, 0}
+
+// No Longer in USE!
+// Width & Height Count of WorldMap Tiles
+{50}{4, 2}
+
+// No Longer in USE!
+// WorldMap Tile Art-Idx Lookup:
+{100}{149, 157}
+{101}{150, 158}
+{102}{151, 159}
+{103}{152, 160}
+{104}{153, 161}
+{105}{154, 162}
+{106}{155, 163}
+{107}{156, 164}
+
+// No Longer in USE!
+
+// ---- Road Info ----
+// Road End-Points: (X, Y)
+{1000}{36128, 25696} // Tarant
+{1001}{38432, 35232}
+{1002}{45472, 41632}
+{1003}{54496, 45344} // Shrouded Hills
+{1004}{54624, 45408} // Crash Site
+
+// Road Edges
+{2000}{0, 1}
+{2001}{1, 2}
+{2002}{2, 3}
+{2003}{3, 0}

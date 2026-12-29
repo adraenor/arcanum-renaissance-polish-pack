@@ -1,0 +1,120 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, wielki czarodzieju?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, jeśli czujesz się urażony, czarodzieju. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczny jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie, proszę pana.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu D'Ary? Czy mogę cię o coś spytać?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Mistrzu D'Ary, czy mógłbyś mi poświęcić chwilkę uwagi?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Eee... mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Wybacz, że przeszkadzam, mistrzu D'Ary. Czy mogę zadać pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Mistrzu D'Ary, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu D'Ary, moje umiejętności w Szkole Czarnej Nekromancji się poprawiły.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{19}{Mistrzu D'Ary, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Chcę osiągnąć mistrzostwo w Szkole Czarnej Nekromancji.}{}{5}{gf2411 0, ma30, lf1 1, sc11 5}{101}{}
+{21}{Jeszcze nie udało mi się ukończyć próby mistrzowskiej, panie.}{}{5}{LF7 1, gf2423 0}{115}{}
+{22}{Panie, próba mistrzowska Czarnej Nekromancji ukończona!}{}{5}{gf2423 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jam jest D'Ary, Mistrz Czarnej Nekromancji. Czy potrzebujesz czegoś?}{Jam jest D'Ary, Mistrz Czarnej Nekromancji. Czy potrzebujesz czegoś?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt pana poznać.}{}{5}{sc11 1, sc11 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt pana poznać.}{}{5}{sc11 5, lf5 0}{78}{}
+{31}{Czy sądzisz, że rozwój techniki może ci zagrażać?}{}{5}{sc11 0, lf3 0}{65}{}
+{32}{Proszę, opowiedz mi o Czarnej Nekromancji.}{}{5}{sc11 0, lf2 0}{57}{}
+{33}{Co to czarna nek-kromka-nacja?}{}{-4}{sc11 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika ci szkodzić?}{}{-4}{sc11 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc11 0}{0}{}
+{36}{Chyba tak... Czego chcesz?}{Chyba tak... Czego chcesz?}{}{}{}{}
+{37}{Mistrzu D'Ary, moje umiejętności w Szkole Czarnej Nekromancji się poprawiły.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{38}{Mistrzu D'Ary, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Czarnej Nekromancji.}{}{5}{gf2411 0, ma30, sc11 5}{101}{}
+{40}{Czy sądzisz, że rozwój techniki może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, opowiedz mi o Czarnej Nekromancji.}{}{5}{lf2 0}{57}{}
+{42}{Co to czarna nek-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś więcej? Mam przecież zaklęcia do przestudiowania.}{Czy potrzebujesz czegoś więcej? Mam przecież zaklęcia do przestudiowania.}{}{}{}{}
+{47}{Mistrzu D'Ary, moje umiejętności w Szkole Czarnej Nekromancji się poprawiły.}{}{5}{lf4 1, sc11 5, lf5 0}{78}{}
+{48}{Mistrzu D'Ary, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Czarnej Nekromancji.}{}{5}{gf2411 0, ma30, sc11 5}{101}{}
+{50}{Czy sądzisz, że rozwój techniki może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, opowiedz mi o Czarnej Nekromancji.}{}{5}{lf2 0}{57}{}
+{52}{Nie, panie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co to czarna nek-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{54}{Uch... Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{55}{Nie-e.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Czarna Nekromancja zajmuje się krzywdzeniem i kontrolowaniem ludzi oraz zwierząt za pomocą magii. To najpotężniejsza forma magii, przekraczająca nawet granicę między życiem a śmiercią. To NIE jest magia, z którą można sobie żartować.}{Czarna Nekromancja zajmuje się krzywdzeniem i kontrolowaniem ludzi oraz zwierząt za pomocą magii. To najpotężniejsza forma magii, przekraczająca nawet granicę między życiem a śmiercią. To NIE jest magia, z którą można sobie żartować.}{}{}{}{lf2 1}
+{58}{Moim zdaniem to jedna z najwspanialszych sztuk magicznych, panie.}{}{5}{}{46}{re+2}
+{59}{Bardzo interesujące...}{}{5}{}{46}{}
+{60}{Ha! Nie muszę się koncentrować, żeby zabijać ludzi!}{}{5}{ma-29}{46}{re-2}
+{61}{Czy sądzisz, że rozwój techniki może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Zagrożony? Ha! Co miałoby mi zagrażać? Mnie, który wedle kaprysu może kontrolować samych twórców tych godnych pogardy urządzeń? Nie, przyjacielu. TO szaleństwo z pewnością minie.}{Zagrożony? Ha! Co miałoby mi zagrażać? Mnie, który wedle kaprysu może kontrolować samych twórców tych godnych pogardy urządzeń? Nie, przyjaciółko. TO szaleństwo z pewnością minie.}{}{}{}{lf3 1}
+{66}{Tak. Jesteś niezmiernie mądry, Mistrzu D'Ary, i umiesz dostrzec prawdę.}{}{5}{}{46}{re+3}
+{67}{Magu, masz jeszcze wiele nauki, jeśli naprawdę w to wierzysz.}{}{5}{ma-29}{}{re-5, fl 123}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Proszę, opowiedz mi o Czarnej Nekromancji.}{}{5}{lf2 0}{57}{}
+{70}{Co to czarna nek-kromka-nacja?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{[Przygląda ci się bacznie.] Widzę w tobie adepta Czarnej Nekromancji. Mądry wybór. Mogę przewidzieć, że będziesz potężnym magiem, @pcname@.}{[Przygląda ci się bacznie.] Widzę w tobie adeptkę Czarnej Nekromancji. Mądry wybór. Mogę przewidzieć, że będziesz potężną czarodziejką, @pcname@.}{}{}{}{lf4 1}
+{74}{Dziękuję, mistrzu. Powiedz mi, czy nie odczuwasz zagrożenia w związku z rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję, panie. Proszę, opowiedz mi o Czarnej Nekromancji.}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, Mistrzu D'Ary.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Przygląda ci się bacznie.] Zdajesz się być zaprawiony w sztuce Czarnej Nekromancji. Godne uwagi... Pewien jestem, że możliwość kontroli takiej mocy wzbudza w tobie dreszczyk emocji. Powiedz mi... czy miałeś jakieś trudności z nauką czaru Zduszenia Życia?}{[Przygląda ci się bacznie.] Zdajesz się być zaprawiona w sztuce Czarnej Nekromancji. Godne uwagi... Pewien jestem, że możliwość kontroli takiej mocy wzbudza w tobie dreszczyk emocji. Powiedz mi... czy miałaś jakieś trudności z nauką czaru Zduszenia Życia?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, panie. Czuję jednak, że mój wysiłek się opłacił.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, panie. Czuję jednak, że mój wysiłek się opłacił.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, panie. Niemniej moje wysiłki chyba się opłaciły.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Opanowałeś wszystkie dziedziny Czarnej Nekromancji, a jednak twoja aura magiczna jest słaba. Obawiam się, że uległeś pokusie techniki. Jakież to żałosne... Jeśli kiedyś poprawisz umiejętności magiczne, wróć do mnie. Być może będę miał dla ciebie propozycję.}{Opanowałaś wszystkie dziedziny Czarnej Nekromancji, a jednak twoja aura magiczna jest słaba. Obawiam się, że uległaś pokusie techniki. Jakież to żałosne... Jeśli kiedyś poprawisz umiejętności magiczne, wróć do mnie. Być może będę miał dla ciebie propozycję.}{}{}{}{lf8 1}
+{90}{Czy sądzisz, że rozwój techniki może ci zagrażać?}{}{5}{lf3 0}{65}{}
+{91}{Wolę zachować równowagę między magią a technologią, panie.}{}{5}{}{46}{re-2}
+{92}{Ależ panie! Sądzę, że z czasem technologia stanie się podstawą naszego życia.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Powinieneś rozważyć osiągnięcie mistrzostwa w Czarnej Nekromancji.}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Powinnaś rozważyć osiągnięcie mistrzostwa w Czarnej Nekromancji.}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Na razie nie czuję się na siłach, proszę pana, ale dziękuję za propozycję.}{}{5}{}{46}{}
+{99}{F:}{}{5}{}{0}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby stać się Mistrzem Czarnej Nekromancji, musisz najpierw przejść trudny i niebezpieczny test. Ci, którym się on powiedzie, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze szkoły Czarnej Nekromancji zostanie zmniejszony o połowę! Czy ta nagroda cię interesuje?}{Aby stać się Mistrzynią Czarnej Nekromancji, musisz najpierw przejść trudny i niebezpieczny test. Ci, którym się on powiedzie, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze szkoły Czarnej Nekromancji zostanie zmniejszony o połowę! Czy ta nagroda cię interesuje?}{}{}{}{}
+{102}{Tak, proszę pana.}{}{5}{}{106}{}
+{103}{Tak!}{}{5}{}{106}{}
+{104}{Na razie nie czuję się na siłach, proszę pana, ale dziękuję za propozycję.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się Mistrzem Czarnej Nekromancji, uznając ją za ważniejszą od wszystkich pozostałych?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się Mistrzynią Czarnej Nekromancji, uznając ją za ważniejszą od wszystkich pozostałych?}{}{}{}{}
+{107}{Tak, proszę pana.}{}{5}{}{111}{}
+{108}{Muszę to przemyśleć, panie.}{}{5}{}{46}{}
+{109}{Nie tym razem, proszę pana, ale dziękuję.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się w centrum tej sali. To rozpocznie twój test. @pcname@ - jeśli twoja moc jest prawdziwa - zwyciężysz.}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się w centrum tej sali. To rozpocznie twój test. @pcname@ - jeśli twoja moc jest prawdziwa - zwyciężysz.}{}{}{}{in-2843, lf7 1, gf2411 1}
+{112}{Dziękuję ci, Mistrzu D'Ary.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w sercu Tulii. Nie zapomnij założyć medalionu, który stworzyłem!}{Tak... Czasem trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Nie zapomnij założyć medalionu, który stworzyłem!}{}{}{}{}
+{116}{Dokończę przygotowania i wykonam ten test. Do widzenia!}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Niewielu dysponowało taką siłą umysłu, aby to osiągnąć. Poczujesz niedługo, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze. Oby twoje panowanie nad magią nigdy nie osłabło.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Niewielu dysponowało taką siłą umysłu, aby to osiągnąć. Poczujesz niedługo, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze. Oby twoje panowanie nad magią nigdy nie osłabło.}{}{}{}{lf9 1}
+{120}{Dziękuję, Mistrzu D'Ary.}{}{5}{}{0}{}
+{121}{Dziękuję, Mistrzu D'Ary. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Zdecydowanie nie dorównujesz mi intelektem. Koniec tych pogawędek z hołotą. Wynocha!}{Zdecydowanie nie dorównujesz mi intelektem. Koniec tych pogawędek z hołotą. Wynocha!}{}{}{}{}
+

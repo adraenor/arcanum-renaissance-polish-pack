@@ -1,0 +1,104 @@
+{1}{G:}{G:}{}{}{}{lf 15 0, lf 14 0}
+{2}{Witaj, panno. Mogę zapytać, jak masz na imię?}{}{5}{lf1 0, re 41}{38}{}
+{3}{Witaj, Fawn. Czy mogłabyś poświęcić mi chwilkę swojego czasu?}{}{5}{lf1 1, re 41}{48}{}
+{4}{Pani! Czy moje zachowanie w jakiś sposób cię uraziło?!}{}{5}{lf1 0, re -40}{14}{}
+{5}{Wybacz mi, Fawn. Czy mogłabyś poświęcić mi chwilkę swojego czasu?}{}{5}{lf1 1, re -40}{48}{}
+{6}{Dziękuję ci za wyuczenie mnie do stopnia mistrzowskiego w uzdrawianiu.}{}{5}{tr10 3, re -80}{0}{re +5}
+{7}{Och, ładna... Jak ty się nazywać?}{1}{-4}{lf1 0, re 41}{38}{}
+{8}{Och, ładna, ładna elfka... Jak ty się nazywać?}{0}{-4}{lf1 0, re 41}{38}{}
+{9}{Och, ładna... Jak ty się nazywać?}{1}{-4}{lf1 0, re -40}{14}{}
+{10}{Och, ładna, ładna elfka... Jak ty się nazywać?}{0}{-4}{lf1 0, re -40}{14}{}
+{11}{Rozmawiać z Fawn?}{}{-4}{lf1 1, re 41}{48}{}
+{12}{Rozmawiać z Fawn, proszę?}{}{-4}{lf1 1, re -40}{48}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Sama twoja aura obraża duchy. Musisz odejść... natychmiast!}{Sama twoja aura obraża duchy. Musisz odejść... natychmiast!}{}{}{}{}
+{15}{Proszę, dobra panno, potrzebuję twojej pomocy.}{}{5}{}{56}{re +10}
+{16}{Chyba z mojego powodu zrobiło ci się przykro. Proszę, wybacz mi.}{}{5}{}{56}{re +10}
+{17}{Widzę, że elfy nie uczą się manier aż do późnego wieku.}{}{5}{}{21}{re -10}
+{18}{Ojej... Ja złe być? Nie! Ty zła... gupia elfka!}{}{-4}{}{21}{re -10}
+{19}{Ja złe? Ty mnie nie lubić?}{}{-4}{}{56}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{Czyżby pan mnie właśnie obraził?}{Czyżby pani mnie właśnie obraziła?}{}{}{}{}
+{22}{Nie było moim zamiarem cię obrazić. Przepraszam za nieporozumienie.}{}{5}{}{56}{re +10}
+{23}{Może tak... Może nie... To zależy od punktu widzenia.}{}{5}{ch -11}{29}{re -10}
+{24}{Może tak... Może nie... To zależy od punktu widzenia.}{}{5}{ch 12}{56}{}
+{25}{Widzę, że mądrość też nie pojawia się wcześnie w życiu elfa.}{}{5}{}{29}{re -10}
+{26}{Zła, zła pani. Niemiła.}{}{-4}{}{29}{re -10}
+{27}{Och! Ja przykro. Nie być złe więcej.}{}{-4}{}{56}{re +10}
+{28}{E:}{}{1}{}{0}{}
+{29}{Jeśli nie pohamuje pan swojego grubiaństwa, będę zmuszona kazać pana wyrzucić!}{Jeśli nie pohamuje pani swojego grubiaństwa, będę zmuszona kazać panią wyrzucić!}{}{}{}{}
+{30}{Wybacz mi. To było bardzo niemiłe z mojej strony. Pozwól, że cię przeproszę. }{}{5}{}{56}{re +10}
+{31}{Czy zawsze traktujesz gości w ten sposób?}{}{5}{ch 12}{56}{re +10}
+{32}{Najwyższy czas, żebym nauczył cię manier, dziewucho!}{1}{5}{}{}{co, fl 37}
+{33}{Najwyższy czas, żebym nauczył cię manier, dzieciuchu!}{0}{5}{}{}{co, fl 37}
+{34}{Och, zezłościć ładna pani. Niedobrze... Ja przykro.}{}{-4}{}{56}{re +10}
+{35}{Ja hamować? Ty sama hamować, pani!}{}{-4}{}{}{co, fl 37}
+{36}{E:}{}{1}{}{0}{}
+{37}{Straże! Straże! Pomocy! Wyrzućcie natychmiast tego gbura! Straże!}{Straże! Straże! Pomocy! Wyrzućcie natychmiast tę dzikuskę! Straże!}{}{}{}{}
+{38}{Ależ oczywiście. W języku elfów znana jestem jako Kal-N'driel. Jednak możesz nazywać mnie Fawn.}{Ależ oczywiście. W języku elfów znana jestem jako Kal-N'driel. Jednak możesz nazywać mnie Fawn.}{}{}{}{lf1 1}
+{39}{Miło mi cię poznać, Fawn. Czym się tu zajmujesz?}{}{5}{ra -3}{43}{re +5}
+{40}{Pozdrawiam cię, Kal-N'driel. Czy mogę zapytać się o twoje zajęcie?}{}{5}{ra 3}{43}{re +10}
+{41}{Och, Faw'... Co Faw' robić?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Och! [Chichocze nerwowo.] Przepraszam, że wcześniej o tym nie powiedziałam, ale jestem przyzwyczajona do tego, że wszyscy wiedzą, kim jestem. Jestem Mistrzynią Leczenia. Mam za zadanie pomagać tym, którzy potrzebują przywrócenia zdrowia.}{Och! [Chichocze nerwowo.] Przepraszam, że wcześniej o tym nie powiedziałam, ale jestem przyzwyczajona do tego, że wszyscy wiedzą, kim jestem. Jestem Mistrzynią Leczenia. Mam za zadanie pomagać tym, którzy potrzebują przywrócenia zdrowia.}{}{}{}{}
+{44}{Och, cóż to za przyjemność móc cię poznać, pani! Czy mogę prosić cię o przysługę?}{}{5}{}{48}{re +5}
+{45}{To wielki dla mnie zaszczyt móc cię poznać. Czy mogę zająć ci jeszcze chwilę?}{}{5}{}{48}{}
+{46}{Och! Zdrowicielka! Ja prosić coś więcej?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Oczywiście. Czego potrzebujesz, @pcname@?}{Oczywiście. Czego potrzebujesz, @pcname@?}{}{}{}{}
+{49}{H:}{}{1}{}{48}{}
+{50}{B:}{}{1}{}{48}{}
+{51}{Chcę cię prosić, żebyś mnie wyuczyła do stopnia mistrzowskiego w uzdrawianiu.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400, lf 14 0}{62}{re +10, lf 14 1}
+{52}{Chcę cię prosić, żebyś mnie wyuczyła do stopnia mistrzowskiego w uzdrawianiu.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, lf 14 0}{68}{re +10, lf 14 1}
+{53}{Chcę cię prosić, żebyś mnie wyuczyła do stopnia mistrzowskiego w uzdrawianiu.}{}{5}{tr10 1, tr10 -1, al 400, lf 14 0}{73}{re +10, lf 14 1}
+{54}{Chcę cię prosić, żebyś mnie wyuczyła do stopnia mistrzowskiego w uzdrawianiu.}{}{5}{tr10 1, tr10 -1, al -399, lf 14 0}{76}{re +10, lf 14 1}
+{55}{E:}{}{1}{}{0}{}
+{56}{Hmm. Nasze spotkanie nie przebiega najlepiej. Może powinniśmy się przeprosić i zacząć od początku. Proszę, spróbujmy.}{Hmm. Nasze spotkanie nie przebiega najlepiej. Może powinniśmy się przeprosić i zacząć od początku. Proszę, spróbujmy.}{}{}{}{}
+{57}{Z przyjemnością. Dziękuję, pani. Mogę zapytać jak masz na imię?}{}{5}{}{38}{re +5}
+{58}{Jesteś bardzo uprzejma. Czy mogę zapytać o twoje imię i pozycję?}{}{5}{}{38}{re +5}
+{59}{Eee, tak. Chcieć znać twoje imię.}{}{-4}{}{38}{re +5}
+{60}{Dzięki, miła pani. Kto ty być? Co robić?}{}{-4}{}{38}{re +5}
+{61}{F:}{}{1}{}{0}{re -2}
+{62}{Jesteś zarówno mądry, jak i dobry. Będzie dla mnie zaszczytem wyszkolić cię na mistrza sztuki leczenia. Aby uczcić twój awans, pozwól, że podaruję ci amulet K'an-el. Pełen jest potężnej magii i przywróci ci siły, gdy będziesz słaby. Idź i hojnie korzystaj ze swoich nowych umiejętności, @pcname@.}{Jesteś zarówno mądra, jak i dobra. Będzie dla mnie zaszczytem wyszkolić cię na mistrzynię sztuki leczenia. Aby uczcić twój awans, pozwól, że podaruję ci amulet K'an-el. Pełen jest potężnej magii i przywróci ci siły, gdy będziesz słaba. Idź i hojnie korzystaj ze swoich nowych umiejętności, @pcname@.}{}{}{}{tr10 3, in -2816, rq2170, rp1005}
+{63}{Dziękuję ci, Fawn. }{}{5}{}{0}{}
+{64}{Dziękuję ci, Fawn. Będę pomagać innym z pomocą twojego daru.}{}{5}{ra -3}{0}{}
+{65}{Przyjmij moje podziękowania, Kal-N'driel. Podzielę się twym darem z tymi w potrzebie.}{}{5}{ra 3}{0}{}
+{66}{Dziękuję za twą mądrość. Czy mogę prosić cię o przysługę?}{}{5}{}{48}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Widzę, że dużo wiesz, jeśli chodzi o sztukę uzdrawiania, @pcname@. Ale prawdziwy uzdrowiciel musi być czysty sercem. Obawiam się, że twoje jest nieco zaciemnione. Nie będę cię teraz szkolić. Idź i pomagaj innym. Czyń dobro tym, którzy są wokół ciebie. Może wtedy przemyślę swoją decyzję.}{Widzę, że dużo wiesz, jeśli chodzi o sztukę uzdrawiania, @pcname@. Ale prawdziwy uzdrowiciel musi być czysty sercem. Obawiam się, że twoje jest dalekie od czystości. Nie będę cię teraz szkolić. Idź i pomagaj ludziom. Czyń dobro tym, którzy są wokół ciebie. Może wtedy przemyślę swoją decyzję.}{}{}{}{}
+{69}{Poprawię się. Dziękuję za twą mądrość.}{}{5}{}{0}{lf3 1}
+{70}{Dziękuję za twą radę. Czy mogę cię o coś zapytać?}{}{5}{}{48}{lf3 1}
+{71}{Przeklinam cię i wszystko, co reprezentujesz!}{}{5}{}{}{lf3 1, co, fl 37}
+{72}{E:}{}{1}{}{0}{}
+{73}{Wydaje się, że masz czyste serce, @pcname@, a to konieczne, by zostać mistrzem uzdrawiania. Brakuje ci jednak wyszkolenia. Zanim będę mogła uczynić cię mistrzem, musisz pilnie się uczyć i zostać ekspertem w sztuce uzdrawiania. Wróć do mnie, gdy ukończysz naukę.}{Wydaje się, że masz czyste serce, @pcname@, a to konieczne, by zostać mistrzynią uzdrawiania. Brakuje ci jednak wyszkolenia. Zanim będę mogła uczynić cię mistrzynią, musisz pilnie się uczyć i zostać ekspertką w sztuce uzdrawiania. Wróć do mnie, gdy ukończysz naukę.}{}{}{}{}
+{74}{Dziękuję za twą radę. Czy mogę cię o coś zapytać?}{}{5}{}{48}{lf3 1}
+{75}{E:}{}{1}{}{0}{}
+{76}{Zanim podzielę się z tobą moją wiedzą Mistrzyni Leczenia, musisz najpierw zostać ekspertem. Ale co ważniejsze, @pcname@, twoje serce wydaje się zbrukane złem. Tylko ci o czystym sercu mogą osiągnąć mistrzostwo tej sztuki.}{Zanim podzielę się z tobą moją wiedzą Mistrzyni Leczenia, musisz najpierw zostać ekspertką. Ale co ważniejsze, @pcname@, twoje serce wydaje się zbrukane złem. Tylko ci o czystym sercu mogą osiągnąć mistrzostwo tej sztuki.}{}{}{}{}
+{77}{Dziękuję za twą radę. Mam jeszcze jedno pytanie...}{}{5}{}{48}{lf3 1}
+{78}{Zaraz ci pokażę, co myślę o twojej nędznej "wiedzy"!}{}{5}{}{}{lf3 1, co, fl 37}
+{79}{E:}{}{1}{}{0}{}
+{80}{Pozdrawiam cię, @pcname@. Czy przygotowałeś się na otrzymanie mistrzowskiego szkolenia w sztuce uzdrawiania?}{Pozdrawiam cię, @pcname@. Czy przygotowałaś się na otrzymanie mistrzowskiego szkolenia w sztuce uzdrawiania?}{}{}{}{}
+{81}{Tak, o mądra. Proszę, byś podzieliła się ze mną twą wiedzą.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400}{62}{}
+{82}{Muszę jeszcze ukończyć szkolenie na eksperta.}{}{5}{tr10 1, tr10 -1}{88}{}
+{83}{Nie udało mi się jeszcze osiągnąć czystości serca, której wymagasz.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399}{88}{}
+{84}{Tak, o mądra. Proszę cię, byś podzieliła się ze mną twą wiedzą.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps -15}{92}{}
+{85}{Tak, o mądra. Proszę cię, byś podzieliła się ze mną twą wiedzą.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps 16}{62}{}
+{86}{A ty przygotowałaś się na śmierć?}{}{5}{na -200}{}{co, fl 37}
+{87}{E:}{}{1}{}{0}{}
+{88}{Wróć, gdy będziesz gotowy na szkolenie. Świat bardzo potrzebuje umiejętności, których mogę cię nauczyć, @pcname@.}{Wróć, gdy będziesz gotowa na szkolenie. Świat bardzo potrzebuje umiejętności, których mogę cię nauczyć, @pcname@.}{}{}{}{}
+{89}{Wrócę.}{}{5}{}{0}{}
+{90}{Myślę, że świat ma już dość twojej wyniosłości!}{}{5}{}{}{co, fl 37}
+{91}{E:}{}{1}{}{0}{}
+{92}{Czy nie rozumiesz, że potrafię zajrzeć do twojego serca? Nadal jest zepsute i zbrukane złem. Oczyść je dobrze, a wtedy będziesz mógł stać się mistrzem leczenia.}{Czy nie rozumiesz, że potrafię zajrzeć do twojego serca? Nadal jest zepsute i zbrukane złem. Oczyść je dobrze, a wtedy będziesz mogła stać się mistrzynią leczenia.}{}{}{}{}
+{93}{Wybacz mi mój błąd. Wrócę, gdy osiągnę czystość.}{}{5}{}{0}{re +10}
+{94}{Cóż, nie możesz mnie winić za próbowanie, nie?}{1}{5}{}{0}{}
+{95}{Cóż, nie możesz mnie winić za próbowanie, nie?}{0}{5}{}{0}{}
+{96}{Dosyć tej gadki o czystości! Czas umierać...}{}{5}{na -200}{}{co, fl 37}
+{97}{Ależ, Fawn! Udało mi się poprawić! Jakiego poziomu czystości wymagasz?}{}{5}{ra -3}{100}{}
+{98}{Udało mi się poprawić, Kal-N'driel. Jak czyste ma być moje serce?}{}{5}{ra 3}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Prawdziwy uzdrowiciel musi być czysty sercem i pełen dobroci, tak, by mógł jak najlepiej pomagać tym w potrzebie. Wymagam, by moi uczniowie nie byli ani źli, ani nawet neutralni, gdyż tacy ludzie służą tylko sobie. Szkolę tylko tych, którzy pełni są dobroci oraz współczucia i bliscy są połowie drogi do świętości.}{Prawdziwy uzdrowiciel musi być czysty sercem i pełen dobroci, tak, by mógł jak najlepiej pomagać tym w potrzebie. Wymagam, by moi uczniowie nie byli ani źli, ani nawet neutralni, gdyż tacy ludzie służą tylko sobie. Szkolę tylko tych, którzy pełni są dobroci oraz współczucia i bliscy są połowie drogi do świętości.}{}{}{}{}
+{101}{Wrócę, gdy spełnię twoje wymaganie.}{}{5}{}{0}{}
+{102}{Świętości?! Chyba czas, żebyś zasmakowała męczeństwa!}{}{5}{na -200}{}{co, fl 37}
+{103}{E:}{}{1}{}{0}{}
+

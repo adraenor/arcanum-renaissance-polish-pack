@@ -1,0 +1,201 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Pozdrawiam cię, piękna pani. Czy mogę się zapytać o twoje imię i stanowisko?}{1}{5}{lf1 0, re 41}{43}{}
+{3}{Pozdrawiam cię, pani. Czy mogę się zapytać o twoje imię i stanowisko?}{0}{5}{lf1 0, re 41}{43}{}
+{4}{Pozdrawiam cię, Clarisso! Czy mogłabyś poświęcić mi chwilę?}{}{5}{lf1 1, re 41}{101}{}
+{5}{Takie piękne stworzenie i tak się odzywa?!}{1}{5}{lf1 0, re -40}{14}{}
+{6}{Pani! Czy zawsze obrażasz nieznajomych?!}{0}{5}{lf1 0, re -40}{14}{}
+{7}{Przepraszam za najście. Potrzebuję tylko chwili twojego czasu, piękna Clarisso.}{1}{5}{lf1 1, re -40}{101}{re+2}
+{8}{Przepraszam za najście. Clarisso, potrzebuję tylko chwili twojego czasu.}{0}{5}{lf1 1, re -40}{101}{re+2}
+{9}{Uch... Ja pytać siem coś?}{}{-4}{lf1 1}{101}{}
+{10}{Kto ty być, ładna?}{1}{-4}{lf1 0, re 41}{14}{}
+{11}{Kto ty być?}{0}{-4}{lf1 0, re 41}{14}{}
+{12}{Och.... Ładna pani nie być miła.}{}{-4}{lf1 0, re -40}{14}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Z drogi, ofiaro! Nie mam czasu dla skamlących psów!}{Z drogi, ofiaro! Nie mam czasu dla skamlących psów!}{}{}{}{}
+{15}{Proszę, piękna, mam do ciebie tylko parę pytań.}{1}{5}{lf1 0}{37}{re +3}
+{16}{Proszę, pani, mam do ciebie tylko parę pytań.}{0}{5}{lf1 0}{37}{}
+{17}{Proszę cię, wojowniczko... Potrzebuję twojej pomocy.}{}{5}{lf1 0}{37}{re +5}
+{18}{Proszę, Clarisso, wybacz mi, jeśli coś cię w moim zachowaniu uraziło.}{}{5}{lf1 1}{37}{re +3}
+{19}{Nawet skamlący pies czasem gryzie.}{}{5}{}{23}{re -5}
+{20}{Ja zrobić źle? Ja przykro.}{}{-4}{}{32}{re -5}
+{21}{Słabeusz? Ja ci pokazać, kto słabeusz!}{}{-4}{}{23}{re -10}
+{22}{E:}{}{1}{}{0}{}
+{23}{Cha, cha! Nie jesteś wystarczająco głupi, by mi grozić... A może jesteś?}{Cha, cha! Nie jesteś wystarczająco głupia, by mi grozić... a może jesteś?}{}{}{}{}
+{24}{Nie było moim zamiarem cię obrazić. Przepraszam za to nieporozumienie.}{}{5}{lf1 0}{37}{re +3}
+{25}{Och, Clarisso! Przecież wiesz, że nigdy nie przyszłoby mi do głowy ci grozić.}{}{5}{lf1 1}{37}{re +5}
+{26}{Ładna czy nie, mam dosyć twojego zachowania, kundlico!}{1}{5}{ra -7}{}{co, fl 36}
+{27}{Mam dosyć twojego zachowania, kundlico!}{0}{5}{ra -7}{}{co, fl 36}
+{28}{Szykuj się na śmierć, "siostro"...}{}{5}{ra 7}{}{co, fl 36}
+{29}{Uch, czego?}{}{-4}{}{32}{re -5}
+{30}{Ja nie głupie! Ja ci pokazać!}{}{-4}{}{}{co, fl 36}
+{31}{E:}{}{1}{}{0}{}
+{32}{Dla imbecyli też nie mam czasu!}{Dla imbecylek też nie mam czasu!}{}{}{}{}
+{33}{Ty zła pani! Ja cię dorwać, ty nie być miła...}{}{-4}{}{}{co, fl 36}
+{34}{Ja przykro, że zrobić pani zła. Ja próbować od nowo? Prosić?}{}{-4}{}{37}{}
+{35}{E:}{}{-4}{}{0}{}
+{36}{Szykuj się na śmierć, bezczelny głupcze...}{Szykuj się na śmierć, bezczelna idiotko...}{}{}{}{}
+{37}{Może mimo wszystko masz w sobie trochę rozumu... Dlaczego mi przeszkadzasz?}{Może mimo wszystko masz w sobie trochę rozumu... Dlaczego mi przeszkadzasz?}{}{}{}{}
+{38}{Jesteś bardzo łaskawa. Mogę zapytać, jak masz na imię?}{}{5}{lf1 0}{43}{re +2}
+{39}{Dziękuję, Clarisso. Mam jedno czy dwa pytania, jeśli nie masz nic przeciwko.}{}{5}{lf1 1}{101}{}
+{40}{Dzięki. Jak ty się nazywać?}{}{-4}{lf1 0}{43}{re +2}
+{41}{Dzięki, Clarissa. Ja pytać siem coś?}{}{-4}{lf1 1}{101}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Chyba jesteś nowy w okolicy! Wszyscy tu wiedzą, że to JA jestem Clarissa Shalmo, mistrzyni broni miotanej. Nigdy nie spotkałam kogoś dorównującego mi umiejętnościami. Słyszałeś o mnie, prawda?}{Chyba jesteś nowa w okolicy! Wszyscy tu wiedzą, że to JA jestem Clarissa Shalmo, mistrzyni broni miotanej. Nigdy nie spotkałam kogoś dorównującego mi umiejętnościami. Słyszałaś o mnie, prawda?}{}{}{}{lf1 1}
+{44}{Eee... ależ oczywiście, mistrzyni. Czym się tu zajmujesz?}{}{5}{}{53}{}
+{45}{Tak, tak. Twoja waleczność jest legendarna. Co cię tu sprowadza?}{}{5}{}{53}{re +3}
+{46}{Miło mi cię poznać, Clarisso. Czy mogę zadać ci jedno lub dwa pytania?}{}{5}{}{101}{}
+{47}{A spotkałaś kogoś dorównującego ci rozmiarami ego?}{}{5}{}{}{re -20, co, fl 36}
+{48}{Uch... Ta! Jasne! Ja znać Mistsz. Co tu robić?}{}{-4}{}{53}{}
+{49}{Ja słyszeć dużo o ty. Co tu robić?}{}{-4}{}{53}{re +3}
+{50}{Miło cię poznać. Ja pytać siem coś?}{}{-4}{}{101}{}
+{51}{Ha! Bardziej zadufana w sobie już być nie mogłaś, hę?}{}{-4}{}{}{re -20, co, fl 36}
+{52}{E:}{}{1}{}{0}{}
+{53}{W chwili obecnej pracuję na zlecenie. Ponieważ jestem Mistrzynią, moje umiejętności są bardzo pożądane. Widzisz, jestem najlepsza, jeśli chodzi o jakikolwiek rodzaj broni miotanej; sztylety, bumerangi, czakramy... nawet granaty. Moja postawa i celność są bezbłędne. Powinieneś mnie zobaczyć w akcji, jestem naprawdę niesamowita.}{W chwili obecnej pracuję na zlecenie. Ponieważ jestem Mistrzynią, moje umiejętności są bardzo pożądane. Widzisz, jestem najlepsza, jeśli chodzi o jakikolwiek rodzaj broni miotanej; sztylety, bumerangi, czakramy... nawet granaty. Moja postawa i celność są bezbłędne. Powinnaś mnie zobaczyć w akcji, jestem naprawdę niesamowita.}{}{}{}{lf2 1}
+{54}{Imponujące. To musi być wielki zaszczyt, gdy wszyscy tak zabiegają o twoje usługi.}{}{5}{}{64}{re +2}
+{55}{Opanowałaś każdy rodzaj broni miotanej? Nie ma już żadnych wyzwań dla twoich umiejętności?}{}{5}{}{69}{}
+{56}{Twoje możliwości są imponujące, wojowniczko.}{}{5}{}{64}{re +2}
+{57}{Twoje umiejętności są wszechstronne. Czy mogę cię jeszcze o coś zapytać?}{}{5}{}{101}{}
+{58}{To twoja próżność jest naprawdę niesamowita!}{}{5}{}{}{co, fl 36}
+{59}{Ekstra. Bycie kimś tak ważnym musi być miłe.}{}{-4}{}{64}{re +2}
+{60}{Ty opanować je wszystkie? Żadna już nie być wyzwaniem?}{}{-4}{}{69}{}
+{61}{Ty chyba być wielka wojowniczka.}{}{-4}{}{64}{re +2}
+{62}{Ekstra. Bardzo fajnie. Ja pytać siem coś więcej?}{}{-4}{}{101}{}
+{63}{Ty bardzo próżna! To być dopiero niesamowite!}{}{-4}{}{}{co, fl 36}
+{64}{Tak, dobrze jest być najlepszą. Ale czasami robi się nudno. Wtedy szuka się nowej broni do opanowania, choć niewiele już zostało takich, które rzeczywiście byłyby dla mnie wyzwaniem.}{Tak, dobrze jest być najlepszą. Ale czasami robi się nudno. Wtedy szuka się nowej broni do opanowania, choć niewiele już zostało takich, które rzeczywiście byłyby dla mnie wyzwaniem.}{}{}{}{}
+{65}{Jaką bronią obecnie uczysz się władać?}{}{5}{}{69}{}
+{66}{Ta. Nad jaką ty tera pracować?}{}{-4}{}{69}{}
+{67}{K:}{}{1}{}{101}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Niestety, już dawno żadna nowa broń nie stanowiła dla mnie wyzwania. Jednak... Ostatnio słyszałam opowieści o Gwieździe Azrama. Podobno jest to jedna z najlepszych broni miotanych, jakie kiedykolwiek wykuto. Jeżeli Gwiazda jest choć trochę taka, jak mówią, będzie to następna broń, którą opanuję. [wzdycha] Ale musi to poczekać do końca mojego kontraktu.}{Niestety, już dawno żadna nowa broń nie stanowiła dla mnie wyzwania. Jednak... Ostatnio słyszałam opowieści o Gwieździe Azrama. Podobno jest to jedna z najlepszych broni miotanych, jakie kiedykolwiek wykuto. Jeżeli Gwiazda jest choć trochę taka, jak mówią, będzie to następna broń, którą opanuję. [wzdycha] Ale musi to poczekać do końca mojego kontraktu.}{}{}{}{}
+{70}{Gwiazda Azrama? Pierwszy raz słyszę o czymś takim.}{}{5}{}{75}{}
+{71}{W żadnej z moich podróży nie doszły mnie słuchy o takiej broni. Czym ona jest?}{}{5}{}{75}{}
+{72}{Gwiazda? Ja nie słyszeć o tym wcześniej. Co to być?}{}{-4}{}{75}{}
+{73}{Ja podróżować dużo. Nie słyszeć wcześniej o gwiazda. Powiedzieć mi coś więcej.}{}{-4}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{Podobno jest to artefakt pochodzący z Ery Legend. Ma wedle pogłosek nie jedno, lecz pięć ostrzy wystających z podstawy i zadaje niewiarygodne obrażenia! Słyszałam też, że ma moc powracania do swego właściciela po trafieniu w cel. Cóż to byłaby za niezwykła broń!}{Podobno jest to artefakt pochodzący z Ery Legend. Ma wedle pogłosek nie jedno, lecz pięć ostrzy wystających z podstawy i zadaje niewiarygodne obrażenia! Słyszałam też, że ma moc powracania do swego właściciela po trafieniu w cel. Cóż to byłaby za niezwykła broń!}{}{}{}{}
+{76}{Z taką bronią byłabyś pewnie niezwyciężona.}{}{5}{tr3 1}{80}{re +2}
+{77}{Dziwi mnie, że jeszcze jej sobie nie zdobyłaś.}{}{5}{tr3 1}{80}{}
+{78}{Z ten gwiazda ty być bardzo silna?}{}{-4}{tr3 1}{80}{re +2}
+{79}{K:}{}{1}{}{101}{}
+{80}{Hmm. Tak... Szkoda, że jestem związana kontraktem i nie mogę odejść. Chyba nawet odkryłam, gdzie ona się znajduje. [Przygląda ci się uważnie.] Być może masz dość umiejętności... Może zechciałbyś zdobyć dla mnie tę broń? Hojnie bym cię wynagrodziła za taki przedmiot!}{Hmm. Tak... Szkoda, że jestem związana kontraktem i nie mogę odejść. Chyba nawet odkryłam, gdzie ona się znajduje. [Przygląda ci się uważnie.] Być może masz dość umiejętności... Może zechciałabyś zdobyć dla mnie tę broń? Hojnie bym cię wynagrodziła za taki przedmiot!}{}{}{}{qu1097 1}
+{81}{Jakie wynagrodzenie masz na myśli, Clarisso?}{}{5}{}{95}{}
+{82}{Pomyślę o tym. Do widzenia...}{}{5}{}{0}{}
+{83}{Co ty mi dać, jeśli ja to znaleźć dla ty?}{}{-4}{}{95}{}
+{84}{Ja pomyśleć o tym. Do widzenia...}{}{-4}{}{0}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Głęboko w lasach elfów znajdują się starożytne lochy. Podobno pełno w nich bardzo potężnej, bardzo starej magii. Mówiono mi, że pozostały nietknięte od setek lat... Podejrzewam, że będzie to dość trudne zadanie. Czy na pewno jesteś na nie przygotowany?}{Głęboko w lasach elfów znajdują się starożytne lochy. Podobno pełno w nich bardzo potężnej, bardzo starej magii. Mówiono mi, że pozostały nietknięte od setek lat... Podejrzewam, że będzie to dość trudne zadanie. Czy na pewno jesteś na nie przygotowana?}{}{}{}{}
+{87}{Pozwól, że jeszcze się nad tym zastanowię...}{}{5}{}{0}{}
+{88}{Na pewno. Gdzie to jest?}{}{5}{}{92}{qu1097 2}
+{89}{Ja jeszcze pomyśleć o tym. Do widzenia.}{}{-4}{}{0}{}
+{90}{Uch... Ta! Gdzie to być?}{}{-4}{}{92}{qu1097 2}
+{91}{E:}{}{1}{}{0}{}
+{92}{W ruinach K'na Tha. Pokaż mi swoją mapę, a wskażę ci to miejsce.}{W ruinach K'na Tha. Pokaż mi swoją mapę, a wskażę ci to miejsce.}{}{}{}{}
+{93}{Oto ona. [Ogląda twoją mapę, zaznaczając na niej to miejsce.]}{}{5}{}{123}{mm58}
+{94}{Oto ona. [Ogląda twoją mapę, zaznaczając na niej to miejsce.]}{}{-4}{}{123}{mm58}
+{95}{Cóż, nie jestem pewna twoich umiejętności, jeśli chodzi o broń miotaną, ale jeżeli jesteś w stanie się wykazać chociażby poziomem ucznia, to w zamian za Gwiazdę Azrama chętnie wyszkolę cię na mistrza.}{Cóż, nie jestem pewna twoich umiejętności, jeśli chodzi o broń miotaną, ale jeżeli jesteś w stanie się wykazać chociażby poziomem uczennicy, to w zamian za Gwiazdę Azrama chętnie wyszkolę cię na mistrzynię.}{}{}{}{}
+{96}{Pozwól, że jeszcze się nad tym zastanowię...}{}{5}{}{0}{}
+{97}{Zgoda! Gdzie ona się znajduje?}{}{5}{}{86}{}
+{98}{Ja jeszcze pomyśleć o tym. Do widzenia...}{}{-4}{}{0}{}
+{99}{Dobra! Ja przynieść! Gdzie ona być?}{}{-4}{}{86}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Słucham cię uważnie.}{Słucham cię uważnie.}{}{}{}{}
+{102}{Czym się tu zajmujesz?}{}{5}{lf2 0}{53}{}
+{103}{Postaram się zdobyć dla ciebie Gwiazdę Azrama.}{}{5}{qu1097 1, ni 2019}{123}{qu1097 2}
+{104}{Też chcę uzyskać stopień mistrzowski we władaniu bronią miotaną.}{}{5}{tr3 1, qu1097 0}{127}{}
+{105}{Może byłabyś zainteresowana przyłączeniem się do mnie w podróży?}{}{5}{re -80, lf13 0}{139}{re +3}
+{106}{Jeszcze nie udało mi się zdobyć Gwiazdy Azrama.}{}{5}{qu1097 2, ni 2019}{123}{}
+{107}{Mam Gwiazdę Azrama!}{}{5}{qa1097 1, in 2019}{142}{}
+{108}{Chcę podziękować ci za szkolenie.}{}{5}{tr3 3, re -80}{189}{re +2}
+{109}{Mam za sobą ćwiczenia w rzucaniu i mam przy sobie pieniądze...}{}{5}{qu1153 2, $$1000, sk3 18}{184}{}
+{110}{Udało mi się poćwiczyć rzucanie...}{}{5}{qu1153 2, sk3 -17}{182}{}
+{111}{Ja dużo rzucać i przynieść moneta...}{}{-4}{qu1153 2, $$1000, sk3 18}{184}{}
+{112}{Ja dużo rzucać...}{}{-4}{qu1153 2, sk3 -17}{182}{}
+{113}{Udało mi się poćwiczyć rzucanie...}{}{5}{lf14 1, sk3 18}{197}{}
+{114}{Co ty tu się zajmować?}{}{-4}{lf2 0}{53}{}
+{115}{Ja spróbować znaleźć gwiazda dla ciebie.}{}{-4}{qu1097 1, ni 2019}{123}{qu1097 2}
+{116}{Ty wyszkolić mnie na mistrz, jak ty?}{}{-4}{tr3 1, qu1097 0}{127}{}
+{117}{Ty iść ze mną?}{}{-4}{re -80}{139}{re +3}
+{118}{Ja jeszcze nie zdobyć gwiazda...}{}{-4}{qu1097 2, ni 2019}{123}{}
+{119}{Ja mieć gwiazda! Ja mieć gwiazda!}{}{-4}{qa1097 1, in 2019}{142}{}
+{120}{Dzięki, że ty mnie nauczyć dobrze rzucać rzeczy.}{}{-4}{tr3 3, re -80}{189}{re +2}
+{121}{Uch... ja być teraz mistsz?}{}{-4}{lf14 1, sk3 18}{197}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Byłabym wdzięczna, gdybyś wrócił z nią jak najszybciej. Oczekiwanie na opanowanie posługiwania się nią jest po prostu nieznośne.}{Byłabym wdzięczna, gdybyś wróciła z nią jak najszybciej. Oczekiwanie na opanowanie posługiwania się nią jest po prostu nieznośne.}{}{}{}{}
+{124}{Wrócę szybko.}{}{5}{}{0}{}
+{125}{Ja wrócić szybko!}{}{-4}{}{0}{}
+{126}{E:}{}{1}{}{0}{}
+{127}{Jestem, rzecz jasna, zdolna cię wyszkolić. Jednakże chciałabym, żebyś wpierw coś dla mnie zrobił.}{Jestem, rzecz jasna, zdolna cię wyszkolić. Jednakże chciałabym, żebyś wpierw coś dla mnie zrobiła.}{}{}{}{}
+{128}{Co tylko zechcesz, Clarisso.}{}{5}{}{69}{re +2}
+{129}{To znaczy?}{}{5}{}{69}{}
+{130}{Och, tego się nie spodziewałam!... Czego chcesz, kobieto!?!}{}{5}{}{135}{re -7}
+{131}{Ja zrobić wszystko!}{}{-4}{}{69}{re +2}
+{132}{Co chcesz ja zrobić?}{}{-4}{}{69}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{Skoro twoim życzeniem jest śmierć, niech tak będzie... Głupie stworzenie.}{Skoro twoim życzeniem jest śmierć, niech tak będzie... Głupie stworzenie.}{}{}{}{}
+{135}{Twoje zachowanie wymaga poprawek. Lepiej trzymaj język za zębami, albo przygotuj się na konsekwencje!}{Twoje zachowanie wymaga poprawek. Lepiej trzymaj język za zębami, albo przygotuj się na konsekwencje!}{}{}{}{}
+{136}{Przepraszam. To z mojej strony było przekroczenie granic. Proszę, wybacz mi.}{}{5}{}{101}{re +3}
+{137}{To ty poniesiesz konsekwencje!}{}{-4}{}{}{co, fl 134}
+{138}{E:}{}{-4}{}{0}{re -5}
+{139}{Twoja oferta jest bardzo kusząca, @pcname@. Jednak jestem związana długoterminowym kontraktem, którego dotrzymam do końca.}{Twoja oferta jest bardzo kusząca, @pcname@. Jednak jestem związana długoterminowym kontraktem, którego dotrzymam do końca.}{}{}{}{lf13 1}
+{140}{K:}{}{1}{}{101}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Och! Już myślałam, że nigdy z nią nie wrócisz! Szybko... pokaż mi ją!}{Och! Już myślałam, że nigdy z nią nie wrócisz! Szybko... pokaż mi ją!}{}{}{}{}
+{143}{Proszę. Weź. Czy wyszkolisz mnie, jak obiecałaś?}{}{5}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{144}{Proszę. Weź. Czy wyszkolisz mnie, jak obiecałaś?}{}{5}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{145}{Proszę. Weź. Czy wyszkolisz mnie, jak obiecałaś?}{}{5}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{146}{Tak właściwie to wracam tylko po to, by cię nią zabić...}{}{5}{tr3 1}{}{co, fl 134}
+{147}{Chwileczkę. Najpierw chcę przejść szkolenie.}{}{5}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{148}{Masz! Ty mnie teraz szkolić?}{}{-4}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{149}{Masz! Ty mnie teraz szkolić?}{}{-4}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{150}{Masz! Ty mnie teraz szkolić?}{}{-4}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{151}{Nie... Ja przyjść cię nią zabić...}{}{-4}{tr3 1}{}{co, fl 134}
+{152}{Zaraz. Ja chcieć wpierw trening!}{}{-4}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{153}{E:}{}{1}{}{0}{}
+{154}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłeś na szkolenie. Dziękuję!}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłaś na szkolenie. Dziękuję!}{}{}{}{tr3 3, rq2165, rp1015}
+{155}{To ja ci dziękuję, Clarisso.}{}{5}{}{0}{}
+{156}{Dziękuję. Oby Gwiazda okazała się taka, jakiej się spodziewałaś.}{}{5}{}{0}{}
+{157}{Dziękuję, głupie stworzenie... a teraz przygotuj się na spotkanie z kimś, kto ci dorówna!}{}{5}{}{}{co, fl 134}
+{158}{Dzięki, Clarissa.}{}{-4}{}{0}{}
+{159}{Dzięki. Mieć nadzieja Gwiazda dobra jak ty chcieć.}{}{-4}{}{0}{}
+{160}{Dzięki, głupia pani. Teraz czas na ja cię zabić!}{}{-4}{}{}{co, fl 134}
+{161}{E:}{}{1}{}{0}{}
+{162}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłeś na szkolenie. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją, gdy potrzeba, i udzielając ci wskazówek poprawiających twoją celność.] Pozwól, że oficjalnie nadam ci tytuł Mistrza. Dziękuję ci, @pcname@!}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłaś na szkolenie. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją, gdy potrzeba, i udzielając ci wskazówek poprawiających twoją celność.] Pozwól, że oficjalnie nadam ci tytuł Mistrzyni. Dziękuję ci, @pcname@!}{}{}{}{TR3 2}
+{163}{Dziękuję ci, Clari... Hej! Jestem tylko ekspertem, co z mistrzostwem?}{}{5}{}{165}{}
+{164}{Dzięki, Clari... Hej! Ja ekspert! Ty mówić mistrz?!}{}{-4}{}{165}{}
+{165}{Zanim będę mogła nauczyć cię czegoś więcej, musisz trochę poćwiczyć swoje nowe umiejętności, @pcname@.}{Zanim będę mogła nauczyć cię czegoś więcej, musisz trochę poćwiczyć swoje nowe umiejętności, @pcname@.}{}{}{}{}
+{166}{Nasza umowa brzmiała inaczej.}{}{5}{}{172}{}
+{167}{Hej! Nie możesz tak zrobić! Co z twoim "honorem"?}{}{5}{}{172}{}
+{168}{Może poćwiczę na tobie!}{}{5}{}{}{co, fl 134}
+{169}{My się tak nie umawiać!}{}{-4}{}{172}{}
+{170}{Hej! Ty nie może tak robić! Nie mieć honor?}{}{-4}{}{172}{}
+{171}{Ja myśleć ja poćwiczyć na ty!}{}{-4}{}{}{co, fl 134}
+{172}{Jak śmiesz kwestionować zdanie Mistrzyni? Teraz nie dość, że będziesz musiał poćwiczyć, by zostać mistrzem, to jeszcze musisz zapłacić mi 1000 monet. Jeśli będziesz dalej mnie wkurzał, to cena wzrośnie!}{Jak śmiesz kwestionować zdanie Mistrzyni? Teraz nie dość, że będziesz musiała poćwiczyć, by zostać mistrzynią, to jeszcze musisz zapłacić mi 1000 monet. Jeśli będziesz dalej mnie wkurzała, to cena wzrośnie!}{}{}{}{lf3 1}
+{173}{Ale! Ale.... Hm... poćwiczę moje umiejętności i wrócę z zapłatą.}{}{5}{}{0}{qu1153 2}
+{174}{Wkurzać cię?! Zaraz ci pokażę, kto tu jest wkurzony!}{}{5}{}{}{co, fl 134}
+{175}{Uch... Ale... Ja... Dobra. Ja iść ćwiczyć i przynieść piniondz.}{}{-4}{}{0}{qu1153 2}
+{176}{Wkurzać! Ja ci zaraz pokazać kto wkurzony!}{}{-4}{}{}{co, fl 134}
+{177}{Cóż, to trochę nieszablonowe, ale zaczynajmy. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją, gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Ukończyłeś szkolenie i jesteś teraz mistrzem, jeśli chodzi o broń miotaną... A teraz oddaj mi Gwiazdę.}{Cóż, to trochę nieszablonowe, ale zaczynajmy. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją, gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Ukończyłaś szkolenie i jesteś teraz mistrzynią, jeśli chodzi o broń miotaną... A teraz oddaj mi Gwiazdę.}{}{}{}{tr3 3, rq2165, rp1015}
+{178}{Dziękuję za dotrzymanie umowy. Oto Gwiazda.}{}{5}{}{0}{qu1097 4, in 2019}
+{179}{Tak. Ale Mistrz z Gwiazdą Azrama może być nieszablonowy!}{}{5}{}{}{qu1097 5, re -50, co, fl 134}
+{180}{Dzięki. Masz.}{}{-4}{}{0}{qu1097 4, in 2019}
+{181}{Teraz ja Mistrz z Gwiazda... Czas ty umrzeć!}{}{-4}{}{}{qu1097 5, re -50, co, fl 134}
+{182}{@pcname@, musisz ćwiczyć jeszcze pilniej, jeśli chcesz zostać mistrzem broni miotanej. Nie zawracaj mi głowy, dopóki nie będziesz gotowy zostać mistrzem!}{@pcname@, musisz ćwiczyć jeszcze pilniej, jeśli chcesz zostać mistrzynią broni miotanej. Nie zawracaj mi głowy, dopóki nie będziesz gotowa zostać mistrzynią!}{}{}{}{}
+{183}{E:}{}{1}{}{0}{}
+{184}{Tak. Widzę, że twoje umiejętności znacznie się poprawiły. Dobrze. [Bierze od ciebie pieniądze i przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Twoje szkolenie jest skończone. Jesteś teraz mistrzem, jeśli chodzi o broń miotaną. Tak właściwie to twoje umiejętności pewnie dorównują nawet moim. Gratuluję ci, @pcname@.}{Tak. Widzę, że twoje umiejętności znacznie się poprawiły. Dobrze. [Bierze od ciebie pieniądze i przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Twoje szkolenie jest skończone. Jesteś teraz mistrzynią, jeśli chodzi o broń miotaną. Tak właściwie to twoje umiejętności pewnie dorównują nawet moim. Gratuluję ci, @pcname@.}{}{}{}{tr3 3, rq2165, $$-1000, qu1153 4, rp1015}
+{185}{Twoje nalegania na trening znacznie mi pomogły. Dziękuję.}{}{5}{}{0}{}
+{186}{Mogę się założyć, że moje umiejętności są znacznie lepsze od twoich, ty złodziejska suko.}{}{5}{}{}{co, fl 134}
+{187}{Ja siem cieszyć ja ćwiczyć. Ja teraz lepiej robić. Dzięki.}{}{-4}{}{0}{}
+{188}{Ja się założyć, że moje lepsze niż twoje... Złodziejka!}{}{-4}{}{}{co, fl 134}
+{189}{Nie ma za co.}{Twoje szkolenie dobiegło końca. Jesteś teraz mistrzynią posługiwania się bronią miotaną. W gruncie rzeczy twój talent zapewne dorównuje mojemu. Gratuluję!}{}{}{}{}
+{190}{K:}{}{5}{}{101}{}
+{191}{E:}{}{5}{}{0}{}
+{192}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłeś na szkolenie... Brakuje ci jednak umiejętności niezbędnych do dalszego szkolenia. Musisz przez jakiś czas ćwiczyć swoje nowe umiejętności, zanim będę mogła dokończyć twoje szkolenie.}{Cóż za niezwykłe dzieło sztuki! Będę teraz dziesięć razy lepszą wojowniczką niż dotąd! Tak, tak, w pełni zasłużyłaś na szkolenie... Brakuje ci jednak umiejętności niezbędnych do dalszego szkolenia. Musisz przez jakiś czas ćwiczyć swoje nowe umiejętności, zanim będę mogła dokończyć twoje szkolenie.}{}{}{}{}
+{193}{Nasza umowa brzmiała inaczej.}{}{5}{}{172}{}
+{194}{Wrócę niedługo.}{}{5}{}{0}{lf14 1}
+{195}{My się tak nie umawiać!}{}{-4}{}{172}{}
+{196}{Ja wrócić szybko!}{}{-4}{}{0}{lf14 1}
+{197}{Tak. Widzę, że twoje umiejętności znacznie się poprawiły. Dobrze. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Twoje szkolenie jest skończone. Jesteś teraz mistrzem, jeśli chodzi o broń miotaną. Tak właściwie to twoje umiejętności pewnie dorównują nawet moim. Gratuluję ci, @pcname@.}{Tak. Widzę, że twoje umiejętności znacznie się poprawiły. Dobrze. [Przez jakiś czas obserwuje twoją postawę przy rzucaniu, poprawiając ją gdy potrzeba i udzielając ci wskazówek poprawiających twoją celność.] Twoje szkolenie jest skończone. Jesteś teraz mistrzynią, jeśli chodzi o broń miotaną. Tak właściwie to twoje umiejętności pewnie dorównują nawet moim. Gratuluję ci, @pcname@.}{}{}{}{tr3 3, rq2165, rp1015}
+{198}{Twoje nalegania na trening znacznie mi pomogły. Dziękuję.}{}{5}{}{0}{}
+{199}{Ja się cieszyć ja ćwiczyć. Ja teraz lepiej robić. Dzięki.}{}{-4}{}{0}{}
+{200}{E:}{}{1}{}{0}{}
+

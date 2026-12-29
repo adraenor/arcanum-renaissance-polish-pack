@@ -1,0 +1,111 @@
+{1}{[Stoi przed tobą chudy, pokryty bliznami staruszek.] Uważaj, chłopcze, gdzie łazisz. To nie miejsce dla słabeuszy. Może lepiej idź sobie...}{[Stoi przed tobą chudy, pokryty bliznami staruszek.] Uważaj, panienko, gdzie łazisz. To nie miejsce dla słabeuszy. Może lepiej idź sobie...}{}{}{}{}
+{2}{Naprawdę? A kimże jesteś, aby tak uważać?}{}{5}{}{10}{lf2 1}
+{3}{Nie chcę się narzucać. Czy mogę zapytać, kim jesteś?}{}{5}{}{15}{}
+{4}{Uch... kto ty, stary człowiek?}{}{-4}{}{20}{lf2 1}
+{10}{[Obserwuje cię w milczeniu, a potem szeroko się uśmiecha.] O to chodzi, chłopcze. Może i masz w sobie nieco charakteru! Nazywam się Gorrin, jestem panem Dołu. Co cię tu sprowadza?}{[Obserwuje cię w milczeniu, a potem szeroko się uśmiecha.] O to chodzi, dziewczyno! Może i masz w sobie nieco charakteru! Nazywam się Gorrin, jestem panem Dołu. Co cię tu sprowadza?}{}{}{}{}
+{11}{Tylko się rozglądam, Gorrinie. Co to "Dół"?}{}{5}{}{39}{}
+{12}{E:}{}{5}{}{0}{}
+{15}{[Śmieje się z ciebie.] Nie, nie możesz. Twoje maniery służki nic ci tu nie dadzą, fajtłapo. Jeśli chcesz dalej wyglądać jak tępak, to radzę ci stąd znikać. [Odwraca się od ciebie.]}{[Śmieje się z ciebie.] Nie, nie możesz. Twoje maniery służki nic ci tu nie dadzą, fajtłapo. Jeśli chcesz dalej wyglądać jak idiotka, to radzę ci stąd znikać. [Odwraca się od ciebie.]}{}{}{}{}
+{16}{Moja cierpliwość się kończy, staruszku. Chcę się dowiedzieć, kim jesteś.}{}{5}{}{10}{lf2 1}
+{17}{Przepraszam. Pójdę sobie...}{}{5}{}{}{lf1 1, fl 25}
+{20}{Na krew i prochy! Tępak! Nawet stary Gorrin nie miałby serca napluć CI w oko. Czego chcesz?}{Na krew i prochy! Idiotka! Nawet stary Gorrin nie miałby serca napluć CI w oko. Czego chcesz?}{}{}{}{}
+{21}{Co to za miejsce, Goryn?}{}{-4}{}{39}{}
+{22}{E:}{}{-4}{}{0}{}
+{25}{Zrób to. I nie wracaj, póki nie znajdziesz w sobie odwagi, by przestać zachowywać się jak szlachecka dupa.}{Zrób to. I nie wracaj, póki nie znajdziesz w sobie odwagi, by przestać zachowywać się jak szlachecka dupa.}{}{}{}{}
+{27}{Ach! Czyż to nie nasz mięczak i słabeusz? Czy nie mówiłem ci, żebyś tu nie wracał, chłopcze? Mógłbyś sobie spsuć tę fryzurkę...}{Ach! Czyż to nie nasza tchórzliwa słabeuszka? Czy nie mówiłem ci, żebyś tu nie wracała, dziewczynko? Mogłabyś sobie spsuć tę fryzurkę...}{}{}{}{}
+{28}{Staruszku, twe docinki mnie męczą. Proponuję, abyś ich zaprzestał. Już.}{}{5}{}{10}{lf2 1, lf1 0}
+{29}{Jeszcze raz przepraszam. Pójdę sobie...}{}{-4}{}{}{lf1 1, fl 328}
+{32}{Witaj, chłopcze. Co cię tu znów sprowadza?}{Witaj, panienko. Co cię tu znów sprowadza?}{}{}{}{}
+{33}{K:}{}{1}{}{44}{}
+{34}{E:}{}{1}{}{0}{}
+{39}{To jest Dół, chłopcze. Jeśli dwóch więźniów ma problem, to najczęściej rozwiązuje się go tu. Tu albo przez Thorvalda Dwa Głazy. Więźniowie często obstawiają wyniki i jest tu nawet parę osób, które zarabiają sobie na ciągłych walkach...}{To jest Dół, panienko. Jeśli dwóch więźniów ma problem, to najczęściej rozwiązuje się go tu. Tu albo przez Thorvalda Dwa Głazy. Więźniowie często obstawiają wyniki i jest tu nawet parę osób, które zarabiają sobie na ciągłych walkach...}{}{}{}{}
+{40}{K:}{}{1}{}{44}{}
+{41}{E:}{}{1}{}{0}{}
+{44}{Co chcesz wiedzieć, chłopcze?}{Co chcesz wiedzieć, panienko?}{}{}{}{}
+{45}{Szukam treningu na eksperta w walce wręcz, Gorrinie...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{46}{Co tu robisz, Gorrinie?}{}{5}{lf3 0}{85}{}
+{47}{Szukam kilku krasnoludów... Kogo mogę o to zapytać?}{}{5}{lf3 0, gf2727 0}{90}{}
+{48}{Kim jest ten Thorvald Dwa Głazy?}{}{5}{lf3 0, gf2727 0}{60}{}
+{49}{Jak można się zapisać na walkę?}{}{5}{gf1060 0, lf5 0, lf3 0}{69}{}
+{50}{Chcę się zapisać na walkę...}{}{5}{gf1060 1, lf5 0, lf3 0}{75}{}
+{51}{Mogę już walczyć, Gorrinie.}{}{5}{lf5 1, lf3 0}{80}{}
+{52}{Ty trenować moja na ek-k-sperta w walka-wręcz, Goryn...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{53}{Co twoja robić, Goryn? Walczyć?}{}{-4}{lf3 0}{85}{}
+{54}{Moja szukać krasnoludy. Twoja widzieć krasnoludy, Goryn?}{}{-4}{lf3 0, gf2727 0}{90}{}
+{55}{Kto Th-h-orwa-ald Kupa Kości?}{}{-4}{lf3 0, gf2727 0}{60}{}
+{56}{Moja chcieć walczyć!}{}{-4}{gf1060 0, lf5 0, lf3 0}{69}{}
+{57}{Mogę walczyć tera!}{}{-4}{gf1060 1, lf5 0, lf3 0}{75}{}
+{58}{Moja tera walczyć w Dole, Goryn!}{}{-4}{lf5 1, lf3 0}{80}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Thorvald Dwa Głazy? To on rządzi na tej wyspie. Twardy, mały krasnolud... Jest tu z nas najdłużej i nikt nie kwestionuje jego słów. Ma dużego półogra o imieniu Ogdin Wielka Pięść, aby dopilnować, że tak już zostanie.}{Thorvald Dwa Głazy? To on rządzi na tej wyspie. Twardy, mały krasnolud... Jest tu z nas najdłużej i nikt nie kwestionuje jego słów. Ma dużego półogra o imieniu Ogdin Wielka Pięść, aby dopilnować, że tak już zostanie.}{}{}{}{}
+{61}{K:}{}{1}{}{44}{}
+{62}{E:}{}{1}{}{0}{}
+{69}{Chcesz spróbować swoich sił w Dole, co, chłopcze? To musisz pogadać z Ogdinem Wielką Pięścią. On jest drugi po Thorvaldzie, a Thorvald tu rządzi. Ostrzegam cię, chłopcze... Nie właź do Dołu, jeśli nie liczysz się z tym, że mogą cię wynieść. Rozumiesz?}{Chcesz spróbować swoich sił w Dole, co, mała? To musisz pogadać z Ogdinem Wielką Pięścią. On jest drugi po Thorvaldzie, a Thorvald tu rządzi. Ostrzegam cię, mała... Nie właź do Dołu, jeśli nie liczysz się z tym, że mogą cię wynieść. Rozumiesz?}{}{}{}{}
+{70}{Jasne. Pogadam o tym z Ogdinem. Mam jeszcze kilka pytań...}{}{5}{}{44}{}
+{72}{Dobra! Moja mówić z Oginem! Jeszcze pytań!}{}{-4}{}{44}{}
+{73}{E:}{}{1}{}{0}{}
+{75}{Naprawdę? Ogdin przysłał cię tu, byś walczył? Nie wiem, czy to znaczy, że cię lubi, czy że nienawidzi! [Staruszek śmieje się z całego serca.] Nieważne... Niedługo dowiemy się, co jesteś warty! Będziesz walczył z tym, co masz przy sobie. Poza tym nie ma żadnych reguł. Tylko jeden wychodzi z Dołu, chłopcze. Jesteś gotów do walki?}{Naprawdę? Ogdin przysłał cię tu, byś walczyła? Nie wiem, czy to znaczy, że cię lubi, czy że nienawidzi! [Staruszek śmieje się z całego serca.] Nieważne... Niedługo dowiemy się, co jesteś warta! Będziesz walczyła z tym, co masz przy sobie. Poza tym nie ma żadnych reguł. Tylko jeden wychodzi z Dołu, panienko. Jesteś gotowa do walki?}{}{}{}{}
+{76}{Będę o tym pamiętać, Gorrinie. Mogę zaczynać... wpuść mnie tam...}{}{5}{}{-23}{}
+{77}{K:}{}{5}{}{0}{lf5 1}
+{78}{Dobra, Goryn! Wpuszczaj moja do walki...}{}{-4}{}{-23}{}
+{79}{K:}{}{-4}{}{0}{lf5 1}
+{80}{Dobrze, chłopcze. Już cię wpuszczam. Życzę szczęścia... Przyda ci się...}{Dobrze, panienko. Przejdź przez te drzwi za mną. Życzę szczęścia... Przyda ci się tam...}{}{}{}{}
+{81}{Mogę zaczynać...}{}{5}{}{-23}{}
+{82}{JUŻ! WALCZYĆ!}{}{-4}{}{-23}{}
+{85}{Ja? Ja jestem panem tego Dołu... Wiele lat temu byłem wojownikiem. Nadzoruję wszystkie walki i pilnuję, żeby nie znalazł się tam nikt, kto nie powinien tam być. Od dawna jestem lojalny wobec Thorvalda, a on dba o swoich...}{Ja? Ja jestem panem tego Dołu... Wiele lat temu byłem wojownikiem. Nadzoruję wszystkie walki i pilnuję, żeby nie znalazł się tam nikt, kto nie powinien tam być. Od dawna jestem lojalny wobec Thorvalda, a on dba o swoich...}{}{}{}{lf6 1}
+{86}{A więc kiedyś walczyłeś. Szukam treningu na eksperta w walce wręcz...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{87}{Ty znać walka? Ty trenować moja na ek-k-sperta w walka-wręcz...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{88}{K:}{}{1}{}{44}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Krasnoludy? Jedynym krasnoludem w okolicy jest Thorvald Dwa Głazy. A nawet gdyby były tu inne, i tak liczyłby się tylko stary Thorvald...}{Krasnoludy? Jedynym krasnoludem w okolicy jest Thorvald Dwa Głazy. A nawet gdyby były tu inne, i tak liczyłby się tylko stary Thorvald...}{}{}{}{}
+{91}{K:}{}{1}{}{44}{}
+{92}{E:}{}{1}{}{0}{}
+{96}{Gratulacje, chłopcze! Borag był jednym z naszych najtwardszych wojowników... Dobrze się spisałeś. Czy od razu udasz się na rozmowę z Thorvaldem?}{Gratulacje, panienko! Borag był jednym z naszych najtwardszych wojowników... Dobrze się spisałaś. Czy od razu udasz się na rozmowę z Thorvaldem?}{}{}{}{}
+{97}{Gorrinie, czy nie macie tu żadnych prawdziwych wojowników?}{}{5}{}{105}{}
+{98}{Tak. Miłego dnia, Gorrinie... }{}{5}{}{}{lf4 1, fl 103}
+{99}{Moja chcieć jeszcze walczyć!}{}{-4}{}{105}{}
+{100}{Ja teraz iść, Gorun! Pa-pa!}{}{-4}{}{}{lf4 1, fl 103}
+{103}{Taka szkoda... Dawno już nie widzieliśmy takiego wojownika jak ty. Wróć kiedy zechcesz!}{Taka szkoda... Dawno już nie widzieliśmy takiej wojowniczki jak ty. Wróć kiedy zechcesz!}{}{}{}{}
+{105}{HA! Toś ty prawdziwy wojownik areny! Wracaj! Będzie tam czekać na ciebie kolejny wojownik...}{HA! Toś ty prawdziwa wojowniczka areny! Wracaj! Będzie tam czekać na ciebie kolejny wojownik...}{}{}{}{}
+{106}{Tak zrobię...}{}{5}{}{-23}{}
+{107}{Dobra!}{}{-4}{}{-23}{}
+{109}{Znowu wygrałeś! Czy chcesz się znowu sprawdzić?}{Znowu wygrałaś! Czy chcesz się znowu sprawdzić?}{}{}{}{}
+{110}{Oczywiście... jeśli masz jeszcze jakichś wojowników, którzy staną ze mną do walki...}{}{5}{}{105}{}
+{112}{Taa! Walczyć! Walczyć!}{}{-4}{}{105}{}
+{113}{E:}{}{1}{}{}{lf4 1, fl 103}
+{114}{Nigdy wcześniej nie widziałem niczego podobnego! Jesteś wściekłym psem, maniakiem! Dół nigdy nie widział straszliwszego wojownika!}{Nigdy wcześniej nie widziałem niczego podobnego! Jesteś jak wściekły pies, wariatka! Dół nigdy nie widział straszliwszej wojowniczki!}{}{}{}{}
+{115}{Kto następny, Gorrinie?}{}{5}{}{119}{}
+{116}{Więcej walki! Więcej walki!}{}{-4}{}{119}{}
+{119}{Chłopcze, nikt nie byłby na tyle głupi, żeby z tobą walczyć. Pokonałeś wszystkich naszych najlepszych zawodników. Powiedziałbym, że jesteś czempionem. Myślę, że tutejsi mężczyźni będą się trzymać od ciebie z daleka...}{Panienko, nikt nie byłby na tyle głupi, żeby z tobą walczyć. Pokonałaś wszystkich naszych najlepszych zawodników. Powiedziałbym, że jesteś czempionką. Myślę, że tutejsi mężczyźni będą się trzymać od ciebie z daleka...}{}{}{}{rp 1042}
+{120}{K:}{}{1}{}{44}{lf3 1}
+{121}{I słusznie. Miłego dnia, Gorrinie.}{}{5}{}{0}{lf3 1}
+{122}{Dobra, Goryn! Moja walczyć najlepiej! Pa-pa!}{}{-4}{}{0}{lf3 1}
+{123}{On wrócił! Chcesz znowu powalczyć, chłopcze?}{Ona wróciła! Chcesz znowu powalczyć, panienko?}{}{}{}{}
+{124}{Oczywiście, Gorrinie. Jeśli znajdziesz kogoś godnego...}{}{5}{}{105}{lf4 0}
+{125}{Taa! Walczyć! Walczyć!}{}{-4}{}{105}{lf4 0}
+{126}{Szukam treningu na eksperta w walce wręcz, Gorrinie...}{}{5}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{127}{Ty trenować moja na ek-k-sperta w walka-wręcz, Goryn...?}{}{-4}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{128}{E:}{}{1}{}{0}{}
+{129}{Jasne, chłopcze. Wiem, jak dobrze walczyć. Oczywiście będzie cię to kosztować 500 sztuk złota. Na Wyspie Rozpaczy nic nie jest za darmo...}{Jasne, dziewczyno. Wiem, jak dobrze walczyć. Oczywiście będzie cię to kosztować 500 sztuk złota. Na Wyspie Rozpaczy nic nie jest za darmo...}{}{}{}{}
+{130}{Oczywiście. Oto twoje pieniądze. [Daj mu je.]}{}{5}{$$500}{138}{$$-500}
+{131}{Rozumiem. Może wrócę później. Ale mam jeszcze kilka pytań...}{}{5}{$$500}{44}{}
+{132}{Nie mam tyle przy sobie...}{}{5}{$$-499}{147}{}
+{133}{Jasne! Tu pieniądzy...! [Daj mu je.]}{}{-4}{$$500}{138}{$$-500}
+{134}{Uch... Możem później. Moja jeszcze pytać!}{}{-4}{$$500}{44}{}
+{135}{Ja nie mieć teraz pieniędzy...}{}{-4}{$$-499}{147}{}
+{136}{E:}{}{1}{}{0}{}
+{138}{No więc, jeśli zamierzasz walczyć, musisz stanąć o tak... NIE! Patrz na mnie... Dobrze. Tak trzymać! Stajesz się, chłopcze, niezłym wojownikiem...}{No więc, jeśli zamierzasz walczyć, musisz stanąć o tak... NIE! Patrz na mnie... Dobrze. Tak trzymać! Stajesz się, dziewczyno, niezłą wojowniczką...}{}{}{}{tr 2 2, rq2179}
+{139}{Powiedz mi, kto jest Mistrzem Walki Wręcz?}{}{5}{}{142}{}
+{140}{Uch... Kto Mistrz Walka-Ręcz?}{}{-4}{}{142}{}
+{142}{Nie jestem pewien, chłopcze. Jestem tu od dawna. Chyba zwano go Sir Garrick Stout... I jestem prawie przekonany, że mieszkał w Dernholmie. Zaznaczę ci to miejsce na mapie, jeśli jeszcze nie wiesz, gdzie się znajduje. [Tak robi.] Możesz tam zacząć poszukiwania...}{Nie jestem pewien, dziewczyno. Jestem tu od dawna. Chyba zwano go Sir Garrick Stout... I jestem prawie przekonany, że mieszkał w Dernholmie. Zaznaczę ci to miejsce na mapie, jeśli jeszcze nie wiesz, gdzie się znajduje. [Tak robi.] Możesz tam zacząć poszukiwania...}{}{}{}{ru 2164, mm 5}
+{143}{Dziękuję ci, Gorrinie. Jeszcze kilka pytań?}{}{5}{}{44}{}
+{144}{Dobra, Goryn! Jeszcze pytań?}{}{-4}{}{44}{}
+{145}{E:}{}{1}{}{0}{}
+{147}{Cóż, chłopcze, nie zostaniesz ekspertem, póki nie zdobędziesz tych pieniędzy...}{Cóż, dziewczyno, nie zostaniesz ekspertką, póki nie zdobędziesz tych pieniędzy...}{}{}{}{}
+{148}{K:}{}{1}{}{44}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{[Gorrin patrzy za ciebie.] Och... Nie mówiłem ci. Do Dołu, chłopcze, wchodzisz sam. Nie można przyprowadzać tam swoich przyjaciół. Muszą poczekać, aż skończysz walczyć. Wróć, kiedy będziesz gotowy...}{[Gorrin patrzy za ciebie.] Och... Nie mówiłem ci. Do Dołu, panienko, wchodzisz sama. Nie można przyprowadzać tam swoich przyjaciół. Muszą poczekać, aż skończysz walczyć. Wróć, kiedy będziesz gotowa...}{}{}{}{}
+{151}{E:}{}{1}{}{0}{}
+{155}{Czy potrzebowałeś czegoś jeszcze, chłopcze?}{Czy potrzebowałaś czegoś jeszcze, panienko?}{}{}{}{}
+{156}{E:}{}{1}{}{0}{}
+

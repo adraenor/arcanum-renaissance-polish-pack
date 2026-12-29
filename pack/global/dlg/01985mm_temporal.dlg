@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, mistrzyni. Czy mogę dowiedzieć się, w jakiej szkole osiągnęłaś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzynią, wielka czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzynią, czarodziejko?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, czarodziejko, jeśli czujesz się urażona. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę się dowiedzieć, jak pani się nazywa?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczna jak na "mistrzynię". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{S'yalo, czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{S'yalo, czy mogłabyś poświęcić mi chwilkę?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Pff! ...Mam pytanie... "mistrzyni".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Proszę, wybacz najście, S'yalo. Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{S'yalo, czy mogłabyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobra pani?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobra pani?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{S'yalo, moje umiejętności w Szkole Czasu się poprawiły.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{19}{S'yalo, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Chcę osiągnąć mistrzostwo w Szkole Czasu.}{}{5}{gf2411 0, ma30, lf1 1, sc15 5}{101}{}
+{21}{Nie mam jeszcze za sobą próby mistrzowskiej, S'yalo.}{}{5}{LF7 1, gf2427 0}{115}{}
+{22}{Próba mistrzowska Szkoły Czasu ukończona!}{}{5}{gf2427 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jestem S'yala, Mistrzyni Czasu.}{Jestem S'yala, Mistrzyni Czasu.}{}{}{}{lf1 1}
+{29}{To zaszczyt panią poznać.}{}{5}{sc15 1, sc15 -4, lf4 0}{73}{}
+{30}{To zaszczyt panią poznać.}{}{5}{sc15 5, lf5 0}{78}{}
+{31}{Co sądzi pani o technologii?}{}{5}{sc15 0, lf3 0}{65}{}
+{32}{Proszę, opowiedz mi o Szkole Czasu.}{}{5}{sc15 0, lf2 0}{57}{}
+{33}{Co to Czas?}{}{-4}{sc15 0, lf2 0}{57}{}
+{34}{Ty co myśleć o technika?}{}{-4}{sc15 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc15 0}{0}{}
+{36}{Czego potrzebujesz?}{Czego potrzebujesz?}{}{}{}{}
+{37}{S'yalo, moje umiejętności w Szkole Czasu się poprawiły.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{38}{S'yalo, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Czasu.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{40}{Co sądzi pani o technologii?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, opowiedz mi o Szkole Czasu.}{}{5}{lf2 0}{57}{}
+{42}{Co to Czas?}{}{-4}{lf2 0}{57}{}
+{43}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{47}{S'yalo, moje umiejętności w Szkole Czasu się poprawiły.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{48}{S'yalo, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Czasu.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{50}{Co sądzi pani o technologii?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, opowiedz mi o Szkole Czasu.}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co to Czas?}{}{-4}{lf2 0}{57}{}
+{54}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Magia Czasu obejmuje zaklęcia, które zniekształcają czas i jego wpływ na istoty żywe. To niezwykle trudna magia, której prawidłowe stosowanie wymaga ogromnej koncentracji i siły woli. Tylko najbardziej oddani adepci osiągają w niej sukces.}{Magia Czasu obejmuje zaklęcia, które zniekształcają czas i jego wpływ na istoty żywe. To niezwykle trudna magia, której prawidłowe stosowanie wymaga ogromnej koncentracji i siły woli. Tylko najbardziej oddani adepci osiągają w niej sukces.}{}{}{}{lf2 1}
+{58}{Jest pani niewątpliwie czarodziejką o ogromnej mocy.}{}{5}{}{46}{re+3}
+{59}{A:}{}{5}{}{46}{re+2}
+{60}{Hmm... jak ktoś mi da butelkę wina, albo i dwie, to też potrafię zakłócić czas!}{}{5}{ma-29}{}{re-3, fl 123}
+{61}{Co sądzi pani o technologii?}{}{5}{lf3 0}{65}{}
+{62}{Ty co myśleć o technika?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Technologia? To nieistotny nurt wśród pomniejszych ras. Nie widziałam u tych techników niczego, co mogłoby choćby zacząć konkurować z moimi zdolnościami. To jedynie przelotna moda.}{Technologia? To nieistotny nurt wśród pomniejszych ras. Nie widziałam u tych techników niczego, co mogłoby choćby zacząć konkurować z moimi zdolnościami. To jedynie przelotna moda.}{}{}{}{lf3 1}
+{66}{Masz całkowitą rację, S'yalo.}{}{5}{}{46}{re+3}
+{67}{Czarodziejko, jesteś niezwykle naiwna, jeśli właśnie w TO wierzysz.}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłaś.}{}{5}{}{46}{}
+{69}{Proszę, opowiedz mi o Szkole Czasu.}{}{5}{lf2 0}{57}{}
+{70}{Co to Czas?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{[Przygląda ci się uważnie.] Wyczuwam w tobie moc... Tak... Jesteś adeptem magii Czasu. [Wygląda na zadowoloną.] Doskonały wybór dziedziny dla tak obiecującego maga. Ja również czuję się zaszczycona, że mogę cię poznać, @pcname@.}{[Przygląda ci się uważnie.] Wyczuwam w tobie moc... Tak... Jesteś adeptką magii Czasu. [Wygląda na zadowoloną.] Doskonały wybór dziedziny dla tak obiecującej czarodziejki. Ja również czuję się zaszczycona, że mogę cię poznać, @pcname@.}{}{}{}{lf4 1}
+{74}{Dziękuję. Proszę powiedzieć, co pani sądzi o technologii?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję, proszę pani. Czy może mi pani powiedzieć więcej o Szkole Czasu?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję, Mistrzyni.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Przygląda ci się uważnie.] Zdobyłeś wiedzę o wszystkich pięciu czarach Czasu. Jestem pod wielkim wrażeniem. Niezbyt często spotyka się ludzi twojej klasy. Powiedz mi, @pcname@, czy opanowanie czaru Tempus Fugit sprawiło ci jakieś kłopoty?}{[Przygląda ci się uważnie.] Zdobyłaś wiedzę o wszystkich pięciu czarach Czasu. Jestem pod wielkim wrażeniem. Niezbyt często spotyka się ludzi twojej klasy. Powiedz mi, @pcname@, czy opanowanie czaru Tempus Fugit sprawiło ci jakieś kłopoty?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, proszę pani.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, proszę pani. Moja wytrwałość jednak się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, proszę pani.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, proszę pani. Moja wytrwałość jednak się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, proszę pani.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, proszę pani. Moja wytrwałość jednak się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{[Zamyślona] Zdobyłeś wiedzę o wszystkich pięciu czarach... Jednak moc, która z ciebie promieniuje, nie jest równie potężna, co twoje osiągnięcia. Obawiam się, że zostałeś splamiony obcowaniem z technologią. Mogę cię nauczyć więcej, o ile kiedykolwiek zdecydujesz się poprawić swoją aurę magiczną.}{[Zamyślona] Zdobyłaś wiedzę o wszystkich pięciu czarach... Jednak moc, która z ciebie promieniuje, nie jest równie potężna, co twoje osiągnięcia. Obawiam się, że zostałaś splamiona obcowaniem z technologią. Mogę cię nauczyć więcej, o ile kiedykolwiek zdecydujesz się poprawić swoją aurę magiczną.}{}{}{}{lf8 1}
+{90}{Co sądzi pani o technologii?}{}{5}{lf3 0}{65}{}
+{91}{Chcę zachować równowagę między obiema siłami.}{}{5}{}{46}{re-2}
+{92}{Wierzę, że przyszłość należy do technologii, a nie do magii, proszę pani.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad doskonaleniem swoich magicznych umiejętności, proszę pani.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Zaprawdę wyczuwam dookoła ciebie silną aurę magiczną... Zastanawiam się... Czy interesowałoby cię zostanie Mistrzem Czasu?}{Hmm... Zaprawdę wyczuwam dookoła ciebie silną aurę magiczną... Zastanawiam się... Czy interesowałoby cię zostanie Mistrzynią Czasu?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Tytuł Mistrza jest nadawany tym, którzy przejdą końcowy test. Jest on niewątpliwie zarówno trudny, jak i niebezpieczny. Razem z tytułem Mistrza zyskasz umiejętność rzucania czarów ze Szkoły Czasu dwukrotnie mniejszym kosztem. Czy chciałbyś podejść do testu?}{Tytuł Mistrza jest nadawany tym, którzy przejdą końcowy test. Jest on niewątpliwie zarówno trudny, jak i niebezpieczny. Razem z tytułem Mistrzyni zyskasz umiejętność rzucania czarów ze Szkoły Czasu dwukrotnie mniejszym kosztem. Czy chciałabyś podejść do testu?}{}{}{}{}
+{102}{Tak, proszę pani.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję. }{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak poinformować... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Czasu ponad inne i w niej właśnie chcesz zostać mistrzem?}{Muszę cię jednak poinformować... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy wybierasz Szkołę Czasu ponad inne i w niej właśnie chcesz zostać mistrzynią?}{}{}{}{}
+{107}{Tak, tego właśnie chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{W takim razie nie, dziękuję. }{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{Doskonały wybór. Masz. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go i przejdź przez portal znajdujący się na środku tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{}{}{}{in-2847, lf7 1, gf2411 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Czasami trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś wystarczająco przygotowany, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{Tak... Czasami trudno przygotować się do takiej próby. Kiedy uznasz, że jesteś wystarczająco przygotowana, przejdź przez łuki w samym sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłam.}{}{}{}{}
+{116}{Dokończę przygotowania i przejdę ten test. Do zobaczenia!}{}{5}{}{0}{}
+{117}{Odchodzę, aby wrócić z tytułem mistrzowskim! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{@pcname@, zrobiłeś na mnie niesamowite wrażenie! Wiedziałam, że jesteś wyjątkowy! Niech mam przyjemność być pierwszą, która ci pogratuluje świeżo zdobytego tytułu i towarzyszących mu nagród. Twoja siła w magii Czasu wzrosła teraz dwukrotnie. Używaj swoich nowych zdolności mądrze.}{@pcname@, zrobiłaś na mnie mnie niesamowite wrażenie! Wiedziałam, że jesteś wyjątkowa! Niech mam przyjemność być pierwszą, która ci pogratuluje świeżo zdobytego tytułu i towarzyszących mu nagród. Twoja siła w magii Czasu wzrosła teraz dwukrotnie. Używaj swoich nowych zdolności mądrze.}{}{}{}{lf9 1}
+{120}{Dziękuję, Mistrzyni.}{}{5}{}{0}{}
+{121}{Dziękuję ci, S'yalo. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Nie mam czasu na głupich nieuków. Żegnam!}{Nie mam czasu na głupich nieuków. Żegnam!}{}{}{}{}
+

@@ -1,0 +1,108 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Przepraszam, mówiłaś coś do mnie?}{}{5}{re-40, ch10}{240}{re50 }
+{4}{Proszę mi wybaczyć moją obecność, proszę pani. Nie chcę pani urazić.}{}{5}{re-40, ch-9}{250}{re41 }
+{5}{Jeszcze raz się tak do mnie odezwiesz, a gorzko tego pożałujesz.}{}{5}{re-40, sk2 8}{260}{re41 }
+{6}{K:}{}{5}{lf1 1}{120}{ }
+{7}{Uch.}{}{-4}{lf1 0}{270}{lf1 1 }
+{8}{Przynoszę ci akt własności kopalni. [Daj jej akt.]}{}{5}{in6698, lf1 1}{-7}{in6698, gf2586 1, qu1152 4, rp1047, al+25 }
+{9}{Udało mi się odzyskać akt własności kopalni dla twojego brata.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 230}
+{10}{Nie widzę żadnego powodu, by odzywać się do mnie w ten sposób.}{}{5}{re-40, sk2 8}{240}{re45 }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Nazywam się Sara Toone. Miło mi cię poznać.}{Nazywam się Sara Toone. Miło mi cię poznać.}{}{}{}{ }
+{21}{Mnie również. Czy jesteś córką Bessie?}{}{5}{}{30}{ }
+{30}{[Nagle staje się bardzo smutna.] Tak, jestem. Czemu o to pytasz?}{[Nagle staje się bardzo smutna.] Tak, jestem. Czemu o to pytasz?}{}{}{}{ }
+{31}{Staram się znaleźć sposób na uwolnienie ducha twojej matki.}{}{5}{}{40}{ }
+{40}{O? A dlaczego, jeśli mogę spytać, zajmujesz się tym?}{O? A dlaczego, jeśli mogę spytać, zajmujesz się tym?}{}{}{}{ }
+{41}{Twój brat jest dość przygnębiony, co zrozumiałe. To z mojej inicjatywy padła propozycja pomocy.}{}{5}{}{50}{ }
+{50}{Mój brat? Przygnębiony? Dlaczego? Powinien być szczęśliwy, ten pies! W końcu dostał to, czego chciał.}{Mój brat? Przygnębiony? Dlaczego? Powinien być szczęśliwy, ten pies! W końcu dostał to, czego chciał.}{}{}{}{ }
+{51}{Powiedział mi, że go nie lubisz.}{}{5}{}{60}{ }
+{52}{Duch twojej matki "zepsuł" rudę i on obawia się o swoje życie.}{}{5}{}{70}{ }
+{60}{"Nie lubię"? Mało powiedziane. Wiesz, co on zrobił? Przekonał moją matkę, żeby przepisała na niego kopalnię, a potem sprzedał ją tym łajdakom z Tarantu! Przez to ona się zabiła!}{"Nie lubię"? Mało powiedziane. Wiesz, co on zrobił? Przekonał moją matkę, żeby przepisała na niego kopalnię, a potem sprzedał ją tym łajdakom z Tarantu! Przez to ona się zabiła!}{}{}{}{ }
+{61}{W jaki sposób przekonał ją, by przepisała na niego kopalnię?}{}{5}{}{90}{ }
+{62}{Dlaczego zabiła się z powodu kopalni?}{}{5}{}{100}{ }
+{70}{Wybacz, że uronię łezkę nad moim "drogim" bratem. Jak mówiłam, dostaje to, na co zasłużył.}{Wybacz, że uronię łezkę nad moim "drogim" bratem. Jak mówiłam, dostaje to, na co zasłużył.}{}{}{}{ }
+{71}{Dlaczego jesteś wobec niego taka wroga?}{}{5}{}{80}{ }
+{80}{"Wroga wobec niego"? Mało powiedziane. Wiesz, co on zrobił? Przekonał moją matkę, żeby przepisała na niego kopalnię, a potem sprzedał ją tym łajdakom z Tarantu! Przez to ona się zabiła!}{"Wroga wobec niego"? Mało powiedziane. Wiesz, co on zrobił? Przekonał moją matkę, żeby przepisała na niego kopalnię, a potem sprzedał ją tym łajdakom z Tarantu! Przez to ona się zabiła!}{}{}{}{ }
+{81}{W jaki sposób przekonał ją, by przepisała na niego kopalnię?}{}{5}{}{90}{ }
+{82}{Dlaczego zabiła się z powodu kopalni?}{}{5}{}{100}{ }
+{90}{Zawsze chciała, żebym to ja zarządzała kopalnią, bo mój brat słynął z tego, że wszystko partaczył. Przekonał ją, że "z powodów prawnych" należy przepisać kopalnię na jego nazwisko, ponieważ się starzała, a ja nie byłam jeszcze pełnoletnia. Początkowo się opierała, ale brat zawsze potrafił ją zmęczyć i złamać jej opór. Był pod tym względem podstępny.}{Zawsze chciała, żebym to ja zarządzała kopalnią, bo mój brat słynął z tego, że wszystko partaczył. Przekonał ją, że "z powodów prawnych" należy przepisać kopalnię na jego nazwisko, ponieważ się starzała, a ja nie byłam jeszcze pełnoletnia. Początkowo się opierała, ale brat zawsze potrafił ją zmęczyć i złamać jej opór. Był pod tym względem podstępny.}{}{}{}{ }
+{91}{Ale dlaczego zabiła się z powodu tego, że sprzedał kopalnię?}{}{5}{}{100}{ }
+{92}{Czy wiesz, że woła cię po imieniu? Dlaczego?}{}{5}{}{280}{ }
+{100}{Jej jedynym życzeniem było, by kopalnia pozostała w naszej rodzinie, jak to było od ponad trzech pokoleń. To było nasze dziedzictwo. Często mi mówiła, że wolałaby umrzeć, niż pozwolić, by kopalnią zarządzał ktoś spoza rodziny Toone.}{Jej jedynym życzeniem było, by kopalnia pozostała w naszej rodzinie, jak to było od ponad trzech pokoleń. To było nasze dziedzictwo. Często mi mówiła, że wolałaby umrzeć, niż pozwolić, by kopalnią zarządzał ktoś spoza rodziny Toone.}{}{}{}{ru2206 }
+{101}{Czy możesz mi powiedzieć, w czyim posiadaniu znajduje się obecnie twoja rodzinna kopalnia?}{}{5}{}{110}{ }
+{102}{Czy wiesz, że woła cię po imieniu? Dlaczego?}{}{5}{}{280}{ }
+{109}{E:}{}{1}{}{0}{ }
+{110}{Nie potrafię sobie teraz przypomnieć, ale chyba mam to gdzieś zapisane... [Przegląda papiery]. Tak, tutaj. Artykuły Importowane Stantona, Lion's Head Circle 25, Tarant.}{Nie potrafię sobie teraz przypomnieć, ale chyba mam to gdzieś zapisane... [Przegląda papiery]. Tak, tutaj. Artykuły Importowane Stantona, Lion's Head Circle 25, Tarant.}{}{}{}{ru2207 }
+{111}{K:}{}{5}{}{120}{ }
+{118}{}{}{}{}{}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Tak, o co chodzi?}{Tak, o co chodzi?}{}{}{}{ }
+{121}{Dlaczego się tutaj przeprowadziłaś? To miejsce widziało już lepsze czasy.}{}{5}{}{200}{ }
+{122}{Czy możesz mi powiedzieć, w czyim posiadaniu znajduje się obecnie twoja rodzinna kopalnia?}{}{5}{ru-2207}{110}{ }
+{123}{Jakiej wymówki użył twój brat, by sprzedać kopalnię?}{}{5}{}{190}{ }
+{124}{Czy byłabyś zainteresowana odzyskaniem kopalni?}{}{5}{lf2 0}{130}{lf2 1 }
+{125}{Czy wiesz, że woła cię po imieniu? Dlaczego?}{}{5}{}{280}{ }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Oczywiście... ale myślałam, że pracujesz dla mojego brata.}{Oczywiście... ale myślałam, że pracujesz dla mojego brata.}{}{}{}{qu1163 1 }
+{131}{Tak było, ale obecnie chyba nie za bardzo go lubię.}{}{5}{}{140}{re+10 }
+{132}{Nie wiem jeszcze, dla kogo będę pracować. Ile możesz mi zapłacić?}{}{5}{}{170}{ }
+{139}{Masz rację. Teraz już sobie pójdę.}{}{5}{}{0}{lf2 0 }
+{140}{Ha! Witaj w klubie. Wiesz, zaczynam cię lubić. [Wzdycha.] Wiesz, nie mogę ci zapłacić za pomoc.}{Ha! Witaj w klubie. Wiesz, zaczynam cię lubić. [Wzdycha.] Wiesz, nie mogę ci zapłacić za pomoc.}{}{}{}{ }
+{141}{Nie szkodzi. Chcę ci pomóc.}{}{5}{}{160}{gf2584 1, qu1163 2 }
+{142}{Chętnie udzielę ci pomocy, ale przydałyby mi się pieniądze, które zaoferował twój brat.}{}{5}{}{150}{re-5 }
+{143}{Cóż, w takim razie ja ci nie pomogę. Pracuję tylko za pieniądze.}{}{5}{}{180}{re-10 }
+{150}{[Patrzy na ziemię.] Rozumiem. Wszyscy musimy robić, co możemy, żeby przetrwać. Mimo wszystko dziękuję ci, że przyszedłeś ze mną porozmawiać.}{[Patrzy na ziemię.] Rozumiem. Wszyscy musimy robić, co możemy, żeby przetrwać. Mimo wszystko dziękuję ci, że przyszłaś ze mną porozmawiać.}{}{}{}{ }
+{151}{Dobra, dobra. Pomogę ci.}{}{5}{}{160}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{Dziękuję ci za to... ale wiem, jak bardzo kuszą pieniądze. Wiedz, że nie będę miała ci za złe, jeśli zdecydujesz się zamiast tego pomóc mojemu bratu.}{Dziękuję ci za to... ale wiem, jak bardzo kuszą pieniądze. Wiedz, że nie będę miała ci za złe, jeśli zdecydujesz się zamiast tego pomóc mojemu bratu.}{}{}{}{ }
+{161}{K:}{}{5}{}{120}{ }
+{169}{Mam nadzieję, że wrócę niedługo z jakimiś wiadomościami...}{}{5}{}{0}{ }
+{170}{Obawiam się, że nie mam czym ci zapłacić za pomoc. Sam widzisz, gdzie mieszkam. Może powinieneś nadal pracować dla mojego brata...}{Obawiam się, że nie mam czym ci zapłacić za pomoc. Sama widzisz, gdzie mieszkam. Może powinnaś nadal pracować dla mojego brata...}{}{}{}{ }
+{171}{Chętnie udzielę ci pomocy, ale przydałyby mi się pieniądze, które zaoferował twój brat.}{}{5}{}{150}{re-5 }
+{172}{Jednak zmieniam zdanie. Pomogę ci za darmo.}{}{5}{}{160}{gf2584 1, re+10, qu1163 2 }
+{179}{Masz rację. Już sobie pójdę.}{}{5}{}{0}{lf2 0 }
+{180}{Jeżeli tylko pieniądze się dla ciebie liczą, to lepiej pracuj dla mojego brata.}{Jeżeli tylko pieniądze się dla ciebie liczą, to lepiej pracuj dla mojego brata.}{}{}{}{ }
+{181}{Jednak zmieniam zdanie. Pomogę ci za darmo.}{}{5}{}{160}{gf2584 1, re+5, qu1163 2 }
+{189}{Masz rację. Teraz już sobie pójdę.}{}{5}{}{0}{lf2 0 }
+{190}{Wymyślił jakąś historię o tym, że kupcy grozili mu śmiercią, jeśli nie sprzeda kopalni. Myślę, że tak naprawdę był im winien pieniądze, ale nigdy by się do tego nie przyznał.}{Wymyślił jakąś historię o tym, że kupcy grozili mu śmiercią, jeśli nie sprzeda kopalni. Myślę, że tak naprawdę był im winien pieniądze, ale nigdy by się do tego nie przyznał.}{}{}{}{ }
+{191}{K:}{}{5}{}{120}{ }
+{199}{E:}{}{1}{}{0}{ }
+{200}{Wiedziałam, co zamierza mój brat, skoro tylko "ukradł" kopalnię mnie i mojej matce. Nie mogłam na to patrzeć. Próbowałam nakłonić matkę, żeby poszła ze mną, ale nie chciała opuścić domu. Przeniosłam się tu, bo nie miałam nic... nawet to miejsce nie jest moje, zostało opuszczone.}{Wiedziałam, co zamierza mój brat, skoro tylko "ukradł" kopalnię mnie i mojej matce. Nie mogłam na to patrzeć. Próbowałam nakłonić matkę, żeby poszła ze mną, ale nie chciała opuścić domu. Przeniosłam się tu, bo nie miałam nic... nawet to miejsce nie jest moje, zostało opuszczone.}{}{}{}{ }
+{201}{Twój brat nie chciał ci pomóc? Zdaje się, że nieźle mu się powodzi.}{}{5}{}{210}{ }
+{202}{K:}{}{5}{}{120}{ }
+{209}{E:}{}{1}{}{0}{ }
+{210}{Żartujesz? Nigdy nie poprosiłabym go o pomoc.}{Żartujesz? Nigdy nie poprosiłabym go o pomoc.}{}{}{}{ }
+{211}{K:}{}{5}{}{120}{ }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Och, dziękuję, to wspaniała wiadomość! Nie wiem, jak ci dziękować. [Patrzy przez chwilę na akt własności, po czym nagle zdaje się coś sobie przypominać.] Zaczekaj, jest coś, co mogę ci dać. Chyba niewiele jest warte, nigdy nie zleciłam jego identyfikacji, ale wiem przynajmniej, że jest magiczne... [Wręcza ci miecz].}{Och, dziękuję, to wspaniała wiadomość! Nie wiem, jak ci dziękować. [Patrzy przez chwilę na akt własności, po czym nagle zdaje się coś sobie przypominać.] Zaczekaj, jest coś, co mogę ci dać. Chyba niewiele jest warte, nigdy nie zleciłam jego identyfikacji, ale wiem przynajmniej, że jest magiczne... [Wręcza ci miecz].}{}{}{}{xp1, qu1163 4 }
+{221}{Dziękuję. Do widzenia.}{}{5}{}{0}{lf3 1 }
+{229}{Raz jeszcze dziękuję ci za zwrot kopalni...}{Raz jeszcze dziękuję ci za zwrot kopalni...}{}{}{}{ }
+{230}{Przykro mi to słyszeć, ale chyba zrobiłeś, co musiałeś. Proszę, zostaw mnie teraz samą.}{Przykro mi to słyszeć, ale chyba zrobiłaś, co musiałaś. Proszę, zostaw mnie teraz samą.}{}{}{}{ }
+{231}{Idź już sobie, proszę. Nie mam ochoty z tobą rozmawiać.}{Idź już sobie, proszę. Nie mam ochoty z tobą rozmawiać.}{}{}{}{ }
+{240}{Proszę mi wybaczyć nieuprzejmość, proszę pana. Musiałam pana wziąć za kogoś z niższych sfer.}{Proszę mi wybaczyć nieuprzejmość, proszę pani. Musiałam panią wziąć za kogoś z niższych sfer.}{}{}{}{ }
+{241}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{242}{K:}{}{5}{lf1 1}{120}{ }
+{243}{Przynoszę ci akt własności kopalni. [Daj jej akt.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{244}{Udało mi się odzyskać akt własności kopalni dla twojego brata.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 465}
+{249}{E:}{}{1}{}{0}{ }
+{250}{Nie, to ja muszę cię przeprosić. Nie ma powodu, żebym cię tak traktowała, niezależnie od tego, kim jesteś.}{Nie, to ja muszę cię przeprosić. Nie ma powodu, żebym cię tak traktowała, niezależnie od tego, kim jesteś.}{}{}{}{ }
+{251}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{252}{K:}{}{5}{lf1 1}{120}{ }
+{253}{Przynoszę ci akt własności kopalni. [Daj jej akt.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{254}{Udało mi się odzyskać akt własności kopalni dla twojego brata.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 475}
+{255}{Za późno na to, wszetecznico! Szykuj się na śmierć!}{}{5}{}{0}{co }
+{259}{E:}{}{1}{}{0}{ }
+{260}{[Uśmiecha się do ciebie szeroko.] Ha! Lubię cię. [Kłania ci się teatralnie.] Proszę mi wybaczyć, proszę pana.}{[Uśmiecha się do ciebie szeroko.] Ha! Lubię cię. [Kłania ci się teatralnie.] Proszę mi wybaczyć, proszę pani.}{}{}{}{ }
+{261}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{262}{K:}{}{5}{lf1 1}{120}{ }
+{263}{Przynoszę ci akt własności kopalni. [Daj jej akt.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{264}{Udało mi się odzyskać akt własności kopalni dla twojego brata.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 485}
+{265}{Za późno na to, wszetecznico! Szykuj się na śmierć!}{}{5}{}{0}{co }
+{269}{E:}{}{1}{}{0}{ }
+{270}{[Dotyka cię po policzku.] Och, bardzo mi przykro, ale nie mam dziś nic, co mogłabym ci dać, mój głupiutki przyjacielu.}{[Dotyka cię po policzku.] Och, bardzo mi przykro, ale nie mam dziś nic, co mogłabym ci dać, moja głupiutka przyjaciółko.}{}{}{}{ }
+{271}{E:}{}{1}{}{0}{ }
+{280}{Tak, słyszałam o tym... nie wiem dlaczego. Myślę, że zdała sobie sprawę, że jestem jedyną osobą, której mogła ufać. Może żałuje, że nie poszła ze mną... albo... [Powstrzymuje łzy] ...albo sądzi, że ją opuściłam, kiedy mnie potrzebowała... nie mogłam znieść widoku tego, jak odbierano jej życie.}{Tak, słyszałam o tym... nie wiem dlaczego. Myślę, że zdała sobie sprawę, że jestem jedyną osobą, której mogła ufać. Może żałuje, że nie poszła ze mną... albo... [Powstrzymuje łzy] ...albo sądzi, że ją opuściłam, kiedy mnie potrzebowała... nie mogłam znieść widoku tego, jak odbierano jej życie.}{}{}{}{ }
+{282}{K:}{}{5}{}{120}{ }
+{289}{E:}{}{1}{}{0}{ }
+

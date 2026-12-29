@@ -1,0 +1,64 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Proszę pana, czy mogę zadać pytanie?}{}{5}{re-40}{10}{ }
+{3}{Czy mogę pana o coś zapytać?}{}{5}{re41}{64}{ }
+{4}{Uch... ja o coś zapytać... proooszę?}{}{-4}{re-40}{10}{ }
+{5}{Eee... ja o coś zapytać?}{}{-4}{re41}{64}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Cóż, o ile nie będziesz tu sprawiać kłopotów. Czego chcesz?}{Cóż, o ile nie będziesz tu sprawiać kłopotów. Czego chcesz?}{}{}{}{ }
+{11}{Gdzie znajduje się firma P. Schuyler i Synowie?}{}{5}{ss1}{29}{ }
+{12}{P. Szuja i hunowie?}{}{-4}{ss1}{29}{ }
+{13}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{44}{ }
+{14}{Gilbrat Pejs?}{}{-4}{ss2}{44}{ }
+{15}{C:}{}{1}{ss3}{118}{ }
+{16}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{18}{F:}{}{1}{}{0}{ }
+{29}{Cóż, trochę trudno tam trafić. Tył budynku wychodzi na Grimson Way, ale drzwi są w zaułku odchodzącym od Devonshire Way.}{Cóż, trochę trudno tam trafić. Tył budynku wychodzi na Grimson Way, ale drzwi są w zaułku odchodzącym od Devonshire Way.}{}{}{}{ }
+{30}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{44}{ }
+{31}{Gilbrat Pejs?}{}{-4}{ss2}{44}{ }
+{32}{C:}{}{1}{ss3}{118}{ }
+{33}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{39}{E:}{}{1}{}{0}{ }
+{44}{To akurat proste. To ten wspaniały dom na samym końcu Kensington Broadway. Adres to East End Avenue 50. Nie sposób go przegapić. Coś jeszcze?}{To akurat proste. To ten wspaniały dom na samym końcu Kensington Broadway. Adres to East End Avenue 50. Nie sposób go przegapić. Coś jeszcze?}{}{}{}{ru2199 }
+{45}{Gdzie znajduje się firma P. Schuyler i Synowie?}{}{5}{ss1}{29}{ }
+{46}{P. Szuja i hunowie?}{}{-4}{ss1}{29}{ }
+{51}{C:}{}{1}{ss3}{118}{ }
+{52}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{53}{Co możesz mi o nim powiedzieć?}{}{5}{}{78}{ }
+{58}{E:}{}{1}{}{0}{ }
+{59}{Musiałbyś się popytać o jakieś możliwości zatrudnienia. W każdym razie nic mi o żadnych nie wiadomo.}{Musiałabyś się popytać o jakieś możliwości zatrudnienia. W każdym razie nic mi o żadnych nie wiadomo.}{}{}{}{gf2113 1 }
+{60}{Dziękuję za poświęcony czas.}{}{5}{}{0}{ }
+{61}{Dzięki.}{}{-4}{}{0}{ }
+{64}{Oczywiście, proszę pana. W czym mogę panu pomóc?}{Oczywiście, proszę pani. W czym mogę pani pomóc?}{}{}{}{ }
+{65}{Gdzie znajduje się firma P. Schuyler i Synowie?}{}{5}{ss1}{29}{ }
+{66}{P. Szuja i hunowie?}{}{-4}{ss1}{29}{ }
+{67}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{44}{ }
+{68}{Gilbrat Pejs?}{}{-4}{ss2}{44}{ }
+{69}{C:}{}{1}{ss3}{118}{ }
+{70}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{72}{F:}{}{1}{}{0}{ }
+{78}{Gilbert Bates? Żyje trochę na uboczu, nie chce z nikim rozmawiać. Wiesz, wynalazca maszyny parowej. Bogaty ponad twoje najśmielsze marzenia... hej, jeśli chcesz się pośmiać, porozmawiaj o nim z Cedrikiem Applebym.}{Gilbert Bates? Żyje trochę na uboczu, nie chce z nikim rozmawiać. Wiesz, wynalazca maszyny parowej. Bogaty ponad twoje najśmielsze marzenia... hej, jeśli chcesz się pośmiać, porozmawiaj o nim z Cedrikiem Applebym.}{}{}{}{ }
+{79}{Cedric Appleby? A co w tym śmiesznego?}{}{5}{}{88}{ }
+{80}{Gdzie mieszka ten Appleby?}{}{5}{}{108}{ }
+{81}{K:}{}{1}{}{64}{ }
+{87}{E:}{}{1}{}{0}{ }
+{88}{Hi, hi. Jak tylko myślę o tym starym pryku, to chce mi się śmiać. On naprawdę nienawidzi starego Gilberta. Samo wspomnienie nazwiska "Bates" wywołuje w nim szaleństwo.}{Hi, hi. Jak tylko myślę o tym starym pryku, to chce mi się śmiać. On naprawdę nienawidzi starego Gilberta. Samo wspomnienie nazwiska "Bates" wywołuje w nim szaleństwo.}{}{}{}{ }
+{89}{Gdzie mieszka ten Appleby?}{}{5}{}{108}{ }
+{90}{Z jakiego powodu?}{}{5}{}{98}{ }
+{91}{K:}{}{1}{}{64}{ }
+{97}{E:}{}{1}{}{0}{ }
+{98}{Z zazdrości. Bates jest geniuszem, a Appleby nie potrafiłby zbudować porządnej maszyny parowej, choćby od tego zależało jego życie. Ciągle próbuje jakoś zdyskredytować Batesa.}{Z zazdrości. Bates jest geniuszem, a Appleby nie potrafiłby zbudować porządnej maszyny parowej, choćby od tego zależało jego życie. Ciągle próbuje jakoś zdyskredytować Batesa.}{}{}{}{ }
+{99}{Gdzie mieszka ten Appleby?}{}{5}{}{108}{ }
+{100}{K:}{}{5}{}{64}{ }
+{107}{E:}{}{1}{}{0}{ }
+{108}{Mieszka przy Low Dervish Way 1, na rogu ulicy Dervish i Lion's Head Circle.}{Mieszka przy Low Dervish Way 1, na rogu ulicy Dervish i Lion's Head Circle.}{}{}{}{ru2198 }
+{109}{K:}{}{5}{}{64}{ }
+{117}{Dziękuję za twój czas. Żegnaj.}{}{5}{}{0}{ }
+{118}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{ }
+{119}{Gdzie znajduje się firma P. Schuyler i Synowie?}{}{5}{ss1}{29}{ }
+{120}{P. Szuja i hunowie?}{}{-4}{ss1}{29}{ }
+{121}{Szukam rezydencji Gilberta Batesa.}{}{5}{ss2}{44}{ }
+{122}{Gilbrat Pejs?}{}{-4}{ss2}{44}{ }
+{123}{C:}{}{1}{ss3}{118}{ }
+{124}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{126}{E:}{}{1}{}{0}{ }
+

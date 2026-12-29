@@ -1,0 +1,94 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam. Mogę spytać, kim pan jest?}{}{5}{me 0, re 41, gf2283 0}{34}{}
+{3}{Witam, profesorze Buxington. Czy mogę zająć panu chwilę?}{}{5}{me 1, re 41}{38}{}
+{4}{Proszę pana! Dopiero się poznaliśmy! Gdzie pańskie maniery?}{}{5}{me 0, re -40}{11}{}
+{5}{Profesorze Buxington! Czy coś w moim zachowaniu pana uraziło?}{}{5}{me 1, re -40}{11}{}
+{6}{Cześć! Kto ty?}{}{-4}{me 0, gf2283 0}{34}{}
+{7}{Perry! Miło cię spotkać!}{}{-4}{gf2283 1, me 0}{38}{}
+{8}{E:}{}{1}{}{0}{}
+{11}{Najmocniej przepraszam, ale wywiera pan nieprzyjemny wpływ na moje usposobienie. Wolałbym, żeby zostawił mnie pan w spokoju.}{Najmocniej przepraszam, ale wywiera pani nieprzyjemny wpływ na moje usposobienie. Wolałbym, żeby zostawiła mnie pani w spokoju.}{}{}{}{}
+{12}{Co, proszę? Może wolałby pan jeszcze raz przemyśleć swoje słowa...}{}{5}{ch 15}{30}{re +15}
+{13}{Proszę pana! Musi być jakiś sposób na wyjście z tej sytuacji...}{}{5}{me 0}{25}{re +10}
+{14}{Profesorze Buxington! Na pewno możemy przezwyciężyć dzielące nas różnice...}{}{5}{me 1}{25}{re +10}
+{15}{Nie podoba mi się pański ton...}{}{5}{}{18}{re -5}
+{16}{E:}{}{1}{}{0}{}
+{18}{Obawiam się, proszę pana, że tak czy owak mnie to nie obchodzi. Jeśli pan natychmiast nie odejdzie, być może będę musiał skorzystać ze swoich umiejętności bokserskich!}{Obawiam się, proszę pani, że tak czy owak mnie to nie obchodzi. Jeśli pani natychmiast nie odejdzie, być może będę musiał skorzystać ze swoich umiejętności bokserskich! Nie jestem człowiekiem, który bije kobiety, ale zrobię to, jeśli zostanę do tego zmuszony!}{}{}{}{}
+{19}{Nie musi do tego dojść, proszę pana. Proszę przyjąć moje przeprosiny.}{}{5}{}{25}{re +15}
+{20}{Widzę, że po tylu latach nauki ciągle jesteś dupkiem...}{}{5}{}{}{co, fl 23}
+{21}{E:}{}{1}{}{0}{}
+{23}{W porządku! A zatem będą rękoczyny, proszę pana!}{W porządku! A zatem będą rękoczyny, proszę pani!}{}{}{}{}
+{25}{Cóż, przypuszczam, że na razie mógłbym przymknąć oko na pana rażące wady. A teraz... Czego dokładnie pan potrzebuje?}{Cóż, przypuszczam, że na razie mógłbym przymknąć oko na pani rażące wady. A teraz... Czego dokładnie pani potrzebuje?}{}{}{}{}
+{26}{Wolno spytać, kim pan jest?}{}{5}{me 0}{34}{re +5}
+{27}{Bardzo dziękuję, profesorze. Ma pan chwilę?}{}{5}{me 1}{38}{}
+{28}{E:}{}{1}{}{0}{}
+{30}{[Mężczyzna wygląda na zaskoczonego, po czym szeroko się uśmiecha.] Cóż! Ależ ze mnie stary, głupi gbur! Najmocniej pana przepraszam! Najwyraźniej zupełnie źle oceniłem pana charakter. Proszę przyjąć moje najszczersze przeprosiny!}{[Mężczyzna wygląda na zaskoczonego, po czym szeroko się uśmiecha.] Cóż! Ależ ze mnie stary, głupi gbur! Najmocniej panią przepraszam! Najwyraźniej zupełnie źle oceniłem pani charakter. Proszę przyjąć moje najszczersze przeprosiny!}{}{}{}{}
+{31}{Było, minęło. Mogę poznać pańskie imię?}{}{5}{me 0}{34}{}
+{32}{Było, minęło. Mogę zadać panu kilka pytań?}{}{5}{me 1}{38}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{Nazywam się profesor Aldous Buxington, stoję na czele Wydziału Religii Uniwersytetu Taranckiego. A kim pan jest?}{Nazywam się profesor Aldous Buxington i kieruję Wydziałem Religii Uniwersytetu Taranckiego. A kim pani jest?}{}{}{}{}
+{35}{Nazywam się @PCNAME@. Czy mogę zadać panu kilka pytań?}{}{5}{}{38}{}
+{36}{Ja @PCNAME@! Ja panu zadać pytania?}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{39}{Czym się pan tu zajmuje?}{}{5}{}{46}{}
+{40}{Czy mogę zadać kilka pytań na temat pogańskich religii?}{}{5}{lf1 1}{57}{}
+{41}{Co właściwie przedstawia ten schemat na ścianie? Proszę mi przypomnieć.}{}{5}{lf4 1}{105}{}
+{42}{Co ty tu robić, Aldust?}{}{-4}{}{46}{}
+{43}{Ee... mówić mi o tych pogańskich sprawach!}{}{-4}{lf5 1}{128}{}
+{44}{E:}{}{1}{}{0}{}
+{46}{Ja? Pracuję tu na Uniwersytecie Taranckim od wielu lat. Zwykle zajmuję się wykładami, ale nadal prowadzę sporo badań, kiedy znajdę na to czas...}{Ja? Pracuję tu na Uniwersytecie Taranckim od wielu lat. Zwykle zajmuję się wykładami, ale nadal prowadzę sporo badań, kiedy znajdę na to czas...}{}{}{}{}
+{47}{Jakie badania obecnie pan przeprowadza?}{}{5}{}{51}{}
+{48}{Ee... co?}{}{-4}{}{54}{}
+{49}{E:}{}{1}{}{0}{}
+{51}{Obecnie badam stare, pogańskie religie Arcanum. Jak pan na pewno wie, przez ostatnie 1500 lat najbardziej rozpowszechnioną religią w Arcanum była religia Panarii, lecz w czasach przed Erą Legend było wiele religii i wielu bogów. Każda z ras miała własnych bogów, do których się modliła, i właśnie o tych bogach staram się dowiedzieć więcej...}{Obecnie badam stare, pogańskie religie Arcanum. Jak pani na pewno wie, przez ostatnie 1500 lat najbardziej rozpowszechnioną religią w Arcanum była religia Panarii, lecz w czasach przed Erą Legend było wiele religii i wielu bogów. Każda z ras miała własnych bogów, do których się modliła, i właśnie o tych bogach staram się dowiedzieć więcej...}{}{}{}{lf1 1}
+{52}{Rozumiem. Czy mogę zadać kilka pytań na temat pogańskich religii?}{}{5}{}{57}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{[Dziwnie na ciebie spogląda, jakby dopiero teraz zauważył twoje upośledzenie umysłowe.] Niech pomyślę. Jak by to powiedzieć? BADAM STARE RELIGIE! POGAŃSKICH BOGÓW. ZROZUMIAŁEŚ?}{[Dziwnie na ciebie spogląda, jakby dopiero teraz zauważył twoje upośledzenie umysłowe.] Niech pomyślę. Jak by to powiedzieć? BADAM STARE RELIGIE! POGAŃSKICH BOGÓW. ZROZUMIAŁAŚ?}{}{}{}{}
+{55}{Eee... tak! Mówić mi o tych pogańskich sprawach!}{}{1}{}{125}{}
+{57}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{58}{Niech mi pan powie coś o pogańskich bogach.}{}{5}{}{65}{}
+{59}{Istnieją jeszcze pogańskie świątynie?}{}{5}{}{85}{}
+{60}{Wierzy pan w istnienie pogańskich bogów, profesorze?}{}{5}{}{95}{}
+{61}{Co przedstawia ten wykres na ścianie?}{}{5}{}{105}{}
+{62}{E:}{}{1}{}{0}{}
+{65}{Ogółem było dwunastu pogańskich bogów. Ośmiu pomniejszych bogów, po jednym dla każdej spośród ośmiu ras, trzech potężniejszych bogów oraz Wszech-Ojciec. Składano tym bogom ofiary w nadziei na otrzymanie błogosławieństwa, a każdy z bogów żądał innej ofiary. Przeprowadziłem liczne badania na ich temat... Napisałem o nich książkę. Chce pan egzemplarz?}{Ogółem było dwunastu pogańskich bogów. Ośmiu pomniejszych bogów, po jednym dla każdej spośród ośmiu ras, trzech potężniejszych bogów oraz Wszech-Ojciec. Składano tym bogom ofiary w nadziei na otrzymanie błogosławieństwa, a każdy z bogów żądał innej ofiary. Przeprowadziłem liczne badania na ich temat... Napisałem o nich książkę. Chce pani egzemplarz?}{}{}{}{}
+{66}{Oczywiście.}{}{5}{lf6 0}{75}{lf2 1}
+{67}{Nie, dziękuję. Czy mogę zadać jeszcze kilka pytań na temat pogańskich bogów?}{}{5}{lf6 0}{57}{}
+{68}{Już dał mi pan egzemplarz. Jeszcze kilka pytań...}{}{5}{lf6 1}{57}{}
+{69}{E:}{}{1}{}{0}{}
+{75}{Proszę bardzo. [Daje ci książkę.] Mogę panu jeszcze w czymś pomóc?}{Proszę bardzo. [Daje ci książkę.] Mogę pani jeszcze w czymś pomóc?}{}{}{}{in -5249, lf6 1}
+{76}{Mam jeszcze kilka pytań na temat pogańskich religii...}{}{5}{}{57}{}
+{77}{Jeszcze kilka ogólnych pytań...}{}{5}{}{38}{}
+{78}{E:}{}{1}{}{0}{}
+{85}{Tak. Są jeszcze ludzie, którzy ich czczą... Dobrymi przykładami są Zakon Halcyona oraz kult Geshtianny. Po większości pogańskich świątyń pozostały tylko ruiny. Ale można je nadal znaleźć, są rozsiane po całym Arcanum, a niektóre mają nawet nienaruszone ołtarze...}{Tak. Są jeszcze ludzie, którzy ich czczą... Dobrymi przykładami są Zakon Halcyona oraz kult Geshtianny. Po większości pogańskich świątyń pozostały tylko ruiny. Ale można je nadal znaleźć, są rozsiane po całym Arcanum, a niektóre mają nawet nienaruszone ołtarze...}{}{}{}{}
+{86}{Mam jeszcze kilka pytań na temat pogańskich religii...}{}{5}{}{57}{}
+{87}{Jeszcze kilka ogólnych pytań...}{}{5}{}{38}{}
+{88}{E:}{}{1}{}{0}{}
+{95}{[Spogląda na ciebie przenikliwie.] Czy w nich wierzę? Bardzo ciekawe pytanie. Zbadałem niemal wszystko, co można wiedzieć o pogańskich bogach... Byłem w kilku świątyniach, nawet kilka razy złożyłem ofiarę. Powiem tylko tyle... Widziałem wystarczająco dużo, by wiedzieć, że z tymi starożytnymi wierzeniami nie należy igrać. Niech pan uważa w kontaktach z dawnymi bogami, przyjacielu.}{[Spogląda na ciebie przenikliwie.] Czy w nich wierzę? Bardzo ciekawe pytanie. Zbadałem niemal wszystko, co można wiedzieć o pogańskich bogach... Byłem w kilku świątyniach, nawet kilka razy złożyłem ofiarę. Powiem tylko tyle... Widziałem wystarczająco dużo, by wiedzieć, że z tymi starożytnymi wierzeniami nie należy igrać. Niech pani uważa w kontaktach z dawnymi bogami, przyjaciółko.}{}{}{}{}
+{96}{Mam jeszcze kilka pytań na temat pogańskich religii...}{}{5}{}{57}{}
+{97}{Jeszcze kilka ogólnych pytań...}{}{5}{}{38}{}
+{98}{E:}{}{1}{}{0}{}
+{105}{Ach, tak. Nazywamy to Tajemnicą Mazzerina.}{Ach, tak. Nazywamy to Tajemnicą Mazzerina.}{}{}{}{lf4 1}
+{106}{Kim był Mazzerin?}{}{5}{}{109}{}
+{107}{Jeszcze kilka pytań odnośnie pogańskich religii...}{}{5}{lf3 1}{57}{}
+{108}{E:}{}{5}{lf3 1}{0}{}
+{109}{Mazzerin był elfim mistykiem, który długo badał stare religie. Mniej więcej 3000 lat temu napisał "Księgę Dwunastu Sił", która była dość tajemniczą analizą pogańskich religii. Według Mazzerina istniało coś w rodzaju głębszego połączenia między każdą z nich...}{Mazzerin był elfim mistykiem, który długo badał stare religie. Mniej więcej 3000 lat temu napisał "Księgę Dwunastu Sił", która była dość tajemniczą analizą pogańskich religii. Według Mazzerina istniało coś w rodzaju głębszego połączenia między każdą z nich...}{}{}{}{}
+{110}{Co ma pan na myśli, mówiąc o "głębszym związku"?}{}{5}{}{113}{}
+{111}{Jeszcze kilka pytań odnośnie pogańskich religii...}{}{5}{lf3 1}{57}{}
+{112}{E:}{}{5}{lf3 1}{0}{}
+{113}{Cóż, Mazzerin wierzył, że bogowie i ich moce w jakiś sposób się przeplatają, a ten schemat ma wyjaśniać, jak są ze sobą powiązani. Niektórzy bogowie się nie znoszą, ten spłodził tamtego, jeden udziela ci błogosławieństwa, a inny cię przeklina. I tak dalej...}{Cóż, Mazzerin wierzył, że bogowie i ich moce w jakiś sposób się przeplatają, a ten schemat ma wyjaśniać, jak są ze sobą powiązani. Niektórzy bogowie się nie znoszą, ten spłodził tamtego, jeden udziela ci błogosławieństwa, a inny cię przeklina. I tak dalej...}{}{}{}{}
+{114}{Rozumiem. Mógłby mi pan wyjaśnić ten schemat?}{}{5}{}{117}{}
+{115}{Jeszcze kilka pytań odnośnie pogańskich religii...}{}{5}{lf3 1}{57}{}
+{116}{E:}{}{5}{lf3 1}{0}{}
+{117}{Istnieje fragment "Księgi Dwunastu Sił", który może pomóc wyjaśnić znaczenie tego schematu, ale nikt nigdy nie zdołał rozwiązać Tajemnicy Mazzerina. Ten fragment znajduje się w książce, którą napisałem...}{Istnieje fragment "Księgi Dwunastu Sił", który może pomóc wyjaśnić znaczenie tego schematu, ale nikt nigdy nie zdołał rozwiązać Tajemnicy Mazzerina. Ten fragment znajduje się w książce, którą napisałem...}{}{}{}{lf3 1}
+{118}{Rozumiem. Czy mogę prosić o tę książkę?}{}{5}{lf2 0, lf6 0}{75}{}
+{119}{Już jedną mam. Jeszcze kilka pytań odnośnie pogańskich religii...}{}{5}{lf6 1}{57}{}
+{120}{E:}{}{1}{}{0}{}
+{125}{[Profesor patrzy z politowaniem.] Tak, tak, oczywiście, mój niezbyt rozgarnięty przyjacielu. Eee... może zechciałbyś tę broszurę! Na pewno opowie ci o nich znacznie lepiej niż ja! [Podaje ci broszurę.]}{[Profesor patrzy z politowaniem.] Tak, tak, oczywiście, moja niezbyt rozgarnięta przyjaciółko. Eee... może zechciałabyś tę broszurę! Na pewno opowie ci o nich znacznie lepiej niż ja! [Podaje ci broszurę.]}{}{}{}{in -5249, lf6 1}
+{126}{Ee... dobra!}{}{5}{}{128}{lf5 1}
+{128}{Przepraszam, ale naprawdę muszę wrócić do pracy. Praca czeka i tak dalej. [Klepie cię po głowie.] No, zmykaj! Możesz wpaść, kiedy tylko chcesz!}{Przepraszam, ale naprawdę muszę wrócić do pracy. Praca czeka i tak dalej. [Klepie cię po głowie.] No, zmykaj! Możesz wpaść, kiedy tylko chcesz!}{}{}{}{}
+{129}{E:}{}{5}{}{0}{}
+{130}{}{}{}{}{}{}
+{131}{}{}{}{}{}{}
+{132}{}{}{}{}{}{}
+

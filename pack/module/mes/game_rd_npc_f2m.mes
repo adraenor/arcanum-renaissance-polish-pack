@@ -1,0 +1,400 @@
+// This section is for RUMORS in the game.
+// THESE ONLY GET USED BY THE RUMOR OPCODE
+// start at 20000
+// rumors start at rumor number * 20
+// the first message is the logbook message
+// all others are filled in based on NPC's social class
+
+{20020}{Na północnych obrzeżach Czarnokorzenia grasują złodzieje.}
+{20021}{Na północnych obrzeżach miasta grasuje niebezpieczna banda złodziei.}
+
+{20060}{Krążą pogłoski, że Tugal jest czarodziejem.}
+{20061}{Krążą pogłoski, że stary Tugal jest czarodziejem, ale nikt nie ma pewności...}
+
+
+//20400 - 20780 Shrouded Hills rumors (1020-1039)
+
+{20400}{}
+{20401}{Podobno nikt nie zna się na egzotycznych przedmiotach lepiej niż importer Ristezze.}
+
+{20420}{}
+{20421}{Ludzie mówią, że posterunkowy Owens jest znawcą Zamglonych Wzgórz i ich historii.}
+
+{20440}{}
+{20441}{Podobno most prowadzący z miasta opanowali bandyci!}
+
+{20460}{}
+{20461}{Lepiej nie wybieraj się do kopalni starej Bessie Toone!  Jest nawiedzona!}
+
+{20480}{}
+{20481}{Jeśli szukasz dobrego kowala, udaj się do Lloyda Gurloesa.}
+
+{20500}{}
+{20501}{Słyszałeś, co stało się temu magikowi, który myślał, że wszystko mu wolno? Doktor Roberts wpakował mu kulę między oczy!}
+
+{20520}{}
+{20521}{Stary Jongle Dunne, wiejski czarodziej, dziwnie się zachowuje. Chyba się to zaczęło tuż po tym, jak posterunkowy Owens kupił starą maszynę parową.}
+
+{20540}{}
+{20541}{Dziwni ludzie się tu kręcą ostatnio.  Wypytują o przepowiednie Panarii i inne takie.}
+
+{20560}{}
+{20561}{Posterunkowy Owens może tu paradować jak młody kogut, ale wszyscy wiedzą, że tylko stary doktor Roberts jest prawdziwym stróżem prawa w Zamglonych Wzgórzach.}
+
+{20580}{}
+{20581}{Czy widziałeś już ratusz? Dość wystawny jak na Zamglone Wzgórza. Dawno temu była to świątynia Panarii, ale z jakiegoś powodu przestali z niej korzystać.}
+
+{20600}{}
+{20601}{Widziałeś już nasz nowy bank? Zbudowali go z cegły! Mocny jak muł! Wszyscy trzymają w nim pieniądze!}
+
+{20620}{}
+{20621}{Widziałam, jak Jacob Bens kręcił się po gospodzie w Zamglonych Wzgórzach. Powiem ci, nie ufam temu człowiekowi ani trochę...}
+
+{20640}{}
+{20641}{Słyszałeś o duchu Bessie Toone? Od kiedy zaczęła nawiedzać kopalnię, ruda stamtąd do niczego się nie nadaje. Syn Bessie, Percival, strasznie się tym przejmuje.}
+
+{20660}{}
+{20661}{Podobno nasza miejscowa zielarka Gaylin pochodzi z rodu wielkich elfich uzdrowicieli.}
+
+
+//20800 - 21380 Tarant rumors (1040-1069)
+//(1040-1049 are through story state 6)
+//(1040-1059 are through story state 13)
+//(1040-1069 are through the last story state)
+
+{20800}{}
+{20801}{Czy poznałeś pana Cedrica Appleby'ego? Pośmiewisko całego miasta! Nie zbudowałby maszyny parowej, nawet gdyby od tego zależało jego życie!}
+
+{20820}{}
+{20821}{Lepiej trzymać cenne rzeczy pod kluczem. W mieście doszło do wielu kradzieży, głównie drogocennych dzieł sztuki.}
+
+{20840}{}
+{20841}{Słyszałeś o firmie "P. Schuyler i Synowie", osławionych handlarzach biżuterią przy Devonshire Way? Podobno nocami dzieją się za ich drzwiami dziwne rzeczy...}
+
+{20860}{}
+{20861}{Tarant jest pełen wróżbitów, którzy próbują zarobić parę monet, ale ludzie mówią, że Madame Toussaude naprawdę widzi przyszłość!}
+
+{20880}{}
+{20881}{Nadążasz za trendami w modzie?  Wyższe sfery Tarantu szaleją ostatnio na punkcie starych elfich artefaktów.}
+
+{20900}{}
+{20901}{Jeśli próbujesz kogoś znaleźć w Arcanum, odwiedź Archiwum Danych Osobowych tutaj, w Tarancie. Zdaje się, że wiedzą, gdzie mieszka wiele osób...}
+
+{20920}{}
+{20921}{"Wszystkie drogi prowadzą do stacji Vermillion". Tak mawiają, przyjacielu. To największa stacja kolejowa w całym Arcanum.}
+
+{20940}{}
+{20941}{Słyszałeś już?  Charles Dunston z Elektrowni i Wodociągów Tarantu z jakiegoś powodu nakazał odcięcie części kanałów pod miastem.}
+
+{20960}{}
+{20961}{Podobno Madam Lil prowadzi na południu miasta nie byle jaki lokal.}
+
+{20980}{}
+{20981}{Klub Dżentelmenów Wellingtona to dobre miejsce na drinka w miłym towarzystwie, o ile lubisz towarzystwo najbogatszych mężczyzn w Tarancie.}
+
+{21000}{}
+{21001}{Chyba ktoś mówił, że przewodniczący Rady Tarantu, Edward Willoughsby, powrócił do miasta. Podobno długo go nie było... zdaje się, że był w Kaladonie...}
+
+{21020}{}
+{21021}{Czy miałeś okazję odwiedzić uniwersytet? Ma jednych z najbardziej uczonych profesorów w całym kraju!}
+
+{21040}{}
+{21041}{Uważnie śledzisz politykę, przyjacielu? Wygląda na to, że Kaladon rozważa przyłączenie się do Zjednoczonego Królestwa! Wyobrażasz sobie?}
+
+{21060}{}
+{21061}{Czy słyszałeś, co się dzieje w fabryce przy alei Ten Hands, pod piętnastką? Orki przejęły nad nią kontrolę! Słyszałem, że jest w to zamieszany anarchista Donn Throgg.}
+
+{21080}{}
+{21081}{Słyszałeś o sławnym tajemniczym włamywaczu w Tarancie?  Ponoć nie powstrzyma go żadna pułapka!}
+
+
+//21400 - 21780 Ashbury rumors (1070-1089)
+
+{21400}{}
+{21401}{Podobno ludzie widują zombie na naszym cmentarzu.  Dobrze ci radzę, trzymaj się z dala od tego miejsca.}
+
+{21420}{}
+{21421}{Całe miasto wrze z powodu pomnika Olivera Bettingtona. Zdaje się, że każdy ma inne zdanie o tym, jak należy go zbudować i gdzie postawić.}
+
+{21440}{}
+{21441}{Słyszałeś o pradawnym wraku statku, który podobno leży niedaleko stąd wzdłuż wybrzeża? Wielu próbowało go odnaleźć, ale niewielu wróciło z poszukiwań.}
+
+{21460}{}
+{21461}{Powiadają, że stary zamek Malachiego Rencha, na północ od Ashbury, jest nawiedzony. Nic dziwnego, stary Malachi był ponoć niesamowitym dziwakiem.}
+
+{21480}{}
+{21481}{Słyszałam niedawno starego podróżnika, który tędy przechodził. Nie wiem, co znalazł, ale wspomniał o współrzędnych: 617W, 528S.}
+
+{21500}{}
+{21501}{Czy poznałeś Williama Thorndopa?  To ci dopiero dziwak.  Chyba jest trochę szalony, skoro zrobił sobie coś takiego...}
+
+{21520}{}
+{21521}{Czy poznałeś Theo Brightstarta? Nigdy nie spotkałam innego mężczyzny, który rzucałby równie dobrze jak on!}
+
+{21540}{}
+{21541}{Stary podróżnik przechodził tędy w zeszłym tygodniu.  Powiedział, że odnalazł jakieś stare ruiny na północnym zachodzie, za Górami Szarymi.  Powiedział też, że w tych ruinach znajduje się ołtarz ze szczerego złota!}
+
+{21560}{}
+{21561}{Czy spotkałeś już Kendricka Walesa tutaj, w Ashbury? Rozpowiada wszystkim, że pisze książkę, ale nie chce zdradzić nikomu, o czym!}
+
+{21580}{}
+{21581}{Jeśli potrzebny ci wytrawny kapitan statku, odszukaj Edwarda Teacha.}
+
+{21600}{}
+{21601}{Jeśli będziesz w pobliżu bramy cmentarnej, trzymaj się z dala od stojącego tam czarodzieja. Co za skończony snob!}
+
+//21800 - 22180 Stillwater rumors (1090-1109)
+
+{21800}{}
+{21801}{Czy słyszałeś o Marleyu? Życie w Stillwater chyba mu służy. Ludzie zabiegają o jego przyjaźń, a kobiety o jego względy. Dziwne, bo kiedyś nikt go w ogóle nie lubił...}
+
+{21820}{}
+{21821}{Jeśli szukasz dobrej klingi, nie kupisz jej od nikogo lepszego niż miejscowy kowal Richard Leeks. To mistrz wyrobu mieczy!}
+
+{21840}{}
+{21841}{Stillwater zmieniło się, od kiedy pojawili się tu wyznawcy Kultu Geshtianny.  Jeśli chcesz dowiedzieć się więcej na ten temat, porozmawiaj z kapłanką Brigitte.}
+
+{21860}{}
+{21861}{Stary czarodziej Cyrus mieszka tuż na północny zachód od miasta. Ostatnio rzadko go widać...}
+
+{21880}{}
+{21881}{Jeśli wędrujesz po wzgórzach na północny zachód od Stillwater, uważaj na starego ogra Droga Czarnego Kła. Zwykle jest niegroźny, ale z ogrami nigdy nic nie wiadomo...}
+
+{21900}{} 
+{21901}{Słyszałeś o Gigancie ze Stillwater? To stara tutejsza legenda! Każdy tu twierdzi, że widział to stworzenie raz czy dwa...}
+
+{21920}{}
+{21921}{Nikt nie wie więcej o Gigancie ze Stillwater niż Stanley Hippington.  Znajdziesz go w małej chatce na północ od miasta.}
+
+{21940}{}
+{21941}{Nie mamy wielu elfów w Stillwater, ale mieszka tu jeden taki, co się nazywa Myrth.  To dość dziwny jegomość.}
+
+{21960}{}
+{21961}{Jeśli chcesz wiedzieć, co słychać w okolicy, odwiedź karczmę "Pod Spragnioną Duszyczką".  Tam zawsze najwięcej się dzieje.}
+
+{21980}{}
+{21981}{Słyszałeś o tragicznej przeszłości Adkina Chambersa?  Zostać tak okaleczonym... Ten Stout jest barbarzyńcą!}
+
+//22200 - 22580 Dernholm rumors (1110-1129)
+
+{22200}{}
+{22201}{Widziałeś już Lochy? Niewiele jest w Dernholm, ale mamy Lochy... to rodzaj więzienia, w którym osadzono jednych z najgorszych łotrów.}
+
+{22220}{}
+{22221}{Nie słyszałeś tego ode mnie, przyjacielu, ale Król Pretor nie był prawowitym następcą tronu.  Nic więcej już nie powiem...}
+
+{22240}{}
+{22241}{Czy poznałeś Liannę Pel Dar, przyjacielu? Na twoim miejscu nie zadzierałabym z nią. Ojciec szkolił ją od urodzenia na wytrawną wojowniczkę.}
+
+{22260}{}
+{22261}{Czy spotkałeś Jaynę Stiles?  Biedna dziewczyna, prowadzi taki samotny tryb życia!  I zawsze z nosem w książce... Twierdzi, że chce być uzdrowicielką!}
+
+{22280}{}
+{22281}{Widziałam, jak Gladys płakała z powodu czegoś, co zgubiła.}
+
+{22300}{}
+{22301}{Podobno kapitan straży, "Sir" Garrick Stout, to nadęty, nieokrzesany knur. Mówią, że jego ludzie się go boją, ale nie mają do niego za grosz szacunku!}
+
+{22320}{}
+{22321}{Spacerowałam na północny zachód stąd i trafiłam na pradawny labirynt, a przynajmniej jego ruiny.  Usłyszałam dobiegające stamtąd dziwne odgłosy i uciekłam!}
+
+{22340}{}
+{22341}{Nie wiem, czy byłeś już w gospodzie, ale od paru dni przy barze kręci się dziwny gnom.}
+
+
+//22600 - 22880 Tarant Thieves Underground rumors (1130-1144)
+
+{22600}{}
+{22601}{Niewielki statek zatonął niedaleko Low Dervish Row. Podobno w okolicznych wodach może kryć się skarb. Podejrzewam, że na czarnym rynku osiągnąłby niezłą cenę.}
+
+{22620}{}
+{22621}{Podobno w domu pani Pettibone na ulicy Lungsten ukryta jest magiczna luneta. Znamy kogoś zainteresowanego tym niezwykłym przedmiotem.}
+
+{22640}{}
+{22641}{Wieść niesie, że pani Regina Halster z Devonshire dostała wyjątkową karafkę Wody z Napha. Podobno to jedna z najczystszych partii elfich perfum stworzonych od wieków. Na czarnym rynku przyjęto by taki skarb z otwartymi ramionami.}
+
+{22660}{}
+{22661}{Podobno u Parnella pojawiła się rzadka Esencja Błędnego Ognika. Na rynku wtórnym osiąga niezłą cenę.}
+
+{22680}{}
+{22681}{Pewien klient Gildii jest zainteresowany fiolką jadu letawiwerny. Niektórzy mówią, że Towarzystwo Zoologiczne ma takie rzadkości w swoich zbiorach.}
+
+{22700}{}
+{22701}{Fabryka Batesa opracowała tajne plany nowej broni zwanej Wielolufowym Pistoletem Schrecka. Mamy kupców bardzo zainteresowanych tą nową technologią.}
+
+{22720}{}
+{22721}{Podobno jeden ze statków w porcie przywiózł zapas nieskazitelnych krasnoludzkich rubinów. Mamy kogoś zainteresowanego posiadaniem tak doskonałych klejnotów.}
+
+{22740}{}
+{22741}{Podobno jakiś włóczęga u Poone'a ma przy sobie szczęśliwy medalion.  Wielu zapłaciłoby całkiem sporo za takie świecidełko.}
+
+{22760}{}
+{22761}{Pan Appleby jest w posiadaniu wyjątkowego miecza z Derian Ka.  Zgłosił się do nas kolekcjoner, który bardzo chciałby posiąść taki eksponat.}
+
+{22780}{}
+{22781}{Madam Lil ma przy sobie pewną pozytywkę. Ktoś, kogo znamy, bardzo chciałby zdobyć ten przedmiot.}
+
+{22800}{}
+{22801}{Świątynia Panarii otrzymała w darze błogosławiony Klejnot Hebe. Oprawiono go w medalion. Podobno każdy, kto go nosi, będzie przez wszystkich kochany. Kupiec już czeka.}
+
+{22820}{}
+{22821}{Podobno pan Franklin nosi pierścień, który zwiększa jego męskość.  Jestem pewna, że niejeden mężczyzna zapłaciłby fortunę za coś takiego.}
+
+{22840}{}
+{22841}{Wieść niesie, że pan Fitzgerald zdobył miksturę o najmroczniejszej mocy. Gildia nie uważa, by była u niego bezpieczna, i wolałaby sama się nią zaopiekować. Mieszka przy Polton Cross 40.}
+
+{22860}{}
+{22861}{Cassie trzyma bardzo cenną kolekcję biżuterii na zapleczu u Madam Lil. Znamy kogoś nieco obsesyjnie zainteresowanego Cassie. Bardzo chciałby zdobyć jej biżuterię.}
+
+{22880}{}
+{22881}{Podobno stworzono nowy rodzaj eksperymentalnego silnika, zwany Urządzeniem Herona. Mówią, że jest pilnie strzeżony w magazynie niedaleko fabryki Batesa. Gildia chce go mieć.}
+
+
+//22900 - 23080 Caladon Thieves Underground rumors (1145-1154)
+
+{22900}{}
+{22901}{"Pod Grzybkiem" zatrzymała się pewna para. Słyszano, jak chwaliła się rodzinnym naszyjnikiem o wielkiej mocy. Gildia jest zainteresowana jego zdobyciem.}
+
+{22920}{}
+{22921}{Ryan Sanders nosi przy sobie rzadki i wartościowy zegarek kieszonkowy.  Mamy nabywcę zainteresowanego tym wyjątkowym mechanizmem.}
+
+{22940}{}
+{22941}{Powiadomiono nas, że wzdłuż wybrzeża na południe od Kaladonu rozbił się statek. Podobno przewoził wielką sumę złota. Jeśli odzyskasz je, zanim zrobią to władze, zostaniesz sowicie wynagrodzony.}
+
+{22960}{}
+{22961}{Pod jedną ze strażnic w Kaladonie znajduje się tajna zbrojownia.  Jeśli uda ci się ją odnaleźć, Gildia jest zainteresowana Zbroją Rycerzy Kaladonu.}
+
+{22980}{}
+{22981}{Członek Gildii, Ryan Marshall, zebrał dość obszerny dokument dotyczący własnych przestępstw. Dokument jest w aktach na posterunku policji. Chcielibyśmy go zdobyć, by samodzielnie zapewnić mu "bezpieczne przechowanie".}
+
+{23000}{}
+{23001}{Gildia jest zainteresowana zawartością przesyłki pocztowej do Tarantu. Przesyłka czeka na statek w magazynie w dokach.}
+
+{23020}{}
+{23021}{Pod domem Jonathana Sandersa znajduje się ukryta piwnica.  Podobno znajduje się w niej Laska Przywrócenia.  Mamy klientów, którzy są tym przedmiotem zainteresowani.}
+
+//23100 - 23480 Caladon rumors (1155-1174)
+
+{23100}{}
+{23101}{Czy słyszałeś o Mordercy z Whytechurch, którego szukają straże? Na wszystkich w okolicy padł blady strach!}
+
+{23120}{}
+{23121}{Słyszałeś o nowych zabezpieczeniach zamku? Podobno Król daje Danielowi MacPhersonowi dużo pracy, aby wszystko działało bez zarzutu.}
+
+{23140}{}
+{23141}{Podobno Gildia Złodziei w Kaladonie jest bardzo rozbudowana...}
+
+{23160}{}
+{23161}{Słyszałeś o Ryanie Sandersie?  No, no... ten rozpuszczony dandys wydaje ciężko zarobione pieniądze ojca zupełnie bez umiaru!}
+
+{23180}{}
+{23181}{Spotkałeś może Adama Maxwella?  Moim zdaniem to podejrzany typ.}
+
+{23200}{}
+{23201}{Czy słyszałeś już o wilkołaku?  Podobno niektórzy naprawdę widzieli tę bestię krążącą wokół miasta późną nocą!}
+
+{23220}{}
+{23221}{Czy słyszałeś, co stało się z fabryką Maxima? Zniszczona przez jakichś głupców! Nikt nie wie, dlaczego.}
+
+{23240}{}
+{23241}{Podobno gdzieś na północ stąd leży przełęcz przez Góry Kamienne, łącząca dwie połowy południa kontynentu. Stary podróżnik, od którego to wiem, powiedział, że widział tam także dziwny kamienny ołtarz...}
+
+{23260}{}
+{23261}{Czy widziałeś Pierwszą Świątynię Panarii tutaj, w Kaladonie, przyjacielu?  To piękna budowla... kolebka świętych nauk!}
+
+{23280}{}
+{23281}{Słyszałeś o kolekcjonerze książek, Victorze Misku?  Jest o nim wzmianka w tej nowej książce, "Klątwie T'sen-Ang"!  To dość kontrowersyjne wydarzenie!}
+
+{23300}{}
+{23301}{Słyszałeś już o morderstwach w Whytechurch?  Coś potwornego, naprawdę.  Ale inspektor Henderson powiedział, że niebawem złapie mordercę...}
+
+//23500 - 23680 Blackroot rumors (1175-1184)
+
+{23500}{}
+{23501}{Jeśli szukasz dobrego miejsca na kufel piwa, zajrzyj do karczmy "Pod Kwaśnym Skorupiakiem". Stare wilki morskie, które tam piją, zwykle wiedzą, co się dzieje...}
+
+{23520}{}
+{23521}{Podobno Herkemer Oggdoddler był niegdyś jednym z najlepszych żołnierzy Dernholm.  Powiadają, że wszystkie potrzebne w walce umiejętności opanował do perfekcji.}
+
+{23540}{}
+{23541}{Czy słyszałeś o biednej pani Cameron? Jej syn jest zaginiony od prawie miesiąca, a biedaczka odchodzi od zmysłów z niepokoju!}
+
+{23560}{}
+{23561}{Czy poznałeś Kietzela Pierce'a?   Mówią, że to najlepszy łucznik w całym Arcanum!}
+
+{23580}{}
+{23581}{Czy rozmawiałeś z Clarissą Shalmo?  Podobno odkryła jakieś ruiny, w których może się znajdować potężna pradawna broń.}
+
+{23600}{}
+{23601}{Czarnokorzeń to miejsce, do którego warto się udać, jeśli chcesz kupić sobie łódź.}
+
+{23620}{}
+{23621}{Czy widziałeś Killiana Drake'a w karczmie "Pod Kwaśnym Skorupiakiem"?  W życiu nie spotkałam bardziej fartownego gracza w kości...}
+
+{23640}{}
+{23641}{Czy widziałeś Seadricka? Znowu opowiada niestworzone historie.}
+
+{23660}{}
+{23661}{Czarnokorzeń był niegdyś pod opieką Kambrii, ale chyba Burmistrz ma inne plany.}
+
+{23680}{}
+{23681}{W Czarnokorzeniu powiadają, że nikt nie robi lepszych trucizn niż Grunwalde.}
+
+
+//23700 - 24800 Roseborough rumors (1185-1194)
+
+{23700}{}
+{23701}{Podobno w pobliskich górach ukrywa się banda złodziei. Mieli brać udział w rabunku w gospodzie.}
+
+{23720}{}
+{23721}{Czy dotarłeś do Pierścienia Brodgara? To tuż na północny zachód stąd. Mówią, że ma tysiące lat... coś związanego z magią...}
+
+{23740}{}
+{23741}{Mówią, że "Karczma Roseburska" jest najlepszym lokalem w całej krainie.}
+
+{23760}{}
+{23761}{Czy słyszałeś o problemie biednej pani Morgan?  Jej syn, złodziejaszek, został właśnie skazany na dożywocie i jest trzymany w więzieniu o zaostrzonym rygorze w Kaladonie.  Ten głupek próbował włamać się do zamku!}
+
+{23780}{}
+{23781}{Zauważyłeś tego obcego, który wprowadził się niedawno do miasta?  To jakiś bezczelny typ!}
+
+{23800}{}
+{23801}{Czy spotkałeś już Jasona C. Guya? Spędza mnóstwo czasu na badaniu Pierścienia Brodgara... dość dziwny typ.}
+
+{23820}{}
+{23821}{Dasz wiarę?  Ktoś twierdzi, że widział letawiwernę włóczącą się po okolicy na północ stąd.  Cóż za brednie!}
+
+{23840}{}
+{23841}{Niedawno w tawernie pewien stary kupiec mówił o dziwnej lagunie, którą zobaczył w drodze z Migotliwego Lasu. Leży prosto na północ stąd, wzdłuż wybrzeża... ale ja na pewno bym się do niej nie zbliżała!}
+
+{23860}{}
+{23861}{Nie przepadam za opowieściami o złu, ale znajomy znajomego opowiadał mi o złowrogim miejscu na północny wschód stąd... mówi, że nawet latem jest tam zimno i czuć zapach dawnej, mrocznej magii. Aż ciarki mnie przechodzą na samą myśl!}
+
+{23880}{}
+{23881}{Podobno ktoś rozkopuje groby na cmentarzu w Roseburgu!}
+
+//23900 - 24500 Wheel Clan rumors (1195-1225)
+
+{23900}{}
+{23901}{Jeśli chcesz dowiedzieć się czegoś o Głębi, porozmawiaj z Vegardem Moltenflowem.  Pracował kiedyś w tych starych kopalniach, zanim je zamknięto...}
+
+{23920}{}
+{23921}{My, krasnoludy, niezbyt cenimy księgi i tym podobne, ale zdaje się, że Erick Obsydian tylko o nie dba. Nazywa siebie chyba "historykiem"...}
+
+{23940}{}
+{23941}{Ktoś mi powiedział, że Thrayne Żelazne Serce szuka swojego brata Erlanda...}
+
+{23960}{}
+{23961}{Na twoim miejscu nie zapuszczałabym się do kopalni rudy, przyjacielu. Górnicy mówią, że uwolniono tam coś złego i zaginęło więcej niż kilku ludzi...}
+
+{23980}{}
+{23981}{Jakby co, to nie ode mnie, przyjacielu, ale prawdziwego króla, Loghaire'a Grzmiącego Kamienia, nikt nie widział już od wielu lat. I nikt nie wie dlaczego.}
+
+{24000}{}
+{24001}{Naprawdę martwię się o Thorvalda Dwa Głazy. Nie widzieliśmy go tutaj od prawie 200 lat! Obawiam się, że mógł zaginąć...}
+
+{24020}{}
+{24021}{Jeśli chcesz złożyć ofiarę Alberichowi, przyjacielu, to jego ołtarz znajduje się na Królewskich Ziemiach.}
+
+{24040}{}
+{24041}{Nieczęsto stąd wychodzę, ale podobno tuż na północny zachód stąd, za górami, znajduje się dziwne stare trzęsawisko. Kto wie, co tam może być?}

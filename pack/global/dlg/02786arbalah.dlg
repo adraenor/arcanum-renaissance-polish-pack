@@ -1,0 +1,108 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Chyba coś źle słyszę...}{}{5}{re-40, ch10, lf1 0}{240}{re50, lf1 1 }
+{4}{Proszę, wybacz moją obecność, panie. Nie chcę cię urazić.}{}{5}{re-40, ch-9, lf1 0}{240}{re45, lf1 1 }
+{5}{Odezwij się do mnie w ten sposób raz jeszcze, a naprawdę tego pożałujesz.}{}{5}{re-40, sk2 12}{240}{re45, lf1 1 }
+{6}{W:}{}{-4}{lf1 0}{20}{lf1 1 }
+{7}{Decyzja podjęta: pomogę ci odzyskać twój święty artefakt.}{}{5}{qu1159 1, gf2647 0}{100}{qu1159 2, re+5 }
+{8}{Ja znaleźć twoja rzecz dla ciebie!}{}{-4}{qu1159 1, gf2647 0}{100}{qu1159 2, re+5 }
+{9}{Proszę, oto twój artefakt. [Wręcz mu go.]}{}{5}{in5697, qa1159 1}{260}{in5697, qu1159 4 }
+{10}{Ja mieć twoja rzecz! [Dajesz mu ją.]}{}{-4}{in5697, qa1159 1}{260}{in5697, qu1159 4 }
+{11}{Jestem w trakcie odzyskiwania od Fahrkusa twojego świętego artefaktu.}{}{5}{ni5697, qa1159 1, gf2647 1}{0}{fl 250}
+{12}{Ja iść pogadać z Fahrkusem i zdobyć twoja rzecz!}{}{-4}{ni5697, qa1159 1, gf2647 1}{0}{fl 250}
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Ten pomarszczony stary kapłan wydaje się cierpieć.] Jestem Arbalah, [krzywi się z bólu] a ty?}{[Ten pomarszczony stary kapłan wydaje się cierpieć.] Jestem Arbalah, [krzywi się z bólu] a ty?}{}{}{}{ }
+{21}{@pcname@ to moje imię.}{}{5}{}{30}{ }
+{22}{Ja być @pcname@!}{}{-4}{}{150}{ }
+{23}{Jestem twoim katem.}{}{5}{}{170}{ }
+{24}{Ja tu być, żeby cię zabić!}{}{-4}{}{170}{ }
+{30}{@pcname@, co cię sprowadza na moją skromną farmę?}{@pcname@, co cię sprowadza na moją skromną farmę?}{}{}{}{ }
+{31}{Przysłał mnie tu duch Brehgo.}{}{5}{}{40}{ }
+{32}{Duch Bahrgo mówić, że ja cię musieć zabić!}{}{-4}{}{40}{ }
+{33}{Podróżuję sobie tu i ówdzie... co ci się stało?}{}{5}{}{200}{ }
+{40}{[Uśmiecha się.] Już nie żyje? Jakie to... smutne. Przysłał cię, żebyś dokończył to, czego on nie dokończył?}{[Uśmiecha się.] Już nie żyje? Jakie to... smutne. Przysłał cię, żebyś dokończyła to, czego on nie dokończył?}{}{}{}{ }
+{41}{Już? Dokończyć to, co zaczął? O czym mówisz?}{}{5}{}{50}{ }
+{42}{O czym ty mówić?}{}{-4}{}{50}{ }
+{50}{Dziwi mnie, że jego droga dobiegła końca tak szybko po tym, jak... zrujnował moją. Po tym, jak zaoferowałem im jedzenie i picie, on i jego przyjaciel, Fahrkus, bodajże tak miał na imię, splądrowali mój dom w poszukiwaniu wszystkiego, co mogliby znaleźć. Kiedy w końcu znaleźli jedyną moją rzecz o jakiejkolwiek wartości, święty artefakt, to... zabili moją rodzinę. Mnie też zostawili, sądząc, że umrę...}{Dziwi mnie, że jego droga dobiegła końca tak szybko po tym, jak... zrujnował moją. Po tym, jak zaoferowałem im jedzenie i picie, on i jego przyjaciel, Fahrkus, bodajże tak miał na imię, splądrowali mój dom w poszukiwaniu wszystkiego, co mogliby znaleźć. Kiedy w końcu znaleźli jedyną moją rzecz o jakiejkolwiek wartości, święty artefakt, to... zabili moją rodzinę. Mnie też zostawili, sądząc, że umrę...}{}{}{}{gf2644 1 }
+{51}{Przekląłeś ich?}{}{5}{}{60}{ }
+{52}{Ty rzucić na nich złe klątwy!}{}{-4}{}{60}{ }
+{60}{[Znów krzywi się z bólu.] Zrezygnowałem z kapłaństwa przed laty, ale w bólu i rozpaczy tylko to przyszło mi do głowy... Ich dusze nigdy nie opuszczą tego świata!}{[Znów krzywi się z bólu.] Zrezygnowałem z kapłaństwa przed laty, ale w bólu i rozpaczy tylko to przyszło mi do głowy... Ich dusze nigdy nie opuszczą tego świata!}{}{}{}{ }
+{61}{A klątwa szaleństwa, która spowodowała, że Fahrkus zabił Brehgo?}{}{5}{}{70}{ }
+{62}{Ty zrobić, że Fahrkuses zabić Bahrgos?}{}{-4}{}{70}{ }
+{70}{Nie, sądzę, że to była klątwa chciwości. Jeśli miałbym zgadywać, Fahrkus nie chciał się z nikim dzielić niegodziwie zdobytym łupem. Odrażający ludzie...}{Nie, sądzę, że to była klątwa chciwości. Jeśli miałbym zgadywać, Fahrkus nie chciał się z nikim dzielić niegodziwie zdobytym łupem. Odrażający ludzie...}{}{}{}{ }
+{71}{Przykro mi z powodu twojej straty.}{}{5}{}{80}{ }
+{72}{Mnie przykro, że twoja rodzina nie żyć.}{}{-4}{}{80}{ }
+{73}{To była świetna historia. Ale teraz muszę cię zabić.}{}{5}{}{0}{fl 275 ,co}
+{74}{Dobra. Czas ty umrzeć!}{}{-4}{}{0}{fl 275 ,co}
+{79}{E:}{}{1}{}{230}{ }
+{80}{Dziękuję za życzliwe słowa... ale jest jeszcze coś. Muszę odzyskać święty artefakt, który mi ukradli... jest dla mnie bardzo ważny. Potrzebuję go, by móc skutecznie modlić się do swych bogów. Czy Brehgo powiedział cokolwiek, dał jakąś wskazówkę, gdzie może się znajdować?}{Dziękuję za życzliwe słowa... ale jest jeszcze coś. Muszę odzyskać święty artefakt, który mi ukradli... jest dla mnie bardzo ważny. Potrzebuję go, by móc skutecznie modlić się do swych bogów. Czy Brehgo powiedział cokolwiek, dał jakąś wskazówkę, gdzie może się znajdować?}{}{}{}{qu1159 1 }
+{81}{Nie, nic takiego.}{}{5}{}{90}{ }
+{82}{Niee.}{}{-4}{}{90}{ }
+{90}{[Przykuśtykuje nieco bliżej ciebie.] Wiem, że to nie twoja sprawa, ale czy pomógłbyś mi odnaleźć to, co mi się prawnie należy?}{[Przykuśtykuje nieco bliżej ciebie.] Wiem, że to nie twoja sprawa, ale czy pomogłabyś mi odnaleźć to, co mi się prawnie należy?}{}{}{}{ }
+{91}{To najmniej, co mogę zrobić. Masz pojęcie, od czego zacząć?}{}{5}{}{100}{qu1159 2, re+10 }
+{92}{Dobra. Co ja zrobić?}{}{-4}{}{110}{qu1159 2, re+10 }
+{93}{To zależy od tego, ile to by było dla ciebie warte...}{}{5}{}{130}{ }
+{94}{Nie wiem. Co ty mi dać?}{}{-4}{}{130}{ }
+{95}{Masz rację. To nie moja sprawa. Miłego dnia.}{}{5}{}{0}{re-5 }
+{96}{Ja nie chcieć. Ja pójść.}{}{-4}{}{0}{ }
+{99}{Przykro mi z powodu twojej straty, ale obawiam się, iż mam ważniejsze sprawy na głowie.}{}{5}{}{0}{ }
+{100}{Doskonale... być może nasz przyjaciel, nieżyjący pan Brehgo, wie coś o miejscu, gdzie znajduje się mój święty przedmiot, i mógłby ci to wyjawić... [uśmiecha się do ciebie serdecznie]. Doceniam twą życzliwość, choć żałuję, że nie mam nic w zamian za pomoc.}{Doskonale... być może nasz przyjaciel, nieżyjący pan Brehgo, wie coś o miejscu, gdzie znajduje się mój święty przedmiot, i mógłby ci to wyjawić... [uśmiecha się do ciebie serdecznie]. Doceniam twą życzliwość, choć żałuję, że nie mam nic w zamian za pomoc.}{}{}{}{ }
+{101}{Wrócę, kiedy odzyskam twoją własność, panie.}{}{5}{}{0}{ }
+{110}{Cóż, mój niezbyt bystry przyjacielu, może zdołasz nakłonić naszego przyjaciela, nieżyjącego pana Brehgo, by zdradził, dokąd uciekł jego kompan, który został zabójcą, co?}{Cóż, moja niezbyt bystra przyjaciółko, może zdołasz nakłonić naszego przyjaciela, nieżyjącego pana Brehgo, by zdradził, dokąd uciekł jego kompan, który został zabójcą, co?}{}{}{}{ }
+{111}{Hę?}{}{5}{}{120}{ }
+{120}{IDŹ POROZMAWIAĆ Z NIEBOSZCZYKIEM I SPYTAJ, DOKĄD UCIEKŁ FACET, KTÓRY GO ZABIŁ!}{IDŹ POROZMAWIAĆ Z NIEBOSZCZYKIEM I SPYTAJ, DOKĄD UCIEKŁ FACET, KTÓRY GO ZABIŁ!}{}{}{}{ }
+{121}{DOBRA!}{}{-4}{}{0}{ }
+{130}{Obawiam się, że nie należę do tych, którzy gromadzą dobra materialne. Nie mam ci do zaoferowania nic poza własną wdzięcznością.}{Obawiam się, że nie należę do tych, którzy gromadzą dobra materialne. Nie mam ci do zaoferowania nic poza własną wdzięcznością.}{}{}{}{ }
+{131}{Hmm... przypuszczam, że słusznie będzie ci pomóc...}{}{5}{}{280}{qu1159 2, re+10 }
+{132}{Nie pracuję za darmo, panie. Miłego dnia!}{}{5}{}{0}{re-5 }
+{133}{Hę?}{}{-4}{}{140}{ }
+{139}{Przykro mi, ale obawiam się, iż mam na głowie ważniejsze sprawy.}{}{5}{}{0}{ }
+{140}{NIE MAM CI NIC DO ZAOFEROWANIA POZA PODZIĘKOWANIAMI!}{NIE MAM CI NIC DO ZAOFEROWANIA POZA PODZIĘKOWANIAMI!}{}{}{}{ }
+{141}{Uch... dobra!! Co ja musieć zrobić?}{}{-4}{}{110}{qu1159 2, re+10 }
+{149}{Ja nie chcieć. Ja pójść.}{}{-4}{}{0}{ }
+{150}{[Patrzy na ciebie dziwnym wzrokiem.] Czy coś jest nie tak, bracie?}{[Patrzy na ciebie dziwnym wzrokiem.] Czy coś jest nie tak, siostro?}{}{}{}{ }
+{151}{Ehem? Uchhh... nie? Ja być w porządku!!!}{}{-4}{}{160}{ }
+{160}{Rozumiem... przykre. Cóż, przyjacielu o bardzo małym rozumku, co przynosi cię na moją farmę?}{Rozumiem... przykre. Cóż, przyjaciółko o bardzo małym rozumku, co przynosi cię na moją farmę?}{}{}{}{ }
+{161}{Duch Bahrgo mówić, że ja cię musieć zabić!}{}{-4}{}{40}{ }
+{170}{[Nie wydaje się poruszony twoim stwierdzeniem.] Och! A to dlaczego?}{[Nie wydaje się poruszony twoim stwierdzeniem.] Och! A to dlaczego?}{}{}{}{ }
+{171}{Jestem tutaj, aby dokonać zemsty za klątwę, którą nałożyłeś na biednego, nieżyjącego już Brehgo!}{}{5}{}{180}{ }
+{172}{Ja cię zabić, bo ty przekląć mój martwy przyjaciel Bugghoe!}{}{-4}{}{180}{ }
+{180}{Martwy? Już? Nie powinno mnie to dziwić. [Krzywi się z bólu.] Opowiem ci, co tu zaszło, a potem zdecydujesz, komu wierzyć.}{Martwy? Już? Nie powinno mnie to dziwić. [Krzywi się z bólu.] Opowiem ci, co tu zaszło, a potem zdecydujesz, komu wierzyć.}{}{}{}{ }
+{181}{Słucham.}{}{5}{}{190}{ }
+{182}{Dobra! Ja cię zabić potem!}{}{-4}{}{190}{ }
+{183}{Nie mam żadnego interesu w wysłuchiwaniu tego steku kłamstw, psie! Przygotuj się na śmierć!}{}{5}{}{0}{fl 275 ,co}
+{184}{Ja nie chcieć słuchać! Ja chcieć zabijać!}{}{-4}{}{0}{fl 275 ,co}
+{190}{On i jego przyjaciel, Fahrkus, bodaj tak się nazywał, przyszli do mojego domu po jadło, a przynajmniej tak mówili. Gdy ich nakarmiłem, sterroryzowali mnie i moją rodzinę oraz splądrowali dom w poszukiwaniu wszystkiego, co mogli znaleźć. Gdy wreszcie znaleźli jedyną moją wartościową rzecz, święty artefakt, oni... zabili moją rodzinę. Mnie też zostawili, sądząc, że umrę...}{On i jego przyjaciel, Fahrkus, bodaj tak się nazywał, przyszli do mojego domu po jadło, a przynajmniej tak mówili. Gdy ich nakarmiłem, sterroryzowali mnie i moją rodzinę oraz splądrowali dom w poszukiwaniu wszystkiego, co mogli znaleźć. Gdy wreszcie znaleźli jedyną moją wartościową rzecz, święty artefakt, oni... zabili moją rodzinę. Mnie też zostawili, sądząc, że umrę...}{}{}{}{gf2644 1 }
+{191}{Przekląłeś ich?}{}{5}{}{60}{ }
+{192}{Ty dać im złe klątwiska!}{}{-4}{}{60}{ }
+{200}{Moją rodzinę brutalnie wymordowali dwaj szaleńcy, Brehgo i Fahrkus, o ile dobrze pamiętam ich imiona. Mnie zostawiono na pewną śmierć. Ugościłem ich w moim domu, dałem im pożywienie, a oni odpłacili mi zabiciem żony i dzieci oraz kradzieżą jedynej wartościowej rzeczy, którą posiadałem, świętego artefaktu religijnego.}{Moją rodzinę brutalnie wymordowali dwaj szaleńcy, Brehgo i Fahrkus, o ile dobrze pamiętam ich imiona. Mnie zostawiono na pewną śmierć. Ugościłem ich w moim domu, dałem im pożywienie, a oni odpłacili mi zabiciem żony i dzieci oraz kradzieżą jedynej wartościowej rzeczy, którą posiadałem, świętego artefaktu religijnego.}{}{}{}{gf2644 1 }
+{201}{Mam już za sobą spotkanie z duchem jednego z tych morderców...}{}{5}{}{210}{ }
+{202}{Ja gadać z duchem, co mówić, że ty go przekląć!}{}{-4}{}{210}{ }
+{203}{Nie zamierzam słuchać twoich kłamstw, psie! Przygotuj się na śmierć!}{}{5}{}{0}{fl 275 ,co}
+{204}{Dobra. Ja cię teraz zabić!}{}{-4}{}{0}{fl 275 ,co}
+{210}{Jeden z nich już nie żyje? Nie powinno mnie to dziwić. Zapewne zabił go drugi. Okropnie źli to byli ludzie...}{Jeden z nich już nie żyje? Nie powinno mnie to dziwić. Zapewne zabił go drugi. Okropnie źli to byli ludzie...}{}{}{}{ }
+{211}{Brehgo powiedział mi, że twoja klątwa sprawiła, że jego przyjaciel zwrócił się przeciw niemu.}{}{5}{}{220}{ }
+{212}{Duch mówić, że przez twoja klątwa tamten facet go zabić!}{}{-4}{}{220}{ }
+{220}{Nie, sądzę, że to była klątwa chciwości. Ich dusze nigdy nie opuszczą tego świata, ale to jedyna klątwa, jaką na nich rzuciłem... Jeśli miałbym zgadywać, Fahrkus nie chciał się z nikim dzielić niegodziwie zdobytym łupem. Jak mówiłem, to naprawdę źli ludzie...}{Nie, sądzę, że to była klątwa chciwości. Ich dusze nigdy nie opuszczą tego świata, ale to jedyna klątwa, jaką na nich rzuciłem... Jeśli miałbym zgadywać, Fahrkus nie chciał się z nikim dzielić niegodziwie zdobytym łupem. Jak mówiłem, to naprawdę źli ludzie...}{}{}{}{ }
+{221}{Przykro mi z powodu twojej straty.}{}{5}{}{80}{ }
+{222}{Mnie przykro, że twoja rodzina nie żyć.}{}{-4}{}{80}{ }
+{223}{To była świetna historia. Ale teraz muszę cię zabić.}{}{5}{}{0}{fl 275 ,co}
+{224}{Dobra. Czas ty umrzeć!}{}{-4}{}{0}{fl 275 ,co}
+{229}{E:}{}{1}{}{230}{ }
+{230}{Proszę, zanim pójdziesz, jeśli mogę... jest coś jeszcze. Muszę odzyskać święty artefakt, który mi ukradli... jest on dla mnie niezmiernie ważny. Bez niego nie mogę się skutecznie modlić do swoich bogów. Czy Brehgo mówił cokolwiek, dał jakąś podpowiedź, gdzie on mógłby się teraz znajdować?}{Proszę, zanim pójdziesz, jeśli mogę... jest coś jeszcze. Muszę odzyskać święty artefakt, który mi ukradli... jest on dla mnie niezmiernie ważny. Bez niego nie mogę się skutecznie modlić do swoich bogów. Czy Brehgo mówił cokolwiek, dał jakąś podpowiedź, gdzie on mógłby się teraz znajdować?}{}{}{}{qu1159 1 }
+{231}{Nie, nic takiego.}{}{5}{}{90}{ }
+{232}{Niee.}{}{-4}{}{90}{ }
+{240}{Oczywiście, oczywiście... [Ten pomarszczony stary kapłan wydaje się cierpieć.] Gdzie moje maniery... Pozwoliłem, by to, co mnie spotkało, zawładnęło moimi uczuciami. Mam nadzieję, że mi wybaczysz. Zwą mnie Arbalah, [krzywi się z bólu] a ty?}{Oczywiście, oczywiście... [Ten pomarszczony stary kapłan wydaje się cierpieć.] Gdzie moje maniery... Pozwoliłem, by to, co mnie spotkało, zawładnęło moimi uczuciami. Mam nadzieję, że mi wybaczysz. Zwą mnie Arbalah, [krzywi się z bólu] a ty?}{}{}{}{ }
+{241}{@pcname@ to moje imię.}{}{5}{}{30}{ }
+{242}{Ja być @pcname@!}{}{-4}{}{150}{ }
+{243}{Jestem twoim katem.}{}{5}{}{170}{ }
+{244}{Ja tu być, żeby cię zabić!}{}{-4}{}{170}{ }
+{245}{@pcname@, to moje imię. Co ci się stało?}{}{5}{}{200}{ }
+{250}{Niech bogowie sprzyjają ci w podróży, mój synu.}{Niech bogowie sprzyjają ci w podróży, moja córko.}{}{}{}{ }
+{260}{Dziękuję ci, podobnie jak duchy moich przodków. Muszę też przyznać, że wcześniej cię okłamałem... [Uśmiecha się życzliwie]. Mam jednak coś, co mogę ci dać, coś o nieocenionej wartości. Udzielam ci swego błogosławieństwa... Każdy, kogo spotkasz, będzie teraz zapewne odnosił się do ciebie przychylniej niż dawniej.}{Dziękuję ci, podobnie jak duchy moich przodków. Muszę też przyznać, że wcześniej cię okłamałem... [Uśmiecha się życzliwie]. Mam jednak coś, co mogę ci dać, coś o nieocenionej wartości. Udzielam ci swego błogosławieństwa... Każdy, kogo spotkasz, będzie teraz zapewne odnosił się do ciebie przychylniej niż dawniej.}{}{}{}{ }
+{261}{A:}{}{1}{}{-4}{ }
+{270}{Dziękuję ci za zwrot najświętszej z moich rzeczy.}{Dziękuję ci za zwrot najświętszej z moich rzeczy.}{}{}{}{ }
+{275}{Przykro mi, iż muszę cię zabić w ten sposób.}{Przykro mi, iż muszę cię zabić w ten sposób.}{}{}{}{ }
+{280}{Doskonale... być może nasz przyjaciel, pan Brehgo, był w posiadaniu jakichś informacji, które mogłyby nam pomóc w poznaniu położenia mojego świętego przedmiotu... [Ciepło się do ciebie uśmiecha].}{Doskonale... być może nasz przyjaciel, pan Brehgo, był w posiadaniu jakichś informacji, które mogłyby nam pomóc w poznaniu położenia mojego świętego przedmiotu... [Ciepło się do ciebie uśmiecha].}{}{}{}{ }
+{281}{Wrócę, gdy odzyskam twoją własność, panie.}{}{5}{}{0}{ }
+

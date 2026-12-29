@@ -1,0 +1,844 @@
+// This section is for RUMORS in the game.
+// THESE ONLY GET USED BY THE RUMOR OPCODE
+// start at 20000
+// rumors start at rumor number * 20
+// the first message is the logbook message
+// all others are filled in based on NPC's social class
+
+{20020}{Na północnych obrzeżach Czarnokorzenia grasują złodzieje.}
+{20021}{Na północnych obrzeżach Czarnokorzenia grasuje banda niebezpiecznych złodziei.}
+
+{20060}{Podobno Tugal jest czarodziejem.}
+{20061}{Podobno stary Tugal jest czarodziejem, ale nikt nie ma pewności...}
+
+
+//20400 - 20780 Shrouded Hills rumors (1020-1039)
+
+{20400}{Ponoć w sprawie rzadkich lub egzotycznych przedmiotów najlepiej zwrócić się do importera Ristezzego.}
+{20401}{Podobno nikt nie zna się na nietypowych przedmiotach lepiej niż handlarz Ristezze.}
+
+{20420}{Ponoć posterunkowy Owens wie o Zamglonych Wzgórzach więcej niż ktokolwiek inny.}
+{20421}{Ludzie mówią, że posterunkowy Owens jest znawcą Zamglonych Wzgórz i ich historii.}
+
+{20440}{Ponoć most, jedyna droga z miasta, został zablokowany przez bandytów!}
+{20441}{Podobno nasz most został zablokowany przez bandytów!}
+
+{20460}{Podobno kopalnia Bessie Toone za Zamglonymi Wzgórzami jest nawiedzona.}
+{20461}{Lepiej nie wybieraj się do kopalni starej Bessie Toone!  Jest nawiedzona!}
+
+{20480}{Ponoć Lloyd Gurloes, miejscowy kowal w Zamglonych Wzgórzach, wykonuje bardzo dobrą robotę.}
+{20481}{Jeśli potrzebujesz dobrego kowala, udaj się do Lloyda Gurloesa.}
+
+{20500}{Doc Roberts podobno zabił maga, który siał zamęt w Zamglonych Wzgórzach.}
+{20501}{Słyszałeś, co stało się temu magikowi, który myślał, że wszystko mu wolno? Doktor Roberts wpakował mu kulę między oczy!}
+
+{20520}{Ludzie gadają, że Jongle Dunne, miejscowy czarodziej, zachowuje się trochę dziwnie, odkąd posterunkowy Owens nabył starą maszynę parową.}
+{20521}{Stary czarodziej Jongle Dunne ostatnio dziwnie się zachowuje. To zaczęło się chyba tuż po tym, jak posterunkowy Owens kupił starą maszynę parową.}
+
+{20540}{Ponoć dziwni ludzie kręcą się ostatnio po mieście i wypytują o przepowiednie Panarii.}
+{20541}{Dziwni ludzie się tu kręcą ostatnio.  Wypytują o przepowiednie Panarii i inne takie.}
+
+{20560}{Podobno doktor Roberts jest jedynym prawdziwym stróżem prawa w Zamglonych Wzgórzach.}
+{20561}{Posterunkowy Owens może się tu puszyć jak młody kogut, ale wszyscy wiedzą, że tylko stary doktor Roberts naprawdę stoi na straży prawa w Zamglonych Wzgórzach.}
+
+{20580}{Ratusz Zamglonych Wzgórz był kiedyś świątynią Panarii.}
+{20581}{Czy widziałeś już nasz ratusz?  Dość imponujący jak na miasteczko takie jak nasze.  Dawno temu była to świątynia Panarii, ale z jakiegoś powodu przestali z niej korzystać.}
+
+{20600}{Niedawno w Zamglonych Wzgórzach zbudowano bank. Zdaje się, że wszyscy miejscowi trzymają w nim pieniądze.}
+{20601}{Widziałeś już nasz nowy bank? Jest zbudowany z cegły! Mocny jak muł, nie do ruszenia! Wszyscy trzymają w nim swoje oszczędności!}
+
+{20620}{Ponoć Jacob Bens to podejrzany jegomość. Przeważnie można go znaleźć w gospodzie w Zamglonych Wzgórzach.}
+{20621}{Widziałem Jacoba Bensa, jak obijał się w gospodzie w Zamglonych Wzgórzach. Powiadam ci, nie ufam mu za grosz...}
+
+{20640}{Duch Bessie Toone nawiedza jej kopalnię w Zamglonych Wzgórzach i psuje rudę. Jej syn Percival jest tym ogromnie zmartwiony.}
+{20641}{Słyszałeś o duchu Bessie Toone? Od kiedy zaczęła nawiedzać kopalnię, ruda stamtąd do niczego się nie nadaje. Syn Bessie, Percival, strasznie się tym przejmuje.}
+
+{20660}{Zielarka z Zamglonych Wzgórz, Gaylin, pochodzi podobno z rodu słynnych elfich znachorów.}
+{20661}{Słyszałem, że nasza miejscowa zielarka, Gaylin, pochodzi z rodu słynnych elfich znachorów.}
+
+
+//20800 - 21380 Tarant rumors (1040-1069)
+//(1040-1049 are through story state 6)
+//(1040-1059 are through story state 13)
+//(1040-1069 are through the last story state)
+
+{20800}{Ponoć Cedric Appleby zrobiłby wszystko, aby zniszczyć pana Batesa.}
+{20801}{Czy poznałeś Cedrica Appleby'ego? Istne pośmiewisko całego miasta. Nie umiałby skonstruować maszyny parowej, nawet gdyby od tego zależało jego życie!}
+
+{20820}{Ponoć ostatnio w Tarancie doszło do mnóstwa kradzieży, często słynnych dzieł sztuki.}
+{20821}{Radzę ci zabezpieczyć wszystkie cenne rzeczy.  Ostatnio w mieście miała miejsce seria napadów i kradzieży, głównie ginęły drogocenne dzieła sztuki.}
+
+{20840}{Wielu ludzi uważa, że w firmie jubilerskiej "P. Schuyler i Synowie" przy ulicy Devonshire dzieją się dziwne rzeczy.}
+{20841}{Słyszałeś o firmie "P. Schuyler i Synowie"?  To ten niesławny warsztat jubilerski przy ulicy Devonshire.  Podobno po zmroku dzieją się tam tajemnicze rzeczy...}
+
+{20860}{Podobno Madame Toussaude, wróżbitka, naprawdę potrafi przepowiadać przyszłość.}
+{20861}{Tarant pełen jest wróżbitów, którzy próbują zarobić parę monet, ale ludzie mówią, że Madame Toussaude naprawdę widzi przyszłość!}
+
+{20880}{Ponoć pradawne elfie artefakty cieszą się dużym popytem w wyższych sferach Tarantu.}
+{20881}{Nadążasz za trendami w modzie?  Wyższe sfery Tarantu szaleją ostatnio na punkcie starych elfich artefaktów.}
+
+{20900}{Podobno jeśli szukasz kogokolwiek w Arcanum, najlepiej udać się do Archiwum Danych Osobowych w Tarancie.}
+{20901}{Jeśli szukasz kogoś w Arcanum, spróbuj w Archiwum Danych Osobowych tutaj, w Tarancie. Zdaje się, że wiedzą, gdzie mieszka wiele osób...}
+
+{20920}{Stacja Vermillion to dworzec kolejowy w Tarancie.}
+{20921}{"Wszystkie drogi prowadzą do stacji Vermillion", tak mawiają.  To największy dworzec kolejowy w całym Arcanum.}
+
+{20940}{Podobno Charles Dunston z Elektrowni i Wodociągów Tarantu odciął część systemu kanałów pod miastem.}
+{20941}{Słyszałeś już?  Charles Dunston z Elektrowni i Wodociągów Tarantu z jakiegoś powodu nakazał odcięcie części kanałów pod miastem.}
+
+{20960}{Ponoć Madam Lil prowadzi na południu miasta lokal, i to nie byle jaki.}
+{20961}{Słyszałem, że Madam Lil prowadzi bardzo, ehem, rozrywkowy salon w południowej części miasta.}
+
+{20980}{Ponoć najbogatsi panowie Tarantu bywają w Klubie Dżentelmenów Wellingtona.}
+{20981}{Klub Dżentelmenów Wellingtona to miłe miejsce na drinka w dobrym towarzystwie, o ile lubisz towarzystwo najbogatszych panów Tarantu.}
+
+{21000}{Ponoć Edward Willoughsby wrócił do miasta po dłuższym pobycie w Kaladonie.}
+{21001}{Słyszałem, jak ktoś mówił, że przewodniczący Rady Tarantu, Edward Willoughsby powrócił do miasta.  Podobno długo go nie było, przebywał, zdaje się, w Kaladonie...}
+
+{21020}{Ponoć na Uniwersytecie Taranckim wykładają jedni z najbardziej uczonych profesorów w całym Arcanum.}
+{21021}{Czy miałeś okazję odwiedzić nasz Uniwersytet?  Mamy tam najwybitniejszych profesorów i naukowców!}
+
+{21040}{Podobno Kaladon rozważa dołączenie do Zjednoczonego Królestwa.}
+{21041}{Interesujesz się polityką?  Wygląda na to, że Kaladon rozważa przyłączenie się do Zjednoczonego Królestwa!  Wyobrażasz sobie?}
+
+{21060}{Grupa orków pod przywództwem Donna Throgga przejęła kontrolę nad fabryką przy alei Ten Hands numer 15 w Tarancie.}
+{21061}{Czy słyszałeś, co się dzieje w fabryce przy alei Ten Hands, pod piętnastką? Orki przejęły nad nią kontrolę! Słyszałem, że jest w to zamieszany anarchista Donn Throgg.}
+
+{21080}{Ponoć słynny Włamywacz z Tarantu potrafi ominąć każdą pułapkę.}
+{21081}{Słyszałeś o sławnym tajemniczym włamywaczu w Tarancie?  Ponoć nie powstrzyma go żadna pułapka!}
+
+
+//21400 - 21780 Ashbury rumors (1070-1089)
+
+{21400}{Na cmentarzu w Ashbury pojawiają się podobno zombie.  Nikt nie wie, dlaczego tak się dzieje.}
+{21401}{Podobno ludzie widują zombie na naszym cmentarzu.  Dobrze ci radzę, trzymaj się z dala od tego miejsca.}
+
+{21420}{Władze Ashbury chcą wystawić pomnik lokalnego bohatera.}
+{21421}{W całym mieście głośno o projekcie pomnika Olivera Bettingtona.  Oczywiście każdy ma swoje zdanie o tym, jak należy go zbudować i gdzie postawić.}
+
+{21440}{Ponoć gdzieś wzdłuż wybrzeża od Ashbury znajduje się tajemniczy pradawny wrak statku. Nikt, kto wyprawił się go zbadać, nigdy nie powrócił.}
+{21441}{Słyszałeś, że podobno idąc wzdłuż naszego wybrzeża można dojść do starego wraku statku? Wielu chciało go odnaleźć, ale mało kto stamtąd w ogóle powrócił.}
+
+{21460}{Podobno opuszczony Zamek Malachich na północ od Ashbury jest nawiedzony.}
+{21461}{Powiadają, że stary zamek Malachiego Rencha, na północ od Ashbury, jest nawiedzony. Nic dziwnego, stary Malachi był ponoć niesamowitym dziwakiem.}
+
+{21480}{Mówią, że w miejscu o współrzędnych 617W, 528S znajduje się coś dziwnego.}
+{21481}{Kilka dni temu przejeżdżał tędy jakiś stary podróżnik.  Nie wiem, co takiego odkrył, ale mówił coś o współrzędnych: 617W, 528S.}
+
+{21500}{William Thorndop to podobno dziwaczny jegomość.}
+{21501}{Czy poznałeś Williama Thorndopa?  To ci dopiero dziwak.  Tylko wariat mógł sobie zrobić coś takiego...}
+
+{21520}{Ponoć Theo Brightstart jest świetny w rzucaniu.}
+{21521}{Czy poznałeś Theo Brightstarta?  Nigdy nie widziałem nikogo, kto potrafiłby ciskać lepiej niż on!}
+
+{21540}{Ponoć istnieją jakieś stare ruiny na północnym zachodzie od Ashbury, za Górami Szarymi.  Wieść niesie, że w tych ruinach znajduje się ołtarz ze szczerego złota!}
+{21541}{Stary podróżnik przechodził tędy w zeszłym tygodniu.  Powiedział, że odnalazł jakieś stare ruiny na północnym zachodzie, za Górami Szarymi.  Powiedział też, że w tych ruinach znajduje się ołtarz ze szczerego złota!}
+
+{21560}{Kendrick Wales, miejscowy pisarz, pisze jakąś książkę, ale nie chce nikomu powiedzieć, o czym pisze.}
+{21561}{Czy spotkałeś już naszego Kendricka Walesa?  Wszędzie rozpowiada, że pisze jakąś książkę, ale nie chce nikomu powiedzieć, o czym!}
+
+{21580}{Mówią, że Edward Teach jest najlepszym żeglarzem w Ashbury.}
+{21581}{Jeśli potrzebny ci wytrawny kapitan statku, odszukaj Edwarda Teacha.}
+
+{21600}{Podobno przed cmentarzem w Ashbury kręci się jakiś nadęty czarodziej.}
+{21601}{Jeśli trafisz w pobliże bramy cmentarnej, unikaj tego dziwnego czarodzieja, który się tam kręci.  To wyjątkowo bezczelny snob!}
+
+//21800 - 22180 Stillwater rumors (1090-1109)
+
+{21800}{Mieszkaniec Stillwater o imieniu Marley w ciągu kilku ostatnich dni stał się nagle o wiele bardziej atrakcyjny i charyzmatyczny.}
+{21801}{Czy słyszałeś o Marleyu? Pobyt w Stillwater musi mu służyć, wszyscy się z nim przyjaźnią, a kobiety za nim szaleją. Dziwne, kiedyś nikt go nie lubił...}
+
+{21820}{Ponoć Richard Leeks, kowal, wyrabia najlepsze miecze w Stillwater.}
+{21821}{Jeśli potrzebujesz dobrego miecza, udaj się do miejscowego kowala, Richarda Leeksa.  Jest mistrzem w swoim fachu!}
+
+{21840}{Aby dowiedzieć się wszystkiego o Kulcie Geshtianny, wystarczy porozmawiać z Brigitte.}
+{21841}{Stillwater zmieniło się, od kiedy pojawili się tu wyznawcy Kultu Geshtianny.  Jeśli chcesz dowiedzieć się więcej na ten temat, porozmawiaj z kapłanką Brigitte.}
+
+{21860}{Podobno na północny zachód od Stillwater mieszka stary czarodziej Cyrus.  Ostatnio nikt go nie widuje.}
+{21861}{Stary czarodziej Cyrus mieszka na północny zachód od miasta.  Nie widziałem go już od dawna...}
+
+{21880}{Podobno stary ogr Drog Czarny Kieł mieszka na wzgórzach na północny zachód od Stillwater.}
+{21881}{Jeśli chcesz podróżować przez wzgórza na północny zachód od Stillwater, uważaj na starego ogra Droga Czarnego Kła.  Zwykle nie jest niebezpieczny, ale z ogrami nigdy nic nie wiadomo...}
+
+{21900}{Podobno w tych okolicach można spotkać legendarnego Giganta ze Stillwater.} 
+{21901}{Słyszałeś o Gigancie ze Stillwater?  To lokalna legenda!  Każdy z mieszkańców utrzymuje, jakoby widział tego stwora raz czy dwa.}
+
+{21920}{Ponoć nikt nie wie więcej o Gigancie ze Stillwater niż Stanley Hippington, mieszkający tuż na północ od Stillwater.}
+{21921}{Nikt nie wie więcej o Gigancie ze Stillwater niż Stanley Hippington.  Znajdziesz go w małej chatce na północ od miasta.}
+
+{21940}{Ponoć w Stillwater mieszka dziwny elf o imieniu Myrth.}
+{21941}{Nie mamy wielu elfów w Stillwater, ale mieszka tu jeden taki, co się nazywa Myrth.  To dość dziwny jegomość.}
+
+{21960}{Podobno karczma "Pod Spragnioną Duszyczką" to świetne miejsce do zdobywania informacji.}
+{21961}{Jeśli chcesz wiedzieć, co słychać w okolicy, odwiedź karczmę "Pod Spragnioną Duszyczką".  Tam zawsze najwięcej się dzieje.}
+
+{21980}{Podobno kalectwo Adkina Chambersa jest wynikiem jego tragicznej przeszłości.}
+{21981}{Słyszałeś o tragicznej przeszłości Adkina Chambersa?  Zostać tak okaleczonym... Ten Stout jest barbarzyńcą!}
+
+//22200 - 22580 Dernholm rumors (1110-1129)
+
+{22200}{Ponoć w Lochach Dernholmu przetrzymuje się jednych z najgorszych przestępców w całym Arcanum.}
+{22201}{Widziałeś już Lochy?  Niewiele jest ciekawego w Dernholm, ale mamy Lochy... To rodzaj więzienia i siedzą tam najgorsze indywidua z całego Arcanum.}
+
+{22220}{Podobno było coś bardzo podejrzanego w sposobie przejęcia tronu Kambrii przez Króla Pretora.}
+{22221}{Nie słyszałeś tego ode mnie, ale Król Pretor nie był prawowitym następcą tronu.  Nic więcej już nie powiem...}
+
+{22240}{Podobno ojciec wytrenował Liannę Pel Dar na prawdziwą wojowniczkę.}
+{22241}{Czy poznałeś już Liannę Pel Dar?  Na twoim miejscu schodziłbym jej z drogi.  Ojciec od dziecka trenował ją na wojowniczkę.}
+
+{22260}{Podobno Jayna Stiles z Dernholmu uczy się, by zostać uzdrowicielką.}
+{22261}{Czy spotkałeś Jaynę Stiles?  Biedna dziewczyna, prowadzi taki samotny tryb życia!  I zawsze z nosem w książce... Twierdzi, że chce być uzdrowicielką!}
+
+{22280}{Podobno widziano Gladys płaczącą z powodu czegoś, co straciła.}
+{22281}{Widziałem, jak Gladys płakała z powodu czegoś, co straciła.}
+
+{22300}{Podobno Sir Garrick Stout nie jest lubiany przez swoich ludzi.}
+{22301}{Powiadają, że kapitan straży, Sir Garrick Stout, to nadęty, nieokrzesany knur.  Podwładni się go boją, ale nie mają dla niego za grosz szacunku.}
+
+{22320}{Podobno na północny zachód od Dernholm znajduje się pradawny labirynt.}
+{22321}{Spacerowałem na północny zachód stąd i trafiłem na pradawny labirynt, a przynajmniej jego ruiny.  Usłyszałem dobiegające stamtąd dziwne odgłosy i uciekłem!}
+
+{22340}{Mówią, że w gospodzie w Dernholm przesiaduje dziwny gnom.}
+{22341}{Nie wiem, czy byłeś już w gospodzie, ale od kilku dni przy barze kręci się dziwny gnom.}
+
+
+//22600 - 22880 Tarant Thieves Underground rumors (1130-1144)
+
+{22600}{Mam dla Gildii Złodziei odnaleźć skarb zatopiony przy Low Dervish.}
+{22601}{Niewielki statek zatonął nieopodal ulicy Low Dervish. Podobno w tamtejszych wodach może kryć się skarb. Podejrzewam, że na czarnym rynku można by za niego dostać niezłą sumkę.}
+
+{22620}{Mam dla Gildii Złodziei zdobyć magiczną lunetę z domu pani Pettibone przy ulicy Lungsten.}
+{22621}{Podobno w domu pani Pettibone na ulicy Lungsten ukryta jest magiczna luneta.  Znamy kogoś zainteresowanego tym niezwykłym przedmiotem.}
+
+{22640}{Mam dla Gildii Złodziei zdobyć flakonik Wody z Napha z domu pani Halster przy ulicy Devonshire.}
+{22641}{Wieść niesie, że pani Regina Halster, mieszkająca na ulicy Devonshire, dostała wyjątkową karafkę Wody z Napha. Ponoć pochodzi ona z jednej z najczystszych partii elfich perfum wytworzonych od wieków. Na czarnym rynku chętnie przyjęto by taki skarb.}
+
+{22660}{Mam dla Gildii Złodziei zdobyć Esencję Błędnego Ognika z salonu Parnella.}
+{22661}{Słyszałem plotkę, że salon Parnella właśnie otrzymał rzadko spotykaną Esencję Błędnego Ognika.  Coś takiego jest na czarnym rynku warte małą fortunę.}
+
+{22680}{Mam dla Gildii Złodziei dostarczyć fiolkę jadu letawiwerny z Towarzystwa Zoologicznego.}
+{22681}{Jeden z klientów Gildii jest zainteresowany fiolką jadu letawiwerny. Podobno Towarzystwo Zoologiczne ma takie rzadkości w swoich zbiorach.}
+
+{22700}{Mam dla Gildii Złodziei zdobyć plany Wielolufowego Pistoletu Schrecka z fabryki Batesa.}
+{22701}{Fabryka Batesa opracowała plany nowej broni zwanej Wielolufowym Pistoletem Schrecka.  Mamy klientów, którzy są niezwykle zainteresowani tą nową bronią.}
+
+{22720}{Mam dla Gildii Złodziei zdobyć nieskazitelne krasnoludzkie rubiny, które ponoć znajdują się na pokładzie statku zakotwiczonego w Tarancie.}
+{22721}{Słyszałem, że jeden ze statków w porcie przywiózł zapas nieskazitelnych krasnoludzkich rubinów. Mamy klienta zainteresowanego tak doskonałymi klejnotami.}
+
+{22740}{Mam dla Gildii Złodziei zdobyć szczęśliwy medalion, który ponoć posiada jeden z włóczęgów u Poone'a.}
+{22741}{Podobno jakiś włóczęga u Poone'a ma przy sobie szczęśliwy medalion.  Wielu sporo by zapłaciło za takie świecidełko.}
+
+{22760}{Mam dla Gildii Złodziei zdobyć rzadki miecz Derian Ka z domu pana Appleby'ego.}
+{22761}{Pan Appleby jest w posiadaniu niezwykłego miecza z Derian Ka.  Zgłosił się do nas kolekcjoner, który bardzo chciałby posiąść taki eksponat.}
+
+{22780}{Mam dla Gildii Złodziei zdobyć pozytywkę, którą trzyma przy sobie Madam Lil.}
+{22781}{Madam Lil nosi przy sobie pewną pozytywkę.  Ktoś, kogo znamy, bardzo chciałby pozyskać ten przedmiot.}
+
+{22800}{Mam dla Gildii Złodziei wykraść Klejnot Hebe ze świątyni Panarii.}
+{22801}{W świątyni Panarii znajduje się błogosławiony Klejnot Hebe.  Został oprawiony w medalion i podobno każdy, kto go założy, będzie przez wszystkich uwielbiany.  Mamy już nawet kupca.}
+
+{22820}{Mam dla Gildii Złodziei zdobyć Pierścień Męskości, który posiada pan Franklin.}
+{22821}{Podobno Pan Franklin nosi pierścień, który zwiększa jego męskość.  Jestem pewien, że niejeden mężczyzna zapłaciłby fortunę za coś takiego.}
+
+{22840}{Mam dla Gildii Złodziei zdobyć miksturę ciemnej mocy z domu pana Fitzgeralda przy Polton Cross 40.}
+{22841}{Podobno Pan Fitzgerald jest w posiadaniu mikstury o wielkiej mocy magicznej.  Gildia uważa, że bezpieczniej będzie, jeśli mikstura zmieni właściciela.  Fitzgerald mieszka przy Polton Cross 40.}
+
+{22860}{Mam dla Gildii Złodziei zdobyć biżuterię Cassie znajdującą się na zapleczu Salonu Madam Lil.}
+{22861}{Cassie trzyma bardzo kosztowną biżuterię na zapleczu u Madam Lil. Znamy kogoś, kto lubi tę biżuterię prawie tak bardzo jak jej właścicielkę i jest bardzo zainteresowany pozyskaniem tych klejnotów.}
+
+{22880}{Mam dla Gildii Złodziei zdobyć prototyp nowego silnika zwanego Urządzeniem Herona.  Silnik znajduje się pod silną strażą w magazynie obok fabryki Batesa.}
+{22881}{Słyszałem, że stworzono prototyp nowego silnika, zwanego Urządzeniem Herona.  Silnik znajduje się pod silną strażą w magazynie obok fabryki Batesa.  Gildia jest zainteresowana tą maszyną.}
+
+
+//22900 - 23080 Caladon Thieves Underground rumors (1145-1154)
+
+{22900}{Mam dla Gildii Złodziei zdobyć magiczny naszyjnik, własność pary, która zatrzymała się w karczmie "Pod Grzybkiem".}
+{22901}{W karczmie "Pod Grzybkiem" zatrzymała się para. Podsłuchano, jak chwalili się rodzinnym naszyjnikiem o wielkiej mocy. Gildia jest zainteresowana jego zdobyciem.}
+
+{22920}{Mam dla Gildii Złodziei zdobyć zegarek kieszonkowy Ryana Sandersa.}
+{22921}{Ryan Sanders nosi przy sobie rzadki i wartościowy zegarek kieszonkowy.  Mamy nabywcę zainteresowanego tym wyjątkowym mechanizmem.}
+
+{22940}{Mam dla Gildii Złodziei zdobyć skrzynię złota z rozbitego statku na południe od Kaladonu, zanim dotrą do niej władze.}
+{22941}{Powiadomiono nas, że wzdłuż wybrzeża na południe od Kaladonu rozbił się statek. Podobno przewoził sporą sumę złota. Jeżeli je odzyskasz przed władzami, zostaniesz sowicie nagrodzony.}
+
+{22960}{Mam dla Gildii Złodziei zdobyć Zbroję Rycerzy Kaladonu, znajdującą się w tajnej zbrojowni ukrytej pod jedną ze strażnic.}
+{22961}{Pod jedną ze strażnic w Kaladonie znajduje się tajna zbrojownia.  Jeśli uda ci się ją odnaleźć, Gildia jest zainteresowana Zbroją Rycerzy Kaladonu.}
+
+{22980}{Mam dla Gildii Złodziei zdobyć akta policyjne Ryana Marshalla.}
+{22981}{Jeden z członków Gildii, Ryan Marshall, dorobił się obszernej teczki dotyczącej swoich przestępstw. Przechowuje się ją na posterunku policji. Chcemy ją zdobyć dla jej własnego "bezpieczeństwa".}
+
+{23000}{Mam dla Gildii Złodziei zdobyć przesyłkę pocztową do Tarantu, znajdującą się w magazynie w dokach.}
+{23001}{Gildia jest zainteresowana zawartością przesyłki pocztowej do Tarantu. Przesyłka czeka na statek w magazynie w dokach.}
+
+{23020}{Mam dla Gildii Złodziei znaleźć ukrytą piwnicę w domu Jonathana Sandersa i zdobyć Laskę Przywrócenia, która ponoć się tam znajduje.}
+{23021}{Pod domem Jonathana Sandersa znajduje się ukryta piwnica.  Podobno znajduje się w niej Laska Przywrócenia.  Mamy klientów, którzy są tym przedmiotem zainteresowani.}
+
+//23100 - 23480 Caladon rumors (1155-1174)
+
+{23100}{Po ulicach Kaladonu grasuje seryjny morderca, zwany Mordercą z Whytechurch. Straże poszukują jakichkolwiek wskazówek, które mogłyby pomóc w jego ujęciu.}
+{23101}{Czy słyszałeś o Mordercy z Whytechurch, którego szukają straże? Na wszystkich w okolicy padł blady strach!}
+
+{23120}{Podobno Król naciska, aby Daniel MacPherson podnosił niezawodność systemów obronnych zamku.}
+{23121}{Słyszałeś o nowych zabezpieczeniach obronnych zamku?  Podobno Król wymaga, aby Daniel MacPherson utrzymywał wszystko w idealnej formie.}
+
+{23140}{Podobno Gildia Złodziei działa bardzo aktywnie w Kaladonie.}
+{23141}{Ponoć Gildia Złodziei w Kaladonie jest bardzo rozbudowana...}
+
+{23160}{Ludzie mówią, że Ryan Sanders niemiłosiernie trwoni pieniądze swojego ojca.}
+{23161}{Słyszałeś o Ryanie Sandersie?  No, no... ten rozpuszczony dandys wydaje ciężko zarobione pieniądze ojca zupełnie bez umiaru!}
+
+{23180}{Podobno Adam Maxwell to dość podejrzany jegomość.}
+{23181}{Spotkałeś może Adama Maxwella?  Moim zdaniem to podejrzany typ.}
+
+{23200}{Podobno przedmieścia Kaladonu terroryzuje wilkołak.}
+{23201}{Czy słyszałeś już o wilkołaku?  Podobno niektórzy naprawdę widzieli tę bestię krążącą wokół miasta późną nocą!}
+
+{23220}{Hieronimus Maxim z Kaladonu, sławny wynalazca, stracił fabrykę zniszczoną przez nieznanych wandali.}
+{23221}{Czy słyszałeś, co stało się z fabryką Maxima? Zniszczona przez jakichś głupców! Nikt nie wie, dlaczego.}
+
+{23240}{Podobno istnieje przejście przez Góry Kamienne, łączące obie południowe części kontynentu. Znajduje się ponoć gdzieś na północ stąd.  Ma tam stać stary ołtarz z kamienia.}
+{23241}{Słyszałem, że istnieje przejście przez Góry Kamienne, które łączy obie południowe części kontynentu. Znajduje się ponoć gdzieś na północ stąd.  Stary podróżnik powiedział, że oprócz przejścia widział tam również dziwny kamienny ołtarz...}
+
+{23260}{Pierwsza Świątynia Panarii znajduje się w Kaladonie.}
+{23261}{Czy widziałeś Pierwszą Świątynię Panarii tutaj, w Kaladonie?  To piękna budowla... Kolebka świętych nauk!}
+
+{23280}{Ponoć słynny kolekcjoner książek, Victor Misk, jest wymieniony w nowej książce pod tytułem "Klątwa T'sen-Ang".}
+{23281}{Słyszałeś o kolekcjonerze książek, Victorze Misku?  Jest o nim wzmianka w tej nowej książce, "Klątwie T'sen-Ang"!  To dość kontrowersyjne wydarzenie!}
+
+{23300}{Ponoć inspektor Henderson kieruje śledztwem w sprawie morderstw w Whytechurch.}
+{23301}{Słyszałeś już o morderstwach w Whytechurch?  Coś potwornego, naprawdę.  Ale inspektor Henderson powiedział, że niebawem złapie mordercę...}
+
+//23500 - 23680 Blackroot rumors (1175-1184)
+
+{23500}{W karczmie "Pod Kwaśnym Skorupiakiem" w Czarnokorzeniu można napić się dobrego piwa oraz uzyskać ciekawe informacje.}
+{23501}{Jeśli szukasz dobrego lokalu, gdzie można się napić, odwiedź karczmę "Pod Kwaśnym Skorupiakiem".  A tamtejsi stali bywalcy mogą zdradzić niejedną wartościową informację...}
+
+{23520}{Podobno Herkemer Oggdoddler jest świetnie wyćwiczonym wojownikiem.}
+{23521}{Podobno Herkemer Oggdoddler był niegdyś jednym z najlepszych żołnierzy Dernholm.  Powiadają, że wszystkie potrzebne w walce umiejętności opanował do perfekcji.}
+
+{23540}{Podobno pani Cameron zamartwia się z powodu zaginięcia jej syna.}
+{23541}{Czy słyszałeś o biednej pani Cameron?  Jej syn zaginął prawie miesiąc temu i biedaczka dosłownie odchodzi od zmysłów!}
+
+{23560}{Podobno Kietzel Pierce jest najlepszym łucznikiem w całym Arcanum.}
+{23561}{Czy poznałeś Kietzela Pierce'a?   Mówią, że to najlepszy łucznik w całym Arcanum!}
+
+{23580}{Podobno Clarissa Shalmo poszukuje potężnej pradawnej broni.}
+{23581}{Czy rozmawiałeś z Clarissą Shalmo?  Podobno odkryła jakieś ruiny, w których może się znajdować potężna pradawna broń.}
+
+{23600}{Czarnokorzeń to najlepsze miejsce, jeśli szuka się dobrego statku.}
+{23601}{Jeśli potrzebujesz statku, najlepszy znajdziesz w Czarnokorzeniu.}
+
+{23620}{Ponoć Killian Drake jest najlepszym hazardzistą w Czarnokorzeniu. Grywa w kości w karczmie "Pod Kwaśnym Skorupiakiem".}
+{23621}{Czy widziałeś Killiana Drake'a w karczmie "Pod Kwaśnym Skorupiakiem"?  W życiu nie widziałem bardziej fartownego gracza w kości...}
+
+{23640}{Po Czarnokorzeniu kręci się czasami stary, zapijaczony wilk morski, który opowiada o wspaniałościach, jakie widział w podróżach.}
+{23641}{Czy widziałeś Seadricka? Znowu opowiada niestworzone historie.}
+
+{23660}{Podobno burmistrz Czarnokorzenia nie jest zadowolony z tego, że miasto pozostaje pod opieką Kambrii.}
+{23661}{Czarnokorzeń był kiedyś pod ochroną Kambrii, ale burmistrz ma chyba inne plany.}
+
+{23680}{Podobno Grunwalde wytwarza trucizny w Czarnokorzeniu.}
+{23681}{Tutaj, w Czarnokorzeniu, nikt nie przygotowuje lepszych trucizn niż Grunwalde.}
+
+
+//23700 - 24800 Roseborough rumors (1185-1194)
+
+{23700}{Podobno w górach w pobliżu Roseburga ukrywa się banda złodziei. Niewykluczone, że to oni byli zamieszani w kradzież w Karczmie.}
+{23701}{Podobno w pobliskich górach ukrywa się banda złodziei. Niewykluczone, że to oni byli zamieszani w kradzież w Karczmie.}
+
+{23720}{Podobno na północny zachód od Roseburga znajduje się Pierścień Brodgara.}
+{23721}{Czy dotarłeś do Pierścienia Brodgara?  To niedaleko stąd na północny zachód.  Mówią, że ma wiele tysięcy lat... i ma związek z pradawną magią...}
+
+{23740}{Karczma w Roseburgu jest ponoć najlepsza w całym Arcanum.}
+{23741}{Mówią, że "Karczma Roseburska" jest najlepszym lokalem w całej krainie.}
+
+{23760}{Podobno syn pani Morgan został skazany na dożywocie za próbę włamania do zamku i znajduje się teraz w więzieniu o zaostrzonym rygorze w Kaladonie.}
+{23761}{Słyszałeś może o problemie biednej pani Morgan?  Jej syn, złodziejaszek, został właśnie skazany na dożywocie i jest trzymany w więzieniu o zaostrzonym rygorze w Kaladonie.  Ten głupek próbował włamać się do zamku!}
+
+{23780}{Nowy mieszkaniec miasta jest podobno bardzo źle wychowany.}
+{23781}{Zauważyłeś tego obcego, który wprowadził się niedawno do miasta?  To jakiś bezczelny typ!}
+
+{23800}{Podobno Jason C. Guy poświęcił mnóstwo czasu na badanie Pierścienia Brodgara.}
+{23801}{Czy spotkałeś już Jasona C. Guya?  Poświęcił kawał życia na badanie Pierścienia Brodgara... dość dziwaczny typ.}
+
+{23820}{Podobno na północ od miasta zaobserwowano ostatnio letawiwernę.}
+{23821}{Dasz wiarę?  Ktoś twierdzi, że widział letawiwernę włóczącą się po okolicy na północ stąd.  Cóż za brednie!}
+
+{23840}{Podobno dokładnie na północ od Roseburga, wzdłuż wybrzeża, znajduje się dziwna laguna.}
+{23841}{Słyszałem niedawno w tawernie starego handlarza... Opowiadał o dziwnej lagunie, którą widział w drodze z Migotliwego Lasu. To prosto na północ stąd, wzdłuż wybrzeża... Ale ja się do niej na pewno nie zbliżę!}
+
+{23860}{Podobno na północny wschód od Roseburga znajduje się dziwne, lodowate miejsce.  Niektórzy mówią, że pachnie tam pradawną czarną magią.}
+{23861}{Nie lubię straszyć, ale znajomy znajomego opowiedział mi niedawno o pewnym strasznym miejscu, na północny wschód stąd... Podobno panuje tam lodowaty chłód, nawet latem, a w powietrzu unosi się zapach starej, czarnej magii.  Aż ciarki mnie przechodzą, kiedy o tym myślę!}
+
+{23880}{Podobno ktoś rozkopuje groby na roseburskim cmentarzu.}
+{23881}{Ponoć ktoś rozkopuje groby na cmentarzu w Roseburgu.}
+
+//23900 - 24500 Wheel Clan rumors (1195-1225)
+
+{23900}{Podobno nikt nie wie więcej o Głębi niż Vegard Moltenflow, stary górnik z Klanu Koła.}
+{23901}{Jeśli chcesz dowiedzieć się czegoś o Głębi, porozmawiaj z Vegardem Moltenflowem.  Pracował kiedyś w tych starych kopalniach, zanim je zamknięto...}
+
+{23920}{Ponoć Erick Obsydian z Klanu Koła jest historykiem.}
+{23921}{My, krasnoludy, nie przykładamy wagi do ksiąg i innych takich, ale Erick Obsydian chyba tylko tym się zajmuje.  Do tego nazywa się "historykiem", czy jakoś tak...}
+
+{23940}{Thrayne Żelazne Serce z Klanu Koła poszukuje podobno swojego brata Erlanda.}
+{23941}{Ktoś mi powiedział, że Thrayne Żelazne Serce szuka swojego brata Erlanda...}
+
+{23960}{Podobno coś strasznego czai się w kopalniach Klanu Koła.}
+{23961}{Na twoim miejscu trzymałbym się z dala od kopalni.  Górnicy powiadają, że coś strasznego pojawiło się tam na dole, i ładnych kilku z nich nigdy już nie wróciło na powierzchnię...}
+
+{23980}{Od wielu lat nikt w Klanie Koła nie widział Loghaire'a Grzmiącego Kamienia, króla krasnoludów.}
+{23981}{Jakby co, to ja ci tego nie powiedziałem, ale prawdziwego króla, Loghaire'a Grzmiącego Kamienia, nikt już nie widział od lat.  I nikt nie wie dlaczego.}
+
+{24000}{Podobno Thorvald Dwa Głazy zaginął już prawie 200 lat temu.}
+{24001}{Niepokoi mnie sprawa Thorvalda Dwa Głazy.  Nie widzieliśmy go już od prawie 200 lat!  Obawiam się, że zaginął...}
+
+{24020}{Podobno ołtarz Albericha znajduje się na Królewskich Ziemiach Klanu Koła.}
+{24021}{Jeśli chcesz złożyć ofiarę Alberichowi, przyjacielu, to jego ołtarz znajduje się na Królewskich Ziemiach.}
+
+{24040}{Podobno na północny zachód od Klanu Koła, za górami, znajduje się dziwne trzęsawisko.}
+{24041}{Rzadko się stąd ruszam, ale podobno na północny zachód stąd, za górami, znajduje się dziwne stare trzęsawisko. Kto wie, co można tam znaleźć?}
+
+
+// This section is for notes taken in the game.
+// THESE SHOULD NEVER GET USED BY THE RUMOR OPCODE
+// start at 40000
+
+{40000}{Na obrzeżach Zamglonych Wzgórz udało mi się spotkać dziwnego starca.}
+
+{40020}{Książka "Groza wśród Mrocznych Elfów" opisuje mrożące krew w żyłach przeżycia pana Renforda A. Terwilligera, jego pojmanie i ucieczkę z T'sen-Ang, wioski Mrocznych Elfów. Na marginesie: dedykacja brzmi "Dla słodkiej Raven, która wciąż nawiedza moje wspomnienia".}
+
+{40040}{W grobie Victora Miska udało mi się znaleźć książkę, której oprawa była niewątpliwie podrobiona.  Faktycznie jest to książka Oscara Granta "O tym, jak Nasrudin pokonał złego Arronaksa i inne opowieści".  Na pierwszej stronie jest pieczęć drukarza, na której stoi: "Sklep z Pamiątkami w Roseburgu".}
+
+{40060}{W krypcie Nasrudina spoczywał szkielet odziany w szaty. Brakowało mu, jak udało mi się zauważyć, prawego palca.}
+
+{40080}{Wiadomość z krypty zaprowadziła mnie do starego grobowca.  W środku był dziennik świętego Mannoksa, w którym pisał on o prawdziwym znaczeniu kościoła Panarii, oraz o tym, jak zdradził go elf K'an Hua.  W grobowcu znajdował się również jego rodzinny miecz, z wygrawerowanym imieniem 'Mannox'.}
+
+{40100}{Książka z grobu Phillipa Miska jest kopią książki "Groza wśród Mrocznych Elfów".  W środku znajduje się mapa, na której ukazano dokładne położenie wioski Mrocznych Elfów.}
+
+{40120}{Mam zamówienie na sygnet. Złożył je Benjamin Bates, ale pierścień kupiono dla jego syna, Gilberta Batesa.}
+
+{40140}{W szafce Ristezzego na dokumenty udało mi się znaleźć pokwitowanie zakupu towarów od firmy "P. Schuyler i Synowie". Widnieje na nim adres w Tarancie.}
+
+{40160}{List do Loghaire'a Grzmiącego Kamienia od elfa imieniem M'in Gorad jednoznacznie określa żądany wyrok dla krasnoludów Klanu Czarnej Góry: zesłanie na Wyspę Rozpaczy. Zdaje się, że list wysłano z elfiej wioski Qintarra.}
+
+{40180}{List od Gunthera Wilhelma opisuje różnice pomiędzy starą kopią Archaeon i aktualną.  Wygląda na to, że Gunther wierzy, iż miejscem spoczynku Nasrudina jest nie Kaladon, a Wyspa Thanatos.}
+
+{40200}{Udało mi się odnaleźć list miłosny od Renforda A. Terwilligera do Raven.  Wygląda na to, że byli sobie bardzo bliscy.  W liście wspomniał coś o poszukiwaniach Mrocznych Elfów.}
+
+{40220}{Na pokrywie sakrofagu znajdowała się enigmatyczna wiadomość, którą najwyraźniej wypisano krwią.  Był to rysunek złamanego pierścienia ze znakiem 'X' w środku oraz dwa słowa w nieznanym języku.}
+
+{40240}{Na dziwnym ołtarzu blisko miejsca katastrofy widniały następujące słowa:  "A Jego dusza narodzi się ponownie na skrzydłach ognia wśród wzgórz spowitych mgłą. Archeon 5:16"}
+
+{40260}{Wygląda na to, że tylko mnie udało się przeżyć katastrofę sterowca IFS Zefir. Sterowiec został niespodziewanie zaatakowany przez dziwne maszyny latające. Konający gnom, znaleziony wśród szczątków wraku, dał mi sygnet i zobowiązał mnie do odnalezienia chłopca, który był jego właścicielem, ostrzegając przy tym mętnie, że coś jest "już bardzo blisko". Powiedział także, że "zbiegł", ale nie mam pojęcia, skąd niby miałby uciekać.}
+
+{40280}{Z biletu, który martwy gnom miał w kieszeni, udało mi się ustalić jego tożsamość: Preston Radcliffe.}
+
+{40300}{Pod szczątkami jednej z dziwacznych machin latających, które doprowadziły do katastrofy Zefira, udało mi się znaleźć ciało ogra. Choć trudno w to uwierzyć, to chyba on pilotował machinę. Udało mi się też znaleźć przy nim amulet z wizerunkiem oka w heksagramie.}
+
+{40320}{Preston Radcliffe nie był gnomem, a krasnoludem, którego zwali Stennar Kamieniarz. Z nieznanego powodu zrobił coś niewyobrażalnego - ten krasnolud obciął brodę, aby upodobnić się do gnoma! Musiał się również głodzić, aby lepiej ukryć swoje krasnoludzkie pochodzenie.}
+
+{40340}{Wyglądało na to, że przemysłowiec Gilbert Bates chciał odciążyć sumienie, wyjawiając mi swą najgłębszą tajemnicę. Opracował pierwszą maszynę parową, ulepszając krasnoludzki prototyp Klanu Czarnej Góry. Nie wynalazł jej, jak wszyscy sądzili. Uważa, że jego młodzieńcza nierozwaga jakoś doprowadziła do zniknięcia Klanu i niecierpliwie pragnie poznać jego los. Tajemnicze postacie w szatach ostrzegły go nocą, by nigdy nie mówił o swych związkach z Klanem ani o wykorzystaniu ich maszyny do opracowania własnej.} 
+
+{40360}{Gilbert Bates wysłał mnie do Ashbury w poszukiwaniu kapitana nazwiskiem Edward Teach, tak zwanego wspólnika Batesa. Ten Teach zajmuje się "zadaniami specjalnymi". Dla mnie wygląda na jakiegoś pirata. Ma mnie przewieźć do kolonii karnej na Wyspie Rozpaczy.} 
+
+{40380}{Gilbert Bates przeżył zamach na swoje życie. Niedoszły zabójca nosił znak Ręki Molochańskiej - oko w heksagramie. Ręka była 500 lat temu zrzeszeniem zamachowców, ale mówi się, że dawno już przestała istnieć. Bates nie był pewien, czy niedoszły zamachowiec był aby prawdziwym sługą Ręki.} 
+
+{40400}{Zaatakował mnie ktoś, kto nosił amulet z wizerunkiem oka w heksagramie, podobny do tego, który udało mi się znaleźć przy ogrze we wraku machiny latającej.}
+
+{40420}{Zaatakował mnie ktoś, kto nosił amulet z wizerunkiem oka w heksagramie.}
+
+{40440}{Znam już Gudmunda Zginacza Metali, szalonego krasnoluda ukrywającego się w głębi kopalni Klanu Czarnej Góry, bełkoczącego niezrozumiale o tym, jakoby krasnoludy z Klanu Koła były pionkami elfów. Ukrył się w głębiach sztolni aby uniknąć wygnania z resztą klanu, i zapewne poczucie winy doprowadziło go do obłędu. Porozstawiał najróżniejsze pułapki w wielu tunelach kopalni, aby nie pozwolić jakimś "im" się zabrać.}
+
+{40460}{Słup Prawdy w głębi kopalni Klanu Czarnej Góry opowiada historię o wygnaniu krasnoludów na Wyspę Rozpaczy za udostępnienie technologii ludziom, czego dowodem było wykorzystanie machiny parowej krasnoludów przez Gilberta Batesa. Co dziwne, to elfy dokonały wygnania we współpracy z Klanem Koła.}
+
+{40480}{Ogdin, strażnik Thorvalda, zdradził mi, że aby spotkać się z Thorvaldem muszę walczyć w jamie. Najpierw muszę odszukać Gorrina, który zorganizuje dla mnie walkę.}
+
+{40500}{Na Wyspie Rozpaczy jest tylko jeden krasnolud, i wygląda na to, że on tu dowodzi. Nazywa się Thorvald.}
+
+{40520}{Thorvald mówi, że jest jedynym krasnoludem, jaki kiedykolwiek mieszkał na Wyspie Rozpaczy. Nigdy nie było tu Klanu Czarnej Góry.}
+
+{40540}{Thorvald powiedział, że potrzebna mi będzie specjalna para okularów wykonanych z cienkich płatków kryształu Kathorn, bez których nie odnajdę wejścia do kopalni Klanu Koła.}
+
+{40560}{Stanley Xavier Hippington dał mi niewielką pułapkę oraz butelkę feromonów Giganta ze Stillwater do wykorzystania przy próbie schwytania tego dziwacznego stworzenia. Powiedział, że aby pojmać olbrzyma muszę zdjąć zbroję (aby mniej hałasować, oraz aby wyglądać mniej groźnie) i użyć na sobie feromonu. Wtedy mam szansę schwytać olbrzyma, który, jeśli nie jest zaniepokojony, przemienia się w małego niebieskiego królika.}
+
+{40580}{Muszę dostarczyć klatkę ze schwytanym Gigantem ze Stillwater do doktora Tristana Fenwicka ze Stowarzyszenia Zoologicznego w Tarancie, aby potwierdzić jego autentyczność.}
+
+{40600}{Spytany o tajemniczy sygnet, Posterunkowy Owens poradził mi porozmawiać na ten temat z lokalnym handlarzem Ristezzem.}
+
+{40620}{Handlarz Ristezze powiedział mi, że firma "P. Schuyler i Synowie" znajduje się przy ulicy Devonshire numer 44 w mieście Tarant i zaznaczył jej położenie na mapie.}
+
+{40640}{Przed firmą "P. Schuyler i Synowie" doszło do spotkania z krasnoludem imieniem Magnus. Miał dziwne teorie na temat ich interesów.}
+
+{40660}{Magnus i ja zdecydowaliśmy się współpracować by rozwikłać zagadkę firmy "P. Schuyler i Synowie".  Podobno znalazł on bransoletę, która jakoby należała do kogoś z jego zaginionego klanu.}
+
+{40680}{W głębi podziemi firmy "P. Schuyler i Synowie" udało mi się odkryć pradawny grobowiec krasnoludów. Podejrzewam, że wykorzystują jego zasoby do prowadzenia interesów.}
+
+{40700}{Na najniższym poziomie grobowca krasnoludów znajdują się trzej bracia Schuyler - Winston, Niles i Edward.  Należą do pradawnego rodu nekromantów, którzy wykorzystują swoje moce do lokalizowania rzadkich i wartościowych przedmiotów.}
+
+{40720}{W zamian za ustalenie tożsamości właściciela sygnetu udało mi się zawrzeć z firmą "P. Schuyler i Synowie" układ o zachowaniu w tajemnicy jej działalności.}
+
+{40740}{W zamian za ustalenie tożsamości właściciela sygnetu udało mi się zawrzeć z firmą "P. Schuyler i Synowie" układ o zachowaniu w tajemnicy jej działalności. Niestety Magnus był z tego niezadowolony i poległ w walce, która potem wybuchła.}
+
+{40760}{Aby uzyskać odpowiedź na moje pytanie, wezwano zza grobu świętej pamięci ojca nekromantów - Peloniousa.  Mówił coś bardzo zawiłego, i w końcu wyjawił tożsamość właściciela sygnetu - Gilberta Batesa.}
+
+{40780}{Jestem po rozmowie z kapitanem morskim Edwardem Teachem.  Powiedział mi, że jego statek jest do wynajęcia, ale jedynie za zgodą Gilberta Batesa.}
+
+{40800}{Edward Teach opowiedział mi, w jaki sposób został właścicielem swojego statku, "Cygańskiego Cienia".  Poprzedni właściciel statku, Jack Skellybones, podobno został zamordowany przez ducha Żylastego Pete'a, który był ponoć najstraszliwszym piratem, jaki kiedykolwiek żeglował po morzach Arcanum.  Historia wydała mi się interesująca, chociaż chyba nieco wydumana.} 
+
+{40820}{Znam już także Randvera, syna Loghaire'a Grzmiącego Kamienia.  Wygląda na to, że Loghaire udał się na wygnanie i że Randver jest następcą tronu w Klanie Koła.}
+
+{40840}{Randver powiedział mi, że elfy miały coś wspólnego z wygnaniem Klanu Czarnej Góry. Niestety nie zna dokładnie natury ich udziału. Loghaire udał się na dobrowolne wygnanie wkrótce po tym wydarzeniu.}
+
+{40860}{Randver powiedział mi, że Loghaire zniknął w jaskiniach Głębi, dawnego systemu krasnoludzkich kopalń, w którym żyją teraz rozmaite odrażające stwory.}
+
+{40880}{Randver opowiedział mi o "Kształcie i Kamieniu", krasnoludzkiej filozofii. Zdaje się, że Loghaire mógł sam udać się na wygnanie, ponieważ uważał, że sprzeniewierzył się tym zasadom.}
+
+{40900}{Randver pokazał mi sekretne przejście, jakiego używa, kiedy chce zobaczyć się z ojcem.}
+
+{40920}{Loghaire Grzmiący Kamień opowiedział mi o delegacji elfów, wysłanej podobno od samej Srebrnej Pani; delegacji, która pojawiła się u niego krótko po "wynalezieniu" przez Gilberta Batesa maszyny parowej.  Elfy były oburzone wykorzystywaniem krasnoludzkiej technologii przez ludzi do wycinania ich lasów, i zażądały kary.}
+
+{40940}{Loghaire wyznał mi, że elfy zagroziły wypowiedzeniem wojny w przypadku, gdyby Klan Czarnej Góry nie został ukarany, oraz zażądały kierowniczej roli w zsyłaniu winnych krasnoludów na Wyspę Rozpaczy.  Zdziwiło mnie to bardzo, jako że elfy nie są z natury wojowniczo nastawione.}
+
+{40960}{Loghaire zgodził się na postawione ultimatum, ponieważ obawiał się skutków potencjalnego potężnego konfliktu zbrojnego pomiędzy krasnoludami i elfami.}
+
+{40980}{Udało mi się przekonać Loghaire'a, że pozostał wierny swojemu Kamieniowi, a jego prawowite miejsce jest wśród własnego ludu.}
+
+{41000}{Loghaire podał mi imię elfa, który prowadził delegację: M'in Gorad. Powiedział, że poszukiwania M'in Gorada mam rozpocząć w pradawnej elfiej wiosce Qintarra, której dokładne położenie może znać ktoś w Stillwater. Mam też wrócić, jeśli dowiem się, co naprawdę stało się z Klanem Czarnej Góry.}
+
+{41020}{Loghaire, zrozpaczony i zagubiony po wieściach o Klanie Czarnej Góry, dał mi notatkę i polecił kontynuować poszukiwania w elfiej wiosce Qintarra. Powiedział, że ktoś w Stillwater może znać jej położenie.}
+
+{41040}{Znam już Raven, córkę Srebrnej Pani.  Być może pozwoli mi porozmawiać ze swoją matką, ale wygląda na to, że najpierw muszę usunąć grupę ludzi ze świętego terenu Polany Sokolicy, zanim mnie dopuści.  Polana to święta ziemia elfów na skraju Migotliwego Lasu.   Pod żadnym pozorem nie wolno mi przelewać krwi w trakcie usuwania ludzi.}
+
+{41060}{Raven już wie, co się wydarzyło.  Nie znała żadnego M'in Gorada, ale poradziła mi zapytać Srebrną Panią i wrócić po rozmowie.}
+
+{41080}{Jestem po rozmowie z Raven na temat wizji Srebrnej Pani.  Większość z tego, o czym rozmawialiśmy, to spekulacje, ale wygląda na to, że M'in Gorad może być Mrocznym Elfem.}
+
+{41100}{Raven powiedziała mi, że muszę odszukać niejakiego Renforda A. Terwilligera. Wygląda na to, że był badaczem poszukującym Mrocznych Elfów. Raven uważa, że jeśli ktokolwiek wie, gdzie znajduje się ich wioska, to właśnie on.}
+
+{41120}{Raven powiedziała mi, by szukać dalszych odpowiedzi na temat Nasrudina w mieście Kaladon.  Tam odnajdę Pierwszą Świątynię Panarii, której duchowni wiedzą bardzo wiele o historii, a w szczególności o wygnaniu Arronaksa.}
+
+{41140}{W rozmowie ze Srebrną Panią zeszliśmy na temat tajemniczego M'in Gorada.  Naszły ją różne wizje, wszystkie równie mistyczne, co niezrozumiałe.}
+
+{41160}{W świetle najnowszych odkryć na temat zaangażowania Mrocznych Elfów w wygnanie Klanu Czarnej Góry, rozmowa ze Srebrną Panią dotyczyła tego, gdzie dalej szukać prawdy.  Powiedziała mi, że odpowiedzi na nurtujące mnie pytania poznam, gdy poznam Nasrudina.}
+
+{41180}{Aleksander, Pierwszy Akolita Panarii, powiedział mi, że szczątki Nasrudina znajdują się pod Świątynią Panarii.}
+
+{41200}{Aleksander zasugerował mi porozmawianie z Guntherem Willhelmem, historykiem, oraz Hadrianem, archeologiem, na temat szczątków Nasrudina.}
+
+{41220}{Aleksander, Pierwszy Akolita Panarii, odkrył, że to ja jestem jedyną osobą ocalałą z katastrofy sterowca.  Wydawał się niezwykle podekscytowany spotkaniem ze mną, uznając mnie za wcielenie Nasrudina, ale ostrzegł, że Najwyższy Kapłan nie podziela jego zdania.  Okazuje się, że ogłosił w całej krainie oficjalne stanowisko kościoła, w którym uznaje mnie za oszusta.  Dość dziwne, biorąc pod uwagę fakt, że nigdy nie widział mnie na oczy.}
+
+{41240}{Aleksander przestrzegł mnie przed rozpowiadaniem, że jestem jedyną osobą ocalałą z katastrofy sterowca.  Powiedział, że Gunther Willhelm powinien współpracować, ale Hadrian może nie dać się przekonać.  Mam postępować z nimi bardzo rozważnie.}
+
+{41260}{Aleksander opowiedział mi o świętym Mannoksie, świętej postaci Kościoła Panarii.}
+
+{41280}{Aleksander powiedział mi o wniebowstąpieniu świętego Mannoksa.  Podobno Nasrudin przeniósł Mannoksa bezpośrednio z tego świata do następnego świata - to jedyny taki przypadek w historii kościoła.}
+
+{41300}{Aleksander pokazał mi, gdzie mogę zobaczyć kopię Archeonu, najświętszej księgi religii Panarii.}
+
+{41320}{Aleksander dowiedział się ode mnie o odkryciach w sprawie zamordowania Mannoksa przez K'an Hua.  Nie był zbyt szczęśliwy...}
+
+{41340}{Jestem po rozmowie z Guntherem Willhelmem, historykiem kościoła.  Powiedział mi o przekładach, nad którymi pracuje... starszej i wcześniej nieujawnionej kopii Archeonu.  Zauważył interesujące rozbieżności w znaczeniu słowa "Panarii".}
+
+{41360}{W rozmowie z Guntherem Willhelmem udało mi się w zaufaniu opowiedzieć o katastrofie sterowca. Przyjął mnie serdecznie i zapewnił, że pomoże mi, jak tylko będzie mógł.}
+
+{41380}{Gunther Willhelm zdradził mi, że Aleksander jest bezpośrednim potomkiem świętego Mannoksa.}
+
+{41400}{Zdziwiło mnie, że osoba, która była świadkiem wniebowstąpienia, odkryła także szczątki.  Osobą tą był niejaki K'an Hua.}
+
+{41420}{Gunther Willhelm poradził mi zachować ostrożność w ujawnianiu swej tożsamości archeologowi Hadrianowi, jednak to właśnie on jest najlepszym źródłem informacji o szczątkach Nasrudina.}
+
+{41440}{Gunther wyjaśnił mi znaczenie słów na pokrywie krypty.  Pierwsze słowo znaczy "przeciwieństwo", drugie znaczy "prawda".  Nie znał znaczenia przerwanego pierścienia.}
+
+{41460}{Gunther odnalazł kolejną rozbieżność pomiędzy aktualną i starszą wersją Archeonu.  To doprowadziło go do konkluzji, że szczątki Nasrudina znajdują się nie tu, a na Wyspie Thanatos.}
+
+{41480}{Gunther Willhelm wie już o moim odkryciu w dzienniku Mannoksa.  Powiedział mi, żeby jak najszybciej powiadomić o tym Aleksandra.}
+
+{41500}{Rozmawialiśmy z archeologiem Hadrianem o szczątkach Nasrudina.  Wydaje się, że nie ma on do nich dostępu.}
+
+{41520}{Hadrian dał mi wskazówkę na temat tego, w jaki sposób zobaczyć szczątki Nasrudina.  Poradził, aby rozejrzeć się w miejscowych kanałach.}
+
+{41540}{Mały podstęp spowodował, że Hadrian wyznał, iż odkrył sposób na bezpośrednie obejrzenie szczątków Nasrudina.  Mam wejść do starych katakumb przez pęknięcie w ścianach kanałów, bezpośrednio pod świątynią.  Według Hadriana, znajdują się tam tajne drzwi, które prowadzą bezpośrednio do krypty.  Drzwi są zamknięte magicznym zaklęciem, a hasło do ich otwarcia brzmi "Crimstone".}
+
+{41560}{Opowiedzenie Hadrianowi o katastrofie sterowca rozgniewało go i nie chciał już ze mną więcej rozmawiać.}
+
+{41580}{Udało mi się przynieść czaszkę z grobowca Nasrudina i pokazać ją Hadrianowi. Zdaje się, że to czaszka ludzka, a nie elfia. Hadrian jest wyraźnie wzburzony tym odkryciem.}
+
+{41600}{Hadrian wie już o wiadomości wypisanej krwią na pokrywie sarkofagu.  Nie wie, co by to mogło znaczyć, ale poradził mi skonsultować się w tej sprawie z Guntherem Willhelmem.}
+
+{41620}{Hadrian zna już ode mnie szczegóły morderstwa Mannoksa przez K'an Hua.  Poradził, aby natychmiast poinformować o tym Aleksandra.}
+
+{41640}{W poszukiwaniu transportu na Wyspę Thanatos udało mi się znaleźć Edwarda Teacha w karczmie "Pod Kwaśnym Skorupiakiem" w Czarnokorzeniu. Powiedział mi, że przegrał Cygański Cień w grze hazardowej z niejakim Killianem Drake'em.}
+
+{41660}{Edward Teach zaproponował mi trzy rozwiązania problemu dotarcia na Wyspę Thanatos: wygranie statku z powrotem od Killiana Drake'a, kupienie własnego statku lub próba ukradnięcia statku duchowi Żylastego Pete'a.}
+
+{41680}{Stary pijak w karczmie "Pod Kwaśnym Skorupiakiem" w Czarnokorzeniu posiadał mapę z lokalizacją ukrytej zatoczki Żylastego Pete'a.  Wygląda na to, że sprawę trzeba będzie zbadać bliżej.}
+
+{41700}{Zatoka Żylastego Pete'a odkryta! Są tam pochowane jego szczątki.}
+
+{41720}{Udało mi się porozmawiać z duchem Żylastego Pete'a o przejęciu jego statku. Zdaje się, że ciąży na nim klątwa i musi żeglować po morzach Arcanum przez całą wieczność.}
+
+{41740}{Żylasty Pete uważa, że istnieje sposób na zdjęcie klątwy.  Jeśli zrobię, co konieczne, otrzymam statek.}
+
+{41760}{Spotkaliśmy się z Kerghanem Straszliwym w jego twierdzy.  Opowiedział mi historię o wygnaniu z Arcanum przez Radę Elfów z powodu nekromanckich eksperymentów, jakie przeprowadzał.}
+
+{41780}{Zdaje się, że Kerghan urósł w siłę w czasie pobytu w Otchłani. Wygląda na to, że czas tutaj nie płynie.}
+
+{41800}{Kerghan uważa wszelkie życie za wynaturzenie, odstępstwo od naturalnego porządku. Chce pozbyć się wszelkiego życia, zarówno w Otchłani, jak i w Arcanum. Twierdzi, że dopiero wówczas udręczone dusze zmarłych zaznają spokoju.}
+
+{41820}{Jestem po rozmowie z wdową po Victorze Misku.  Powiedziała mi, że ostatnio zachowywał się bardzo dziwnie.  Okazuje się, że było to spowodowane pojawieniem się książki "Klątwa T'sen-Ang", w której wymieniono go jako posiadacza ostatniej istniejącej kopii "T'sen-Ang: Groza wśród Mrocznych Elfów".}
+
+{41840}{Okazuje się, że Victor Misk zmarł zaledwie kilka dni przed moim przybyciem.  Pochowano go na cmentarzu w Kaladonie.}
+
+{41860}{Wdowa po Victorze Misku nie ma pojęcia, kto mógł wyjawić sekret o posiadanej przez męża wyjątkowej książce.  Wygląda na to, że sprawę trzeba będzie zbadać bliżej.}
+
+{41880}{Wdowa po Misku odpowiedziała na moje pytanie o znaczenie Roseburga i tamtejszego sklepu z pamiątkami. Nie mają dla niej znaczenia poza tym, że ojciec Victora, Phillip Misk, jest pochowany na cmentarzu w Roseburgu.}
+
+{41900}{Na cmentarzu w Kaladonie udało mi się spotkać starego krasnoluda, Binghama Shulefesta, który twierdził, że zna Magnusa. Magnus zaprzeczył, ale przy dalszych pytaniach przyjął postawę obronną.}
+
+{41920}{Bingham Shulefest był agentem Ręki Molochańskiej.  Magnus nie ma wiele do powiedzenia na ten temat.}
+
+{41940}{Kobieta w Archiwum Danych Osobowych powiedziała, że Renford Terwilliger nie żyje, oraz, że był autorem książki "T'sen-Ang: Groza wśród Mrocznych Elfów".  Zasugerowała, że być może kopia książki znajduje się w taranckiej bibliotece.}
+
+{41960}{Bibliotekarka w Tarancie stwierdziła, że "T'sen-Ang: Groza wśród Mrocznych Elfów" jest wyjątkowo rzadką książką i nie ma dostępnego egzemplarza.  Dała mi jednak książkę "Klątwa T'sen-Ang", która została niedawno opublikowana.}
+
+{41980}{"Klątwa T'sen-Ang" to książka o dziwnej serii zbiegów okoliczności otaczających Renforda A. Terwilligera i jego książkę "Groza wśród Mrocznych Elfów".  W książce wymieniony jest jedyny właściciel kopii, niejaki Victor Misk, mieszkający w Kaladonie.}
+
+{42000}{Rozmowa z Raven dotyczyła M'in Gorad, osoby, która może należeć do Mrocznych Elfów.}
+
+{42020}{Hadrian został poinformowany, że szkielet w sarkofagu nie miał prawego palca.  Stwierdził, że być może to święty Mannox został tam pochowany, a nie Nasrudin.  Nie trzeba dodawać, że bardzo go to wzburzyło.}
+
+{42040}{Doktor Tristan Fenwick poinformował mnie dość obcesowo, że Gigant ze Stillwater to oszustwo. Niebieski królik, pojmany jako Gigant ze Stillwater, był tylko zwykłym królikiem, pomalowanym na niebiesko.}
+
+{42060}{Doktor Fenwick powiedział mi, że właściciel wystawy H.T. Parnell ma na pokaz fałszywą skórę Giganta ze Stillwater.}
+
+{42080}{M'in Gorad powiedziała, że Mroczne Elfy czekały od lat, aby znaleźć pretekst do zesłania grupy krasnoludów do Otchłani w celu skonstruowania bramy umożliwiającej powrót Arronaksa.} 
+
+{42100}{M'in Gorad wyjawiła, że Stennar zdołał uciec przez ledwie działającą bramę dzięki brakowi uzdolnienia magicznego.}
+
+{42120}{Udało mi się wstąpić do Mrocznych Elfów i M'in Gorad zleciła mi podróż do świątyni Panarii w Kaladonie w celu spotkania się z najwyższym kapłanem, K'an Hua.}
+
+{42140}{Mam przechwycony list od niejakiego K'an Hua do M'in Gorad. Wynika z niego, że Klan Czarnej Góry znajduje się w Otchłani, a Stennar w jakiś sposób uciekł stamtąd korzystając z nieukończonej bramy, którą budują krasnoludy. Wygląda na to, że krasnoludy są wykorzystywane jako niewolnicza siła robocza do skonstruowania bramy pozwalającej Arronaksowi powrócić. List wspomina również o Vendigroth i ich próbach odnalezienia pewnego urządzenia.}
+
+{42160}{K'an Hua powiedział mi, że Mroczne Elfy przejęły religię Panarii, aby działać wywrotowo i zasiać w głowach ludzi zwątpienie na temat tego czy Arronax w ogóle kiedykolwiek istniał.} 
+
+{42180}{K'an Hua zdradził mimochodem, że jego tajemnice wiążą się z Nasrudinem, lecz mimo nalegań nie udało mi się nakłonić go do dalszych wyjaśnień.}
+
+{42200}{K'an Hua powiedział mi, że pod jego wywrotowym przewodnictwem religia Panarii przestała podtrzymywać zaklęcia ochronne zamykające szczelinę między Arcanum a Otchłanią. Bez regularnego podtrzymywania zaklęcia słabną.}
+
+{42220}{Wiem, że Arronax był synem Nasrudina!}
+
+{42240}{K'an Hua opowiedział mi o wygnaniu Arronaksa. Vendigroth rozpoczął budowanie maszyny aby zabić Arronaksa, kiedy ten "poprosił" Radę, aby zaprzestano niebezpiecznych i nieodpowiedzialnych eksperymentów z techniką, albowiem w innym wypadku będzie musiał zniszczyć ich w samoobronie. Arronax został wtedy zmuszony do wypowiedzenia wojny Radzie Elfów i gdyby nie porażki jego słabych sojuszników, z pewnością zwyciężyłby. Nawet bez sojuszników Arronax był tak potężny, że wprawdzie udało się go wygnać, ale walki spowodowały powstanie szczeliny między Arcanum a Otchłanią, którą trzeba było zamknąć magicznymi pieczęciami.} 
+
+{42260}{Znam opowieść o Kerghanie Strasznym, jedynym człowieku w Radzie Elfów. Kiedy odkrył sztukę nekromancji, Rada poprosiła go o zaprzestanie badań nad nią, uważając, że kryje się w niej ogromny potencjał zła. Gdy Arronax odkrył, że Kerghan igra z ludzkimi duszami, przekonał Radę do skazania go na wygnanie. Kerghan udał się na nie pokornie, bez walki, choć posiadał ogromną moc.} 
+
+{42280}{Opowiedziano mi historię wygnania Zagłady Kree. Był on koczowniczym wojownikiem, który skupił wokół siebie niemal wszystkie starożytne plemiona koczownicze i uformował z nich okrutną armię. Gdy dotarli do Kree, wycięli w pień wszystkich mężczyzn, kobiety i dzieci. Nasrudin był zmuszony stawić mu czoła i samodzielnie go wygnać. Stąd wzięła się reputacja Nasrudina, która z czasem urosła do mitologicznych rozmiarów i dotarła do najdalszych zakątków Arcanum.}
+
+{42300}{Opowiedziano mi historię wygnania Kraka-tur, dziwacznego potwora, pół-człowieka, pół-smoka, który terroryzował miasta i wsie, mordując mieszkańców i paląc osady doszczętnie.  Po ciężkich walkach udało się go w końcu ujarzmić i zesłać.}
+
+{42320}{Opowiedziano mi historię o wygnaniu Gorgotha, straszliwej bestii o nienasyconym apetycie.  W końcu po wielu dniach Radzie udało się ją pojmać, i z braku jakiejkolwiek alternatywy zdecydowano się wygnać ją z Arcanum.}
+
+{42340}{Nasrudin nadal żyje! Spotkaliśmy się na Thanatos, gdzie opowiedział mi prawdę o zesłaniu Arronaksa. Arronax zniszczył Vendigroth, kiedy próbowano skonstruować maszynę do walki z nim. Nasrudin poprowadził bitwę, aby wygnać własnego syna za jego zbrodnie, a w bitwie tej praktycznie przestały istnieć obie armie. Po wygnaniu Arronaksa, Nasrudin i jego sprzymierzeńcy stworzyli magiczne pieczęcie, aby uniemożliwić powrót Arronaksa z Otchłani.}
+
+{42360}{Podobno Urządzenie Vendigroth zostało skonstruowane, aby umożliwić pozbawienie maga, chronionego przez niezniszczalną powłokę regeneracyjną, jego siły życiowej.}
+
+{42380}{Arronax powiedział mi, że został uwięziony przez Kerghana prawie dwa tysiące lat temu.}
+
+{42400}{Kerghan wprowadził Mroczne Elfy w błąd, każąc im wierzyć, że jest Arronaksem, by pomogły mu wrócić do Arcanum.}
+
+{42420}{Arronax zasugerował, żeby postarać się o audiencję u Kerghana i przekonać się na własne oczy, że Kerghan jest szaleńcem, i że to Arronax mówi prawdę.}
+
+{42440}{Arronax poprosił mnie o uwolnienie go, abyśmy mogli wspólnie walczyć przeciwko Kerghanowi. Nie wie jednak, niestety, w jaki sposób funkcjonuje magiczna siła, która trzyma go w uwięzieniu.}
+
+{42460}{Niewykorzystane}
+
+{42480}{Arronax poradził mi, żeby zwerbować większą grupę, zanim dojdzie do konfrontacji z Kerghanem.}
+
+{42500}{Muszę rozgryźć, jak właściwie korzystać z portali, aby skutecznie poruszać się po Otchłani.}
+
+{42520}{Gdy udało mi się wydostać z wraku sterowca, podszedł do mnie mnich religii Panarii. Zdaje się wierzyć, że jestem "Żyjącym", wcieleniem jednego z ich bóstw.}
+
+{42540}{"Żyjący" oznacza podobno wcielenie potężnego elfiego maga Nasrudina.}
+
+{42560}{Podejrzany typ z Klubu Dżentelmenów Wellingtona w Tarancie przekazał mi wiadomość zawierającą adres: ulica Mulligan Bone 57.}
+
+{42580}{Udało mi się spotkać dziwnego krasnoluda. Nazywał się Jormund i mieszkał w Qintarrze. Co dziwniejsze, twierdził, że jest magiem, którego szkolił elf! Zwierzył mi się, iż jest niezmiernie nieszczęśliwy, że musi odsłużyć resztę swojego kontraktu z elfem o imieniu Wrath.}
+
+{42600}{Udało mi się spotkać istotę o imieniu Kan Kerai. Jest wodzem Bedokaan, rasy rozumnych gadów żyjących na Mrocznych Bagnach. Jest rozgniewany... Zdaje się, że jego lud spotkała wielka krzywda.}
+
+{42620}{W rozmowie z Kan Kerai okazało się, że jego rasa jest niszczona przez kłusowników, którzy zabijają jego braci dla cennych skór.}
+
+{42640}{Po tym, jak udało mi się przekonać Kan Kerai, że nie musi prowadzić wojny z całą ludzkością, zaoferował mi usługi jednego ze swych wojowników. Istota ta nazywa się Waromon.}
+
+{42660}{Wrath został otruty. Muszę wypytać aptekarza Sharpa, kto kupował ostatnio truciznę.}
+
+{42680}{Okazuje się, że Treat był potomkiem członków Czarnego Legionu, stworzonego przez Zalakara w Erze Legend. To właśnie jego pochodzenie pozwoliło mu przemienić się podczas naszej walki w potwornego wężowego stwora.}
+
+{42700}{Muszę odkryć sposób, w jaki Pollock wchodzi i wychodzi z domu niezauważony. W przeciwnym razie trzeba będzie zdecydować się na samobójczy atak od frontu.}
+
+{42720}{Dość oryginalnie woniejący jegomość poradził mi porozmawiać z Muggsem, elegancko ubranym krasnoludem, spotkanym w tawernie w Kotle, jeśli interesuje mnie wstąpienie do Klanu Mauga.}
+
+{42740}{Po wejściu do jaskiń Klanu Kamiennego Ostrza niespodziewanie zaatakowały mnie zombie. Okazuje się, że Erland Żelazne Serce odkrył nieopodal jaskiń Klanu pradawne laboratorium nekromanty i w trakcie eksperymentów nieumyślnie wskrzesił nieumarłych.}
+
+{42760}{Udało mi się poznać Edwarda Willoughsby'ego, który twierdzi, że jest przewodniczącym Rady Przemysłowej Tarantu. Po krótkiej rozmowie zaprosił mnie do swojego gabinetu w ratuszu Tarantu.}
+
+{42780}{Edward Willoughsby wspomniał o "osobistych" krokach, jakie przedsięwziął, aby zlikwidować przestępczość w Kotle.  Poradził mi odszukanie niejakiego Sebastiana u Caleba Malloya w Kotle, jeżeli chcę pomóc.}
+
+{42800}{Edward Willoughsby powierzył mi mediacje pomiędzy Tarantem a Kaladonem w sprawie członkostwa Kaladonu w Zjednoczonym Królestwie.  Powiedział, żeby udać się do Kaladonu i spotkać przed zamkiem królewskim z niejakim Renardem.  Ma on poinstruować mnie odnośnie negocjacji, kiedy już tam dotrę.}
+
+{42820}{Naczelny inspektor Henderson prosi, by przyspieszyć działania mające powstrzymać demona L'anamelach z Whytechurch. Jeśli będę się zbytnio ociągać, doradcy króla wezwą Franklina Payne'a, znanego łowcę grubej zwierzyny, aby upolował demona.}
+
+{42840}{Heinrich Jenks zlecił mi zabicie Króla Farada z Kaladonu.  Dzięki moim przywilejom z tytułu uczestnictwa w negocjacjach, mam bez problemu przedostać się do królewskiego zamku, udać się do kuchni, gdzie znajdę niejakiego Vernona.  Od niego otrzymam dalsze instrukcje.}
+
+{42860}{Heinrich Jenks zlecił ci zabicie Króla Farada z Kaladonu.  Masz przedostać się do królewskiego zamku, udać się do kuchni, gdzie znajdziesz niejakiego Vernona.  Od niego otrzymasz dalsze instrukcje.  Ewentualnie odnajdź niejakiego Bullorsa w dokach w Kaladonu, który pomoże przedostać ci się do zamku, abyś mógł odnaleźć Vernona.}
+
+{42880}{Heinrich Jenks zlecił ci zabicie Króla Farada z Kaladonu.  Masz odszukać niejakiego Bullorsa w dokach w Kaladonu.  Najwyraźniej Bullors ma pomóc ci w przedostaniu się do zamku, gdzie masz odnaleźć niejakiego Vernona w kuchniach królewskich.  Od niego otrzymasz dalsze instrukcje.}
+
+{42900}{W pokoju starszego Joachima w Zamglonych Wzgórzach udało mi się znaleźć dwóch martwych mężczyzn. Obaj nosili amulety ze znakiem oka w heksagramie.}
+
+{42920}{Starszy Joachim zostawił Virgilowi notatkę, polecając nam sprawdzić w urzędzie telegraficznym w Tarancie, czy czeka tam wiadomość od niego, kiedy już dotrzemy.}
+
+{42940}{Niejaki Thaddeus Mynor zaproponował, że przyjmie mnie na członka Gildii Złodziei, jeśli ukradnę z Ratusza mapę kanałów pod Tarantem i dostarczę mu ją.}
+
+{42960}{Z wiadomości uzyskanych w Archiwum Danych Osobowych w Tarancie wynika, że Rorry Limes jest właścicielem budynku przy ulicy Mulligan Bone 57.}
+
+{42980}{Z telegramu od Joachima wynika, że prowadził dochodzenie w sprawie zabójców, którzy podobno mają zamiar mnie zgładzić. Mamy udać się do karczmy "Pod Krwawiącą Różą" w Stillwater.   Kiedy już tam dotrzemy, mamy porozmawiać z karczmarzem o dalszym sposobie kontaktowania się z Joachimem.}
+
+{43000}{Wiekowy tekst, który zostawił dla mnie Joachim, traktuje o Ręce Molochańskiej.  Okazuje się, że organizacja ta oddzieliła się od Derian Ka z powodu informacji na temat Kerghana, który był pierwszym z czarnych nekromantów i którego śmierć stała się przyczyną założenia Zakonu Umarłych.}
+
+{43020}{Virgil odłączył się dziś ode mnie na chwilę na cmentarzu w Kaladonie. Później udało mi się go znaleźć przed grobem Lawrence'a Brummonda. Powiedział mi, że Brummond był jego przyjacielem i że razem dorastali w Tarancie. Może warto zbadać tę sprawę bliżej, jeśli kiedyś tam wrócimy.}
+
+{43040}{Kobieta spotkana na ulicy w Tarancie zaproponowała mi odwiedziny w jej domu przy ulicy Lungsten 3 i zastanowienie się nad pewnym zleceniem, jakie będzie dla mnie miała.}
+
+{43060}{Dziś udało mi się spotkać w Tarancie dziwnego jegomościa, który się tam czaił. Powiedział, żeby zajrzeć do niejakiego Thaddeusa Mynora, mieszkającego na rogu Westrel South i Quilton Bend. Mam wypytać o jakąś organizację zwaną Gildią Złodziei.}
+
+{43080}{Z rozmowy z Gilbertem Batesem na temat ewentualnego religijnego podtekstu wszystkiego, co mi się ostatnio zdarzyło, wnioskuję, żeby zajrzeć do świątyni Panarii w Tarancie, by uzyskać tam trochę informacji. Świątynia znajduje się na północznym końcu placu Lion's Head Circle.}
+
+{43100}{Jorian Widzący polecił mi obejrzeć malowidło na ścianie w głównym holu, zanim pozwoli mi porozmawiać z Simeonem Torem, przywódcą Tulii. Nie chce mi powiedzieć, dlaczego.} 
+
+{43120}{Simeon Tor opowiedział mi o starym czarowniku imieniem Pelojian, założycielu Tulii. Był też artystą, poetą i jasnowidzem.}
+
+{43140}{Powiedziano mi, że pan Willoughsby może wyszkolić mnie na stopień mistrza w dziedzinie perswazji.  Mieszka on w Tarancie.}
+
+{43160}{Według Thaddeusa Mynora, teraz, dzięki członkostwu w Gildii Złodziei mogę kupować i sprzedawać towary u pasera, mieszkającego przy ulicy Low Dervish 11, obok Devonshire.}
+
+{43180}{Jason C. Guy prosi o informowanie go o wszelkich śladach pradawnych maszyn napotkanych w trakcie moich podróży.}
+
+{43200}{Powiedziano mi, że Sammie White może wyszkolić mnie na stopień mistrza w dziedzinie kradzieży kieszonkowej.  Przeważnie kręci się koło stacji Metra w Tarancie.}
+
+{43220}{Jeśli chcę zostać mistrzem skradania się, muszę odnaleźć mistrza, rozszyfrowując notatkę otrzymaną po osiągnięciu stopnia eksperta.}
+
+{43240}{Powiedziano mi, że Kietzel Pearce może wyszkolić mnie na stopień mistrza w dziedzinie łucznictwa.  Można go znaleźć w Czarnokorzeniu.}
+
+{43260}{Powiedziano mi, że Adkin Chambers może wyszkolić mnie na stopień mistrza w dziedzinie uników.  Jest pustelnikiem i mieszka pod Stillwater.}
+
+{43280}{Powiedziano mi, że Sir Garrick Stout może wyszkolić mnie na stopień mistrza w dziedzinie walki wręcz.  Jest kapitanem straży w Dernholmie.}
+
+{43300}{Powiedziano mi, że Clarissa Shalmo może wyszkolić mnie na stopień mistrza w dziedzinie rzucania.  Jest najemniczką w Czarnokorzeniu.}
+
+{43320}{Powiedziano mi, że Doktor Edmund Craig może wyszkolić mnie na stopień mistrza w dziedzinie ataku od tyłu.  Niestety musiał uciekać z Tarantu z powodu podejrzeń o morderstwo i teraz ukrywa się w bliżej nieokreślonym miejscu.}
+
+{43340}{Powiedziano mi, że Frederick T. Fitzgerald może wyszkolić mnie na stopień mistrza w wykrywaniu pułapek. Wynajmuje pokój w gospodzie Bridesdale w Tarancie.}
+
+{43360}{Powiedziano mi, że Gurin Rockhollow może wyszkolić mnie na stopień mistrza w dziedzinie hazardu.  Przeważnie przebywa w Klubie Dżentelmenów w Tarancie.}
+
+{43380}{Powiedziano mi, że J.M. Morat może wyszkolić mnie na stopień mistrza w targowaniu się. Przeważnie można go znaleźć w tawernie w Tarancie.}
+
+{43400}{Powiedziano mi, że Fawn może wyszkolić mnie na stopień mistrza w dziedzinie leczenia.  Można ją znaleźć w mieście Qintarra.}
+
+{43420}{Powiedziano mi, że Hieronimus Maxim może wyszkolić mnie na stopień mistrza w dziedzinie naprawiania.  Można go znaleźć w fabryce w Kaladonie.}
+
+{43440}{Powiedziano mi, że William Thorndop może wyszkolić mnie na stopień mistrza w dziedzinie posługiwania się bronią palną.  Mieszka w Ashbury.}
+
+{43460}{Powiedziano mi, że J.T. Morgan może wyszkolić mnie na stopień mistrza w ślusarstwie. Aktualnie przebywa w więzieniu o zaostrzonym rygorze w Kaladonie.}
+
+{43480}{Powiedziano mi, że Daniel McPherson może wyszkolić mnie na stopień mistrza w dziedzinie rozbrajania pułapek.  Mieszka w Kaladonie.}
+
+{43500}{Hieronimus Maxim powiedział mi, że jeżeli znajdę dla niego mechanizm ładujący oraz karabin Claringtona, skonstruuje dla mnie zmechanizowaną broń.}
+
+{43520}{Na miejscu katastrofy przyczepił się do mnie jakiś dziwny osobnik.  Zadawał mi wiele wścibskich pytań, a potem zaatakował mnie.  Obawiam się, że dzieje się tu coś bardzo podejrzanego.}
+
+{43540}{Na miejscu katastrofy zatrzymał mnie jakiś dziwny osobnik, ale Virgil odstraszył go.  Ten ktoś dość natarczywie interesował się tym, kim jesteśmy i co robimy.  Obawiam się, że dzieje się tu coś bardzo podejrzanego.}
+
+{43560}{Powiedziano mi, że eksperta w unikach można spotkać w Czarnokorzeniu lub w Qintarze.}
+
+{43580}{Powiedziano mi, że eksperta w walce wręcz można spotkać w Czarnokorzeniu lub na Wyspie Rozpaczy.}
+
+{43600}{Powiedziano mi, że eksperta w rzucaniu można spotkać w Dernholm lub Ashbury.}
+
+{43620}{Powiedziano mi, że eksperta w wykrywaniu pułapek można spotkać w Czarnokorzeniu lub w Klanie Koła.}
+
+{43640}{Powiedziano mi, że eksperta w posługiwaniu się bronią palną można spotkać w Czarnokorzeniu lub w Zamglonych Wzgórzach.}
+
+{43660}{Powiedziano mi, że eksperta w ślusarstwie można spotkać w Kaladonie lub w Czarnokorzeniu.}
+
+{43680}{Powiedziano mi, że eksperta w rozbrajaniu pułapek można spotkać w Kaladonie, Roseburgu i podobno w Klanie Koła.}
+
+{43700}{Lukan Niemądry opowiedział mi o organizacji zwanej Gildią Złodziei i dodał, że być może dowiem się o niej więcej w Tarancie.}
+
+{43720}{Udało mi się wmówić Lukanowi, że należę do Gildii Złodziei z Tarantu.  Jeśli kiedyś tam trafię, muszę dowiedzieć się więcej na jej temat.}
+
+{43740}{Na jednej z machin latających widniał napis "Maszyny Maxima, Kaladon".}
+
+{43760}{Duchowny Panarii opowiedział mi o Arronaksie, złym elfie, który sprzeciwił się Nasrudinowi i Radzie Elfów za czasów Ery Legend.  To chyba z tym elfem mam się podobno zmierzyć w jakiejś "bitwie ostatecznej".}
+
+{43780}{Duchowny Panarii opowiedział mi o Nasrudinie, dobrym elfie, przywódcy Rady Elfów, który żył w czasach Ery Legend.  Wyznawcy Panarii darzą go wielkim szacunkiem.  To chyba dobrze, skoro podobno jestem jego nowym wcieleniem.}
+
+{43800}{Duchowny Panarii opowiedział mi o Archeonie, świętej księdze nauk Nasrudina, która znajduje się w Pierwszej Świątyni Panarii w Kaladonie.  Wygląda na to, że sprawę trzeba będzie zbadać bliżej.}
+
+{43820}{Teraz, gdy należę do Klanu Mauga, polecono mi odszukać samego pana Dariana Mauga. Mieszka w Bentley, starym hotelu w górnej części Północnego Kotła.}
+
+{43840}{Jestem w posiadaniu weksla wystawionego przez niejakiego Elmera Burbottoma dla Wesleya, lokaja Lillian Misk.  W dokumencie tym obiecuje się Wesleyowi 500 monet, ale nie wiadomo dokładnie za co.}
+
+{43860}{W Archiwum Danych Osobowych w Tarancie powiedziano mi, że Elmer Burbottom mieszka w Ashbury przy ulicy Trellis 14.}
+
+{43880}{W domu Elmera Burbottoma znajdował się jakiś napastnik, ale zdążył się magicznie teleportować tuż po moim wejściu.  Udało się jedynie zamienić kilka słów z panem Burbottomem, zanim zmarł.  Okazuje się, że był on autorem "Klątwy T'sen-Ang", a Kendrick Wales to jego pseudonim literacki.  Potwierdził również, że zapłacił Wesleyowi za informację na temat Victora Miska.}
+
+{43900}{Thaddeus Mynor powiedział mi, że Cedric Appleby, który mieszka przy ulicy Low Dervish 29, chce zlecić kradzież jakiegoś przedmiotu z domu Gilberta Batesa.}
+
+{43920}{Thorvald wyraził zainteresowanie wymianą informacji o położeniu Klanu Koła na butelkę bimbru Noriana.}
+
+{43940}{Madame Toussaude zdradziła mi, że obraz Garringsburga znajduje się w domu przy alei Mulligan Bone 57.}
+
+{43960}{Powiedziano mi, że jeśli chcę się pośmiać, mam odszukać niejakiego Cedrica Appleby'ego, który mieszka przy ulicy Low Dervish 29, i w rozmowie z nim wymienić nazwisko Gilberta Batesa.}
+
+{43980}{Wiem już, że Gilbert Bates mieszka przy alei East End 50, na końcu Kensington Broadway.}
+
+{44000}{Simeon Tor powiedział mi, że Pelojian był wybitnym artystą i że namalował Malowidło Oświecenia. Twierdzi, że jego obrazy ponoć pomagają medytującym w zbliżeniu się do jedności.}
+
+{44020}{Simeon Tor sądzi, że poezja Pelojiana odsłaniała jego wnętrze, lecz była trudna do zrozumienia. To jednak spekulacje, ponieważ nie zachował się żaden oryginalny utwór poetycki Pelojiana. Jego poezję znamy jedynie z pism innych osób.}
+
+{44040}{Pelojian był podobno doskonałym jasnowidzem, a jego duch powinien wskazać mi położenie Vendigroth, nawet jeśli za życia nigdy tam nie był.}
+
+{44060}{Nikt nie zna znaczenia symbolu wymalowanego na środku Malowidła Oświecenia. Niektórzy uważają, że to symbol zapomnianej szkoły Magii.}
+
+{44080}{Mam udać się do karczmy "Pod Grzybkiem" przy King's Way 23 w Kaladonie, aby zbadać miejsce ostatniej zbrodni mordercy z Whytechurch.}
+
+{44100}{Mam za zadanie przeszukać pokoje ofiar mordercy z Whytechurch. Muszę się więc udać pod następujące adresy: Dragon Turnabout 21 (odchodząca od Temple Road) i Whytechurch Landing 1 (między Grey Wolf Terrace i Temple Road).}
+
+{44120}{Sarah Toone powiedziała mi, że jej matka zawsze pragnęła, by kopalnia została w rękach rodziny.}
+
+{44140}{Nowym właścicielem kopalni Bessie Toone jest firma Artykuły Importowane Stantona, mieszcząca się przy ulicy Lion's Head 25 w Tarancie.}
+
+{44160}{Po przeczytaniu pamiętnika Thorvalda Dwa Głazy mam pewność, że Klan Czarnej Góry nigdy nie pojawił się na Wyspie Rozpaczy.}
+
+{44180}{Dr Gershwin chce, by dostarczyć mu czaszki Jin i Xin, słynnych bliźniąt syjamskich Ren'ar, pochowanych w mauzoleum na cmentarzu w Tarancie.}
+
+{44200}{Percival Toone zapomniał się i zdradził, że jego siostra mieszka w Dernholm.}
+
+{44220}{Arthur Tyron uciekł z Czarnokorzenia, ponieważ "oni" byli już zbyt blisko. Aktualnie nie wiadomo, gdzie przebywa.}
+
+{44240}{Gladys, starsza pani, która prosi mnie o odnalezienie zaginionego pierścienia rodzinnego, poinformowała, że niejaki Archibald może wiedzieć, gdzie znajduje się ten pierścień. Podobno mieszka blisko dernholmskich doków.}
+
+{44260}{Z dość oczywistych względów nie wpuszczono mnie do Klubu Dżentelmenów.  Powiedziano mi, że w tej sprawie mogę porozmawiać z właścicielem klubu, Wendellem Wellingtonem.  Niestety nie powiedziano mi już, gdzie mogę znaleźć tego pana.}
+
+{44280}{W Archiwum Danych Osobowych udało mi się ustalić adres pana Wendella Wellingtona. Mieszka przy ulicy Vermillion 42.}
+
+{44300}{Dotarło do mych uszu coś, co brzmiało jak nagranie głosu z dziwnego urządzenia, które zapewne zostało zbudowane tysiące lat temu przez Żelazny Klan.  Mam odszukać Księgę Prawdy Durina.}
+
+{44320}{Mistrz łucznictwa, Kietzel Pierce, poprosił mnie o znalezienie zaginionego ucznia, Dudleya Crosstona.  Jeśli go odnajdę, mam poinformować Dudleya, że Kietzel udał się do Kaladonu w ważnych sprawach dotyczących królestwa.}
+
+{44340}{Król Pretor opowiedział mi o trudnej sytuacji w jego królestwie Kambrii. Winę za upadek wspaniałej niegdyś Kambrii zrzuca na technologię.}
+
+{44360}{Król Pretor uważa, że został oszukany przez jego doradców - magów, którzy zapewniali go, że technologia jest niczym w porównaniu z Magią.}
+

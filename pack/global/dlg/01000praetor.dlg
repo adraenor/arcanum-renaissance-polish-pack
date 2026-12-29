@@ -1,0 +1,431 @@
+{1}{Co sprowadza przybysza do moich komnat?}{Ach, dama spoza murów miasta. Co mogę dla ciebie zrobić, moja pani?}{}{}{}{}
+	{2}{Jak odgadłeś, że nie pochodzę z tego miasta?}{}{5}{}{6}{}
+	{3}{Król Pretor? Twój brat cię pozdrawia.}{}{5}{gf2282 1}{330}{}
+	{4}{Przybywam w poszukiwaniu jakiegoś zajęcia.}{}{5}{}{37}{}
+	{5}{E:}{}{5}{}{0}{}
+
+{6}{Nie masz tego... "wyglądu" obywatela Kambrii.}{Pani nie ma tego... "wyglądu" obywatelki Kambrii.}{}{}{}{}
+	{7}{A jak wyglądają obywatele Kambrii?}{1}{5}{}{11}{}
+	{8}{Schlebiasz mi, panie, ale nie różnię się od twoich poddanych.}{0}{5}{}{11}{}
+	{9}{Hm... dzięki. Właściwie to szukam pracy.}{}{5}{}{37}{}
+	{10}{Twoi obywatele wyglądają dość mizernie.}{}{5}{pe 13}{11}{}
+
+{11}{Jesteśmy teraz biednym ludem, o skromnych zasobach, i obawiam się, że moi poddani powoli głodują. Przeklęta technologia pozbawiła moją ukochaną Kambrię dawnej świetności.}{Jesteśmy teraz biednym ludem, o skromnych zasobach, i obawiam się, że moi poddani powoli głodują. Przeklęta technologia pozbawiła moją ukochaną Kambrię dawnej świetności.}{}{}{}{ru2217}
+	{12}{Tak, tak, doprawdy niezwykle barwna to historia.}{}{5}{ch 13}{32}{re +10}
+	{13}{Technologia to zmora naszych czasów, dobry panie.}{}{5}{ma 30}{20}{}
+	{14}{Z całym szacunkiem, nie zgodzę się. Technologia może uratować twój kraj.}{}{5}{ta 30, ch13}{79}{}
+	{15}{Z całym szacunkiem, nie zgodzę się. Technologia może uratować twój kraj.}{}{5}{ta 30, ch -12, re -75}{74}{re -15}
+	{16}{Z całym szacunkiem, nie zgodzę się. Technologia może uratować twój kraj.}{}{5}{ta 30, ch -12, re 76}{79}{re -15}
+	{17}{Czy mogę jakoś pomóc twojemu królestwu?}{}{5}{}{37}{}
+	{18}{Jak się to wszystko stało?}{}{5}{}{20}{}
+	{19}{E:}{}{5}{}{0}{}
+
+{20}{Zabiegałem o względy magów z Tulii w nadziei, że pokonają technologiczne szaleństwo Arlandu. Zarzekali się, że technologia jest niczym w porównaniu z magią, a jednak udało jej się zniszczyć naszą gospodarkę.}{Zabiegałem o względy magów z Tulii w nadziei, że pokonają technologiczne szaleństwo Arlandu. Zarzekali się, że technologia jest niczym w porównaniu z magią, a jednak udało jej się zniszczyć naszą gospodarkę.}{}{}{}{gv 1000 1, ru2218}
+	{21}{Czy mogę jakoś pomóc odmienić twój los?}{}{5}{}{37}{}
+	{22}{Dlaczego magowie nie pomogli?}{}{5}{}{26}{}
+	{23}{Dlaczego by nie wykorzystać technologii, żeby poprawić swój los?}{}{5}{ch 13}{79}{}
+	{24}{Dlaczego by nie wykorzystać technologii, żeby poprawić swój los?}{}{5}{ch -12}{74}{re -15}
+	{25}{E:}{}{5}{}{0}{}
+
+{26}{Nie potrafili stawić czoła prawdzie, gdy ich niewiedza doprowadziła mnie do zguby. W końcu wszyscy uciekli.}{Nie potrafili stawić czoła prawdzie, gdy ich niewiedza doprowadziła mnie do zguby. W końcu wszyscy uciekli.}{}{}{}{}
+	{27}{Nie chce mi się wierzyć, że magowie odwrócili się od ciebie.}{}{5}{ma 30}{170}{}
+	{28}{W magii nie ma honoru.}{}{5}{ta 30}{83}{}
+	{29}{Być może ja się na coś przydam.}{}{5}{}{37}{}
+	{30}{Pewnie mieli już dość słuchania ciebie.}{}{5}{ch 15}{32}{}
+	{31}{E:}{}{5}{}{0}{}
+
+{32}{Ach! Cięty język! Przydatny, jeśli wie się, jak go używać.}{Ach! Cięty język! Przydatny, jeśli wie się, jak go używać.}{}{}{}{}
+	{33}{A więc przydam ci się?}{}{5}{}{37}{}
+	{34}{A więc twój jest nieprzydatny, tak?}{}{5}{ch 15}{68}{}
+	{35}{A więc twój jest nieprzydatny, tak?}{}{5}{ch -14}{54}{}
+	{36}{E:}{}{5}{}{0}{}
+
+{37}{Potrzebny mi kurier. W Czarnokorzeniu, jednej z naszych odległych prowincji, zaczyna się chyba dziać coś niedobrego. Przydałby mi się ktoś, kto oceniłby sytuację.}{Potrzebny mi kurier. W Czarnokorzeniu, jednej z naszych odległych prowincji, zaczyna się chyba dziać coś niedobrego. Przydałby mi się ktoś, kto oceniłby sytuację.}{}{}{}{ qu1000 1, mm 3}
+	{38}{W czym problem?}{}{5}{}{41}{}
+	{39}{Ile wynosi zapłata?}{}{5}{}{50}{}
+	{40}{Nie interesuje mnie to, ale mimo wszystko dziękuję.}{}{5}{}{0}{}
+
+{41}{Dwa lata temu z Czarnokorzenia nadeszła wiadomość, że z powodu nieurodzaju nie mogą zapłacić podatków. Od tamtej pory nic od nich nie słyszałem. Potrzebuję kogoś, kto zbada sprawę i odbierze to, co są mi winni - bodaj 5 sztab złota.}{Dwa lata temu z Czarnokorzenia nadeszła wiadomość, że z powodu nieurodzaju nie mogą zapłacić podatków. Od tamtej pory nic od nich nie słyszałem. Potrzebuję kogoś, kto zbada sprawę i odbierze to, co są mi winni - bodaj 5 sztab złota.}{}{}{}{}
+	{42}{A może po prostu zdecydowali się nie płacić?}{}{5}{ch 15}{46}{}
+	{43}{Czy to możliwe, że zdradzili waszą wysokość?}{}{5}{}{46}{}
+	{44}{Ile warta jest ta robota?}{}{5}{}{50}{}
+	{45}{Nie interesuje mnie to, do widzenia.}{}{5}{}{0}{}
+
+{46}{Nigdy! Są moimi lojalnymi poddanymi. Czy ty zdecydowałbyś się na takie przedsięwzięcie?}{Nigdy! Są moimi lojalnymi poddanymi. Czy ty zdecydowałabyś się na takie przedsięwzięcie?}{}{}{}{}
+	{47}{Jak odwdzięczysz się za mój trud?}{}{5}{}{50}{}
+	{48}{Spróbuję.}{}{5}{}{0}{qu1000 2}
+	{49}{N:}{}{5}{}{0}{}
+
+{50}{Jeśli uda ci się odzyskać należne mi podatki, otrzymasz 200 monet i, oczywiście, moją dozgonną wdzięczność.}{Jeśli uda ci się odzyskać należne mi podatki, otrzymasz 200 monet i, oczywiście, moją dozgonną wdzięczność.}{}{}{}{}
+	{51}{A jeśli po prostu zatrzymam złote sztaby dla siebie?}{}{5}{ch 15}{65}{}
+	{52}{Uznaj to za załatwione.}{}{5}{}{0}{qu1000 2}
+	{53}{Nie interesuje mnie to, ale mimo wszystko dziękuję.}{}{5}{}{0}{}
+
+{54}{Twoja bezczelność mnie obraża! Precz, kretynie.}{Twoja bezczelność mnie obraża! Precz, ladacznico.}{}{}{}{}
+	{55}{Proszę o wybaczenie, wasza wysokość.}{}{5}{}{59}{re +10}
+	{56}{Odchodzę więc.}{}{5}{}{0}{}
+	{57}{Lepiej wezwij straże, żeby chroniły twoją nic niewartą skórę.}{}{5}{}{0}{fl 173, co}
+	
+{59}{A więc wykonasz zadanie?}{A więc wykonasz zadanie?}{}{}{}{}
+	{60}{Wedle życzenia, panie.}{}{5}{}{0}{ qu1000 2, re +10}
+	{61}{Żałuję, ale nie mogę.}{}{5}{}{63}{re +5}
+	{62}{Gdyby twoja córka nie była tak okropna z wyglądu, może tak.}{}{5}{}{0}{fl 173, co}
+
+{63}{Wróć, jeśli zmienisz zdanie.}{Wróć, jeśli zmienisz zdanie.}{}{}{}{}
+	{64}{E:}{}{5}{}{0}{}
+
+{65}{Ha! Cięta riposta!! Zapewniam cię, że wyjątkowo by zabolało...}{Ha! Cięta riposta!! Zapewniam cię, że wyjątkowo by zabolało...}{}{}{}{}
+	{66}{Zgadzam się.}{}{5}{}{0}{qu1000 2}
+	{67}{Muszę niestety odrzucić twoją ofertę.}{}{5}{}{63}{}
+
+{68}{Przydałby mi się człowiek równie bystry jak ty, panie.}{Przydałaby mi się dama taka jak ty.}{}{}{}{}
+	{69}{Słucham.}{}{5}{}{37}{}
+	{70}{Nie interesuje mnie to, przykro mi.}{}{5}{}{63}{}
+
+{71}{Twoja bezczelność mnie obraża! Precz, kretynie.}{Twoja bezczelność mnie obraża! Precz, ladacznico.}{}{}{}{}
+	{72}{Niech tak będzie.}{}{5}{}{0}{}
+	{73}{Jak mogę naprawić mój błąd?}{}{5}{}{37}{}
+
+{74}{Nie będę rozmawiał o technologii z kimś takim jak ty! Precz stąd, cudzoziemcze!}{Nie będę rozmawiał o technologii z kimś takim jak ty! Precz stąd, cudzoziemko!}{}{}{}{}
+	{75}{Jak mogę naprawić mój błąd?}{}{5}{}{37}{}
+	{76}{To ty pierwszy zacząłeś, panie.}{}{5}{ch 15}{32}{re +10}
+	{77}{Niech tak będzie.}{}{5}{}{0}{}
+	{78}{Czy chciałbyś z bliska zobaczyć moją broń palną, panie?}{}{5}{}{0}{fl 173, co}
+
+{79}{Proszę, nie wspominaj przy mnie o dziele szatana. Technologia nigdy nie znajdzie miejsca w Kambrii.}{Proszę, nie wspominaj przy mnie o dziele szatana. Technologia nigdy nie znajdzie miejsca w Kambrii.}{}{}{}{}
+	{80}{Być może ja się na coś przydam.}{}{5}{}{37}{}
+	{81}{A więc dalej będziesz cierpiał.}{}{5}{}{74}{re -10}
+	{82}{E:}{}{5}{}{0}{}
+
+{83}{Tak, a technologia jeszcze mniej!}{Tak, a technologia jeszcze mniej!}{}{}{}{}
+	{84}{Czy mogę jakoś pomóc?}{}{5}{}{37}{}
+	{85}{Technologia to zbawienie dla ludzkości!}{}{5}{ta 30}{79}{}
+	{86}{Mniej niż zero?}{}{5}{ch 15 }{32}{}
+	{87}{Mniej niż zero?}{}{5}{ch -14}{71}{re -10 }
+	{88}{E:}{}{5}{}{0}{}
+
+{89}{Dziękuję, przyjacielu. Nasza gospodarka wykazuje oznaki poprawy, odkąd z Tulii przybył Xavier Silonus.}{Dziękuję, przyjaciółko. Nasza gospodarka wykazuje oznaki poprawy, odkąd z Tulii przybył Xavier Silonus.}{}{}{}{}
+	{90}{Nie ma za co.}{}{5}{}{91}{}
+	{91}{Magia Xaviera będzie ci służyć, zapłacę za to.}{Magia Xaviera będzie ci służyć, zapłacę za to.}{}{}{}{}
+	{92}{Dzięki ci.}{}{5}{}{0}{}
+
+{93}{O! Nietutejszy powrócił!}{O! Nietutejsza powróciła!}{}{}{}{}
+	{94}{Q:1000}{}{1}{}{1}{}
+        {95}{Twój brat przesyła pozdrowienia.}{}{5}{gf2282 1}{330}{}
+	{108}{Proszę o wybaczenie.}{}{5}{}{0}{}
+
+{109}{Doskonale!! Dziękuję ci za odzyskanie podatków. Oto twoja część.}{Doskonale!! Dziękuję ci za odzyskanie podatków. Oto twoja część.}{}{}{}{qu 1000 4, $$ 200}
+	{110}{Ta robota była warta więcej niż 200 monet.}{}{5}{pa-6408, ps 8}{114}{$$ 75}
+	{111}{Dante odegrał istotną rolę w odzyskaniu podatków.}{}{5}{pa6408}{380}{}
+	{112}{Czy coś jeszcze, mój panie?}{}{5}{pa-6408}{410}{}
+	{113}{Ta robota była warta więcej niż 200 monet.}{}{5}{pa6408, ps 8}{390}{$$ 75}
+
+{114}{Zwykle nigdy nie renegocjuję warunków zawartej umowy, jednak w tym wypadku czuję, że powinienem zrobić wyjątek. Oto dodatkowe 75 monet za twój trud.}{Zwykle nigdy nie renegocjuję warunków zawartej umowy, jednak w tym wypadku czuję, że powinienem zrobić wyjątek. Oto dodatkowe 75 monet za twój trud.}{}{}{}{}
+	{115}{Czy masz jeszcze jakieś zadanie dla swego pokornego sługi?}{}{5}{}{410}{}
+	{116}{Dzięki ci. Do widzenia.}{}{5}{}{0}{}
+
+
+{120}{Moja córka wbrew mojej woli związała się z Augustem Faradem, księciem Arlandu.}{Moja córka wbrew mojej woli związała się z Augustem Faradem, księciem Arlandu.}{}{}{}{qu1001 1}
+	{121}{Proszę, opowiedz mi więcej.}{}{5}{}{123}{}
+	{122}{Muszę już iść, panie.}{}{5}{}{0}{}
+
+{123}{Obawiam się, że moja surowość oddaliła ją ode mnie. Nie chce ze mną rozmawiać.}{Obawiam się, że moja surowość oddaliła ją ode mnie. Nie chce ze mną rozmawiać.}{}{}{}{}
+	{124}{Mam jej przekazać wiadomość?}{}{5}{}{126}{}
+	{125}{Przykro mi, muszę już iść.}{}{5}{}{0}{}
+
+{126}{Tak. Sądzę, że mieszka teraz razem z księciem w Kaladonie, stolicy Arlandu. Pomożesz?}{Tak. Sądzę, że mieszka teraz razem z księciem w Kaladonie, stolicy Arlandu. Pomożesz?}{}{}{}{ mm 4}
+	{127}{Oczywiście, jakże odmówić?}{}{5}{}{130}{re +10, qu1001 2}
+	{128}{Ile mogę za to dostać?}{}{5}{ch 15 }{134}{}
+	{129}{Przykro mi, ale nie mogę.}{}{5}{}{0}{re -5}
+
+{130}{Niech bogowie ci błogosławią, mój synu. [Przez chwilę się zastanawia.] Zapewne popłynęła do Kaladonu na jednym z moich statków. Być może powinieneś najpierw wypytać któregoś z pracowników doków, może będą coś wiedzieli.}{Niech bogowie ci błogosławią, pani. [Przez chwilę się zastanawia.] Zapewne popłynęła do Kaladonu na jednym z moich statków. Być może powinnaś najpierw wypytać któregoś z pracowników doków, może będą coś wiedzieli.}{}{}{}{}
+	{131}{Wkrótce wrócę z wiadomością od twojej córki.}{}{5}{}{0}{}
+	{132}{Hm, ile mogę za to dostać?}{}{5}{ch 15 }{134}{}
+	{133}{Hm, ile mogę za to dostać?}{}{5}{ch -14 }{137}{re -10 }
+
+{134}{Żałuję, ale nie mam do zaoferowania nic więcej oprócz mojej wdzięczności i być może kilku błyskotek.}{Żałuję, ale nie mam do zaoferowania nic więcej oprócz mojej wdzięczności i być może kilku błyskotek.}{}{}{}{}
+	{135}{Przykro mi, ale to nie wystarczy.}{}{5}{}{0}{fl  188, co}
+	{136}{Wystarczy mi twoja wdzięczność.}{}{5}{}{0}{}
+
+{137}{Ty zdradziecki psie! Powinienem kazać zakuć cię w kajdany!}{Ladacznico! Powinienem kazać zakuć cię w kajdany!}{}{}{}{}
+	{138}{Tysięczne przeprosiny, wkrótce wrócę z wiadomością od twojej córki.}{}{5}{}{0}{qu1001 2}
+	{139}{Podobno jej "usługi" są dość drogie.}{}{5}{}{0}{fl 173, co}
+	{140}{Przepraszam za obrazę. Do widzenia.}{}{5}{}{0}{}
+
+{141}{O jakie problemy chodzi?}{O jakie problemy chodzi?}{}{}{}{}
+	{142}{To z mojej ręki zginęli zdrajcy z Czarnokorzenia.}{}{5}{ch -14 }{145}{re -20}
+	{143}{Czarnokorzeń cię zdradził, więc dostał ode mnie nauczkę.}{}{5}{ch 15}{151}{}
+	{144}{E:}{}{5}{}{0}{}
+
+{145}{Oddaj mi podatki - za swoją zdradę nic nie dostaniesz. Ciesz się, że oszczędzę twoje życie!}{Oddaj mi podatki - za swoją zdradę nic nie dostaniesz. Ciesz się, że oszczędzę twoje życie!}{}{}{}{}
+	{146}{W zamian za twoją nieuprzejmość zatrzymam je dla siebie.}{}{5}{}{0}{fl 173, co}
+	{147}{Proszę, ale nie myśl, że to koniec.}{}{5}{in 5601}{0}{in 5601, re -10}
+	{148}{Nie mam.}{}{5}{}{149}{}
+
+{149}{Precz stąd i nigdy nie wracaj, albo stracisz życie!}{Precz stąd i nigdy nie wracaj, albo stracisz życie!}{}{}{}{}
+	{150}{E:}{}{5}{}{0}{}
+
+{151}{Nie mogę powiedzieć, żebym pochwalał twoje metody, ale tak musiało się stać. Podatki, proszę.}{Nie mogę powiedzieć, żebym pochwalał twoje metody, ale tak musiało się stać. Podatki, proszę.}{}{}{}{}
+	{152}{Oto twoje podatki. Czy moje "metody" nie przydadzą ci się jeszcze do czegoś?}{}{5}{in 5601}{410}{in 5601}
+	{153}{Oto twoje podatki. Żegnam.}{}{5}{in 5601}{0}{in 5601}
+	{154}{Niestety nie mam.}{}{5}{ch 15}{157}{}
+	{155}{Niestety nie mam.}{}{5}{ch -14}{287}{re -15}
+
+{156}{Psie!! Dam ci nauczkę za okłamywanie króla! Straże!}{Suko!! Dam ci nauczkę za okłamywanie króla! Straże!}{}{}{}{}
+
+{157}{Przykro mi to słyszeć, może jakoś to naprawisz.}{Przykro mi to słyszeć, może jakoś to naprawisz.}{}{}{}{}
+	{158}{Przykro mi, to mnie nie interesuje.}{}{5}{}{0}{}
+	{159}{Co proponujesz?}{}{5}{}{410}{}
+
+{160}{Przykro mi to słyszeć, może przydasz mi się w innej sprawie.}{Przykro mi to słyszeć, może przydasz mi się w innej sprawie.}{}{}{}{}
+	{161}{A cóż to za sprawa?}{}{5}{}{410}{}
+	{162}{E:}{}{5}{}{0}{}
+
+{163}{Precz z tobą i twoimi bezbożnymi monstrami!}{Precz z tobą i twoimi bezbożnymi monstrami!}{}{}{}{}
+
+{164}{Rolnicy powinni lepiej pilnować swoich owiec.}{Rolnicy powinni lepiej pilnować swoich owiec.}{}{}{}{}
+
+{165}{Zabieraj się stąd ze swoimi tanimi kuglarskimi sztuczkami, magu.}{Zabieraj się stąd ze swoimi tanimi kuglarskimi sztuczkami, czarodziejko.}{}{}{}{}
+
+{166}{Jak śmiesz zwracać się do króla w takim stanie!}{Jak śmiesz zwracać się do króla w takim stanie!}{}{}{}{}
+
+{167}{Jak śmiesz odwracać się plecami do króla!}{Jak śmiesz odwracać się plecami do króla!}{}{}{}{}
+
+{168}{Serdecznie dziękuję za pomoc.}{Serdecznie dziękuję za pomoc.}{}{}{}{}
+
+{169}{Dobrze cię widzieć, przyjacielu.}{Dobrze cię widzieć, przyjaciółko.}{}{}{}{}
+
+{170}{Być może, ale teraz przydałby mi się ktoś o twojej... naturze.}{Być może, ale teraz przydałby mi się ktoś o twojej... naturze.}{}{}{}{}
+	{171}{Do usług, Wasza Wysokość.}{}{5}{}{37}{}
+	{172}{E:}{}{5}{}{0}{}
+
+{173}{Straże!}{Straże!}{}{}{}{}
+
+{174}{Wynoś się stąd, zanim wezwę straże.}{Wynoś się stąd, zanim wezwę straże.}{}{}{}{}
+
+{175}{Jak śmiesz atakować moich poddanych! Straże!}{Jak śmiesz atakować moich poddanych! Straże!}{}{}{}{}
+
+{176}{Kłamliwy pies! Straże!}{Kłamliwa jędza! Straże!}{}{}{}{}
+
+{177}{Proszę, pospiesz się, ta sprawa jest bardzo pilna.}{Proszę, pospiesz się, ta sprawa jest bardzo pilna.}{}{}{}{}
+	{178}{E:}{}{5}{}{0}{}
+
+{179}{Proszę, pospiesz się, ta sprawa jest bardzo pilna.}{Proszę, pospiesz się, ta sprawa jest bardzo pilna.}{}{}{}{}
+	{180}{Być może zainteresuje cię wiadomość, że Czarnokorzeń przyłączył się do Tarantu.}{}{5}{}{182}{}
+	{181}{E:}{}{5}{}{0}{}
+
+{182}{Też słyszałem tę pogłoskę. Na szczęście moi poddani nigdy by mnie nie zdradzili.}{Też słyszałem tę pogłoskę. Na szczęście moi poddani nigdy by mnie nie zdradzili.}{}{}{}{}
+	{183}{Stacjonują tam strażnicy z Tarantu.}{}{5}{}{185}{re -10}
+	{184}{Naturalnie, a więc dobrego dnia.}{}{5}{}{0}{}
+
+{185}{Być może nie dosłyszałeś. Moi poddani nigdy by tak nie postąpili. Nie wspominaj o tym więcej.}{Być może nie dosłyszałaś. Moi poddani nigdy by tak nie postąpili. Nie wspominaj o tym więcej.}{}{}{}{}
+	{186}{Jesteś obłąkany?}{}{5}{}{0}{fl 188, co}
+	{187}{Naturalnie, a więc dobrego dnia.}{}{5}{}{0}{}
+
+{188}{Wynoś się stąd, zanim wezwę straże.}{Wynoś się stąd, zanim wezwę straże.}{}{}{}{}
+
+{189}{Śmierć mojej córki ciężko mnie dotknęła.}{Śmierć mojej córki ciężko mnie dotknęła.}{}{}{}{}
+	{190}{Przykro mi.}{}{5}{}{0}{}
+	{191}{To ty doprowadziłeś ją do straszliwej śmierci.}{}{5}{}{0}{fl 176, co}
+
+{192}{Słucham więc.}{Słucham więc.}{}{}{}{}
+	{193}{Twoja córka zginęła w drodze na spotkanie z księciem. Udało mi się znaleźć jej... amulet.}{}{5}{}{197}{al +100, qu1001 4}
+	{194}{Książę ją zabił.}{}{5}{}{204}{al -100, qu1001 4}
+
+{195}{Gdzie ona jest?}{Gdzie ona jest?}{}{}{}{}
+	{196}{Przykro mi, zginęła w drodze do księcia.}{}{5}{}{197}{al +100, qu1001 4}
+
+{197}{Zatrzymaj ten amulet, nie chcę go. Moja córka, moja jedyna następczyni, jak to się stało?}{Zatrzymaj ten amulet, nie chcę go. Moja córka, moja jedyna następczyni, jak to się stało!?}{}{}{}{}
+	{198}{Statek roztrzaskał się, zginęła cała załoga.}{}{5}{}{199}{}
+
+{199}{Oto kilka monet. Proszę, zostaw mnie samego z moją żałobą, panie.}{Oto kilka monet. Proszę, zostaw mnie samego z moją żałobą, szanowna pani.}{}{}{}{$$250}
+	{200}{E:}{}{5}{}{0}{}
+
+{201}{Gdzie ona jest?}{Gdzie ona jest?}{}{}{}{}
+	{202}{Przykro mi, zginęła w drodze do księcia.}{}{5}{}{197}{al +100, qu1001 4}
+
+{204}{Ten łotr! W zamian za zabicie go dam ci 500 sztuk złota!}{Ten łotr! W zamian za zabicie go dam ci 500 sztuk złota!}{}{}{}{}
+	{205}{Uznaj to za załatwione.}{}{5}{}{0}{qu1002 2}
+	{206}{Przykro mi, nie mogę.}{}{5}{}{211}{}
+
+{207}{Zrobione? Zrobione?}{Zrobione? Zrobione?}{}{}{}{}
+	{208}{Jeszcze nie.}{}{5}{}{177}{}
+	{209}{A jednak nie zabiję go. Nie mogę tego zrobić.}{}{5}{}{0}{fl 211, qu1002 6}
+	{210}{Twoja córka zginęła w katastrofie na morzu. Moja pomyłka.}{}{5}{}{0}{fl 211, qu1002 6}
+
+{211}{Nie rozmawiajmy o tym więcej.}{Nie rozmawiajmy o tym więcej.}{}{}{}{}
+
+{212}{I jak? Czy pomszczono śmierć mojej córki?}{I jak? Czy pomszczono śmierć mojej córki?}{}{}{}{}
+	{213}{Tak, i dodam, że skończyło się to dla niego dość boleśnie.}{}{5}{}{214}{}
+
+{214}{Doskonale. Oto twoje pieniądze. Nigdy z nikim o tym nie rozmawiaj.}{Doskonale. Oto twoje pieniądze. Nigdy z nikim o tym nie rozmawiaj.}{}{}{}{qu1002 4, $$ 500}
+	{215}{Naturalnie, a więc dobrego dnia.}{}{5}{}{0}{}
+	{216}{Aha, książę nie zabił twojej córki.}{}{5}{}{0}{fl 176, co}
+
+{217}{Co sprowadza przybysza do moich komnat?}{Ach, dama spoza murów miasta. Co mogę dla ciebie zrobić, pani?}{}{}{}{}
+	{218}{Eee...}{}{1}{}{220}{}
+	{219}{Do widzenia.}{}{1}{}{0}{}
+
+{220}{Mój tępawy przyjacielu, chyba mam zadanie dla kogoś z takimi ograniczonymi zdolnościami jak twoje.}{Moja tępawa przyjaciółko, chyba mam zadanie dla kogoś o tak ograniczonych zdolnościach jak twoje.}{}{}{}{}
+	{221}{Hę?}{}{1}{}{223}{}
+	{222}{Dzień... bry?}{}{1}{}{0}{}
+
+{223}{Tak, rozumiem. Ty zrobić coś dla mnie?}{Tak, rozumiem. Ty zrobić coś dla mnie?}{}{}{}{}
+	{224}{akk.}{}{1}{}{226}{qu1000 1}
+	{225}{Nie.}{}{1}{}{0}{}
+
+{226}{Uznam to za zgodę. Idź do Czarnokorzenia, weź pieniądze z podatków. Przynieś mi 5 sztab złota.}{Uznam to za zgodę. Idź do Czarnokorzenia, weź pieniądze z podatków. Przynieś mi 5 sztab złota.}{}{}{}{}
+	{227}{Gdzie Korzeń?}{}{1}{}{0}{qu1000 2, mm 3, fl 229}
+	{228}{Nie, psze pani.}{}{1}{}{0}{}
+
+{229}{O, zaznaczyłem ci to na mapie. Do widzenia.}{O, zaznaczyłem ci to na mapie. Do widzenia.}{}{}{}{}
+
+{230}{O, wraca ten idiota!}{O, wraca ta idiotka!}{}{}{}{}
+	{231}{Hu.}{}{1}{qu 1000 0}{220}{}
+	{232}{Hu.}{}{1}{qu 1000 1}{223}{}
+	{233}{Uuee.}{}{1}{qu 1000 2}{0}{fl 243}
+	{234}{Hrrum.}{}{1}{qu 1000 3}{238}{}
+	{235}{Uuee.}{}{1}{qu1000 4}{0}{fl 243}
+	{236}{Grrum.}{}{1}{}{0}{}
+
+{237}{Idź po pieniądze. Grzeczny chłopiec.}{Idź po pieniądze. Grzeczna dziewczynka.}{}{}{}{}
+
+{238}{Niesamowite, naprawdę ci się udało.}{Niesamowite, naprawdę ci się udało.}{}{}{}{}
+	{239}{To podatki.}{}{1}{in 5601}{0}{qu 1000 4, in 5601, fl 241}
+	{240}{Zapomniało mi się.}{}{1}{}{0}{}
+
+{241}{Oto 100 monet za twój trud. Do widzenia.}{Oto 100 monet za twój trud. Do widzenia.}{}{}{}{}
+
+{242}{Głupi prostak! Wynoś się stąd.}{Głupia prostaczko! Wynoś się stąd.}{}{}{}{}
+
+{243}{Nie mam czasu na twoje idiotyzmy. Do widzenia.}{Nie mam czasu na twoje idiotyzmy. Do widzenia.}{}{}{}{}
+
+{244}{Jak ktoś twojego, twojego... pokroju śmie zwracać się do kogoś takiego jak ja?}{Jak ktoś twojego, twojego... pokroju śmie zwracać się do kogoś takiego jak ja?}{}{}{}{}
+	{245}{Proszę o wybaczenie, pragnę tylko służyć.}{}{5}{}{248}{}
+	{246}{Tak, zamiast tego należało chyba napluć ci w oko.}{}{5}{}{0}{fl 173, co}
+	{247}{E:}{}{5}{}{0}{}
+
+{248}{Nie, precz.}{Nie, precz.}{}{}{}{}
+	{249}{Proszę, daj mi zadanie, a dowiodę swojej wartości.}{}{5}{}{252}{re +5}
+	{250}{Pozwól, proszę, że naostrzę ostrze na twoim tępym rozumie.}{}{5}{}{0}{fl 173, co}
+	{251}{E:}{}{5}{}{0}{}
+
+{252}{Potrzebuję kuriera, ale chyba będziesz musiał mi wystarczyć. Czarnokorzeń jest mi winien podatki. 5 sztab złota. Przynieś mi je.}{Potrzebuję kuriera, ale chyba będziesz musiała mi wystarczyć. Czarnokorzeń jest mi winien podatki. 5 sztab złota. Przynieś mi je.}{}{}{}{qu 1000 1, mm 3}
+	{253}{Ile mi zapłacisz?}{}{5}{}{256}{re -10}
+	{254}{Uznaj to za załatwione.}{}{5}{}{0}{qu1000 2}
+	{255}{E:}{}{5}{}{0}{}
+
+{256}{Jak śmiesz prosić mnie o zapłatę! Świnio! Twoją zapłatą będzie pobłażliwość zamiast tortur!}{Jak śmiesz prosić mnie o zapłatę! Świnio! Twoją zapłatą będzie pobłażliwość zamiast tortur!}{}{}{}{}
+	{257}{Nie podobają mi się twoje warunki.}{}{5}{}{0}{fl 174, co}
+	{258}{Rozumiem. Zrobi się.}{}{5}{}{0}{qu 1000 2, fl 188}
+	{259}{E:}{}{5}{}{0}{}
+
+{260}{Mam nadzieję, że masz mi coś ważnego do powiedzenia, kretynie.}{Lepiej, żebyś miała mi coś dobrego do powiedzenia, ladacznico.}{}{}{}{}
+	{261}{Królowa nie jest już taka zła po kuflu piwa, co?}{}{5}{}{0}{fl 173, co}
+	{262}{Q:1000}{}{5}{}{0}{}
+	{263}{Twój brat cię pozdrawia.}{}{5}{}{330}{}
+	{269}{E:}{}{5}{}{0}{}
+
+{270}{Chyba myliłem się co do ciebie. Oto 100 monet za twój trud.}{Chyba myliłem się co do ciebie. Oto 100 monet za twój trud.}{}{}{}{$$ 100}
+	{271}{Czy coś jeszcze, mój panie?}{}{5}{}{410}{}
+	{272}{100 monet! Za kogo mnie masz?}{}{5}{}{0}{fl 188, co}
+	{273}{A:}{}{5}{}{0}{}
+
+{274}{Bardzo dobrze, wieśniaku. Zrób to szybko.}{Bardzo dobrze, wieśniaczko. Zrób to szybko.}{}{}{}{}
+	{275}{E:}{}{5}{}{0}{}
+
+{276}{Nie dla kogoś takiego jak ty. Idź precz, zanim wyciągną cię stąd moje straże.}{Nie dla kogoś takiego jak ty. Idź precz, zanim wyciągną cię stąd moje straże.}{}{}{}{}
+	{277}{Będą mnie odciągać od twoich bezwładnych zwłok, głupcze.}{}{5}{}{0}{fl 173, co}
+	{278}{E:}{}{5}{}{0}{}
+
+{279}{To zaszczyt gościć osobę o tak zacnym rodowodzie!}{To zaszczyt gościć osobę o tak zacnym rodowodzie!}{}{}{}{}
+	{280}{Co się przytrafiło twojej krainie?}{}{5}{}{11}{}
+	{281}{Czy mogę się do czegoś przydać?}{}{5}{}{37}{}
+	{282}{E:}{}{5}{}{0}{}
+
+{283}{Wróciłeś! Doskonale.}{Wróciłaś! Doskonale.}{}{}{}{}
+	{284}{Q:1000}{}{5}{}{0}{}
+
+{285}{Chyba nie masz ze sobą pieniędzy z podatków. To na pewno zwykła pomyłka.}{Chyba nie masz ze sobą pieniędzy z podatków. To na pewno zwykła pomyłka.}{}{}{}{}
+	{286}{Jak to się stało? Wrócę tu.}{}{5}{}{0}{}
+
+{287}{Jestem bardzo niezadowolony. Lepiej jakoś to napraw.}{Jestem bardzo niezadowolony. Lepiej jakoś to napraw.}{}{}{}{}
+	{288}{Przykro mi, ale to mnie nie interesuje.}{}{5}{}{0}{re -15}
+	{289}{Co proponujesz?}{}{5}{}{410}{}
+
+{300}{Quest lines}{Quest lines}{}{}{}{}
+{301}{Przybywam w poszukiwaniu jakiegoś zajęcia.}{}{5}{}{37}{}
+{302}{Twoja oferta jest interesująca.}{}{5}{}{41}{}
+{303}{Zadanie nie jest jeszcze do końca wypełnione.}{}{5}{}{-58}{}
+{304}{Oto należne ci podatki.}{}{5}{}{430}{}
+{305}{Q:1001}{}{5}{}{1}{}
+{306}{Czy masz jeszcze jakieś zajęcia dla pokornego przybysza?}{}{5}{}{410}{}
+{307}{Są pewne komplikacje...}{}{5}{}{141}{}
+{309}{Powiedz mi więcej o twoim problemie.}{}{5}{}{120}{}
+{310}{Nie było mi jeszcze dane porozmawiać z twoją córką.}{}{5}{}{177}{}
+{311}{Mam złe wieści.}{}{5}{}{192}{}
+{312}{Jak się trzymasz?}{}{5}{}{189}{}
+{314}{Proszę, daj mi zadanie, a dowiodę swojej wartości.}{}{5}{}{252}{re +10}
+{315}{Proszę, pozwól mi wykonać to zadanie.}{}{5}{}{274}{re +10}
+{316}{Przykro mi, nie mam nic do dodania.}{}{5}{}{0}{re -15, fl  188}
+{317}{Oto należne ci podatki.}{}{5}{}{-75}{}
+{318}{Czy mogę jakoś pomóc?}{}{5}{}{276}{}
+{319}{To z mojej ręki zginęli zdrajcy z Czarnokorzenia.}{}{5}{}{0}{fl 175, co}
+
+{330}{[Przez chwilę widać jego szok, po czym ogarnia go bezbrzeżna furia.] Rozmawiałeś z moim bratem?! Przypieczętowałeś swój los, panie! Masz coś do powiedzenia, zanim zginiesz?}{[Przez chwilę widać jego szok, po czym ogarnia go bezbrzeżna furia.] Rozmawiałaś z moim bratem?! Przypieczętowałaś swój los, pani! Masz coś do powiedzenia, zanim zginiesz?}{}{}{}{}
+{331}{Proszę, przemyśl tę pochopną decyzję.}{}{5}{}{0}{fl 340, co}
+{332}{Nie mogę się doczekać, aby zakończyć twoje żałosne życie.}{}{5}{}{-83}{}
+
+{340}{Jest mi bardzo przykro, ale zaraz zginiesz. Straże!}{Jest mi bardzo przykro, ale zaraz zginiesz. Straże!}{}{}{}{}
+
+{350}{Jak śmiesz sprowadzać tego, tego "rewolucjonistę" do mojego kraju! [Wskazuje na Dantego.] Straże, aresztować go!}{Jak śmiesz sprowadzać tego, tego "rewolucjonistę" do mojego kraju! [Wskazuje na Dantego.] Straże, aresztować go!}{}{}{}{gv1004 1}
+	{351}{On tylko pragnie znowu ci służyć, panie.}{}{5}{}{-89}{}
+	{352}{Tknij go, a zginiesz.}{}{5}{}{0}{fl 176, co}
+
+{360}{On mówi prawdę, panie. Jestem tu jedynie jako pokorny sługa mego pana, @pcname@. Wybacz moją obecność. Pragnę tylko dowieść swojej wierności, bym mógł kiedyś powrócić do twej służby.}{Ona mówi prawdę, panie. Jestem tu jedynie jako pokorny sługa mej pani, @pcname@. Wybacz moją obecność. Pragnę tylko dowieść swojej wierności, bym mógł kiedyś powrócić do twej służby.}{}{}{}{}
+
+{370}{Tchórzliwy psie! Będę znosił twoją obecność tylko dopóty, dopóki twój "pan" będzie tu mówił za ciebie. [Zwraca się do ciebie.] A teraz, co masz mi do powiedzenia?}{Tchórzliwy psie! Będę znosił twoją obecność tylko dopóty, dopóki twoja "pani" będzie tu mówić za ciebie. [Zwraca się do ciebie.] A teraz, co masz mi do powiedzenia?}{}{}{}{}
+	{371}{Q:1000}{}{1}{}{1}{}
+	{372}{W tej chwili nic. Wrócę tu.}{}{5}{}{0}{}
+
+{380}{Tak, był pomocny? Hmm. Chyba myliłem się co do ciebie, Dante. Możesz powrócić do mej służby, jeśli nadal tego chcesz.}{Tak, był pomocny? Hmm. Chyba myliłem się co do ciebie, Dante. Możesz powrócić do mej służby, jeśli nadal tego chcesz.}{}{}{}{}
+	{381}{Dante? Czy tego właśnie chciałeś?}{}{5}{}{-99}{}
+
+{390}{Zwykle nigdy nie renegocjuję warunków zawartej umowy, jednak w tym wypadku czuję, że powinienem zrobić wyjątek. Oto dodatkowe 75 monet za twój trud.}{Zwykle nigdy nie renegocjuję warunków zawartej umowy, jednak w tym wypadku czuję, że powinienem zrobić wyjątek. Oto dodatkowe 75 monet za twój trud.}{}{}{}{}
+	{391}{Dante odegrał istotną rolę w odzyskaniu podatków.}{}{5}{}{380}{}
+
+{400}{Jeśli to już wszystko, muszę wracać do moich spraw. W końcu mam na głowie całe królestwo.}{Jeśli to już wszystko, muszę wracać do moich spraw. W końcu mam na głowie całe królestwo.}{}{}{}{}
+	{401}{Z pewnością znajdzie się jeszcze jakieś zadanie dla pokornego sługi?}{}{5}{}{410}{}
+	{402}{E:}{}{5}{}{0}{}
+
+{410}{Jest jeszcze coś... natury osobistej. [Milknie, jakby pogrążony w myślach.]}{Jest jeszcze coś... natury osobistej. [Milknie, jakby pogrążony w myślach.]}{}{}{}{}
+	{411}{Mianowicie?}{}{5}{ss-11}{420}{}
+	{412}{Mianowicie?}{}{5}{ss12}{120}{}
+
+{420}{[Powoli kręci głową.] Nie, nie. To sprawa wewnętrzna. Znajdę inny sposób. [Przez chwilę się zastanawia.] Być może skorzystam jednak z twoich usług innym razem.}{[Powoli kręci głową.] Nie, nie. To sprawa wewnętrzna. Znajdę inny sposób. [Przez chwilę się zastanawia.] Być może skorzystam jednak z twoich usług innym razem.}{}{}{}{}
+	{421}{A więc do zobaczenia.}{}{5}{}{0}{}
+
+{430}{Proszę, daj mi je.}{Proszę, daj mi je.}{}{}{}{}
+	{431}{Proszę}{}{5}{in5601, re-49}{109}{re50, in5601}
+      {432}{Proszę}{}{5}{in5601, re50}{109}{re+10, in5601}
+	{433}{Dobrze!}{}{-4}{in5601, re-49}{109}{re50, in5601}
+      {434}{Dobrze!}{}{-4}{in5601, re50}{109}{re+10, in5601}
+	{435}{He, he, chyba, hm, gdzieś mi się zawieruszyły.}{}{5}{ni5601, re-41}{0}{co, fl 156}
+	{436}{Nie mam to!}{}{-4}{ni5601, re-41}{0}{co, fl 156}
+	{437}{He he, ja...}{}{5}{ni5601, re50}{285}{re-10}
+	{438}{Hę?}{}{-4}{ni5601, re50}{285}{re-10}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+

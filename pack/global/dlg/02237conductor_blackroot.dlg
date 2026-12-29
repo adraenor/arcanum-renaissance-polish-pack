@@ -1,0 +1,84 @@
+{1}{Proszę chwilkę poczekać, muszę sprawdzić pańską rezerwację.}{Proszę chwilkę poczekać, muszę sprawdzić pani rezerwację.}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
+{2}{Dobrze.}{}{5}{}{-12}{}
+{3}{No dobra.}{}{-4}{}{-12}{}
+{4}{[Przerywa.] Proszę mi opowiedzieć o tym nowym ustrojstwie, pociągu.}{}{5}{lf 2 0}{38}{lf 2 1}
+{5}{E:}{}{1}{}{-1}{}
+{6}{}{}{}{}{}{}
+{7}{}{}{}{}{}{}
+{8}{}{}{}{}{}{}
+{9}{}{}{}{}{}{}
+{10}{[Przypomina sobie o obowiązkach.] Proszę o chwilę cierpliwości, sprawdzę wasze rezerwacje.}{[Przypomina sobie o obowiązkach.] Proszę o chwilę cierpliwości, sprawdzę wasze rezerwacje.}{}{}{}{}
+{11}{Tak.}{}{5}{}{-12}{}
+{12}{OK.}{}{-4}{}{-12}{}
+{13}{E:}{}{1}{}{-1}{}
+{14}{}{}{}{}{}{}
+{15}{Może pan wsiąść do pociągu. Za chwilę odjeżdżamy. Wszyscy do pociągu do Czarnokorzenia! Proszę wsiadać!}{Może pani wsiąść do pociągu. Za chwilę odjeżdżamy. Wszyscy do pociągu do Czarnokorzenia! Proszę wsiadać!}{}{}{}{}
+{16}{[Wsiądź do pociągu.]}{}{1}{}{-10}{gf2487 0, gv 1066 0}
+{17}{}{}{}{}{}{}
+{18}{}{}{}{}{}{}
+{19}{}{}{}{}{}{}
+{20}{[Sprawdza rezerwację.] Tak, pańska rezerwacja się zgadza. }{[Sprawdza rezerwację.] Tak, pani rezerwacja się zgadza. }{}{}{}{}
+{21}{Możemy więc wsiąść?}{}{5}{}{-16}{}
+{22}{Co może mi pan powiedzieć o tym nowym ustrojstwie, pociągu?}{}{5}{lf 2 0}{38}{lf 2 1}
+{23}{E:}{}{5}{}{-1}{}
+{24}{Ja jechać pociągiem? He? Ja wejść na ciuchcia!}{}{-4}{}{-16}{}
+{25}{E:}{}{-4}{}{-1}{}
+{26}{}{}{}{}{}{}
+{27}{}{}{}{}{}{}
+{28}{}{}{}{}{}{}
+{29}{[Zauważa rozbieżność.] Wygląda na to, że jest was tutaj więcej, niż wynika z rezerwacji. Proszę wyjaśnić sprawę w biurze rezerwacji. Niech pan najpierw uzyska zwrot, a potem kupi nowy bilet.}{[Zauważa rozbieżność.] Wygląda na to, że jest was tutaj więcej, niż wynika z rezerwacji. Proszę wyjaśnić sprawę w biurze rezerwacji. Niech pani najpierw uzyska zwrot, a potem kupi nowy bilet.}{}{}{}{}
+{30}{Bardzo przepraszam, nie wiem, jak to się mogło stać.}{}{5}{}{-1}{}
+{31}{Pańscy pracownicy obsługujący rezerwacje musieli się pomylić.}{}{5}{}{-1}{}
+{32}{Wyjaśnię sprawę i zaraz wrócę.}{}{5}{}{-1}{}
+{33}{Ja pójść sprawdzić, co nie tak.}{}{-4}{}{-1}{}
+{34}{E:}{}{1}{}{-1}{}
+{35}{[Zauważa rozbieżność.] Nie widzę żadnego zapisu o waszej rezerwacji. Czy jest pan pewien, że została dokonana? Proszę wyjaśnić sprawę w kasie biletowej. Nie mam czasu na takie zamieszanie!}{[Zauważa rozbieżność.] Nie widzę żadnego zapisu o waszej rezerwacji. Czy jest pani pewna, że została dokonana? Proszę wyjaśnić sprawę w kasie biletowej. Nie mam czasu na takie zamieszanie!}{}{}{}{}
+{36}{E:}{}{1}{}{-1}{}
+{37}{}{}{}{}{}{}
+{38}{To, proszę pana, najbardziej niezwykła machina w całej krainie. Pomysłowość konstrukcji jej mechanizmów wprawi pana w zdumienie. Nigdy wcześniej ogół ludności nie miał do dyspozycji tak luksusowych warunków podróżowania.}{To, proszę pani, najbardziej niezwykła machina w całej krainie. Pomysłowość konstrukcji jej mechanizmów wprawi panią w zdumienie. Nigdy wcześniej ogół ludności nie miał do dyspozycji tak luksusowych warunków podróżowania.}{}{}{}{lf2 1}
+{39}{Dziękuję. Nie mogę się doczekać podróży.}{}{5}{}{10}{}
+{40}{Pomysłowość techniczna! Dobry teleport zawsze to przebije!}{}{5}{ma 50}{10}{re -5}
+{41}{Niesamowite! Trudno uwierzyć w te wszystkie dzisiejsze wynalazki.}{}{5}{}{10}{}
+{42}{Dzięki. Ja myśleć, że fajno będzie jechać!}{}{-4}{}{10}{}
+{43}{Ooo! Głowa boleć od samego patrzyć na niego!}{}{-4}{}{10}{}
+{44}{E:}{}{1}{}{-1}{}
+{45}{Pociąg zaraz odjeżdża. Proszę się pospieszyć z wsiadaniem. Mam nadzieję, że będzie pan dobrze wspominał tę podróż.}{Pociąg zaraz odjeżdża. Proszę się pospieszyć z wsiadaniem. Mam nadzieję, że będzie pani dobrze wspominała tę podróż.}{}{}{}{}
+{46}{[Przygląda się kieszonkowemu zegarkowi.] Wykrywam silną obecność MAGII w pańskiej grupy. Głupcy, nie wiecie, co może się stać, jeśli choćby zbliżycie się do tak potężnej maszyny parowej jak ta lokomotywa? Porozmawiajcie z konduktorem Kabuzy Magów! Znikajcie stąd w tej chwili!}{[Przygląda się kieszonkowemu zegarkowi.] Wykrywam silną obecność MAGII w pani grupie. Głupcy, nie wiecie, co może się stać, jeśli choćby zbliżycie się do tak potężnej maszyny parowej jak ta lokomotywa? Porozmawiajcie z konduktorem Kabuzy Magów! Znikajcie stąd w tej chwili!}{}{}{}{}
+{47}{Moje predyspozycje magiczne nie są na tyle silne, by zakłócać działanie mechanizmów.}{}{5}{ma-10, ps 10}{54}{}
+{48}{Moje predyspozycje magiczne nie są na tyle silne, by zakłócać działanie mechanizmów.}{}{5}{ma41}{58}{re -5}
+{49}{Dobrze, porozmawiam z nim. Dziękuję.}{}{5}{}{-1}{}
+{50}{Ja jechać, ja mówić, że dobrze, ja wiedzieć, ja to zrobić.}{}{-4}{ma-10, ps 10}{54}{}
+{51}{Ja jechać, ja mówić, że dobrze, ja wiedzieć, ja to zrobić.}{}{-4}{ma41}{58}{re -5}
+{52}{Ja iść. Ja robić, co pan kazać.}{}{-4}{}{-1}{}
+{53}{E:}{}{1}{}{-1}{}
+{54}{[Przygląda ci się dokładnie.] Hmm... Tak. Myślę, że ma pan rację. Pozwolę wam jechać.}{[Przygląda ci się dokładnie.] Hmm... Tak. Myślę, że ma pani rację. Pozwolę wam jechać.}{}{}{}{}
+{55}{[Wsiądź do pociągu.]}{}{5}{}{-10}{gf2487 0, gv 1066 0}
+{56}{[Wsiądź do pociągu.]}{}{-4}{}{-10}{gf2487 0, gv 1066 0}
+{57}{E:}{}{1}{}{-1}{}
+{58}{Ma mnie pan za głupca? Nie narażę życia ludzi dla pana wygody! PROSZĘ NATYCHMIAST ODEJŚĆ! Inaczej będę musiał wezwać strażników.}{Ma mnie pani za głupca? Nie narażę życia ludzi dla pani wygody! PROSZĘ NATYCHMIAST ODEJŚĆ! Inaczej będę musiał wezwać strażników.}{}{}{}{}
+{59}{E:}{}{1}{}{-1}{}
+{60}{Dziękujemy za podróż naszym pociągiem. Mamy nadzieję, że spodoba się panu w Tarancie.}{Dziękujemy za podróż naszym pociągiem. Mamy nadzieję, że spodoba się pani w Tarancie.}{}{}{}{}
+{61}{Dziękujemy za podróż naszym pociągiem. Mamy nadzieję, że spodoba się panu w Tarancie.}{Dziękujemy za podróż naszym pociągiem. Mamy nadzieję, że spodoba się pani w Tarancie.}{}{}{}{}
+{62}{}{}{}{}{}{}
+{63}{}{}{}{}{}{}
+{64}{}{}{}{}{}{}
+{65}{}{}{}{}{}{}
+{66}{}{}{}{}{}{}
+{67}{}{}{}{}{}{}
+{68}{}{}{}{}{}{}
+{69}{[Zauważa rozbieżność.] Wygląda na to, że jest was tutaj więcej, niż wynika z rezerwacji. Proszę wyjaśnić sprawę w biurze rezerwacji. Niech pan najpierw uzyska zwrot, a potem kupi nowy bilet.}{[Zauważa rozbieżność.] Wygląda na to, że jest was tutaj więcej, niż wynika z rezerwacji. Proszę wyjaśnić sprawę w biurze rezerwacji. Niech pani najpierw uzyska zwrot, a potem kupi nowy bilet.}{}{}{}{}
+{70}{I:}{}{5}{}{-1}{}
+{71}{E:}{}{5}{}{-1}{}
+{72}{I:}{}{-4}{}{-1}{}
+{73}{E:}{}{-4}{}{-1}{}
+{74}{Dobrzy bogowie! Nie wpuszczamy nieumarłych do pociągu! Zabierzcie to stąd! W przypadku zażaleń proszę udać się do kasjera. Będzie mógł zwrócić panu pieniądze.}{Dobrzy bogowie! Nie wpuszczamy nieumarłych do pociągu! Zabierzcie to stąd! W przypadku zażaleń proszę udać się do kasjera. Będzie mógł zwrócić pani pieniądze.}{}{}{}{}
+{75}{E:}{}{5}{}{-1}{}
+{76}{E:}{}{-4}{}{-1}{}
+{77}{}{}{}{}{}{}
+{78}{}{}{}{}{}{}
+{79}{}{}{}{}{}{}
+{80}{Przykro mi, NIE wolno wprowadzać zwierząt do pociągu. W przypadku zażaleń może pan uzyskać zwrot pieniędzy u kasjera.}{Przykro mi, NIE wolno wprowadzać zwierząt do pociągu. W przypadku zażaleń może pani uzyskać zwrot pieniędzy u kasjera.}{}{}{}{}
+{81}{E:}{}{5}{}{-1}{}
+{82}{E:}{}{-4}{}{-1}{}
+{83}{}{}{}{}{}{}
+

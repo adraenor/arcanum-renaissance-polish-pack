@@ -1,0 +1,55 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:12, 14, 15}{}{1}{}{25}{}
+{4}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{5}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{Hej! Jesteś magiem, prawda? W okolicy nie ma zbyt wielu ludzi tej klasy. Co mogę dla ciebie zrobić?}{Hej! Jesteś czarodziejką, prawda? W okolicy nie ma zbyt wielu ludzi tej klasy. Co mogę dla ciebie zrobić?}{}{}{}{re +5}
+{9}{T:12, 14, 15}{}{1}{}{25}{}
+{10}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{11}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Dobrze cię znowu widzieć, @pcname@. W czym mogę pomóc?}{Dobrze cię znowu widzieć, @pcname@. W czym mogę pomóc?}{}{}{}{}
+{15}{T:12, 14, 15}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{18}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{19}{Hej! Jesteś jednym z tych gości od techniki! W okolicy nie ma zbyt wielu ludzi tej klasy. Co mogę dla ciebie zrobić?}{Hej! Jesteś jedną z tych osób od techniki! W okolicy nie ma zbyt wielu ludzi tej klasy. Co mogę dla ciebie zrobić?}{}{}{}{re +5}
+{20}{T:12, 14, 15}{}{1}{}{25}{}
+{21}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{22}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{26}{T:12, 14, 15}{}{1}{}{25}{}
+{27}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{28}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{29}{B:}{}{1}{}{25}{}
+{30}{Gdzie znajdę kogoś, kto wyszkoli mnie na poziomie eksperckim w otwieraniu zamków?}{}{5}{tr14 1, tr14 -1}{47}{}
+{31}{Gdzie mogę znaleźć kogoś, kto wyszkoli mnie na poziomie eksperckim w uzbrajaniu i rozbrajaniu pułapek?}{}{5}{tr15 1, tr15 -1}{51}{}
+{32}{Gdzie być ekspert ślusarstwa?}{}{-4}{tr14 1, tr14 -1}{47}{}
+{33}{Gdzie być ekspert od uzbrajanie pułapki?}{}{-4}{tr15 1, tr15 -1}{51}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Proszę się rozejrzeć, proszę pana... Mam dobre ceny na całe masy codziennych artykułów. Wszystkiego po trochu, można powiedzieć... Proszę dać mi znać, jeśli będę potrzebny.}{Proszę się rozejrzeć, panienko... Mam dobre ceny na całe masy codziennych artykułów. Wszystkiego po trochu, można powiedzieć... Proszę dać mi znać, jeśli będę potrzebny.}{}{}{}{}
+{36}{T:12, 14, 15}{}{1}{}{25}{}
+{37}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{38}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{39}{B:}{}{1}{}{25}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Czego chcesz, @pcname@?}{Czego chcesz, @pcname@?}{}{}{}{}
+{42}{T:12, 14, 15}{}{1}{}{25}{}
+{43}{B:}{}{1}{}{25}{}
+{44}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{0}{ri}
+{45}{Uch... ty naprawiać rzeczy?}{}{-4}{}{0}{ri}
+{46}{E:}{}{1}{}{0}{}
+{47}{Spróbuj w Kaladonie albo w Czarnokorzeniu. Jestem pewien, że tam kogoś znajdziesz.}{Spróbuj w Kaladonie albo w Czarnokorzeniu. Jestem pewien, że tam kogoś znajdziesz.}{}{}{}{ru2183}
+{48}{Dziękuję.}{}{5}{}{25}{}
+{49}{Dzięki.}{}{-4}{}{25}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Spróbuj w Kaladonie, Roseburgu albo w Klanie Koła... Jestem pewien, że w jednym z tych miejsc znajdziesz eksperta.}{Spróbuj w Kaladonie, Roseburgu albo w Klanie Koła... Jestem pewien, że w jednym z tych miejsc znajdziesz eksperta.}{}{}{}{ru2184}
+{52}{Dziękuję.}{}{5}{}{25}{}
+{53}{Dzięki.}{}{-4}{}{25}{}
+{54}{E:}{}{1}{}{0}{}
+

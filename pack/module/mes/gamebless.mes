@@ -1,0 +1,80 @@
+// This is the Bless Message File
+// Each Bless starts on a multiple of 10
+// The first line is the log entry. This line is mandatory.
+// The second line is the effect number that should be applied when the Bless activates. This line is mandatory.
+// The third line is the message that appears when the Bless activates. This line is optional.
+
+{500}{Błogosławieństwo Imineemee}
+{501}{4}
+
+{510}{Dopóki masz przy sobie Święty Kielich, jesteś obdarzony błogosławieństwem.}
+{511}{8}
+{512}{Błogosławieństwo Świętego Kielicha}
+
+{520}{W podzięce za pomoc Madame Toussaude obdarzyła cię cygańskim błogosławieństwem.}
+{521}{115}
+{522}{Czujesz lekkie mrowienie, gdy Madame Toussaude wykonuje przed tobą gest.}
+
+{530}{Kapłanka Brigitte pobłogosławiła cię w podzięce za zwrócenie posążka Geshtianny.}
+{531}{126}
+{532}{Czujesz narastającą wewnętrzną radość, gdy Brigitte cię błogosławi.}
+
+{540}{Noszący Klejnot Hebe zostają obdarzeni licznymi wielbicielami.}
+{541}{164}
+{542}{Nagle ogarnia cię uczucie zadowolenia z siebie.}
+
+{550}{Złożywszy ofiarę bogu Ter'elowi, otrzymujesz jego błogosławieństwo.}
+{551}{191}
+{552}{Błogosławieństwo Ter'ela!}
+
+{560}{Złożywszy ofiarę bogu Makaalowi, otrzymujesz jego błogosławieństwo.}
+{561}{192}
+{562}{Błogosławieństwo Makaala!}
+
+{570}{Złożywszy ofiarę bogu Alberichowi, otrzymujesz jego błogosławieństwo.}
+{571}{193}
+{572}{Błogosławieństwo Albericha!}
+
+{580}{Złożywszy ofiarę bogini Geshtiannie, otrzymujesz jej błogosławieństwo.}
+{581}{194}
+{582}{Błogosławieństwo Geshtianny!}
+
+{590}{Ukończywszy Pierwszy Krąg, Krąg Dobra, otrzymujesz błogosławieństwo Halcyona, Boga Prawdy.}
+{591}{195}
+{592}{Błogosławieństwo Halcyona!}
+
+{600}{Złożywszy ofiarę bogu Torgowi, otrzymujesz jego błogosławieństwo.}
+{601}{196}
+{602}{Błogosławieństwo Torga}
+
+{610}{Złożywszy ofiarę bogu Bolowi, otrzymujesz jego błogosławieństwo.}
+{611}{197}
+{612}{Błogosławieństwo Bola!}
+
+{620}{Złożywszy ofiarę bogu Kerlinowi, otrzymujesz jego błogosławieństwo.}
+{621}{198}
+{622}{Błogosławieństwo Kerlina!}
+
+{630}{Złożywszy ofiarę bogu Shakarowi, otrzymujesz jego błogosławieństwo.}
+{631}{199}
+{632}{Błogosławieństwo Shakara!}
+
+{640}{Ukończywszy Drugi Krąg, Krąg Zła, otrzymujesz błogosławieństwo Moorindala, Boga Cieni.}
+{641}{200}
+{642}{Błogosławieństwo Moorindala!}
+
+{650}{Ukończywszy Trzeci Krąg, Krąg Neutralności, otrzymujesz błogosławieństwo Kai'tan, Bogini Równowagi.}
+{651}{201}
+{652}{Błogosławieństwo Kai'tan!}
+
+{660}{Po zjednoczeniu Trzech Kręgów i ofiarowaniu swego życia Velorienowi, Praojcu, otrzymujesz jego błogosławieństwo Najwyższej Mocy!}
+{661}{202}
+{662}{Błogosławieństwo Najwyższej Mocy Veloriena!}
+
+{670}{Arbalah obdarzył cię swym błogosławieństwem w podzięce za zwrócenie mu świętego artefaktu.}
+{671}{327}
+{672}{Czujesz miłe ciepło, gdy Arbalah cię błogosławi.}
+
+// Messages used by the bless module
+
+{1000}{Pobłogosławiono cię!}

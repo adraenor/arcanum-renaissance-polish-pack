@@ -1,0 +1,246 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Dzień dobry, proszę pana. Czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{32}{}
+{3}{Witam cię, Sebastianie. Czy mogę ci zadać kilka pytań?}{}{5}{me 1, re 41}{36}{}
+{4}{Ależ, proszę pana! Czy dobrze słyszę? Co z mojej strony pana uraziło?}{}{5}{me 0, re -40}{8}{}
+{5}{Sebastianie! Czy coś z mojej strony cię uraziło?}{}{5}{me 1, re -40}{8}{}
+{8}{Myślę, przyjacielu, że dobrze mnie usłyszałeś. Nie lubię cię i tak już jest. Radzę się stąd wynosić, i to szybko.}{Myślę, że dobrze mnie pani usłyszała. Nie lubię pani i tak już jest. Radzę się stąd wynosić, i to szybko.}{}{}{}{}
+{9}{Jesteś tego CAŁKOWICIE pewien, panie?}{}{5}{ch 15}{27}{re +20}
+{10}{Proszę pana! Z pewnością zdołamy o tym zapomnieć...}{}{5}{me 0}{22}{re +15}
+{11}{Sebastianie! Czy nie możemy o tym wszystkim po prostu zapomnieć?}{}{5}{me 1}{22}{re +15}
+{12}{Mów tak dalej, a dostaniesz lanie...}{}{5}{}{15}{re -5}
+{13}{E:}{}{5}{}{0}{}
+{15}{[Przyjmuje pozycję do walki i szepcze złowieszczo.] Jestem gotów, kiedy tylko zechcesz.}{[Przyjmuje pozycję do walki i szepcze złowieszczo.] Jestem gotów, kiedy tylko zechcesz.}{}{}{}{}
+{16}{Być może z mojej strony padło o słowo za dużo. Przyjmij moje przeprosiny...}{}{5}{}{22}{re +15}
+{17}{Dzisiaj, przybyszu, zapłacisz życiem za swój niewyparzony język...}{}{5}{}{}{co, fl 20}
+{18}{E:}{}{5}{}{0}{}
+{20}{Mnie to odpowiada. Jesteś trupem...}{Mnie to odpowiada. Już nie żyjesz, proszę pani...}{}{}{}{}
+{22}{[Przygląda ci się przenikliwie, namyślając się.] Może byłem wobec ciebie trochę szorstki, ale nie zwykłem owijać w bawełnę. Mów, czego chcesz, i to szybko...}{[Przygląda ci się przenikliwie, namyślając się.] Może byłem wobec ciebie trochę szorstki, ale nie zwykłem owijać w bawełnę. Mów, czego chcesz, i to szybko...}{}{}{}{}
+{23}{Oczywiście, proszę pana. Ciekawi mnie, kim pan jest...?}{}{5}{me 0}{32}{re +5}
+{24}{Oczywiście, Sebastianie. Czy mogę ci zadać pytanie lub dwa?}{}{5}{me 1}{36}{}
+{25}{E:}{}{5}{}{0}{}
+{27}{[Mężczyzna zastanawia się chwilę, po czym lekko kiwa głową.] Widzę, że chyba język poniósł mnie trochę za daleko, przybyszu. Uznajmy to za nieumyślną pomyłkę i zostawmy tę sprawę...}{[Mężczyzna zastanawia się chwilę, po czym lekko kiwa głową.] Widzę, że chyba język poniósł mnie trochę za daleko, przybyszko. Uznajmy to za nieumyślną pomyłkę i zostawmy tę sprawę...}{}{}{}{}
+{28}{Podzielam pańskie zdanie. Czy mogę zapytać o pańskie imię?}{}{5}{me 0}{32}{}
+{29}{Oczywiście, Sebastianie. Masz chwilę?}{}{5}{me 1}{36}{}
+{30}{E:}{}{5}{}{0}{}
+{32}{Mam na imię Sebastian.}{Mam na imię Sebastian.}{}{}{}{}
+{33}{Dzień dobry, proszę pana. Ma pan chwilę?}{}{5}{}{36}{}
+{36}{Czego potrzebujesz?}{Czego potrzebujesz?}{}{}{}{}
+{37}{Mam za sobą rozmowę z Edwardem Willoughsbym na twój temat...}{}{5}{lf3 0}{56}{}
+{38}{Sebastianie, opowiedz mi coś o Kotle...}{}{5}{lf2 1, qu1161 0, qu1162 0, gf2187 0, lf6 0}{97}{}
+{39}{Sebastianie, powiedz mi raz jeszcze, co tutaj robisz...}{}{5}{lf3 1, qu1161 0, qu1162 0, gf2187 0, lf6 0}{112}{}
+{40}{Sebastianie, być może zdołam się zająć tym "problemem"...}{}{5}{lf4 1, qu1161 1, gf2187 0, lf6 0}{187}{}
+{41}{Sebastianie, ten "problem" wciąż przede mną...}{}{5}{qu1161 2, gf2187 0, lf6 0}{202}{}
+{42}{Udało mi się rozwiązać ten "problem", Sebastianie...}{}{5}{qu1161 2, gf2187 1, lf6 0}{207}{}
+{43}{Sebastianie, być może zdołam się zająć tym "problemem"...}{}{5}{lf4 1, qu1162 1, gf2188 0, lf6 0}{187}{}
+{44}{Sebastianie, ten "problem" wciąż przede mną...}{}{5}{qu1162 2, gf2188 0, lf6 0}{202}{}
+{45}{Udało mi się rozwiązać ten "problem", Sebastianie...}{}{5}{qu1162 2, gf2188 1, lf6 0}{209}{}
+{46}{Sebastianie, czy powiedziałeś, że możesz być zainteresowany udzieleniem mi pomocy?}{}{5}{lf6 1, lf7 0}{212}{}
+{47}{Czy na pewno nie chcesz się do mnie przyłączyć, Sebastianie?}{}{5}{lf7 1}{242}{jo 0 237}
+{48}{E:}{}{5}{}{0}{}
+{56}{Tak... pan Willoughsby wspominał, że ktoś może tu wstąpić na drinka. [Rozgląda się.] Szanuję mężczyznę, który ma dość jaj, by wybrać się do Kotła...}{Tak... pan Willoughsby wspominał, że ktoś może tu wstąpić na drinka. [Rozgląda się.] Szanuję kobietę, która ma dość odwagi, by wybrać się do Kotła...}{}{}{}{}
+{57}{Cóż... chyba można mnie nazwać "zatroskanym" obywatelem...}{}{5}{}{61}{}
+{58}{E:}{}{5}{}{0}{}
+{61}{[Przygląda ci się oceniająco.] Rozumiem. Pan Willoughsby mówił ci o swoich... "planach"... tutaj, w Kotle?}{[Przygląda ci się oceniająco.] Rozumiem. Pan Willoughsby mówił ci o swoich... "planach"... tutaj, w Kotle?}{}{}{}{}
+{62}{Tak, wspominał o nich. Może mógłbyś mi powiedzieć coś więcej...?}{}{5}{}{66}{}
+{63}{E:}{}{5}{}{0}{}
+{66}{Cóż... [Nachyla się ku tobie i ścisza głos.] Pana Willoughsby'ego niepokoi to, co dzieje się tu, w Kotle. Wiesz coś o tym miejscu?}{Cóż... [Nachyla się ku tobie i ścisza głos.] Pana Willoughsby'ego niepokoi to, co dzieje się tu, w Kotle. Wiesz coś o tym miejscu?}{}{}{}{}
+{67}{Znam już trochę okolicę...}{}{5}{}{71}{re +5}
+{68}{W zasadzie niewiele.}{}{5}{}{76}{re -5}
+{69}{E:}{}{5}{}{0}{}
+{71}{[Kiwa z aprobatą głową.] Cóż, w takim razie na pewno wiesz o Klanie Mauga i Gangu Pollocka...}{[Kiwa z aprobatą głową.] Cóż, w takim razie na pewno wiesz o Klanie Mauga i Gangu Pollocka...}{}{}{}{}
+{72}{Pewnie... a kto nie słyszał?}{}{5}{}{107}{re +5}
+{73}{Ech... może mógłbyś mi coś o nich przypomnieć?}{}{5}{lf1 0}{76}{lf1 1, re -5}
+{74}{Ech... może mógłbyś mi coś o nich przypomnieć?}{}{5}{lf1 1}{97}{}
+{75}{E:}{}{5}{}{0}{}
+{76}{[Sebastian wydaje się nieco zawiedziony twoją niewiedzą.] Hmm. Kocioł to nie miejsce, do którego warto wchodzić bez rozeznania. Właściwie większość miejsc taka jest. Pamiętaj o tym... może ci to kiedyś uratować życie...}{[Sebastian wydaje się nieco zawiedziony twoją niewiedzą.] Hmm. Kocioł to nie miejsce, do którego warto wchodzić bez rozeznania. Właściwie większość miejsc taka jest. Pamiętaj o tym... może ci to kiedyś uratować życie...}{}{}{}{}
+{77}{Dzięki za radę, Sebastianie. Co mówiłeś?}{}{5}{}{97}{re +5}
+{78}{Nikt cię nie prosił o radę, przyjacielu. Następnym razem zachowaj ją dla siebie...}{}{5}{}{93}{re -5}
+{79}{[Uśmiechasz się kpiąco.] To był sprawdzian dla CIEBIE, przyjacielu. Jak dotąd nie robisz na mnie wrażenia...}{}{5}{ps 12}{86}{re +5}
+{80}{[Uśmiechasz się kpiąco.] To był sprawdzian dla CIEBIE, przyjacielu. Jak dotąd nie robisz na mnie wrażenia...}{}{5}{ps -11}{89}{}
+{81}{E:}{}{5}{}{0}{}
+{86}{[Sebastian się uśmiecha; wygląda na to, że twój podstęp się udał.] Podoba mi się twoja metoda, przyjacielu. Przyznaję... trochę mnie zaskoczyłeś. Dobra robota...}{[Sebastian się uśmiecha; wygląda na to, że twój podstęp się udał.] Podoba mi się twoja metoda, przyjaciółko. Przyznaję... trochę mnie zaskoczyłaś. Dobra robota...}{}{}{}{}
+{87}{Dziękuję. Może powiesz mi, co TY myślisz o tym miejscu...}{}{5}{}{97}{}
+{89}{[Sebastian uśmiecha się kpiąco; twój podstęp chyba się nie udał.] Niezła próba, przyjacielu, ale nikogo tutaj nie przekonasz. Nie jestem pewien, czy podoba mi się kierunek, w którym zmierza ta rozmowa... Może pan Willoughsby popełnił błąd, odsyłając cię do mnie...}{[Sebastian uśmiecha się kpiąco; twój podstęp chyba się nie udał.] Niezła próba, przyjaciółko, ale nikogo tutaj nie przekonasz. Nie jestem pewien, czy podoba mi się kierunek, w którym zmierza ta rozmowa... Może pan Willoughsby popełnił błąd, odsyłając cię do mnie...}{}{}{}{}
+{90}{Proszę, przyjmij moje przeprosiny. Chcę usłyszeć, co masz do powiedzenia...}{}{5}{}{97}{}
+{91}{Hmm. Ciebie, głupcze, będzie musiał odesłać do kostnicy.}{}{5}{}{}{co, fl 20}
+{92}{To była strata czasu. Żegnaj.}{}{5}{}{0}{}
+{93}{[W jego oczach błyska gniew, po czym pojawia się chłodna stanowczość.] Jak dla mnie, nie ma sprawy. Wszystko mi jedno, czy skończysz, wykrwawiając się w rynsztoku. Może zakończymy tę rozmowę...}{[W jego oczach błyska gniew, po czym pojawia się chłodna stanowczość.] Jak dla mnie, nie ma sprawy. Wszystko mi jedno, czy skończysz, wykrwawiając się w rynsztoku. Może zakończymy tę rozmowę...}{}{}{}{}
+{94}{Proszę, przyjmij moje przeprosiny. Chcę usłyszeć, co masz do powiedzenia...}{}{5}{}{97}{re +5}
+{95}{Nie, mylisz się. To CIEBIE zostawię w rynsztoku, wykrwawiającego się...}{}{5}{}{}{co, fl 20}
+{96}{Tak. Dobry pomysł. Żegnaj.}{}{5}{}{0}{re -5}
+{97}{Cóż, Kocioł to niebezpieczne miejsce. Dwa gangi kontrolują większość tutejszej działalności przestępczej... jeden to Klan Mauga, drugi to Gang Pollocka.}{Cóż, Kocioł to niebezpieczne miejsce. Dwa gangi kontrolują większość tutejszej działalności przestępczej... jeden to Klan Mauga, drugi to Gang Pollocka.}{}{}{}{lf2 1}
+{98}{Rozumiem. Opowiedz mi coś o nich...}{}{5}{}{102}{}
+{99}{K:}{}{5}{}{36}{}
+{100}{E:}{}{5}{}{0}{}
+{102}{Gang Pollocka to banda obdartusów i opryszków, którzy rządzą w Południowym Kotle. Klan Mauga zaszył się w Bentleyu, starym hotelu na północ stąd. Są odrobinę sprytniejsi od chłopaków z gangu Pollocka, ale nie mniej niebezpieczni...}{Gang Pollocka to banda obdartusów i opryszków, którzy rządzą w Południowym Kotle. Klan Mauga zaszył się w Bentleyu, starym hotelu na północ stąd. Są odrobinę sprytniejsi od chłopaków z gangu Pollocka, ale nie mniej niebezpieczni...}{}{}{}{}
+{103}{Mów dalej...}{}{5}{}{107}{}
+{104}{E:}{}{5}{}{0}{}
+{107}{Jak sobie pewnie wyobrażasz, Klan Mauga i gang Pollocka nie przepadają za sobą. Między członkami gangów dochodzi do licznych sporów, a większość kończy się czyjąś śmiercią...}{Jak sobie pewnie wyobrażasz, Klan Mauga i gang Pollocka nie przepadają za sobą. Między członkami gangów dochodzi do licznych sporów, a większość kończy się czyjąś śmiercią...}{}{}{}{}
+{108}{Interesujące. Co ma z tym wszystkim wspólnego pan Willoughsby?}{}{5}{}{112}{}
+{109}{E:}{}{5}{}{0}{}
+{112}{Cóż, pan Willoughsby to ważna osobistość w mieście. Bardzo niepokoi go, że tutejszy "element" z Kotła rozleje się na lepsze dzielnice Tarantu. A na to oczywiście nie może pozwolić...}{Cóż, pan Willoughsby to ważna osobistość w mieście. Bardzo niepokoi go, że tutejszy "element" z Kotła rozleje się na lepsze dzielnice Tarantu. A na to oczywiście nie może pozwolić...}{}{}{}{lf3 1}
+{113}{Czyli tu wkraczasz do akcji?}{}{5}{}{117}{}
+{114}{E:}{}{5}{}{0}{}
+{117}{[Sebastian uśmiecha się drapieżnie.] Dokładnie.}{[Sebastian uśmiecha się drapieżnie.] Dokładnie.}{}{}{}{}
+{118}{Hmm. Brzmi to jak coś, czym chętnie osobiście się zainteresuję.}{}{5}{}{122}{}
+{119}{Cóż, życzę ci powodzenia, Sebastianie. Do widzenia...}{}{5}{}{0}{}
+{122}{[Sebastian przygląda ci się ze zmrużonymi oczami.] Naprawdę? Myślisz, że nadajesz się do takiej roboty, przyjacielu?}{[Sebastian przygląda ci się ze zmrużonymi oczami.] Naprawdę? Myślisz, że nadajesz się do takiej roboty, przyjaciółko?}{}{}{}{}
+{123}{Kwestionujesz mój hart ducha? Nie polecam...}{}{5}{}{-11}{}
+{124}{Myślę, że się do tego nadaję...}{}{5}{}{142}{}
+{125}{Co masz na myśli... mówiąc "taka robota"?}{}{5}{}{137}{}
+{126}{E:}{}{5}{}{0}{}
+{127}{[Przygląda ci się uważnie, po czym kiwa głową z aprobatą.] Tak, wyglądasz na kogoś, kto potrafi się bić. Nic osobistego...}{[Przygląda ci się uważnie, po czym kiwa głową z aprobatą.] Tak, wyglądasz na kogoś, kto potrafi się bić. Nic osobistego...}{}{}{}{}
+{128}{Można tak powiedzieć. A teraz... ta robota...}{}{5}{}{142}{}
+{130}{[Sebastian chichocze, jakby nie zrobiło to na nim wrażenia.] Chłopcze, tutaj nie wygadasz się z bójki. A już na pewno nie ze mną. Rozumiemy się?}{[Sebastian chichocze, jakby nie zrobiło to na nim wrażenia.] Dziewczyno, tutaj nie wygadasz się z bójki. A już na pewno nie ze mną. Rozumiemy się?}{}{}{}{}
+{131}{Tak, tak przypuszczam. Ale ciągle chcę z tobą współpracować...}{}{5}{}{142}{}
+{132}{Zagroź mi jeszcze raz, głupcze, a sam wylądujesz w grobie...}{}{5}{}{}{co, fl 20}
+{133}{Męczy mnie ta rozmowa. Miłego dnia...}{}{5}{}{0}{}
+{137}{Pytasz, co to za robota? [Sebastian spogląda ponuro.] A jak myślisz, przyjacielu? Kocioł opanowało robactwo... ktoś musi się nim zająć.}{Pytasz, co to za robota? [Sebastian spogląda ponuro.] A jak myślisz, przyjaciółko? Kocioł opanowało robactwo... ktoś musi się nim zająć.}{}{}{}{}
+{138}{Ach. Słucham, Sebastianie.}{}{5}{}{142}{}
+{139}{Wydaje mi się, iż nie jest to odpowiednia praca dla mnie. Miłego dnia...}{}{5}{}{0}{}
+{142}{Dobrze, dobrze. Słuchaj, wiem już o tobie co nieco... Pan Willoughsby dużo wie o tym, co dzieje się w Tarancie i poza nim, i informuje mnie na bieżąco. Nie bardzo wiem, czego szukasz, ale być może mogę ci pomóc.}{Dobrze, dobrze. Słuchaj, wiem już o tobie co nieco... Pan Willoughsby dużo wie o tym, co dzieje się w Tarancie i poza nim, i informuje mnie na bieżąco. Nie bardzo wiem, czego szukasz, ale być może mogę ci pomóc.}{}{}{}{}
+{143}{Jak brzmi twoja propozycja, Sebastianie?}{}{5}{}{147}{}
+{147}{Chodzi mi o to... że jeśli pomożesz mi rozwiązać mój problem w Kotle, może dam się przekonać do pomocy przy twoim. Co ty na to?}{Chodzi mi o to... że jeśli pomożesz mi rozwiązać mój problem w Kotle, może dam się przekonać do pomocy przy twoim. Co ty na to?}{}{}{}{}
+{148}{Brzmi interesująco. Mów dalej...}{}{5}{}{157}{re +5}
+{149}{Niestety, nie potrzebuję twojej pomocy. W każdym razie dziękuję. Do widzenia...}{}{5}{}{0}{re -5}
+{157}{[Sebastian kiwa głową, a potem ścisza głos.] Cóż, jak wiesz, Darian Maug i Pollock od zawsze trzęśli tu Kotłem. Zamierzam zająć się właśnie tą sprawą...}{[Sebastian kiwa głową, a potem ścisza głos.] Cóż, jak wiesz, Darian Maug i Pollock od zawsze trzęśli tu Kotłem. Zamierzam zająć się właśnie tą sprawą...}{}{}{}{}
+{158}{Cóż, sprawa Pollocka jest już przeze mnie "załatwiona"...}{}{5}{gf2187 1, gf2188 0}{167}{re + 5}
+{159}{Cóż, sprawa Dariana Mauga jest już przeze mnie "załatwiona"...}{}{5}{gf2187 0, gf2188 1}{170}{re + 5}
+{160}{Przykro mi, stary druhu. Obaj już nie żyją za moją sprawą...}{}{5}{gf2187 1, gf2188 1}{173}{re +10}
+{161}{Rozumiem. Co zamierzasz zrobić?}{}{5}{gf2187 0, gf2188 0}{176}{}
+{167}{Naprawdę? To byłeś ty? Chylę przed panem kapelusz. Słyszałem o tej robocie... niezła jatka...}{Naprawdę? To byłaś ty? Chylę przed panią kapelusz. Słyszałem o tej robocie... niezła jatka...}{}{}{}{}
+{168}{Dziękuję. Więc co zamierzasz zrobić?}{}{5}{}{180}{}
+{170}{Naprawdę? To byłeś ty? Chylę przed panem kapelusz. Słyszałem o tej robocie... niezła jatka...}{Naprawdę? To byłaś ty? Chylę przed panią kapelusz. Słyszałem o tej robocie... niezła jatka...}{}{}{}{}
+{171}{Dziękuję. Więc co zamierzasz zrobić?}{}{5}{}{182}{}
+{173}{Co? Słyszałem o Pollocku, ale Maug też nie żyje? [Sebastian jest pod wyraźnym wrażeniem.] Cóż, przyjacielu, wygląda na to, że już wywiązałeś się ze swojej części umowy...}{Co? Słyszałem o Pollocku, ale Maug też nie żyje? [Sebastian jest pod wyraźnym wrażeniem.] Cóż, przyjaciółko, wygląda na to, że już wywiązałaś się ze swojej części umowy...}{}{}{}{}
+{174}{To nic specjalnego. A co z TWOJĄ częścią, Sebastianie?}{}{5}{}{212}{}
+{176}{Zazwyczaj przy tych wszystkich walkach gangi same się nawzajem przerzedzają. Ale ostatnio krążą pogłoski, że Klan Mauga z dnia na dzień rośnie w siłę... i że to tylko kwestia czasu, zanim Darian Maug przejmie WSZYSTKIE interesy w Kotle...}{Zazwyczaj przy tych wszystkich walkach gangi same się nawzajem przerzedzają. Ale ostatnio krążą pogłoski, że Klan Mauga z dnia na dzień rośnie w siłę... i że to tylko kwestia czasu, zanim Darian Maug przejmie WSZYSTKIE interesy w Kotle...}{}{}{}{}
+{177}{I co z tego?}{}{5}{}{178}{}
+{178}{Jeśli Maug umocni władzę w Kotle bez żadnego sprzeciwu, co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjacielu?}{Jeśli Maug umocni władzę w Kotle bez żadnego sprzeciwu, co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjaciółko?}{}{}{}{}
+{179}{Oczywiście. Chcesz się pozbyć Mauga.}{}{5}{}{187}{}
+{180}{Cóż, po śmierci Pollocka Maug umocnił swoją władzę w Kotle. Co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjacielu?}{Cóż, po śmierci Pollocka Maug umocnił swoją władzę w Kotle. Co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjaciółko?}{}{}{}{}
+{181}{Oczywiście. Chcesz się pozbyć Mauga.}{}{5}{}{187}{}
+{182}{Cóż, po śmierci Mauga Pollock umocnił swoją władzę w Kotle. Co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjacielu?}{Cóż, po śmierci Mauga Pollock umocnił swoją władzę w Kotle. Co go powstrzyma przed skorumpowaniem reszty miasta w ten sam sposób? Rozumiesz, o co mi chodzi, przyjaciółko?}{}{}{}{}
+{183}{Oczywiście. Chcesz się pozbyć Pollocka.}{}{5}{}{197}{}
+{187}{Oto moja propozycja. Pozbędziesz się dla mnie Dariana Mauga, a ja może rozważę pomoc w rozwiązaniu twojego problemu... czymkolwiek by był...}{Tak. Oto moja propozycja. Pozbędziesz się dla mnie Dariana Mauga, a ja może rozważę pomoc w rozwiązaniu twojego problemu... czymkolwiek by był...}{}{}{}{qu1162 1}
+{188}{Umowa stoi.}{}{5}{}{192}{qu1162 2}
+{189}{Oszalałeś? Nie zdradzę własnego gangu! Giń, głupcze!}{}{5}{rp 1002}{}{co,fl 20}
+{190}{Hmm. Interesujące. Przemyślę to i wrócę do ciebie...}{}{5}{}{}{lf4 1, fl 191}
+{191}{Zrób tak. Będę tu czekał, jeśli zechcesz jeszcze o tym porozmawiać...}{Zrób tak. Będę tu czekał, jeśli zechcesz jeszcze o tym porozmawiać...}{}{}{}{}
+{192}{Dobrze. Kiedy już załatwisz sprawę, wróć tutaj, a porozmawiamy dalej...}{Dobrze. Kiedy już załatwisz sprawę, wróć tutaj, a porozmawiamy dalej...}{}{}{}{}
+{193}{E:}{}{5}{}{0}{}
+{197}{Oto moja propozycja. Pozbędziesz się dla mnie Pollocka, a ja może rozważę pomoc w rozwiązaniu twojego problemu... czymkolwiek by był...}{Oto moja propozycja. Pozbędziesz się dla mnie Pollocka, a ja może rozważę pomoc w rozwiązaniu twojego problemu... czymkolwiek by był...}{}{}{}{qu1161 1}
+{198}{Umowa stoi.}{}{5}{}{192}{qu1161 2}
+{199}{Oszalałeś? Nie zdradzę własnego gangu! Giń, głupcze!}{}{5}{rp 1003}{}{co,fl 20}
+{200}{Hmm. Interesujące. Przemyślę to i wrócę do ciebie...}{}{5}{}{}{lf4 1, fl 191}
+{202}{Cóż, życzę ci szczęścia. Wróć, kiedy to zrobisz...}{Cóż, życzę ci szczęścia. Wróć, kiedy to zrobisz...}{}{}{}{}
+{203}{E:}{}{5}{}{0}{}
+{207}{Tak... słyszałem o tym. Ładna robota.}{Tak... słyszałem o tym. Ładna robota.}{}{}{}{qu1161 4}
+{208}{A więc... mówiłeś, że może zechcesz mi pomóc?}{}{5}{}{212}{}
+{209}{Tak... słyszałem o tym. Ładna robota.}{Tak... słyszałem o tym. Ładna robota.}{}{}{}{qu1162 4}
+{210}{A więc... mówiłeś, że może zechcesz mi pomóc?}{}{5}{}{212}{}
+{212}{Tak... zdajesz się być rozgarniętym facetem. W co dokładnie jesteś zaplątany?}{Tak... zdajesz się być rozgarniętą babką. W co dokładnie jesteś zaplątana?}{}{}{}{lf6 1}
+{213}{Cóż, to długa historia... [Opowiadasz mu ją.]}{}{5}{}{222}{}
+{214}{Przykro mi, nie mogę nic powiedzieć. Ale wciąż liczę na to, iż dotrzymasz swojego słowa...}{}{5}{}{217}{}
+{215}{Być może porozmawiamy o tym później. Miłego dnia...}{}{5}{}{0}{}
+{217}{[Kręci głową, znów spoglądając w piwo.] Przykro mi, przyjacielu. Nie wchodzę na ślepo w ŻADNĄ sprawę, nie wiedząc, w co się pakuję. Jeśli nadal będziesz milczał, pójdziesz dalej sam...}{[Kręci głową, znów spoglądając w piwo.] Przykro mi, przyjaciółko. Nie wchodzę na ślepo w ŻADNĄ sprawę, nie wiedząc, w co się pakuję. Jeśli nadal będziesz milczała, pójdziesz dalej sama...}{}{}{}{}
+{218}{Dobrze. To długa historia... [Opowiadasz mu ją.]}{}{5}{}{222}{}
+{219}{Zapomnijmy o tym. To nie było częścią umowy. Miłego dnia.}{}{5}{}{0}{}
+{220}{Być może porozmawiamy o tym później. Miłego dnia...}{}{5}{}{0}{}
+{222}{[Odczekuje chwilę, zanim znów się odzywa.] A więc mówisz, że to wszystko ci się przydarzyło, bo byłeś jedyną osobą, która przeżyła katastrofę IFS Zefira?}{[Odczekuje chwilę, zanim znów się odzywa.] A więc mówisz, że to wszystko ci się przydarzyło, bo byłaś jedyną osobą, która przeżyła katastrofę IFS Zefira?}{}{}{}{}
+{223}{Tak.}{}{5}{}{232}{}
+{224}{Nie... ale niezły żart, prawda, stary druhu?}{}{5}{}{227}{}
+{225}{E:}{}{5}{}{0}{}
+{227}{[Sebastian wygląda na nieco zakłopotanego.] Hmm. Twoja historia nie brzmi prawdziwie, przyjacielu. Może lepiej, żebyśmy tu się rozstali...}{[Sebastian wygląda na nieco zakłopotanego.] Hmm. Twoja historia nie brzmi prawdziwie, przyjaciółko. Może lepiej, żebyśmy tu się rozstali...}{}{}{}{}
+{228}{E:}{}{5}{}{0}{}
+{232}{Cóż, nie jestem żadnym bohaterem, ale lubię dobrą bójkę. Zdajesz się być gościem, któremu można zaufać, więc chyba pomogę ci w tym i owym.}{Cóż, nie jestem żadnym bohaterem, ale lubię dobrą bójkę. Zdajesz się być kobietą, której można zaufać, więc chyba pomogę ci w tym i owym.}{}{}{}{}
+{233}{Czyli jednak do mnie dołączysz...?}{}{5}{}{242}{jo 0 237}
+{237}{Pewnie, przyjacielu. Ruszajmy w drogę...}{Pewnie, przyjaciółko. Ruszajmy w drogę...}{}{}{}{}
+{238}{Sebastianie, witaj na pokładzie.}{}{5}{}{0}{}
+{242}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{lf7 1}
+{243}{K:}{}{5}{}{36}{}
+{244}{E:}{}{5}{}{0}{}
+{256}{Co mogę dla ciebie uczynić?}{Co mogę dla ciebie uczynić?}{}{}{}{}
+{257}{B:}{}{5}{wa 0}{}{}
+{258}{Sebastianie, mam do ciebie kilka pytań...}{}{5}{wa 0}{264}{}
+{259}{Sebastianie, chcę, żebyś coś dla mnie zrobił...}{}{5}{wa 0}{354}{}
+{260}{Sebastianie, jakie rzeczy potrafisz wytwarzać?}{}{5}{wa 0}{}{su}
+{261}{Sebastianie, możesz już przestać czekać...}{}{5}{wa 1}{376}{uw 0 362}
+{262}{E:}{}{5}{}{0}{}
+{263}{Uch...}{}{-4}{}{}{fl 550}
+{264}{Czego potrzebujesz się dowiedzieć?}{Czego potrzebujesz się dowiedzieć?}{}{}{}{}
+{265}{Interesuje mnie parę szczegółów dotyczących ciebie...}{}{5}{}{}{ce}
+{266}{Czy wiesz coś o wyspie Thanatos, Sebastianie?}{}{5}{ss 17, ss -17}{541}{}
+{267}{Sebastianie! Co teraz zrobimy?}{}{5}{ss 24, ss -24}{545}{}
+{268}{Co wiesz o tym miejscu? [Zamglone Wzgórza.]}{}{5}{ia 1}{388}{}
+{269}{Co wiesz o tym miejscu? [Tarant.]}{}{5}{ia 21}{392}{}
+{270}{Co wiesz o tym miejscu? [Czarnokorzeń.]}{}{5}{ia 3}{396}{}
+{271}{Co wiesz o tym miejscu? [Stillwater.]}{}{5}{ia 10}{400}{}
+{272}{Co wiesz o tym miejscu? [Thanatos.]}{}{5}{ia 23}{405}{}
+{273}{Sebastianie, wyglądasz na zdenerwowanego na mnie! Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{330}{}
+{274}{E:}{}{5}{}{0}{}
+{330}{Nie bardzo podoba mi się sposób prowadzenia całej tej wyprawy, przyjacielu. Oczywiście butelka wina bardzo pomaga zapomnieć człowiekowi o kłopotach...}{Nie bardzo podoba mi się sposób prowadzenia całej tej wyprawy, przyjaciółko. Oczywiście butelka wina bardzo pomaga zapomnieć człowiekowi o kłopotach...}{}{}{}{}
+{331}{Ej, Sebastianie... czy to na pewno konieczne?}{}{5}{ch 20}{336}{re +20}
+{332}{Rozumiem. Przypadkiem mam tu nawet trochę wina...}{}{5}{in 3608, ch -19}{-17}{re +20}
+{333}{Postaram się zdobyć dla ciebie trochę wina, Sebastianie...}{}{5}{ni 3608, ch -19}{344}{}
+{334}{Och, te głupie rzeczy, o których ciągle marzymy! Chodźmy już, dobra?}{}{5}{}{}{re -5, fl 346}
+{336}{[Sebastian przygląda ci się przenikliwie, po czym się uśmiecha.] Hmm. Może to JA zachowuję się trochę nierozsądnie. Zapomnijmy o tym, co powiedziałem...}{[Sebastian przygląda ci się przenikliwie, po czym się uśmiecha.] Hmm. Może to JA zachowuję się trochę nierozsądnie. Zapomnijmy o tym, co powiedziałem...}{}{}{}{}
+{337}{E:}{}{5}{}{0}{}
+{338}{[Zabiera butelkę, wypijając ją jednym długim haustem.] Ach... Chodźmy już, dobra?}{[Zabiera butelkę, wypijając ją jednym długim haustem.] Ach... Chodźmy już, dobra?}{}{}{}{}
+{339}{Czyli znów do mnie dołączysz, Sebastianie?}{}{5}{}{376}{jo 0 378}
+{340}{E:}{}{5}{}{0}{}
+{344}{Im szybciej, przyjacielu, tym lepiej...}{Im szybciej, przyjaciółko, tym lepiej...}{}{}{}{}
+{345}{E:}{}{5}{}{0}{}
+{346}{Rozumiem. Cóż, przyjacielu, każdy z nas musi dokonywać własnych wyborów...}{Rozumiem. Cóż, przyjaciółko, każdy z nas musi dokonywać własnych wyborów...}{}{}{}{}
+{354}{Co mam dla ciebie zrobić?}{Co mam dla ciebie zrobić?}{}{}{}{}
+{355}{Odsuń się, Sebastianie.}{}{5}{}{0}{so}
+{356}{Podejdź trochę bliżej, Sebastianie.}{}{5}{}{0}{sc}
+{357}{Poczekaj chwilę...}{}{5}{wa 0}{365}{wa}
+{358}{Sebastianie, możesz już przestać czekać...}{}{5}{wa 1}{376}{uw 0 362}
+{359}{Najlepiej będzie, jeśli teraz zostawisz naszą grupę.}{}{5}{}{368}{lv}
+{360}{[Wstecz]}{}{5}{}{256}{}
+{362}{Chodźmy...}{Chodźmy...}{}{}{}{}
+{363}{E:}{}{5}{}{0}{}
+{365}{Poczekam tutaj przez chwilę, ale wracaj szybko...}{Poczekam tutaj przez chwilę, ale wracaj szybko...}{}{}{}{}
+{366}{E:}{}{5}{}{0}{}
+{368}{Rozumiem. Cóż, życzę ci szczęścia.}{Rozumiem. Cóż, życzę ci szczęścia.}{}{}{}{lf31 1}
+{369}{E:}{}{5}{}{0}{}
+{371}{Witaj, przyjacielu. Co cię tu sprowadza z powrotem?}{Witaj, przyjaciółko. Co cię tu sprowadza z powrotem?}{}{}{}{}
+{372}{Dołączysz do mnie?}{}{5}{}{376}{jo 0 378}
+{373}{Sebastianie, zdajesz się być na mnie zdenerwowany! Czy jest coś, co mogę dla ciebie zrobić?}{}{5}{re -20}{330}{}
+{374}{E:}{}{5}{}{0}{}
+{375}{Uch...}{}{-4}{}{}{fl 550}
+{376}{Czy coś jeszcze?}{Czy coś jeszcze?}{}{}{}{}
+{377}{E:}{}{5}{}{0}{}
+{378}{Tak, to wygląda na dobry pomysł. Chodźmy...}{Tak, to wygląda na dobry pomysł. Chodźmy...}{}{}{}{lf31 0}
+{379}{E:}{}{5}{}{0}{}
+{381}{Hmm. Kazałeś mi czekać na siebie dość długo, prawda?}{Hmm. Kazałaś mi czekać na siebie dość długo, prawda?}{}{}{}{}
+{382}{Przepraszam za to, Sebastianie. Dołączysz do mnie ponownie?}{}{5}{}{376}{jo 0 386}
+{383}{Sebastianie, zdajesz się być na mnie zdenerwowany! Czy jest coś, co mogę dla ciebie zrobić?}{}{5}{re -20}{330}{}
+{384}{E:}{}{5}{}{0}{}
+{385}{Uch...}{}{-4}{}{}{fl 550}
+{386}{Tak, w zasadzie jestem już gotowy...}{Tak, w zasadzie jestem już gotowy...}{}{}{}{}
+{387}{E:}{}{1}{}{0}{}
+{388}{Zamglone Wzgórza... małe górnicze miasteczko. O ile wiem, niewiele się tu dzieje...}{Zamglone Wzgórza... małe górnicze miasteczko. O ile wiem, niewiele się tu dzieje...}{}{}{}{}
+{389}{K:}{}{1}{}{256}{}
+{390}{E:}{}{1}{}{0}{}
+{392}{To Tarant. Miasto ma większość tego, czego mógłbyś potrzebować... dobre miejsce dla technologa. [Sebastian uśmiecha się ponuro.] I zawsze pełno tu roboty dla człowieka, który nie boi się trochę pobrudzić sobie rąk...}{To Tarant. Miasto ma większość tego, czego mogłabyś potrzebować... dobre miejsce dla technologa. [Sebastian uśmiecha się ponuro.] I zawsze pełno tu roboty dla człowieka, który nie boi się trochę pobrudzić sobie rąk...}{}{}{}{}
+{393}{K:}{}{1}{}{256}{}
+{394}{E:}{}{1}{}{0}{}
+{396}{To jest Czarnokorzeń. Uważaj tu lepiej na siebie... wielu pijanych marynarzy, którzy nie mają do roboty nic poza wszczynaniem bójek. Jeśli szukasz jakichś informacji, to zawsze najlepiej rozpoczynać poszukiwania w dokach, a dokładniej w Tawernie pod Kwaśnym Skorupiakiem.}{To jest Czarnokorzeń. Uważaj tu lepiej na siebie... wielu pijanych marynarzy, którzy nie mają do roboty nic poza wszczynaniem bójek. Jeśli szukasz jakichś informacji, to zawsze najlepiej rozpoczynać poszukiwania w dokach, a dokładniej w Tawernie pod Kwaśnym Skorupiakiem.}{}{}{}{}
+{397}{K:}{}{1}{}{256}{}
+{398}{E:}{}{1}{}{0}{}
+{400}{Stillwater? Wytwarzają tu dobrą broń... tyle wiem. A ktoś taki jak ja zawsze szuka dobrej broni...}{Stillwater? Wytwarzają tu dobrą broń... tyle wiem. A ktoś taki jak ja zawsze szuka dobrej broni...}{}{}{}{}
+{401}{K:}{}{1}{}{256}{}
+{402}{E:}{}{1}{}{0}{}
+{405}{Co wiem o Thanatos? Czegóż o nim nie wiem, stary druhu? Nieznane lądy, złowrogie ludożerne bestie i więcej mitów i legend niż u jakiegoś przeklętego elfiego historyka! Ha HA! Nie ma miejsca, w którym wolałbym być!}{Co wiem o Thanatos? Czegóż o nim nie wiem, proszę pani? Nieznane lądy, złowrogie ludożerne bestie i więcej mitów i legend niż u jakiegoś przeklętego elfiego historyka! Ha HA! Nie ma miejsca, w którym wolałbym być!}{}{}{}{}
+{406}{K:}{}{1}{}{256}{}
+{407}{E:}{}{1}{}{0}{}
+{541}{Thanatos? Niewiele, poza tym, że uchodzi za bodaj najniebezpieczniejsze miejsce na świecie. Nie stronię od bójek, ale niespecjalnie cieszę się na wizytę tam...}{Thanatos? Niewiele, poza tym, że uchodzi za bodaj najniebezpieczniejsze miejsce na świecie. Nie stronię od bójek, ale niespecjalnie cieszę się na wizytę tam...}{}{}{}{}
+{542}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{256}{}
+{543}{E:}{}{1}{}{0}{}
+{545}{A jak myślisz, co zrobimy? Wyłączymy tę grę i pójdziemy spać! Czasami się nad tobą zastanawiam...}{A jak myślisz, co zrobimy? Wyłączymy tę grę i pójdziemy spać! Czasami się nad tobą zastanawiam...}{}{}{}{}
+{546}{Jeszcze jedna czy dwie sprawy...}{}{5}{}{256}{}
+{547}{E:}{}{1}{}{0}{}
+{550}{[Sebastian spogląda na ciebie surowo, z dezaprobatą dla twojego obecnego stanu umysłu.]}{[Sebastian spogląda na ciebie surowo, z dezaprobatą dla twojego obecnego stanu umysłu.]}{}{}{}{}
+

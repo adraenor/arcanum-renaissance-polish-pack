@@ -1,0 +1,54 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Przysyła mnie Muggs. Powiedział, że masz zapłacić, albo jesteś trupem.}{}{5}{qu1084 2, re41}{21}{}
+{3}{Stul gębę. Mam odebrać pieniądze dla Muggsa.}{}{5}{qu1084 2, re-40}{21}{}
+{4}{W:}{}{5}{qu1084 0, re41}{61}{}
+{5}{Proszę mi wybaczyć, panie. Nie było moim zamiarem przeszkadzać.}{}{5}{qu1084 0, re-40, ch-14}{71}{}
+{6}{Co powiedziałeś?}{}{5}{qu1084 0, re-40, ch15}{81}{}
+{7}{Ja tu przyjść po piniondze dla Muggy'ego.}{}{-4}{qu1084 2}{21}{}
+{8}{Nie podobasz mi się ani ty, ani twoje zachowanie. Muszę ci teraz przyłożyć.}{}{5}{re-40}{0}{co}
+{9}{Ja cię zbić dla zabawa.}{}{-4}{re-40}{0}{co}
+{10}{E:}{}{1}{}{0}{}
+{21}{Bogowie! Miejcie nade mną litość! Jestem chory i biedny. Wszystko, co mam, to 25 monet, a przymieramy głodem!}{Bogowie! Miejcie nade mną litość! Jestem chory i biedny. Wszystko, co mam, to 25 monet, a przymieramy głodem!}{}{}{}{}
+{22}{Jaka szkoda. Dawaj pieniądze, inaczej muszę cię zabić.}{}{5}{}{31}{}
+{23}{Jeżeli dasz mi te 25 monet, to zapłacę resztę.}{}{5}{}{41}{re+10}
+{24}{Nie przejmuj się tak, spłacę za ciebie ten dług.}{}{5}{}{51}{re+15, al+50}
+{25}{Dawać piniondz albo ja cię zabić.}{}{-4}{}{31}{}
+{26}{Dać mi 25. Ja zapłacić reszta.}{}{-4}{}{41}{re+10}
+{27}{Nie martwić sie. Ja zapłacić za ciebie.}{}{-4}{}{51}{re+15, al+50}
+{29}{Ja tu wrócić.}{}{-4}{}{0}{lf2 1}
+{30}{Wrócę po pieniądze później.}{}{5}{}{0}{lf2 1}
+{31}{Ale ja ich nie mam!}{Ale ja ich nie mam!}{}{}{}{}
+{32}{Przykro mi. Muszę cię teraz zabić. To nic osobistego, taką mam pracę.}{}{5}{}{0}{fl 56 ,co}
+{33}{Jeżeli dasz mi te 25 monet, ja zapłacę resztę.}{}{5}{}{41}{re+10}
+{34}{Nie przejmuj się tak, spłacę za ciebie ten dług.}{}{5}{}{51}{re+15, al+50}
+{35}{Ja być przykro. Ja cie tera zabić.}{}{-4}{}{0}{fl 56 ,co}
+{37}{Dać mi 25. Ja zapłacić reszta.}{}{-4}{}{41}{re+10}
+{38}{Nie martwić sie. Ja zapłacić za ciebie.}{}{-4}{}{51}{re+15, al+50}
+{39}{Ja tu wrócić.}{}{-4}{}{0}{lf2 1}
+{40}{Wrócę po pieniądze później.}{}{5}{}{0}{lf2 1}
+{41}{Och, niech bogowie pana błogosławią! Proszę, niech pan weźmie. Proszę się nie martwić, znajdę jakiś sposób, żeby wyżywić moją rodzinę.}{Och, niech bogowie panią błogosławią! Proszę, niech pani weźmie. Proszę się nie martwić, znajdę jakiś sposób, żeby wyżywić moją rodzinę.}{}{}{}{}
+{42}{Lepiej, żeby to się więcej nie powtórzyło. Następnym razem nie będziesz miał tyle szczęścia.}{}{5}{}{51}{$$25, al+10}
+{43}{Zatrzymaj swoje pieniądze, zapłacę za ciebie.}{}{5}{}{51}{re+10, al+50}
+{44}{Dość mam twojego biadolenia. Jednak cię zabiję.}{}{5}{}{0}{fl 56 ,co}
+{45}{Dobra. Cześć.}{}{-4}{}{51}{$$25, al+10}
+{46}{Ja zapłacić wszystko za ciebie.}{}{-4}{}{51}{re+10, al+50}
+{47}{Ja zmienić zdanie. Ty umrzeć.}{}{-4}{}{0}{fl 56 ,co}
+{51}{[Upada na ziemię i zaczyna całować cię w rękę.] Dziękuję! Dziękuję!}{[Upada na ziemię i zaczyna całować cię w rękę.] Dziękuję! Dziękuję!}{}{}{}{gf2171 1}
+{52}{E:}{}{1}{}{0}{}
+{56}{Proszę, nie! Oszczędź mnie!}{Proszę, nie! Oszczędź mnie!}{}{}{}{}
+{61}{Na imię mi Larrs. Czego ode mnie chcesz?}{Na imię mi Larrs. Czego ode mnie chcesz?}{}{}{}{}
+{62}{Niczego. Po prostu podróżuję. Do widzenia.}{}{5}{}{0}{}
+{63}{Nic. Cześć.}{}{-4}{}{0}{}
+{71}{Więc odejdź stąd, głupku!}{Więc odejdź stąd, głupia!}{}{}{}{}
+{72}{No dobrze, już sobie idę.}{}{5}{}{0}{}
+{73}{Dobra.}{}{-4}{}{0}{}
+{74}{Najpierw muszę cię dotkliwie pobić.}{}{5}{}{0}{co}
+{75}{Ja cię porządnie ubić.}{}{-4}{}{0}{co}
+{81}{Och, eem, nic, to znaczy, jak się pan dzisiaj miewa?}{Och, eem, nic, to znaczy, jak się pani dzisiaj miewa?}{}{}{}{}
+{82}{W:}{}{1}{}{61}{}
+{83}{E:}{}{1}{}{0}{}
+{90}{Wróciłeś po pieniądze?}{Wróciłaś po pieniądze?}{}{}{}{}
+{91}{Y:}{}{1}{}{31}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Bardzo panu dziękuję za pomoc.}{Bardzo pani dziękuję za pomoc.}{}{}{}{}
+

@@ -1,0 +1,45 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Proszę pana, czy mogę zadać pytanie?}{}{5}{re-40, gf2678 0}{11}{}
+{3}{Czy mogę pana o coś zapytać?}{}{5}{re41, gf2678 0}{29}{}
+{4}{Uch... ja o coś zapytać... proooszę?}{}{-4}{re-40, gf2678 0}{11}{}
+{5}{Eee... ja o coś zapytać?}{}{-4}{re41, gf2678 0}{29}{}
+{6}{Co z tym szkoleniem?}{}{5}{gf2678 1, sk5 9, tr5 1, tr5 -1}{62}{}
+{7}{Uch... ja dostać szkolenie?}{}{-4}{gf2678 1, sk5 9, tr5 1, tr5 -1}{62}{}
+{8}{Jesteś wolny!}{}{5}{gf2678 1, sk5 -8, tr5 -1}{-2}{}
+{9}{Uch... ty być wolny!}{}{-4}{gf2678 1, sk5 -8, tr5 -1}{-2}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Cóż, nie wiem, czego możesz ode mnie chcieć, ale mów...}{Cóż, nie wiem, czego możesz ode mnie chcieć, ale mów...}{}{}{}{}
+{12}{Za co siedzisz?}{}{5}{}{40}{}
+{13}{Uch... Dlaczemu tu siedzisz?}{}{-4}{}{40}{}
+{14}{}{}{}{}{}{}
+{16}{F:}{}{1}{}{0}{}
+{29}{Oczywiście, proszę pana. Co mogę dla pana zrobić?}{Oczywiście, proszę pani. Co mogę dla pani zrobić?}{}{}{}{}
+{30}{Ciekawi mnie, za co tu siedzisz.}{}{5}{}{40}{}
+{31}{Uch... Dlaczemu tu siedzisz?}{}{-4}{}{40}{}
+{32}{}{}{}{}{}{}
+{34}{F:}{}{1}{}{0}{}
+{40}{Powiedzmy, że czasem moje palce żyją własnym życiem, gdy chodzi o cudzą własność...}{Powiedzmy, że czasem moje palce żyją własnym życiem, gdy chodzi o cudzą własność...}{}{}{}{}
+{41}{Ojej!}{}{1}{sk5 -8, tr5 -1}{}{fl 46}
+{42}{Ha, znasz się na kradzieży kieszonkowej, prawda?}{}{5}{sk5 9, tr5 1, tr5 -1}{47}{}
+{43}{Uch... ty dobry kieszonkowiec?}{}{-4}{sk5 9, tr5 1, tr5 -1}{47}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Rozumiem. Cóż, obawiam się, że nie mam panu nic więcej do powiedzenia. Do widzenia.}{Rozumiem. Cóż, obawiam się, że nie mam pani nic więcej do powiedzenia. Do widzenia.}{}{}{}{}
+{47}{Czy się znam? I to jak... Powiedz, czy przypadkiem nie szukasz szkolenia na eksperta w mojej szczególnej "dziedzinie"?}{Czy się znam? I to jak... Powiedz, czy przypadkiem nie szukasz szkolenia na eksperta w mojej szczególnej "dziedzinie"?}{}{}{}{}
+{48}{Chcę zostać ekspertem w dziedzinie kradzieży kieszonkowej...}{}{5}{}{51}{}
+{49}{Uch... taak. Ja chcieć być ekspert od kradzież kieszonkowa.}{}{-4}{}{51}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{W takim razie mam dla ciebie propozycję. Wpłacisz za mnie kaucję i wydostaniesz mnie z tego paskudnego miejsca, a ja cię wyszkolę. I co ty na to?}{W takim razie mam dla ciebie propozycję. Wpłacisz za mnie kaucję i wydostaniesz mnie z tego paskudnego miejsca, a ja cię wyszkolę. I co ty na to?}{}{}{}{gf2679 1}
+{52}{Zastanowię się nad tym.}{}{5}{}{0}{}
+{53}{Z kim mam porozmawiać?}{}{5}{}{57}{}
+{54}{Uch... ja pomyśleć.}{}{-4}{}{0}{}
+{55}{Z kim ja mieć rozmawiać?}{}{-4}{}{57}{}
+{56}{F:}{}{1}{}{0}{}
+{57}{Musisz porozmawiać z naczelnikiem. Przyjdź do mnie, gdy już wpłacisz kaucję. Wtedy cię wyszkolę.}{Musisz porozmawiać z naczelnikiem. Przyjdź do mnie, gdy już wpłacisz kaucję. Wtedy cię wyszkolę.}{}{}{}{}
+{58}{Wkrótce wrócę.}{}{5}{}{0}{}
+{59}{Uch... ja wrócić.}{}{-4}{}{0}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Hej! Bardzo panu dziękuję!}{Hej! Bardzo pani dziękuję!}{}{}{}{}
+{62}{Bardzo ci dziękuję, @pcname@! [Przez chwilę pokazuje ci techniki, których wcześniej nie widziałeś.] Dobrze. Osiągasz teraz poziom ekspercki w Kradzieży Kieszonkowej. Muszę ruszać. Jeszcze raz dziękuję.}{Bardzo ci dziękuję, @pcname@! [Przez chwilę pokazuje ci techniki, których wcześniej nie widziałaś.] Dobrze. Osiągasz teraz poziom ekspercki w Kradzieży Kieszonkowej. Muszę ruszać. Jeszcze raz dziękuję.}{}{}{}{tr5 2}
+{63}{Żegnaj, Guido.}{}{5}{}{-3}{}
+{64}{Uch... Na-ra.}{}{-4}{}{-3}{}
+

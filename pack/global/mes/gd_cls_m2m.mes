@@ -1,0 +1,4767 @@
+// These are class-based NPC messages, said by male NPC's to male PC's
+
+// Asking for money messages start at 1000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{1000}{To będzie kosztowało %d monet. Jesteś zainteresowany?}
+{1001}{Nic nie jest za darmo. Zapłacisz %d monet?}
+{1002}{Potrzebuję %d monet, żeby spełnić tę prośbę. Czy ci to odpowiada?}
+{1003}{Przykro mi, że muszę o to prosić, ale mogę panu pomóc za %d monet. Czy ta opłata panu odpowiada?}
+{1004}{Niestety, najpierw sprawy finansowe... Czy masz %d monet?}
+{1005}{Czy zgadzasz się zapłacić %d monet?}
+
+
+// priest
+{1050}{Czy przekazałbyś najpierw %d monet?}
+{1051}{Ci, do których wznoszę modły, żądają za to %d monet. Niewielka to suma, nieprawdaż?}
+{1052}{Moja pomoc będzie cię kosztowała jedynie %d monet. Czy ci to odpowiada?}
+{1053}{Oczywiście, bracie. Czy %d monet jest odpowiednią ceną?}
+{1054}{Oczywiście. Wystarczy ofiara w wysokości %d monet. Czy ci to odpowiada?}
+{1055}{Z pewnością, za %d monet. Czy ci to odpowiada?}
+{1056}{Da się to zrobić za ofiarę w wysokości %d monet. Jesteś zainteresowany?}
+{1057}{%d monet i sprawa będzie załatwiona. Co ty na to?}
+
+// wizard
+{1100}{To będzie kosztowało %d monet. Jesteś zainteresowany?}
+{1101}{Nic nie jest za darmo. Zapłacisz %d monet?}
+{1102}{Żeby spełnić tę prośbę, będę potrzebować %d monet. Czy ci to odpowiada?}
+{1103}{Przykro mi, że muszę o to prosić, ale mogę panu pomóc za %d monet. Czy ta opłata panu odpowiada?}
+{1104}{Niestety, najpierw sprawy finansowe... Czy masz %d monet?}
+{1105}{Czy zgadzasz się zapłacić %d monet?}
+
+// technologist
+{1150}{To będzie kosztować %d monet. Jesteś zainteresowany?}
+{1151}{To będzie trochę kosztowało. %d monet to uczciwa cena, prawda?}
+{1152}{Mogę pomóc za %d monet. Nadal jesteś zainteresowany?}
+{1153}{Mogę to zrobić, oczywiście za drobną opłatą. %d monet. Zgoda?}
+{1154}{Zapłacisz %d monet za moją pomoc?}
+{1155}{Czy zgodzisz się zapłacić %d monet?}
+{1156}{Wystarczy zapłacić %d monet. To więcej niż uczciwa cena, prawda?}
+
+
+// shopkeeper
+{1200}{Cena wynosi %d monet. Czy ci to odpowiada?}
+{1201}{Mogę to zrobić za %d monet. To okazyjna cena, prawda?}
+{1202}{Mogę pomóc za %d monet, dobry obywatelu. Co ty na to?}
+{1203}{Mogę to zapewnić za jedyne %d monet. Nadal jest pan zainteresowany?}
+{1204}{Cena transakcji wyniesie %d monet. Zgadza się pan na tę sumę?}
+{1205}{To kosztuje jedynie %d monet. To więcej niż uczciwa cena, prawda?}
+{1206}{Mogę to zrobić, ale będzie kosztować %d monet. Czy ci to odpowiada?}
+{1207}{Cena wyniesie %d monet. Co ty na to?}
+{1208}{Oczywiście, mogę to zrobić za %d monet. Jest pan zainteresowany?}
+
+
+
+// guard
+{1250}{Najpierw poproszę o %d monet. To więcej niż uczciwa cena, prawda?}
+{1251}{Najpierw będę potrzebować %d monet. Jest pan nadal zainteresowany?}
+{1252}{Najpierw chcę %d monet. Co ty na to?}
+{1253}{Tutaj kosztuje to %d monet. Zgoda?}
+{1254}{Najpierw %d monet, szanowny panie. Zgoda?}
+{1255}{%d monet, a ci pomogę, zgoda?}
+{1256}{%d monetek?}
+{1257}{Wystarczy zapłacić %d monet. Co ty na to?}
+
+
+// city_dweller
+{1300}{Najpierw poproszę o %d monet. To więcej niż uczciwa cena, prawda?}
+{1301}{To kosztowałoby dokładnie %d monet. Masz tyle?}
+{1302}{To będzie kosztować %d monet. Jesteś zainteresowany?}
+{1303}{To będzie trochę kosztowało. %d monet to uczciwa cena, prawda?}
+{1304}{Mogę pomóc za %d monet. Nadal jesteś zainteresowany?}
+{1305}{Mogę to zrobić, oczywiście za drobną opłatą. %d monet. Czy ci to odpowiada?}
+{1306}{Zapłacisz %d monet za moją pomoc?}
+{1307}{Czy zgadzasz się zapłacić %d monet?}
+{1308}{Wystarczy zapłacić %d monet. To więcej niż uczciwa cena, prawda?}
+
+// villager
+{1350}{Czy możesz dać mi %d monet za pomoc w tej sprawie?}
+{1351}{To kosztowałoby dokładnie %d monet. Masz tyle?}
+{1352}{To będzie kosztować %d monet. Jest panicz zainteresowany?}
+{1353}{To będzie trochę kosztowało. %d monet to chyba uczciwa cena?}
+{1354}{Mogę pomóc za %d monet. Jest panicz nadal zainteresowany?}
+{1355}{Mogę to zrobić, oczywiście za drobną opłatą. %d monet. Czy ci to odpowiada?}
+{1356}{Zapłacisz %d monet za moją pomoc?}
+{1357}{Czy zgodzi się panicz zapłacić %d monet?}
+{1358}{Wystarczy zapłacić %d monet. To więcej niż uczciwa cena, prawda?}
+
+// beggar
+{1400}{Czy możesz dać mi %d monet za pomoc w tej sprawie?}
+{1401}{%d monet na pomoc mojej rodzinie?}
+{1402}{Och, doprawdy! Jeśli tylko dasz %d monet. Zgoda?}
+{1403}{Ależ oczywiście, paniczu. Poproszę o %d monet.}
+{1404}{Panie, w pana przypadku wystarczy zapłacić za to %d monet.}
+{1405}{Z całą przyjemnością, proszę pana. Za %d monet.}
+{1406}{Ależ oczywiście, paniczu. Za %d monet.}
+{1407}{Da się to zrobić za %d monet, proszę pana.}
+{1408}{Pomogę paniczowi za %d monet.}
+
+// thief
+{1450}{Czy możesz dać mi %d monet za pomoc w tej sprawie?}
+{1451}{To kosztowałoby dokładnie %d monet. Masz tyle?}
+{1452}{To będzie kosztować %d monet. Jesteś zainteresowany?}
+{1453}{To będzie trochę kosztowało. %d monet to uczciwa cena, prawda?}
+{1454}{Mogę pomóc za %d monet. Nadal jesteś zainteresowany?}
+{1455}{Mogę to zrobić, oczywiście za drobną opłatą. %d monet. Czy ci to odpowiada?}
+{1456}{Zapłacisz %d monet za moją pomoc?}
+{1457}{Czy zgadzasz się zapłacić %d monet?}
+{1458}{Wystarczy zapłacić %d monet. To więcej niż uczciwa cena, prawda?}
+
+// bandit
+{1500}{Czy możesz dać mi %d monet za pomoc w tej sprawie?}
+{1501}{To kosztowałoby dokładnie %d monet. Masz tyle?}
+{1502}{To będzie kosztować %d monet. Jesteś zainteresowany?}
+{1503}{To będzie trochę kosztowało. %d monet to uczciwa cena, prawda?}
+{1504}{Mogę pomóc za %d monet. Nadal jesteś zainteresowany?}
+{1505}{Mogę to zrobić, oczywiście za drobną opłatą. %d monet. Czy ci to odpowiada?}
+{1506}{Zapłacisz %d monet za moją pomoc?}
+{1507}{Czy zgadzasz się zapłacić %d monet?}
+{1508}{Wystarczy zapłacić %d monet. To więcej niż uczciwa cena, prawda?}
+
+
+// Not enough money messages start at 2000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{2000}{Nie masz dość monet.}
+{2001}{Nie masz dość monet.}
+{2002}{To zdecydowanie za mało monet.}
+{2003}{Nie masz wymaganej liczby monet.}
+{2004}{Cena jest stanowczo za wysoka na stan twoich finansów.}
+{2005}{Nie jesteś w stanie wyłożyć wymaganej liczby monet.}
+{2006}{Moja cena jest dla ciebie zbyt wysoka.}
+{2007}{Pokazujesz stanowczo za mało monet.}
+{2008}{Twój brak funduszy wkrótce zakończy tę rozmowę.}
+{2009}{Moja cena jest stanowczo wyższa od sumy, jaką dysponujesz.}
+{2010}{Oczywiście zdajesz sobie sprawę z braku funduszy?}
+{2011}{Nie masz koniecznej ilości pieniędzy.}
+
+// priest
+{2050}{Obawiam się, że masz za mało.}
+{2051}{Nie masz dość monet.}
+{2052}{To zdecydowanie za mało monet.}
+{2053}{Nie masz pieniędzy na zwyczajową ofiarę.}
+{2054}{Ofiara zdecydowanie przekracza twoje możliwości finansowe.}
+{2055}{Nie masz wymaganej liczby monet.}
+{2056}{Nie masz odpowiedniej sumy na ofiarę.}
+{2057}{Nie masz pieniędzy na ofiarę?}
+{2058}{Monet, które ofiarowujesz, jest zdecydowanie za mało.}
+{2059}{Proszę, wróć, gdy zdobędziesz wymaganą liczbę monet.}
+{2060}{Proponowana przez ciebie ofiara jest zdecydowanie niewystarczająca.}
+{2061}{Ofiara przekracza zawartość twojej sakiewki.}
+
+// wizard
+{2100}{Widzę, że nie stać cię, by zapłacić.}
+{2101}{Nie. Nie mogę zignorować faktu, że masz za mało monet.}
+{2102}{To zdecydowanie za mało monet.}
+{2103}{Masz stanowczo za mało monet. Nie mogę nic dla ciebie zrobić.}
+{2104}{Twoje fundusze stanowczo nie wystarczą na to zadanie.}
+{2105}{Nie masz wymaganej ilości pieniędzy.}
+{2106}{Nie masz nawet tej drobnej kwoty, którą uzgodniliśmy.}
+{2107}{Masz zdecydowanie za mało monet.}
+{2108}{Nie masz wymaganej liczby monet.}
+{2109}{Muszę stwierdzić, że nie masz wymaganych monet.}
+{2110}{Moja cena przerasta sumę, którą dysponujesz.}
+{2111}{Zdajesz sobie sprawę, że nie jesteś w stanie sprostać mojej cenie?}
+
+// technologist
+{2150}{Brak ci pieniędzy.}
+{2151}{Nie mogę zignorować faktu, że nie masz dość pieniędzy na zapłatę.}
+{2152}{To zdecydowanie za mało pieniędzy.}
+{2153}{Masz bez wątpienia za mało monet. Nic nie mogę dla ciebie zrobić.}
+{2154}{Twoje fundusze stanowczo nie wystarczą.}
+{2155}{Cena wyraźnie przekracza kwotę, którą możesz zgromadzić.}
+{2156}{Nie sposób nie zauważyć, że nie masz wymaganej kwoty.}
+{2157}{Doprawdy nie dasz rady tyle zapłacić.}
+{2158}{Masz bez wątpienia zbyt mało monet.}
+{2159}{Zdajesz sobie sprawę, że nie jesteś w stanie opłacić mych usług?}
+{2160}{Moja cena przerasta sumę, którą dysponujesz.}
+{2161}{Nie stać cię na minimalną opłatę, którą pobieram.}
+
+// shopkeeper
+{2200}{Nie starczy panu pieniędzy, by zapłacić.}
+{2201}{Nie mogę przyjąć tych groszy, które mi pan proponuje jako zapłatę.}
+{2202}{To zdecydowanie za mało pieniędzy.}
+{2203}{Brakuje ci mnóstwa pieniędzy. Nic nie mogę dla ciebie zrobić.}
+{2204}{Twoje fundusze stanowczo nie wystarczą.}
+{2205}{Nie ma pan kwoty, jakiej wymagam.}
+{2206}{Moja cena przewyższa to, czym pan dysponuje.}
+{2207}{Brakuje panu monet.}
+{2208}{Nie mogę przyjąć tej marnej zapłaty, którą mi pan oferuje.}
+{2209}{Masz za mało monet.}
+{2210}{Wygląda na to, że brakuje panu gotówki.}
+{2211}{Nie ma pan koniecznej ilości pieniędzy.}
+{2212}{To kosztuje więcej, niż może pan zapłacić.}
+{2213}{Nie starczy panu pieniędzy.}
+{2214}{Chyba zdaje sobie pan sprawę, że brakuje panu do żądanej kwoty?}
+
+// guard
+{2250}{Nie ma pan dość pieniędzy.}
+{2251}{Nie mogę przyjąć tej marnej sumy, którą oferuje pan jako zapłatę.}
+{2252}{Nie ma pan dość monet w dłoni.}
+{2253}{Ma pan zdecydowanie za mało gotówki. Nic nie mogę dla pana zrobić.}
+{2254}{Pańskie fundusze absolutnie nie wystarczą.}
+{2255}{Nie ma pan sumy, której żądam.}
+{2256}{To bez wątpienia więcej, niż może pan legalnie wydać.}
+{2257}{Oferuje pan za mało na zapłatę.}
+{2258}{Pańskich monet jest za mało i nie spełnią swojego celu.}
+{2259}{Nie ma pan tyle, ile żądam.}
+{2260}{Chyba zdaje pan sobie sprawę, jak bardzo brakuje panu pieniędzy?}
+{2261}{Nie ma pan tyle w sakiewce.}
+
+// city_dweller
+{2300}{Nie starczy ci pieniędzy.}
+{2301}{Oferujesz mi za mało monet.}
+{2302}{Masz za mało monet.}
+{2303}{Twoje fundusze są niewystarczające.}
+{2304}{Twoich monet jest zdecydowanie za mało.}
+{2305}{Ta kwota przekracza to, czym dysponujesz.}
+{2306}{Najpierw musisz mieć uzgodnioną kwotę.}
+{2307}{Nie masz sumy, jakiej potrzebuję.}
+{2308}{Chyba zdajesz sobie sprawę, że nie masz na zapłatę?}
+
+// villager
+{2350}{Ma panicz za mało pieniędzy.}
+{2351}{Ma pan za mało pieniędzy.}
+{2352}{Nie starczy paniczowi pieniędzy.}
+{2353}{Nie ma panicz pieniędzy.}
+{2354}{Brakuje panu pieniędzy.}
+{2355}{To dla panicza za dużo.}
+{2356}{Nie ma panicz uzgodnionej kwoty.}
+{2357}{Nie ma pan tyle pieniędzy, ile chcę.}
+{2358}{Nie ma pan czym zapłacić.}
+{2359}{Ma pan lekką sakiewkę.}
+
+// beggar
+{2400}{Ma panicz za mało pieniędzy.}
+{2401}{Jeśli panicz nie może zapłacić, to ja nie mogę pomóc.}
+{2402}{Nie ma panicz pieniędzy.}
+{2403}{Brakuje paniczowi monet.}
+{2404}{Za mało trochę tych monet.}
+{2405}{Za mało tych monet, paniczu.}
+{2406}{Chętnie pomogę, gdy tylko rzucisz mi dość monet.}
+{2407}{To za dużo dla panicza.}
+{2408}{Nie ma panicz tyle, na ile się ugodziliśmy.}
+{2409}{Nie ma panicz tyle pieniędzy, ile trzeba.}
+{2410}{Nie ma panicz czym zapłacić.}
+{2411}{Paniczowi już dno w sakiewce widać.}
+
+// thief
+{2450}{Nie masz przy sobie tylu monet.}
+{2451}{Bądźmy poważni, to zdecydowanie za mało monet.}
+{2452}{Moja cena jest zdecydowanie większa niż to, co masz teraz przy sobie.}
+{2453}{Nie masz wymaganej liczby monet.}
+{2454}{Masz przy sobie zdecydowanie za mało monet.}
+{2455}{Nie radzę próbować mnie oszukać przy zapłacie!}
+{2456}{Ta suma to więcej, niż masz.}
+{2457}{Brakuje ci do żądanej przeze mnie kwoty.}
+{2458}{Zdajesz sobie sprawę z tego, jak mało masz pieniędzy?}
+{2459}{Twoja sakiewka jest zbyt lekka.}
+
+// bandit
+{2500}{Nie masz jak zapłacić.}
+{2501}{Nie masz przy sobie tylu monet.}
+{2502}{To za mało!}
+{2503}{Potrzebuję więcej, niż możesz mi dać.}
+{2504}{Nie! Monety, które próbujesz mi wcisnąć, nie wystarczą!}
+{2505}{Masz za mało monet, żeby mnie zainteresować.}
+{2506}{Nie próbuj mnie oszukać przy zapłacie!}
+{2507}{Kłamco! Nie masz czym zapłacić!}
+{2508}{Nie starczy ci pieniędzy.}
+{2509}{Nie wystarczy ci pieniędzy, żeby zapłacić.}
+{2510}{Brakuje ci do żądanej przeze mnie kwoty.}
+{2511}{Brak ci monet.}
+{2512}{Nie masz pieniędzy.}
+
+
+// Offers to train a beginner cannot 3000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{3000}{Jakiego typu szkolenia szukasz?}
+{3001}{Oczywiście. W czym chcesz się szkolić?}
+{3002}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3003}{Jaki rodzaj szkolenia cię interesuje?}
+{3004}{Oczywiście. W czym chcesz się szkolić?}
+{3005}{Jakiego typu szkolenia szukasz?}
+{3006}{Jakiego rodzaju szkolenia szukasz?}
+{3007}{Jaki rodzaj szkolenia cię interesuje?}
+{3008}{Jakiego typu szkolenia szukasz?}
+
+// priest
+{3050}{Jakiego typu szkolenia szukasz?}
+{3051}{Oczywiście. W czym chcesz się szkolić?}
+{3052}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3053}{Jaki rodzaj szkolenia cię interesuje?}
+{3054}{Oczywiście. W czym chcesz się szkolić?}
+{3055}{Jakiego typu szkolenia szukasz?}
+{3056}{Jakiego rodzaju szkolenia szukasz?}
+{3057}{Jaki rodzaj szkolenia cię interesuje?}
+{3058}{Jakiego typu szkolenia szukasz?}
+
+// wizard
+{3100}{Jakiego typu szkolenia szukasz?}
+{3101}{Oczywiście. W czym chcesz się szkolić?}
+{3102}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3103}{Jaki rodzaj szkolenia cię interesuje?}
+{3104}{Oczywiście. W czym chcesz się szkolić?}
+{3105}{Jakiego typu szkolenia szukasz?}
+{3106}{Jakiego rodzaju szkolenia szukasz?}
+{3107}{Jaki rodzaj szkolenia cię interesuje?}
+{3108}{Jakiego typu szkolenia szukasz?}
+
+// technologist
+{3150}{Jakiego typu szkolenia szukasz?}
+{3151}{Oczywiście. W czym chcesz się szkolić?}
+{3152}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3153}{Jaki rodzaj szkolenia cię interesuje?}
+{3154}{Oczywiście. W czym chcesz się szkolić?}
+{3155}{Jakiego typu szkolenia szukasz?}
+{3156}{Jakiego rodzaju szkolenia szukasz?}
+{3157}{Jaki rodzaj szkolenia cię interesuje?}
+{3158}{Jakiego typu szkolenia szukasz?}
+
+// shopkeeper
+{3200}{Jakiego typu szkolenia pan szuka?}
+{3201}{Oczywiście. W czym chce się pan szkolić?}
+{3202}{Ależ oczywiście. Jakiego rodzaju szkolenia pan szuka?}
+{3203}{Jaki rodzaj szkolenia pana interesuje?}
+{3204}{Oczywiście. W czym chce się pan szkolić?}
+{3205}{Jakiego typu szkolenia pan szuka?}
+{3206}{Jakiego rodzaju szkolenia pan szuka?}
+{3207}{Jaki rodzaj szkolenia pana interesuje?}
+{3208}{Jakiego typu szkolenia pan szuka?}
+
+// guard
+{3250}{Jakiego typu szkolenia pan szuka?}
+{3251}{Oczywiście. W czym chce się pan szkolić?}
+{3252}{Ależ oczywiście. Jakiego rodzaju szkolenia pan szuka?}
+{3253}{Jaki rodzaj szkolenia pana interesuje?}
+{3254}{Oczywiście. W czym chce się pan szkolić?}
+{3255}{Jakiego typu szkolenia pan szuka?}
+{3256}{Jakiego rodzaju szkolenia pan szuka?}
+{3257}{Jaki rodzaj szkolenia pana interesuje?}
+{3258}{Jakiego typu szkolenia pan szuka?}
+
+// city_dweller
+{3300}{Jakiego typu szkolenia szukasz?}
+{3301}{Oczywiście. W czym chcesz się szkolić?}
+{3302}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3303}{Jaki rodzaj szkolenia cię interesuje?}
+{3304}{Oczywiście. W czym chcesz się szkolić?}
+{3305}{Jakiego typu szkolenia szukasz?}
+{3306}{Jakiego rodzaju szkolenia szukasz?}
+{3307}{Jaki rodzaj szkolenia cię interesuje?}
+{3308}{Jakiego typu szkolenia szukasz?}
+
+// villager
+{3350}{Jakiego typu szkolenia szukasz?}
+{3351}{Oczywiście. W czym chce się panicz szkolić?}
+{3352}{Ależ oczywiście. Jakiego rodzaju szkolenia panicz szuka?}
+{3353}{Jaki rodzaj szkolenia cię interesuje?}
+{3354}{Oczywiście. W czym chce się panicz szkolić?}
+{3355}{Jakiego typu szkolenia szukasz?}
+{3356}{Jakiego rodzaju szkolenia szukasz?}
+{3357}{Jaki rodzaj szkolenia cię interesuje?}
+{3358}{Jakiego typu szkolenia szukasz?}
+
+// beggar
+{3400}{Jakiego typu szkolenia szukasz?}
+{3401}{Oczywiście. W czym chce się panicz szkolić?}
+{3402}{Ależ oczywiście. Jakiego rodzaju szkolenia panicz szuka?}
+{3403}{Jaki rodzaj szkolenia cię interesuje?}
+{3404}{Oczywiście. W czym chce się panicz szkolić?}
+{3405}{Jakiego typu szkolenia szukasz?}
+{3406}{Jakiego rodzaju szkolenia szukasz?}
+{3407}{Jaki rodzaj szkolenia cię interesuje?}
+{3408}{Jakiego typu szkolenia szukasz?}
+
+// thief
+{3450}{Jakiego typu szkolenia szukasz?}
+{3451}{Pewnie. W czym chcesz się szkolić?}
+{3452}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3453}{Jaki rodzaj szkolenia cię interesuje?}
+{3454}{Jasne. W czym chcesz się szkolić?}
+{3455}{Jakiego typu szkolenia szukasz?}
+{3456}{Jakiego rodzaju szkolenia szukasz?}
+{3457}{Jaki rodzaj szkolenia cię interesuje?}
+{3458}{Jakiego typu szkolenia szukasz?}
+
+// bandit
+{3500}{Jakiego typu szkolenia szukasz?}
+{3501}{Pewnie. W czym chcesz się szkolić?}
+{3502}{Z całą pewnością. Jakiego rodzaju szkolenia szukasz?}
+{3503}{Jaki rodzaj szkolenia cię interesuje?}
+{3504}{Jasne. W czym chcesz się szkolić?}
+{3505}{Jakiego typu szkolenia szukasz?}
+{3506}{Jakiego rodzaju szkolenia szukasz?}
+{3507}{Jaki rodzaj szkolenia cię interesuje?}
+{3508}{Jakiego typu szkolenia szukasz?}
+
+
+// Already trained messages start at 4000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{4000}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4001}{Masz już stopień ucznia.}
+{4002}{Masz już stopień ucznia w tej umiejętności.}
+{4003}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4004}{Masz już stopień ucznia w tej umiejętności.}
+{4005}{Odbyłeś już szkolenie na stopień ucznia.}
+{4006}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+
+// priest
+{4050}{Odbyłeś już szkolenie na stopień ucznia.}
+{4051}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4052}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4053}{Masz już stopień ucznia.}
+{4054}{Masz już stopień ucznia w tej umiejętności.}
+{4055}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4056}{Masz już stopień ucznia w tej umiejętności.}
+
+// wizard
+{4100}{Odbyłeś już szkolenie na stopień ucznia.}
+{4101}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4102}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4103}{Masz już stopień ucznia.}
+{4104}{Masz już stopień ucznia w tej umiejętności.}
+{4105}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4106}{Masz już stopień ucznia w tej umiejętności.}
+
+// technologist
+{4150}{Odbyłeś już szkolenie na stopień ucznia.}
+{4151}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4152}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4153}{Masz już stopień ucznia.}
+{4154}{Masz już stopień ucznia w tej umiejętności.}
+{4155}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4156}{Masz już stopień ucznia w tej umiejętności.}
+
+// shopkeeper
+{4200}{Odbył już pan szkolenie na stopień ucznia.}
+{4201}{Czy nie zdaje pan sobie sprawy, że ma już stopień ucznia w tej umiejętności?}
+{4202}{Odbył już pan szkolenie na stopień ucznia w tej umiejętności.}
+{4203}{Ma już pan stopień ucznia.}
+{4204}{Ma już pan stopień ucznia w tej umiejętności.}
+{4205}{Ukończył już pan szkolenie na stopień ucznia.}
+{4206}{Ma już pan stopień ucznia w tej umiejętności.}
+
+// guard
+{4250}{Odbył już pan szkolenie na stopień ucznia.}
+{4251}{Czy nie zdaje pan sobie sprawy, że ma już stopień ucznia w tej umiejętności?}
+{4252}{Odbył już pan szkolenie na stopień ucznia w tej umiejętności.}
+{4253}{Ma już pan stopień ucznia.}
+{4254}{Ma już pan stopień ucznia w tej umiejętności.}
+{4255}{Ukończył już pan szkolenie na stopień ucznia.}
+{4256}{Ma już pan stopień ucznia w tej umiejętności.}
+
+// city_dweller
+{4300}{Odbyłeś już szkolenie na stopień ucznia.}
+{4301}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4302}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4303}{Masz już stopień ucznia.}
+{4304}{Masz już stopień ucznia w tej umiejętności.}
+{4305}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4306}{Masz już stopień ucznia w tej umiejętności.}
+
+// villager
+{4350}{Odbyłeś już szkolenie na stopień ucznia.}
+{4351}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4352}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4353}{Masz już stopień ucznia.}
+{4354}{Masz już stopień ucznia w tej umiejętności.}
+{4355}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4356}{Masz już stopień ucznia w tej umiejętności.}
+
+// beggar
+{4400}{Odbyłeś już szkolenie na stopień ucznia.}
+{4401}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4402}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4403}{Masz już stopień ucznia.}
+{4404}{Masz już stopień ucznia w tej umiejętności.}
+{4405}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4406}{Masz już stopień ucznia w tej umiejętności.}
+
+// thief
+{4450}{Odbyłeś już szkolenie na stopień ucznia.}
+{4451}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4452}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4453}{Masz już stopień ucznia.}
+{4454}{Masz już stopień ucznia w tej umiejętności.}
+{4455}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4456}{Masz już stopień ucznia w tej umiejętności.}
+
+// bandit
+{4500}{Odbyłeś już szkolenie na stopień ucznia.}
+{4501}{Czy nie zdajesz sobie sprawy, że masz już stopień ucznia w tej umiejętności?}
+{4502}{Odbyłeś już szkolenie na stopień ucznia w tej umiejętności.}
+{4503}{Masz już stopień ucznia.}
+{4504}{Masz już stopień ucznia w tej umiejętności.}
+{4505}{Ukończyłeś już szkolenie na stopień ucznia.}
+{4506}{Masz już stopień ucznia w tej umiejętności.}
+
+
+// Not ready to train messages start at 5000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{5000}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5001}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5002}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5003}{Musisz zdobyć więcej doświadczenia.}
+{5004}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5005}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5006}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5007}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// priest
+{5050}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5051}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5052}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5053}{Musisz zdobyć więcej doświadczenia.}
+{5054}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5055}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5056}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5057}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+
+// wizard
+{5100}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5101}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5102}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5103}{Musisz zdobyć więcej doświadczenia.}
+{5104}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5105}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5106}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5107}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// technologist
+{5150}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5151}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5152}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5153}{Musisz zdobyć więcej doświadczenia.}
+{5154}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5155}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5156}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5157}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// shopkeeper
+{5200}{Nie ma pan dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5201}{Pańska umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5202}{Nie ma pan wystarczającej biegłości, by podjąć szkolenie.}
+{5203}{Musi pan zdobyć więcej doświadczenia.}
+{5204}{Pańskie umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5205}{Nie ma pan wystarczającej biegłości, by podjąć szkolenie.}
+{5206}{Nie jest pan jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5207}{Nie ma pan dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// guard
+{5250}{Nie ma pan dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5251}{Pańska umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5252}{Nie ma pan wystarczającej biegłości, by podjąć szkolenie.}
+{5253}{Musi pan zdobyć więcej doświadczenia.}
+{5254}{Pańskie umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5255}{Nie ma pan wystarczającej biegłości, by podjąć szkolenie.}
+{5256}{Nie jest pan jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5257}{Nie ma pan dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// city_dweller
+{5300}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5301}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5302}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5303}{Musisz zdobyć więcej doświadczenia.}
+{5304}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5305}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5306}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5307}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// villager
+{5350}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5351}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5352}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5353}{Musisz zdobyć więcej doświadczenia.}
+{5354}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5355}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5356}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5357}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// beggar
+{5400}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5401}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5402}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5403}{Musisz zdobyć więcej doświadczenia.}
+{5404}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5405}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5406}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5407}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// thief
+{5450}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5451}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5452}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5453}{Musisz zdobyć więcej doświadczenia.}
+{5454}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5455}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5456}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5457}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// bandit
+{5500}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+{5501}{Twoja umiejętność nie osiągnęła poziomu wymaganego do szkolenia na stopień ucznia.}
+{5502}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5503}{Musisz zdobyć więcej doświadczenia.}
+{5504}{Twoje umiejętności nie są dostatecznie rozwinięte do szkolenia na stopień ucznia.}
+{5505}{Nie masz wystarczającej biegłości, by podjąć szkolenie.}
+{5506}{Nie jesteś jeszcze gotowy na szkolenie na stopień ucznia w tej umiejętności.}
+{5507}{Nie masz dość umiejętności, by rozpocząć szkolenie na stopień ucznia.}
+
+// Did training messages start at 6000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{6000}{Ukończyłeś szkolenie na stopień ucznia.}
+{6001}{Osiągnąłeś stopień ucznia.}
+{6002}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6003}{Osiągnąłeś stopień ucznia.}
+{6004}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6005}{Osiągnąłeś stopień ucznia.}
+{6006}{Ukończyłeś szkolenie na stopień ucznia.}
+
+
+// priest
+{6050}{Ukończyłeś szkolenie na stopień ucznia.}
+{6051}{Osiągnąłeś stopień ucznia.}
+{6052}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6053}{Osiągnąłeś stopień ucznia.}
+{6054}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6055}{Osiągnąłeś stopień ucznia.}
+{6056}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// wizard
+{6100}{Ukończyłeś szkolenie na stopień ucznia.}
+{6101}{Osiągnąłeś stopień ucznia.}
+{6102}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6103}{Osiągnąłeś stopień ucznia.}
+{6104}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6105}{Osiągnąłeś stopień ucznia.}
+{6106}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// technologist
+{6150}{Ukończyłeś szkolenie na stopień ucznia.}
+{6151}{Osiągnąłeś stopień ucznia.}
+{6152}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6153}{Osiągnąłeś stopień ucznia.}
+{6154}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6155}{Osiągnąłeś stopień ucznia.}
+{6156}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// shopkeeper
+{6200}{Ukończył pan szkolenie na stopień ucznia.}
+{6201}{Osiągnął pan stopień ucznia.}
+{6202}{Z powodzeniem ukończył pan szkolenie na stopień ucznia.}
+{6203}{Osiągnął pan stopień ucznia.}
+{6204}{Osiągnął pan pierwszy stopień szkolenia.}
+{6205}{Osiągnął pan stopień ucznia.}
+{6206}{Ukończył pan szkolenie na stopień ucznia.}
+
+// guard
+{6250}{Ukończył pan szkolenie na stopień ucznia.}
+{6251}{Osiągnął pan stopień ucznia.}
+{6252}{Z powodzeniem ukończył pan szkolenie na stopień ucznia.}
+{6253}{Osiągnął pan stopień ucznia.}
+{6254}{Osiągnął pan pierwszy stopień szkolenia.}
+{6255}{Osiągnął pan stopień ucznia.}
+{6256}{Ukończył pan szkolenie na stopień ucznia.}
+
+// city_dweller
+{6300}{Ukończyłeś szkolenie na stopień ucznia.}
+{6301}{Osiągnąłeś stopień ucznia.}
+{6302}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6303}{Osiągnąłeś stopień ucznia.}
+{6304}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6305}{Osiągnąłeś stopień ucznia.}
+{6306}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// villager
+{6350}{Ukończyłeś szkolenie na stopień ucznia.}
+{6351}{Osiągnąłeś stopień ucznia.}
+{6352}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6353}{Osiągnąłeś stopień ucznia.}
+{6354}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6355}{Osiągnąłeś stopień ucznia.}
+{6356}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// beggar
+{6400}{Ukończyłeś szkolenie na stopień ucznia.}
+{6401}{Osiągnąłeś stopień ucznia.}
+{6402}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6403}{Osiągnąłeś stopień ucznia.}
+{6404}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6405}{Osiągnąłeś stopień ucznia.}
+{6406}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// thief
+{6450}{Ukończyłeś szkolenie na stopień ucznia.}
+{6451}{Osiągnąłeś stopień ucznia.}
+{6452}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6453}{Osiągnąłeś stopień ucznia.}
+{6454}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6455}{Osiągnąłeś stopień ucznia.}
+{6456}{Ukończyłeś szkolenie na stopień ucznia.}
+
+// bandit
+{6500}{Ukończyłeś szkolenie na stopień ucznia.}
+{6501}{Osiągnąłeś stopień ucznia.}
+{6502}{Z powodzeniem ukończyłeś szkolenie na stopień ucznia.}
+{6503}{Osiągnąłeś stopień ucznia.}
+{6504}{Osiągnąłeś pierwszy stopień szkolenia.}
+{6505}{Osiągnąłeś stopień ucznia.}
+{6506}{Ukończyłeś szkolenie na stopień ucznia.}
+
+
+// No rumors messages start at 7000. Each class gets 50 messages
+// starting on multiples of 50
+
+// noble
+{7000}{Nie mam żadnych informacji do przekazania.}
+{7001}{Przykro mi, nie wiem o niczym, co byłoby dla ciebie przydatne.}
+{7002}{Przykro mi, ale nie wiem o niczym, co mogłoby być ci w jakikolwiek sposób przydatne.}
+{7003}{Chciałbym wiedzieć o czymś ważnym, lecz niestety nie wiem.}
+{7004}{Gdybym wiedział o czymś ważnym, z pewnością dałbym ci znać.}
+{7005}{Jeśli w przyszłości o czymś usłyszę, poinformuję cię.}
+{7006}{Jeśli natknę się na jakieś nowiny, na pewno dam ci znać.}
+{7007}{Naprawdę ubolewam, że nie mogę ci pomóc.}
+{7008}{To niewiele, co słyszałem, nie ma niestety dla ciebie znaczenia.}
+{7009}{Nie przypominam sobie nic ważnego.}
+{7010}{Nie zajmuję się plotkarstwem.}
+{7011}{Sam się dziwię, że nie wiem niczego, co mogłoby ci się przydać.}
+{7012}{Nie słyszałem żadnych nowin, które mogłyby cię zainteresować.}
+{7013}{Nie mogę sobie przypomnieć niczego, co mogłoby ci się przydać.}
+{7014}{Nie mam żadnych wieści do przekazania.}
+{7015}{Nie mam dla ciebie żadnych wieści.}
+{7016}{Nie jestem w stanie służyć ci żadną informacją.}
+
+// priest
+{7050}{Bracie, wszystko, co usłyszałem, muszę zachować dla siebie.}
+{7051}{Przykro mi. Nie wiem o niczym, co mógłbym ci powiedzieć.}
+{7052}{Przykro mi, ale nie wiem o niczym, co mogłoby być ci w jakikolwiek sposób przydatne.}
+{7053}{Chciałbym, by Opatrzność zesłała mi słowo mądrości dla ciebie, lecz niestety...}
+{7054}{Gdybym natknął się na coś dla ciebie ważnego, z pewnością dałbym ci znać.}
+{7055}{Jeśli o czymś usłyszę, dam ci znać.}
+{7056}{Jeśli natknę się na jakieś nowiny, na pewno cię poinformuję.}
+{7057}{Tak mi przykro, że nie mogę ci pomóc.}
+{7058}{To niewiele, co słyszałem, jest niestety poufne.}
+{7059}{Nie przypominam sobie nic ważnego.}
+{7060}{Nie zajmuję się plotkarstwem.}
+{7061}{Nie wiem o niczym, co mogłoby być dla ciebie przydatne.}
+{7062}{Przepraszam, lecz nie mam nic dla ciebie.}
+{7063}{Boska Opatrzność sprawiła, że nie mam wiedzy, którą mógłbym się z tobą podzielić.}
+{7064}{Nie wiem o niczym, co mogłoby ci pomóc.}
+{7065}{Bracie, plotka jest narzędziem nikczemników.}
+{7066}{Nie mam żadnych istotnych wieści, które mógłbym ci przekazać.}
+{7067}{Niezmierna to szkoda, lecz nie mam dla ciebie żadnych wiadomości.}
+{7068}{Sam nie jestem w stanie udzielić ci żadnych informacji.}
+{7069}{Nie mam żadnych informacji do przekazania.}
+
+// wizard
+{7100}{Moje zaklęcia nic nie ujawniły.}
+{7101}{Nie dostrzegłem niczego, co byłoby dla ciebie przydatne.}
+{7102}{Nie dostrzegłem niczego, co byłoby dla ciebie w jakikolwiek sposób przydatne.}
+{7103}{Chciałbym mieć coś ważnego do przekazania, ale nic takiego nie mam.}
+{7104}{Gdybym dostrzegł coś przydatnego dla ciebie, z pewnością dałbym ci znać.}
+{7105}{Jeśli w przyszłości o czymś usłyszę, poinformuję cię.}
+{7106}{Jeśli w mych podróżach natknę się na jakieś wieści, na pewno cię poinformuję.}
+{7107}{Nie jestem w stanie ci pomóc.}
+{7108}{To niewiele, co słyszałem, nie ma dla ciebie znaczenia.}
+{7109}{Nie dostrzegam niczego przydatnego, co mógłbym przekazać.}
+{7110}{Plotkowanie nie przystoi mej pozycji.}
+{7111}{Nie wiem niczego o bieżących sprawach, co mogłoby ci się przydać.}
+{7112}{Nie słyszałem żadnych nowin, które mogłyby cię zainteresować.}
+{7113}{Nie przypominam sobie niczego, co byłoby dla ciebie przydatne.}
+{7114}{Nie mam żadnych istotnych informacji, które mógłbym ci przekazać.}
+{7115}{Nie mam dla ciebie żadnych istotnych wieści.}
+{7116}{Nie mogę ci, niestety, pomóc w kwestii aktualnych wydarzeń.}
+{7117}{Niestety, nie mam dla ciebie żadnych wieści.}
+
+// technologist
+{7150}{Nie mam dla ciebie informacji.}
+{7151}{Przykro mi, lecz nie wiem o niczym, co mógłbym ci przekazać.}
+{7152}{Przykro mi, nie wiem o niczym, co mogłoby być ci w jakikolwiek sposób przydatne.}
+{7153}{Gdybym dowiedział się czegoś, co byłbyś w stanie zrozumieć, z pewnością dałbym ci znać.}
+{7154}{Jeśli natknę się na coś interesującego, dam ci znać.}
+{7155}{Jeśli natknę się na jakieś nowiny, na pewno cię poinformuję.}
+{7156}{Nie jestem w stanie ci pomóc.}
+{7157}{To niewiele, co słyszałem, niestety przekracza twoje zdolności pojmowania.}
+{7158}{Nie mam ochoty zawracać sobie głowy głupstwami, zostaw mnie w spokoju.}
+{7159}{Nie zajmuję się plotkarstwem.}
+{7160}{Nie wiem o niczym, co mogłoby cię dotyczyć.}
+{7161}{Nie wiem o niczym, co mogłoby cię zaciekawić.}
+{7162}{Nie wiem o niczym, co mogłoby ci pomóc.}
+{7163}{Nie mam żadnych informacji wartych przekazania.}
+{7164}{Mój czas jest zbyt cenny, by marnować go na plotki.}
+{7165}{Nie mam żadnych wieści, które mogłyby cię dotyczyć.}
+{7166}{Nie mogę ci przekazać żadnych istotnych wieści.}
+{7167}{Nie słyszałem nic, co mogłoby cię dotyczyć.}
+{7168}{Nie. Nic nie słyszałem. Absolutnie nic.}
+{7169}{Nie mam dla ciebie żadnych informacji.}
+
+// shopkeeper
+{7200}{Nie mam dziś żadnych informacji do sprzedania.}
+{7201}{Nie słyszałem o niczym przydatnym.}
+{7202}{Nie natknąłem się na nic przydatnego.}
+{7203}{Chciałbym mieć panu coś do przekazania, ale niestety nic takiego nie mam.}
+{7204}{Gdybym usłyszał coś, co mogłoby się panu przydać, z pewnością dałbym panu znać.}
+{7205}{Jeśli o czymś usłyszę, dam panu znać.}
+{7206}{Jeśli natknę się na jakieś nowiny, na pewno pana poinformuję.}
+{7207}{Nie jestem w stanie panu pomóc.}
+{7208}{Jedyne informacje, jakimi dysponuję, dotyczą miejscowego handlu.}
+{7209}{Zwykle mam coś do przekazania, ale w tej chwili... nic.}
+{7210}{Nie słyszałem nic nowego, co mogłoby się panu przydać.}
+{7211}{Nie słyszałem żadnych plotek, które mogłyby pana zainteresować.}
+{7212}{Nie przypominam sobie żadnych pogłosek, które mogłyby się panu przydać.}
+{7213}{Nie mam żadnych informacji wartych przekazania.}
+{7214}{Wszystkie ostatnie pogłoski to tylko czcze plotki.}
+{7215}{Szkoda, ale nie mam dla pana żadnych wieści na sprzedaż.}
+{7216}{Wszystkie bieżące wydarzenia, o których słyszałem, mają jedynie lokalne znaczenie.}
+{7217}{Nie mam dla pana żadnych wieści.}
+{7218}{Klienci nic mi nie powiedzieli.}
+{7219}{Dziś nic.}
+
+// guard
+{7250}{Akurat teraz panuje spokój, szanowny panie.}
+{7251}{Nie słyszałem o niczym, co mógłbym panu przekazać.}
+{7252}{Nie wiem o niczym, co mogłoby się panu przydać.}
+{7253}{Nie zdarzyło się nic niezwykłego.}
+{7254}{Gdybym dowiedział się o czymś niezwykłym, dałbym panu znać.}
+{7255}{Jeśli dowiem się o czymś nadzwyczajnym, poinformuję pana.}
+{7256}{Jeśli natknę się na coś niezwykłego, na pewno pana poinformuję.}
+{7257}{Ostatnio panuje ogólny spokój.}
+{7258}{To niewiele, co słyszałem, dotyczy wyłącznie spraw służbowych.}
+{7259}{Nie przekazuję poufnych informacji.}
+{7260}{Nie interesuje mnie plotkowanie.}
+{7261}{Nie słyszałem ani nie widziałem niczego nadzwyczajnego.}
+{7262}{Plotkowanie nie jest moją domeną.}
+{7263}{Wszystkie ostatnie nowiny okazały się głupimi plotkami.}
+{7264}{Nie widziałem niczego, co mogłoby panu pomóc.}
+{7265}{Nie mam żadnych informacji wartych przekazania.}
+{7266}{Zajmuje mnie wyłącznie mój rewir - nic, co mogłoby pana zainteresować.}
+{7267}{Nie wiem o niczym, co mogłoby pana dotyczyć.}
+{7268}{Nie mogę przekazywać niczego, co mi powierzono, obywatelu.}
+{7269}{Nie słyszałem nic, co mogłoby cię dotyczyć, obywatelu.}
+{7270}{Nie. Zupełnie nic. Proszę ruszać w swoją drogę.}
+{7271}{Nie mam dla pana żadnych pogłosek.}
+{7272}{Akurat teraz panuje spokój, szanowny panie.}
+
+// city_dweller
+{7300}{Nic nie wiem.}
+{7301}{Nic nie słyszałem.}
+{7302}{Na nic się nie natknąłem.}
+{7303}{Chciałbym mieć coś do opowiedzenia, ale nie mam nic takiego.}
+{7304}{Nie słyszałem o niczym, co mogłoby być ci przydatne.}
+{7305}{Nie słyszałem o niczym ważnym.}
+{7306}{Na pewno dam ci znać, jeśli o czymś usłyszę.}
+{7307}{Nie mogę ci pomóc.}
+{7308}{Interesuję się tylko miejscowymi sprawami.}
+{7309}{Nie wiem niczego, co mogłoby ci się przydać.}
+{7310}{Nie słyszałem o niczym, co mogłoby cię ciekawić.}
+{7311}{Nie znam żadnych pogłosek, które mogłyby ci się przydać.}
+{7312}{Nie mam żadnych plotek do przekazania.}
+{7313}{Ostatnio wszystkie pogłoski to tylko czcze plotki.}
+{7314}{Szkoda, ale nie słyszałem ostatnio niczego choćby odrobinę pikantnego.}
+{7315}{Wszystko, co wiem, dotyczy tylko miejscowych spraw.}
+{7316}{Nie mam dla ciebie żadnych wieści.}
+{7317}{Nie mam dziś żadnych plotek, na których można by zarobić choć grosz.}
+{7318}{Naprawdę nic nie wiem.}
+{7319}{Nie wiem niczego nowego.}
+
+// villager
+{7350}{O niczym nie słyszałem.}
+{7351}{Nic nie słyszałem.}
+{7352}{Nie natknąłem się na nic.}
+{7353}{Nie mam nic do powiedzenia.}
+{7354}{Nic nie słyszałem.}
+{7355}{O niczym nie słyszałem.}
+{7356}{Dam ci znać, jeśli tylko o czymś usłyszę.}
+{7357}{Nie jestem w stanie pomóc.}
+{7358}{Interesuje mnie tylko tutejsza pogoda.}
+{7359}{Czasem słyszę naprawdę pikantne wieści, ale teraz to same stare plotki.}
+{7360}{Nie wiem o niczym przydatnym.}
+{7361}{Nie słyszałem o niczym, co mogłoby cię zainteresować.}
+{7362}{Nie znam żadnych pogłosek, które mogłyby ci się przydać.}
+{7363}{Muszę zająć się swoimi obowiązkami, dziś nie mam czasu na plotki.}
+{7364}{Nie słyszałem żadnych pogłosek.}
+{7365}{Wszystkie ostatnie pogłoski były strasznie nudne.}
+{7366}{Dobra plotka umila dzień, sam bym z chęcią jakąś usłyszał.}
+{7367}{Doprawdy, wszystko, co wiem, to tutejsze plotki.}
+{7368}{Nie mam dla ciebie żadnych wieści.}
+{7369}{Nie ma dziś żadnych plotek, przy których można by chwilę posiedzieć.}
+{7370}{Nic nie wiem.}
+{7371}{O niczym nie słyszałem.}
+{7372}{O niczym nie słyszałem.}
+
+// beggar
+{7400}{Do moich przygłuchych uszu nic dziś nie dotarło.}
+{7401}{O niczym nie słyszałem, dobry panie.}
+{7402}{Na nic się nie natknąłem.}
+{7403}{Chciałbym mieć coś przydatnego do powiedzenia, ale nic takiego nie mam.}
+{7404}{Nie słyszałem niczego, co mogłoby ci się przydać.}
+{7405}{Nie słyszałem o niczym ważnym.}
+{7406}{Na pewno dam ci znać, jeśli o czymś usłyszę.}
+{7407}{Nie jestem w stanie ci pomóc.}
+{7408}{To, co ostatnio słyszałem, dotyczy wyłącznie tutejszych ulic.}
+{7409}{Zwykle słyszę najpikantniejsze wieści, ale w tej chwili nic.}
+{7410}{Ostatnio kiepsko tu z plotkami.}
+{7411}{Nie wiem o niczym, co mogłoby ci się przydać.}
+{7412}{Nie słyszałem o niczym, co mogłoby cię zainteresować.}
+{7413}{Nie znam żadnych pogłosek, które mogłyby ci się przydać.}
+{7414}{Wiesz, że pomógłbym ci, gdybym tylko mógł.}
+{7415}{Nie mam żadnych plotek do przekazania.}
+{7416}{Ostatnie plotki nie są warte nawet skórki spleśniałego chleba.}
+{7417}{O niczym nie słyszałem.}
+{7418}{Nic nie wiem.}
+{7419}{Nie mam dla ciebie żadnych wieści.}
+{7420}{Nikt mi już nic a nic nie mówi.}
+{7421}{Nie mam dziś żadnych plotek, za które wyprosiłbym choć grosik.}
+{7422}{Naprawdę nic nie wiem.}
+
+// thief
+{7450}{Nie mam plotek na sprzedaż.}
+{7451}{Nie wiem o niczym, co mógłbym ci przekazać, przyjacielu.}
+{7452}{Nie wiem o niczym, co mogłoby ci się przydać.}
+{7453}{Nic niezwykłego się nie dzieje.}
+{7454}{Gdybym natknął się na coś niezwykłego, wiedziałbyś o tym.}
+{7455}{Jeśli dowiem się o czymś nadzwyczajnym, poinformuję cię.}
+{7456}{Jeśli natknę się na coś niezwykłego, na pewno dam ci znać.}
+{7457}{Zbyt tu ostatnio spokojnie, przyjacielu.}
+{7458}{To niewiele, co słyszałem, nie jest dla ciebie, przyjacielu.}
+{7459}{Nie przekazuję poufnych informacji.}
+{7460}{Ostatnie plotki są tylko dla gospodyń domowych, przyjacielu.}
+{7461}{Nie słyszałem ani nie widziałem niczego nadzwyczajnego.}
+{7462}{Ostatnio mało tu plotek.}
+{7463}{Wszystkie ostatnie pogłoski to zwykłe ploteczki.}
+{7464}{Nie słyszałem niczego, co mogłoby ci pomóc.}
+{7465}{Nie mam żadnych informacji wartych przekazania.}
+{7466}{Interesuje mnie wyłącznie mój rewir - nic, co mogłoby cię zaciekawić.}
+{7467}{Nie wiem o niczym, co mogłoby cię dotyczyć, przyjacielu.}
+{7468}{Nie mam nic do przekazania, przyjacielu.}
+{7469}{Nie słyszałem nic, co mogłoby cię dotyczyć, przyjacielu.}
+{7470}{Nie. Zupełnie nic, przyjacielu.}
+{7471}{Nie mam dla ciebie żadnych pogłosek.}
+{7472}{Teraz jest tu spokojnie, przyjacielu.}
+{7473}{Nie mam plotek na sprzedaż, przyjacielu.}
+
+// bandit
+{7500}{Nie natknąłem się na żadne wartościowe wieści.}
+{7501}{Nic nie słyszałem.}
+{7502}{Ostatnio na nic się nie natknąłem.}
+{7503}{Chciałbym mieć coś przydatnego do powiedzenia, ale nic takiego nie mam.}
+{7504}{Nie słyszałem niczego, co mogłoby ci się przydać.}
+{7505}{Nie słyszałem o niczym ważnym.}
+{7506}{Na pewno dam ci znać, jeśli o czymś usłyszę.}
+{7507}{Nie mogę ci pomóc, kolego.}
+{7508}{To, co ostatnio słyszałem, dotyczy tylko gościńców, mój drogi.}
+{7509}{W tej chwili nic.}
+{7510}{Ostatnio kiepsko tu z łupami.}
+{7511}{Nie wiem niczego, co by ci się przydało, przyjacielu.}
+{7512}{Nie słyszałem niczego, co mogłoby cię ciekawić.}
+{7513}{Nie znam żadnych pogłosek, które mogłyby ci się przydać.}
+{7514}{Nie mam żadnych plotek do przekazania.}
+{7515}{Żadna z ostatnich pogłosek nie jest warta nawet kufla jasnego piwa.}
+{7516}{O niczym nie słyszałem.}
+{7517}{Nic nie wiem.}
+{7518}{Nie mam żadnych wieści.}
+{7519}{Nikt mi już nic a nic nie opowiada.}
+{7520}{Dziś żadnych pogłosek.}
+{7521}{Nic nie wiem, słowo.}
+{7522}{Nic mi dziś nie wpadło w ucho.}
+{7523}{Nie natknąłem się na nic wartościowego.}
+
+
+// Initial great greeting messages start at 8000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{8000}{Szanowny panie, jakże miło pana poznać!}
+{8001}{Miło cię spotkać! Doprawdy miło.}
+{8002}{Jestem zaszczycony tym spotkaniem!}
+{8003}{Niezwykle miło mi cię spotkać! W czym mogę pomóc?}
+{8004}{Jestem naprawdę zaszczycony tym spotkaniem.}
+{8005}{Dzień dobry! To niewątpliwie wyjątkowa przyjemność!}
+{8006}{Jakże wspaniale cię spotkać!}
+{8007}{Bardzo się cieszę, że mogę cię poznać.}
+{8008}{Tak miło, że się spotkaliśmy! W czym mogę pomóc?}
+{8009}{Jakież to miłe spotkanie! Doprawdy bardzo miłe.}
+{8010}{Cała przyjemność po mojej stronie! Cała.}
+{8011}{Jestem zachwycony, że mogę cię poznać.}
+{8012}{Wyrazy najszczerszego podziwu.}
+{8013}{Szczęścia i zdrowia.}
+{8014}{Witam i pozdrawiam!}
+{8015}{Miło cię spotkać! Jestem do usług.}
+{8016}{Jestem zaszczycony tym spotkaniem!}
+{8017}{Niezwykle miło mi cię spotkać!}
+{8018}{Dzień dobry! Cóż za miłe spotkanie.}
+{8019}{Już zaczynam cię lubić.}
+{8020}{Jakże miło cię spotkać! Doprawdy bardzo miło.}
+{8021}{Jakże miło cię spotkać! Doprawdy bardzo miło.}
+{8022}{Cała przyjemność po mojej stronie! I to niemała.}
+{8023}{Jestem wprost zachwycony, że mogę cię poznać.}
+{8024}{Składam wyrazy uznania. Najwyższego uznania.}
+{8025}{Dużo zdrowia życzę.}
+{8026}{Jestem zachwycony, że mogę pana poznać.}
+{8027}{To zaszczyt. Jak się pan miewa?}
+{8028}{Dzień dobry. To zaszczyt cię poznać.}
+{8029}{Doprawdy! Co mogę dla ciebie zrobić?}
+{8030}{Czego potrzebujesz? Jestem do usług.}
+{8031}{To spotkanie to prawdziwa przyjemność.}
+{8032}{Witaj. Miło spędzasz czas?}
+{8033}{Tak? Czy jest cokolwiek, w czym mogę pomóc?}
+{8034}{Spotkanie z tobą rozjaśniło mi dzień.}
+{8035}{Co moje, to i twoje.}
+{8036}{Jestem do usług.}
+{8037}{Cóż za niezwykłe spotkanie! Sława cię wyprzedza.}
+{8038}{Doprawdy! Wspaniale! Jakże miło cię poznać.}
+{8039}{Jestem zachwycony, naprawdę zachwycony, naszym spotkaniem.}
+{8040}{Wspaniale! Jestem zachwycony naszym spotkaniem.}
+{8041}{To wyjątkowa przyjemność móc ci się przedstawić.}
+{8042}{Ależ tak! Mam nadzieję, że miło spędzasz dzień.}
+{8043}{To niewątpliwa przyjemność cię poznać.}
+{8044}{Jestem uradowany, że mogę cię poznać.}
+{8045}{Och! Jakże niezwykłą przyjemnością jest cię poznać!}
+{8046}{Jak się miewasz? Mam nadzieję, że dobrze.}
+{8047}{Och! Czy to ty? Ach, tak! Sława cię wyprzedza.}
+{8048}{Doprawdy wspaniale cię poznać!}
+
+// priest
+{8050}{Witaj, witaj, synu!}
+{8051}{Cóż za miłe spotkanie, synu! Doprawdy miłe.}
+{8052}{To boski zaszczyt. Doprawdy zaszczyt.}
+{8053}{Dzień dobry! To boska przyjemność!}
+{8054}{To zaszczyt cię spotkać! W czym mogę ci służyć?}
+{8055}{To błogosławieństwo móc cię spotkać! Zaiste błogosławieństwo.}
+{8056}{Och! Kolejny brat! W czym mogę pomóc?}
+{8057}{Udane spotkanie to podstawa dobrej przyjaźni!}
+{8058}{Dzień dobry. Mam nadzieję, że wszystko u ciebie w porządku.}
+{8059}{Błogosławiony to dzień! Jakże miło spotkać kogoś takiego jak ty!}
+{8060}{Miło mi cię powitać, bracie. Doprawdy miło.}
+{8061}{Wyrazy uznania. Wszystkiego najlepszego dla ciebie.}
+{8062}{Błogosławionego zdrowia, bracie.}
+{8063}{Miło cię spotkać, synu! Co mogę dla ciebie zrobić?}
+{8064}{To boski zaszczyt. Co mogę dla ciebie zrobić?}
+{8065}{To zaszczyt cię spotkać! Co mogę dla ciebie zrobić?}
+{8066}{To błogosławieństwo cię spotkać! Co mogę dla ciebie zrobić?}
+{8067}{Cudownie cię poznać! Co mogę dla ciebie zrobić?}
+{8068}{Witaj. Jestem do twojej dyspozycji.}
+{8069}{Błogosławiony to dzień! Jakże miło spotkać kogoś takiego jak ty!}
+{8070}{Miło mi cię powitać jako brata.}
+{8071}{Przyjmij, proszę, wyrazy najwyższego uznania. Co mogę dla ciebie zrobić?}
+{8072}{Błogosławionego zdrowia, bracie.}
+{8073}{Jakże miło cię poznać, moje dziecko!}
+{8074}{To zaszczyt, moje dziecko. Jak się miewasz?}
+{8075}{Dzień dobry, moje dziecko. To zaszczyt cię poznać.}
+{8076}{Tak? Czy jest coś, w czym mogę służyć?}
+{8077}{Tak? Czy jest coś, w czym mogę służyć?}
+{8078}{Och! Tak? W czym mogę pomóc?}
+{8079}{Czego sobie życzysz, bracie?}
+{8080}{Spotkanie z tobą to prawdziwe błogosławieństwo.}
+{8081}{Witaj, moje dziecko. Miło spędzasz czas?}
+{8082}{Tak? Potrzebujesz czegoś?}
+{8083}{Na bogów! Spotkanie z tobą rozjaśniło mi dzień!}
+{8084}{Co moje, to i twoje, synu.}
+{8085}{Jestem do twojej dyspozycji, synu.}
+{8086}{Jestem zachwycony, doprawdy zachwycony tym spotkaniem.}
+{8087}{To błogosławieństwo, że mogę ci się przedstawić.}
+{8088}{Och, witaj! Mam nadzieję, że miło spędzasz dzień.}
+{8089}{Spotkanie z tobą to bez wątpienia błogosławieństwo.}
+{8090}{Bogowie przychylnie patrzą na nasze spotkanie.}
+{8091}{Och! To prawdziwe błogosławieństwo cię poznać.}
+
+// wizard
+{8100}{To prawdziwy zaszczyt. W czym mogę pomóc?}
+{8101}{Ach, tak! Sława cię wyprzedza.}
+{8102}{Ach, tak. Siły Losu postanowiły, że spotkamy się w sprzyjającym momencie.}
+{8103}{Ach, jakże pouczające jest to spotkanie!}
+{8104}{Niezwykle miło mi cię poznać.}
+{8105}{Ja, potężny zaklinacz, witam cię!}
+{8106}{Miło cię spotkać! Doprawdy miło.}
+{8107}{Witaj. W czym mogę pomóc?}
+{8108}{Bardzo mi miło poznać.}
+{8109}{Dzień dobry! Magia dziś wisi w powietrzu!}
+{8110}{Jak się miewasz? Mam nadzieję, że dobrze.}
+{8111}{Wyrazy szczerego szacunku.}
+{8112}{Dużo zdrowia życzę.}
+{8113}{Niezmiernie mi miło cię poznać.}
+{8114}{To prawdziwy zaszczyt.}
+{8115}{Niezmiernie miło mi cię poznać.}
+{8116}{Witam, witam!}
+{8117}{Miło cię spotkać! Doprawdy miło.}
+{8118}{Witaj, miło mi cię spotkać.}
+{8119}{To dla mnie zaszczyt. Jestem do usług.}
+{8120}{Składam najuprzejmiejsze ukłony.}
+{8121}{Dużo zdrowia życzę.}
+{8122}{Jestem zachwycony, że mogę cię poznać.}
+{8123}{Szanowny panie, jakże miło pana poznać!}
+{8124}{To zaszczyt. Jak się miewasz? Chciałem cię poznać.}
+{8125}{Dzień dobry. To zaszczyt cię poznać.}
+{8126}{Słucham? Co mogę dla ciebie zrobić?}
+{8127}{Słucham? Co mogę dla ciebie zrobić?}
+{8128}{Zaiste! Słucham? Co mogę dla ciebie zrobić?}
+{8129}{To spotkanie rozjaśnia mój dzień.}
+{8130}{To dla mnie ogromna przyjemność cię poznać.}
+{8131}{Witaj. Czy brakuje ci czegoś, co mogę zapewnić?}
+{8132}{Tak? Czy brakuje ci czegoś, w czym mogę pomóc?}
+{8133}{Szanowny panie! Spotkanie z panem rozjaśniło mi dzień.}
+{8134}{Co moje, to i twoje.}
+{8135}{Oddaję mą wiedzę do twej dyspozycji.}
+{8136}{Jakież to oświecające! Sława cię wyprzedza.}
+{8137}{Doprawdy! Miałem nadzieję, że cię spotkam.}
+{8138}{Jakże mi miło, doprawdy przemiło cię poznać.}
+{8139}{Jestem zachwycony. Wiedziałem, że się w końcu spotkamy.}
+{8140}{Nie musisz się przedstawiać! Wiedziałem, że w końcu nasze drogi się skrzyżują.}
+{8141}{To wyjątkowa przyjemność móc ci się przedstawić.}
+{8142}{Ależ tak! Mam nadzieję, że miło spędzasz dzień.}
+{8143}{To niewątpliwa przyjemność cię spotkać.}
+{8144}{Bardzo się cieszę, że mogę cię poznać.}
+
+// technologist
+{8150}{Proszę pana, jestem do pana dyspozycji.}
+{8151}{Jestem tu do pana usług.}
+{8152}{Bardzo się cieszę, że cię spotykam.}
+{8153}{Tak, z pewnością miło cię spotkać.}
+{8154}{Ach, tak! To z pewnością przyjemność.}
+{8155}{Witaj! Doprawdy, witaj!}
+{8156}{Bardzo się cieszę, że mogę cię poznać.}
+{8157}{Dzień dobry, proszę pana! Jak się pan miewa?}
+{8158}{Wspaniale! To dla mnie przyjemność cię poznać.}
+{8159}{Czy mogę w czymkolwiek pomóc?}
+{8160}{Komu zawdzięczam przyjemność tego spotkania?}
+{8161}{Moje uszanowanie, szanowny panie.}
+{8162}{Jeszcze lepszego zdrowia, szanowny panie.}
+{8163}{Proszę pana, jestem do pana dyspozycji.}
+{8164}{Jestem tu do twoich usług, mój dobry człowieku.}
+{8165}{Bardzo się cieszę, że cię spotykam. Tak, bardzo.}
+{8166}{Ach, tak! To niewątpliwie przyjemność. Wielka przyjemność.}
+{8167}{Witaj! W czym mogę pomóc?}
+{8168}{Witaj! Jestem uradowany, że mogę cię poznać.}
+{8169}{Czy jest coś, w czym mogę pomóc?}
+{8170}{Jestem zaszczycony. Komu zawdzięczam tę przyjemność?}
+{8171}{Przyjmij, proszę, wyrazy najgłębszego szacunku.}
+{8172}{Dużo, dużo zdrowia życzę.}
+{8173}{Bardzo się cieszę, że mogę cię poznać.}
+{8174}{Jakże wspaniale cię poznać!}
+{8175}{To zaszczyt. Jak się miewasz?}
+{8176}{Jak się miewasz? To zaszczyt cię poznać.}
+{8177}{Tak? Czy mogę w jakiś sposób pomóc?}
+{8178}{Tak? W czym mogę służyć?}
+{8179}{Doprawdy! Czego ode mnie potrzebujesz?}
+{8180}{Dzień dobry. Doprawdy miło mi cię spotkać.}
+{8181}{Miło mi cię spotkać.}
+{8182}{Witaj. Czy znajdujesz tu to, czego potrzebujesz?}
+{8183}{Tak? Czy... Tak, wydaje mi się, że o tobie słyszałem.}
+{8184}{Doprawdy! Spotkanie z tobą rozjaśniło mi dzień.}
+{8185}{Co moje, to i twoje. Doprawdy.}
+{8186}{Moja wiedza techniczna jest do twej dyspozycji.}
+{8187}{Jakież to pouczające! Sława cię wyprzedza.}
+{8188}{Jak się miewasz? Mam nadzieję, że dobrze.}
+{8189}{Jestem zachwycony! Miło cię poznać.}
+{8190}{Doprawdy! Jestem zachwycony.}
+{8191}{Jakże mi miło cię poznać.}
+{8192}{Niebywała to przyjemność móc ci się przedstawić.}
+{8193}{Ależ tak! Wspaniale! Jak się miewasz?}
+{8194}{To przyjemność, wielka przyjemność cię poznać.}
+{8195}{Cieszę się, że mogę cię poznać. Bardzo się cieszę, jak sądzę.}
+{8196}{Rzadka to przyjemność, móc poznać kogoś takiego!}
+
+// shopkeeper
+{8200}{Jestem pańskim pokornym sługą. Proszę mną rozporządzać wedle woli.}
+{8201}{Prowadzę sklep. Niezmiernie mi miło pana poznać!}
+{8202}{Doprawdy miło mi spotkać kogoś takiego jak pan!}
+{8203}{Witam, bardzo mi miło!}
+{8204}{Wielce mi miło pana poznać! Doprawdy wielce mi miło.}
+{8205}{Chwała niebiosom! Jakże mi miło pana poznać!}
+{8206}{Miło mi pana spotkać! Doprawdy bardzo miło.}
+{8207}{Proszę, proszę! Czy mogę panu jakoś pomóc? W czymkolwiek?}
+{8208}{Wielki to dla mnie zaszczyt pana poznać. Jestem do usług.}
+{8209}{Czym mogę służyć?}
+{8210}{Doprawdy wielka to przyjemność pana poznać!}
+{8211}{Jestem zachwycony, że mogę pana poznać.}
+{8212}{Doprawdy, to przyjemność pana poznać!}
+{8213}{Uniżone wyrazy szacunku.}
+{8214}{Dużo zdrowia życzę.}
+{8215}{Wielce mi miło pana poznać! Doprawdy wielce mi miło.}
+{8216}{Jestem pańskim pokornym sługą. Czego pan potrzebuje?}
+{8217}{Dzień dobry panu! Bardzo mi miło!}
+{8218}{Niezmiernie mi miło pana poznać!}
+{8219}{Wielka to radość móc pana spotkać!}
+{8220}{Miło mi pana poznać!}
+{8221}{Czym mogę służyć?}
+{8222}{Czym mogę służyć?}
+{8223}{Cieszę się niezmiernie, że mogę pana poznać.}
+{8224}{Miło pana poznać! Prawdziwa przyjemność.}
+{8225}{Witam i składam wyrazy szacunku!}
+{8226}{Dużo zdrowia. Doprawdy dużo zdrowia.}
+{8227}{Jak się pan miewa? Mam nadzieję, że dobrze.}
+{8228}{Szuka pan czegoś specjalnego? Czy mogę pomóc?}
+{8229}{Witam. W czym mogę pomóc?}
+{8230}{Słucham. W czym mogę pomóc?}
+{8231}{Słucham pana. Czy mogę w czymś pomóc?}
+{8232}{Czy coś szczególnego interesuje dziś pana?}
+{8233}{Czy mogę zapytać, co się panu dziś podoba?}
+{8234}{Czy jest coś, w czym mogę panu pomóc?}
+{8235}{Witam! Mam nadzieję, że mamy to, czego pan szuka.}
+{8236}{Słucham. Czy mogę pomóc?}
+{8237}{Słucham. Co mogę dziś dla pana zrobić?}
+{8238}{Tak? Czy wszystko w porządku?}
+{8239}{Hmm? Czy wszystko jest po pana myśli?}
+{8240}{Tak? Czy wszystko jest w porządku?}
+{8241}{Tak? Czym mogę służyć?}
+{8242}{Tak? Co mogę dla pana zrobić?}
+{8243}{Tak? W czym mogę panu pomóc?}
+{8244}{Witam w moich skromnych progach.}
+{8245}{Witam. Mam nadzieję, że mamy to, czego pan szuka.}
+{8246}{Witam pana. Bardzo miło pana widzieć.}
+{8247}{Jestem zachwycony, że pana widzę.}
+{8248}{Witam w najlepszym lokalu w całej okolicy!}
+
+// guard
+{8250}{Witam. Wielki to dla mnie zaszczyt.}
+{8251}{Szanowny panie, moje uszanowanie.}
+{8252}{Jest pan uosobieniem wdzięku.}
+{8253}{To dla mnie zaszczyt.}
+{8254}{Proszę pana, to wielka przyjemność.}
+{8255}{Do pana usług.}
+{8256}{Niech pan rozkazuje! Jestem do pana dyspozycji.}
+{8257}{Proszę powiedzieć, w czym mogę panu służyć.}
+{8258}{Zawsze do pana usług.}
+{8259}{Ależ oczywiście, jestem na pana rozkazy.}
+{8260}{To zaszczyt pana poznać.}
+{8261}{Piękny to dzień, by pana poznać.}
+{8262}{Dzień dobry. Jak się pan miewa?}
+{8263}{Dzień dobry. Życzę panu wszelkiej pomyślności.}
+{8264}{Witam!}
+{8265}{Miło pana spotkać!}
+{8266}{Składam wyrazy szacunku, czcigodny panie.}
+{8267}{Zdrowia życzę, szanowny panie.}
+{8268}{Dzień dobry. Życzę panu wszelkiej pomyślności.}
+{8269}{Witam! Mam nadzieję, że wszystko w porządku?}
+{8270}{Miło pana spotkać! Jak się pan dzisiaj miewa?}
+{8271}{Witam pana. Jestem zaszczycony.}
+{8272}{To dla mnie zaszczyt. Miło mi pana poznać.}
+{8273}{Proszę pana, to dla mnie wielka przyjemność.}
+{8274}{Zawsze do usług szanownego pana.}
+{8275}{Moje uszanowanie. Najszczersze wyrazy szacunku.}
+{8276}{Zdrowia życzę. Dużo zdrowia.}
+{8277}{W czym mogę pomóc, panie?}
+{8278}{Tak? Czy jest jakiś problem, który mógłbym pomóc rozwiązać?}
+{8279}{Czy mogę panu pomóc? W czymkolwiek?}
+{8280}{Witam. W czym mogę pomóc?}
+{8281}{Zawsze do usług.}
+{8282}{Dzień dobry. W czym mogę pomóc?}
+{8283}{Słucham, panie. Czym mogę służyć?}
+{8284}{Czy ma pan z czymś problem? Potrzebuje pan pomocy?}
+{8285}{Witam. W czym mogę pomóc?}
+{8286}{Słucham? Czegoś pan potrzebuje?}
+{8287}{Tak? Czy miło panu mija dzień?}
+{8288}{Ach, tak? O co chodzi?}
+{8289}{Witam. Czy jestem panu potrzebny?}
+{8290}{Witam. Piękny mamy dzisiaj dzień, nieprawdaż?}
+{8291}{Doprawdy miło mi pana poznać.}
+{8292}{Tak? Czy ma pan jakiś problem?}
+{8293}{Mam nadzieję, że dobrze się pan miewa?}
+{8294}{Dzień dobry, panie. Jak się dzisiaj miewamy?}
+{8295}{Tak? Czy ma pan coś do zgłoszenia?}
+{8296}{Witam. Ufam, że jest pan bezpieczny.}
+{8297}{Jak się dziś pan miewa? Mam nadzieję, że jest pan bezpieczny.}
+{8298}{Miło pana spotkać. W czym mogę pomóc?}
+{8299}{To zaszczyt pana spotkać. Potrzebuje pan mojej pomocy?}
+
+// city_dweller
+{8300}{To zaszczyt cię poznać.}
+{8301}{Dzień dobry! To niewątpliwie przyjemność!}
+{8302}{Proszę pozwolić! Czy mogę jakoś służyć?}
+{8303}{Witaj. Mam nadzieję, że miło spędzasz dzień.}
+{8304}{Wszystko dla pana! Czegokolwiek pan sobie życzy!}
+{8305}{Witaj, przyjacielu! Miło cię poznać!}
+{8306}{Witaj! Jak się miewasz w ten piękny dzień?}
+{8307}{Poznać kogoś takiego to prawdziwa przyjemność.}
+{8308}{Nadzwyczajny to zaszczyt cię poznać.}
+{8309}{Jakże mi miło cię poznać!}
+{8310}{Szalenie mi miło móc się przedstawić.}
+{8311}{Dzień dobry i bardzo mi miło!}
+{8312}{Moje uszanowanie.}
+{8313}{Dużo zdrowia życzę.}
+{8314}{Proszę pozwolić! To przyjemność!}
+{8315}{Witaj, obywatelu! Miło cię poznać!}
+{8316}{Witaj, przyjacielu! Jak się miewasz w ten piękny dzień?}
+{8317}{Ach! Jakże miło uścisnąć pańską dłoń!}
+{8318}{Witaj. W czym mogę pomóc?}
+{8319}{Witaj. Jak się miewasz?}
+{8320}{Witaj. Piękna pogoda, nieprawdaż?}
+{8321}{Witaj. Mam nadzieję, że dobrze się miewasz.}
+{8322}{Tak? Dobrze się bawisz?}
+{8323}{O co chodzi? Czy mogę w czymś pomóc?}
+{8324}{Tak? Jestem zajęty, ale mogę poświęcić ci chwilę.}
+{8325}{Ależ oczywiście. W czym mogę pomóc?}
+{8326}{Ależ oczywiście. Czym mogę służyć?}
+{8327}{Bardzo mi miło. Podoba ci się nasze piękne miasto?}
+{8328}{Miło cię poznać. Jak ci się podoba nasze nowoczesne miasto?}
+{8329}{Miło cię poznać. Podoba ci się miejskie życie?}
+{8330}{Hmm? Tak? Jak się dziś miewasz?}
+{8331}{Tak? Jak się miewasz w ten piękny dzień?}
+{8332}{Tak? Czy świat dobrze się z tobą obchodzi?}
+{8333}{W jakże wspaniałej epoce żyjemy! Nie sądzisz?}
+{8334}{Miło cię spotkać. Jak się miewasz?}
+{8335}{Mam nadzieję, że wszystko u ciebie w porządku?}
+{8336}{Witaj. Mam nadzieję, że wszystko w porządku?}
+{8337}{Hmm? Tak. Doprawdy! Bardzo miło cię poznać.}
+{8338}{Bardzo się cieszę, że mogę cię poznać.}
+{8339}{Jestem zaszczycony, że mogę cię poznać.}
+
+// villager
+{8350}{To wielki zaszczyt.}
+{8351}{Bardzo się cieszę, że mogę cię poznać.}
+{8352}{Robisz ogromne wrażenie.}
+{8353}{Miło mi cię poznać.}
+{8354}{Bardzo się cieszę, że cię spotykam.}
+{8355}{Proszę! Czym mogę służyć?}
+{8356}{Doprawdy, miło cię spotkać.}
+{8357}{Doprawdy, to przyjemność.}
+{8358}{Czym mogę służyć?}
+{8359}{Czy jest coś, co mogę dla ciebie zrobić?}
+{8360}{Doprawdy miło cię spotkać!}
+{8361}{Och! Jestem twym sługą.}
+{8362}{Proszę pana! Czemu zawdzięczamy zaszczyt tego spotkania?}
+{8363}{Miło mi cię spotkać!}
+{8364}{Witam serdecznie! Wielka to przyjemność cię poznać!}
+{8365}{Jesteś tu doprawdy mile widziany!}
+{8366}{Dzień dobry!}
+{8367}{Dzień dobry!}
+{8368}{Moje uszanowanie.}
+{8369}{Dobrego zdrowia!}
+{8370}{Proszę! Jestem do usług.}
+{8371}{Jesteś tu doprawdy mile widziany!}
+{8372}{Dzień dobry. Bardzo dobrego dnia życzę.}
+{8373}{Jak się miewasz? Mam nadzieję, że bardzo dobrze?}
+{8374}{Moje uszanowanie. Oczywiście najwyższe wyrazy szacunku!}
+{8375}{Witaj! Jestem zaszczycony, że cię spotykam!}
+{8376}{Jestem zaszczycony. Wielce zaszczycony.}
+{8377}{Cudownie cię spotkać. Cudownie!}
+{8378}{Ach! Cudownie jest cię tak powitać.}
+{8379}{Witaj! Co mogę dla ciebie zrobić?}
+{8380}{Ależ witaj. Jak się miewasz?}
+{8381}{Bardzo się cieszę, że mogę cię poznać.}
+{8382}{Hej. Mam nadzieję, że dobrze się miewasz.}
+{8383}{Słucham? Potrzebujesz czegoś?}
+{8384}{O co chodzi? Czy mogę w czymś pomóc?}
+{8385}{Mam dziś dużo pracy, ale z chęcią chwilę z tobą porozmawiam.}
+{8386}{Ależ tak, oczywiście. W czym mogę ci pomóc?}
+{8387}{Miło mi. W czym mogę ci pomóc?}
+{8388}{Miło mi. Podoba ci się nasza piękna okolica?}
+{8389}{Bardzo miło cię poznać.}
+{8390}{Cieszę się, że cię spotykam. Czy dobrze się bawisz?}
+{8391}{Ano! Jesteś tu mile widziany. Doprawdy.}
+{8392}{Tak? Jak się miewasz w ten piękny dzień na wsi?}
+{8393}{Wdychaj to wiejskie powietrze! Wspaniałe!}
+{8394}{Ano! Tak, doprawdy! Co mogę dla ciebie zrobić?}
+{8395}{Miło cię spotkać. Jak się miewasz?}
+{8396}{Mam nadzieję, że wszystko u ciebie w porządku?}
+{8397}{Witaj. Mam nadzieję, że wszystko w porządku?}
+
+// beggar
+{8400}{Och, ktoś taki jak ja nie jest godzien rozmowy z panem.}
+{8401}{Proszę o wybaczenie.}
+{8402}{Och! Jesteś taki wspaniały!}
+{8403}{Proszę, proszę. Co mogę dla pana zrobić?}
+{8404}{Nie chciałem wejść panu w drogę. Najmocniej przepraszam.}
+{8405}{Co za cudowny widok! Co za widok!}
+{8406}{Zrobię dla pana wszystko, co w mojej mocy.}
+{8407}{Proszę o wybaczenie. Ten biedny żebrak nie miał złych zamiarów.}
+{8408}{Ano, nie ma nikogo wspanialszego od pana!}
+{8409}{Czy ten stary żebrak może teraz coś dla pana zrobić?}
+{8410}{Doprawdy, chciałbym móc powitać pana tak, jak na to zasługuje!}
+{8411}{Z pokorą składam wyrazy szacunku.}
+{8412}{Dużo zdrowia życzę.}
+{8413}{Och, nie jestem godzien rozmawiać z panem.}
+{8414}{Nie chciałem przeszkodzić. Przepraszam.}
+{8415}{Wygląda pan wprost po królewsku!}
+{8416}{Najlepszego zdrowia życzę.}
+{8417}{W czym mogę panu pomóc?}
+{8418}{Słucham? Czy jestem do czegoś potrzebny?}
+{8419}{Witam. Co mogę dla pana zrobić?}
+{8420}{Jeśli pan sobie życzy, mogę służyć pomocą.}
+{8421}{Jeśli pan sobie tego życzy. Co mogę dla pana zrobić?}
+{8422}{Tak? Och, jak mi miło pana poznać.}
+{8423}{Proszę? Tak? Czy mogę w czymś pomóc?}
+{8424}{Jak się pan miewa? Mam nadzieję, że dobrze.}
+{8425}{Słucham? Jak się pan miewa? W czym mogę pomóc?}
+{8426}{Och, miło mi pana spotkać. Czy mnie pan wołał?}
+{8427}{Tak? Czy potrzebuje pan mojej pomocy?}
+{8428}{Hmm? Tak? Miło mi. Jak się dziś pan miewa?}
+{8429}{Dzień dobry. To prawdziwa przyjemność spotkać pana.}
+{8430}{Słucham? Jak się pan miewa? Czy jestem potrzebny? W czymkolwiek.}
+{8431}{Tak. Doprawdy! Miło cię poznać. Czy jestem potrzebny?}
+{8432}{Cieszę się, że mogę pana poznać. Doprawdy bardzo się cieszę.}
+{8433}{Bardzo mi miło pana poznać. Doprawdy bardzo mi miło.}
+
+// thief
+{8450}{To dla mnie wielki zaszczyt cię spotkać.}
+{8451}{Miło spotkać kogoś takiego jak ty! Jestem najchytrzejszym łotrem w okolicy.}
+{8452}{Witam pana! To zaszczyt pana poznać!}
+{8453}{Spotkanie z tobą sprawiło, że to doprawdy piękny dzień!}
+{8454}{Dzień dobry. Mam nadzieję, że mogę ci się choć trochę przydać.}
+{8455}{Szczęście się do mnie uśmiechnęło, skoro się spotkaliśmy!}
+{8456}{Piękny to dzień, by cię poznać! Witaj!}
+{8457}{Co za radość! Miło mi cię poznać.}
+{8458}{Spotkanie z tobą to jak wizyta samej Fortuny!}
+{8459}{To prawdziwa przyjemność cię poznać.}
+{8460}{Diabelnie miło cię poznać!}
+{8461}{Moje szczere uszanowanie, szanowny panie.}
+{8462}{Wyjątkowo dobrego zdrowia życzę.}
+{8463}{Miło mi spotkać kogoś takiego jak ty.}
+{8464}{Witaj, obywatelu! To zaszczyt cię poznać!}
+{8465}{Szczęście się do mnie uśmiechnęło, skoro się spotkaliśmy!}
+{8466}{Jesteś tu mile widziany, stary przyjacielu. Oczywiście.}
+{8467}{Dzień dobry.}
+{8468}{To zaszczyt. Doprawdy wielki zaszczyt.}
+{8469}{Miło mi cię poznać, przyjacielu. Doprawdy miło.}
+{8470}{Doprawdy niezmiernie mi miło cię spotkać.}
+{8471}{Porozmawiamy, przyjacielu? Potrzebujesz czegoś?}
+{8472}{Porozmawiajmy. Jestem bardzo, ach, zaradny.}
+{8473}{O co chodzi, przyjacielu? Mogę pomóc?}
+{8474}{O co chodzi? Potrzebujesz czegoś ode mnie?}
+{8475}{Tak? O co chodzi, przyjacielu? Potrzebujesz czegoś?}
+{8476}{Hmm. Tak? W jakiej sprawie mogę cię oświecić, przyjacielu?}
+{8477}{Jak się miewasz, przyjacielu? Dobrze się bawisz?}
+{8478}{Tak? Co mogę dla ciebie zrobić, przyjacielu?}
+{8479}{Tak? Czego ode mnie chcesz, przyjacielu?}
+{8480}{Hmm? Tak, o co chodzi, przyjacielu?}
+{8481}{Hmm? Potrzebujesz mnie, przyjacielu?}
+{8482}{Piękny dzień na spacer, nie sądzisz, przyjacielu?}
+{8483}{Witaj, przyjacielu. Jak się miewasz?}
+{8484}{Witaj! Co powiesz w ten piękny dzień?}
+{8485}{Hmm? Tak? Co słychać, przyjacielu? Miło spędzasz dzień?}
+{8486}{Witaj. To doprawdy przyjemność.}
+{8487}{Witaj. Potrzebujesz moich usług?}
+{8488}{Witaj. Piękny mamy dziś dzień.}
+{8489}{Tak? Miło cię poznać.}
+{8490}{Ach. Tak, przyjacielu. Miło cię poznać. Co mogę dla ciebie zrobić?}
+{8491}{Piękny to dzień, przyjacielu. Co mogę dla ciebie zrobić?}
+{8492}{Spotkanie z tobą to prawdziwy zaszczyt.}
+
+// bandit
+{8500}{Jestem zaszczycony, że mogę cię poznać.}
+{8501}{Miło cię spotkać!}
+{8502}{Ano! Miło spotkać tu kogoś takiego jak ty!}
+{8503}{Miło cię spotkać, powiadam!}
+{8504}{Jestem do usług! Cieszę się, że tu jesteś!}
+{8505}{Ano! Doprawdy miło cię powitać!}
+{8506}{Ano tak! Jesteś tu mile widziany, oj tak!}
+{8507}{Czołem! Co mogę dla ciebie zrobić, bracie?}
+{8508}{Dzień od razu staje się piękniejszy, gdy spotykam kogoś takiego jak ty!}
+{8509}{Ha! Chyba będziemy się znakomicie rozumieć, jak nic!}
+{8510}{Chyba już zaczynam cię lubić!}
+{8511}{Moje uszanowanie, bracie!}
+{8512}{Najlepszego zdrowia, proszę pana!}
+{8513}{Co mogę dla ciebie zrobić, bracie?}
+{8514}{Jak się masz, stary przyjacielu?}
+{8515}{Piękny to dzień, powiadam.}
+{8516}{Co słychać na ulicy, bracie?}
+{8517}{Wszystko u ciebie w porządku, przyjacielu?}
+{8518}{Czołem. Czego potrzebujesz, przyjacielu?}
+{8519}{Ładny dziś dzień. Naprawdę ładny, jak sądzę.}
+{8520}{Wdałeś się ostatnio w jakąś porządną bójkę, przyjacielu?}
+{8521}{Doprawdy miło cię spotkać, bracie.}
+{8522}{Co mogę dla ciebie zrobić, bracie?}
+{8523}{Hej! Ależ piękny dziś dzień.}
+{8524}{Miło mi cię poznać, bracie.}
+{8525}{Miło cię spotkać, bracie. Doprawdy miło.}
+{8526}{Mnie się wiedzie dobrze, a tobie?}
+{8527}{Jak się masz, przyjacielu? Unikasz kłopotów?}
+{8528}{Unikasz kłopotów, bracie?}
+{8529}{To doprawdy miło z twojej strony.}
+{8530}{Miło mi cię poznać, doprawdy.}
+{8531}{To prawdziwa przyjemność cię spotkać.}
+{8532}{Jak się miewasz, przyjacielu? Ja mam się dobrze.}
+{8533}{Tak? Potrzebujesz mnie? Co mogę dla ciebie zrobić?}
+{8534}{Czołem! Co mogę dla ciebie zrobić?}
+
+
+// Initial good greeting messages start at 9000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{9000}{Witam.}
+{9001}{Proszę pana, miło mi pana poznać.}
+{9002}{Miło mi cię poznać.}
+{9003}{Miło mi cię spotkać.}
+{9004}{Jestem zaszczycony.}
+{9005}{To doprawdy przyjemność!}
+{9006}{Tak. Witaj. Doprawdy.}
+{9007}{Witaj! Miło cię gościć.}
+{9008}{Miło cię spotkać.}
+{9009}{Miło mi cię poznać.}
+{9010}{Miło mi.}
+{9011}{Cieszę się, że mogę cię poznać.}
+{9012}{Proszę pana, cieszę się, że mogę pana poznać.}
+{9013}{Witaj. Jak się masz?}
+{9014}{Dzień dobry, proszę pana.}
+{9015}{Dzień dobry.}
+{9016}{Witam.}
+{9017}{Słucham, proszę pana?}
+{9018}{Tak?}
+{9019}{Słucham?}
+{9020}{O co chodzi?}
+{9021}{Tak? O co chodzi?}
+{9022}{W czym mogę pomóc?}
+{9023}{Słucham? W czym mogę pomóc?}
+{9024}{Czego sobie życzysz?}
+{9025}{Słucham? Czego sobie życzysz?}
+{9026}{Hmm? Słucham?}
+{9027}{Hmm? O co chodzi?}
+{9028}{Hmm? Słucham? O co chodzi?}
+{9029}{Hmm? Słucham? O co chodzi?}
+{9030}{Hmm? Tak? W czym mogę pomóc?}
+{9031}{Hmm? Tak? W czym mogę pomóc?}
+{9032}{Hmm? Co mogę dla ciebie zrobić?}
+{9033}{Hmm? Co mogę dla ciebie zrobić?}
+
+// priest
+{9050}{Witaj, co mogę dla ciebie zrobić?}
+{9051}{Witaj, synu.}
+{9052}{Jestem zaszczycony.}
+{9053}{Witaj! Miło mi.}
+{9054}{Dzień dobry.}
+{9055}{Bądź błogosławiony.}
+{9056}{Witaj, mój synu.}
+{9057}{Ładny dzisiaj mamy dzień, nie sądzisz?}
+{9058}{Szczęśliwe to spotkanie, mój bracie.}
+{9059}{Bądź błogosławiony! Miło cię poznać.}
+{9060}{Bądź pozdrowiony, mój bracie.}
+{9061}{Cieszę się, że mogę cię poznać, mój bracie.}
+{9062}{Cieszę się, że mogę cię poznać.}
+{9063}{Witaj. Jak się masz?}
+{9064}{Jak się miewasz, synu?}
+{9065}{Dzień dobry, proszę pana.}
+{9066}{Witaj, bracie.}
+{9067}{Tak, dziecko.}
+{9068}{Hmm. Tak, bracie?}
+{9069}{Hmm. Słucham, synu?}
+{9070}{O co chodzi, dziecko?}
+{9071}{Słucham? O co chodzi, synu?}
+{9072}{Co mogę dla ciebie zrobić, bracie?}
+{9073}{Słucham? Co mogę dla ciebie zrobić, bracie?}
+{9074}{Czego sobie życzysz, synu?}
+{9075}{Tak? Czego sobie życzysz, synu?}
+{9076}{Hmm? Słucham?}
+{9077}{Hmm? O co chodzi, dziecko?}
+{9078}{Hmm? Słucham? O co chodzi?}
+{9079}{Hmm? Słucham? O co chodzi, synu?}
+{9080}{Hmm? Słucham? Co mogę dla ciebie zrobić?}
+{9081}{Hmm? Słucham? Co mogę dla ciebie zrobić, dziecko?}
+{9082}{Hmm? Co mogę dla ciebie zrobić?}
+{9083}{Hmm? Co mogę dla ciebie zrobić, bracie?}
+
+
+// wizard
+{9100}{Witaj, co mogę dla ciebie zrobić?}
+{9101}{Pozdrowienia!}
+{9102}{Jestem zaszczycony.}
+{9103}{Miło mi cię poznać.}
+{9104}{Miło mi cię poznać.}
+{9105}{Miło mi cię spotkać.}
+{9106}{Miło cię spotkać.}
+{9107}{Witam.}
+{9108}{Miło mi cię poznać.}
+{9109}{Dzień dobry! Jestem czarodziejem, wiesz?}
+{9110}{Jestem do usług.}
+{9111}{Witaj. Jestem zaszczycony.}
+{9112}{Cieszę się, że mogę pana poznać.}
+{9113}{Jak się masz?}
+{9114}{Dzień dobry.}
+{9115}{Dzień dobry, proszę pana.}
+{9116}{Witam, tak, jestem tutaj.}
+{9117}{Tak, jestem tutaj.}
+{9118}{Słucham?}
+{9119}{Tak?}
+{9120}{O co chodzi, proszę pana?}
+{9121}{Słucham? O co chodzi?}
+{9122}{W czym mogę pomóc?}
+{9123}{W czym mogę pomóc?}
+{9124}{Słucham? W czym mogę pomóc?}
+{9125}{Słucham? W czym mogę pomóc?}
+{9126}{Hmm? Słucham?}
+{9127}{Hmm? Potrzebujesz mojej pomocy?}
+{9128}{Hmm? Tak? Potrzebujesz mojej pomocy?}
+{9129}{Hmm? Tak? Potrzebujesz mojej pomocy?}
+{9130}{Hmm? Tak? W czym mogę pomóc?}
+{9131}{Hmm? Tak? W czym mogę pomóc?}
+{9132}{Hmm? Co mogę dla ciebie zrobić?}
+{9133}{Hmm? Co mogę dla ciebie zrobić?}
+{9134}{Cieszę się, że mogę cię poznać.}
+
+// technologist
+{9150}{Witam. W czym mogę pomóc?}
+{9151}{Ładny dziś dzień.}
+{9152}{Miło mi cię poznać.}
+{9153}{Miło cię spotkać.}
+{9154}{To doprawdy przyjemność.}
+{9155}{Witam!}
+{9156}{Bardzo miło mi cię poznać.}
+{9157}{Dzień dobry. Jestem zaszczycony.}
+{9158}{Miło mi cię poznać.}
+{9159}{Jestem wynalazcą. Miło mi cię poznać.}
+{9160}{Witam uprzejmie.}
+{9161}{Proszę pana, miło mi pana poznać.}
+{9162}{Cieszę się, że mogę cię poznać.}
+{9163}{Jak się pan miewa?}
+{9164}{Dzień dobry.}
+{9165}{Dzień dobry, proszę pana.}
+{9166}{Witaj, jak się miewasz?}
+{9167}{Tak, jak się miewasz?}
+{9168}{Słucham?}
+{9169}{Słucham?}
+{9170}{Tak, proszę pana?}
+{9171}{O co chodzi?}
+{9172}{Słucham? O co chodzi?}
+{9173}{W czym mogę pomóc?}
+{9174}{W czym potrzebuje pan pomocy?}
+{9175}{Słucham? Czego potrzebujesz?}
+{9176}{Słucham? Czego pan potrzebuje?}
+{9177}{Hmm? Tak, proszę pana?}
+{9178}{Hmm? Potrzebujesz mojej pomocy?}
+{9179}{Hmm? Słucham? Potrzebujesz mojej pomocy?}
+{9180}{Hmm? Tak? Potrzebuje mnie pan?}
+{9181}{Hmm? Tak? Czego chcesz?}
+{9182}{Hmm? Tak? Czego pan sobie życzy?}
+{9183}{Hmm? Co mogę dla ciebie zrobić?}
+{9184}{Hmm? Co mogę dla pana zrobić?}
+{9185}{Cieszę się, że mogę cię poznać.}
+
+
+// shopkeeper
+{9200}{Witam. Czy coś ci się podoba?}
+{9201}{Witam w moim sklepie. Miło mi cię poznać.}
+{9202}{Miło cię spotkać! Bardzo miło.}
+{9203}{Dzień dobry! Miło mi.}
+{9204}{Ależ cieszę się, że cię spotykam!}
+{9205}{Miło cię spotkać.}
+{9206}{Miło mi pana spotkać!}
+{9207}{Czy mogę w jakiś sposób pomóc?}
+{9208}{Miło mi cię poznać. Jestem do usług.}
+{9209}{W czym mogę panu pomóc?}
+{9210}{Miło mi cię poznać.}
+{9211}{Miło mi cię poznać.}
+{9212}{Witam pana. Jestem najlepszym kupcem w okolicy.}
+{9213}{Jestem do usług. Czego potrzebujesz?}
+{9214}{Dzień dobry.}
+{9215}{Dzień dobry.}
+{9216}{Witam. Szukasz czegoś szczególnego?}
+{9217}{Witam. Szukasz czegoś szczególnego?}
+{9218}{Słucham, proszę pana?}
+{9219}{Tak?}
+{9220}{Co pana dziś interesuje?}
+{9221}{Tak? Co ci się dziś podoba?}
+{9222}{W czym mogę pomóc?}
+{9223}{W czym mogę panu pomóc?}
+{9224}{Słucham? W czym mogę pomóc?}
+{9225}{Słucham? W czym mogę pomóc?}
+{9226}{Hmm? Tak, proszę pana?}
+{9227}{Hmm? W czym mogę pomóc?}
+{9228}{Hmm? Tak? W czym mogę ci pomóc?}
+{9229}{Hmm? Tak? Co chciałby pan obejrzeć?}
+{9230}{Hmm? Tak? Co mogę dla ciebie zrobić?}
+{9231}{Hmm? Tak? Co mogę dla ciebie zrobić?}
+{9232}{Hmm? Co mogę dla pana zrobić?}
+{9233}{Hmm? Czy mogę w czymś pomóc?}
+{9234}{Cieszę się, że mogę cię poznać.}
+{9235}{Cieszę się, że mogę pana poznać.}
+{9236}{Jak się pan miewa?}
+
+// guard
+{9250}{Witam. Czy mogę coś dla ciebie zrobić?}
+{9251}{Witam.}
+{9252}{W czym mogę pomóc?}
+{9253}{Witaj. Miło cię spotkać.}
+{9254}{Miło mi cię spotkać.}
+{9255}{Proszę pana, to przyjemność.}
+{9256}{Do usług.}
+{9257}{Czy jestem potrzebny?}
+{9258}{Jakiej usługi potrzebujesz?}
+{9259}{Jestem do pana usług.}
+{9260}{Jestem na pańskie rozkazy.}
+{9261}{Miło mi cię poznać.}
+{9262}{Piękny mamy dzisiaj dzień.}
+{9263}{Piękny mamy dzisiaj dzień.}
+{9264}{Witaj. Jak się miewasz?}
+{9265}{Witam.}
+{9266}{Miło mi pana spotkać.}
+{9267}{W czym mogę pomóc?}
+{9268}{Tak? Masz jakiś kłopot?}
+{9269}{W czym mogę panu pomóc?}
+{9270}{Jestem do pana dyspozycji.}
+{9271}{O co chodzi?}
+{9272}{Słucham, proszę pana? O co chodzi?}
+{9273}{Potrzeba ci pomocy?}
+{9274}{Potrzeba ci pomocy?}
+{9275}{Tak? Czy coś jest nie tak?}
+{9276}{Tak? Czy coś jest nie tak?}
+{9277}{Hmm? Słucham?}
+{9278}{Hmm? Potrzebujesz mnie?}
+{9279}{Hmm? Tak? Potrzebuje mnie pan?}
+{9280}{Hmm? Tak? Potrzebujesz mnie?}
+{9281}{Hmm? Tak? Masz jakiś kłopot?}
+{9282}{Hmm? Tak? Masz jakiś kłopot?}
+{9283}{Hmm? Czy jestem panu potrzebny?}
+{9284}{Mam nadzieję, że jesteś bezpieczny.}
+{9285}{Witam. W czym mogę pomóc?}
+{9286}{Czy mogę coś dla ciebie zrobić?}
+{9287}{W czym mogę pomóc?}
+{9288}{W czym mogę panu pomóc?}
+{9289}{W czym mogę pomóc?}
+
+// city_dweller
+{9300}{Witam pana. Cała przyjemność po mojej stronie.}
+{9301}{Dzień dobry, to doprawdy przyjemność.}
+{9302}{Dzień dobry. Doprawdy mi miło.}
+{9303}{Obawiam się, że to kolejny okropny dzień. Jak się miewasz?}
+{9304}{Co mogę dla pana zrobić?}
+{9305}{Witaj! Miło cię spotkać.}
+{9306}{Jak się dzisiaj miewasz?}
+{9307}{Miło mi cię poznać.}
+{9308}{Czuję się zaszczycony.}
+{9309}{Miło mi cię poznać.}
+{9310}{To dla mnie satysfakcja móc ci się przedstawić.}
+{9311}{Dzień dobry.}
+{9312}{Witaj.}
+{9313}{Witaj. Czego potrzebujesz?}
+{9314}{Dzień dobry.}
+{9315}{Dzień dobry.}
+{9316}{Dzień dobry.}
+{9317}{Witam. O co chodzi?}
+{9318}{Witaj. Miło cię poznać.}
+{9319}{Tak?}
+{9320}{O co chodzi, proszę pana?}
+{9321}{Tak? W czym mogę pomóc?}
+{9322}{W czym mogę ci pomóc?}
+{9323}{Co?}
+{9324}{Słucham? O co chodzi?}
+{9325}{Tak? O co chodzi?}
+{9326}{Hmm? Słucham?}
+{9327}{Hmm? Jak się miewasz?}
+{9328}{Hmm? Tak? Jak się miewasz?}
+{9329}{Hmm? Tak? Miło cię poznać?}
+{9330}{Hmm? Tak? Miło mi pana poznać?}
+{9331}{Hmm? Tak? Miło mi.}
+{9332}{Hmm? Co słychać?}
+{9333}{Hmm? Co słychać?}
+{9334}{Hmm? Tak. Miło cię poznać.}
+{9335}{Cieszę się, że mogę pana poznać.}
+{9336}{Cieszę się, że mogę cię poznać.}
+
+// villager
+{9350}{Witaj.}
+{9351}{Miło cię spotkać.}
+{9352}{Witaj!}
+{9353}{Proszę pana! Cała przyjemność po mojej stronie.}
+{9354}{Doprawdy, cała przyjemność po mojej stronie.}
+{9355}{Witaj! Cieszę się, że cię spotykam.}
+{9356}{Czy potrzebuje pan czegoś?}
+{9357}{Co mogę dla ciebie zrobić?}
+{9358}{Miło mi pana spotkać.}
+{9359}{Ładny dziś dzień.}
+{9360}{Czemu zawdzięczamy przyjemność tego spotkania?}
+{9361}{Ano, dzień dobry, proszę pana!}
+{9362}{Życzę naprawdę pięknego dnia.}
+{9363}{Jest pan tu mile widziany.}
+{9364}{Dzień dobry, proszę pana.}
+{9365}{To zaszczyt.}
+{9366}{Miło mi cię poznać.}
+{9367}{Cieszę się, że cię spotykam.}
+{9368}{Witaj.}
+{9369}{Dzień dobry.}
+{9370}{Dzień dobry.}
+{9371}{O co chodzi?}
+{9372}{Tak, proszę pana? O co chodzi?}
+{9373}{Jak się masz?}
+{9374}{Jak się masz?}
+{9375}{Słucham? Czy mogę pomóc?}
+{9376}{Słucham? Czy mogę pomóc?}
+{9377}{Hmm? Tak?}
+{9378}{Hmm? Czy jestem potrzebny?}
+{9379}{Hmm? Tak? W czym mogę pomóc?}
+{9380}{Hmm? Tak? Czego potrzebujesz?}
+{9381}{Hmm? Tak? Szukasz kogoś?}
+{9382}{Hmm? Tak? Coś mówiłeś?}
+{9383}{Hmm? Miło spędzasz dzień?}
+{9384}{Hmm? Potrzebuje pan pomocy?}
+{9385}{W czym mogę pomóc?}
+{9386}{Witam. Miło mi.}
+{9387}{Tak? Mnie?}
+{9388}{Witaj. Jak się miewasz?}
+{9389}{Witaj. Miło spędzasz dzień?}
+{9390}{Mam nadzieję, że wszystko u ciebie w porządku.}
+{9391}{Tak? Zgubiłeś się?}
+{9392}{W czym mogę pomóc?}
+{9393}{W czym mogę panu pomóc?}
+{9394}{To zaszczyt.}
+
+// beggar
+{9400}{Witam, dobry panie. Miło mi, że pan ze mną rozmawia.}
+{9401}{Upraszam wybaczenia.}
+{9402}{Dziękuję, że zauważył pan tego starego żebraka.}
+{9403}{Co mogę dla pana zrobić?}
+{9404}{Nie chciałem wejść panu w drogę.}
+{9405}{Doprawdy szlachetny z pana dżentelmen.}
+{9406}{Co mogę dla pana zrobić?}
+{9407}{Proszę. Nie miałem złych zamiarów.}
+{9408}{Ano, piękny to dzień.}
+{9409}{Czy mogę w czymś dopomóc?}
+{9410}{Doprawdy piękny dziś dzień!}
+{9411}{Przepraszam za mój wygląd.}
+{9412}{[Kaszle] Witaj, paniczu. Wybacz mój stan.}
+{9413}{Proszę? Co mogę dla pana zrobić?}
+{9414}{Jak się pan miewa?}
+{9415}{Jak się pan miewa? Ładny dziś dzień.}
+{9416}{Dzień dobry.}
+{9417}{Witam pana. Potrzebuje pan mojej pomocy?}
+{9418}{Witam. Czy mogę coś dla pana zrobić?}
+{9419}{Ładny dziś dzień. Prawda?}
+{9420}{Do czego jestem potrzebny?}
+{9421}{Tak? Do czego jestem potrzebny?}
+{9422}{W czym mogę usłużyć?}
+{9423}{Jeśli pan sobie życzy?}
+{9424}{Jeśli pan sobie życzy, słucham?}
+{9425}{[Kaszle] Słucham, paniczu?}
+{9426}{Proszę? Tak? Mogę pomóc?}
+{9427}{Jak się pan miewa?}
+{9428}{Tak? Jak się miewasz? W czym mogę pomóc?}
+{9429}{Och, miło cię poznać. Potrzebujesz mnie?}
+{9430}{[Kaszle.] Staremu żebrakowi jest naprawdę miło.}
+{9431}{Hmm? Tak? Bardzo mi miło.}
+{9432}{[kaszle] Dzień dobry, paniczu.}
+{9433}{Tak? Jak się miewasz? Czy jestem potrzebny?}
+{9434}{[Kaszle] Och, jak mi miło.}
+{9435}{Cieszę się, że mogę cię poznać.}
+{9436}{Cieszę się, że mogę cię poznać.}
+
+// thief
+{9450}{Czołem. Czego sobie życzysz?}
+{9451}{Miło cię poznać!}
+{9452}{Witaj! Miło cię poznać.}
+{9453}{Miło mi cię poznać.}
+{9454}{Dzień dobry. Mam nadzieję, że mogę ci w czymś pomóc?}
+{9455}{Miło mi cię poznać.}
+{9456}{Piękny dziś dzień!}
+{9457}{Cieszę się, że mogę cię poznać.}
+{9458}{Piękny to dzień, by cię spotkać!}
+{9459}{Miło mi cię poznać.}
+{9460}{Miło cię poznać! Czego sobie życzysz?}
+{9461}{To zaszczyt cię poznać.}
+{9462}{Pięknego dnia.}
+{9463}{Jesteś tu mile widziany.}
+{9464}{Dzień dobry, powiadam.}
+{9465}{To zaszczyt.}
+{9466}{Miło cię poznać.}
+{9467}{Doprawdy cieszę się, że cię spotykam.}
+{9468}{Porozmawiamy?}
+{9469}{Porozmawiamy?}
+{9470}{O co chodzi?}
+{9471}{O co chodzi?}
+{9472}{Tak? O co chodzi, przyjacielu?}
+{9473}{Hę? Tak? O co chodzi?}
+{9474}{Jak się masz, przyjacielu?}
+{9475}{Tak? Czego ode mnie chcesz?}
+{9476}{Tak? Do czego jestem ci potrzebny?}
+{9477}{Hmm? Tak, o co chodzi?}
+{9478}{Hę? Czy jestem ci potrzebny, przyjacielu?}
+{9479}{Hę? Tak? Co mogę dla ciebie zrobić?}
+{9480}{Hę? Tak? Czego potrzebujesz?}
+{9481}{Hę? Tak? Potrzebujesz pomocy, przyjacielu?}
+{9482}{Hę? Tak? Mówiłeś coś?}
+{9483}{Hę? Czy coś do mnie mówiłeś?}
+{9484}{Hę? Szukasz kogoś?}
+{9485}{Szukasz kogoś, przyjacielu?}
+{9486}{Witaj. Bardzo mi miło.}
+{9487}{Tak? Kto? Ja, przyjacielu?}
+{9488}{Czołem, przyjacielu. Potrzebujesz moich usług?}
+{9489}{Czołem. Czy jestem potrzebny?}
+{9490}{Czołem. Jakie masz nowiny, przyjacielu?}
+{9491}{Tak, przyjacielu? Zgubiłeś coś?}
+{9492}{Tak? Ach, tak. Co mogę dla ciebie zrobić?}
+{9493}{W czym mogę pomóc, przyjacielu?}
+
+// bandit
+{9500}{Miło cię spotkać. W czym mogę pomóc?}
+{9501}{Miło cię spotkać!}
+{9502}{Ano, piękny dzień!}
+{9503}{Cieszę się, że mogę cię poznać.}
+{9504}{Cieszę się, że tu jesteś!}
+{9505}{Ano! Witaj!}
+{9506}{Jesteś tu mile widziany, bracie.}
+{9507}{Jak się masz, bracie?}
+{9508}{Chyba dzień zapowiada się coraz lepiej.}
+{9509}{Myślę, że możemy mieć coś wspólnego, tak myślę.}
+{9510}{Podoba mi się twój wygląd!}
+{9511}{Miło mi cię poznać.}
+{9512}{Tak? Co mogę dla ciebie zrobić?}
+{9513}{Tak? Mogę coś dla ciebie zrobić?}
+{9514}{Jak się masz?}
+{9515}{Tak? Czego potrzebujesz?}
+{9516}{Tak? Jak się masz? Co mogę dla ciebie zrobić?}
+{9517}{Czołem. Potrzebujesz mnie?}
+{9518}{Witam. Czy mogę coś dla ciebie zrobić?}
+{9519}{Piękny dziś dzień.}
+{9520}{Do czego jestem ci potrzebny?}
+{9521}{Tak? Do czego ci jestem potrzebny?}
+{9522}{W czym pomóc?}
+{9523}{Czołem. W czym pomóc?}
+{9524}{Jeśli sobie tego życzysz?}
+{9525}{Tak? Miło cię poznać.}
+{9526}{Hej! W czym mogę pomóc?}
+{9527}{Jak się masz, bracie?}
+{9528}{Dzień dobry.}
+{9529}{Miło cię spotkać, powiadam. Potrzebujesz mnie?}
+{9530}{Tak? Miło cię poznać.}
+{9531}{Hmm? Tak? Bardzo mi miło.}
+{9532}{Dzień dobry.}
+{9533}{Tak? Potrzebujesz mnie?}
+{9534}{Tak. Co mogę dla ciebie zrobić?}
+{9535}{Miło mi cię poznać.}
+{9536}{Potrzebujesz mnie, bracie?}
+
+
+// Initial neutral greeting messages start at 10000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{10000}{Słucham.}
+{10001}{Dzień dobry.}
+{10002}{Dzień dobry.}
+{10003}{Ładny dziś dzień.}
+{10004}{Słucham.}
+{10005}{Miło mi.}
+{10006}{Witaj.}
+{10007}{Dzień dobry.}
+{10008}{Miło mi cię poznać.}
+{10009}{Miło mi cię poznać.}
+{10010}{Bardzo mi miło.}
+{10011}{Miło mi cię poznać.}
+{10012}{Witam.}
+{10013}{Uprzejmie witam.}
+{10014}{Miło mi pana poznać.}
+{10015}{Dzień dobry.}
+{10016}{Witam pana.}
+{10017}{Słucham pana.}
+{10018}{Słucham pana?}
+{10019}{Tak?}
+{10020}{O co chodzi?}
+{10021}{Słucham. O co chodzi?}
+{10022}{W czym mogę pomóc?}
+{10023}{Słucham. W czym mogę pomóc?}
+{10024}{Czego sobie życzysz?}
+{10025}{Słucham. Czego sobie życzysz?}
+{10026}{Hmm. Słucham?}
+{10027}{Hmm. O co chodzi?}
+{10028}{Hmm. Tak? O co chodzi?}
+{10029}{Hmm. Z kim rozmawiam?}
+{10030}{Hmm. Tak? Z kim rozmawiam?}
+{10031}{Hmm. Tak? Z kim mam przyjemność?}
+{10032}{Hmm. Czego sobie życzysz?}
+{10033}{Hmm. W czym mogę pomóc?}
+
+// priest
+{10050}{Słucham, synu.}
+{10051}{Witaj. Miło mi cię poznać.}
+{10052}{Jak się miewasz, synu?}
+{10053}{Dzień dobry, proszę pana.}
+{10054}{Tak, mój synu?}
+{10055}{Miło mi.}
+{10056}{Niewątpliwie radosne to spotkanie.}
+{10057}{Piękny dziś dzień, synu.}
+{10058}{Bądź błogosławiony, synu.}
+{10059}{Bądź błogosławiony.}
+{10060}{Bądź pozdrowiony, synu.}
+{10061}{Co mogę dla ciebie zrobić, synu?}
+{10062}{Taka jest Jej wola.}
+{10063}{Witaj, synu.}
+{10064}{Słucham pana.}
+{10065}{Słucham pana?}
+{10066}{Słucham.}
+{10067}{O co chodzi?}
+{10068}{Tak? O co chodzi?}
+{10069}{Co mogę dla ciebie zrobić?}
+{10070}{Słucham. Co mogę dla ciebie zrobić?}
+{10071}{Czego sobie życzysz?}
+{10072}{Słucham. Czego sobie życzysz?}
+{10073}{Hmm? Słucham?}
+{10074}{Hmm? Słucham?}
+{10075}{Słucham, o co chodzi?}
+{10076}{Hmm? Słucham, o co chodzi?} 
+{10077}{Hmm. Tak? O co chodzi?}
+{10078}{Tak? Czego chcesz?}
+{10079}{Hmm? Tak? Czego chcesz?}
+{10080}{Hmm? Tak? Czego chcesz?}
+
+// wizard
+{10100}{Czego pan sobie życzy?}
+{10101}{Dzień dobry.}
+{10102}{Miło mi.}
+{10103}{To... interesujące.}
+{10104}{Miło mi cię poznać.}
+{10105}{Dzień dobry.}
+{10106}{Dzień dobry.}
+{10107}{Witaj.}
+{10108}{Dzień dobry, proszę pana.}
+{10109}{Witaj. Miło cię poznać.}
+{10110}{Słucham? W czym mogę pomóc?}
+{10111}{Słucham? O co chodzi?}
+{10112}{Witam pana.}
+{10113}{Tak? Ach, witam.}
+{10114}{Słucham pana.}
+{10115}{Słucham pana?}
+{10116}{Tak?}
+{10117}{O co chodzi?}
+{10118}{Tak? O co chodzi?}
+{10119}{Mogę w czymś pomóc?}
+{10120}{Słucham? W czym mogę pomóc?}
+{10121}{Czego chcesz?}
+{10122}{Słucham? Czego chcesz?}
+{10123}{Hmm?}
+{10124}{Hmm?}
+{10125}{Tak? O co chodzi?}
+{10126}{Hmm? O co chodzi?} 
+{10127}{Hmm? O co chodzi?}
+{10128}{Słucham? Czego chcesz?}
+{10129}{Hmm? Czego chcesz?}
+{10130}{Hmm? Czego chcesz?}
+
+// technologist
+{10150}{Tak, przyjacielu?}
+{10151}{Tak, tak? O co chodzi?}
+{10152}{Piękny dzień, proszę pana.}
+{10153}{Dzień dobry.}
+{10154}{O co chodzi?}
+{10155}{Witam pana.}
+{10156}{Miło mi cię poznać.}
+{10157}{Słucham? Jestem zajęty. O co chodzi?}
+{10158}{Hmm? Słucham?}
+{10159}{Jestem zajęty. Czego chcesz?}
+{10160}{Tak? Jak się miewasz?}
+{10161}{Proszę pana, jestem teraz zajęty.}
+{10162}{Witam pana. Co mogę dla pana zrobić?}
+{10163}{Tak, proszę pana? Dlaczego mi pan przeszkadza?}
+{10164}{Słucham pana.}
+{10165}{Słucham pana?}
+{10166}{Słucham.}
+{10167}{O co chodzi?}
+{10168}{Słucham. O co chodzi?}
+{10169}{W czym mogę pomóc?}
+{10170}{Słucham. W czym mogę pomóc?}
+{10171}{Czego chcesz?}
+{10172}{Słucham? Czego chcesz?}
+{10173}{Hmm?}
+{10174}{Hmm?}
+{10175}{Hmm? O co chodzi?}
+{10176}{Hmm. O co chodzi?} 
+{10177}{Hmm. O co chodzi?}
+{10178}{Hmm? Czego chcesz?}
+{10179}{Hmm... Czego chcesz?}
+{10180}{Hmm... Czego chcesz?}
+
+// shopkeeper
+{10200}{W czym mogę pomóc?}
+{10201}{Co mogę dla pana zrobić?}
+{10202}{Dzień dobry.}
+{10203}{Dzień dobry.}
+{10204}{Cieszę się, że mogę cię poznać.}
+{10205}{Miło mi cię poznać.}
+{10206}{Miło mi cię poznać.}
+{10207}{Czy mogę w czymś pomóc?}
+{10208}{Jestem do usług.}
+{10209}{Czy mogę pomóc?}
+{10210}{Miło mi pana poznać.}
+{10211}{Miło mi.}
+{10212}{Witam.}
+{10213}{Czego pan potrzebuje?}
+{10214}{Dzień dobry. Czy coś się panu podoba?}
+{10215}{Słucham, proszę pana?}
+{10216}{Tak?}
+{10217}{O co chodzi?}
+{10218}{Tak? O co chodzi?}
+{10219}{Co mogę dla pana zrobić?}
+{10220}{Słucham? Co mogę dla pana zrobić?}
+{10221}{Czego pan sobie życzy?}
+{10222}{Słucham. Czego pan sobie życzy?}
+{10223}{Hę?}
+{10224}{Hę?}
+{10225}{Hmm? O co chodzi?}
+{10226}{Hmm. O co chodzi?} 
+{10227}{Hmm? Czego pan sobie życzy?}
+{10228}{Hmm? Czego pan sobie życzy?}
+{10229}{Hmm? Co mogę dla pana zrobić?}
+{10230}{Hmm? Co mogę dla pana zrobić?}
+
+// guard
+{10250}{Proszę iść dalej.}
+{10251}{Proszę pana, nie mam czasu na rozmowę.}
+{10252}{Przepraszam, ale jestem na służbie.}
+{10253}{Witam. O co chodzi?}
+{10254}{Słucham.}
+{10255}{Dobry dziś dzień, proszę pana.}
+{10256}{Jestem tutejszym strażnikiem.}
+{10257}{Czy jestem potrzebny?}
+{10258}{Czy ktoś potrzebuje mojej pomocy?}
+{10259}{Jakieś kłopoty?}
+{10260}{Jestem na patrolu. Proszę mówić krótko.}
+{10261}{Miło mi pana poznać.}
+{10262}{Piękny dzień.}
+{10263}{Słucham, proszę pana?}
+{10264}{Witam.}
+{10265}{Dzień dobry.}
+{10266}{Dzień dobry, proszę pana.}
+{10267}{Witam. Czy mogę w czymś pomóc?}
+{10268}{Witam.}
+{10269}{O co chodzi?}
+{10270}{Proszę pana, proszę wrócić do swoich zajęć.}
+{10271}{Że co?}
+{10272}{Że co?}
+{10273}{Słucham?}
+{10274}{O co chodzi?}
+{10275}{Słucham. O co chodzi?}
+{10276}{W czym mogę pomóc?}
+{10277}{Słucham? W czym mogę pomóc?}
+{10278}{Czego pan sobie życzy?}
+{10279}{Słucham? Czego pan sobie życzy?}
+{10280}{Hę?}
+{10281}{Hę?}
+{10282}{Hę? O co chodzi?}
+{10283}{Hę? Czego pan chce?}
+{10284}{Hę? W czym mogę pomóc?}
+{10285}{Hę? O co chodzi?}
+{10286}{Hę? Czego pan chce?}
+{10287}{Hę? W czym mogę pomóc?}
+{10288}{Słucham, proszę pana?}
+{10289}{Witam.}
+{10290}{Hej, ty! Stój. Co tu robisz?}
+{10291}{No więc. Czy jestem potrzebny?}
+{10292}{Hej, ty!}
+{10293}{Kto mnie woła?}
+{10294}{Proszę się streszczać. Muszę ruszać dalej.}
+{10295}{Stój! Kto idzie?}
+
+
+// city_dweller
+{10300}{Tak, o co chodzi?}
+{10301}{Witam.}
+{10302}{Słucham.}
+{10303}{Witam. Miło mi cię poznać.}
+{10304}{Miło mi cię poznać.}
+{10305}{Miło mi, doprawdy.}
+{10306}{Co?}
+{10307}{Czy jestem potrzebny?}
+{10308}{Czego potrzebujesz?}
+{10309}{Powiadam, potrzebujesz mnie?}
+{10310}{Dzień dobry.}
+{10311}{Miło mi cię poznać.}
+{10312}{Piękny dzień.}
+{10313}{Ładny dzień.}
+{10314}{Witaj. Jak się miewasz?}
+{10315}{Witaj.}
+{10316}{Pospiesz się. Spieszę się!}
+{10317}{Witaj. Tylko szybko, proszę.}
+{10318}{Słucham? Do czego ci jestem potrzebny?}
+{10319}{Hę? Co?}
+{10320}{Hę? Co?}
+{10321}{O co chodzi?}
+{10322}{Tak? O co chodzi?}
+{10323}{W czym mogę pomóc?}
+{10324}{Tak? Pomóc w czymś?}
+{10325}{Czego chcesz?}
+{10326}{Słucham. Czego chcesz?}
+{10327}{Hę?}
+{10328}{Hę?}
+{10329}{Hę? O co chodzi?}
+{10330}{Hę? Czego chcesz?}
+{10331}{Hę? Pomóc w czymś?}
+{10332}{Hę? O co chodzi?}
+{10333}{Hę? Czego chcesz?}
+{10334}{Hę? Co mogę dla ciebie zrobić?}
+{10335}{Proszę wrócić później, gdy skończę pracę, szanowny panie.}
+{10336}{Słucham.}
+{10337}{Mów szybko, o co chodzi.}
+{10338}{Mów szybko, o co chodzi.}
+{10339}{Mów szybko, o co chodzi.}
+{10340}{Mów szybko, muszę ruszać dalej.}
+{10341}{Mów szybko, muszę ruszać dalej.}
+{10342}{Mów szybko, muszę ruszać dalej.}
+
+// villager
+{10350}{Słucham, proszę pana?}
+{10351}{Tak, przyjacielu?}
+{10352}{Tak? O co chodzi?}
+{10353}{Słucham pana? O co chodzi?}
+{10354}{Ależ oczywiście.}
+{10355}{Miło mi cię poznać.}
+{10356}{Potrzebujesz czegoś?}
+{10357}{Co mogę dla pana zrobić?}
+{10358}{Miło mi.}
+{10359}{Ładny dzień.}
+{10360}{Ano, słucham?}
+{10361}{Dzień dobry.}
+{10362}{Piękny dzień.}
+{10363}{Witaj.}
+{10364}{Dzień dobry.}
+{10365}{To zaszczyt.}
+{10366}{Miło mi cię poznać.}
+{10367}{Miło mi cię poznać.}
+{10368}{Witaj.}
+{10369}{Słucham?}
+{10370}{Witaj.}
+{10371}{Słucham, proszę pana?}
+{10372}{Tak, przyjacielu? O co chodzi?}
+{10373}{Ano?}
+{10374}{Że co?}
+{10375}{Że co?}
+{10376}{O co chodzi?}
+{10377}{Tak? O co chodzi?}
+{10378}{Co mogę dla pana zrobić?}
+{10379}{Słucham? Pomóc w czymś?}
+{10380}{Czego pan sobie życzy?}
+{10381}{Tak? Czego pan sobie życzy?}
+{10382}{Hę?}
+{10383}{Hę?}
+{10384}{Hę? O co chodzi?}
+{10385}{Hę? Czego chcesz?}
+{10386}{Hę? W czymś pomóc?}
+{10387}{Hę? O co chodzi?}
+{10388}{Hę? Czego chcesz?}
+{10389}{Hę? Co mogę dla ciebie zrobić?}
+{10390}{Jak się pan miewa?}
+{10391}{Słucham.}
+{10392}{Kim jesteś?}
+{10393}{Kim jesteś?}
+{10394}{Tak? Kim jesteś?}
+{10395}{Tak? Kim jesteś?}
+{10396}{Mów szybko, muszę ruszać dalej.}
+{10397}{Mów szybko, muszę ruszać dalej.}
+
+// beggar
+{10400}{Dzień dobry. Zlituj się nad biednym żebrakiem.}
+{10401}{[Kaszle] Proszę o wybaczenie.}
+{10402}{Dziękuję, że zauważyłeś starego żebraka.}
+{10403}{[Kaszle] Co mogę dla panicza zrobić?}
+{10404}{[Kaszle] Nie chciałem paniczowi przeszkodzić.}
+{10405}{Doprawdy porządny z ciebie dżentelmen.}
+{10406}{Co mogę dla ciebie zrobić?}
+{10407}{[Kaszle] Przepraszam. Nie chciałem przeszkodzić.}
+{10408}{Ano, ładny dziś dzień.}
+{10409}{[Kaszle] W czym może pomóc stary żebrak?}
+{10410}{Doprawdy piękny dzień!}
+{10411}{Proszę pana, proszę wybaczyć mój wygląd.}
+{10412}{[Kaszle długo] Bardzo przepraszam za mój wygląd.}
+{10413}{Witaj, dobry panie.}
+{10414}{O co chodzi?}
+{10415}{Tak? O co chodzi?}
+{10416}{Co mogę dla ciebie zrobić?}
+{10417}{[Kaszle] Czy stary żebrak może jakoś pomóc?}
+{10418}{Tak? Co mogę dla ciebie zrobić?}
+{10419}{[Kaszle] Czego chcesz od biednego żebraka, panie?}
+{10420}{Tak? Czego chcesz?}
+{10421}{[Kaszle] Hę?}
+{10422}{Hę?}
+{10423}{Hę? O co chodzi?}
+{10424}{Hę? O co chodzi?}
+{10425}{[Kaszle] Hmm? O co chodzi?}
+{10426}{Hę? Czego chcesz?}
+{10427}{Hę? Czego chcesz?}
+{10428}{Hę? W czym mogę pomóc?}
+{10429}{[Kaszle] Hę? Ktoś chce czegoś od starego żebraka?}
+{10430}{Tak?}
+{10431}{[Kaszle] Hę?}
+{10432}{Kto mnie woła?}
+{10433}{[Kaszle] Czy czegoś potrzebujesz, szlachetny panie?}
+{10434}{Tak? Do czego jestem ci potrzebny?}
+{10435}{Słucham? Do czego jestem ci potrzebny?}
+{10436}{Tak? Do czego jestem ci potrzebny? Nic nie zrobiłem.}
+{10437}{Nic nie zrobiłem. Do czego jestem ci potrzebny?}
+{10438}{[Kaszle] Hę? Czego chcecie ode mnie? Nic nie zrobiłem.}
+{10439}{[Kaszle] Mów, o co chodzi, paniczu. Muszę ruszać.}
+
+// thief
+{10450}{O co chodzi?}
+{10451}{Miło mi cię poznać.}
+{10452}{Witaj.}
+{10453}{Miło mi cię poznać.}
+{10454}{Dzień dobry. W czym mogę pomóc?}
+{10455}{Miło mi cię poznać.}
+{10456}{Piękny to dzień.}
+{10457}{Cieszę się, że mogę cię poznać.}
+{10458}{Ano, piękny to dzień.}
+{10459}{Miło mi.}
+{10460}{Tak? Co mogę dla ciebie zrobić?}
+{10461}{Tak? Mów szybko.}
+{10462}{Czołem. O co chodzi?}
+{10463}{Kto mnie woła?}
+{10464}{No? O co chodzi?}
+{10465}{Co mogę dla ciebie zrobić?}
+{10466}{Tak? Co mogę dla ciebie zrobić?}
+{10467}{Czego chcesz?}
+{10468}{No? Czego chcesz?}
+{10469}{Hę?}
+{10470}{Hę?}
+{10471}{Hę? O co chodzi?}
+{10472}{Hę? Czego ode mnie chcesz?}
+{10473}{Hę? Mogę w czymś pomóc?}
+{10474}{Hę? O co chodzi?}
+{10475}{Hę? Czego chcesz?}
+{10476}{Hę? W czym mogę pomóc?}
+{10477}{No?}
+{10478}{Kto mnie woła?}
+{10479}{Kto mnie woła?}
+{10480}{Tak? Kto mnie woła?}
+{10481}{Tak? Kto mnie woła?}
+{10482}{Tak? Kto mnie woła?}
+{10483}{Mów szybko, muszę ruszać dalej.}
+{10484}{Mów szybko, muszę ruszać dalej.}
+{10485}{Mów szybko, muszę ruszać dalej.}
+{10486}{O co chodzi?}
+
+// bandit
+{10500}{Co?}
+{10501}{Czego chcesz?}
+{10502}{Słucham.}
+{10503}{Powiadam?}
+{10504}{Słucham.}
+{10505}{Hę?}
+{10506}{Dlaczego do mnie przychodzisz, bracie?}
+{10507}{Co ci chodzi po głowie, przyjacielu?}
+{10508}{Mów szybko, bracie.}
+{10509}{Ano, może mamy coś wspólnego, może.}
+{10510}{Nie wiem, czy robisz na mnie dobre wrażenie.}
+{10511}{Tak? Szukasz mnie?}
+{10512}{O co chodzi?}
+{10513}{Kto mnie woła?}
+{10514}{Tak? O co chodzi?}
+{10515}{Co mogę dla ciebie zrobić?}
+{10516}{Tak? Co mogę dla ciebie zrobić?}
+{10517}{Czego chcesz?}
+{10518}{Słucham. Czego chcesz?}
+{10519}{Hę?}
+{10520}{Hę?}
+{10521}{Hę? Co jest?}
+{10522}{Hę? Co jest?}
+{10523}{Hę? Co jest?}
+{10524}{Hę? Czego chcesz?}
+{10525}{Hę? Czego chcesz?}
+{10526}{Hę? Czego chcesz?}
+{10527}{Co?}
+{10528}{Kto mnie woła?}
+{10529}{Kto mnie woła?}
+{10530}{Tak? Kto mnie woła?}
+{10531}{Tak? Kto mnie woła?}
+{10532}{Tak? Kto mnie woła?}
+{10533}{Mów szybko, o co chodzi.}
+{10534}{Mów szybko, o co chodzi.}
+{10535}{Mów szybko, o co chodzi.}
+{10536}{Co jest?}
+
+
+// Second great greeting messages start at 11000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{11000}{Jak wspaniale znowu cię zobaczyć!}
+{11001}{To cudownie, że cię znowu spotykam!}
+{11002}{Cudownie znów cię spotkać, mój drogi przyjacielu!}
+{11003}{Doprawdy wspaniale znów cię spotkać!}
+{11004}{Doprawdy wspaniale znów cię spotkać!}
+{11005}{Ach! Wspaniale znów cię widzieć!}
+{11006}{Ach! Wspaniale znów cię widzieć, mój drogi przyjacielu!}
+{11007}{Cudownie znów przebywać w twoim towarzystwie!}
+{11008}{Cudownie znów przebywać w twoim towarzystwie!}
+{11009}{Wspaniale móc cię znów powitać!}
+{11010}{Wspaniale móc cię znów powitać!}
+{11011}{Nasze ponowne spotkanie sprawia mi ogromną radość!}
+{11012}{Nasze ponowne spotkanie sprawia mi ogromną radość!}
+{11013}{Dużo zdrowia!}
+{11014}{Dużo zdrowia, mój drogi przyjacielu!}
+{11015}{Radosny to dzień, gdy znów cię widzę!}
+{11016}{Radosny to dzień, gdy znów cię widzę!}
+{11017}{Jakże miło znów cię spotkać!}
+{11018}{Jakże miło znów cię spotkać!}
+{11019}{Cóż za wyjątkowa przyjemność móc znów cię powitać!}
+{11020}{Cóż za wyjątkowa przyjemność móc znów cię powitać!}
+{11021}{Cudownie jest móc cię znowu ujrzeć!}
+{11022}{Cudownie jest móc cię znowu ujrzeć!}
+{11023}{To cudowne, że znów cię widzę!}
+{11024}{Wspaniale znów cię widzieć, mój bliski przyjacielu!}
+{11025}{Jakże to miłe i stosowne, że znów się spotykamy!}
+{11026}{Jakże to miłe i stosowne, że znów się spotykamy!}
+{11027}{To prawdziwe błogosławieństwo znów cię powitać!}
+{11028}{To prawdziwe błogosławieństwo znów cię powitać!}
+{11029}{Jakże miło znów cię spotkać!}
+{11030}{Jakże miło znów cię spotkać!}
+{11031}{Jakże urocze jest nasze ponowne spotkanie!}
+{11032}{Jakże urocze jest nasze ponowne spotkanie!}
+{11033}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11034}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11035}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11036}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11037}{Mam wielkie szczęście, że znów cię widzę!}
+{11038}{Mam wielkie szczęście, że znów cię widzę!}
+{11039}{Jakże wspaniale znów cię widzieć, mój drogi!}
+{11040}{Ogromnie się cieszę, że znów cię widzę, mój drogi przyjacielu!}
+{11041}{Ogromnie się cieszę, że znów cię widzę!}
+{11042}{Teraz, gdy znów się spotykamy, wszystko na świecie jest na swoim miejscu!}
+{11043}{Jak wielkie mam szczęście, że znów cię spotkałem!}
+
+// priest
+{11050}{Synu, jakże radosny jest twój powrót!}
+{11051}{To błogosławieństwo znów cię spotkać!}
+{11052}{Cieszę się, że znów cię spotykam!}
+{11053}{Doprawdy bardzo się cieszę, że znów się spotykamy!}
+{11054}{Bardzo się cieszę, że znów się spotykamy!}
+{11055}{Ach, tak! To błogosławieństwo znów cię widzieć!}
+{11056}{Ach, tak! To błogosławieństwo znów cię spotkać!}
+{11057}{Cudownie znów dostąpić świętej przyjemności przebywania w twoim towarzystwie!}
+{11058}{Cudownie znów przebywać w twoim towarzystwie!}
+{11059}{Wspaniale jest znowu ci błogosławić!}
+{11060}{Wspaniale jest znowu cię zobaczyć!}
+{11061}{Nasze ponowne spotkanie sprawia mi wielką radość!}
+{11062}{Nasze ponowne spotkanie jest dla mnie błogosławioną radością!}
+{11063}{Dużo zdrowia!}
+{11064}{Dużo zdrowia, mój synu!}
+{11065}{Błogosławiony to dzień, gdy znów cię widzę!}
+{11066}{Błogosławiony to dzień, w którym znów się spotykamy!}
+{11067}{Boskim zrządzeniem znów się spotykamy!}
+{11068}{Boskim zrządzeniem znów cię widzę!}
+{11069}{Święte przeznaczenie sprawia, że znów cię witam!}
+{11070}{Miło mi znów cię powitać!}
+{11071}{To doprawdy radość znów się z tobą spotkać!}
+{11072}{To radość znów się z tobą spotkać!}
+{11073}{To cudowne, że znów cię widzę!}
+{11074}{Wspaniale znów cię widzieć!}
+{11075}{Jakże święte i błogosławione jest nasze ponowne spotkanie!}
+{11076}{Święte i błogosławione jest nasze ponowne spotkanie!}
+{11077}{To prawdziwe błogosławieństwo znów cię powitać!}
+{11078}{To błogosławieństwo znów cię powitać!}
+{11079}{Los znów się do nas uśmiecha!}
+{11080}{Los znów się do nas uśmiecha, mój synu!}
+{11081}{Jakże miło znów się z tobą spotkać!}
+{11082}{Miło znów się z tobą spotkać!}
+{11083}{Jestem wielce zaszczycony, że mogę odnowić naszą świętą znajomość!}
+{11084}{Jestem zaszczycony, że mogę odnowić naszą świętą znajomość!}
+{11085}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11086}{Twój ponowny widok sprawił mi wielką przyjemność!}
+{11087}{Mam wielkie szczęście, że znów się spotykamy!}
+{11088}{Mam szczęście, że znów się spotykamy!}
+{11089}{Och, tak! Cieszę się, że znów cię widzę!}
+
+// wizard
+{11100}{Witaj! Miło znowu cię zobaczyć!}
+{11101}{Z radością znów cię spotykam!}
+{11102}{Z radością znów cię spotykam!}
+{11103}{Doprawdy wspaniale znów z tobą rozmawiać!}
+{11104}{Doprawdy wspaniale znów z tobą rozmawiać!}
+{11105}{Tak! Wspaniale znów z tobą rozmawiać!}
+{11106}{Tak! Wspaniale znów z tobą rozmawiać!}
+{11107}{Cudownie znów cieszyć się rozmową z tobą!}
+{11108}{Cudownie znów cieszyć się rozmową z tobą!}
+{11109}{Wspaniale, że znów się spotykamy!}
+{11110}{Wspaniale, że znów się spotykamy!}
+{11111}{Miło mi, że znów się na siebie natknęliśmy!}
+{11112}{Miło mi, że znów się na siebie natknęliśmy!}
+{11113}{Dużo zdrowia życzę!}
+{11114}{Dużo zdrowia życzę!}
+{11115}{Radosny to dzień, gdy znów przecinają się nasze ścieżki!}
+{11116}{Radosny to dzień, gdy znów przecinają się nasze ścieżki!}
+{11117}{Miło jest znowu z tobą rozmawiać!}
+{11118}{Miło jest znowu z tobą rozmawiać!}
+{11119}{Cóż za radość, że nasze drogi życiowe znów się zbiegły!}
+{11120}{Cóż za radość, że nasze drogi życiowe znów się zbiegły!}
+{11121}{To radość znów z tobą rozmawiać!}
+{11122}{To radość znów z tobą rozmawiać!}
+{11123}{Po prostu wspaniale znów cię widzieć!}
+{11124}{Wspaniale jest znowu cię zobaczyć!}
+{11125}{Jakże miło znów z tobą rozmawiać!}
+{11126}{Jakże miło znów z tobą rozmawiać!}
+{11127}{To błogosławieństwo znów cię spotkać!}
+{11128}{To błogosławieństwo znów cię spotkać!}
+{11129}{A więc nasze ścieżki znowu się skrzyżowały!}
+{11130}{A więc nasze ścieżki znowu się skrzyżowały!}
+{11131}{Nasze drogi życiowe znów się splatają!}
+{11132}{Nasze drogi życiowe znów się splatają!}
+{11133}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11134}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11135}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11136}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11137}{Mam szczęście, że znów przebywam w twoim towarzystwie!}
+{11138}{Mam szczęście, że znów przebywam w twoim towarzystwie!}
+{11139}{Witaj! Miło znowu cię zobaczyć!}
+
+// technologist
+{11150}{Witaj ponownie! Co mogę dla ciebie zrobić?}
+{11151}{Z radością znów się z tobą naradzę!}
+{11152}{Z radością znów się z tobą naradzę!}
+{11153}{Doprawdy wspaniale znów się z tobą naradzić!}
+{11154}{Doprawdy wspaniale znów się z tobą naradzić!}
+{11155}{Ach! Doprawdy wspaniale znów się z tobą naradzić!}
+{11156}{Ach! Doprawdy wspaniale znów się z tobą naradzić!}
+{11157}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11158}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11159}{Wspaniale znów zamienić z tobą słowo!}
+{11160}{Wspaniale znów zamienić z tobą słowo!}
+{11161}{Cieszę się, że znów mogę się z tobą naradzić!}
+{11162}{Cieszę się, że znów mogę się z tobą naradzić!}
+{11163}{Dużo zdrowia życzę!}
+{11164}{Dużo zdrowia życzę, przyjacielu!}
+{11165}{Radosny to dzień, gdy znów cię widzę!}
+{11166}{Radosny to dzień, gdy znów cię widzę!}
+{11167}{Jakże miło znów się z tobą naradzić!}
+{11168}{Jakże miło znów się z tobą naradzić!}
+{11169}{Miło znów zamienić z tobą słowo!}
+{11170}{Miło znów zamienić z tobą słowo!}
+{11171}{Doprawdy miło znów się z tobą naradzić!}
+{11172}{Doprawdy miło znów się z tobą naradzić!}
+{11173}{Wspaniale znów zamienić z tobą słowo!}
+{11174}{Wspaniale znów zamienić z tobą słowo!}
+{11175}{Jakże to miłe i stosowne, że znów możemy się naradzić!}
+{11176}{Jakże to miłe i stosowne, że znów możemy się naradzić!}
+{11177}{To prawdziwe błogosławieństwo znów zamienić z tobą słowo!}
+{11178}{To prawdziwe błogosławieństwo znów zamienić z tobą słowo!}
+{11179}{Jakże miło, że znów możemy się naradzić!}
+{11180}{Jakże miło, że znów możemy się naradzić!}
+{11181}{Jakże miła jest nasza kolejna konsultacja!}
+{11182}{Jakże miła jest nasza kolejna konsultacja!}
+{11183}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11184}{Jestem zaszczycony, mogąc odnowić naszą znajomość!}
+{11185}{Nasze ponowne spotkanie sprawia mi wielką przyjemność!}
+{11186}{Nasze ponowne spotkanie sprawia mi wielką przyjemność!}
+{11187}{Mam wielkie szczęście, że znów możemy się naradzić!}
+{11188}{Mam wielkie szczęście, że znów możemy się naradzić!}
+{11189}{Witaj ponownie, kompanie! Co mogę dla ciebie zrobić?}
+
+// shopkeeper
+{11200}{Przyjacielu, wróciłeś!}
+{11201}{Cudownie znów pana widzieć!}
+{11202}{Cudownie znów pana widzieć!}
+{11203}{Doprawdy wspaniale, że znów mnie pan odwiedza!}
+{11204}{Doprawdy wspaniale, że znów mnie pan odwiedza!}
+{11205}{Ach! Wspaniale znów pana widzieć!}
+{11206}{Ach! Wspaniale znów pana widzieć!}
+{11207}{Cudownie znów cieszyć się pana towarzystwem!}
+{11208}{Cudownie znów cieszyć się pana towarzystwem!}
+{11209}{Wspaniale, że znów mnie pan odwiedza!}
+{11210}{Wspaniale, że znów mnie pan odwiedza!}
+{11211}{Cieszę się, że znów mnie pan odwiedza!}
+{11212}{Cieszę się, że znów mnie pan odwiedza!}
+{11213}{Dużo zdrowia życzę!}
+{11214}{Dużo zdrowia życzę!}
+{11215}{Radosny to dzień, gdy znów pana widzę!}
+{11216}{Radosny to dzień, gdy znów pana widzę!}
+{11217}{Jakże miło mi, że znów mnie pan odwiedza!}
+{11218}{Jakże miło mi, że znów mnie pan odwiedza!}
+{11219}{Jakaż niezwykła przyjemność znów pana gościć!}
+{11220}{Jakaż niezwykła przyjemność znów pana gościć!}
+{11221}{To doprawdy radość znów pana widzieć!}
+{11222}{To doprawdy radość znów pana widzieć!}
+{11223}{Po prostu wspaniale znów pana widzieć!}
+{11224}{Wspaniale znów pana widzieć!}
+{11225}{Jakże miło, że znów mnie pan odwiedza!}
+{11226}{Jakże miło, że znów mnie pan odwiedza!}
+{11227}{To prawdziwe błogosławieństwo, że znów mnie pan odwiedza!}
+{11228}{To prawdziwe błogosławieństwo, że znów mnie pan odwiedza!}
+{11229}{Jakże miło, że znów mnie pan odwiedza!}
+{11230}{Jakże miło, że znów mnie pan odwiedza!}
+{11231}{Jakże uroczo, że znów pan do mnie zawitał!}
+{11232}{Jakże uroczo, że znów pan do mnie zawitał!}
+{11233}{Jestem zaszczycony, że mogę odnowić naszą znajomość!}
+{11234}{Jestem zaszczycony, że mogę odnowić naszą znajomość!}
+{11235}{Pana ponowna wizyta sprawiła mi wielką przyjemność!}
+{11236}{Pana ponowna wizyta sprawiła mi wielką przyjemność!}
+{11237}{Mam wielkie szczęście, że znów pana widzę!}
+{11238}{Mam wielkie szczęście, że znów pana widzę!}
+{11239}{Ach, wrócił pan!}
+{11240}{Ach, wrócił pan!}
+
+// guard
+{11250}{Witam. Mam nadzieję, że wszystko w porządku.}
+{11251}{Z radością znów cię spotykam!}
+{11252}{Z radością znów cię spotykam, przyjacielu!}
+{11253}{Doprawdy wspaniale znów cię spotkać!}
+{11254}{Doprawdy wspaniale znów cię spotkać, przyjacielu!}
+{11255}{Ano! Wspaniale znów cię spotkać!}
+{11256}{Ano! Wspaniale znów cię spotkać, przyjacielu!}
+{11257}{Wspaniale znów cię spotkać!}
+{11258}{Wspaniale znów cię spotkać, przyjacielu!}
+{11259}{Wspaniale znów cię spotkać!}
+{11260}{Wspaniale znów cię spotkać, przyjacielu!}
+{11261}{Cieszę się, że znów na siebie trafiliśmy!}
+{11262}{Cieszę się, że znów na siebie trafiliśmy, przyjacielu!}
+{11263}{[Salutuje]  Witam ponownie!}
+{11264}{[Salutuje]  Witam ponownie!}
+{11265}{Radosny to dzień, gdy znów się spotykamy!}
+{11266}{Radosny to dzień, gdy znów się spotykamy, przyjacielu!}
+{11267}{Miło znów na ciebie trafić!}
+{11268}{Miło znów na ciebie trafić, przyjacielu!}
+{11269}{Cóż za przyjemność znów cię spotkać!}
+{11270}{Cóż za przyjemność znów cię spotkać, przyjacielu!}
+{11271}{To radość znów cię spotkać!}
+{11272}{To radość znów cię spotkać, przyjacielu!}
+{11273}{Wspaniale znów na ciebie trafić!}
+{11274}{Wspaniale znów na ciebie trafić, przyjacielu!}
+{11275}{Panie! Jak się pan miewa?}
+{11276}{Przyjacielu! Jak się miewasz?}
+{11277}{To błogosławieństwo znów cię spotkać!}
+{11278}{To błogosławieństwo znów cię spotkać, przyjacielu!}
+{11279}{Witaj ponownie, przyjacielu!}
+{11280}{Witaj ponownie, stary przyjacielu!}
+{11281}{Wspaniale znów na ciebie trafić!}
+{11282}{Wspaniale znów na ciebie trafić, przyjacielu!}
+{11283}{Znowu spotyka mnie ten zaszczyt!}
+{11284}{Znowu spotyka mnie ten zaszczyt, przyjacielu!}
+{11285}{[Salutuje]  Znów mogę złożyć wyrazy szacunku! Witam!}
+{11286}{[Salutuje]  Znów mogę złożyć wyrazy szacunku! Witam!}
+{11287}{Świetnie, że znowu cię widzę!}
+{11288}{Świetnie, że znowu cię widzę!}
+{11289}{Witaj, przyjacielu. Mam nadzieję, że wszystko w porządku.}
+{11290}{Witaj ponownie!}
+{11291}{Witaj ponownie!}
+{11292}{Dobrze cię znów widzieć!}
+{11293}{Dobrze cię znów widzieć, przyjacielu!}
+
+// city_dweller
+{11300}{Witaj ponownie!}
+{11301}{Jak miło znów na ciebie wpaść!}
+{11302}{Jakże miło znów pana spotkać!}
+{11303}{Wspaniale znów na ciebie trafić!}
+{11304}{Wspaniale znów na ciebie trafić!}
+{11305}{Wspaniale znów cię zobaczyć!}
+{11306}{Wspaniale znów cię zobaczyć!}
+{11307}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11308}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11309}{Wspaniale znów cię widzieć!}
+{11310}{Wspaniale znów cię widzieć!}
+{11311}{Nasze ponowne spotkanie sprawia mi ogromną radość!}
+{11312}{Nasze ponowne spotkanie sprawia mi ogromną radość, szlachetny panie!}
+{11313}{Dużo zdrowia życzę!}
+{11314}{Dużo zdrowia życzę!}
+{11315}{Co za radosny dzień!}
+{11316}{Co za radosny dzień!}
+{11317}{Miło jest znów cię spotkać!}
+{11318}{Miło jest znów cię spotkać!}
+{11319}{Jakaż niezwykła przyjemność znów cię widzieć!}
+{11320}{Jakaż niezwykła przyjemność znów cię widzieć!}
+{11321}{To radość znów cię widzieć!}
+{11322}{To radość znów cię widzieć!}
+{11323}{Wspaniale znów cię widzieć!}
+{11324}{Wspaniale znów cię widzieć!}
+{11325}{Jakże stosownie, że znów cię widzę!}
+{11326}{Jakże stosownie, że znów cię widzę!}
+{11327}{To błogosławieństwo znów cię spotkać!}
+{11328}{To błogosławieństwo znów na pana trafić!}
+{11329}{Jakże miło znów na ciebie trafić!}
+{11330}{Jakże miło znów na pana trafić!}
+{11331}{Jakże miło znów się na ciebie natknąć!}
+{11332}{Jakże miło znów się na ciebie natknąć!}
+{11333}{Doprawdy zaszczytem jest odnowić naszą znajomość!}
+{11334}{Doprawdy zaszczytem jest odnowić naszą znajomość!}
+{11335}{Nasze ponowne spotkanie sprawia mi wielką przyjemność!}
+{11336}{Nasze ponowne spotkanie sprawia mi wielką przyjemność!}
+{11337}{Mam wielkie szczęście, że znów na ciebie trafiłem!}
+{11338}{Mam wielkie szczęście, że znów na ciebie trafiłem!}
+{11339}{Witaj ponownie!}
+
+// villager
+{11350}{Witaj. Czego potrzebujesz?}
+{11351}{Z radością znów cię spotykam!}
+{11352}{Z radością znów cię spotykam!}
+{11353}{Wspaniale znów cię spotkać!}
+{11354}{Wspaniale znów cię spotkać!}
+{11355}{Ano! Świetnie, że znów cię widzę!}
+{11356}{Ano! Świetnie, że znów pana widzę!}
+{11357}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11358}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11359}{Wspaniale znów cię widzieć!}
+{11360}{Wspaniale znów cię widzieć!}
+{11361}{Cieszę się, że znów się spotykamy!}
+{11362}{Cieszę się, że znów się spotykamy!}
+{11363}{Dużo zdrowia życzę!}
+{11364}{Dużo zdrowia życzę! Dobrze cię znów widzieć.}
+{11365}{Radosny to dzień, gdy znów cię widzę!}
+{11366}{Radosny to dzień, gdy znów cię widzę!}
+{11367}{Jakże miło znów cię widzieć!}
+{11368}{Jakże miło znów cię widzieć!}
+{11369}{Cóż za przyjemność znów cię widzieć!}
+{11370}{Cóż za przyjemność znów cię widzieć!}
+{11371}{To radość znów cię widzieć!}
+{11372}{To radość znów cię widzieć!}
+{11373}{Wspaniale znów cię widzieć!}
+{11374}{Wspaniale znów cię widzieć!}
+{11375}{Jakże się cieszę, że znów cię widzę!}
+{11376}{Jakże się cieszę, że znów cię widzę!}
+{11377}{To błogosławieństwo znów cię widzieć!}
+{11378}{To błogosławieństwo znów cię widzieć!}
+{11379}{Jakże miło znów cię widzieć!}
+{11380}{Jakże miło znów cię widzieć!}
+{11381}{Jakże uroczo znów cię widzieć!}
+{11382}{Jakże uroczo znów cię widzieć!}
+{11383}{Jestem głęboko zaszczycony, że mogę odnowić naszą znajomość!}
+{11384}{Jestem głęboko zaszczycony, że mogę odnowić naszą znajomość!}
+{11385}{Twój ponowny widok sprawił mi wielką przyjemność!}
+{11386}{Twój ponowny widok sprawił mi wielką przyjemność!}
+{11387}{Mam szczęście, że znów cię widzę!}
+{11388}{Mam szczęście, że znów cię widzę!}
+{11389}{Witaj. Mam nadzieję, że wszystko w porządku.}
+{11390}{Witaj. Co mogę dla ciebie zrobić?}
+{11391}{Dobrze cię znów widzieć!}
+{11392}{Witaj ponownie!}
+{11393}{Dobrze cię znów widzieć!}
+{11394}{Witaj ponownie!}
+
+// beggar
+{11400}{Och, jestem zaszczycony ponowną wizytą!}
+{11401}{Z radością znów cię spotykam!}
+{11402}{Z radością znów cię spotykam!}
+{11403}{Jakże wspaniale znów cię spotkać!}
+{11404}{Jakże wspaniale znów cię spotkać!}
+{11405}{Wspaniale jest znowu [kaszle] panicza oglądać!}
+{11406}{Świetnie, że znów cię widzę!}
+{11407}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11408}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11409}{Wspaniale znów cię spotkać!}
+{11410}{Wspaniale znów cię spotkać!}
+{11411}{Nasze ponowne spotkanie sprawia mi wielką radość!}
+{11412}{Nasze ponowne spotkanie sprawia mi wielką radość!}
+{11413}{Witaj, [kaszle] witaj znów, łaskawy panie!}
+{11414}{Dużo zdrowia życzę!}
+{11415}{Radosny to dzień, gdy znów cię widzę!}
+{11416}{Radosny to dzień, gdy znów cię widzę!}
+{11417}{Jakże miło znów cię spotkać!}
+{11418}{Jakże miło znów cię spotkać!}
+{11419}{Ponowne spotkanie z paniczem to [kaszle] taka przyjemność!}
+{11420}{Cóż za przyjemność znów cię spotkać!}
+{11421}{To radość znów cię widzieć!}
+{11422}{To radość znów cię widzieć!}
+{11423}{Wspaniale znów cię widzieć!}
+{11424}{Wspaniale znów cię widzieć!}
+{11425}{Jakże miło znów cię widzieć!}
+{11426}{Jakże miło znów cię widzieć!}
+{11427}{To wielkie błogosławieństwo znów cię spotkać!}
+{11428}{To wielkie błogosławieństwo znów cię spotkać!}
+{11429}{Wspaniale znów cię widzieć!}
+{11430}{Wspaniale znów cię widzieć!}
+{11431}{Paniczu! Dobrze jest znowu [kaszle] cię widzieć!}
+{11432}{Świetnie, że znów cię widzę!}
+{11433}{Jestem wielce zaszczycony, że mogę odnowić naszą znajomość!}
+{11434}{Jestem wielce zaszczycony, że mogę odnowić naszą znajomość!}
+{11435}{Twój ponowny widok sprawia mi wielką przyjemność!}
+{11436}{Twój ponowny widok sprawia mi wielką przyjemność!}
+{11437}{Mam wielkie szczęście, że znów cię widzę!}
+{11438}{Mam wielkie szczęście, że znów cię widzę!}
+{11439}{Och, panie, znów zaszczyca mnie pan swą obecnością!}
+
+// thief
+{11450}{Cześć! Co u ciebie słychać?}
+{11451}{Z radością znów cię spotykam!}
+{11452}{Z radością znów cię spotykam, przyjacielu!}
+{11453}{Doprawdy wspaniale znów cię spotkać!}
+{11454}{Doprawdy wspaniale znów cię spotkać, przyjacielu!}
+{11455}{Ach! Wspaniale znów cię widzieć!}
+{11456}{Ach! Wspaniale znów cię widzieć, przyjacielu!}
+{11457}{Cudownie znów cieszyć się twoim towarzystwem!}
+{11458}{Cudownie, przyjacielu, znów cieszyć się twoim towarzystwem!}
+{11459}{Wspaniale móc cię znów powitać!}
+{11460}{Wspaniale móc cię znów powitać, przyjacielu!}
+{11461}{Nasze ponowne spotkanie sprawia mi ogromną radość!}
+{11462}{Nasze ponowne spotkanie sprawia mi ogromną radość, przyjacielu!}
+{11463}{Dużo zdrowia życzę!}
+{11464}{Dużo zdrowia życzę, przyjacielu!}
+{11465}{Radosny to dzień, gdy znów cię widzę!}
+{11466}{Radosny to dzień, gdy znów cię widzę, przyjacielu!}
+{11467}{Jakże miło znów cię spotkać!}
+{11468}{Jakże miło znów cię spotkać, przyjacielu!}
+{11469}{Jakaż niezwykła przyjemność znów cię powitać!}
+{11470}{Jakaż niezwykła przyjemność znów cię powitać, przyjacielu!}
+{11471}{To doprawdy radość znów cię widzieć!}
+{11472}{To doprawdy radość znów cię widzieć, przyjacielu!}
+{11473}{Po prostu wspaniale znów cię widzieć!}
+{11474}{Wspaniale znów cię widzieć, przyjacielu!}
+{11475}{Jakże to miłe i stosowne, że znów się spotykamy!}
+{11476}{Jakże to miłe i stosowne, że znów się spotykamy, przyjacielu!}
+{11477}{To prawdziwe błogosławieństwo znów cię powitać!}
+{11478}{To prawdziwe błogosławieństwo znów cię powitać, przyjacielu!}
+{11479}{Jakże miło znów cię spotkać!}
+{11480}{Jakże miło znów cię spotkać, przyjacielu!}
+{11481}{Jakże urocze jest nasze ponowne spotkanie!}
+{11482}{Jakże urocze jest nasze ponowne spotkanie, przyjacielu!}
+{11483}{Jestem zaszczycony, że mogę odnowić naszą znajomość!}
+{11484}{Jestem zaszczycony, że mogę odnowić naszą znajomość, przyjacielu!}
+{11485}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność!}
+{11486}{Nasze ponowne spotkanie sprawiło mi wielką przyjemność, przyjacielu!}
+{11487}{Mam wielkie szczęście, że znów cię widzę!}
+{11488}{Mam wielkie szczęście, że znów cię widzę, przyjacielu!}
+{11489}{Witaj, przyjacielu. Mam nadzieję, że wszystko u ciebie w porządku.}
+{11490}{Witam pana. Co u pana słychać?}
+
+// bandit
+{11500}{Z ciepłym sercem i otwartą dłonią witam przyjaciela!}
+{11501}{Miło, że znów na siebie wpadamy!}
+{11502}{Miło, że znów na siebie wpadamy!}
+{11503}{To świetnie, że znów na siebie wpadamy!}
+{11504}{To świetnie, że znów na siebie wpadamy!}
+{11505}{Ach! Wspaniale!!}
+{11506}{Ach! Wspaniale! Jak się miewasz, przyjacielu?}
+{11507}{Wspaniale!}
+{11508}{Wspaniale znów cię widzieć!}
+{11509}{Wspaniale!}
+{11510}{Wspaniale! Jak się masz?}
+{11511}{Cieszę się, że znów na siebie trafiliśmy!}
+{11512}{Cieszę się, że znów na siebie trafiliśmy!}
+{11513}{Dużo zdrowia życzę!}
+{11514}{Dużo zdrowia życzę!}
+{11515}{Co za radosny dzień!}
+{11516}{Co za radosny dzień! Miło go spędzasz, przyjacielu?}
+{11517}{Miło znów na ciebie trafić!}
+{11518}{Miło znów na ciebie trafić!}
+{11519}{Miło znów cię powitać!}
+{11520}{Miło znów cię powitać!}
+{11521}{To radość znów cię widzieć!}
+{11522}{To radość znów cię widzieć!}
+{11523}{Wspaniale znów cię widzieć!}
+{11524}{Wspaniale znów cię widzieć!}
+{11525}{Świetnie, że znów cię widzę!}
+{11526}{Świetnie, że znów cię widzę!}
+{11527}{To błogosławieństwo znów cię powitać!}
+{11528}{To błogosławieństwo znów cię powitać!}
+{11529}{Cała przyjemność po mojej stronie!}
+{11530}{Cała przyjemność po mojej stronie!}
+{11531}{Świetnie, że znów na siebie wpadamy!}
+{11532}{Świetnie, że znów na siebie wpadamy!}
+{11533}{Wspaniale odnowić naszą znajomość!}
+{11534}{Wspaniale odnowić naszą znajomość!}
+{11535}{Spotkania z tobą zawsze sprawiają mi wielką przyjemność!}
+{11536}{Spotkania z tobą zawsze sprawiają mi wielką przyjemność!}
+{11537}{Mam szczęście, że znów cię widzę!}
+{11538}{Mam szczęście, że znów cię widzę!}
+{11539}{Z ciepłym sercem i otwartą dłonią witam starego przyjaciela!}
+
+
+// Second good greeting messages start at 12000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{12000}{Witam ponownie. Jak się miewasz?}
+{12001}{Witam ponownie. Mam nadzieję, że wszystko w porządku.}
+{12002}{Ładny dziś dzień, nieprawdaż?}
+{12003}{Ładny dziś dzień, nieprawdaż?}
+{12004}{To dla mnie zawsze zaszczyt.}
+{12005}{To dla mnie zawsze zaszczyt.}
+{12006}{Tak. Witaj. Jak się miewasz?}
+{12007}{Tak. Witaj. Jak się miewasz?}
+{12008}{Miło cię znów widzieć.}
+{12009}{Miło cię znów widzieć.}
+{12010}{Znów mi miło.}
+{12011}{Znów mi miło.}
+{12012}{Witaj. Jak się dziś miewasz?}
+{12013}{Witaj. Jak się dziś miewasz?}
+{12014}{Witaj.}
+{12015}{Witaj.}
+{12016}{Miło jest znów cię zobaczyć.}
+{12017}{Panie! Miło znów pana widzieć.}
+{12018}{Przyjemnie jest cię znowu zobaczyć.}
+{12019}{Przyjemnie jest cię znowu zobaczyć.}
+{12020}{Doprawdy, to zawsze przyjemność!}
+{12021}{Doprawdy, to zawsze przyjemność!}
+{12022}{Witaj! Miło cię znów widzieć.}
+{12023}{Witaj! Miło cię znów widzieć.}
+{12024}{Miło cię znów spotkać.}
+{12025}{Miło cię znów spotkać.}
+{12026}{Cieszę się, że znów cię spotykam.}
+{12027}{Cieszę się, że znów cię spotykam.}
+{12028}{Dzień dobry.}
+{12029}{Dzień dobry.}
+{12030}{Urocze.}
+{12031}{Urocze.}
+
+// priest
+{12050}{Witaj.}
+{12051}{Witaj.}
+{12052}{Witaj! Zawsze miło.}
+{12053}{Witaj! Zawsze miło.}
+{12054}{Bądź błogosławiony, bracie.}
+{12055}{Bądź błogosławiony.}
+{12056}{Ładny dziś dzień, nie sądzisz?}
+{12057}{Ładny dziś dzień, nie sądzisz?}
+{12058}{Bądź błogosławiony. Miło cię znów spotkać.}
+{12059}{Bądź błogosławiony. Miło cię znów spotkać.}
+{12060}{Witaj, co mogę dla ciebie zrobić?}
+{12061}{Witaj, co mogę dla ciebie zrobić?}
+{12062}{Witaj, synu.}
+{12063}{Witaj, bracie.}
+{12064}{To zawsze zaszczyt.}
+{12065}{To zawsze zaszczyt.}
+{12066}{Jak się dziś masz?}
+{12067}{Dzień dobry.}
+{12068}{Witaj, bracie. Jak się dziś masz?}
+{12069}{Witaj. Jak się dziś masz?}
+{12070}{Zawsze miło cię widzieć, bracie.}
+{12071}{Zawsze miło cię widzieć, synu.}
+{12072}{Bądź pozdrowiony, bracie.}
+{12073}{Bądź pozdrowiony, synu.}
+
+// wizard
+{12100}{Witam.}
+{12101}{Pozdrowienia! Jak się dziś masz?}
+{12102}{To zawsze zaszczyt.}
+{12103}{Miło cię znów spotkać.}
+{12104}{Cieszę się, że znów cię widzę.}
+{12105}{Witaj znów.}
+{12106}{Spotkaliśmy się już wcześniej! Jestem zaszczycony.}
+{12107}{Witam cię ponownie.}
+{12108}{Ach, tak! Miło cię znów widzieć.}
+{12109}{Witaj. Jak się masz?}
+{12110}{Zawsze do usług.}
+{12111}{Witam.}
+{12112}{Witaj, co mogę dla ciebie zrobić?}
+{12113}{Witaj, przyjacielu.}
+{12114}{To zawsze zaszczyt.}
+{12115}{To zawsze zaszczyt.}
+{12116}{Jak się miewasz, przyjacielu?}
+{12117}{Dzień dobry.}
+{12118}{Witaj, przyjacielu. Jak się dziś miewasz?}
+{12119}{Witaj. Jak się dziś miewasz?}
+{12120}{Zawsze miło cię widzieć, przyjacielu.}
+{12121}{Zawsze miło cię spotkać.}
+{12122}{Bądź pozdrowiony, przyjacielu.}
+{12123}{Bądź pozdrowiony.}
+
+// technologist
+{12150}{Pozdrawiam.}
+{12151}{Ładny dzień. Co mogę dla ciebie zrobić?}
+{12152}{Miło cię znów spotkać.}
+{12153}{Miło cię znów spotkać.}
+{12154}{Doprawdy, to znów przyjemność.}
+{12155}{Witam! W czym mogę pomóc?}
+{12156}{Cieszę się, że znów cię widzę.}
+{12157}{Dzień dobry.}
+{12158}{Miło znów cię spotkać.}
+{12159}{Witaj. Jakże miło cię widzieć.}
+{12160}{Pamiętam cię. Co u ciebie słychać?}
+{12161}{Pamiętam cię. Czemu zawdzięczam ten zaszczyt?}
+{12162}{Witaj. Co mogę dla ciebie zrobić?}
+{12163}{Witaj, przyjacielu.}
+{12164}{To zawsze zaszczyt.}
+{12165}{To zawsze zaszczyt.}
+{12166}{Jak się miewasz, przyjacielu?}
+{12167}{Dzień dobry.}
+{12168}{Witaj, przyjacielu. Jak się dziś miewasz?}
+{12169}{Witaj. Jak się dziś miewasz?}
+{12170}{Zawsze miło, przyjacielu.}
+{12171}{Zawsze miło.}
+{12172}{Witaj, przyjacielu.}
+{12173}{Witaj.}
+
+// shopkeeper
+{12200}{W czym mogę pomóc?}
+{12201}{Cieszę się, że cię znowu widzę.}
+{12202}{Miło cię znów tutaj widzieć!}
+{12203}{Dzień dobry! To przyjemność.}
+{12204}{Cóż, co cię tu sprowadza? Mam nadzieję, że wszystko w porządku?}
+{12205}{Miło cię tu znów zobaczyć.}
+{12206}{Cieszę się, że wróciłeś!}
+{12207}{Czy mogę w czymś pomóc?}
+{12208}{Jestem do dyspozycji.}
+{12209}{Czy mogę pomóc?}
+{12210}{Miło cię znów spotkać.}
+{12211}{Cieszę się, że znów cię spotykam.}
+{12212}{Witam. Dla pana wszystko, co najlepsze!}
+{12213}{Służę. Czego pan potrzebuje?}
+{12214}{Witam. Czy coś się panu podoba?}
+{12215}{Witaj, przyjacielu.}
+{12216}{Zawsze bardzo miło cię widzieć.}
+{12217}{Zawsze bardzo miło cię widzieć.}
+{12218}{Jak się miewasz, przyjacielu?}
+{12219}{Dzień dobry.}
+{12220}{Witaj, przyjacielu. Jak się dziś miewasz?}
+{12221}{Witaj. Jak się dziś miewasz?}
+{12222}{Zawsze miło cię spotkać, przyjacielu.}
+{12223}{Zawsze miło cię spotkać.}
+{12224}{Jak się dziś miewasz, przyjacielu?}
+{12225}{Jak się dziś miewasz?}
+
+// guard
+{12250}{W czym mogę pomóc?}
+{12251}{Potrzebujesz pomocy?}
+{12252}{Pamiętam cię. Czy mogę jakoś pomóc?}
+{12253}{Witam. Miło cię znów spotkać.}
+{12254}{Cieszę się, że znów cię widzę.}
+{12255}{To przyjemność ponownie cię spotkać.}
+{12256}{Do usług.}
+{12257}{Czy jestem potrzebny?}
+{12258}{Jakiej usługi potrzebujesz?}
+{12259}{Do usług.}
+{12260}{Jestem na twoje rozkazy.}
+{12261}{To zawsze zaszczyt.}
+{12262}{Piękny dziś dzień.}
+{12263}{Dobry dziś dzień.}
+{12264}{Dzień dobry. Co słychać?}
+{12265}{Dzień dobry.}
+{12266}{Miło cię spotkać.}
+{12267}{Czy mogę pomóc?}
+{12268}{Słucham? Czy masz jakiś problem?}
+{12269}{Witam. Czy mogę coś dla ciebie zrobić?}
+{12270}{Witam.}
+{12271}{Czy mogę w czymś pomóc?}
+{12272}{Witaj. Mam nadzieję, że dobrze się miewasz?}
+{12273}{Czego teraz potrzebujesz?}
+{12274}{Witam. W czym mogę pomóc?}
+{12275}{Witaj, przyjacielu.}
+{12276}{Zawsze bardzo miło cię widzieć.}
+{12277}{Zawsze bardzo miło cię widzieć.}
+{12278}{Jak się miewasz, przyjacielu?}
+{12279}{Dzień dobry.}
+{12280}{Witaj, przyjacielu. Jak się dziś miewasz?}
+{12281}{Witaj. Jak się dziś miewasz?}
+{12282}{To zawsze wielka przyjemność, przyjacielu.}
+{12283}{To zawsze wielka przyjemność.}
+{12284}{Jak się dziś miewasz, przyjacielu?}
+{12285}{Jak się dziś miewasz?}
+{12286}{Cieszę się, że znów cię spotykam.}
+
+
+// city_dweller
+{12300}{Witaj ponownie.}
+{12301}{Dzień dobry, to przyjemność.}
+{12302}{Dzień dobry.}
+{12303}{Obawiam się, że to kolejny okropny dzień. Jak się miewasz?}
+{12304}{Co mogę dla ciebie zrobić?}
+{12305}{Witaj! Miło cię znów zobaczyć.}
+{12306}{Jak się dziś miewasz?}
+{12307}{Miło mi.}
+{12308}{To zaszczyt znów cię widzieć.}
+{12309}{Miło cię znów widzieć.}
+{12310}{Cała przyjemność zawsze po mojej stronie.}
+{12311}{Dzień dobry.}
+{12312}{Witaj, cała przyjemność po mojej stronie.}
+{12313}{Miło cię znów spotkać.}
+{12314}{Cieszę się, że znów cię widzę.}
+{12315}{Spotkaliśmy się już wcześniej! Pamiętam cię.}
+{12316}{Ach, tak! Miło cię znów widzieć.}
+{12317}{Witaj. Pamiętasz mnie?}
+{12318}{Zawsze do usług.}
+{12319}{Witam.}
+{12320}{Witaj, co mogę dla ciebie zrobić?}
+{12321}{Witaj, przyjacielu.}
+{12322}{To zawsze zaszczyt.}
+{12323}{To zawsze zaszczyt.}
+{12324}{Jak się miewasz, przyjacielu?}
+{12325}{Dzień dobry.}
+{12326}{Witaj, przyjacielu. Jak się dziś miewasz?}
+{12327}{Witaj. Jak się dziś miewasz?}
+
+// villager
+{12350}{Znowu się spotykamy.}
+{12351}{Witaj.}
+{12352}{Witaj ponownie.}
+{12353}{Panie! Miło pana znów zobaczyć.}
+{12354}{Doprawdy miło cię znów widzieć.}
+{12355}{Witaj! Zawsze miło przebywać w twoim towarzystwie.}
+{12356}{Czegoś potrzebujesz?}
+{12357}{Co mogę dla ciebie zrobić?}
+{12358}{Miło mi.}
+{12359}{Piękny dziś dzień.}
+{12360}{Czemu zawdzięczamy tę przyjemność?}
+{12361}{Ano, dzień dobry!}
+{12362}{Pięknego dnia.}
+{12363}{Jesteś tu mile widziany.}
+{12364}{Dzień dobry.}
+{12365}{To dla mnie zaszczyt.}
+{12366}{Miło znów cię widzieć.}
+{12367}{Cieszę się, że znów cię widzę.}
+{12368}{Jesteś tu zawsze mile widziany.}
+{12369}{Witaj.}
+{12370}{Dzień dobry.}
+{12371}{Witaj.}
+
+// beggar
+{12400}{Cieszę się, że znów cię widzę.}
+{12401}{Przepraszam bardzo.}
+{12402}{Dziękuję, że znowu zauważyłeś starego żebraka.}
+{12403}{Co mogę dla ciebie zrobić?}
+{12404}{Nie chciałem [kaszle] przeszkodzić.}
+{12405}{Doprawdy szlachetny z ciebie człowiek.}
+{12406}{Co mogę dla ciebie zrobić?}
+{12407}{Proszę? W czym mogę pomóc?}
+{12408}{Ano, piękny dzień.}
+{12409}{Czy mogę coś dla ciebie zrobić?}
+{12410}{Doprawdy piękny dzień!}
+{12411}{Przepraszam [kaszle] za mój wygląd.}
+{12412}{Witam, dobry panie. Cieszę się, że pan ze mną rozmawia.}
+
+// thief
+{12450}{Czołem.}
+{12451}{Dobrze cię znów spotkać!}
+{12452}{Witaj! Miło cię znów widzieć.}
+{12453}{Czemu zawdzięczam tę przyjemność?}
+{12454}{Dzień dobry. Mam nadzieję, że mogę ci jakoś pomóc.}
+{12455}{Miło, że wróciłeś odwiedzić starego przyjaciela.}
+{12456}{Piękny dziś dzień!}
+{12457}{Czy potrzebujesz czegoś?}
+{12458}{Doprawdy piękny dzień.}
+{12459}{Miło cię widzieć.}
+{12460}{Dobrze cię znowu widzieć! Pamiętasz mnie?}
+{12461}{Znów spotyka mnie ten zaszczyt.}
+{12462}{Czołem. Czego sobie życzysz?}
+{12463}{Miło cię znów spotkać.}
+{12464}{Cieszę się, że znów cię widzę.}
+{12465}{Spotkaliśmy się już wcześniej. Pamiętam cię.}
+{12466}{Ach, tak. Cieszę się, że znów cię widzę.}
+{12467}{Czołem. Pamiętasz mnie?}
+{12468}{Zawsze do usług.}
+{12469}{Czołem. Jak się miewasz?}
+{12470}{Czołem. Co mogę dla ciebie zrobić?}
+{12471}{Witaj, przyjacielu. W interesach czy prywatnie?}
+{12472}{Zawsze do usług.}
+{12473}{Zawsze do usług.}
+{12474}{Jak leci, przyjacielu?}
+{12475}{Dzień dobry.}
+{12476}{Witaj, przyjacielu. Jak się dziś masz?}
+{12477}{Czołem. Jak się masz?}
+
+// bandit
+{12500}{Miło cię spotkać.}
+{12501}{Dobrze cię widzieć!}
+{12502}{Ano, piękny dzień!}
+{12503}{Cieszę się, że cię widzę.}
+{12504}{Cieszę się, że tu jesteś!}
+{12505}{Hej! Witaj.}
+{12506}{Jesteś tu mile widziany, bracie.}
+{12507}{Jak się miewasz?}
+{12508}{Chyba dzień zapowiada się coraz lepiej.}
+{12509}{Co cię tu sprowadza?}
+{12510}{Z pewnością podoba mi się twój wygląd!}
+{12511}{Jak się masz?}
+{12512}{Mogę jakoś pomóc?}
+{12513}{Dobrze jest cię znowu zobaczyć.}
+{12514}{Spotkaliśmy się już wcześniej. Pamiętam cię.}
+{12515}{Ach, tak. Miło znów cię widzieć.}
+{12516}{Czołem. Pamiętasz mnie?}
+{12517}{Jestem do usług.}
+{12518}{Czołem. Ładny dziś dzień, prawda?}
+{12519}{Ano, czego potrzebujesz?}
+{12520}{Witaj, przyjacielu. W interesach czy prywatnie?}
+{12521}{Zawsze możesz na mnie liczyć.}
+{12522}{Jak się miewasz, przyjacielu?}
+{12523}{Jak się masz?}
+{12524}{Czołem, przyjacielu. Jak się dziś masz?}
+{12525}{Czołem. Jak się dziś masz?}
+
+
+
+// Second neutral greeting messages start at 13000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{13000}{Witam.}
+{13001}{Słucham.}
+{13002}{Tak? O co chodzi?}
+{13003}{Cała przyjemność po mojej stronie.}
+{13004}{Witaj.}
+{13005}{Dzień dobry.}
+{13006}{Miło cię zobaczyć.}
+{13007}{Miło mi.}
+{13008}{Czemu zawdzięczamy tę wizytę?}
+{13009}{Witam.}
+{13010}{Witaj.}
+{13011}{Dzień dobry.}
+{13012}{Słucham?}
+{13013}{Tak? Jak się miewasz?}
+
+
+// priest
+{13050}{Proszę, powiedz, dlaczego wróciłeś, mój synu.}
+{13051}{Witaj.}
+{13052}{Dzień dobry.}
+{13053}{Tak? O co chodzi?}
+{13054}{Hmm, tak. To ty, prawda?}
+{13055}{Bądź błogosławiony.}
+{13056}{Ładny dziś dzień.}
+{13057}{Bądź błogosławiony.}
+{13058}{Witaj.}
+{13059}{Czy czegoś potrzebujesz?}
+{13060}{Tak?}
+{13061}{Jak się miewasz, dziecko?}
+
+
+// wizard
+{13100}{Tak?}
+{13101}{Dzień dobry.}
+{13102}{Dzień dobry.}
+{13103}{Witaj.}
+{13104}{Witam.}
+{13105}{Tak. O co chodzi?}
+{13106}{O co chodzi?}
+{13107}{Czego chcesz?}
+{13108}{Hmm. Dzień dobry.}
+
+
+
+// technologist
+{13150}{Słucham.}
+{13151}{Tak, tak. Czemu wróciłeś?}
+{13152}{Ładny dzień.}
+{13153}{Dzień dobry.}
+{13154}{Tak? O co chodzi?}
+{13155}{Witam.}
+{13156}{Miło cię widzieć.}
+{13157}{Ach tak, spotkaliśmy się wcześniej. Pamiętam cię.}
+{13158}{Tak? Jak się miewasz?}
+{13159}{Tak? Jak się miewasz?}
+{13160}{Witam. W czym mogę pomóc?}
+{13161}{Słucham, czego potrzebujesz?}
+{13162}{Co? Ach, tak. Dzień dobry.}
+
+// shopkeeper
+{13200}{Wraca pan obejrzeć moje towary?}
+{13201}{W czym mogę pomóc?}
+{13202}{Dzień dobry.}
+{13203}{Dzień dobry. Co mogę dla pana zrobić?}
+{13204}{Co sprowadza pana ponownie?}
+{13205}{Czy zauważył pan coś, co wcześniej przeoczył?}
+{13206}{Wraca pan po kolejną okazję?}
+{13207}{Czy mogę w czymś pomóc?}
+{13208}{Jestem do dyspozycji.}
+{13209}{Czy mogę pomóc?}
+{13210}{Czy zapomniał pan czegoś ostatnim razem?}
+{13211}{Witam.}
+{13212}{Czego pan potrzebuje?}
+{13213}{Witam. Czy coś się panu podoba?}
+{13214}{Czy życzy pan sobie coś kupić?}
+{13215}{Słucham? Co mogę dziś dla pana zrobić?}
+{13216}{Jak się pan dziś miewa?}
+{13217}{Czy coś się panu podoba?}
+{13218}{W czym mogę dziś pomóc?}
+
+// guard
+{13250}{Proszę przechodzić.}
+{13251}{Proszę wrócić do swoich zajęć.}
+{13252}{Witam.}
+{13253}{Witam. O co chodzi?}
+{13254}{Słucham.}
+{13255}{Czy jestem do czegoś potrzebny?}
+{13256}{Jestem na patrolu. Proszę mówić krótko.}
+{13257}{Tak? Co?}
+{13258}{Witam.}
+{13259}{Dzień dobry.}
+{13260}{Jak się miewasz?}
+{13261}{Witam. Czy mogę pomóc?}
+{13262}{Witam.}
+{13263}{O co chodzi?}
+{13264}{Proszę wrócić do swoich zajęć.}
+{13265}{Proszę przechodzić.}
+
+
+
+// city_dweller
+{13300}{Witaj.}
+{13301}{Witaj.}
+{13302}{Słucham.}
+{13303}{Witaj. Miło cię widzieć.}
+{13304}{Słucham.}
+{13305}{O co chodzi?}
+{13306}{Co?}
+{13307}{Chcesz ze mną rozmawiać?}
+{13308}{Potrzebujesz czegoś?}
+{13309}{Co cię tu sprowadza?}
+{13310}{Dzień dobry.}
+{13311}{Miło cię znów widzieć.}
+{13312}{Witaj ponownie.}
+{13313}{Słucham, o co chodzi?}
+{13314}{Mogę w czymś pomóc?}
+
+// villager
+{13350}{Witaj.}
+{13351}{O, to znowu ty.}
+{13352}{Witaj.}
+{13353}{Panie, co pana tu znowu sprowadza?}
+{13354}{Doprawdy miło cię znów widzieć.}
+{13355}{Tak? O co chodzi?}
+{13356}{Czegoś potrzebujesz?}
+{13357}{Co mogę dla pana zrobić?}
+{13358}{Ano? O co chodzi?}
+{13359}{Miło pana znów widzieć.}
+{13360}{Witaj.}
+{13361}{Hę?}
+{13362}{Witaj znów.}
+{13363}{Słucham, proszę pana? Czy mogę jeszcze w czymś pomóc?}
+{13364}{Tak? O co chodzi?}
+{13365}{Słucham.}
+{13366}{Witaj ponownie.}
+{13367}{Ano?}
+{13368}{Hę? O co chodzi?}
+
+
+// beggar
+{13400}{Witaj ponownie.}
+{13401}{[Kaszle]  Przepraszam.}
+{13402}{Dziękuję, że znów zauważyłeś starego żebraka.}
+{13403}{Co mogę dla ciebie zrobić?}
+{13404}{Nie chciałem przeszkodzić.}
+{13405}{Doprawdy dobry z ciebie człowiek.}
+{13406}{W czym może pomóc [kaszle] stary żebrak?}
+{13407}{Czy mogę jakoś pomóc?}
+{13408}{Przepraszam za mój wygląd.}
+{13409}{[kaszle] O co chodzi?}
+{13410}{Czego ode mnie [kaszle] chcesz, paniczu?}
+{13411}{W czym może pomóc nędzny żebrak?}
+{13412}{Witaj [kaszle] znowu, panie.}
+{13413}{Co cię sprowadza?}
+
+// thief
+{13450}{No?}
+{13451}{Czołem.}
+{13452}{Dzień dobry. W czym mogę pomóc?}
+{13453}{Ach, tak, to znowu ty.}
+{13454}{Tak, pamiętam cię. Potrzebujesz czegoś?}
+{13455}{Tak? Mów szybko.}
+{13456}{Czołem. O co chodzi tym razem?}
+{13457}{O co chodzi tym razem?}
+{13458}{Czego ode mnie potrzebujesz?}
+{13459}{Zdrowia i takie tam.}
+{13460}{Co cię tu znowu sprowadza?}
+
+// bandit
+{13500}{O co chodzi?}
+{13501}{Czego chcesz?}
+{13502}{No?}
+{13503}{Hę?}
+{13504}{Czego chcesz tym razem?}
+{13505}{Dlaczego znów do mnie przychodzisz, bracie?}
+{13506}{O co chodzi tym razem?}
+{13507}{Mów szybko, o co chodzi.}
+{13508}{Dlaczego wróciłeś?}
+{13509}{Wciąż nie wiem, czy robisz na mnie dobre wrażenie.}
+{13510}{Tak? Szukasz mnie?}
+{13511}{Czego chcesz tym razem?}
+{13512}{O co chodzi tym razem?}
+{13513}{Czego chcesz teraz?}
+{13514}{Co cię tu sprowadza z powrotem?}
+
+
+// Offer healing messages start at 14000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{14000}{Jakiego rodzaju leczenia szukasz?}
+{14001}{Jakiego leczenia potrzebujesz?}
+{14002}{Jaki typ leczenia jest potrzebny?}
+
+// priest
+{14050}{Jakiego rodzaju leczenia szukasz?}
+{14051}{Jakiego leczenia potrzebujesz?}
+{14052}{Jaki typ leczenia jest potrzebny?}
+
+// wizard
+{14100}{Jakiego rodzaju leczenia szukasz?}
+{14101}{Jakiego leczenia potrzebujesz?}
+{14102}{Jaki typ leczenia jest potrzebny?}
+
+// technologist
+{14150}{Jakiego rodzaju leczenia szukasz?}
+{14151}{Jakiego leczenia potrzebujesz?}
+{14152}{Jaki typ leczenia jest potrzebny?}
+
+// shopkeeper
+{14200}{Jakiego rodzaju leczenia pan szuka?}
+{14201}{Jakiego leczenia pan potrzebuje?}
+{14202}{Jaki typ leczenia jest potrzebny?}
+
+// guard
+{14250}{Jakiego rodzaju leczenia szuka obywatel?}
+{14251}{Jakiego leczenia pan potrzebuje?}
+{14252}{Jaki typ leczenia jest potrzebny?}
+
+// city_dweller
+{14300}{Jakiego rodzaju leczenia szukasz?}
+{14301}{Jakiego leczenia potrzebujesz?}
+{14302}{Jaki typ leczenia jest potrzebny?}
+
+// villager
+{14350}{Jakiego rodzaju leczenia pan szuka?}
+{14351}{Jakiego leczenia pan potrzebuje?}
+{14352}{Jaki typ leczenia jest potrzebny?}
+
+// beggar
+{14400}{Leczenie? Jakiego rodzaju?}
+{14401}{Jakiego leczenia potrzebujesz, paniczu?}
+{14402}{Jakiego rodzaju leczenia pan szuka?}
+
+// thief
+{14450}{Leczenie? Jakiego rodzaju?}
+{14451}{Jakiego leczenia potrzebujesz?}
+{14452}{Jakiego typu leczenia szukasz?}
+
+// bandit
+{14500}{Leczenie? Jakiego rodzaju?}
+{14501}{Jakiego leczenia potrzebujesz?}
+{14502}{Jakiego typu leczenia szukasz?}
+
+
+// Finished messages start at 15000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{15000}{Skończyłem.}
+{15001}{Zakończone.}
+{15002}{Zrobione.}
+{15003}{Miło było pomóc.}
+{15004}{Wszystko zrobione.}
+{15005}{Doprawdy, tak właśnie. Zrobione.}
+
+
+// priest
+{15050}{Zakończone.}
+{15051}{Zrobione.}
+{15052}{Skończyłem.}
+{15053}{Wykonałem swoją część.}
+{15054}{Wola bogów została spełniona.}
+{15055}{Wszystko zrobione.}
+{15056}{Zrobione.}
+{15057}{Zadanie zostało doprowadzone do końca.}
+{15058}{Dokonało się.}
+{15059}{Skończyliśmy.}
+{15060}{Zakończone.}
+{15061}{W całości wykonane.}
+{15062}{Gotowe.}
+{15063}{Wykonałem swoją część.}
+
+
+// wizard
+{15100}{Wykonałem zadanie.}
+{15101}{Pomyślnie ukończone.}
+{15102}{Gotowe.}
+{15103}{Skończone.}
+{15104}{Zakończone.}
+{15105}{Wykonane w całości.}
+{15106}{Skończyłem.}
+
+
+// technologist
+{15150}{Zrobione.}
+{15151}{Skończyłem.}
+{15152}{Udało się.}
+{15153}{Wszystko zrobione.}
+{15154}{Zrobione.}
+{15155}{Zakończyłem.}
+{15156}{Sprawa zakończona.}
+{15157}{Skończyłem.}
+{15158}{Niezła robota, jeśli wolno mi tak powiedzieć.}
+{15159}{Wykonałem zadanie.}
+{15160}{Skończyłem.}
+{15161}{Dokładnie wykonane i zrealizowane.}
+
+
+// shopkeeper
+{15200}{Nasza transakcja dobiegła końca.}
+{15201}{Nasza transakcja dobiegła końca.}
+{15202}{Skończyłem.}
+{15203}{Wykonałem zadanie.}
+{15204}{Proszę bardzo. Gotowe.}
+{15205}{Wszystko zrobione.}
+{15206}{Skończone.}
+{15207}{Transakcja zakończona.}
+{15208}{Transakcja zakończona.}
+{15209}{Gotowe.}
+{15210}{Zakończone.}
+
+// guard
+{15250}{Skończyłem.}
+{15251}{Udało się.}
+{15252}{Skończyłem.}
+{15253}{Skończyłem.}
+{15254}{Skończyłem.}
+{15255}{Skończyłem.}
+{15256}{Skończyłem.}
+{15257}{Skończyłem.}
+{15258}{Wykonałem zadanie.}
+
+
+// city_dweller
+{15300}{Wszystko zrobione.}
+{15301}{Skończyłem.}
+{15302}{Wszystko skończone.}
+{15303}{Skończyłem.}
+{15304}{Wszystko skończone.}
+{15305}{Skończyłem.}
+{15306}{Wszystko skończone.}
+{15307}{Skończyłem.}
+{15308}{Skończyłem.}
+{15309}{Zrobione i skończone.}
+{15310}{Zrobione i skończone.}
+{15311}{No, zrobione.}
+{15312}{Wszystko zrobione.}
+{15313}{Skończyłem.}
+{15314}{Skończyłem.}
+{15315}{Zrobione i skończone.}
+
+// villager
+{15350}{Skończyłem.}
+{15351}{Skończyłem.}
+{15352}{Skończyłem.}
+{15353}{Zrobione.}
+{15354}{Gotowe.}
+{15355}{Gotowe.}
+{15356}{Gotowe.}
+{15357}{Gotowe.}
+{15358}{Zakończone.}
+{15359}{Zakończone.}
+{15360}{Zakończone.}
+{15361}{Zakończone.}
+{15362}{Skończyłem.}
+{15363}{Skończyłem.}
+{15364}{Skończyłem.}
+{15365}{Skończyłem.}
+{15366}{To zadanie jest wykonane.}
+{15367}{To zadanie zostało wykonane.}
+
+
+// beggar
+{15400}{Skończyłem.}
+{15401}{Skończyłem.}
+{15402}{Myślę, że skończyłem.}
+{15403}{Bardzo dobrze. Już gotowe.}
+{15404}{Gotowe.}
+{15405}{Wszystko zrobione.}
+{15406}{Skończyłem.}
+{15407}{Skończyłem.}
+{15408}{Wszystko dla ciebie gotowe.}
+{15409}{Zrobiłem, co mogłem.}
+{15410}{Zrobiłem wszystko, co tylko mogłem.}
+{15411}{Myślę, że skończyłem.}
+{15412}{To wszystko, co mogę zrobić.}
+{15413}{Zrobione.}
+{15414}{Bardzo dobrze.}
+{15415}{Gotowe.}
+{15416}{Wszystko zrobione.}
+{15417}{To już koniec.}
+{15418}{Skończyłem.}
+
+
+// thief
+{15450}{Skończyłem.}
+{15451}{Skończyłem.}
+{15452}{Gotowe.}
+{15453}{Wykonałem to.}
+{15454}{To zakończone.}
+{15455}{Wszystko zrobione.}
+{15456}{Hop - i gotowe.}
+{15457}{Robota skończona.}
+{15458}{Gotowe.}
+
+
+// bandit
+{15500}{Zrobione.}
+{15501}{Skończyłem.}
+{15502}{Gotowe.}
+{15503}{Skończyłem.}
+{15504}{Zrobione.}
+{15505}{Gotowe.}
+{15506}{Sprawa załatwiona.}
+{15507}{Skończyłem.}
+{15508}{Skończyłem.}
+{15509}{Już to skończyłem.}
+
+
+// Greeting a PC in underwear messages start at 16000. Each class gets
+// 50 messages starting on multiples of 50
+
+// noble
+{16000}{Twoje ubranie! Gdzie twoje ubranie?!}
+{16001}{Proszę pana, proszę się ubrać!}
+{16002}{Na bogów! Włóż jakieś ubranie!}
+{16003}{Brak ubrania nie przystoi twojej pozycji.}
+{16004}{Bądź tak miły i nałóż coś na siebie, głupcze.}
+{16005}{Proszę pana! Pański strój jest całkowicie nie do przyjęcia!}
+{16006}{Proszę pana, mógłby się pan przynajmniej okryć płaszczem!}
+{16007}{Doprawdy! Tylko głupiec pokazałby się w tak strasznym negliżu!}
+{16008}{Gdzie się podziało twoje ubranie? To wysoce niewłaściwe!}
+{16009}{Proszę się okryć! Nie mam ochoty tego oglądać!}
+{16010}{Twój brak odzienia obraża moje delikatne zmysły!}
+{16011}{Cóż! Nie spodziewam się wytwornych szat po takich jak ty... ale to?}
+{16012}{Och, proszę! To cywilizowane społeczeństwo. Nosimy tu przyzwoite odzienie!}
+{16013}{Jakże bezczelnie i niegrzecznie stawać przede mną w tak niestosownym stroju!}
+{16014}{Proszę! Nawet najpospolitszy głupiec nosi więcej ubrań niż ty!}
+{16015}{Proszę nie obrażać moich wyrafinowanych i delikatnych zmysłów, nagi głupcze!}
+{16016}{Proszę, ubierz się, głupcze!}
+{16017}{Proszę pana! Czy mogę zasugerować, by w tym gorszącym stroju udał się pan na jakiś ustronny róg ulicy?}
+{16018}{Podła świnio! Proszę, ubierz się!}
+{16019}{Jak śmiesz obnosić się ze swą syfilityczną rozwiązłością wśród ludzi!}
+{16020}{Proszę pana! W takim negliżu nie nadaje się pan do kulturalnego towarzystwa!}
+{16021}{Jakże bezczelnie i niegrzecznie stawać przede mną w tak nieprzyzwoitym negliżu!}
+{16022}{Jak śmiesz obnosić się ze swą syfilityczną rozwiązłością przy kimś takim jak ja!}
+{16023}{Doprawdy! Co za zuchwałość zwracać się do mnie, będąc nagim!}
+
+
+
+
+// priest
+{16050}{Synu, skryj czymś swoją grzeszną nagość!}
+{16051}{Musisz natychmiast włożyć jakieś ubranie!}
+{16052}{Synu, boginie mogą wybaczyć ci brak ubrania, ale ludzie to zupełnie inna sprawa.}
+{16053}{Doprawdy! Twoja nagość jest zdecydowanie bezbożna!}
+{16054}{Mój synu! Czy przyzwoite ubranie się przekracza twoje możliwości?}
+{16055}{O rety! Proszę, zadaj sobie trud i załóż stosowne odzienie!}
+{16056}{O nie! Tak być nie może! Proszę, włóż jakieś ubranie!}
+{16057}{Chodzenie nago aż nadto dobitnie świadczy, że żyjesz jak głupiec!}
+{16058}{Doprawdy! Gdzie twoje ubranie? To wielce niemoralne! Wielce grzeszne!}
+{16059}{Proszę pana! Nawet najbardziej pozbawiony zasad laik nosi ubrania!}
+{16060}{Swą grzeszną nagością obrażasz moją pobożną wrażliwość.}
+{16061}{Proszę pana! Pańskie ubranie! Na wszystko, co święte, proszę się okryć!}
+{16062}{Na wszystko, co święte, proszę się okryć!}
+{16063}{Jak śmiesz obnosić się ze swoim zepsuciem moralnym przy kimś takim jak ja! Włóż jakieś ubranie!}
+
+
+// wizard
+{16100}{A niech mnie! Kto przyzwał nagiego mężczyznę?}
+{16101}{Czar niewidzialności się nie udał? Tylko ubranie zniknęło?}
+{16102}{Cóż za okropny brak manier, podchodzić do mnie nago!}
+{16103}{Co za nieuprzejmość! Zakłócasz moją koncentrację swym szokującym ubiorem!}
+{16104}{Przy następnym spotkaniu zadbaj, proszę, o swój strój!}
+{16105}{Mój drogi, twoje naturalne atrybuty nie są może tak wspaniałe, jak ci się zdaje! Załóż, proszę, jakieś ubranie.}
+{16106}{Czy jesteś zbyt biedny, by mieć ubranie?}
+{16107}{Na mą krew! Jak udaje ci się skupić, gdy chłodny wietrzyk owiewa ci krocze?}
+{16108}{Zabawne! Twoja nagość rozbiła moją koncentrację!}
+{16109}{Jakże osobliwe! Mam na myśli twoją szatę, a raczej jej brak.}
+{16110}{Dziwny z ciebie człowiek! Chodzisz bez ubrania!}
+{16111}{Twój strój! Takie rzeczy nie przystoją!}
+{16112}{Nie mogę w żaden sposób zaakceptować tego, jak jesteś ubrany!}
+{16113}{Naprawdę dziwię się, że uważasz taki strój za stosowny!}
+
+// technologist
+{16150}{Wiesz, ubrania wynaleziono już jakiś czas temu.}
+{16151}{Na miłość bogów! Włóż jakieś ubranie!}
+{16152}{Proszę pana! Nikt nie będzie brał pana poważnie, dopóki nie nauczy się pan zakładać rano ubrania.}
+{16153}{Ano! Ubrania mogą być diabelskim wymysłem, ale patrząc na ciebie, widzę, czemu warto je nosić!}
+{16154}{Twój brak odzienia jest całkowicie nie do przyjęcia.}
+{16155}{Twoja nagość to więcej, niż mogę znieść!}
+{16156}{Może to i samolubny punkt widzenia, ale uważam twoją nagość za zniewagę dla rozsądnych ludzi w ogóle, a dla mnie w szczególności.}
+{16157}{Proszę pana, brak ubrania jest całkowicie niestosowny.}
+{16158}{Bardzo niecodzienne! Mam na myśli twoje ubranie, a raczej jego brak.}
+{16159}{Brak ci odzienia! Tak się po prostu nie robi!}
+
+
+// shopkeeper
+{16200}{Nie mogę w żaden sposób zaakceptować tego, jak jesteś ubrany!}
+{16201}{Proszę pana! Nie wypada biegać nago!}
+{16202}{Może chciałbyś poznać nazwisko dobrego krawca?}
+{16203}{Proszę się ubrać albo następnym razem będę zmuszony wezwać straż!}
+{16204}{Doprawdy! Byłbym wdzięczny, gdyby się pan czymś okrył!}
+{16205}{Proszę mi wybaczyć, ale czy zdaje sobie pan sprawę, że, ekhm, nie ma pan na sobie żadnego ubrania?}
+{16206}{Och, niegodziwcze! Taki stan pańskiego odzienia nie wyszedł memu sercu na dobre!}
+{16207}{Och, psotny głupcze! Rozum ci odebrało? Gdzie twoje ubranie?!}
+{16208}{Jakże osobliwe! Mam na myśli to, że nie masz na sobie ubrania.}
+{16209}{Zdumiewa mnie, że nie masz na sobie ubrania!}
+{16210}{Twój strój! Takie rzeczy nie przystoją!}
+{16211}{Nie mogę w żaden sposób zaakceptować tego, jak jesteś ubrany!}
+
+
+// guard
+{16250}{Nalegam, żebyś się ubrał!}
+{16251}{Proszę pana! Proszę natychmiast się ubrać!}
+{16252}{Proszę pana! Proszę włożyć jakieś ubranie.}
+{16253}{Proszę pana! Jeśli będzie pan nadal paradować nago, będę musiał pana aresztować!}
+{16254}{Na bogów! Proszę włożyć coś na siebie!}
+{16255}{A gdzie twoje ubrania, człowieku?}
+{16256}{Hej tam! Maszerowanie z przyrodzeniem na wierzchu to doprawdy bezwstyd!}
+{16257}{Proszę pana, muszę poprosić, by włożył pan jakieś ubranie!}
+{16258}{Proszę pana! Proszę się przyodziać!}
+{16259}{Nalegam, żebyś się ubrał!}
+{16260}{Nalegam, żebyś nie włóczył się w takim stroju!}
+{16261}{Nie mogę zaakceptować takiego stroju na moim terenie!}
+
+
+// city_dweller
+{16300}{Młodzieńcze! Proszę, włóż jakieś ubranie!}
+{16301}{Na twoim miejscu wstydziłbym się pokazywać publicznie tak rozebranym!}
+{16302}{Co się stało? Napadły cię orki i odarły z ubrania?}
+{16303}{Na litość! Owiń się chociaż płaszczem!}
+{16304}{Niebiosa! Miej wstyd, zasłoń się czymś!}
+{16305}{Bogowie! Nagi mężczyzna!}
+{16306}{Na honor! Jesteś skrajnie bezczelny w swojej nagości!}
+{16307}{Och! Święci, chrońcie mnie przed twoją okropną nagością!}
+{16308}{Z pewnością masz złe zamiary, skoro biegasz nago, głupcze!}
+{16309}{Hańbisz mnie, zmuszając do publicznej rozmowy, gdy stoisz przede mną nagi!}
+{16310}{Pozwalasz sobie na zbyt wiele, przechadzając się nago! Rozpustniku!}
+{16311}{Co za prymitywizm! Maszerować tak, z... miejscami intymnymi... na widoku!}
+{16312}{Do czego jeszcze dojdzie w tym mieście? Twój strój, twoje szaty, twoje ubranie!}
+
+
+// villager
+{16350}{Ano, denerwuje mnie, że uważasz taki strój za stosowny!}
+{16351}{Widzę więcej, niż chciałbym widzieć! Następnym razem załóż, proszę, jakieś odzienie.}
+{16352}{Och! Chyba trochę za chłodno na taką nagość, mój drogi.}
+{16353}{Jesteś dzikusem z gór? Gdzie twoje ubrania?}
+{16354}{Na mą krew! Czy zdajesz sobie sprawę, że jesteś nagi, młodzieńcze?}
+{16355}{Na niebiosa! Do czego ten świat zmierza, jeśli mężczyźni paradują bez ubrań?}
+{16356}{Młodzieńcze! Czy twoja matka wie, że tak nago wychodzisz z domu?}
+{16357}{Proszę pana, u nas nosi się ubrania.}
+{16358}{Czy szczęście cię opuściło? Gdzie twoje ubrania?}
+{16359}{Dlaczego musisz tak biegać bez ubrania?}
+{16360}{Twój strój nie przystoi w naszym miasteczku.}
+{16361}{Włóż ubranie!}
+{16362}{Chyba sobie żartujesz! Przecież jesteś prawie nagi!}
+{16363}{Chłopcze! Twoje ubranie! Nie robi się tu takich rzeczy!}
+{16364}{Doprawdy nie mogę w żaden sposób zaakceptować tego, jak jesteś ubrany!}
+{16365}{Denerwuje mnie, że uważasz taki strój za stosowny!}
+
+// beggar
+{16400}{Biedny panie, wygląda pan na kogoś w gorszym położeniu niż ja. Nie ma pan żadnego ubrania?}
+{16401}{Och, proszę pana! Proszę nie dręczyć mojej świątobliwej osoby swoją nagością!}
+{16402}{Ojej! Czy wiesz, że nie masz na sobie ubrania?}
+{16403}{Proszę pana! Nawet biedny żebrak taki jak ja ma poczucie przyzwoitości! Pańskie ubranie!}
+{16404}{Musi pan być zdesperowany, skoro wychodzi pan na zewnątrz nago!}
+{16405}{Proszę pana, musi być pan w rozpaczliwej sytuacji, skoro nie ma żadnego ubrania!}
+{16406}{Twój strój! Tak się tutaj nie robi!}
+{16407}{Nie sądzę, żeby ktokolwiek zaakceptował taki stan twojego odzienia!}
+{16408}{Porządni obywatele będą oburzeni, że uważasz taki strój za stosowny!}
+
+
+// thief
+{16450}{Rany! Ktoś ukradł ci ubranie z grzbietu?}
+{16451}{Proszę pana! Pańskie ubranie! Ściąga pan na nas niepotrzebną uwagę!}
+{16452}{Na pańskim miejscu czym prędzej zwędziłbym co lepsze ubrania z najbliższego sznura z praniem!}
+{16453}{Ha! Rzadko się widzi mężczyznę spacerującego, jak go bogowie stworzyli!}
+{16454}{Musisz aż ściągać ubrania?}
+{16455}{Hej-ho! Gdzie twoje ubrania?}
+{16456}{Twoje ubranie, przyjacielu! Taki ubiór jest tu niespotykany!}
+{16457}{Szanowni szlachcice wpadną w popłoch na myśl, że uważasz taki strój za stosowny, przyjacielu!}
+
+
+// bandit
+{16500}{O tak! Ależ widok! Zawsze spacerujesz sobie nago?}
+{16501}{Mamusia nie nauczyła, jak się ubierać?}
+{16502}{Och, proszę pana! Proszę mnie tak nie rozśmieszać, niech pan coś na siebie włoży!}
+{16503}{Czy rozum ci odebrało, że chodzisz nago?}
+{16504}{Zawsze chodzisz całkiem goły?}
+{16505}{O nie! Czy zdaje sobie pan sprawę, że jest zupełnie nagi?}
+{16506}{Czy jesteś tak pijany, że nawet nie zauważyłeś, jak cię rozebrano?}
+{16507}{Spójrz tylko na siebie bez ubrania!}
+
+
+
+// Greeting a PC in barbarian armor messages start at 17000. Each
+// class gets 50 messages starting on multiples of 50
+
+// noble
+{17000}{Barbarzyńcy znów przedarli się przez bramy?!}
+{17001}{Proszę pana! Odpowiedni strój jest atrybutem wytwornego towarzystwa.}
+{17002}{Naprawdę rozpaczliwie potrzebujesz porządnego krawca.}
+{17003}{Hmm. Przybyłeś łupić i grabić? A może jesteś, eee, rozrywką?}
+{17004}{Bogowie! Wydaje ci się, że taki ubiór jest właściwy w jakimkolwiek miejscu?}
+{17005}{Nie przypominam sobie stosownego powitania na spotkanie z barbarzyńcą.}
+{17006}{Zwykle nie zadaję się z barbarzyńcami.}
+{17007}{Tak, cóż. Proszę, mów szybko. Nie chcę, żeby ktoś zobaczył mnie z barbarzyńcą.}
+{17008}{Proszę, eee, proszę pana, niech pan przynajmniej założy bardzo duży płaszcz, by ukryć te, eee, ubrania...}
+{17009}{Fu! Co za obrzydlistwo! Barbarzyńskie szmaty!}
+{17010}{Hmm. Może niesprawiedliwie oczekiwać od obcokrajowców znajomości subtelnej sztuki ubierania się.}
+{17011}{Doprawdy! Prawdziwy dzikus!}
+{17012}{Proszę pana, nie jest pan ubrany odpowiednio do cywilizowanej rozmowy ze mną.}
+{17013}{Zgubiłeś się? Wyglądasz na Dzikusa z Lasów. Doprawdy!}
+{17014}{Niesłychane! Cyrk musiał przyjechać do miasta!}
+{17015}{Czy gdzieś w okolicy jest bal kostiumowy?}
+{17016}{Och, doprawdy! Barbarzyńcy nie zadają się z wytwornym towarzystwem.}
+
+
+// priest
+{17050}{Mój zacofany bracie, apeluję do twej dzikiej natury, byś przywdział odpowiedni strój.}
+{17051}{Proszę, taki strój z pewnością sprowokuje obywateli.}
+{17052}{Taki strój pod żadnym względem nie przystoi cywilizowanym ludziom.}
+{17053}{Mój synu, przyszedłeś wyznać swoje barbarzyńskie grzechy?}
+{17054}{Twój ubiór świadczy w oczach społeczeństwa, że jesteś człowiekiem nieoświeconym i grzesznym.}
+{17055}{Przykro mi, lecz nie znam się na wierzeniach barbarzyńskich plemion.}
+{17056}{Co za okropność! Nie masz innych ubrań oprócz tych barbarzyńskich łachmanów?}
+{17057}{Proszę, mój synu, cywilizowane towarzystwo ceni skromny strój, który zakrywa więcej ciała.}
+{17058}{Na bogów! Barbarzyńca!}
+
+
+
+// wizard
+{17100}{Na smoczy pazur! Wódz berserkerów!}
+{17101}{Halo, rozumiesz mnie? Mówisz jakimś cywilizowanym językiem?}
+{17102}{Proszę pana, proszę się okryć!}
+{17103}{Doprawdy! Prawdziwy barbarzyńca z krwi i kości!}
+{17104}{Masz strasznie osobliwy gust w modzie.}
+{17105}{Proszę pana, pański strój doprawdy nie pozostawia pola dla wyobraźni!}
+{17106}{Ha! Twój kostium naprawdę rozjaśnił najnudniejszy z dni.}
+{17107}{Mój dziki przyjacielu, życie w cywilizowanym społeczeństwie musi być dla ciebie trudne.}
+{17108}{Miło cię spotkać, mój barbarzyński przyjacielu.}
+{17109}{Witaj, dzikusie z lasów.}
+{17110}{Czym mogę ci służyć, mój barbarzyński przyjacielu?}
+{17111}{Witaj, barbarzyńco.}
+{17112}{Miło cię spotkać, mój barbarzyński przyjacielu.}
+
+
+
+// technologist
+{17150}{Cóż za prymitywizm!}
+{17151}{Czego może barbarzyńca chcieć ode mnie?}
+{17152}{Barbarzyńca!}
+{17153}{Doprawdy! Barbarzyńca!}
+{17154}{Jak śmiesz zaczepiać mnie w tak wulgarnym stroju?}
+{17155}{Proszę pana, pański ubiór zdradza wyraźną chwiejność charakteru.}
+{17156}{Do czego to świat zmierza, skoro barbarzyńca nie uważa za zuchwałość zwracać się do mnie?}
+{17157}{Ten strój jest obrazą dla wszystkich rozsądnych i postępowych ludzi.}
+{17158}{Proszę pana, pański ubiór zdradza niezdrowe przywiązanie do wszystkiego, co prymitywne i głupie.}
+{17159}{Twój wygląd uważam za nieodpowiedni.}
+{17160}{Czym mogę ci służyć, mój barbarzyński przyjacielu?}
+
+
+// shopkeeper
+{17200}{Bardzo ładna przepaska biodrowa. Nosiłeś kiedyś porządne ubranie?}
+{17201}{Hmm. Zawsze się zastanawiałem, gdzie barbarzyńcy noszą swoje, eee, pieniądze...}
+{17202}{Och, to doprawdy nowe spojrzenie na, eee, starą modę.}
+{17203}{Och! Czy w mieście jest cyrk? Jesteś Dzikusem? A może poskramiaczem lwów?}
+{17204}{Och, proszę pana! Proszę na siebie spojrzeć. Tysiąc lat mody poszło w błoto!}
+{17205}{Szanowny barbarzyńco, informuję, że przyjmujemy tu tylko prawnie uznane monety królestwa.}
+{17206}{Proszę pana! Proszę założyć odpowiednie ubranie!}
+
+// guard
+{17250}{Uważaj, barbarzyńco.}
+{17251}{Świetnie! Dzikus! Tylko na mojej zmianie zdarzają się takie rzeczy!}
+{17252}{Ha! Barbarzyńca!}
+{17253}{Co cię sprowadza z leśnych ostępów, dzikusie?}
+{17254}{Co cię sprowadza do miasta, barbarzyńco?}
+{17255}{Czego tu chcesz, barbarzyńco?}
+{17256}{To spokojne miejsce, barbarzyńco. Dopilnuj, żeby takie pozostało.}
+{17257}{Mam nadzieję, że nie planujesz tu żadnych wybryków, barbarzyńco.}
+{17258}{Tak jest! Żadnego plądrowania, grabienia ani rabowania, barbarzyńco.}
+{17259}{Pamiętaj, że prawo nie patrzy dziś przychylnie na barbarzyńskie wybryki.}
+{17260}{Mamy tu swoje prawa, barbarzyńco. Pamiętaj o tym.}
+{17261}{Co cię sprowadza do miasta, barbarzyńco?}
+{17262}{Czego tu chcesz, barbarzyńco?}
+{17263}{To spokojne miejsce, barbarzyńco. Dopilnuj, żeby takie pozostało.}
+
+
+// city_dweller
+{17300}{Kolejny barbarzyńca w mieście? Do czego to miejsce zmierza?}
+{17301}{Dzikus!}
+{17302}{Kim więc jesteś? Kolejnym przeklętym barbarzyńcą z groszowej powieści?}
+{17303}{Obywatelu, radzę zmienić strój na czas pobytu w tym mieście.}
+{17304}{Jakże to dziwne! Dzikus!}
+{17305}{Jakże to dziwne! Dzikus!}
+{17306}{Ojej! Relikt przeszłości!}
+{17307}{Dzień dobry... Och! Eee. Muszę tylko wspomnieć, eee, o pańskim stroju?}
+{17308}{Nie ma pan godności, obywatelu? Jak może pan tak pokazywać się publicznie?}
+{17309}{Sądząc po twoim stroju, jesteś człowiekiem pozbawionym godności.}
+{17310}{To miasto nie jest miejscem dla takich jak ty, barbarzyńco.}
+{17311}{To nie jest miejsce dla ciebie, dzikusie.}
+
+
+// villager
+{17350}{Hej, co cię sprowadza z lasów?}
+{17351}{Ano! Dzikus!}
+{17352}{Ano! Co to za kostium?}
+{17353}{Witaj, barbarzyńco.}
+{17354}{Witaj, dzikusie.}
+{17355}{Witaj, berserkerze.}
+{17356}{Hej, barbarzyńco.}
+{17357}{Hej, dzikusie.}
+{17358}{Może powinien pan włożyć jakieś ubranie.}
+{17359}{Proszę pana, nie ma pan wstydu? Jak może pan tak ubrany pokazywać się publicznie?}
+
+
+// beggar
+{17400}{O wielki wodzu barbarzyńców, racz nie zwracać uwagi na biednego, godnego litości żebraka!}
+{17401}{Witaj, barbarzyńco!}
+{17402}{Nigdy wcześniej nie spotkałem barbarzyńcy.}
+{17403}{Co mogę dla ciebie zrobić, o wodzu barbarzyńców?}
+{17404}{Co mogę dla ciebie zrobić, o wodzu wojennym berserkerów?}
+{17405}{Zawsze do twych usług, o wodzu barbarzyńców.}
+{17406}{Zawsze do usług, o wodzu berserkerów.}
+{17407}{Tak, o wodzu wojennym berserkerów?}
+{17408}{Do twych usług, wodzu barbarzyńców.}
+{17409}{O wielki wodzu barbarzyńców, racz nie zwracać uwagi na biednego, godnego litości żebraka!}
+{17410}{Do twych usług, wodzu barbarzyńców.}
+{17411}{O nie! Barbarzyńca!}
+{17412}{Co mogę dla ciebie zrobić, o wodzu barbarzyńców?}
+{17413}{Proszę nie zwracać uwagi na moją skromną osobę, o wodzu wojennym barbarzyńców.}
+
+
+// thief
+{17450}{Nie sądzisz, że powinieneś się odpowiednio ubrać?}
+{17451}{No dobrze, dziewczyno, gdzie ostatnio mieszkaliśmy? W jaskini?}
+{17452}{O tak, strażnicy będą cię mieć na oku, mój barbarzyński przyjacielu.}
+{17453}{Mów szybko, o co chodzi, barbarzyńco. Ściągasz na mnie niepożądaną uwagę.}
+{17454}{Uważaj, barbarzyńco! Może nie jestem tak silny jak ty, ale założę się, że jestem znacznie szybszy.}
+{17455}{Hej tam! To dopiero strój, który da tym rozgadanym srokom temat do plotek na cały miesiąc!}
+{17456}{O tak! Ten strój wprawi tutejszych tępaków w popłoch na całe tygodnie.}
+{17457}{Diabelnie dziwny masz strój, przyjacielu.}
+{17458}{Muszę pochwalić ten, eee, strój wieczorowy, przyjacielu.}
+{17459}{Masz przerażająco dziwaczną garderobę, przyjacielu.}
+{17460}{Ano! Ten barbarzyński strój musi być niewygodny w tej okolicy.}
+{17461}{Mów szybko, o co chodzi, barbarzyńco. Ściągasz na mnie niepożądaną uwagę.}
+
+// bandit
+{17500}{Z drogi, chłopcze z włócznią!}
+{17501}{Ha! Niech zgadnę... magiczna zbroja ze skóry szczura wodnego, co?}
+{17502}{Czołem, barbarzyńco! Potrzebujesz czegoś?}
+{17503}{Hej tam! Co taki dzikus jak ty tu robi?}
+{17504}{Co cię sprowadza z gór?}
+{17505}{Co wywabiło takich jak ty z ukrycia?}
+{17506}{No proszę! Co my tu mamy? Dzikusa wychowanego przez wilki?}
+{17507}{Czego chcesz, berserkerze?}
+{17508}{Czołem, barbarzyńco.}
+{17509}{Czołem, barbarzyńco! Co powiesz?}
+{17510}{Co mogę dla ciebie zrobić, barbarzyńco?}
+{17511}{Hej, proszę pana! Wraca pan do natury?}
+{17512}{Czołem, barbarzyńco! Co mogę dla ciebie zrobić?}
+{17513}{Hej, barbarzyńco!}
+{17514}{Czołem, barbarzyńco! Co powiesz?}
+{17515}{Co mogę dla ciebie zrobić, barbarzyńco?}
+{17516}{Czego chcesz, barbarzyńco?}
+
+
+
+
+// Fear of associates messages start at 18000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{18000}{Niebiosa! Co to takiego ci towarzyszy?}
+{18001}{Nie, nie, nie! Twój, eee, bestialski towarzysz nie jest tu mile widziany.}
+{18002}{Nie będę tego tolerował! Zabierz tę... nieznośną bestię... natychmiast!}
+{18003}{Niebiosa! Jak śmiesz narażać nas wszystkich na niebezpieczeństwo, przyprowadzając tu to przerażające stworzenie?}
+{18004}{Proszę pana! Jestem szanowanym człowiekiem! Nie będę się zadawał z tym, tym zwyrodniałym stworzeniem!}
+{18005}{Na bogów! Nie masz rozumu? Jak śmiesz przyprowadzać tu to paskudztwo?}
+{18006}{Co panu dolega? Co pana skłoniło do zadawania się z... tym?}
+{18007}{Nie, proszę pana! Nie będę się z panem zadawał, póki to przerażające stworzenie jest przy panu!}
+{18008}{Proszę pana! Pana, eee, bestialski towarzysz zdecydowanie nie ma tu wstępu.}
+{18009}{Natychmiast zabierz stąd tego potwora! Myślisz, że gdzie jesteś?}
+{18010}{Nie ma pan za grosz przyzwoitości? Proszę zabrać to... coś.}
+{18011}{Czy pan postradał zmysły? Proszę pozbyć się tego... czymkolwiek to jest.}
+{18012}{Zwariowałeś? Zabieraj to... dzikie stworzenie... stąd!}
+{18013}{Czy ty oszalałeś? Zabieraj to... barbarzyńskie monstrum... sprzed moich oczu!}
+{18014}{Doprawdy! To niebywale irytujące! Natychmiast zabieraj stąd swojego potwornego towarzysza!}
+{18015}{Doprawdy! Musiałeś oszaleć, żeby przyprowadzić tu takiego potwora!}
+{18016}{Niech ktoś zawoła straże! Co sprawiło, że przyprowadziłeś tu tę bestię?}
+{18017}{Co pana napadło? To, eee, stworzenie nie nadaje się do przyzwoitego towarzystwa.}
+{18018}{Czy pan postradał rozum? Co pana opętało, żeby przyprowadzić tu tego okropnego stwora?}
+{18019}{To doprawdy niezwykłe zachowanie! Proszę stąd zabrać to niecywilizowane monstrum.}
+
+// priest
+{18050}{Bluźnierco! Zabieraj swojego towarzysza sprzed moich oczu!}
+{18051}{Synu, żałuj za grzechy i zostaw tego obrzydliwego towarzysza.} 
+{18052}{Ten twój obrzydliwy towarzysz nie jest niczym świętym.}
+{18053}{To niesłychane! Jak możesz zadawać się z tymi brudnymi bestiami?}
+{18054}{Naprawdę! Jeśli zadajesz się z takimi zdegenerowanymi towarzyszami...}
+{18055}{Bracie! Zabierz tego podłego kompana sprzed moich oczu!}
+{18056}{Zadawać się z odrażającymi stworami to jedno. Ale obnosić się z tym! To zupełnie inna sprawa.} 
+{18057}{Bracie! Jak możesz przyprowadzać tu to odrażające dziwadło?}
+{18058}{Ach, synu! Z zadawania się z takimi bestiami nie wyniknie nic dobrego.}
+{18059}{Posłuchaj mnie! Nie przystoi zadawać się z takim niebezpiecznym stworzeniem!}
+{18060}{Na niebiosa! Co to takiego za tobą idzie?}
+{18061}{Na niebiosa! Co to za okropne stworzenie za tobą idzie?}
+{18062}{Na niebiosa! Co to za niegodziwa bestia za tobą idzie?}
+{18063}{Bogowie! Uważaj na to diabelskie stworzenie za twoimi plecami!}
+{18064}{Posłuchaj mojej rady, bracie, i nie odwracaj się plecami do tej grzesznej bestii.}
+{18065}{Niebiosa! Uważaj, synu. Z tej demonicznej bestii nie wyniknie nic dobrego.}
+{18066}{Uważaj! Z takimi towarzyszami niebezpiecznie zbliżasz się do bluźnierstwa!}
+{18067}{Och! Proszę. Zabierz tę niebezpieczną bestię.}
+{18068}{Ojej! Proszę, zabierz ode mnie tego nieokiełznanego stwora.}
+{18069}{Niebiosa! Proszę. T-ta bestia! P-proszę, zabierz ją stąd.}
+
+// wizard
+{18100}{Miłych, eee, przyjaciół masz za towarzyszy podróży.}
+{18101}{Hmm. Czy ciężko jest kontrolować twojego, eee, przyjaciela?}
+{18102}{Hmm, witaj. Tak, cóż. Gdzie znalazłeś swego, eee, przyjaciela?}
+{18103}{Hmm, witaj. Tak, cóż. Czy twój przyjaciel, eee, jadł coś ostatnio?}
+{18104}{Hmm, witaj. Tak, cóż. Niezwykle osobliwi towarzysze podróży, jak sądzę.}
+{18105}{Hmm, witaj. Tak, cóż. Jesteś pewien, że twoja, eee, eskorta, eee, nie jest niebezpieczna?}
+{18106}{Ojej! Jak się miewasz? Mam nadzieję, że u twojego, eee, przyjaciela też wszystko dobrze?}
+{18107}{Och! Tak. Miło cię widzieć... czy twój, eee, sługa jest, eee, pod kontrolą?}
+{18108}{Bogowie! Gdzie znajdujesz tak osobliwych towarzyszy?}
+{18109}{Niezwykłe! Gdzie znajdujesz tak dziwacznych towarzyszy?}
+{18110}{Niewiarygodne! Gdzie znajdujesz tak osobliwych towarzyszy?}
+{18111}{Ha! Gdzie znajdujesz tak ekscentrycznych towarzyszy?}
+{18112}{A myślałem, że mnie już nic nie zdziwi! Gdzie znajdujesz tak niezwykłych towarzyszy?}
+{18113}{Niewiarygodne! Skąd bierzesz tak, eee, prostackich towarzyszy?}
+{18114}{Jakim cudem oswoiłeś to coś?}
+{18115}{Jakim cudem utrzymujesz tę bestię pod kontrolą?}
+{18116}{Co za widok! Gdzie to znalazłeś? Mam na myśli twojego towarzysza.}
+{18117}{Hej! Przyciągasz bardzo niezwykłych towarzyszy, przyjacielu.}
+{18118}{Ojej! Pozwalają ci chodzić po okolicy z tym, eee, czymś u boku?}
+
+// technologist
+{18150}{Co do...? Co to za dziki stwór, którego ze sobą przyprowadziłeś?}
+{18151}{Co do...? Co za obrzydliwe stworzenie ze sobą przyprowadziłeś?}
+{18152}{Co do...? Co za odrażającą bestię ze sobą przyprowadziłeś?}
+{18153}{Co do...? Co za dziwacznego stwora ze sobą przyprowadziłeś?}
+{18154}{Co do...? Co za ohydną istotę ze sobą przyprowadziłeś?}
+{18155}{Co do...? Co za śmierdzącego potwora ze sobą przyprowadziłeś?}
+{18156}{Co do...? Co za potworność ze sobą przyprowadziłeś?}
+{18157}{Co do...? Co za żałosnego potwora ze sobą przyprowadziłeś?}
+{18158}{Co do...? Co za niebezpieczne monstrum ze sobą przyprowadziłeś?}
+{18159}{Co do...? Co za odrażające barbarzyńskie stworzenie ze sobą przyprowadziłeś?}
+{18160}{Co do...? Co za odrażającego demona ze sobą przyprowadziłeś?}
+{18161}{Co do...? Co za wstrętnego czarta ze sobą przyprowadziłeś?}
+{18162}{To niewybaczalne! Usuń natychmiast tę niebezpieczną bestię!}
+{18163}{To nieznośne! Usuń natychmiast tę przerażającą bestię!}
+{18164}{To doprawdy dziwaczne! Zabierz stąd swojego obrzydliwego towarzysza!}
+{18165}{Musiałeś stracić głowę! Trzymaj to niecywilizowane stworzenie z dala ode mnie.}
+{18166}{Musiałeś stracić rozum! Zabierz ode mnie tego odpychającego stwora!}
+{18167}{Musiałeś stracić rozsądek! Trzymaj tę barbarzyńską bestię z dala ode mnie.}
+{18168}{Jak śmiesz dręczyć mnie tym niebezpiecznym stworem?}
+{18169}{Jak śmiesz nękać mnie tym dzikim stworem?}
+{18170}{Jak śmiesz przyprowadzać tego ohydnego stwora w moje pobliże?}
+{18171}{Jak śmiesz przyprowadzać tego dziwacznego stwora w moje pobliże?}
+{18172}{Jak śmiesz przyprowadzać tego niecywilizowanego potwora w moje pobliże?}
+
+// shopkeeper
+{18200}{Proszę pana! Proszę zabrać tę zwyrodniałą bestię z mojego sklepu.}
+{18201}{Proszę pana! Proszę zabrać to brzydkie stworzenie z mojego sklepu.}
+{18202}{Proszę pana! Proszę zabrać tego okropnego stwora z mojego sklepu.}
+{18203}{Proszę pana! Proszę przegonić swojego złowrogiego towarzysza!}
+{18204}{Proszę pana! Pański potwór straszy klientów... i mnie!}
+{18205}{Proszę pana! Ten potwór lada chwila sprowadzi tu straż!}
+{18206}{Proszę pana! Proszę zabrać swojego stwora z mojego sklepu!}
+{18207}{Proszę pana! Proszę zabrać swojego dziwacznego towarzysza z mojego sklepu!}
+{18208}{Proszę pana! Proszę zabrać to wstrętne bydlę z mojego sklepu!}
+{18209}{Proszę pana! Proszę zabrać to odrażające monstrum z mojego sklepu!}
+{18210}{Nie, proszę pana! Nie! Nie będę obsługiwał tego... nieludzkiego stworzenia.}
+{18211}{Nie, proszę pana! Odmawiam obsługi tego... niebezpiecznego stwora.}
+{18212}{Nie, proszę pana! Nie mogę obsługiwać tego... dzikiego bydlęcia.}
+{18213}{Och, doprawdy! Twój, eee, dziki przyjaciel nie powinien się tu znajdować.}
+{18214}{Och, doprawdy! Twój, eee, dziwaczny towarzysz nie powinien się tu znajdować.}
+{18215}{Och, doprawdy, proszę pana! Pański, eee, przerażający towarzysz nie powinien tu przebywać.}
+{18216}{P-proszę pana! T-to st-stworzenie jest naprawdę przerażające!}
+{18217}{P-proszę pana! To st-stworzenie jest n-niezmiernie niepokojące!}
+{18218}{Eee, proszę pana. Nie sądzę, żeby to było odpowiednie miejsce dla pana, eee, osobliwego towarzysza.}
+{18219}{Eee, proszę pana. Trudno mi sobie wyobrazić, że pana, eee, nieokrzesany towarzysz tu pasuje.}
+
+// guard
+{18250}{Zabierz stąd to okropne stworzenie!}
+{18251}{Załóż smycz temu groźnemu stworzeniu. Natychmiast!}
+{18252}{Jeśli ten groźny stwór sprawi kłopoty, będę szukał CIEBIE!}
+{18253}{Nie, nie! Nie życzę sobie, żeby twój "przyjaciel" wałęsał się po moim rewirze.}
+{18254}{Ty I to twoje stworzenie idźcie dalej i nie zatrzymujcie się nigdzie w pobliżu.}
+{18255}{Proszę zabrać to chodzące zagrożenie z tej okolicy... NATYCHMIAST!}
+{18256}{Jeśli kontrolujesz to nieludzkie stworzenie, natychmiast zabierz je stąd.}
+{18257}{Stać! To niebezpieczne stworzenie ma natychmiast stąd zniknąć!}
+{18258}{Ty i twój "towarzysz" musicie stąd odejść. Nie mogę pozwolić ci narażać obywateli na niebezpieczeństwo.}
+{18259}{O, jasne! Nigdzie nie pójdziesz, jeśli to dzikie stworzenie będzie ci towarzyszyć!}
+{18260}{Precz! Zabierz stąd to barbarzyńskie stworzenie!}
+{18261}{Co? Oszalałeś? Zabieraj stąd to szalone stworzenie!}
+{18262}{Podżegaczu! Zabieraj stąd to niebezpieczne stworzenie!}
+{18263}{Musiałeś oszaleć! Zabierz tego nieludzkiego stwora tam, gdzie jego miejsce.}
+{18264}{Proszę pana! Proszę natychmiast opuścić ten teren wraz ze swoim, eee, przyjacielem.}
+{18265}{Proszę pana! Proszę natychmiast opuścić ten teren wraz ze swoim, eee, towarzyszem.}
+{18266}{Proszę pana! Proszę natychmiast stąd odejść wraz ze swoim, eee, towarzyszem.}
+{18267}{Proszę pana! Proszę natychmiast stąd odejść wraz ze swoim, eee, sługą.}
+{18268}{Proszę pana! Proszę natychmiast stąd odejść wraz ze swoją, eee, eskortą.}
+
+// city_dweller
+{18300}{Co to takiego ci towarzyszy? Aaa!}
+{18301}{O-o-o-odejdź! T-t-t-trzymaj to odrażające s-stworzenie z dala ode mnie!}
+{18302}{O-o-odejdź! T-t-trzymaj to przerażające stworzenie z dala ode mnie!}
+{18303}{O-odejdź! T-trzymaj to obrzydliwe stworzenie z dala ode mnie!}
+{18304}{Masz coś przerażającego za plecami!}
+{18305}{Coś strasznego jest za tobą!}
+{18306}{Coś niebezpiecznego idzie za tobą!}
+{18307}{Jakaś RZECZ idzie za tobą!}
+{18308}{Uważaj na to stworzenie za twoimi plecami!}
+{18309}{Doprawdy! Nie mogę się pozbierać, kiedy to twoje stworzenie jest w pobliżu.}
+{18310}{No jasne! W dzisiejszych czasach pozwalają byle czemu chodzić po ulicach!}
+{18311}{No jasne! W dzisiejszych czasach pozwalają byle czemu spacerować po ulicach!}
+{18312}{No jasne! W dzisiejszych czasach pozwalają byle czemu łazić po ulicach!}
+{18313}{No jasne! W dzisiejszych czasach pozwalają byle czemu włóczyć się po mieście!}
+{18314}{No jasne! W dzisiejszych czasach wpuszczają do miasta byle co!}
+{18315}{No jasne! W dzisiejszych czasach pozwalają byle czemu włóczyć się po mieście!}
+{18316}{Za tobą jest, jest COŚ!}
+
+
+// villager
+{18350}{Uważaj! Spójrz za siebie!}
+{18351}{Uciekaj! Spójrz za siebie!}
+{18352}{Za tobą jest POTWÓR!}
+{18353}{Uważaj! Obejrzyj się!}
+{18354}{Uważaj! Obejrzyj się!}
+{18355}{Coś potwornego idzie za tobą!}
+{18356}{Coś strasznego jest za tobą!}
+{18357}{Coś ohydnego jest obok ciebie!}
+{18358}{Co to jest za tobą?}
+{18359}{Co to jest za tobą?}
+{18360}{Co to jest za tobą?}
+{18361}{Co to za odrażające stworzenie za twoimi plecami?}
+{18362}{Co to za przerażający stwór podąża twoim śladem?}
+{18363}{Co to za ohydny potwór obok ciebie?}
+{18364}{Wszcząć alarm! Potwory!}
+{18365}{Spójrz! Za tobą! Co to jest?}
+{18366}{Za tobą! Dlaczego to za tobą idzie?}
+{18367}{Nie sądzę, żeby ten stwór był tu mile widziany.}
+{18368}{Eee. Twój, eee, przyjaciel wydaje się niezwykle nieprzyjazny.}
+
+
+// beggar
+{18400}{Widzę potwory!}
+{18401}{Potwory! Aaaa!}
+{18402}{Ratuj się, kto może! Potwory!}
+{18403}{Potwór! Z drogi! Aaaa!}
+{18404}{Ratunku! Potwory! Pomocy!}
+{18405}{Święte nieba! Potwór!}
+{18406}{Odsuwaj się powolutku. Masz okropną bestię za plecami.}
+{18407}{Potwór! Zapomnij o monetach. Nie ma czasu na nie czekać.} 
+{18408}{P-p-potwór!}
+{18409}{Co to za b-bestia?!}
+{18410}{O nie! To stworzenie wygląda na niebezpieczne!}
+{18411}{Och! Dlaczego dręczysz mnie tym przerażającym stworzeniem?}
+{18412}{Proszę. Nic nie zrobiłem! Nie wysyłaj za mną swego strasznego sługi.}
+{18413}{Proszę. Nic nie zrobiłem! Nie wysyłaj za mną swego przerażającego niewolnika.}
+{18414}{Proszę. Nic nie zrobiłem! Nie wysyłaj za mną swego bezbożnego ochroniarza.}
+{18415}{Proszę. Nic nie zrobiłem! Nie wysyłaj za mną swej groźnej bestii.}
+{18416}{Proszę. Nic nie zrobiłem! Nie wysyłaj za mną swego przerażającego towarzysza.}
+{18417}{Co to za b-bestia?}
+{18418}{Co to za t-ta bestia?}
+{18419}{C-co to za bestia?}
+
+// thief
+{18450}{Zabierz ode mnie to okropne stworzenie!}
+{18451}{Nie, nie! Nie życzę sobie, żeby twój "przyjaciel" wałęsał się po moim terytorium.}
+{18452}{Jeśli panujesz nad tym okropnym stworzeniem, natychmiast je stąd zabierz.}
+{18453}{Co? Oszalałeś, przyjacielu? Zabierz stąd to nieokiełznane stworzenie!}
+{18454}{Zabierz stąd tego barbarzyńskiego stwora!}
+{18455}{Chyba oszalałeś! Nie oswoisz tej nieludzkiej bestii.}
+{18456}{Chyba postradałeś zmysły! Nie oswoisz tej dzikiej bestii.}
+{18457}{Gdzie pański rozum? Nie oswoi pan tego odrażającego stwora.}
+{18458}{To najokropniejszy towarzysz podróży, jakiego kiedykolwiek widziałem.}
+{18459}{Nie. Niech zgadnę. Ten ohydny potwór to twój, hm, giermek?}
+{18460}{Zabieraj ode mnie tego śmierdzącego stwora. Ściąga tu niepożądaną uwagę.}
+{18461}{Dlaczego musisz ściągać na mnie uwagę, prowadząc ze sobą tych zwyrodniałych towarzyszy?}
+{18462}{Jasne! Jakbym miał mało kłopotów, muszę jeszcze znosić twoich upiornych towarzyszy.}
+{18463}{Co? Po diabła ci to zezwierzęcone stworzenie?}
+{18464}{Co? Po diabła ci ten żałosny stwór?}
+{18465}{Co? Po diabła ci ta uciążliwa bestia?}
+{18466}{Co? Po diabła ci taki niepokojący towarzysz?}
+{18467}{Proszę! Trzymaj to stworzenie z dala ode mnie.}
+{18468}{Nie chcę mieć nic wspólnego z tym twoim groźnym stworzeniem.}
+{18469}{Trzymaj tę zaraźliwą, chorą i odrażającą bestię z dala ode mnie!}
+
+// bandit
+{18500}{Jeśli to coś podejdzie bliżej, zabiję je.}
+{18501}{Wierz mi! Zabiję tę bestię, jeśli się zbliży.}
+{18502}{Stój! Zabiję tego stwora, jeśli się do mnie zbliży.}
+{18503}{Nie lubię takich stworów. Zabiję go, jeśli się do mnie zbliży.}
+{18504}{Trzymaj to brudne stworzenie z dala ode mnie albo je zabiję.}
+{18505}{Trzymaj tę groźną bestię z dala ode mnie albo potnę ją na kawałki.}
+{18506}{Trzymaj tego cuchnącego stwora z dala ode mnie albo wpakuję w niego kulę.}
+{18507}{Jeśli chcesz ze mną rozmawiać, pozbądź się tego cuchnącego potwora, który za tobą łazi.}
+{18508}{Nie będę z tobą rozmawiać, dopóki ten twój paskudny potwór kręci się w pobliżu.}
+{18509}{Odejdź. I zabierz ze sobą to brudne, cuchnące bydlę.}
+{18510}{Jeśli nie chcesz, by twojej bestii stała się krzywda, trzymaj ją z dala ode mnie.}
+{18511}{Dlaczego próbujesz mnie zastraszyć tym swoim plugawym stworzeniem?}
+{18512}{Trzymaj swoje plugawe stwory z dala ode mnie.}
+{18513}{Trzymaj swoich bestialskich przyjaciół z dala ode mnie.}
+{18514}{Trzymaj swoich brudnych towarzyszy z dala ode mnie.}
+{18515}{Do stu diabłów! Te brudne stworzenia są niebezpieczne!}
+{18516}{Do stu diabłów! Trzymaj te plugawe bestie z dala ode mnie.}
+{18517}{Do stu diabłów! Trzymaj te groźne stwory z dala od tego miejsca.}
+{18518}{Smród twojej bestii jest okropny! Zabierz ją stąd!}
+{18519}{Do stu diabłów, bracie! Twoja bestia strasznie cuchnie! Nie wytrzymam!}
+
+
+// Body spell messages start at 19000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{19000}{Czym jesteś?!}
+{19001}{Nie! Odejdź! Na niebiosa, czym jesteś?!}
+{19002}{Na niebiosa! Czym jesteś?}
+{19003}{Wielkie nieba! Czym jesteś?}
+{19004}{Bogowie! Czym jesteś?}
+{19005}{Na bogów, czym jesteś?}
+{19006}{Nie! Potwór! Odejdź ode mnie!}
+{19007}{O nie! Na niebiosa! Bogini moja! Potwór!}
+{19008}{To niewiarygodne! Demon! Uciekajcie!}
+{19009}{Nie wierzę! Demon! Pomocy!}
+{19010}{To niemożliwe! Demon! Ratuj się, kto może!}
+{19011}{Ojej! Co za dziwy! Demon! Chyba zemdleję!}
+{19012}{P-potwór! Och, dlaczego wstałem dziś z łóżka?!}
+{19013}{Potwór? Nie! Nie. Powiadam, to niemożliwe! Zupełnie niestosowne!}
+{19014}{Potwór! Ach, jaki splot nieszczęść doprowadził mnie do tak strasznego końca?}
+
+// priest
+{19050}{W imię bogów, czym jesteś?}
+{19051}{Na wszystko, co święte, czym jesteś?}
+{19052}{Demon! Bogini, chroń mnie! Uciekajcie!}
+{19053}{Bogini, chroń mnie! Demon!}
+{19054}{Demon! Bogini, chroń mnie!}
+{19055}{Nie! Odejdź precz, demonie żywiołów!}
+{19056}{Odejdź! Demonie żywiołów! Rozprosz się!}
+{19057}{Odejdź, wstrętna bestio z otchłani żywiołów!}
+{19058}{Pomocy! Dopadł mnie czart żywiołów!}
+{19059}{Demon z otchłani! Uciekajcie!}
+{19060}{Bogini, zlituj się nade mną! Chroń mnie przed tym potworem!}
+{19061}{Bogini, zlituj się nade mną! Chroń mnie przed tym demonem!}
+
+
+// wizard
+{19100}{Przypuszczam, że utrzymanie tego czaru wiele cię kosztuje.}
+{19101}{Hmm. Trudno ci utrzymać tę, hm, postać?}
+{19102}{Jesteś przyzwanym żywiołakiem? Nie. Już widzę, czym jesteś.}
+{19103}{Co? Och! No proszę. Dobrze się bawisz, strasząc miejscowych?}
+{19104}{Ach! Świetna maskarada, mój drogi. Ale dla mnie nie musisz jej odstawiać.}
+{19105}{Hmm. Zaiste świetna maskarada. Ale dla mnie zupełnie niepotrzebna.}
+{19106}{Gratuluję. To naprawdę świetnie rzucone zaklęcie ciała żywiołu.}
+{19107}{Gratuluję. Doskonale rozumiesz zaklęcie ciała żywiołu.}
+{19108}{Hmm. Tak. Cóż. Widywałem już lepsze zaklęcia ciała żywiołu.}
+{19109}{Hmm. Tak. Istotnie. Sam rzucałem lepsze zaklęcia ciała żywiołu.}
+{19110}{Hmm, tak. Sądzę, że przyda ci się jeszcze trochę wprawy w rzucaniu zaklęcia ciała żywiołu.}
+{19111}{Hmm, tak. Całkiem sprawnie rzucone zaklęcie ciała żywiołu, rzekłbym.}
+{19112}{Hmm, tak. Przyzwoite wykonanie zaklęcia ciała żywiołu, panie.}
+{19113}{Hmm. Ledwie zadowalające zaklęcie ciała żywiołu, przyjacielu. Jeszcze trochę niedopracowane.}
+{19114}{O tak! Rzekłbym, że zaklęcie ciała żywiołu wykonane wspaniale. Zaiste!}
+
+// technologist
+{19150}{Trzymaj swoją plugawą magię z dala ode mnie!}
+{19151}{Trzymaj swoją magię z dala ode mnie. Sam też się nie zbliżaj!}
+{19152}{Zabieraj ode mnie swoją magię! Szybko!}
+{19153}{Zabieraj swoją magię ode mnie. JUŻ!}
+{19154}{Anarchisto! Zabieraj ode mnie tę swoją plugawą magię!}
+{19155}{Anarchisto! Trzymaj tę swoją plugawą magię z dala ode mnie!}
+{19156}{Nikczemniku! Zabieraj tę swoją magię ode mnie!}
+{19157}{Libertynie! Zabieraj tę swoją magię ode mnie!}
+{19158}{Obrazoburco! Zabieraj swoją magię ode mnie!}
+{19159}{Przestępco! Zabieraj ode mnie swoją magię!}
+{19160}{Recydywisto! Zabieraj tę swoją magię ode mnie!}
+{19161}{Recydywisto! Trzymaj swoją magię z dala ode mnie!}
+{19162}{Chuliganie! Zabieraj tę swoją magię ode mnie!}
+{19163}{Chuliganie! Trzymaj swoją magię z dala ode mnie!}
+{19164}{Głupcze! Odejdź z tą swoją magią albo pożałujesz!}
+
+
+// shopkeeper
+{19200}{Nie! Co takiego zrobiłem, że nękają mnie potwory?}
+{19201}{Nie! Co takiego zrobiłem, że nękają mnie demony?}
+{19202}{Nie! Nie! Proszę, zostaw mnie w spokoju, potworze!}
+{19203}{Nie! Nie! Proszę, zostaw mnie w spokoju, demonie!}
+{19204}{Trzymaj się z daleka ode mnie, bestio żywiołów!}
+{19205}{Trzymaj się z daleka ode mnie, demonie żywiołów!}
+{19206}{Trzymaj się z daleka ode mnie, potworze żywiołów!}
+{19207}{Trzymaj się z dala ode mnie, czarcie żywiołów!}
+{19208}{Trzymaj się z dala ode mnie, wynaturzeńcu żywiołów!}
+{19209}{Trzymaj się z dala ode mnie, potworności żywiołów!}
+{19210}{Aaaa! Potwór!}
+{19211}{Aaaa! Potwór!}
+{19212}{Aaaa! Demon!}
+{19213}{Aaaa! Demon!}
+{19214}{Pomocy! Potwór!}
+{19215}{Potwór! Pomocy!}
+{19216}{Pomocy! Demon!}
+{19217}{Demon! Pomocy!}
+
+
+// guard
+{19250}{Cofnij się, potworze!}
+{19251}{Trzeba cię zakuć w łańcuchy!}
+{19252}{Nie, nie! Nie życzę sobie potworów na moim rewirze.}
+{19253}{Wynoś się z tej okolicy, potworze! JUŻ!}
+{19254}{Wynocha! Wynoś się stąd natychmiast, demonie!}
+{19255}{Stać! Wynoś się stąd, czarcie! JUŻ!}
+{19256}{Musisz natychmiast odejść, demonie. Nie mogę pozwolić ci narażać obywateli na niebezpieczeństwo.}
+{19257}{Wynocha! Wynoś się stąd natychmiast, potworze żywiołów!}
+{19258}{Co? Wynoś się stąd! To nie twoje miejsce, potworze!}
+{19259}{Odejdź, czarcie żywiołów! Idź precz!}
+
+
+
+// city_dweller
+{19300}{Pomocy! Potwór!}
+{19301}{Pomocy! Potwór!}
+{19302}{Pomocy! Koszmar!}
+{19303}{Pomocy! Potwory!}
+{19304}{Pomocy! Potwory!}
+{19305}{Pomocy! Potworność!}
+{19306}{Pomocy! Potworność!}
+{19307}{Pomocy! Czart!}
+{19308}{Pomocy! Czart!}
+{19309}{Pomocy! Demon!}
+{19310}{Pomocy! Demon!}
+{19311}{Ratuj się, kto może! Potwór!}
+{19312}{Ratuj się, kto może! Demony!}
+{19313}{Ratuj się, kto może! Demon!}
+{19314}{Ratuj się, kto może! Potwory!}
+{19315}{O-odejdź! Z-zostaw mnie w spokoju, p-potworze!}
+{19316}{O-odejdź! Z-zostaw mnie w spokoju, d-demonie!}
+{19317}{O-odejdź! Z-zostaw mnie w spokoju, ty koszmarze!}
+
+
+// villager
+{19350}{Demon!}
+{19351}{Demon! Uciekajcie!}
+{19352}{Demon! Pomocy!}
+{19353}{Potworności z piekieł! Uciekajcie!}
+{19354}{Potworności z otchłani! Uciekajcie!}
+{19355}{Potworności z zaświatów! Uciekajcie!}
+{19356}{Uciekajcie! Uciekajcie! W pobliżu są potwory!}
+{19357}{Uciekajcie! W pobliżu są potwory! Uciekajcie!}
+{19358}{W pobliżu są potwory! Uciekajcie! Uciekajcie!}
+{19359}{Stygijskie demony! Pomocy!}
+{19360}{Mój Boże! Inwazja demonów!}
+{19361}{Piekielny demon! Pomocy!}
+{19362}{Demon! Dlaczego ja? Tylko nie ja! Pomocy!}
+{19363}{Aaaaaa!}
+
+
+// beggar
+{19400}{Aaaaaa!}
+{19401}{Aaaaaa!}
+{19402}{Aaaaaa!}
+{19403}{Aaaaaa!}
+{19404}{Aaaaaa!}
+{19405}{Nieee! Trzymaj się ode mnie z dala!}
+{19406}{Nieee! Odsuń się ode mnie!}
+{19407}{Nieee! Trzymaj się z daleka!}
+{19408}{Uciekajcie! Potwór!}
+{19409}{Uciekajcie! Demon!}
+{19410}{Uciekajcie! Aaaa!}
+{19411}{Uciekajcie! Pomocy!}
+{19412}{Aaaagh! Nie! Potwór!}
+{19413}{Pomocy! Demony z piekieł!}
+{19414}{Nie! Tylko nie ja! Tylko nie ja!}
+{19415}{Pomocy! Trzymaj się z dala! Uciekajcie! Potwór!}
+{19416}{Ojej! Potwór!}
+{19417}{Ach! Niech mnie ktoś uratuje przed tym potworem!}
+{19418}{Matko miłosierna! Potwór!}
+{19419}{Matko miłosierna! Ratuj mnie przed tym potworem!}
+
+// thief
+{19450}{Cofnij się, potworności żywiołów!}
+{19451}{Cofnij się, bestio żywiołów! Umiem się bronić!}
+{19452}{Tak ci spieszno poczuć dłoń śmierci, potworze?}
+{19453}{Tak ci spieszno spotkać się z przeznaczeniem, demonie?}
+{19454}{Tak ci spieszno poczuć dotyk śmierci, potworze?}
+{19455}{Zdaje się, że trzeba cię zakuć w łańcuchy!}
+{19456}{Jeśli zaczniesz ze mną zadzierać, potworze, zabiję cię.}
+{19457}{Słuchaj, t-ty. Mam wielu p-przyjaciół, słyszysz? Więc się ciebie nie boję.}
+{19458}{Wynoś się stąd, demonie! Zostaw mnie w spokoju!}
+{19459}{Odejdź natychmiast, demonie! Zostaw mnie w spokoju!}
+{19460}{Wynoś się stąd natychmiast, potworze żywiołów!}
+{19461}{Czym jesteś? To nie twoje miejsce, potworze!}
+{19462}{Cofnij się! Cofnij! Pomocy! Żywiołak!}
+
+
+// bandit
+{19500}{Chcesz posmakować mojej stali, kreaturo ciemności?}
+{19501}{Chcesz posmakować mojej stali, demonie z otchłani?}
+{19502}{Trzymaj się z dala, potworze, albo przeklniesz dzień, w którym cię stworzono!}
+{19503}{Nie zadzieraj ze mną, demonie, bo pożałujesz!}
+{19504}{Zadrzyj ze mną, demonie, a przeklniesz ten dzień!}
+{19505}{Zadrzyj ze mną, demonie, a dopilnuję, żebyś pożałował!}
+{19506}{Zadrzyj ze mną, potworze, a zrobię ci krzywdę! Zaiste!}
+{19507}{Nie zadzieraj ze mną, bestio żywiołów! Inaczej poczujesz mój gniew!}
+{19508}{Ha! Większe potwory od ciebie padały z mojej ręki! Uważaj!}
+
+
+
+// Polymorph messages start at 20000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{20000}{Co za idiota wpuścił tu owcę?}
+{20001}{Hmm. Pewnie na kolację będzie pieczona jagnięcina. Gdzie jest ten kucharz?}
+{20002}{Na niebiosa! Co ta owca tu robi?}
+{20003}{Zaiste! Czy to jest stodoła? Niech ktoś zabierze stąd tę owcę!}
+{20004}{No naprawdę! Owca! Hm!}
+{20005}{Owca? Do czego to doszło? Żadnego szacunku!}
+{20006}{Hmm. Niech ktoś wezwie rzeźnika i każe mu zabrać tę owcę.}
+{20007}{Sio, sio, sio! Wynoś się, owco, wynoś się!}
+{20008}{No ładne cacko! Do kogo należy ta owca?}
+{20009}{Co? Czy ja wyglądam jak pasterz?}
+{20010}{O co chodzi? Zgubiłaś swoje stado?}
+
+// priest
+{20050}{To nie jest pastwisko!}
+{20051}{Ach, tak! Dziś wieczorem pieczona jagnięcina!}
+{20052}{Co? Nie, jestem pasterzem tylko w przenośni, wiesz?}
+{20053}{Ktoś zgubił owcę?}
+{20054}{Owca. Hmm. Może na obiad?}
+{20055}{Ładna, tłusta owieczka! Będzie z ciebie dobry posiłek.}
+{20056}{Hmm. Idź sobie, nie mam czasu dla owiec.}
+{20057}{Sam sobie becz!}
+{20058}{No proszę! Do kogo należy ta owca?}
+{20059}{Odnajdź swojego pasterza, owieczko.}
+{20060}{Kto tu wpuścił owcę?}
+
+// wizard
+{20100}{Hmm? Szukasz Rozproszenia Magii, co?}
+{20101}{Ach, tak, doprawdy! Dziś wieczorem pieczona jagnięcina!}
+{20102}{Co? Nie, jestem zbyt zajęty na zabawy z owcami.}
+{20103}{Straciłeś prawdziwą postać, co? To cię nauczy ostrożności.}
+{20104}{Odejdź. Znajdź tego, kto ci to zrobił, a mnie daj spokój.}
+{20105}{Hmm. Odejdź, nie mam czasu na odczynianie twojej obecnej postaci.}
+{20106}{Sam sobie becz! Dobrze się bawisz w tej postaci?}
+{20107}{Przyzwyczajaj się do bycia owcą, trochę czasu nią pobędziesz.}
+{20108}{Ha! Uważaj na pasterzy!}
+{20109}{Idź i znajdź sobie jakieś ładne pastwisko, dopóki zaklęcie nie zejdzie, a mnie zostaw w spokoju.}
+
+// technologist
+{20150}{Kto pozwala zwierzętom gospodarskim biegać samopas?}
+{20151}{Ach, tak! Dziś wieczorem pieczona jagnięcina!}
+{20152}{Co? Brudne zwierzę! Wynoś się!}
+{20153}{Ktoś zgubił owcę?}
+{20154}{Owca. Hmm. Obiad? Tak.}
+{20155}{Ładna, tłusta owieczka! Zapowiada się świetny obiad.}
+{20156}{Sam sobie becz! Odejdź, nie mam czasu dla owiec.}
+{20157}{Bee, bee. Śliczna owieczka. Odejdź, zanim naślę na ciebie kucharza.}
+{20158}{No proszę! Do kogo należy ta owca?}
+{20159}{Znajdź sobie pasterza! Wynoś się!}
+{20160}{Co? Czy ja wyglądam jak pasterz?}
+{20161}{Kto zgubił tę głupią owcę?}
+{20162}{To z pewnością nie jest pastwisko!}
+
+// shopkeeper
+{20200}{No nieee, kto mi tu wpuścił owcę?}
+{20201}{Hmm. Będziemy mieli pieczoną jagnięcinę na kolację. Zaiste.}
+{20202}{Co ta owca tu robi?}
+{20203}{Co? Czy to jest stodoła? Niech ktoś zabierze stąd tę owcę!}
+{20204}{Zadziwiające! Owca! Komu zginęło to zwierzę?}
+{20205}{Owca? Nie, nie przyjmuję owiec, tylko monety.}
+{20206}{Niech ktoś wezwie rzeźnika i każe mu zabrać tę owcę.}
+{20207}{Wynoś się, brudny zwierzaku!}
+
+
+// guard
+{20250}{Przeklęci farmerzy, puszczają swoje owce luzem.}
+{20251}{Ach, tak! Dziś wieczorem pieczona jagnięcina!}
+{20252}{Co? Głupia owca! Wynoś się!}
+{20253}{Ktoś zgubił owcę?}
+{20254}{Owca. Hmm. To mi przypomina, że jestem głodny.}
+{20255}{Ładna, tłusta owieczka! Zapowiada się świetny obiad.}
+{20256}{Sam sobie becz! Odejdź, nie mam czasu dla owiec.}
+{20257}{Znikaj, zanim naślę na ciebie rzeźnika.}
+{20258}{Do kogo należy ta owca?}
+{20259}{To z pewnością nie jest darmowe pastwisko!}
+
+// city_dweller
+{20300}{Dlaczego ta owca biega sobie samopas?}
+{20301}{Wynoś się, brudny zwierzaku.}
+{20302}{Co ta owca tu robi?}
+{20303}{Co? Niech ktoś zabierze stąd tę owcę!}
+{20304}{Ciekawe. Komu uciekło to zwierzę?}
+{20305}{Głupie zwierzę.}
+{20306}{Niech ktoś wezwie rzeźnika i powie mu o tej owcy.}
+{20307}{Idź sobie, brudna owco, idź sobie!}
+{20308}{Halo, kto jest właścicielem tego zwierzęcia?}
+
+
+// villager
+{20350}{Oho, ktoś się rozgniewa, gdy zauważy, że biegasz samopas.}
+{20351}{Jeśli nie odejdziesz, przyrządzę z ciebie gulasz z baraniny.}
+{20352}{Ładna z ciebie owieczka. Ciekaw jestem, do kogo należysz.}
+{20353}{Powiadam, bardzo ładna z ciebie owieczka. Chętnie sam bym cię miał.}
+{20354}{Hmm. Ciekawe, gdzie jest twój pasterz?}
+{20355}{Idź! Gdzieś tu musi być twój pasterz.}
+{20356}{Wynocha, wyleniała owco.}
+
+// beggar
+{20400}{Co? Owca?}
+{20401}{Ach, tak! Gulasz z baraniny!}
+{20402}{Hej, wszyscy! Dziś wieczorem gulasz z baraniny!}
+{20403}{O rany! Już czuję zapach pieczonej jagnięciny!}
+{20404}{Podejdź tutaj, moja ty ładna, tłusta owieczko! Czas do garnka!}
+{20405}{Nie kuś mnie, owco. Jestem tak głodny, że mógłbym cię zjeść na surowo!}
+{20406}{Na niebiosa! Czyżby baranina prosto z nieba?}
+{20407}{Och, owca! A gdzie mój garnek?}
+{20408}{Gulasz z baraniny! Gulasz z baraniny! Dziś wieczorem gulasz z baraniny!}
+
+
+// thief
+{20450}{Czy to jakaś stodoła?}
+{20451}{Ach, tak! Chyba dziś wieczorem zjem pieczoną jagnięcinę!}
+{20452}{Co? Głupia owca! Zostaw mnie w spokoju!}
+{20453}{Ktoś zgubił owcę?}
+{20454}{Owca. Hmm. To mi przypomina, że jestem głodny.}
+{20455}{Ładna, tłusta owieczka! Zapowiada mi się doprawdy świetny obiad.}
+{20456}{Sam sobie becz! Znikaj, nie mam czasu na naprzykrzające się owce.}
+{20457}{Zmykaj! Zanim naślę na ciebie rzeźnika.}
+{20458}{Do kogo należy ta zagubiona owca?}
+{20459}{Znajdź sobie pasterza! Wynoś się!}
+{20460}{Co? Czy ja wyglądam jak pasterz?}
+{20461}{Kto zgubił tę owcę?}
+{20462}{Przeklęci farmerzy, puszczają swoje owce luzem.}
+{20463}{Kto wypuścił zwierzęta gospodarskie samopas?}
+{20464}{To nie pastwisko na farmie!}
+
+// bandit
+{20500}{Mniam, dawno nie jadłem kotletów jagnięcych.}
+{20501}{Ach, tak! Będzie barani gulasz, jak nic!}
+{20502}{Dziś wieczorem gulasz z baraniny dla wszystkich!}
+{20503}{Mniam! Już czuję zapach pieczonej jagnięciny!}
+{20504}{Chodź no tutaj, ty koścista owco! Czas do gara!}
+{20505}{Wynoś się, owco!}
+{20506}{Na niebiosa! Baranina za darmo?}
+{20507}{Owca! A gdzie mój garnek?}
+{20508}{Gulasz z baraniny! Gulasz z baraniny! Dziś wieczorem gulasz z baraniny!}
+{20509}{Słyszysz, owco, jak mi burczy w brzuchu? Lepiej szybko się zmywaj.}
+{20510}{Gulasz z baraniny, powiadam!}
+
+
+
+// Mirror image messages start at 21000. Each class gets 50
+// messages starting on multiples of 50
+
+// noble
+{21000}{UNUSED}
+
+// priest
+{21050}{UNUSED.}
+
+
+// wizard
+{21100}{UNUSED.}
+
+
+// technologist
+{21150}{UNUSED}
+
+// shopkeeper
+{21200}{UNUSED}
+
+
+// guard
+{21250}{UNUSED}
+
+// city_dweller
+{21300}{UNUSED}
+
+
+// villager
+{21350}{UNUSED}
+
+// beggar
+{21400}{UNUSED}
+
+
+// thief
+{21450}{UNUSED}
+
+
+// bandit
+{21500}{UNUSED}
+
+
+
+// Invisibility messages start at 22000. Each class gets 50
+// messages starting on multiples of 50
+// noble
+{22000}{Bogini w niebiosach! Duch jednego z moich przodków!}
+{22001}{Ooo, rany! Ja... chyba wyobrażam sobie głosy... och!}
+{22002}{Uch... czy słyszałem... coś?}
+{22003}{O nie. D-d-duchy. Chyba czas stąd odejść. O tak!}
+{22004}{Co? Kto się odezwał? Gdzie jesteś?}
+{22005}{Tak, cóż... hm... co? Kto? Gdzie? Ojej!}
+{22006}{Dzień dobry! Och! Gdzie jesteś? Czy ktoś coś mówił?}
+{22007}{Halo? Tak? Jest tam kto?}
+{22008}{Tak? Kto to powiedział?}
+{22009}{Co za pech. Albo mam halucynacje, albo tu straszy.}
+{22010}{Słucham? Hm. Proszę pana!? Gdzie pan jest?}
+{22011}{Proszę cię, duchu. Zostaw mnie w spokoju!}
+{22012}{O rany, o rany, o rany! A niech mnie. Tu straszy.}
+{22013}{Och! Cienie i zjawy!}
+{22014}{Niebiosa! Poltergeist!}
+{22015}{Zjawy albo obłęd! Wolę zjawy... chyba.}
+{22016}{Bezcielesne głosy?! Ojej.}
+{22017}{Cienie, zjawy i widma!}
+{22018}{Oho. Tu straszy!}
+{22019}{Ojej! Dopadł mnie chochlik.}
+{22020}{Ojej! Dopadł mnie złośliwy duch.}
+{22021}{Halo? Co? Jest tu kto?}
+{22022}{Halo? Słucham? Jest tu kto?}
+{22023}{Halo, halo? Jest tu kto?}
+
+// priest
+{22050}{Duchu z zaświatów, egzorcyzmuję cię!}
+{22051}{Odejdź, plugawa zjawo!}
+{22052}{Zostaw mnie w spokoju, niegodziwy chochliku!}
+{22053}{W pobliżu są demony i czarty!}
+{22054}{Niespokojne duchy, odejdźcie stąd!}
+{22055}{Najniegodziwszy duchu, wróć do krain, z których przybyłeś.}
+{22056}{Bezcielesny upiorze! Nie ma tu nic dla ciebie. Idź precz!}
+{22057}{Odejdź stąd, niewidzialny demonie!}
+{22058}{Odejdź w swoją stronę, duchu. Zostaw żywych w spokoju.}
+{22059}{Głosy i zjawy! To musi być jakieś nieczyste zjawisko!}
+{22060}{Niewidzialny demonie! W imieniu bogów rozkazuję ci odejść!}
+{22061}{Co? Czy ktoś coś mówił?}
+{22062}{Tak? Czy ktoś coś mówił?}
+{22063}{O co chodzi? Czy jest tam kto?}
+{22064}{Tak, o co chodzi? Jest tam kto?}
+{22065}{Co? Czy jest tam kto?}
+
+// wizard
+{22100}{Tak, niewidzialność może być zabawna.}
+{22101}{Wiesz, to szczyt nieuprzejmości rozmawiać z kimś, gdy jest się niewidzialnym.}
+{22102}{Och, niewidzialny psotnik.}
+{22103}{Och, jesteśmy niewidzialni, co?}
+{22104}{Hę? Ach. Bez wątpienia niewidzialny łobuz.}
+{22105}{Och, hmm. Hm, rozumiem. Ćwiczymy niewidzialność, co?}
+{22106}{Tak? Hmm. No już. Rozprosz to zaklęcie niewidzialności, żebyśmy mogli porozmawiać normalnie.}
+{22107}{Och! Przestraszyłeś mnie! Proszę, następnym razem bądź widzialny, gdy się ze mną witasz.}
+{22108}{O co chodzi? Słyszałem, jak się potykasz. Wiesz, niewidzialność sama w sobie nie oznacza bezgłośności.}
+{22109}{Tak, tak, tak. O co chodzi, mój niewidzialny... hm, przyjacielu?}
+{22110}{Doprawdy. Mam być pod wrażeniem? Pokaż mi się.}
+{22111}{Słucham? Eee. Niewidzialny? Och. Czego chcesz?}
+{22112}{Hmm? Tak. Kim jesteś, niewidzialny?}
+
+
+// technologist
+{22150}{Hę? Czy ktoś coś mówił?}
+{22151}{Co? Co? Jest tu kto?}
+{22152}{Hę? Czy ktoś coś mówił?}
+{22153}{Co? Och. Musiałem się przepracować, zaczynam słyszeć głosy.}
+{22154}{Tak, zaraz się tobą zajmę. Och, hmm. Chyba wyobrażam sobie głosy.}
+{22155}{Witam. Hmm. Halo? No cóż. Czas odpocząć. Zaczynam słyszeć głosy.}
+{22156}{Hę? Nie, nie wierzę w duchy. Odejdź. Przeszkadzasz mi.}
+{22157}{Słucham? Och. Nikogo tu nie ma. Hmm. No cóż.}
+{22158}{Hmm? Co to było? Hmm. Nikogo tu nie ma. No cóż, wracam do pracy.}
+{22159}{Ech?... O co chodzi?... Hmm... [mamrocze]}
+{22160}{Ech, co? Kto? Och. Znowu coś mi się przesłyszało.}
+{22161}{Co? Co? Jest tu kto?}
+{22162}{Co? Co? Jest tu kto?}
+
+
+// shopkeeper
+{22200}{Niedobrze! W moim sklepie straszy!}
+{22201}{O rany! Zjawa! Demon! Czart!}
+{22202}{O rety! Co? Kto? Gdzie?}
+{22203}{Coś nas nawiedza!}
+{22204}{Wydaje mi się, że coś słyszę!}
+{22205}{D... duch!}
+{22206}{Uch! Te głosy w mojej głowie mnie wykończą!}
+{22207}{Tracę rozum. Słyszę głosy, a nikogo tu nie ma.}
+{22208}{Kto-kto to powiedział?}
+{22209}{Tak? Czy kogoś słyszałem?}
+{22210}{Tak? Jest tu kto?}
+
+// guard
+{22250}{Gdzie jesteś? Nie widzę cię!}
+{22251}{Hę? Wyjdź, żebym cię mógł zobaczyć.}
+{22252}{Co? Pokaż się.}
+{22253}{Kto to? Gdzie jesteś?}
+{22254}{Gdzie i kim jesteś?}
+{22255}{Kto do mnie mówi?}
+{22256}{Słucham? Kto? Gdzie jesteś?}
+{22257}{Kto to powiedział? Pokaż się, jeśli chcesz ze mną rozmawiać.}
+{22258}{Co? Kto się tu ukrywa?}
+{22259}{Hmm. Wychodź. Nie wolno się ukrywać przed przedstawicielem prawa.}
+{22260}{Gdzie? Kto? O co chodzi?}
+{22261}{Co? Kto to? Gdzie jesteś?}
+{22262}{Kto? Gdzie? Co?}
+{22263}{Gdzie jesteś? O co chodzi? Kto to?}
+{22264}{Co? Gdzie? Kto?}
+{22265}{Kto? Co? Gdzie?}
+{22266}{Ech? Hę? Co? Gdzie?}
+{22267}{Hę? O co chodzi? Kto? Gdzie?}
+{22268}{Kto tam jest?}
+{22269}{Kto się tam ukrywa?}
+
+
+// city_dweller
+{22300}{Hę? Jest tu kto?}
+{22301}{Kim jesteś?}
+{22302}{Kto tam jest?}
+{22303}{Kto tam jest?}
+{22304}{Kto mnie woła?}
+{22305}{Kto mnie wzywa?}
+{22306}{Kto mówił?}
+{22307}{Kto mówi?}
+{22308}{Kto to powiedział?}
+{22309}{Gdzie jesteś?}
+{22310}{Gdzie się ukrywasz?}
+{22311}{Dlaczego dręczysz mnie tymi brzuchomówczymi sztuczkami?}
+{22312}{Dlaczego się chowasz?}
+{22313}{Hę?}
+{22314}{Kto to powiedział?}
+
+
+// villager
+{22350}{Kto mnie woła?}
+{22351}{Czym jesteś? Zjawą?}
+{22352}{Kto? Czy jest tu jakiś duch?}
+{22353}{Och! Co? Powiadam, musi tu być jakiś duszek!}
+{22354}{Ech? Och, hmm, chyba kręci się tu duch.}
+{22355}{Zaiste słyszę głosy! Bez wątpienia kręcą się tu zjawy.}
+{22356}{Co?}
+{22357}{Kto tam jest? Pokaż się!}
+{22358}{Tak? Jest tu kto?}
+{22359}{Kto to powiedział?}
+{22360}{Duch!}
+
+// beggar
+{22400}{Nie kpij z biednego żebraka. Pokaż się.}
+{22401}{Po co dręczysz biednego żebraka sztuczkami? Pokaż się.}
+{22402}{Co? Kto? Zostaw mnie w spokoju! Idź precz, duchu!}
+{22403}{Skąd dochodzi ten głos?}
+{22404}{Och! Muszę wyrzucić te głosy z głowy!}
+{22405}{Wydawało mi się, że coś słyszałem.}
+{22406}{Co? ...hmm. Przysiągłbym, że kogoś słyszałem... [mamrocze]}
+{22407}{Co? Przysiągłbym, że kogoś słyszałem... [mamrocze]}
+{22408}{Ech? Znowu te głosy? Precz!}
+{22409}{Hej, gdzie jesteś? Pokaż mi się.}
+{22410}{Co? Jest tu kto?}
+{22411}{Co? Jest tu kto?}
+{22412}{Co? Jest tu kto?}
+{22413}{Hę? Co? Kto tam jest?}
+{22414}{Hę? Co? Kto tam jest?}
+{22415}{Hę? Odezwij się, nie widzę cię!}
+
+
+// thief
+{22450}{Hej, kto mnie dotknął?}
+{22451}{Trzymaj się z dala, kimkolwiek... czymkolwiek jesteś!}
+{22452}{Oho! Wynocha! Bezcielesne głosy przynoszą pecha, jak sądzę.}
+{22453}{Za pozwoleniem! Kto? Co... gdzie?}
+{22454}{Tak? Kto? Och. Chyba czas odpocząć.}
+{22455}{Tak? Hmm. Pewnie nieźle się chowasz w cieniu? Albo... hmm.}
+{22456}{Dzień dobry... eee, hmm. Chyba we łbie mi się mąci! Nikogo tam nie ma!}
+{22457}{Hej! Jest tu kto? Hm!}
+{22458}{Eee... Hmm. A mówili mi, że zacznę słyszeć głosy.}
+{22459}{Rany! Duch!}
+{22460}{Co? Kto? No świetnie. Teraz to już słyszę głosy, co?}
+{22461}{Kto to powiedział?}
+{22462}{Co? Kto to powiedział?}
+{22463}{Co? Pokaż się, jeśli chcesz ze mną rozmawiać.}
+{22464}{Co? Kto? Wyjdź z ukrycia, jeśli chcesz rozmawiać.}
+{22465}{No świetnie! Co się teraz dzieje? Bezcielesne głosy! Co jeszcze, pytam?}
+{22466}{Hę? A niech mnie! Kto to powiedział?}
+{22467}{Hę? Kto to powiedział?}
+{22468}{Wyłaź z kryjówki!}
+{22469}{Że co? Gdzie jesteś?}
+{22470}{Że co? Gdzie jesteś?}
+{22471}{Co? Jest tu kto?}
+
+
+// bandit
+{22500}{Wyjdź i pokaż się, włóczęgo!}
+{22501}{Co...? Jestem pewien, że coś słyszałem...}
+{22502}{Och. A niech mnie, ależ słyszałem głosy dobiegające znikąd!}
+{22503}{Hmm? Eee, muszę przestać tyle pić. Teraz słyszę głosy.}
+{22504}{Że co? Głosy z powietrza? [mamrocze]}
+{22505}{Ano. Postaw mi coś do picia albo zostaw mnie w spokoju. Głosy, głosy i jeszcze więcej głosów, a żadnego ciała!}
+{22506}{Że co? Jest tu kto? [mamrocze]}
+{22507}{Ech? Odezwij się, nie widzę cię.}
+{22508}{Co? Jest tu kto?}
+{22509}{Hę? Co mówisz? Uch. Nikogo tu nie ma. [mamrocze]}
+{22510}{Ech? Nikogo nie widzę.}
+{22511}{Ech? Czy coś słyszałem?}
+{22512}{Że co? Jestem pewien, że kogoś słyszałem...}
+{22513}{Że co? Gdzie jesteś? Kto to powiedział?}
+{22514}{No wspaniale! Teraz słyszę głosy!}
+{22515}{Diabli nadali! Jestem pewien, że kogoś słyszałem...}
+{22516}{Rany! Jestem pewien, że kogoś słyszałem...}
+{22517}{Hę, co?}
+{22518}{Hę, co?}
+{22519}{Gdzie jesteś? No już, pokaż się!}
+
+
+

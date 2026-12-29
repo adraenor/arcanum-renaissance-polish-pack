@@ -1,0 +1,59 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:12, 15, 13}{}{1}{}{29}{}
+{4}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{41}{}
+{5}{Hę... Co ty tu mieć?}{}{-4}{}{41}{}
+{6}{E:}{}{1}{}{0}{}
+{9}{[Wynalazca nagle zdaje sobie sprawę z tego, kim jesteś.] O rety! Czarodzieju, nie możesz wchodzić do mojego sklepu... Z pewnością wiesz, że twoja aura może poważnie zaszkodzić moim urządzeniom. Musisz stąd natychmiast wyjść!}{[Wynalazca nagle zdaje sobie sprawę z tego, kim jesteś.] O rety! Czarodziejko, nie możesz wchodzić do mojego sklepu... Z pewnością wiesz, że twoja aura może poważnie zaszkodzić moim urządzeniom. Musisz stąd natychmiast wyjść!}{}{}{}{lf1 1}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{15}{Wróciłeś w skromne progi mojego sklepu! @pcname@, miło cię znów widzieć. Co mogę dla ciebie zrobić?}{Wróciłaś w skromne progi mojego sklepu! @pcname@, miło cię znów widzieć. Co mogę dla ciebie zrobić?}{}{}{}{}
+{16}{T:12, 15, 13}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{E:}{}{1}{}{0}{}
+{21}{Och! Och... Krępuje mnie obecność tak wspaniałego technologa. Może kiedyś i ja będę zdolny do osiągnięcia takiego geniuszu. Proszę... jak mogę panu pomóc?}{Och! Och... Krępuje mnie obecność tak wspaniałej technolożki. Może kiedyś i ja będę zdolny do osiągnięcia takiego geniuszu. Proszę... jak mogę pani pomóc?}{}{}{}{}
+{22}{T:12, 15, 13}{}{1}{}{29}{}
+{23}{Jakiego rodzaju towary sprzedajesz w swoim sklepie?}{}{5}{}{41}{}
+{24}{Hę... Co ty tu mieć?}{}{-4}{}{41}{}
+{25}{B:}{}{1}{}{29}{}
+{26}{E:}{}{1}{}{0}{}
+{29}{Chcesz jeszcze czegoś?}{Chcesz jeszcze czegoś?}{}{}{}{}
+{30}{T:12, 15, 13}{}{1}{}{29}{}
+{33}{B:}{}{1}{}{29}{}
+{34}{Gdzie mogę znaleźć eksperta w uzbrajaniu i rozbrajaniu pułapek?}{}{5}{tr15 1, tr15 -1}{61}{}
+{35}{Gdzie być ekspert od uzbrajanie pułapek?}{}{-4}{tr15 1, tr15 -1}{61}{}
+{36}{Gdzie mogę znaleźć eksperta w posługiwaniu się bronią palną, który mógłby mnie wyszkolić?}{}{5}{tr13 1, tr13 -1}{65}{}
+{37}{Gdzie ekspertet od pistoletów?}{}{-4}{tr13 1, tr13 -1}{65}{}
+{38}{Gdzie znajdę eksperta w ślusarstwie, który mógłby mnie wyszkolić?}{}{5}{tr12 1, tr12 -1}{69}{}
+{39}{Gdzie być ekspertet od zamki?}{}{-4}{tr12 1, tr12 -1}{69}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Cóż, jako wynalazca posiadam szeroki asortyment różnorakich części. Mam także urządzenia elektryczne, kilka mechanicznych i pirotechnicznych, a do tego wszystkiego paliwo i baterie. Czy jesteś czymś zainteresowany?}{Cóż, jako wynalazca posiadam szeroki asortyment różnorakich części. Mam także urządzenia elektryczne, kilka mechanicznych i pirotechnicznych, a do tego wszystkiego paliwo i baterie. Czy jesteś czymś zainteresowana?}{}{}{}{}
+{42}{T:12, 15, 13}{}{1}{}{29}{}
+{45}{B:}{}{1}{}{29}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Czego chcesz, @pcname@?}{Czego chcesz, @pcname@?}{}{}{}{}
+{48}{T:12, 15, 13}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Magowie twojego kalibru nie mogą przebywać w moim sklepie. Ja tu mam delikatne urządzenia techniczne!}{Magowie twojego kalibru nie mogą przebywać w moim sklepie. Ja tu mam delikatne urządzenia techniczne!}{}{}{}{}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Czy chcesz zniszczyć moje towary? Wynocha z mojego sklepu, czarodzieju!}{Czy chcesz zniszczyć moje towary? Wynocha z mojego sklepu, czarodziejko!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}
+{61}{Spróbuj poszukać w Kaladonie albo Roseburgu, a może w krasnoludzkim Klanie Koła, kogoś, kto wyszkoli cię w rozbrajaniu pułapek na poziomie eksperckim.}{Spróbuj poszukać w Kaladonie albo Roseburgu, a może w krasnoludzkim Klanie Koła, kogoś, kto wyszkoli cię w rozbrajaniu pułapek na poziomie eksperckim.}{}{}{}{ru 2184}
+{62}{Dziękuję.}{}{5}{}{29}{}
+{63}{Dzięki.}{}{-4}{}{29}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Bardziej zaawansowane szkolenie w broni palnej znajdziesz w Zamglonych Wzgórzach albo Czarnokorzeniu.}{Bardziej zaawansowane szkolenie w broni palnej znajdziesz w Zamglonych Wzgórzach albo Czarnokorzeniu.}{}{}{}{ru 2182}
+{66}{Dziękuję.}{}{5}{}{29}{}
+{67}{Dzięki.}{}{-4}{}{29}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Jest pewien człowiek w Czarnokorzeniu, ale z tego co wiem większość sprzedawców złomu, części do maszyn i innego żelastwa będzie w stanie ci pomóc.}{Jest pewien człowiek w Czarnokorzeniu, ale z tego co wiem większość sprzedawców złomu, części do maszyn i innego żelastwa będzie w stanie ci pomóc.}{}{}{}{}
+{70}{Dziękuję.}{}{5}{}{29}{}
+{71}{Dzięki.}{}{-4}{}{29}{}
+{72}{E:}{}{1}{}{0}{}
+

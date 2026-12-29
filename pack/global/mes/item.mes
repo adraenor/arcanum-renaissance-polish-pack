@@ -1,0 +1,41 @@
+// item type strings
+
+{0}{Strzały}
+{1}{Naboje}
+{2}{Bateria}
+{3}{Paliwo}
+{4}{Tors}
+{5}{Tarcza}
+{6}{Hełm}
+{7}{Rękawice}
+{8}{Buty}
+{9}{Pierścień}
+{10}{Medalion}
+
+// item cannot messages start past 100
+
+{101}{Przedmiot jest zbyt ciężki.}
+{102}{Nie ma miejsca na ten przedmiot.}
+{103}{Przedmiot nie pasuje na to miejsce.}
+{104}{Brak ci wolnej ręki do obsługi tego przedmiotu.}
+{105}{Niesprawna ręka uniemożliwia dobycie tego przedmiotu.}
+{106}{Nie można użyć tego przedmiotu.}
+{107}{Przedmiot jest uszkodzony.}
+{108}{Ubranie bądź zbroja jest niewłaściwego rozmiaru - nie możesz tego założyć.}
+{109}{Przedmiotu nie można dobyć.}
+{110}{Ubranie bądź zbroja jest przeznaczone dla innej płci - nie możesz tego założyć.}
+{111}{Nie można upuścić przedmiotu.}
+{112}{Przedmiot jest przeklęty i nie można go zdjąć z wyposażenia.}
+{113}{Aby przeczytać ten zwój, potrzebujesz Inteligencji równej 5 lub większej.}
+{114}{Nie możesz podnosić magicznych przedmiotów.}
+{115}{Nie możesz podnosić przedmiotów technologicznych.}
+{116}{Nie możesz używać magicznych przedmiotów.}
+{117}{Nie możesz używać przedmiotów technologicznych.}
+{118}{Nie możesz dobywać magicznych przedmiotów.}
+{119}{Nie możesz dobywać przedmiotów technologicznych.}
+
+
+// miscellaneous item messages start at 200
+
+{200}{Masz w rękach przeklęty przedmiot!}
+{201}{Nie zauważasz żadnego efektu.}

@@ -1,0 +1,21 @@
+{1}{Witam pana. Czy ma pan czas na krótką rozmowę?}{Witam panią. Czy ma pani czas na krótką rozmowę?}{}{}{}{}
+{2}{Oczywiście.}{}{5}{}{5}{}
+{3}{Nie. Muszę bezzwłocznie się udać do komnaty doradców.}{}{5}{}{9}{}
+{5}{[Uśmiecha się, podając ci dłoń. Jest nieco wilgotna.] Zdaje się, że Tarant dobrze wybrał swojego przedstawiciela. Dobry negocjator musi znać WSZYSTKIE kwestie. Reprezentuję Konsorcjum Magii z Kaladonu...}{[Uśmiecha się, podając ci dłoń. Jest nieco wilgotna.] Zdaje się, że Tarant dobrze wybrał swoją przedstawicielkę. Dobry negocjator musi znać WSZYSTKIE kwestie. Reprezentuję Konsorcjum Magii z Kaladonu...}{}{}{}{}
+{6}{W czym mogę pomóc?}{}{5}{}{-12}{}
+{9}{To wielka szkoda.  Jestem pewien, że byłbyś bardzo zainteresowany tym, co mam ci do powiedzenia...}{To wielka szkoda.  Jestem pewien, że byłabyś bardzo zainteresowana tym, co mam ci do powiedzenia...}{}{}{}{}
+{10}{Cóż, może znajdę chwilkę...}{}{5}{}{5}{}
+{11}{Przecież mówię... Nie mam czasu na takie rzeczy...}{}{5}{}{13}{}
+{13}{Oczywiście, oczywiście.  Jeśli zmienisz zdanie, to wróć tu, zanim wejdziesz do komnaty doradców...}{Oczywiście, oczywiście. Jeśli zmienisz zdanie, to wróć tu, zanim wejdziesz do komnaty doradców...}{}{}{}{}
+{16}{[Przygląda ci się przez chwilę, dokonując oceny.  Odczuwasz delikatne mrowienie na skórze.]  Przykro mi... Zdaje się, że nie posługuje się pan magią ani jej nie sprzyja.  Nie wydaje mi się, abyśmy mieli sobie coś więcej do powiedzenia.}{[Przygląda ci się przez chwilę, dokonując oceny.  Odczuwasz delikatne mrowienie na skórze.]  Przykro mi... Zdaje się, że nie posługuje się pani magią ani jej nie sprzyja.  Nie wydaje mi się, abyśmy mieli sobie coś więcej do powiedzenia.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Przygląda ci się przez chwilę, dokonując oceny. Odczuwasz delikatne mrowienie na skórze.] Tak... Widzę, że naprawdę jesteś zwolennikiem magii. Tarant to bardzo wpływowe miasto w Zjednoczonym Królestwie i chyba rozumiesz, dlaczego osoby stosujące magię mogą się obawiać wyniku negocjacji...}{[Przygląda ci się przez chwilę, dokonując oceny. Odczuwasz delikatne mrowienie na skórze.] Tak... Widzę, że naprawdę jesteś zwolenniczką magii. Tarant to bardzo wpływowe miasto w Zjednoczonym Królestwie i chyba rozumiesz, dlaczego osoby stosujące magię mogą się obawiać wyniku negocjacji...}{}{}{}{}
+{20}{Oczywiście.  W czym mogę ci pomóc?}{}{5}{}{22}{}
+{22}{Cóż, musisz tylko dopilnować, aby magom przyznano specjalne względy i przywileje w obrębie murów miasta. Jeśli zostanie to zapisane w porozumieniu, z przyjemnością wypłacimy ci... honorarium konsultanta... powiedzmy 500 sztuk złota...}{Cóż, musisz tylko dopilnować, aby magom przyznano specjalne względy i przywileje w obrębie murów miasta. Jeśli zostanie to zapisane w porozumieniu, z przyjemnością wypłacimy ci... honorarium konsultanta... powiedzmy 500 sztuk złota...}{}{}{}{gf2231 1}
+{23}{Interesująca oferta.  Pomyślę nad tym...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Jeśli ci się powiedzie, będę czekał tutaj po zakończeniu obrad...}{Jeśli ci się powiedzie, będę czekał tutaj po zakończeniu obrad...}{}{}{}{}
+{27}{Dobra robota! Przyjmij podziękowania od Konsorcjum Magii. [Wręcza ci sakwę wypchaną złotem.] 500, jak ustaliliśmy? Do widzenia.}{Dobra robota! Przyjmij podziękowania od Konsorcjum Magii. [Wręcza ci sakwę wypchaną złotem.] 500, jak ustaliliśmy? Do widzenia.}{}{}{}{$$500}
+{28}{Dziękuję i do widzenia.}{}{5}{}{0}{lf3 1}
+{30}{Jesteś prawdziwym przyjacielem magii...}{Jesteś prawdziwą przyjaciółką magii...}{}{}{}{}
+{32}{[Wydaje się cię ignorować.]}{[Wydaje się cię ignorować.]}{}{}{}{}
+

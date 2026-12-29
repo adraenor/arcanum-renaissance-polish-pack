@@ -1,0 +1,33 @@
+{1}{[Ten ogromny ogr chrząka do ciebie, wciąż patrząc w ten sam punkt spod ciężkich powiek.] Hargg.}{[Ten ogromny ogr chrząka do ciebie, wciąż patrząc w ten sam punkt spod ciężkich powiek.] Hargg.}{}{}{}{ }
+{2}{Chukka zabić!}{Chukka zabić!}{}{}{}{ }
+{3}{Nikt nie zranić Bates!}{Nikt nie zranić Bates!}{}{}{}{ }
+{4}{Tak, panie?}{Tak, pani?}{}{}{}{ }
+{5}{B:}{}{1}{wa 0}{0}{ }
+{6}{Chukka, powiedz mi coś o sobie...}{}{1}{wa 0}{0}{ce }
+{7}{Chukka, chcę, żebyś coś dla mnie zrobił...}{}{1}{wa 0}{50}{ }
+{8}{Wyglądasz na trochę zdenerwowanego, Chukka.}{}{1}{re-20}{60}{ }
+{10}{Nie musisz już czekać, Chukka...}{}{1}{wa 1}{21}{uw 0 15}
+{11}{E:}{}{1}{}{0}{ }
+{15}{Tak. Chukka się przyłączyć. Co jeszcze Chukka robić?}{Tak. Chukka się przyłączyć. Co jeszcze Chukka robić?}{}{}{}{ }
+{16}{Tak.}{}{1}{}{4}{ }
+{17}{Nie.}{}{1}{}{0}{ }
+{20}{Tak, panie.}{Tak, pani.}{}{}{}{ }
+{21}{Urrg.}{Urrg.}{}{}{}{ }
+{22}{E:}{}{1}{}{0}{ }
+{30}{[Ten ogromny ogr chrząka do ciebie.] Hargg.}{[Ten ogromny ogr chrząka do ciebie.] Hargg.}{}{}{}{ }
+{31}{Co powiesz, mój drogi? Masz ochotę się do mnie przyłączyć?}{}{5}{}{40}{jo 0 15}
+{40}{Nie. Chukka się nie przyłączyć.}{Nie. Chukka się nie przyłączyć.}{}{}{}{ }
+{41}{E:}{}{5}{}{0}{ }
+{50}{Co Chukka robić dla pana?}{Co Chukka robić dla pani?}{}{}{}{ }
+{51}{Odsuń się.}{}{1}{}{0}{so }
+{52}{Przysuń się.}{}{1}{}{0}{sc }
+{53}{Poczekaj tu, Chukka.}{}{1}{wa 0}{0}{wa, fl  20}
+{54}{Nie musisz już czekać, Chukka...}{}{1}{wa 1}{21}{uw 0 15}
+{55}{Chukka, myślę, że będzie najlepiej, jeśli wrócisz do pana Batesa.}{}{1}{}{0}{ lv, fl  20}
+{56}{Teraz nic.}{}{1}{}{0}{ }
+{60}{Chukka nie lubić to, co ty robić.}{Chukka nie lubić to, co ty robić.}{}{}{}{ }
+{61}{Na pewno jest coś, co mogę zrobić...}{}{1}{ch-16}{0}{70 }
+{62}{Ejże, aż tak się chyba nie zdenerwowałeś?}{}{1}{ch17}{}{re+10, fl 65}
+{65}{Nie. Chukka nie bardzo zdenerwowany. Dobra.}{Nie. Chukka nie bardzo zdenerwowany. Dobra.}{}{}{}{ }
+{70}{Nie. Chukka nie bardzo cię lubić. On wkrótce odejść, jeśli ty się nie zmienić.}{Nie. Chukka nie bardzo cię lubić. On wkrótce odejść, jeśli ty się nie zmienić.}{}{}{}{ }
+

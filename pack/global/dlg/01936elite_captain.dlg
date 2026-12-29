@@ -1,0 +1,60 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Chcę uzyskać stopień Eksperta w łucznictwie.}{}{5}{re 41, tr0 -1}{0}{et0 25}
+{3}{Chcę uzyskać stopień Eksperta w łucznictwie.}{}{5}{re -40, tr0 -1}{0}{et0 55}
+{6}{Chcę uzyskać stopień Eksperta w skradaniu się.}{}{5}{re 41, tr6 -1}{0}{et6 45}
+{7}{Chcę uzyskać stopień Eksperta w skradaniu się.}{}{5}{re -40, tr6 -1}{0}{et6 75}
+{8}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 0}{}{fl 85}
+{9}{Witaj. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{}{fl 85}
+{10}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{}{fl 85}
+{11}{Um... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{}{fl 85}
+{13}{Ja chcieć być ekspert od łuku.}{}{-4}{re 41, tr0 -1}{0}{et0 25}
+{14}{Ja chcieć być ekspert od łuku.}{}{-4}{re -40, tr0 -1}{0}{et0 55}
+{17}{Chcieć być ekspert w skradaniu się.}{}{-4}{re 41, tr6 -1}{0}{et6 45}
+{18}{Chcieć być ekspert w skradaniu się.}{}{-4}{re -40, tr6 -1}{0}{et6 75}
+{19}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{}{fl 85}
+{20}{Um... Ja o coś więcej zapytać?}{}{-4}{re 41, lf1 1}{}{fl 85}
+{21}{Hej! To niemiłe być... Um... Ja o coś zapytać?}{}{-4}{re -40, lf1 0}{}{fl 85}
+{22}{Um... Ja o coś więcej zapytać?}{}{-4}{re -40, lf1 1}{}{fl 85}
+{24}{E:}{}{1}{}{0}{}
+{25}{Oczywiście. Za trening pobieram opłatę w wysokości 500 monet. Czy jest to do przyjęcia?}{Oczywiście. Za trening pobieram opłatę w wysokości 500 monet. Czy jest to do przyjęcia?}{}{}{}{}
+{26}{Tak. Proszę bardzo. [Wręcz monety]}{}{5}{}{31}{}
+{27}{Zdobędę wkrótce nieco dodatkowych monet. Wtedy wrócę.}{}{5}{}{0}{}
+{28}{Uch... dobra. [Wręcz monety]}{}{-4}{}{31}{}
+{29}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{}{0}{}
+{30}{F:}{}{1}{}{0}{}
+{31}{Dziękuję. [Wpierw ocenia twoje dotychczasowe umiejętności posługiwania się łukiem, a potem przez jakiś czas pokazuje ci pewne nowe techniki.] Od teraz jesteś ekspertem w łucznictwie. Jeśli chcesz uzyskać mistrzostwo, odszukaj Kietzela Pearce'a w Czarnokorzeniu. Używaj mądrze swoich nowych umiejętności, @pcname@.}{Dziękuję. [Wpierw ocenia twoje dotychczasowe umiejętności posługiwania się łukiem, a potem przez jakiś czas pokazuje ci pewne nowe techniki.] Od teraz jesteś ekspertką w łucznictwie. Jeśli chcesz uzyskać mistrzostwo, odszukaj Kietzela Pearce'a w Czarnokorzeniu. Używaj mądrze swoich nowych umiejętności, @pcname@.}{}{}{}{$$-500, tr0 2, ru2162}
+{32}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{33}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{34}{E:}{}{1}{}{0}{}
+{45}{Tak. Jednakże za swoje usługi pobieram opłatę w wysokości 500 monet. Czy jest to do przyjęcia?}{Tak. Jednakże za swoje usługi pobieram opłatę w wysokości 500 monet. Czy jest to do przyjęcia?}{}{}{}{}
+{46}{Tak. Proszę bardzo. [Wręcz monety]}{}{5}{}{51}{}
+{47}{Zdobędę wkrótce nieco dodatkowych monet. Wtedy wrócę.}{}{5}{}{0}{}
+{48}{Uch... dobra. [Wręcz monety]}{}{-4}{}{51}{}
+{49}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{}{0}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{W porządku. [Pokazuje ci kilka nowych technik] Od teraz jesteś ekspertem w skradaniu się. Proszę, weź tę notatkę. Jeśli kiedykolwiek z jakiegoś powodu zechcesz stać się mistrzem, musisz ją przeczytać i postępować zgodnie ze wskazówkami w niej zawartymi - tak odnajdziesz Mistrza.}{W porządku. [Pokazuje ci kilka nowych technik] Od teraz jesteś ekspertką w skradaniu się. Proszę, weź tę notatkę. Jeśli kiedykolwiek z jakiegoś powodu zechcesz stać się mistrzynią, musisz ją przeczytać i postępować zgodnie ze wskazówkami w niej zawartymi - tak odnajdziesz Mistrza.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{52}{Dziękuję. Do widzenia.}{}{5}{}{0}{}
+{53}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{Jestem pewien, że chciałbyś... [Westchnienie] Mogę cię wytrenować,  ale będzie cię to trochę kosztować. 600 monet to moja stawka.}{Jestem pewien, że chciałabyś... [Westchnienie] Mogę cię wytrenować,  ale będzie cię to trochę kosztować. 600 monet to moja stawka.}{}{}{}{}
+{56}{Dobra. Proszę bardzo. [Wręcz monety]}{}{5}{$$600}{61}{}
+{57}{Zdobędę wkrótce nieco dodatkowych monet. Wtedy wrócę.}{}{5}{$$-599}{0}{}
+{58}{Uch... dobra. [Wręcz monety]}{}{-4}{$$600}{61}{}
+{59}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{$$-599}{0}{}
+{60}{F:}{}{1}{}{0}{}
+{61}{Uch. Nie spodziewałem się, że jesteś taki bogaty. Doskonale. [Spędza ledwie chwilę na pokazaniu ci pewnych nowych technik.] Od teraz jesteś ekspertem w łucznictwie. Jeśli z jakiegoś powodu zechcesz uzyskać tytuł mistrza, udaj się do Kietzela Pearce'a w Czarnokorzeniu. Żegnaj.}{Uch. Nie spodziewałem się, że jesteś taka bogata. Doskonale. [Spędza ledwie chwilę na pokazaniu ci pewnych nowych technik.] Od teraz jesteś ekspertką w łucznictwie. Jeśli z jakiegoś powodu zechcesz uzyskać tytuł mistrzyni, udaj się do Kietzela Pearce'a w Czarnokorzeniu. Żegnaj.}{}{}{}{$$-600, tr0 2, ru2162}
+{62}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{63}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{75}{Tak. Za takie marnotrawstwo czasu pobieram opłatę w wysokości 600 monet.}{Tak. Za takie marnotrawstwo czasu pobieram opłatę w wysokości 600 monet.}{}{}{}{}
+{76}{Uch... dobrze. Proszę bardzo. [Wręcz monety]}{}{5}{$$600}{81}{}
+{77}{Zdobędę wkrótce nieco dodatkowych monet. Wtedy wrócę.}{}{5}{$$-599}{0}{}
+{78}{Uch... dobrze. [Wręcz monety]}{}{-4}{$$600}{81}{}
+{79}{Ja znaleźć więcej moneta. Ja wrócić.}{}{-4}{$$-599}{0}{}
+{80}{F:}{}{1}{}{0}{}
+{81}{Uch. Dobrze. [Niechętnie pokazuje ci kilka nowych technik] Od teraz jesteś ekspertem w skradaniu się. Weź tę notatkę. Jeśli kiedykolwiek zdecydujesz się zostać mistrzem - choć wątpię, czy się do tego będziesz nadawać - to trzymaj się zawartych na kartce podpowiedzi, a znajdziesz Mistrza.}{Uch. Dobrze. [Niechętnie pokazuje ci kilka nowych technik] Od teraz jesteś ekspertką w skradaniu się. Weź tę notatkę. Jeśli kiedykolwiek zdecydujesz się zostać mistrzynią - choć wątpię, czy się do tego będziesz nadawać - to trzymaj się zawartych na kartce podpowiedzi, a znajdziesz Mistrza.}{}{}{}{$$-600, tr6 2, ru2161, in-5233}
+{82}{Dziękuję. Żegnaj.}{}{5}{}{0}{}
+{83}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Wybaczy pan. Nie mam teraz czasu na rozmowę. Do widzenia.}{Wybaczy pani. Nie mam teraz czasu na rozmowę. Do widzenia.}{}{}{}{}
+

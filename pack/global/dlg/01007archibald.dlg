@@ -1,0 +1,61 @@
+{1}{[Gburowaty staruszek warczy w twoją stronę.] No, czego?}{No, czego?}{}{}{}{ }
+{2}{Czy mogę zapytać, jak się pan nazywa?}{}{5}{lf1 0}{10}{lf1 1 }
+{3}{Nie podoba mi się twój ton.}{}{5}{lf1 0}{70}{lf1 1, re-5 }
+{4}{W:}{}{-4}{}{0}{fl 90}
+{5}{Archibald? Gladys mnie tu przysłała, mam wypytać cię o pierścień...}{}{5}{lf1 1, gf2620 1, lf10 0}{60}{lf10 1 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Jestem Archibald. I co z tego?}{Jestem Archibald. I co z tego?}{}{}{}{ }
+{11}{Gladys mnie przysłała. Myśli, że możesz coś wiedzieć o jej pierścieniu.}{}{5}{gf2620 1}{60}{ }
+{19}{Nic, to tylko uprzejmość. Do widzenia.}{}{5}{}{0}{ }
+{20}{[Patrzy na ciebie, niepewny, czy dobrze cię usłyszał.] Może kiedyś bym w to uwierzył, ale nie teraz. Spójrz na mnie.}{[Patrzy na ciebie, niepewny, czy dobrze cię usłyszał.] Może kiedyś bym w to uwierzył, ale nie teraz. Spójrz na mnie.}{}{}{}{ }
+{21}{Zwierzyła mi się, że jest tobą zainteresowana.}{}{5}{}{30}{ }
+{22}{Masz rację, jesteś raczej odpychający.}{}{5}{}{0}{fl 161 ,co}
+{23}{Przestań, nadal jesteś dość przystojny!}{}{5}{}{140}{re-5 }
+{30}{Naprawdę? Myślisz, że ona... porozmawiałaby ze mną, gdybym zwrócił pierścień?}{Naprawdę? Myślisz, że ona... porozmawiałaby ze mną, gdybym zwrócił pierścień?}{}{}{}{ }
+{32}{Raczej nie, jesteś wstrętnym głupcem.}{}{5}{}{0}{fl 161 ,co}
+{33}{Nie wątpię, że okazałaby ci swoją... "wdzięczność".}{}{5}{}{40}{ }
+{40}{Czy możesz dać jej ten pierścień i powiedzieć, że chciałbym z nią porozmawiać?}{Czy możesz dać jej ten pierścień i powiedzieć, że chciałbym z nią porozmawiać?}{}{}{}{ }
+{41}{Można mnie do tego przekonać za drobną opłatą.}{}{5}{ps8}{50}{ }
+{42}{Z przyjemnością.}{}{5}{}{0}{in-2801, gf1001 1 }
+{43}{Można mnie do tego przekonać za drobną opłatą.}{}{5}{ps-7}{170}{re-5 }
+{50}{Nie mam wiele, ale mogę ci dać 50 złotych monet.}{Nie mam wiele, ale mogę ci dać 50 złotych monet.}{}{}{}{ }
+{51}{Dobiliśmy targu, przyjacielu.}{}{5}{}{0}{$$50, in-2801, gf1001 1 }
+{52}{Nie wezmę od ciebie pieniędzy, zrobię to za darmo.}{}{5}{}{0}{al+50 , in-2801, gf1001 1 }
+{53}{50 monet? Za 50 monet nawet bym na ciebie nie splunął!}{}{5}{}{0}{fl 161 ,co}
+{60}{Gladys?! Powiedz tej starej wiedźmie, że nigdy nie oddam jej pierścienia! Nigdy! Jeśli jeszcze raz tu przyjdziesz, każę mojemu synowi Bernardowi porządnie cię zbić!}{Gladys?! Powiedz tej starej wiedźmie, że nigdy nie oddam jej pierścienia! Nigdy! Jeśli jeszcze raz tu przyjdziesz, każę mojemu synowi Bernardowi porządnie cię zbić!}{}{}{}{gf2618 1 }
+{61}{Nie mogę uwierzyć, że jest pan tak okrutny wobec starszej kobiety!}{}{5}{}{80}{re-5 }
+{62}{Daj mi pierścień albo cię zbiję!}{}{5}{}{80}{re-10 }
+{70}{Tak? Cóż, Archibald J. Sloane nie dba o to, czy coś ci się podoba, czy nie!}{Tak? Cóż, Archibald J. Sloane nie dba o to, czy coś ci się podoba, czy nie!}{}{}{}{ }
+{71}{To ty jesteś Archibald? Przysłała mnie Gladys.}{}{5}{gf2620 1}{60}{ }
+{72}{Panie! Żądam satysfakcji za te słowa! [Spoliczkuj go.]}{}{5}{}{0}{fl 161 ,co}
+{79}{Rozumiem. Cóż, wybacz mi moje wtargnięcie.}{}{5}{}{0}{ }
+{80}{Natychmiast opuść mój dom, albo wezwę mojego syna, Bernarda! Słyszysz?}{Natychmiast opuść mój dom, albo wezwę syna, Bernarda! Słyszysz?}{}{}{}{ }
+{81}{Zginiesz, zanim on tu dotrze!}{}{5}{}{0}{gf2618 0, fl 161 ,co}
+{89}{Dobrze, już odchodzę.}{}{5}{}{0}{ }
+{90}{Nie chcę się męczyć z jakimś imbecylem! Zostaw mnie w spokoju!}{Nie chcę się męczyć z jakąś kretynką! Zostaw mnie w spokoju!}{}{}{}{ }
+{100}{O, to ty. Czego chcesz? Czy ta stara wiedźma znowu cię do mnie przysłała?}{O, to ty. Czego chcesz? Czy ta stara wiedźma znowu cię do mnie przysłała?}{}{}{}{ }
+{101}{Nie. Udało mi się porozmawiać z twoim synem...}{}{5}{lf3 0}{110}{ }
+{102}{Już wiem, co zrobię: odniosę dla ciebie pierścień do Gladys, za darmo.}{}{5}{lf3 1}{0}{re+5, in-2801, gf1001 1, fl 180}
+{109}{E:}{}{5}{}{0}{ }
+{110}{[Na jego twarzy maluje się ból.] Co ci powiedział ten młody głupiec? Nie wie, kiedy trzymać język za zębami!}{[Na jego twarzy maluje się ból.] Co ci powiedział ten młody głupiec? Nie wie, kiedy trzymać język za zębami!}{}{}{}{ }
+{111}{Wiem, co jest grane między tobą a Gladys.}{}{5}{}{120}{ }
+{120}{C...co?! Co sugerujesz? Nie chcę mieć z nią nic do czynienia, powiadam ci!}{C...co?! Co sugerujesz? Nie chcę mieć z nią nic do czynienia, powiadam ci!}{}{}{}{ }
+{121}{Myślę, że Gladys coś do ciebie czuje.}{}{5}{ps4}{20}{re+5 }
+{122}{Myślę, że Gladys coś do ciebie czuje.}{}{5}{ps-3}{0}{re-5, fl 130}
+{123}{Raczej nie jest atrakcyjna, co?}{}{5}{}{0}{re-5, fl 160}
+{130}{[Przez chwilę się zastanawia, po czym warczy na ciebie.] Bzdura! Nie pozwolę ci się ze mnie nabijać w moim własnym domu! Wynoś się! I powiedz tej starej wiedźmie, że nigdy nie odzyska pierścienia! Nigdy!}{[Przez chwilę się zastanawia, po czym warczy na ciebie.] Bzdura! Nie pozwolę ci się ze mnie nabijać w moim własnym domu! Wynoś się! I powiedz tej starej wiedźmie, że nigdy nie odzyska pierścienia! Nigdy!}{}{}{}{ }
+{140}{Jak śmiesz ze mnie drwić! Przecież wiem, jak wyglądam! Masz mnie za głupca?!}{Jak śmiesz ze mnie drwić! Przecież wiem, jak wyglądam! Masz mnie za głupca?!}{}{}{}{ }
+{141}{Ja tylko przekazuję, co Gladys mi powiedziała.}{}{5}{}{0}{re-5, fl 130}
+{142}{Przepraszam. Ale uważam, że zbyt surowo się oceniasz...}{}{5}{}{150}{ }
+{150}{Chyba mam nieco szorstkie usposobienie. Przypuszczam, że zbyt długo mieszkam tu sam. Mój syn próbuje namówić mnie do wyjścia i rozmów z ludźmi, ale sam nie wiem...}{Chyba mam nieco szorstkie usposobienie. Przypuszczam, że zbyt długo mieszkam tu sam. Mój syn próbuje namówić mnie do wyjścia i rozmów z ludźmi, ale sam nie wiem...}{}{}{}{ }
+{151}{To jasne jak słońce, że Gladys chciałaby się z tobą zaprzyjaźnić.}{}{5}{}{40}{ }
+{152}{Daj spokój, panie, nudzisz mnie. Nie po to tu jestem, żeby słuchać historii twojego życia...}{}{5}{}{0}{fl 161 ,co}
+{160}{Jak śmiesz tak mówić o tej wspaniałej... eeee... idź już sobie! Nie chcę z tobą dłużej gadać!}{Jak śmiesz tak mówić o tej wspaniałej... eeee... idź już sobie! Nie chcę z tobą dłużej gadać!}{}{}{}{ }
+{161}{Giń, poganinie!}{Giń, poganko!}{}{}{}{ }
+{162}{Dzięki za pomoc w sprawie pierścienia.}{Dzięki za pomoc w sprawie pierścienia.}{}{}{}{ }
+{170}{Precz stąd, ty podły draniu! Tak żerować na starych i biednych!}{Precz stąd, bezduszna łajdaczko! Tak żerować na starych i biednych!}{}{}{}{ }
+{171}{Przepraszam. Oddam jej pierścień w twoim imieniu, za darmo.}{}{5}{}{0}{re+5, in-2801, gf1001 1, fl 180}
+{172}{Panie! Żądam satysfakcji za te słowa! [Spoliczkuj go.]}{}{5}{}{0}{fl 161 ,co}
+{179}{Jeśli tak uważasz, pójdę już.}{}{5}{}{0}{lf3 1 }
+{180}{Dziękuję. Przepraszam za moją wcześniejszą nieuprzejmość. Oto pierścień i proszę, pozdrów ją ode mnie...}{Dziękuję. Przepraszam za moją wcześniejszą nieuprzejmość. Oto pierścień i proszę, pozdrów ją ode mnie...}{}{}{}{ }
+

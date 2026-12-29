@@ -1,0 +1,46 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{Przepraszam, musiało dojść do nieporozumienia...}{}{5}{re-40, ch10, lf1 0}{110}{lf1 1}
+{4}{Proszę wybaczyć moją obecność, szanowny panie. Nie chcę pana urazić.}{}{5}{re-40, ch-9, lf1 0}{120}{lf1 1}
+{5}{Odezwij się do mnie w ten sposób raz jeszcze, a naprawdę tego pożałujesz.}{}{5}{re-40, sk2 12, lf1 0}{50}{lf1 1}
+{6}{W:}{}{-4}{lf1 0, re41}{20}{}
+{7}{Frederiku, mam za sobą ciekawą rozmowę z Renzo...}{}{5}{lf1 1, qa1157 1, gf2637 0}{30}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{Jeśli musisz wiedzieć, wieśniaku, nazywam się Frederik! A teraz proszę, zostaw mnie w spokoju!}{Jeśli musisz wiedzieć, wieśniaczko, nazywam się Frederik! A teraz proszę, zostaw mnie w spokoju!}{}{}{}{}
+{21}{Zapewne nie obchodzi cię, co kazał mi zrobić twój przyjaciel, Renzo?}{}{5}{qa1157 1, gf2637 0}{30}{re-5}
+{29}{E:}{}{1}{}{0}{}
+{30}{Co? Co ten wstrętny robak ci powiedział? To wszystko kłamstwa!}{Co? Co ten wstrętny robak ci powiedział? To wszystko kłamstwa!}{}{}{}{}
+{31}{Chodziło mu o wrobienie cię, żeby schwytano cię za ten rabunek.}{}{5}{}{40}{qu1157 6, gf2639 1, al-50}
+{32}{Wiadomość o tym, co mi powiedział, będzie pana kosztowała...}{}{5}{}{70}{re-10}
+{33}{Dowiesz się o tym w swoim czasie. Żegnam, proszę pana.}{}{5}{}{90}{re-20}
+{40}{Parszywiec! Zabiję tego prymitywnego głupka!}{Parszywiec! Zabiję tego prymitywnego głupka!}{}{}{}{}
+{41}{A może zapłacisz za tę informację?}{}{5}{}{50}{}
+{49}{Baw się dobrze. Żegnam.}{}{5}{}{0}{lf2 1, re-10}
+{50}{[Patrzy na ciebie z wyrazem obrzydzenia w oczach.] Chyba żartujesz. Idź już sobie stąd, nędzna ropucho!}{[Patrzy na ciebie z wyrazem obrzydzenia w oczach.] Chyba żartujesz. Idź już sobie stąd, nędzna ropucho!}{}{}{}{}
+{51}{[Chwyć go.] Być może źle mnie zrozumiałeś. 500 monet, albo nie żyjesz.}{}{5}{sk2 12}{60}{}
+{52}{[Chwyć go.] Być może źle mnie zrozumiałeś. 500 monet, albo nie żyjesz.}{}{5}{sk2 -11}{100}{re-10}
+{59}{Dobra. Żegnaj.}{}{5}{}{0}{lf2 1}
+{60}{[Na jego twarzy pojawia się przeraźliwy strach.] Tak, tak, ależ oczywiście... [Niezdarnie wyjmuje pieniądze.] Proszę, proszę bardzo... tylko mi nic złego nie zrób...}{[Na jego twarzy pojawia się przeraźliwy strach.] Tak, tak, ależ oczywiście... [Niezdarnie wyjmuje pieniądze.] Proszę, proszę bardzo... tylko mi nic złego nie zrób...}{}{}{}{$$500}
+{61}{Możesz odejść, wieśniaku. [Puść go.]}{}{5}{}{0}{lf2 1, re-10}
+{69}{Dziękuję za pieniądze... ale chyba mimo to cię zabiję.}{}{5}{}{0}{co}
+{70}{To jest szantaż! Nie ugnę się pod nim!}{To jest szantaż! Nie ugnę się pod nim!}{}{}{}{}
+{71}{W takim razie chyba będę musieć powiedzieć o tym kapitanowi straży...}{}{5}{}{80}{}
+{79}{Jeśli właśnie tak to odbierasz, to żegnam cię.}{}{5}{}{0}{lf2 1, re-10}
+{80}{[Chwyta cię.] Nie, nie możesz! Nie pozwolę ci na to!}{[Chwyta cię.] Nie, nie możesz! Nie pozwolę ci na to!}{}{}{}{}
+{81}{Skoro mnie napadłeś, twoje życie będzie cię teraz kosztować 500 monet.}{}{5}{sk2 12}{60}{}
+{82}{Skoro mnie napadłeś, twoje życie będzie cię teraz kosztować 500 monet.}{}{5}{sk2 -11}{100}{re-10}
+{89}{Dobrze, dobrze. Puść mnie i zapomnijmy o wszystkim.}{}{5}{}{100}{}
+{90}{[Chwyta cię.] Co zamierzasz zrobić?! Nie możesz mi tego uczynić, nic złego nie zrobiłem!}{[Chwyta cię.] Co zamierzasz zrobić?! Nie możesz mi tego uczynić, nic złego nie zrobiłem!}{}{}{}{}
+{91}{Skoro mnie napadłeś, twoje życie będzie cię teraz kosztować 500 monet.}{}{5}{sk2 12}{60}{}
+{92}{Skoro mnie napadłeś, twoje życie będzie cię teraz kosztować 500 monet.}{}{5}{sk2 -11}{100}{re-10}
+{99}{Dobrze, dobrze. Puść mnie i zapomnijmy o wszystkim.}{}{5}{}{100}{}
+{100}{Aaa, teraz rozumiem, w co grasz! Nic nie wiesz i próbujesz zrobić ze mnie durnia! Precz, psie!}{Aaa, teraz rozumiem, w co grasz! Nic nie wiesz i próbujesz zrobić ze mnie durnia! Precz, ladacznico!}{}{}{}{}
+{101}{Wolę zamiast tego patrzeć, jak umierasz w męczarniach.}{}{5}{}{0}{co}
+{109}{Możesz wierzyć, w co chcesz. Żegnam.}{}{5}{}{0}{lf2 1, re-10}
+{110}{Słyszałeś, durniu! Frederik nie ulegnie twoim gładkim manierom! Zostaw mnie!}{Słyszałaś, idiotko! Frederik nie ulegnie twojemu trzepotaniu rzęsami! Zostaw mnie!}{}{}{}{}
+{111}{Zapewne nie obchodzi cię, co kazał mi zrobić twój przyjaciel, Renzo...}{}{5}{qa1157 1}{30}{re-5}
+{119}{E:}{}{1}{}{0}{}
+{120}{Nie ma usprawiedliwienia dla takich jak ty, imbecylu! Zostaw mnie. Jestem Frederik i jestem ważną osobistością! Nie mam czasu zajmować się takimi szumowinami jak ty!}{Nie ma usprawiedliwienia dla takich jak ty, imbecylko! Zostaw mnie. Jestem Frederik i jestem ważną osobistością! Nie mam czasu zajmować się takimi szumowinami jak ty!}{}{}{}{}
+{121}{Odezwij się do mnie w ten sposób raz jeszcze, a naprawdę tego pożałujesz.}{}{5}{sk2 12}{50}{}
+{129}{W porządku. Żegnam.}{}{5}{}{0}{lf2 1, re-10}
+

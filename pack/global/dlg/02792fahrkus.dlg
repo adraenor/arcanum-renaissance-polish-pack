@@ -1,0 +1,85 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{To ty jesteś Fahrkus?}{}{5}{lf1 0, re41, lf5 0}{20}{lf1 1 }
+{3}{Chyba coś źle słyszę...}{}{5}{re-40, ch10, lf5 0}{120}{re50 }
+{4}{Proszę, wybacz moją obecność, panie. Nie chcę cię urazić.}{}{5}{re-40, ch-9, lf5 0}{130}{ }
+{5}{Odezwij się do mnie w ten sposób raz jeszcze, a naprawdę tego pożałujesz.}{}{5}{re-40, sk2 4, lf5 0}{150}{re45 }
+{6}{Ty być Fargus?}{}{-4}{lf1 0, lf5 0}{100}{lf1 1 }
+{7}{Jestem tu znów, aby spróbować cię przekonać do oddania mi tego artefaktu.}{}{5}{lf3 1, lf5 0}{160}{ }
+{8}{Ja chcieć rzecz Arbulaha!}{}{-4}{lf3 1, lf5 0}{160}{ }
+{9}{Chcę, żebyś wiedział, że obietnica zdjęcia klątwy przez Arbalaha była z mojej strony kłamstwem.}{}{5}{lf2 1, lf6 0}{80}{ }
+{10}{Ja cię okłamać, że Arboodah zdjąć klątwę!}{}{-4}{lf2 1, lf6 0}{80}{ }
+{11}{Byłoby mi miło, gdyby zwracał się pan do mnie z szacunkiem.}{}{5}{re-40, sk2 4, lf5 0}{150}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Ten ponury typ mierzy cię podejrzliwym wzrokiem.] Kto chce wiedzieć? Co robisz w moim... [Rozgląda się]... domu?}{[Ten ponury typ mierzy cię podejrzliwym wzrokiem.] Kto chce wiedzieć? Co robisz w moim... [Rozgląda się]... domu?}{}{}{}{ }
+{21}{Przybywam w sprawie Arbalaha. Zwrócisz jego własność albo umrzesz.}{}{5}{sk2 4}{30}{ }
+{22}{Mam odzyskać to, co ukradłeś Arbalahowi.}{}{5}{}{110}{ }
+{23}{Jestem tutaj, aby cię ostrzec o klątwie, która została na ciebie nałożona.}{}{5}{}{50}{ }
+{30}{[Nagle wydaje się bardzo niepewny siebie.] Co... co masz na myśli? Ja, ee, nie mam, ee, pojęcia, o czym mówisz.}{[Nagle wydaje się bardzo niepewny siebie.] Co... co masz na myśli? Ja, ee, nie mam, ee, pojęcia, o czym mówisz.}{}{}{}{ }
+{31}{[Złap go.] To ostatnie ostrzeżenie, ty tchórzliwy robalu!}{}{5}{}{40}{ }
+{40}{Masz! Oto i on! Proszę, nie rób mi nic złego! [Szybko wręcza ci artefakt.]}{Masz! Oto i on! Proszę, nie rób mi nic złego! [Szybko wręcza ci artefakt.]}{}{}{}{in -5697, lf5 1 }
+{41}{Dziękuję. Na razie możesz żyć. Miłego dnia.}{}{5}{}{0}{ }
+{42}{A właściwie chyba cię zabiję, dla samej przyjemności.}{}{5}{}{0}{fl 179 ,co}
+{43}{Dobra. Ja cię nie krzywdzić. Pa pa.}{}{-4}{}{0}{ }
+{44}{Ale ja i tak chcieć cię mocno skrzywdzić. To fajne!}{}{-4}{}{0}{fl 179 ,co}
+{50}{C-co ty m-mówisz? J-jaka klątwa?}{C-co ty m-mówisz? J-jaka klątwa?}{}{}{}{ }
+{51}{Arbalah przeklął ciebie i Brehgo. Twój duch jest tu uwięziony.}{}{5}{}{60}{ }
+{60}{Przeklęty klecha! T-to musiało być to, co słyszałem, uciekając z jaskini. D-duch Brehgo!}{Przeklęty klecha! T-to musiało być to, co słyszałem, uciekając z jaskini. D-duch Brehgo!}{}{}{}{ }
+{61}{Oddaj mi ten artefakt, a Arbalah zdejmie z ciebie tę klątwę. [Kłamstwo.]}{}{5}{ps4}{70}{ }
+{62}{Oddaj mi ten artefakt, a Arbalah zdejmie z ciebie tę klątwę. [Kłamstwo.]}{}{5}{ps-3}{90}{ }
+{63}{Daj rzecz, a Arbuuloh zdjąć klątwa!}{}{-4}{}{90}{ }
+{64}{Daj artefakt, a cię nie zabiję.}{}{5}{sk2 -3}{0}{re-10, fl 209}
+{65}{Daj artefakt, a cię nie zabiję.}{}{5}{sk2 4}{30}{ }
+{69}{E:}{}{1}{}{0}{ }
+{70}{Masz! Oto i on! Proszę, oddaj mu go jak najprędzej! [Szybko wręcza ci artefakt.]}{Masz! Oto i on! Proszę, oddaj mu go jak najprędzej! [Szybko wręcza ci artefakt.]}{}{}{}{in -5697 }
+{71}{Dziękuję. Do widzenia, proszę pana.}{}{5}{}{0}{lf2 1, lf3 0 }
+{72}{Och, a tak w zasadzie, to z tym całym "zdejmowaniem klątwy" to było kłamstwo.}{}{5}{}{80}{re-10 }
+{73}{Dziękuję. Teraz mogę cię zabić bez bezczeszczenia go przelewem krwi.}{}{5}{}{0}{fl 179 ,co}
+{80}{C-co masz na myśli? Co ty mówisz?}{C-co masz na myśli? Co ty mówisz?}{}{}{}{lf6 1 }
+{81}{Słuchaj uważnie, imbecylu. Klątwa nie zostanie zdjęta. To było kłamstwo.}{}{5}{}{0}{fl 179 ,co}
+{82}{Ha, ha! Ty gupek! Ty mi uwierzyć!}{}{-4}{}{0}{fl 179 ,co}
+{90}{Musisz mnie mieć za niezłego idiotę! Nigdy by mi nie pomógł po tym, co my, to znaczy, eee, Brehgo zrobił jemu i jego rodzinie!}{Musisz mnie mieć za niezłego idiotę! Nigdy by mi nie pomógł po tym, co my, to znaczy, eee, Brehgo zrobił jemu i jego rodzinie!}{}{}{}{ }
+{91}{To nic w porównaniu z tym, co mam zamiar zaraz zrobić tobie!}{}{5}{sk2 4}{40}{ }
+{92}{Ja cię bardzo skrzywdzić, jeśli ty nie dać mi tej rzeczy!!}{}{-4}{sk2 4}{40}{ }
+{93}{To nic w porównaniu z tym, co mam zamiar zaraz zrobić tobie!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{94}{Ja cię bardzo skrzywdzić, jeśli ty nie dać mi tej rzeczy!!}{}{-4}{sk2 -3}{0}{fl 179 ,co}
+{98}{Jeśli tak właśnie to odbierasz, to nie będę ci więcej zawracać głowy.}{}{5}{}{0}{lf3 1 }
+{99}{Dobra. Ja pójść.}{}{-4}{}{0}{lf3 1 }
+{100}{[Ten ponury typ mierzy cię podejrzliwym wzrokiem.] Wynoś się stąd i zostaw mnie w spokoju, prostaku!}{[Ten ponury typ mierzy cię podejrzliwym wzrokiem.] Wynoś się stąd i zostaw mnie w spokoju, prostaczko!}{}{}{}{lf3 1 }
+{101}{Abdooler cię przekląć. Twój duch tu uwięziony!}{}{-4}{}{60}{ }
+{102}{Daj mi rzecz Arboodudaha, albo ja ci rozkwasić głowę!}{}{-4}{sk2 4}{40}{ }
+{110}{Ja... ee... ja n... nie wiem, o czym ty mówisz!}{Ja... ee... ja n... nie wiem, o czym ty mówisz!}{}{}{}{ }
+{111}{Musi być to niezmiernie ważny przedmiot, skoro jest wart wiecznej klątwy.}{}{5}{}{50}{ }
+{112}{Mam dość ciebie i twojego jąkania. Oddaj artefakt!}{}{5}{sk2 4}{30}{ }
+{120}{Ja, uchh, musiałem, uchh, znaczy, nie wiedziałem, ja, uchh, obawiam się, że wziąłem cię za kogoś innego. Proszę, wybacz mi...}{Ja, uchh, musiałem, uchh, znaczy, nie wiedziałem, ja, uchh, obawiam się, że wziąłem cię za kogoś innego. Proszę, wybacz mi...}{}{}{}{ }
+{121}{Przybywam w sprawie Arbalaha. Zwrócisz jego własność albo umrzesz.}{}{5}{sk2 4}{30}{ }
+{122}{Mam odzyskać to, co ukradłeś Arbalahowi.}{}{5}{}{110}{ }
+{123}{Jestem tutaj, aby cię ostrzec o klątwie, która została na ciebie nałożona.}{}{5}{}{50}{ }
+{130}{Dla takich bezwartościowych głupków jak ty nie ma żadnych wymówek!}{Dla takich bezwartościowych głupków jak ty nie ma żadnych wymówek!}{}{}{}{ }
+{131}{[Spoliczkuj go.] Żądam satysfakcji, psie!}{}{5}{sk2 4}{150}{re45 }
+{132}{[Spoliczkuj go.] Żądam satysfakcji, psie!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{133}{Proszę pana, tylko chwilę. Wiem, że nie zasługuję na rozmowę z panem.}{}{5}{}{140}{re41 }
+{140}{No dobrze, dopóki znasz swoje miejsce... czego chcesz?}{No dobrze, dopóki znasz swoje miejsce... czego chcesz?}{}{}{}{ }
+{141}{Moje miejsce? Na twoim grobie, tam będę tańczyć, głupcze!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{142}{Mam odzyskać to, co ukradłeś Arbalahowi.}{}{5}{}{110}{ }
+{143}{Jestem tutaj, aby cię ostrzec o klątwie, która została na ciebie nałożona.}{}{5}{}{50}{ }
+{144}{Moje miejsce? Na twoim grobie, tam będę tańczyć, głupcze!}{}{5}{sk2 4}{150}{re45 }
+{150}{[Krzyczy i zasłania twarz rękami.] P... p... proszę pana, proszę mnie nie krzywdzić... przepraszam za każdą wyrządzoną zniewagę...}{[Krzyczy i zasłania twarz rękami.] P... p... proszę pani, proszę mnie nie krzywdzić... przepraszam za każdą wyrządzoną zniewagę...}{}{}{}{ }
+{151}{Przybywam w sprawie Arbalaha. Zwrócisz jego własność albo umrzesz.}{}{5}{sk2 4}{30}{ }
+{160}{Powiedziałem ci już, abyś mnie zostawił!}{Powiedziałem ci już, abyś mnie zostawiła!}{}{}{}{ }
+{161}{Arbalah podwoił swoją klątwę...}{}{5}{ps4}{170}{ }
+{162}{[Złap go.] Oddaj mi artefakt Arbalaha, albo giń, psie!}{}{5}{sk2 4}{40}{ }
+{163}{[Złap go.] Oddaj mi artefakt Arbalaha, albo giń, psie!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{164}{Daj mi rzecz Arboodudaha, albo ja ci rozkwasić głowę!}{}{-4}{sk2 4}{40}{ }
+{168}{E:}{}{-4}{}{0}{ }
+{169}{Jeśli właśnie tak to odbierasz, to niech się dzieje, co ma się dziać.}{}{5}{}{0}{ }
+{170}{C... co? Co masz na myśli?}{C... co? Co masz na myśli?}{}{}{}{ }
+{171}{Daj mi jego artefakt, a Arbalah cię uwolni... [Kłamstwo.]}{}{5}{}{70}{ }
+{180}{G... gdzie ja jestem? ...Ból! Proszę... uwolnij mnie!}{G... gdzie ja jestem? ...Ból! Proszę... uwolnij mnie!}{}{}{}{ }
+{181}{Nie żyjesz.}{}{5}{}{190}{ }
+{182}{Ty być bardzo nieżywy!}{}{-4}{}{190}{ }
+{190}{Co? Nieeeeeee!}{Co? Nieeeeeee!}{}{}{}{ }
+{191}{Tak. A przy okazji, ciąży na tobie klątwa, która uwięziła cię tu na zawsze...}{}{5}{}{-6}{ }
+{192}{Hiihiihii. Ty być tu uwięziony na zawsze! Hiihiihiihii...}{}{-4}{}{-6}{ }
+{200}{Aaaaaaaaaagh!!!! Proszę.... nie... proszę...}{Aaaaaaaaaagh!!!! Proszę.... nie... proszę...}{}{}{}{ }
+{209}{Zostaw mnie, głupcze.}{Zostaw mnie, głupia kobieto.}{}{}{}{ }
+

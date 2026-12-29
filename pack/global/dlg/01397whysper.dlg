@@ -1,0 +1,95 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, droga pani. Czy mogę spytać, kim jesteś?}{}{5}{me 0, re 41}{28}{}
+{3}{Witaj, Whysper. Masz może chwilkę?}{}{5}{me 1, re 41}{80}{}
+{4}{Ależ szanowna pani! Widzimy się pierwszy raz w życiu, a mimo to mówisz takie rzeczy!}{}{5}{me 0, re -40}{11}{}
+{5}{Whysper! Co się stało?}{}{5}{me 1, re -40}{11}{}
+{7}{Cześć! Kto ty?}{}{-4}{me 0}{28}{}
+{8}{Hej, siostro! My pogadać...?}{}{-4}{me 1}{80}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Zadziera głowę i ostentacyjnie na ciebie nie patrzy.] Ty... posłuchaj, po prostu trzymaj się ode mnie z daleka. Z trudem znoszę twój widok.}{[Zadziera głowę i ostentacyjnie na ciebie nie patrzy.] Ty... posłuchaj, po prostu trzymaj się ode mnie z daleka. Z trudem znoszę twój widok.}{}{}{}{}
+{12}{Czy rozsądek i uprzejmość nie są najświętszymi spośród elfich cnót?}{}{5}{me 0}{24}{re +10}
+{13}{Whysper... czy nie możemy się jakoś dogadać?}{}{5}{me 1}{24}{re +10}
+{14}{Nie zwykłem krzywdzić kobiet, ale twoje zachowanie mnie irytuje...}{1}{5}{}{17}{re -5}
+{15}{Jako kobieta ostrzegam cię: stąpaj ostrożnie...}{0}{5}{}{17}{}
+{16}{E:}{}{5}{}{0}{}
+{17}{[Jej oczy rozszerzają się.] Co? Ośmielasz się grozić mi tutaj, w Qintarze? Nie będę tego tolerować! Zrób to jeszcze raz, a wezwę straże...!}{[Jej oczy rozszerzają się.] Co? Ośmielasz się grozić mi tutaj, w Qintarze? Nie będę tego tolerować! Zrób to jeszcze raz, a wezwę straże...!}{}{}{}{}
+{18}{Myślę, że to nie będzie potrzebne. Chyba moje słowa były nie na miejscu...}{}{5}{}{24}{re +10}
+{19}{Będę żałował, że muszę zrobić coś takiego kobiecie...}{}{5}{}{}{co, fl 22}
+{20}{Jesteś hańbą dla wszystkich kobiet, zdziro...}{}{5}{}{}{co, fl 22}
+{21}{E:}{}{5}{}{0}{}
+{22}{Nie pozwolę, żeby ktoś taki jak ty traktował mnie w ten sposób!}{Nie pozwolę, żeby ktoś taki jak ty traktował mnie w ten sposób!}{}{}{}{}
+{24}{[Uśmiecha się ciepło.] Przepraszam. Czasem emocje biorą nade mną górę, drogi panie. Proszę, porozmawiajmy jak równi...}{[Uśmiecha się ciepło.] Przepraszam. Czasem emocje biorą nade mną górę, droga pani. Proszę, porozmawiajmy jak równe...}{}{}{}{}
+{25}{Tak, tak właśnie zróbmy. Czy mogę zapytać, kim jesteś?}{}{5}{me 0}{28}{re +5}
+{26}{Wszystko zostało już puszczone w niepamięć, Whysper. Czy mogę zadać ci kilka pytań?}{}{5}{me 1}{80}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{[Twarz elfiej kobiety rozpromienia uśmiech. Chociaż wciąż jest bardzo piękna, oczy zdradzają jej niemłody już wiek i wielką mądrość, a także żywą iskierkę wciąż zachowanej młodości.] Oczywiście. W twoim języku zwą mnie Whysper. Czy mogę zapytać, kim jesteś, mój panie?}{[Twarz elfiej kobiety rozpromienia uśmiech. Chociaż wciąż jest bardzo piękna, oczy zdradzają jej niemłody już wiek i wielką mądrość, a także żywą iskierkę wciąż zachowanej młodości.] Oczywiście. W twoim języku zwą mnie Whysper. Czy mogę zapytać, kim jesteś, moja pani?}{}{}{}{}
+{29}{Tak, oczywiście. Nazywam się @PCNAME@...}{}{5}{}{34}{}
+{31}{Ja @PCNAME@!}{}{-4}{}{34}{}
+{32}{E:}{}{1}{}{0}{}
+{34}{Miło mi cię poznać, @PCNAME@. Co sprowadza cię do Qintarry?}{Miło mi cię poznać, @PCNAME@. Co sprowadza cię do Qintarry?}{}{}{}{}
+{35}{Och, jestem tu tylko przejazdem. Poznaję tutejszy klimat i takie tam...}{}{5}{}{39}{re -5}
+{36}{To długa historia... [Opowiedz jej o wszystkim, co się wydarzyło.]}{}{5}{}{126}{re +5}
+{37}{Uch... ja nie wiedzieć. Mnóstwo dziwne rzeczy się zdarzyć i ja teraz tutaj...}{}{-4}{}{39}{}
+{39}{Ach tak. [Unosi brwi z lekko ironicznym uśmieszkiem.] Qintarra to dość nietypowe miejsce na odwiedziny. Cóż, niech i tak będzie... w czym mogę ci pomóc?}{Ach tak. [Unosi brwi z lekko ironicznym uśmieszkiem.] Qintarra to dość nietypowe miejsce na odwiedziny. Cóż, niech i tak będzie... w czym mogę ci pomóc?}{}{}{}{}
+{40}{Jeżeli nie masz nic przeciwko temu, to mam kilka pytań...}{}{5}{}{80}{}
+{42}{Ja zadać trochę pytań, siostro?}{}{-4}{}{80}{}
+{43}{E:}{}{1}{}{0}{}
+{46}{Myślę, że można o mnie powiedzieć, że jestem... [Nachyla się i szepcze ci do ucha.] ...naukowcem. Tylko sza! Gdyby ktokolwiek tu usłyszał, jak to mówię, zrzuciliby mnie z drzewa na ziemię! [Śmieje się serdecznie.]}{Myślę, że można o mnie powiedzieć, że jestem... [Nachyla się i szepcze ci do ucha.] ...naukowcem. Tylko sza! Gdyby ktokolwiek tu usłyszał, jak to mówię, zrzuciliby mnie z drzewa na ziemię! [Śmieje się serdecznie.]}{}{}{}{}
+{47}{Naukowcem? Jaką dziedziną nauki się zajmujesz, Whysper?}{}{5}{}{52}{}
+{48}{Yyy... na-uka...? Jaka na-uka?}{}{-4}{}{52}{}
+{52}{Cóż, badam tutejszą dziką przyrodę... W Migotliwym Lesie żyje wiele dziwnych i magicznych stworzeń, a nikt jeszcze na serio nie poświęcił czasu, by je wszystkie skatalogować i zbadać ich wyjątkowe właściwości. Ja właśnie to robię...}{Cóż, badam tutejszą dziką przyrodę... W Migotliwym Lesie żyje wiele dziwnych i magicznych stworzeń, a nikt jeszcze na serio nie poświęcił czasu, by je wszystkie skatalogować i zbadać ich wyjątkowe właściwości. Ja właśnie to robię...}{}{}{}{}
+{53}{Jakie stworzenia właśnie badasz?}{}{5}{}{60}{}
+{54}{Jaki zwierz ty tera badać?}{}{-4}{}{60}{}
+{60}{Teraz kataloguję wszystkie rodzaje Błędnych Ogników według ich esencji. Już prawie skończyłam, lecz nie mogę zdobyć próbki rzadko spotykanego Ognika Volara...}{Teraz kataloguję wszystkie rodzaje Błędnych Ogników według ich esencji. Już prawie skończyłam, lecz nie mogę zdobyć próbki rzadko spotykanego Ognika Volara...}{}{}{}{}
+{61}{Według esencji? O co chodzi?}{}{5}{}{110}{}
+{62}{Co to jest "Ognik Volara"?}{}{5}{}{118}{}
+{63}{Może chciałabyś, żeby ci pomóc w zdobyciu tej esencji...?}{}{5}{}{70}{}
+{65}{Co to ess... esensja?}{}{-4}{}{110}{}
+{66}{Uch... o co chodzić z "Ognika Wolara"?}{}{-4}{}{118}{}
+{67}{Może ja ci zdobyć trochę e-s-sensja, siostro?}{}{-4}{}{70}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{Tak, może mógłbyś mi pomóc. Ostatnio jestem bardzo zajęta i nie miałam kiedy zapolować na Ogniki. Gdybyś mógł mi przynieść trochę esencji Błędnego Ognika Volara, w zamian mogłabym ci zaoferować magiczny zwój. Byłbyś tym zainteresowany?}{Tak, może mogłabyś mi pomóc. Ostatnio jestem bardzo zajęta i nie miałam kiedy zapolować na Ogniki. Gdybyś mogła mi przynieść trochę esencji Błędnego Ognika Volara, w zamian mogłabym ci zaoferować magiczny zwój. Byłabyś tym zainteresowana?}{}{}{}{qu1082 1}
+{71}{Zrobię to i wrócę tu...}{}{5}{}{76}{qu1082 2}
+{72}{Być może. Miłego dnia życzę...}{}{5}{}{0}{}
+{73}{Eee... dobra! Ja to zrobić!}{}{-4}{}{76}{qu1082 2}
+{74}{Yyy... my o tym pogadać inna raza...}{}{-4}{}{0}{}
+{76}{To cudownie! Jeżeli powędrujesz po Migotliwym Lesie dostatecznie długo, powinieneś trafić na jakiegoś Ognika Volara. Życzę powodzenia, przyjacielu!}{To cudownie! Jeżeli powędrujesz po Migotliwym Lesie dostatecznie długo, powinnaś trafić na jakiegoś Ognika Volara. Życzę powodzenia, przyjaciółko!}{}{}{}{}
+{77}{E:}{}{1}{}{0}{}
+{80}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{81}{Whysper, czym zajmujesz się tu, w Qintarze?}{}{5}{qu1082 0}{46}{}
+{82}{O co ci chodziło z tą esencją?}{}{5}{qu1082 1, ni 5642}{110}{}
+{83}{Co to jest "Ognik Volara"?}{}{5}{qu1082 1, ni 5642}{118}{}
+{84}{Może jednak pomogę ci w zdobyciu tej esencji ognika...}{}{5}{qu1082 1, ni 5642}{70}{}
+{85}{Jeszcze nie udało mi się zebrać esencji ognika...}{}{5}{qu1082 2, ni 5642}{98}{}
+{86}{Udało mi się zebrać trochę esencji ognika... proszę.}{}{5}{qa1082 1,  in 5642}{103}{in 5642}
+{88}{Co ty tu robić, siostro?}{}{-4}{qu1082 0}{46}{}
+{89}{Uch... o co chodzić z "Ognika Wolara"?}{}{-4}{qu1082 1, ni 5642}{118}{}
+{90}{Co to ess... esensja?}{}{-4}{qu1082 1, ni 5642}{110}{}
+{91}{Może ja ci zdobyć trochę e-s-sensja, siostro?}{}{-4}{qu1082 1, ni 5642}{70}{}
+{92}{Ja jeszcze nie zdobyć esensja...}{}{-4}{qu1082 2, ni 5642}{98}{}
+{93}{Ja mieć dla ciebie essensja!}{}{-4}{qa1082 1,  in 5642}{103}{in 5642}
+{94}{E:}{}{1}{}{0}{}
+{98}{Mam nadzieję, że znajdziesz ją wkrótce! Bez niej nie mogę kontynuować badań...}{Mam nadzieję, że znajdziesz ją wkrótce! Bez niej nie mogę kontynuować badań...}{}{}{}{}
+{99}{K:}{}{1}{}{80}{}
+{100}{E:}{}{1}{}{0}{}
+{103}{Udało ci się! Doskonale! Ogromnie ci dziękuję! A tu masz zwój, który ci obiecałam... [Podaje ci spłowiały zwój.] Myślę, że może ci się przydać, szczególnie w tym lesie. Życzę powodzenia, mój przyjacielu!}{Udało ci się! Doskonale! Ogromnie ci dziękuję! A tu masz zwój, który ci obiecałam... [Podaje ci spłowiały zwój.] Myślę, że może ci się przydać, szczególnie w tym lesie. Życzę ci powodzenia, moja przyjaciółko!}{}{}{}{qu1082 4, in -4002, lf2 1}
+{104}{E:}{}{1}{}{0}{}
+{110}{Niektóre Błędne Ogniki w momencie śmierci pozostawiają po sobie coś, co zwane jest ich esencją. Jest to fizyczna reprezentacja ich magicznych właściwości. Czasem stosuje się ją do sporządzania magicznych mikstur i trucizn. Mamy tu w Qintarze aptekarza, pana Sharpe'a, który specjalizuje się w takich sprawach...}{Niektóre Błędne Ogniki w momencie śmierci pozostawiają po sobie coś, co zwane jest ich esencją. Jest to fizyczna reprezentacja ich magicznych właściwości. Czasem stosuje się ją do sporządzania magicznych mikstur i trucizn. Mamy tu w Qintarze aptekarza, pana Sharpe'a, który specjalizuje się w takich sprawach...}{}{}{}{}
+{111}{Rozumiem. Może mogę ci pomóc?}{}{5}{}{70}{re +5}
+{112}{Co to jest "Ognik Volara"?}{}{5}{}{118}{}
+{114}{Może ja ci pomóc poszukać esensja, siostro?}{}{-4}{}{70}{re +5}
+{115}{Uch... o co chodzić z "Ognika Wolara"?}{}{-4}{}{118}{}
+{116}{E:}{}{1}{}{0}{}
+{118}{Ognik Volara to szczególny rodzaj Błędnego Ognika, bardzo rzadko spotykany i zazwyczaj wrogo nastawiony. Można go rozpoznać po błękitnym zabarwieniu... Błędne Ogniki mają rozmaite barwy, lecz tylko Ogniki Volara są niebieskie. Ogromnie trudno było mi znaleźć jakiegoś i zebrać jego esencję...}{Ognik Volara to szczególny rodzaj Błędnego Ognika, bardzo rzadko spotykany i zazwyczaj wrogo nastawiony. Można go rozpoznać po błękitnym zabarwieniu... Błędne Ogniki mają rozmaite barwy, lecz tylko Ogniki Volara są niebieskie. Ogromnie trudno było mi znaleźć jakiegoś i zebrać jego esencję...}{}{}{}{qu1082 1}
+{119}{Rozumiem. Może mogę ci pomóc?}{}{5}{}{70}{}
+{120}{Co rozumiesz przez esencję...?}{}{5}{}{110}{}
+{122}{Może ja ci pomóc, siostro?}{}{-4}{}{70}{}
+{123}{Co to ess... esensja?}{}{-4}{}{110}{}
+{124}{E:}{}{1}{}{0}{}
+{125}{Jest pan uczonym i dżentelmenem! Jestem panu ogromnie wdzięczna za pomoc...!}{Pani wkład w rozwój nauki był nieoceniony! Jestem pani ogromnie wdzięczna za pomoc...!}{}{}{}{}
+{126}{[Milczy przez chwilę.] Więc wszystkie twoje przygody zaczęły się, gdy wyszedłeś z wraku tego... jak ty to nazwałeś... hmm, sterowca?}{[Milczy przez chwilę.] Więc wszystkie twoje przygody zaczęły się, gdy wyszłaś z wraku tego... jak ty to nazwałaś... hmm, sterowca?}{}{}{}{}
+{127}{Tak.}{}{5}{}{130}{}
+{128}{Nie... to była opowieść o kimś innym...}{}{5}{}{39}{}
+{130}{[Uśmiecha się ciepło, biorąc twoją dłoń w swoje.] To była niezwykła opowieść i doceniam to, że zaufałeś mi, dzieląc się nią ze mną. Ja także chciałabym dać ci coś, co może ci pomóc w najbliższych dniach. [Podaje ci mały klejnot.] To może ci pomóc... cóż... mniej rzucać się w oczy...}{[Uśmiecha się ciepło, biorąc twoją dłoń w swoje.] To była niezwykła opowieść i doceniam to, że zaufałaś mi, dzieląc się nią ze mną. Ja także chciałabym dać ci coś, co może ci pomóc w najbliższych dniach. [Podaje ci mały klejnot.] To może ci pomóc... cóż... mniej rzucać się w oczy...}{}{}{}{in -5644}
+{131}{Dziękuję. Czy mogę zadać ci jeszcze kilka pytań?}{}{5}{}{80}{}
+

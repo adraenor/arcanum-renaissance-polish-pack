@@ -1,0 +1,61 @@
+{1}{Co cię sprowadza do naszego plemienia, chłopczyku? Skąd wziąłeś tę opaskę?}{Co cię sprowadza do naszego plemienia, siostro? Chcesz się do nas przyłączyć?}{}{}{}{}
+{2}{Dała mi ją biedna kobieta, która chce się do was przyłączyć.}{1}{5}{lf1 0}{10}{lf1 1}
+{3}{Jestem tu, by pomóc biednej kobiecie, która chce się do was przyłączyć.}{0}{5}{lf1 0}{75}{lf1 1}
+{4}{Hrrghm?}{}{-4}{}{0}{fl 124}
+{10}{Czemu nie przyszła tu sama?}{Czemu nie przyszła tu sama?}{}{}{}{}
+{11}{Nie jest w stanie uciec z tego obozowiska na południu.}{}{5}{}{20}{}
+{20}{Nie potrzebujemy takich, które nie potrafią same się bronić.}{Tobie udało się uciec. Nie potrzebujemy takich, które nie potrafią same się bronić.}{}{}{}{}
+{21}{Więc zostawicie ją tak na pastwę losu?}{}{5}{}{30}{}
+{22}{Jaką więc mam jej zanieść odpowiedź?}{}{5}{}{85}{}
+{23}{To ja już sobie pójdę.}{}{5}{}{105}{}
+{30}{Może nie zdajesz sobie sprawy z tego, gdzie się znajdujesz. Rozejrzyj się. To pustkowie pożera nieprzygotowanych, w obozie jest przynajmniej bezpieczna. Nie możemy sobie pozwolić na kogoś, komu trzeba pomagać.}{Może nie zdajesz sobie sprawy z tego, gdzie się znajdujesz. Rozejrzyj się. To pustkowie pożera nieprzygotowanych, w obozie jest przynajmniej bezpieczna. Nie możemy sobie pozwolić na kogoś, komu trzeba pomagać.}{}{}{}{}
+{31}{Co mam jej powiedzieć? Że nic was nie obchodzi jej cierpienie?}{}{5}{}{40}{}
+{32}{Rozumiem. Cóż, chyba już pójdę.}{}{5}{}{105}{}
+{40}{Współczuję jej, ale tutaj uczucia nie mają znaczenia. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{Współczuję jej, ale tutaj uczucia nie mają znaczenia. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{}{}{}{in-2013}
+{41}{Szturm na bramy tylko z tym starym gnatem to samobójstwo.}{}{5}{}{50}{}
+{42}{Możesz jej pomóc albo zdechnąć tu, gdzie stoisz, dziwko!}{}{5}{}{0}{fl 70 ,co}
+{49}{Dobre i to. Dzięki. Do widzenia.}{}{5}{}{0}{gf2136 1}
+{50}{Lepsza śmierć w walce niż życie w cierpieniach.}{Lepsza śmierć w walce niż życie w cierpieniach.}{}{}{}{}
+{51}{Nie sądzę, żeby ją to miało pocieszyć.}{}{5}{}{60}{}
+{52}{Chętnie to sprawdzę, zabijając cię tu na miejscu, bezduszna świnio!}{}{5}{}{0}{fl 70 ,co}
+{60}{Takie jest życie. Chcesz czegoś jeszcze?}{Takie jest życie. Chcesz czegoś jeszcze?}{}{}{}{gf2136 1}
+{61}{Mogę zapytać o ciebie? Jaka jest twoja przeszłość?}{}{5}{ch-13}{115}{}
+{62}{Mogę zapytać o ciebie? Jaka jest twoja przeszłość?}{}{5}{ch14}{125}{}
+{69}{Chyba nie. Do widzenia.}{}{5}{}{0}{}
+{70}{Właśnie przypieczętowałeś swą śmierć, głupcze!}{Właśnie przypieczętowałaś swą śmierć, idiotko!}{}{}{}{}
+{75}{Czemu przysłała tu ciebie? Dlaczego nie przyszła tu sama?}{Czemu przysłała tu ciebie? Dlaczego nie przyszła tu sama?}{}{}{}{}
+{76}{Nie jest w stanie uciec z tego obozowiska na południu.}{}{5}{}{20}{}
+{85}{Powiedz jej, że lepiej jest zginąć w walce niż żyć w niewoli.}{Powiedz jej, że lepiej jest zginąć w walce niż żyć w niewoli.}{}{}{}{}
+{86}{To chyba nie jest odpowiedź, na którą czeka.}{}{5}{}{95}{}
+{87}{Chętnie to sprawdzę, zabijając cię tu na miejscu, bezduszna świnio!}{}{5}{}{0}{fl 70 ,co}
+{95}{Współczuję jej, ale tutaj uczucia nie mają znaczenia. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{Współczuję jej, ale tutaj uczucia nie mają znaczenia. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{}{}{}{in-2013}
+{96}{Szturm na bramy tylko z tym starym gnatem to samobójstwo.}{}{5}{}{60}{}
+{97}{Możesz jej pomóc albo skończyć tu, gdzie stoisz, dziwko!}{}{5}{}{0}{fl 70 ,co}
+{98}{Dobre i to. Dzięki. Do widzenia.}{}{5}{}{0}{gf2136 1}
+{105}{Nie myśl, że jestem zupełnie bez serca. Sprawy mają się tak, a nie inaczej i nic na to nie można poradzić. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{Nie myśl, że jestem zupełnie bez serca. Sprawy mają się tak, a nie inaczej i nic na to nie można poradzić. Mogę dać ci dla niej ten stary pistolet [podaje ci stary, zardzewiały pistolet]. Przekaż jej, że jeśli chce się do nas przyłączyć, to niech wykorzysta go do ucieczki.}{}{}{}{in-2013}
+{106}{Szturm na bramy tylko z tym starym gnatem to samobójstwo.}{}{5}{}{50}{}
+{107}{Możesz jej pomóc albo skończyć tu, gdzie stoisz, dziwko!}{}{5}{}{0}{fl 70 ,co}
+{114}{Dobre i to. Dzięki. Do widzenia.}{}{5}{}{0}{gf2136 1}
+{115}{Nie rozmawiam o takich sprawach z nieznajomymi.}{Nie rozmawiam o takich sprawach z nieznajomymi.}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{124}{Co za skończony dureń! Opuść to miejsce, głupcze. Nie jesteś tu mile widziany.}{Co za skończona idiotka! Opuść to miejsce, głupia. Nie jesteś tu mile widziana.}{}{}{}{}
+{125}{Zesłano mnie tutaj za zabicie mężczyzny, który mnie bił, a ja nie pozwoliłam uwięzić się w obozie mężczyzn, gdy tu przybyłam. Moje kobiety albo uciekły z obozowiska, albo unikały go od momentu przybycia.}{Zesłano mnie tutaj za zabicie mężczyzny, który mnie bił, a ja nie pozwoliłam uwięzić się w obozie mężczyzn, gdy tu przybyłam. Moje kobiety albo uciekły z obozowiska, albo unikały go od momentu przybycia.}{}{}{}{}
+{126}{Co za opowieść. Będę już ruszać. Do widzenia.}{}{5}{}{0}{}
+{127}{Powinni cię byli zatłuc jak psa, dziwko!}{}{5}{}{0}{fl 70 ,co}
+{135}{Czego znów chcesz?}{Czego znów chcesz?}{}{}{}{}
+{136}{To jest kobieta, o której była mowa. Chce się do was przyłączyć.}{}{5}{pa6571}{145}{}
+{137}{Chyba nic.}{}{5}{}{0}{}
+{145}{Dziękuję za pomoc, jaką jej okazałeś, mimo iż nie jestem pewna, czy to dla niej najlepsze rozwiązanie. Jak już mówiłam, zginie, jeśli nie będzie w stanie sama się o siebie zatroszczyć.}{Dziękuję za pomoc, jaką jej okazałaś, mimo iż nie jestem pewna, czy to dla niej najlepsze rozwiązanie. Jak już mówiłam, zginie, jeśli nie będzie w stanie sama się o siebie zatroszczyć.}{}{}{}{}
+{146}{Więc pozwolicie jej się do was przyłączyć?}{}{5}{}{155}{}
+{147}{Jesteś raczej wesołego usposobienia, prawdaż?}{}{5}{}{165}{}
+{155}{Owszem, może z nami zostać.}{Owszem, może z nami zostać.}{}{}{}{lf3 1}
+{156}{A:}{}{5}{}{-10}{}
+{165}{[Spogląda na ciebie gniewnie.] To nie jest temat na żarty. Lepiej zacznij traktować swoje położenie tak poważnie, jak tego wymagają okoliczności, albo zginiesz.}{[Spogląda na ciebie gniewnie.] To nie jest temat na żarty. Lepiej zacznij traktować swoje położenie tak poważnie, jak tego wymagają okoliczności, albo zginiesz.}{}{}{}{lf3 1}
+{166}{Grozisz mi?}{}{5}{}{175}{}
+{167}{Masz rację. Nie wypada mi bagatelizować tej sytuacji.}{}{5}{}{185}{}
+{175}{Nie, bo i nie ma po co. Ta przeklęta ziemia zajmie się tobą sama, jeśli nie nabierzesz do niej szacunku.}{Nie, bo i nie ma po co. Ta przeklęta ziemia zajmie się tobą sama, jeśli nie nabierzesz do niej szacunku.}{}{}{}{}
+{176}{Więc pozwolicie jej się do was przyłączyć?}{}{5}{}{155}{}
+{185}{Zapamiętaj to. Ta przeklęta ziemia zniszczy cię, jeśli nie nabierzesz do niej szacunku.}{Zapamiętaj to. Ta przeklęta ziemia zniszczy cię, jeśli nie nabierzesz do niej szacunku.}{}{}{}{}
+{186}{Więc pozwolicie jej się do was przyłączyć?}{}{5}{}{155}{}
+{194}{Dziękuję ci, że przyprowadziłeś tu Cyntię.}{Dziękuję ci, że przyprowadziłaś tu Cyntię.}{}{}{}{}
+

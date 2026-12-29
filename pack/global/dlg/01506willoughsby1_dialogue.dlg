@@ -1,0 +1,22 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę spytać, kim pan jest?}{}{5}{re 41, me 0}{38}{}
+{3}{Przepraszam, zacny gnomie?  Czy tak należy traktować obcych?}{}{5}{re -40, me 0}{17}{}
+{4}{Mam ochotę rozwalić ci czaszkę, gnomie. Radzę ci przeprosić.}{}{5}{re -40}{29}{}
+{5}{Hej!  Ja nie mądrala.  Kto ty?}{}{-4}{me 0}{38}{}
+{17}{Hmmf! Jestem równie tolerancyjny jak inni, ale nie jestem, do diabła, świętym... Sama twoja obecność budzi we mnie obrzydzenie! Człowiek o mojej pozycji nie musi tego znosić! Wynoś się...!}{Hmmf! Jestem równie tolerancyjny jak inni, ale nie jestem, do diabła, świętym... Sama twoja obecność budzi we mnie obrzydzenie! Człowiek o mojej pozycji nie musi tego znosić! Wynoś się...!}{}{}{}{}
+{18}{W moim przekonaniu gnomy z Tarantu były życzliwe...}{}{5}{}{22}{re +10}
+{19}{Ani pieniądze, ani tytuł nie uratują cię przed pobiciem...}{}{5}{}{29}{re -10}
+{22}{[Wydaje się nieco zakłopotany.] Proszę, niech pan wybaczy mi moje pochopne słowa. Miałem ostatnio dużo na głowie, ale to nie usprawiedliwia moich złych manier. Może porozmawiamy chwilę?}{[Wydaje się nieco zakłopotany.] Proszę, niech pani wybaczy mi moje pochopne słowa. Miałem ostatnio dużo na głowie, ale to nie usprawiedliwia moich złych manier. Może porozmawiamy chwilę?}{}{}{}{}
+{23}{Z przyjemnością. Czy mogę spytać, kim pan jest?}{}{5}{}{38}{}
+{29}{[Gnom spogląda na ciebie pogardliwie.] Powinien pan już iść. Jeżeli nadal będzie mnie pan denerwował, być może będę zmuszony wezwać służącego, by pana stąd wyprowadził. [Spogląda na półogra, który mu towarzyszy.]}{[Gnom spogląda na ciebie pogardliwie.] Powinna pani już iść. Jeżeli nadal będzie mnie pani denerwowała, być może będę zmuszony wezwać służącego, by panią stąd wyprowadził. [Spogląda na półogra, który mu towarzyszy.]}{}{}{}{}
+{30}{To chyba nie będzie konieczne. Proszę przyjąć moje przeprosiny...}{}{5}{}{22}{re +10}
+{31}{Pogrzebię was obu, gnomska hołoto...}{}{5}{}{}{co, fl 34}
+{33}{Lorham, pozbądź się tego śmiecia...}{Lorham, pozbądź się tego śmiecia...}{}{}{}{}
+{38}{Witam.  Nazywam się Edward Willoughsby, jestem biznesmenem i przewodniczącym Taranckiej Rady Przemysłowej.  W czym mogę pomóc?}{Witam.  Nazywam się Edward Willoughsby, jestem biznesmenem i przewodniczącym Taranckiej Rady Przemysłowej.  W czym mogę pomóc?}{}{}{}{}
+{39}{Miło mi pana poznać, panie Willoughsby.  Czy mogę zadać panu parę pytań?}{}{5}{}{45}{}
+{40}{Dzień dobry, pan Willuby! Ja o coś zapytać!}{}{-4}{}{45}{}
+{45}{Z radością z tobą porozmawiam, młodzieńcze. Zawsze ciekaw jestem opinii i przemyśleń moich wyborców. Niestety mam w tej chwili pilne spotkanie. Czy byłbyś łaskaw wstąpić do mojego biura w ratuszu za jakąś godzinę? Wtedy porozmawiamy dłużej...}{Z radością z tobą porozmawiam, młoda damo. Zawsze ciekaw jestem opinii i przemyśleń moich wyborców. Niestety mam w tej chwili pilne spotkanie. Czy byłabyś łaskawa wstąpić do mojego biura w ratuszu za jakąś godzinę? Wtedy porozmawiamy dłużej...}{}{}{}{}
+{46}{Być może tak zrobię. Miłego dnia...}{}{5}{}{-5}{}
+{47}{Eee... może ja przyjść.  Pa-pa.}{}{-4}{}{-5}{}
+{50}{Przepraszam, ale naprawdę muszę już iść... Spotkajmy się w moim biurze w ratuszu za jakąś godzinę... }{Przepraszam, ale naprawdę muszę już iść... Spotkajmy się w moim biurze w ratuszu za jakąś godzinę... }{}{}{}{}
+

@@ -1,0 +1,44 @@
+{1}{Stać! Co tu robisz?!}{Stać! Co tu robisz?!}{}{}{}{}
+{2}{Co to za miejsce?}{}{5}{}{7}{}
+{3}{Tak tylko tędy przechodzę. Wybacz, że ci przeszkadzam.}{}{5}{gf2225 1}{37}{}
+{4}{E:}{}{5}{}{0}{}
+{5}{Co być to miejsce?}{}{-4}{}{7}{}
+{6}{E:}{}{-4}{}{0}{}
+{7}{To najpilniej strzeżone więzienie Kaladonu. Siedzą tu najsłynniejsi i najgroźniejsi przestępcy. Teraz idź stąd, chyba że chcesz się stać jednym z naszych "gości"!}{To najpilniej strzeżone więzienie Kaladonu. Siedzą tu najsłynniejsi i najgroźniejsi przestępcy. Teraz idź stąd, chyba że chcesz się stać jednym z naszych "gości"!}{}{}{}{re -5}
+{8}{Doszły mnie słuchy, że trzymacie tu J.T. Morgana.}{}{5}{tr14 1}{11}{}
+{9}{E:}{}{5}{}{0}{}
+{10}{E:}{}{-4}{}{0}{}
+{11}{Tak, zaiste. Niesławny pan Morgan odsiaduje wyrok za tymi drzwiami.}{Tak, zaiste. Niesławny pan Morgan odsiaduje wyrok za tymi drzwiami.}{}{}{}{}
+{12}{Założę się, że masz z nim sporo kłopotów... Te jego ślusarskie umiejętności i w ogóle... }{}{5}{}{15}{}
+{13}{Mogę wejść do środka i rzucić na niego okiem? Nigdy wcześniej nie zdarzyło mi się widzieć prawdziwego przestępcy.}{}{5}{}{23}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{Niekoniecznie. Z racji tego, iż odważył się włamać do królewskiego pałacu, wprowadziliśmy rozbudowane zabezpieczenia, aby dopilnować, by jego pobyt nie uległ skróceniu. Poza tym nie sądzę, by był tak dobry, jak głoszą plotki. Wszak dał się złapać, no nie?}{Niekoniecznie. Z racji tego, iż odważył się włamać do królewskiego pałacu, wprowadziliśmy rozbudowane zabezpieczenia, aby dopilnować, by jego pobyt nie uległ skróceniu. Poza tym nie sądzę, by był tak dobry, jak głoszą plotki. Wszak dał się złapać, no nie?}{}{}{}{}
+{16}{Nie boicie się więc, że może uciec?}{}{5}{}{19}{}
+{17}{E:}{}{5}{}{0}{}
+{18}{Wróg Kaladonu! Wróg Kaladonu! Śmierć zdrajcy!}{Wróg Kaladonu! Wróg Kaladonu! Śmierć zdrajczyni!}{}{}{}{re-15}
+{19}{Wcale nie. Jak już mówiłem, to najpilniej strzeżone więzienie Kaladonu. Jest pod stałą strażą. Co więcej, zamek w jego celi ma najmocniejszy i najbardziej skomplikowany mechanizm, jaki kiedykolwiek widziałem. Nadworny wynalazca skonstruował go specjalnie dla pana Morgana.}{Wcale nie. Jak już mówiłem, to najpilniej strzeżone więzienie Kaladonu. Jest pod stałą strażą. Co więcej, zamek w jego celi ma najmocniejszy i najbardziej skomplikowany mechanizm, jaki kiedykolwiek widziałem. Nadworny wynalazca skonstruował go specjalnie dla pana Morgana.}{}{}{}{}
+{20}{Kim jest ten Nadworny Wynalazca? Można się z nim jakoś spotkać?}{}{5}{}{39}{}
+{21}{Jak można się z nim zobaczyć?}{}{5}{}{23}{re -5}
+{22}{E:}{}{5}{}{0}{}
+{23}{Zgodnie z rozkazem Króla pan Morgan nie może przyjmować żadnych gości.}{Zgodnie z rozkazem Króla pan Morgan nie może przyjmować żadnych gości.}{}{}{}{}
+{24}{Żadnych, ale to żadnych gości? Przecież to go wykończy psychicznie.}{}{5}{}{26}{re -5}
+{25}{E:}{}{5}{}{0}{}
+{26}{Może go odwiedzać tylko jedna osoba. Jego matka, pani Morgan, może widywać syna w regularnych odstępach czasu, by upewnić się, że wszystko z nim w porządku.}{Może go odwiedzać tylko jedna osoba. Jego matka, pani Morgan, może widywać syna w regularnych odstępach czasu, by upewnić się, że wszystko z nim w porządku.}{}{}{}{}
+{27}{Aha. Mieszka tu gdzieś w pobliżu?}{}{5}{}{29}{}
+{28}{E:}{}{5}{}{0}{}
+{29}{Niedaleko. Mieszka w Roseburgu.}{Niedaleko. Mieszka w Roseburgu.}{}{}{}{gf2225 1}
+{30}{No cóż. Sądzę, że przyjdzie mi z nią porozmawiać...}{}{5}{}{37}{re -10}
+{31}{To doprawdy interesująca opowieść. Dziękuję za poświęcony mi czas. Do widzenia.}{}{5}{}{0}{}
+{32}{E:}{}{5}{}{0}{}
+{33}{A niby w jakiej sprawie? Czyżbyś sympatyzował z wrogiem Kaladonu!?!}{A niby w jakiej sprawie? Czyżbyś sympatyzowała z wrogiem Kaladonu!?!}{}{}{}{}
+{34}{Uch... Nie! Skądże! Nie o to chodzi. Muszę już iść. Do widzenia.}{}{5}{}{37}{}
+{35}{A co cię to obchodzi, z kim chcę rozmawiać?}{}{5}{}{}{co, fl 18}
+{36}{E:}{}{5}{}{0}{}
+{37}{Lepiej będzie, jeśli opuścisz to miejsce, o nieznajomy. I żebym cię tu więcej nie widział.}{Lepiej będzie, jeśli opuścisz to miejsce, o nieznajoma. I żebym cię tu więcej nie widział.}{}{}{}{re -5}
+{38}{E:}{}{5}{}{0}{}
+{39}{Nazywa się Daniel McPherson. Jest mistrzem w konstruowaniu wszelkiej maści pułapek. To królewski doradca do spraw zabezpieczeń i osoba wyjątkowo zapracowana. Jeśli interesuje cię robienie pułapek, możesz odwiedzić pana McPhersona. Jak już wcześniej wspomniałem, schwytał Morgana w jedną ze swych pułapek. Teraz Morgan siedzi za kratkami, odcięty od całego świata, my zaś mamy pewność, że nie grozi nam już ten złodziej.}{Nazywa się Daniel McPherson. Jest mistrzem w konstruowaniu wszelkiej maści pułapek. To królewski doradca do spraw zabezpieczeń i osoba wyjątkowo zapracowana. Jeśli interesuje cię robienie pułapek, możesz odwiedzić pana McPhersona. Jak już wcześniej wspomniałem, schwytał Morgana w jedną ze swych pułapek. Teraz Morgan siedzi za kratkami, odcięty od całego świata, my zaś mamy pewność, że nie grozi nam już ten złodziej.}{}{}{}{}
+{40}{Zamknięto go w izolatce?}{}{5}{}{23}{}
+{41}{E:}{}{5}{}{0}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+

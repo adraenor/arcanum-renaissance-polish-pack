@@ -1,0 +1,177 @@
+{1}{Przepraszam pana. Nie mogłem nie zauważyć, że wyszedł pan właśnie z biura pana Edwarda Willoughsby'ego, przewodniczącego Rady Przemysłowej. To musiała być ważna sprawa...}{Przepraszam panią. Nie mogłem nie zauważyć, że wyszła pani właśnie z biura pana Edwarda Willoughsby'ego, przewodniczącego Rady Przemysłowej. To musiała być ważna sprawa...}{}{}{}{gf2746 1}
+{2}{Tak... w rzeczy samej.}{}{5}{}{11}{}
+{3}{A kim jesteś, że zadajesz takie pytania?}{}{5}{}{16}{}
+{4}{Proszę się zająć WŁASNYMI sprawami i zostawić mnie w spokoju...}{}{5}{}{27}{}
+{6}{Eee... tak! On nie chcieć gadać ze mną...}{}{-4}{}{176}{}
+{7}{E:}{}{1}{}{0}{lf7 1, fl 9}
+{9}{Miłego dnia życzę.  Może jeszcze tu wrócisz i będziemy mogli kontynuować naszą rozmowę...}{Miłego dnia życzę.  Może jeszcze tu wrócisz i będziemy mogli kontynuować naszą rozmowę...}{}{}{}{}
+{11}{Nie mam co do tego wątpliwości. Pan Willoughsby ma dużą władzę i jego wpływy sięgają daleko.  Nigdy nie wiadomo, do czego zmierzają ludzie tacy jak on...}{Nie mam co do tego wątpliwości. Pan Willoughsby ma dużą władzę i jego wpływy sięgają daleko.  Nigdy nie wiadomo, do czego zmierzają ludzie tacy jak on...}{}{}{}{}
+{12}{Co dokładnie pan sugeruje?}{}{5}{}{33}{}
+{13}{Tak, władza ma skłonność do psucia większości ludzi...}{}{5}{}{43}{re +5}
+{14}{Wolę, żebyś nie mówił w ten sposób o panu Willoughsbym...}{}{5}{}{56}{}
+{16}{Ja... och, jestem tylko zatroskanym obywatelem. Wiem, że pan Willoughsby jest zaangażowany w znaczną część spraw naszego pięknego miasta, więc za swój obowiązek uważam wiedzieć, co robi. I z kim rozmawia...}{Ja... och, jestem tylko zatroskanym obywatelem. Wiem, że pan Willoughsby jest zaangażowany w znaczną część spraw naszego pięknego miasta, więc za swój obowiązek uważam wiedzieć, co robi. I z kim rozmawia...}{}{}{}{}
+{17}{Nie odpowiedziałeś na moje pytanie.  Kim jesteś?}{}{5}{}{21}{}
+{18}{Rozumiem. A w czym dokładnie tkwi tutaj PAŃSKI interes?}{}{5}{}{21}{}
+{19}{Cóż, nie lubię, gdy ktoś mnie nagabuje.  Zostaw mnie w spokoju.}{}{5}{}{0}{lf7 1, fl 9}
+{21}{Jak już powiedziałem, należę do grupy zainteresowanych obywateli, którzy pracują dla osiągnięcia wspólnego celu.  Pan Willoughsby ma dużą władzę i jego wpływy sięgają daleko.  Nigdy nie wiadomo, do czego zmierzają ludzie tacy jak on...}{Jak już powiedziałem, należę do grupy zatroskanych obywateli, którzy pracują dla osiągnięcia wspólnego celu. Pan Willoughsby ma wielką władzę i dalekosiężne wpływy. Nigdy nie wiadomo, w co angażują się ludzie tacy jak on...}{}{}{}{}
+{22}{Co właściwie pan insynuuje?}{}{5}{}{33}{}
+{23}{Tak, władza ma tendencję do demoralizowania większości ludzi...}{}{5}{}{43}{}
+{24}{Wolę, żebyś nie mówił w ten sposób o panu Willoughsby'm...}{}{5}{}{56}{}
+{25}{Pytam po raz ostatni. KIM JESTEŚ?}{}{5}{}{27}{}
+{27}{Nie ma powodu do złości, przyjacielu. To tylko rozmowa dwóch mężczyzn, podobna do tej, którą odbyłeś z panem Willoughsby'm. Choć zapewne mniej ciekawa... Z ludźmi takimi jak on nigdy nie wiadomo, w co się angażują ani o czym rozmawiają...}{Nie ma powodu do złości, przyjaciółko. To tylko rozmowa dwojga ludzi, podobna do tej, którą odbyłaś z panem Willoughsby'm. Choć zapewne mniej ciekawa... Z ludźmi takimi jak on nigdy nie wiadomo, w co się angażują ani o czym rozmawiają...}{}{}{}{}
+{28}{Co właściwie pan insynuuje?}{}{5}{}{33}{}
+{29}{Wolę, żebyś nie mówił w ten sposób o panu Willoughsby'm...}{}{5}{}{56}{}
+{30}{Nie będę powtarzać.  Zostaw mnie w spokoju, albo popamiętasz...}{}{5}{}{0}{lf7 1, fl 9}
+{31}{Bez urazy, ale naprawdę muszę już iść.}{}{5}{}{0}{lf7 1, fl 9}
+{33}{Nic, nic. Chodzi o to, że mężczyzna może rozmawiać z panem Willoughsby'm, a ten może coś powiedzieć, i nim się pan obejrzy, jest pan zamieszany w coś, czego do końca nie rozumie. Może w coś natury politycznej. Rozumie pan, o czym mówię?}{Nic, nic. Chodzi o to, że ktoś może rozmawiać z panem Willoughsby'm, a ten może coś powiedzieć, i nim się pani obejrzy, jest pani zamieszana w coś, czego do końca nie rozumie. Rozumie pani, o czym mówię?}{}{}{}{}
+{34}{Nie rozumiem, o czym mówisz. [Kłamstwo.]}{}{5}{qa1098 1}{56}{}
+{35}{Chodzi ci może o negocjacje z Kaladonem?}{}{5}{qa1098 1}{46}{re +5}
+{36}{Nie.  Mam wrażenie, że pleciesz dyrdymały.}{}{5}{qb1098 1}{39}{}
+{37}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf7 1, fl 9}
+{39}{Naprawdę? [Wydaje się, że ci wierzy.] Cóż, może jesteś rozsądnym mężczyzną. Angażowanie się w sprawy pana Willoughsby'ego może nie być najroztropniejszym postępkiem...}{Naprawdę? [Wydaje się, że ci wierzy.] Cóż, może jesteś rozsądną kobietą. Angażowanie się w sprawy pana Willoughsby'ego może nie być najroztropniejszym postępkiem...}{}{}{}{}
+{40}{Może zechciałbyś mi wyjaśnić, o czym mówisz?}{}{5}{}{61}{}
+{41}{Wolę dłużej już z tobą nie rozmawiać.  Do widzenia.}{}{5}{}{0}{lf7 1, fl 9}
+{43}{Tak.  [Mężczyzna uśmiecha się, widać, że twoja odpowiedź go ucieszyła.]  To najprawdziwsza prawda.  Zaś władza w rękach głupców jest jeszcze bardziej niebezpieczna.  Tak, w rzeczy samej...}{Tak.  [Mężczyzna uśmiecha się, widać, że twoja odpowiedź go ucieszyła.]  To najprawdziwsza prawda.  Zaś władza w rękach głupców jest jeszcze bardziej niebezpieczna.  Tak, w rzeczy samej...}{}{}{}{}
+{44}{Co właściwie pan insynuuje?}{}{5}{}{33}{}
+{46}{Widzisz... wszedłeś do kancelarii pana Willoughsby'ego zaledwie przed chwilą, a już zostałeś wtajemniczony w delikatne sprawy wagi państwowej.  Nie żebym nie doceniał twojej prostolinijności, mój przyjacielu.  Ale czy nie wydaje ci się to odrobinę dziwne?}{Widzisz... weszłaś do kancelarii pana Willoughsby'ego zaledwie przed chwilą, a już zostałaś wtajemniczona w delikatne sprawy wagi państwowej.  Nie żebym nie doceniał twojej prostolinijności, przyjaciółko.  Ale czy nie wydaje ci się to odrobinę dziwne?}{}{}{}{}
+{47}{Tak... to rzeczywiście wydaje się trochę dziwne...}{}{5}{}{61}{}
+{48}{Przepraszam... jak się pan przedstawił?}{}{5}{}{64}{}
+{49}{Wcale nie wydaje mi się to dziwne.}{}{5}{}{52}{}
+{50}{Chyba najlepiej zrobię, jeśli już sobie pójdę...}{}{5}{}{0}{lf7 1, fl 9}
+{52}{To ciekawe, przyjacielu.  Chodzi mi o to, że dopiero co pojawiłeś się w Tarancie, jesteś tu obcy, a już rozważasz rolę negocjatora pomiędzy dwoma najpotężniejszymi królestwami w całym Arcanum.  Nie wiem, skąd pochodzisz, drogi panie, ale tam, skąd ja pochodzę nazywamy to dziwnym i nie mamy co do tego wątpliwości...}{To ciekawe, przyjaciółko.  Chodzi mi o to, że dopiero co pojawiłaś się w Tarancie, jesteś tu obca, a już rozważasz rolę negocjatora pomiędzy dwoma najpotężniejszymi królestwami w całym Arcanum.  Nie wiem, skąd pochodzisz, droga pani, ale tam, skąd ja pochodzę nazywamy to dziwnym i nie mamy co do tego wątpliwości...}{}{}{}{}
+{53}{Może masz rację. Jak się przedstawiłeś?}{}{5}{}{64}{}
+{54}{Odchodzę. Żegnam pana...}{}{5}{}{0}{lf7 1, fl 9}
+{56}{Hmm. Bardzo bronisz pana Willoughsby'ego, nieprawdaż? Może macie jakiś wspólny sekret? Coś, czego reszta społeczeństwa nie powinna się dowiedzieć? Tak mi się wydaje...}{Hmm. Bardzo bronisz pana Willoughsby'ego, nieprawdaż? Może macie jakiś wspólny sekret? Coś, czego reszta społeczeństwa nie powinna się dowiedzieć? Tak mi się wydaje...}{}{}{}{}
+{57}{Proszę bardzo.  Rozmawialiśmy o wstąpieniu Kaladonu do Zjednoczonego Królestwa.}{}{5}{qa1098 1}{46}{}
+{58}{Przepraszam... jak się pan przedstawił?}{}{5}{}{64}{}
+{59}{Nie zamierzam kontynuować tej konwersacji...}{}{5}{}{0}{lf7 1, fl 9}
+{61}{Mądry jest ten, kto patrzy na to, co ma przed oczyma.  Możliwe, że ty i ja mamy więcej wspólnego, niż mógłbyś przypuszczać, przyjacielu...}{Mądra kobieta dostrzega to, co ma przed oczyma. Możliwe, że mamy więcej wspólnego, niż mogłabyś przypuszczać, przyjaciółko...}{}{}{}{}
+{62}{Być może. Kim pan jest?}{}{5}{}{64}{}
+{64}{Nazywam się Heinrich.  Heinrich Jenks.  Reprezentuję grupę zaniepokojonych obywateli, zarówno stąd, z Tarantu, jak i z zagranicy.  Swoim celem uczyniliśmy... uważne przyglądanie się strukturom władzy politycznej w Zjednoczonym Królestwie i dbanie, aby pracowały one dla osiągnięcia celów służących wszystkim...}{Nazywam się Heinrich.  Heinrich Jenks.  Reprezentuję grupę zaniepokojonych obywateli, zarówno stąd, z Tarantu, jak i z zagranicy.  Swoim celem uczyniliśmy... uważne przyglądanie się strukturom władzy politycznej w Zjednoczonym Królestwie i dbanie, aby pracowały one dla osiągnięcia celów służących wszystkim...}{}{}{}{}
+{65}{Czy mam rozumieć, że sądzisz, iż pan Willoughsby tego nie robi?}{}{5}{}{67}{}
+{67}{Można by tak to ująć, przyjacielu.  Wiem, że obecnie zajmuje się negocjacjami z Kaladonem i że BARDZO zależy mu na tym, żeby zapewnić im członkostwo w Zjednoczonym Królestwie.  Sądzę, że zależy mu na tym bardziej niż na czymkolwiek innym, włączając w to interes tych, których ma reprezentować.  Martwi mnie to...}{Można by tak to ująć, przyjaciółko.  Wiem, że obecnie zajmuje się negocjacjami z Kaladonem i że BARDZO zależy mu na tym, żeby zapewnić im członkostwo w Zjednoczonym Królestwie.  Sądzę, że zależy mu na tym bardziej niż na czymkolwiek innym, włączając w to interes tych, których ma reprezentować.  Martwi mnie to...}{}{}{}{}
+{68}{Czy twierdzisz, że członkostwo Kaladonu w Zjednoczonym Królestwie to zły pomysł?}{}{5}{}{76}{}
+{69}{A może to TWOJE interesy powinny budzić tutaj wątpliwości?}{}{5}{}{72}{re -10}
+{70}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{72}{[Jego twarz robi się nienaturalnie spokojna.] Czy kwestionuje pan mój patriotyzm? Radzę nigdy, przenigdy więcej tego nie robić...}{[Jego twarz robi się nienaturalnie spokojna.] Czy kwestionuje pani mój patriotyzm? Radzę nigdy, przenigdy więcej tego nie robić...}{}{}{}{}
+{73}{Oczywiście, że nie, proszę pana. Proszę mówić dalej...}{}{5}{}{76}{re +5}
+{74}{Przynosisz wstyd swojemu królestwu.}{}{5}{0}{}{co, fl 216}
+{76}{Przyjrzyjmy się faktom, proszę pana. Tarant wraz ze Zjednoczonym Królestwem stanowi najpotężniejsze królestwo w całym Arcanum. Mamy zasoby naturalne, żeglugę i koleje oraz najbardziej stabilne zaplecze przemysłowe spośród wszystkich miast świata. Znaczna część naszego bogactwa pochodzi z podatków i ceł pobieranych kosztem miast takich jak Kaladon...}{Przyjrzyjmy się faktom, proszę pani. Tarant wraz ze Zjednoczonym Królestwem stanowi najpotężniejsze królestwo w całym Arcanum. Mamy zasoby naturalne, żeglugę i koleje oraz najbardziej stabilne zaplecze przemysłowe spośród wszystkich miast świata. Znaczna część naszego bogactwa pochodzi z podatków i ceł pobieranych kosztem miast takich jak Kaladon...}{}{}{}{}
+{77}{Więc?  Do czego zmierzasz?}{}{5}{}{80}{}
+{78}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{80}{Więc?  Więc pan Willoughsby i jego poplecznicy w radzie w rzeczywistości odbierają Tarantowi ogromne źródło potęgi i bogactwa przez umożliwienie królestwom takim jak Kaladon wstąpienia do Zjednoczonego Królestwa.  Kaladon jest od nas zależny, jeżeli chodzi o drewno i technologię... jeżeli pozwoli mu się przyłączyć do Zjednoczonego Królestwa, wówczas stracimy tę przewagę!}{Więc?  Więc pan Willoughsby i jego poplecznicy w radzie w rzeczywistości odbierają Tarantowi ogromne źródło potęgi i bogactwa przez umożliwienie królestwom takim jak Kaladon wstąpienia do Zjednoczonego Królestwa.  Kaladon jest od nas zależny, jeżeli chodzi o drewno i technologię... jeżeli pozwoli mu się przyłączyć do Zjednoczonego Królestwa, wówczas stracimy tę przewagę!}{}{}{}{}
+{81}{Hmm.  Widzę, o co ci chodzi...}{}{5}{}{93}{}
+{82}{Ale chwileczkę! Zyskamy też sojusznika wojskowego... zmniejszymy wydatki na obronę!}{}{5}{}{85}{}
+{83}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{85}{Tak, lecz oni także!  Widzisz, Kaladon nie traci nic wstępując do Zjednoczonego Królestwa, a zyskuje więcej czasu, aby umocnić swoją pozycję w nowej erze.  Tarant wcześnie wstąpił na drogę rozwoju technologicznego i zbiera teraz tego plony.  Jeżeli Kaladon dostanie taką samą szansę, to niechybnie prędzej czy później także stanie się potęgą...}{Tak, lecz oni także!  Widzisz, Kaladon nie traci nic wstępując do Zjednoczonego Królestwa, a zyskuje więcej czasu, aby umocnić swoją pozycję w nowej erze.  Tarant wcześnie wstąpił na drogę rozwoju technologicznego i zbiera teraz tego plony.  Jeżeli Kaladon dostanie taką samą szansę, to niechybnie prędzej czy później także stanie się potęgą...}{}{}{}{}
+{86}{Ale skoro będą naszymi sojusznikami, to nie mamy się czym martwić...}{}{5}{}{89}{}
+{87}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{89}{[Spogląda na ciebie przeciągle.]  Czy naprawdę tak bardzo wierzysz w ludzką naturę, przyjacielu?  Czy sądzisz, że takie potężne, ambitne królestwo jak Kaladon będzie długo znosić zwierzchnictwo Zjednoczonego Królestwa?  W ciągu zaledwie kilku lat jego siła dorówna potędze Tarantu, a wtedy wybuchnie wojna...}{[Spogląda na ciebie przeciągle.]  Czy naprawdę tak bardzo wierzysz w ludzką naturę, przyjaciółko?  Czy sądzisz, że takie potężne, ambitne królestwo jak Kaladon będzie długo znosić zwierzchnictwo Zjednoczonego Królestwa?  W ciągu zaledwie kilku lat jego siła dorówna potędze Tarantu, a wtedy wybuchnie wojna...}{}{}{}{}
+{90}{Chwileczkę. Dlaczego Willoughsby miałby tego nie dostrzegać?}{}{5}{}{93}{}
+{91}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{93}{Nie zrozum mnie źle, przyjacielu.  To ludzie tacy jak Willoughsby sprawili, że Tarant jest tym, czym jest obecnie.  Ludzie mający wizję i odwagę, by zrobić wszystko, co konieczne, aby tę wizję urzeczywistnić.  Tarant nie zawsze był tak potężny, a zbudowanie tej potęgi drogo kosztowało...}{Nie zrozum mnie źle, przyjaciółko.  To ludzie tacy jak Willoughsby sprawili, że Tarant jest tym, czym jest obecnie.  Ludzie mający wizję i odwagę, by zrobić wszystko, co konieczne, aby tę wizję urzeczywistnić.  Tarant nie zawsze był tak potężny, a zbudowanie tej potęgi drogo kosztowało...}{}{}{}{}
+{94}{Drogo kosztowało?  O co ci chodzi?}{}{5}{}{98}{}
+{95}{Skoro Willoughsby to uczynił, to dlaczego kwestionujesz jego obecne poczynania?}{}{5}{}{102}{}
+{96}{Myślę, że wystarczy mi już słuchania, proszę pana. Żegnam...}{}{5}{}{0}{lf8 1, fl 9}
+{98}{To inna historia, nie czas teraz na nią. I nie mnie ją opowiadać, proszę pana. Powiedzmy tylko, że tarancka monarchia była jedną z ofiar wizji Rady Przemysłowej. Jak na każdej wojnie, były ofiary...}{To inna historia, nie czas teraz na nią. I nie mnie ją opowiadać, proszę pani. Powiedzmy tylko, że tarancka monarchia była jedną z ofiar wizji Rady Przemysłowej. Jak na każdej wojnie, były ofiary...}{}{}{}{}
+{99}{Skoro szanujesz pana Willoughsby'ego, to dlaczego kwestionujesz jego obecne poczynania?}{}{5}{}{102}{}
+{100}{Co Willoughsby miałby zyskać na tych negocjacjach?}{}{5}{lf1 1}{106}{}
+{102}{Władza wyczynia z ludźmi dziwne rzeczy, przyjacielu. To patriotyzm stworzył Tarant, ale obawiam się, że obecnie jego siłą napędową jest chciwość. Willoughsby może zarobić krocie, jeżeli Kaladon przyłączy się do Zjednoczonego Królestwa. Pamiętaj, że jest przede wszystkim biznesmenem, a dopiero później politykiem...}{Władza wyczynia z ludźmi dziwne rzeczy, przyjaciółko. To patriotyzm stworzył Tarant, ale obawiam się, że obecnie jego siłą napędową jest chciwość. Willoughsby może zarobić krocie, jeżeli Kaladon przyłączy się do Zjednoczonego Królestwa. Pamiętaj, że jest przede wszystkim biznesmenem, a dopiero później politykiem...}{}{}{}{lf1 1}
+{103}{Co dokładnie miałby zyskać?}{}{5}{}{106}{}
+{104}{Powiedziałeś, że zbudowanie potęgi Tarantu drogo kosztowało...}{}{5}{}{98}{}
+{106}{Koncesje na produkcję, ulgi podatkowe... Kaladon zrobiłby niemal wszystko dla biznesmena mającego władzę, by doprowadzić do tego porozumienia, nie sądzisz?}{Koncesje na produkcję, ulgi podatkowe... Kaladon zrobiłby niemal wszystko dla biznesmena mającego władzę, by doprowadzić do tego porozumienia, nie sądzisz?}{}{}{}{}
+{107}{Być może. Co więc pańskim zdaniem należałoby uczynić, panie Jenks?}{}{5}{}{110}{}
+{108}{Chyba wystarczy mi już tego, co słyszę, proszę pana. Do widzenia...}{}{5}{}{0}{lf8 1, fl 9}
+{110}{[Uśmiecha się.] Widzisz? Dwaj nieznający się nawet mężczyźni mogą odbyć logiczną, racjonalną rozmowę i zanim się spostrzeżesz, coś już zostaje zrobione. Coś dobrego, zauważ, koniecznego. Coś, co uczyniło to miasto wielkim...}{[Uśmiecha się.] Widzisz? Dwie nieznające się nawet osoby mogą odbyć logiczną, racjonalną rozmowę i zanim się spostrzeżesz, coś już zostaje zrobione. Coś dobrego, zauważ, koniecznego. Coś, co uczyniło to miasto wielkim...}{}{}{}{}
+{111}{Nie usłyszałeś jeszcze ode mnie żadnego zobowiązania, Jenks.}{}{5}{}{115}{re -5}
+{112}{Chętnie zrobię, cokolwiek będzie konieczne dla dobra tego miasta...}{}{5}{}{119}{re +10}
+{113}{Chyba wystarczy mi już tego, co słyszę, proszę pana. Do widzenia...}{}{5}{}{0}{lf8 1, fl 9}
+{115}{Czy powiedziałem, że się do czegoś zobowiązałeś?  To było tylko spostrzeżenie, drogi panie.  To niezwykłe, jak wielkie rzeczy mogą wyniknąć z tak mało znaczących spotkań, nie sądzisz?}{Czy powiedziałem, że się do czegoś zobowiązałaś?  To było tylko spostrzeżenie, droga pani.  To niezwykłe, jak wielkie rzeczy mogą wyniknąć z tak mało znaczących spotkań, nie sądzisz?}{}{}{}{}
+{116}{Powiedz mi więc, co masz na myśli, Jenks...}{}{5}{}{119}{re +5}
+{117}{Chyba wystarczy mi już tego, co słyszę, proszę pana. Do widzenia...}{}{5}{}{0}{lf8 1, fl 9}
+{119}{Dobrze, dobrze. [Ścisza głos.] Przede wszystkim... przyjąłeś czy nie rolę mediatora w negocjacjach pomiędzy Kaladonem a Zjednoczonym Królestwem?}{Dobrze, dobrze. [Ścisza głos.] Przede wszystkim... przyjęłaś czy nie rolę mediatorki w negocjacjach pomiędzy Kaladonem a Zjednoczonym Królestwem?}{}{}{}{}
+{120}{Nigdy o niej nie wspomniano...}{}{5}{qu1098 0}{126}{}
+{121}{Moja dobrowolnie zgłoszona kandydatura na to stanowisko została odrzucona...}{}{5}{qu1098 1, gf2217 1}{129}{}
+{122}{Nie, jeszcze nie...}{}{5}{qu1098 1, gf2217 0}{126}{}
+{123}{Tak... z mojej strony jest już zgoda.}{}{5}{qu1098 2}{132}{}
+{124}{Nie... nie ma jeszcze mojej zgody. [Kłamstwo.]}{}{5}{qu1098 2}{126}{}
+{126}{Rozumiem.  Cóż, jeżeli będziesz miał okazję porozmawiać z nim ponownie, spróbuj przekonać go, aby powierzył ci tę misję.  Będziesz musiał wykazać się charyzmą i krasomówstwem... Willoughsby wie, jak dobierać pracowników.  Ale zdobycie tej posady będzie poważnym ułatwieniem w dokonaniu tego, czego trzeba dokonać...}{Rozumiem.  Cóż, jeżeli będziesz miała okazję porozmawiać z nim ponownie, spróbuj przekonać go, aby powierzył ci tę misję.  Będziesz musiała wykazać się charyzmą i krasomówstwem... Willoughsby wie, jak dobierać pracowników.  Ale zdobycie tej posady będzie poważnym ułatwieniem w dokonaniu tego, czego trzeba dokonać...}{}{}{}{lf2 1}
+{127}{A to jest...?}{}{5}{}{135}{}
+{129}{Rozumiem.  Cóż, to nie jest problem, z którym nie mielibyśmy dać sobie rady.  Chociaż ułatwiłoby to znacząco dokonanie tego, czego trzeba dokonać...}{Rozumiem.  Cóż, to nie jest problem, z którym nie mielibyśmy dać sobie rady.  Chociaż ułatwiłoby to znacząco dokonanie tego, czego trzeba dokonać...}{}{}{}{lf3 1}
+{130}{A to jest...?}{}{5}{}{135}{}
+{132}{Tak?  To doskonale, mój przyjacielu.  Po prostu doskonale.  Nawet nie masz pojęcia, jakim to będzie dla ciebie ułatwieniem w dokonaniu tego, czego trzeba dokonać...}{Tak?  To doskonale, moja przyjaciółko.  Po prostu doskonale.  Nawet nie masz pojęcia, jakim to będzie dla ciebie ułatwieniem w dokonaniu tego, czego trzeba dokonać...}{}{}{}{lf4 1}
+{133}{A to jest...?}{}{5}{}{135}{}
+{135}{Dokonanie zamachu na kaladońskiego króla, Farada.}{Dokonanie zamachu na kaladońskiego króla, Farada.}{}{}{}{gf2218 1}
+{136}{Nadal słucham, Jenks...}{}{5}{lf2 1}{142}{}
+{137}{Nadal słucham, Jenks...}{}{5}{lf3 1}{142}{}
+{138}{Nadal słucham, Jenks...}{}{5}{lf4 1}{142}{}
+{139}{Co?  To mi w ogóle nie przyszło do głowy... odchodzę natychmiast!}{}{5}{}{}{co, fl 222}
+{142}{Tak... od razu wiedziałem, że jesteś patriotą.  Bardzo potrzeba nam takich, jak ty... Los Tarantu jest w twoich rękach.  Najpierw powinieneś spróbować nakłonić Willoughsby'ego, aby mianował cię negocjatorem...}{Tak... od razu wiedziałem, że jesteś patriotką.  Bardzo potrzeba nam takich, jak ty... Los Tarantu jest w twoich rękach.  Najpierw powinnaś spróbować nakłonić Willoughsby'ego, aby mianował cię negocjatorem...}{}{}{}{}
+{143}{A jeżeli dostanę tę posadę, to co?}{}{5}{lf2 1}{147}{}
+{144}{Przecież już wiesz, że nie udało mi się dostać tej posady...}{}{5}{lf3 1}{229}{}
+{145}{Już mi się to udało.  W czym ma mi to pomóc...?}{}{5}{lf4 1}{147}{}
+{147}{Dzięki temu uzyskasz dostęp do pewnych części zamku, które byłyby dla ciebie niedostępne, gdybyś nie był specjalnym wysłannikiem Tarantu.  Takich, jak na przykład kuchnie...}{Dzięki temu uzyskasz dostęp do pewnych części zamku, które byłyby dla ciebie niedostępne, gdybyś nie była specjalną wysłanniczką Tarantu.  Takich, jak na przykład kuchnie...}{}{}{}{}
+{148}{Czy mam tam się z kimś spotkać?}{}{5}{}{151}{}
+{151}{Tak.  Z mężczyzną imieniem Vernon.  On przekaże ci dalsze instrukcje.}{Tak.  Z mężczyzną imieniem Vernon.  On przekaże ci dalsze instrukcje.}{}{}{}{}
+{152}{A co, jeśli nie dostanę tej posady?}{}{5}{lf4 0}{155}{}
+{153}{A jeżeli zabójstwo Jego Wysokości powiedzie mi się, to co dalej?}{}{5}{lf4 1}{163}{}
+{155}{Wówczas masz spotkać się z mężczyzną zwanym Bullors w kaladońskich dokach.  Będzie tam na ciebie czekał.  Pomoże ci dostać się do zamku, gdzie będziesz miał dostęp do kuchni, a tam do pana Vernona.  Zrozumiałeś wszystko?}{Wówczas masz spotkać się z mężczyzną zwanym Bullors w kaladońskich dokach.  Będzie tam na ciebie czekał.  Pomoże ci dostać się do zamku, gdzie będziesz miała dostęp do kuchni, a tam do pana Vernona.  Zrozumiałaś wszystko?}{}{}{}{}
+{156}{Jasno i wyraźnie.}{}{5}{}{163}{}
+{157}{Zechciej mi to wszystko powtórzyć raz jeszcze...}{}{5}{}{159}{}
+{159}{Dobrze. Jeżeli zostaniesz mianowany mediatorem w negocjacjach, podążysz do zamku, wejdziesz do królewskich kuchni i spotkasz się z mężczyzną imieniem Vernon, aby otrzymać instrukcje. Jeżeli nie dostaniesz tej posady, spotkaj się w kaladońskich dokach z mężczyzną zwanym Bullors, który pomoże ci dostać się do zamku. Stamtąd będziesz miał dostęp do kuchni i pana Vernona. Zrozumiałeś?}{Dobrze. Jeżeli zostaniesz mianowana mediatorką w negocjacjach, podążysz do zamku, wejdziesz do królewskich kuchni i spotkasz się z mężczyzną imieniem Vernon, aby otrzymać instrukcje. Jeżeli nie dostaniesz tej posady, spotkaj się w kaladońskich dokach z mężczyzną zwanym Bullors, który pomoże ci dostać się do zamku. Stamtąd będziesz miała dostęp do kuchni i pana Vernona. Zrozumiałaś?}{}{}{}{}
+{160}{Jasno i wyraźnie.}{}{5}{}{163}{}
+{161}{Przejdźmy przez to jeszcze raz...}{}{5}{}{159}{}
+{163}{Jeżeli zamach na Króla Farada się powiedzie, wówczas wróć do Tarantu i spotkaj się ze mną w Tawernie u Granta.  Z pewnością wieści o tym dotrą do mnie wcześnie i będę tam na ciebie czekał codziennie, dopóki nie wrócisz.  Za swoje poświęcenie otrzymasz nie mniej niż 20 000 sztuk złota.  Zgadzasz się?}{Dobrze.  Jeżeli zamach na Króla Farada się powiedzie, wówczas wróć do Tarantu i spotkaj się ze mną w Tawernie u Granta.  Z pewnością wieści o tym dotrą do mnie wcześnie i będę tam na ciebie czekał codziennie, dopóki nie wrócisz.  Za swoje poświęcenie otrzymasz nie mniej niż 20 000 sztuk złota.  Zgadzasz się?}{}{}{}{qu1104 1}
+{164}{Zgadzam się.}{}{5}{lf2 1}{170}{qu1104 2, ru 2143, gf2222 1}
+{165}{Zgadzam się.}{}{5}{lf3 1}{170}{qu1104 2, ru 2144, gf2222 1}
+{166}{Zgadzam się.}{}{5}{lf4 1}{170}{qu1104 2, ru 2142, gf2222 1}
+{167}{Nie jestem szpiegiem, durniu! Zginiesz za swoje zdradzieckie czyny!}{}{5}{}{}{co, fl 220}
+{168}{Przemyślę to i przyjdę ponownie...}{}{5}{}{173}{}
+{170}{Doskonale. Nie będziemy już o tym rozmawiać, choć pozostanę tutaj i będę obserwował Willoughsby'ego, dopóki nie wyruszy pan do Kaladonu. Żegnam pana...}{Doskonale. Nie będziemy już o tym rozmawiać, choć pozostanę tutaj i będę obserwował Willoughsby'ego, dopóki nie wyruszy pani do Kaladonu. Żegnam, proszę pani...}{}{}{}{}
+{171}{E:}{}{5}{}{-11}{lf5 1}
+{173}{Nie zastanawiaj się nad tym zbyt długo, przyjacielu.  Taka szansa trafia się tylko raz w życiu.  Jeżeli się zdecydujesz, przyjdź i mi o tym powiedz...}{Nie zastanawiaj się nad tym zbyt długo, przyjaciółko.  Taka szansa trafia się tylko raz w życiu.  Jeżeli się zdecydujesz, przyjdź i mi o tym powiedz...}{}{}{}{}
+{174}{E:}{}{5}{}{-11}{lf6 1}
+{176}{[Jenks spogląda na ciebie ze współczuciem.] Widzę, że pan Willoughsby nie potrafi ocenić odwagi ani charakteru. Bardzo mi przykro, że tak pana potraktował...}{[Jenks spogląda na ciebie ze współczuciem.] Widzę, że pan Willoughsby nie potrafi ocenić odwagi ani charakteru. Bardzo mi przykro, że tak panią potraktował...}{}{}{}{}
+{177}{Eee... dzięki!  Ty pogadać?}{}{-4}{}{180}{}
+{178}{E:}{}{-4}{}{0}{}
+{180}{Ależ oczywiście, że tak!  Wiesz, to piękne miasto zostało zbudowane przez osoby takie jak ty... zbudowano je na ich nadziejach, marzeniach i ciężkiej pracy.  Być może pan Willoughsby już o tym zapomniał...}{Ależ oczywiście, że tak!  Wiesz, to piękne miasto zostało zbudowane przez osoby takie jak ty... zbudowano je na ich nadziejach, marzeniach i ciężkiej pracy.  Być może pan Willoughsby już o tym zapomniał...}{}{}{}{}
+{181}{No!  Ja lubić to miasto!  Dobre miasto!}{}{-4}{}{184}{}
+{182}{E:}{}{-4}{}{0}{}
+{184}{Oczywiście, że tak. Któżby go nie lubił?  A ludzie tacy jak pan Willoughsby próbują je zniszczyć!  Zrobić z niego złe miejsce!}{Oczywiście, że tak. Któżby go nie lubił?  A ludzie tacy jak pan Willoughsby próbują je zniszczyć!  Zrobić z niego złe miejsce!}{}{}{}{}
+{185}{Co?  O czym ty gadać?}{}{-4}{}{188}{}
+{186}{E:}{}{-4}{}{0}{}
+{188}{Cóż, nie wchodząc w szczegóły, pan Willoughsby rozmawia z Kaladonem o jego przystąpieniu do Zjednoczonego Królestwa... wiesz, co to jest?}{Cóż, nie wchodząc w szczegóły, pan Willoughsby rozmawia z Kaladonem o jego przystąpieniu do Zjednoczonego Królestwa... wiesz, co to jest?}{}{}{}{}
+{189}{Eee... nie, chyba nie...}{}{-4}{}{191}{}
+{191}{Cóż, to związek miast współpracujących, by Arcanum było dobrym miejscem. Ale Kaladon to złe miasto i sądzę, że nie powinno być częścią Zjednoczonego Królestwa. Myślę, że doprowadzi je do upadku, a może nawet wyrządzi krzywdę Tarantowi...}{Cóż, to związek miast współpracujących, by Arcanum było dobrym miejscem. Ale Kaladon to złe miasto i sądzę, że nie powinno być częścią Zjednoczonego Królestwa. Myślę, że doprowadzi je do upadku, a może nawet wyrządzi krzywdę Tarantowi...}{}{}{}{}
+{192}{Och!  Dobra!  Jak my ich zatrzymać?}{}{-4}{}{195}{}
+{193}{E:}{}{-4}{}{0}{}
+{195}{Wiedziałem że jesteś porządny!  Że jesteś dzielny!  Musisz udać się do Kaladonu i zabić Króla, przez co nie będą chcieli zostać częścią Zjednoczonego Królestwa!  I nie będą nigdy mogli zrobić Tarantowi nic złego.  Jeżeli to zrobisz, to dam ci aż 5000 złotych monet!}{Wiedziałem że jesteś porządna!  Że jesteś dzielna!  Musisz udać się do Kaladonu i zabić Króla, przez co nie będą chcieli zostać częścią Zjednoczonego Królestwa!  I nie będą nigdy mogli zrobić Tarantowi nic złego.  Jeżeli to zrobisz, to dam ci aż 5000 złotych monet!}{}{}{}{qu1104 1}
+{196}{O rany!  Duża pieniondz!  Ja zrobić!  Ja zrobić!}{}{-4}{}{202}{qu1104 2, gf2222 1}
+{197}{Uch... ja nie wiedzieć.  Ja jeszcze pomyśleć...}{}{-4}{}{199}{}
+{199}{Nie zastanawiaj się zbyt długo, przyjacielu! Potrzebujemy pomocy takich osób jak ty! Proszę, zdecyduj się szybko!}{Nie zastanawiaj się zbyt długo, przyjaciółko! Potrzebujemy pomocy takich osób jak ty! Proszę, zdecyduj się szybko!}{}{}{}{}
+{200}{E:}{}{-4}{}{-11}{lf6 1}
+{202}{Doskonale!  Oto co musisz zrobić.  Spotkaj się z mężczyzną zwanym Bullors w kaladońskich dokach.  On zabierze cię do zamku.  Gdy już będziesz w środku, znajdź w kuchniach mężczyznę imieniem Vernon.  On przekaże ci dalsze instrukcje.}{Doskonale!  Oto co musisz zrobić.  Spotkaj się z mężczyzną zwanym Bullors w kaladońskich dokach.  On zabierze cię do zamku.  Gdy już będziesz w środku, znajdź w kuchniach mężczyznę imieniem Vernon.  On przekaże ci dalsze instrukcje.  Zrozumiałaś wszystko?}{}{}{}{ru 2144}
+{203}{Dobra...}{}{-4}{}{205}{}
+{205}{Nie będziemy więcej o tym rozmawiać, dopóki twoja misja nie zakończy się sukcesem.  Gdy już to się stanie, wróć do Tarantu i spotkaj się ze mną w Tawernie u Granta.  Będę tam na ciebie czekał co noc od chwili, gdy dowiem się o twoim wyczynie.  Powodzenia...}{Nie będziemy więcej o tym rozmawiać, dopóki twoja misja nie zakończy się sukcesem.  Gdy już to się stanie, wróć do Tarantu i spotkaj się ze mną w Tawernie u Granta.  Będę tam na ciebie czekał co noc od chwili, gdy dowiem się o twoim wyczynie.  Powodzenia...}{}{}{}{}
+{206}{E:}{}{-4}{}{-11}{lf5 1}
+{208}{Ach!  Wróciłeś, mój przyjacielu!  Czy przemyślałeś moją propozycję dotyczącą Króla Farada?}{Ach!  Wróciłaś, moja przyjaciółko!  Czy przemyślałaś moją propozycję dotyczącą Króla Farada?}{}{}{}{}
+{209}{Z czym dokładnie się ona wiąże?}{}{5}{lf2 1}{142}{}
+{210}{Z czym dokładnie się ona wiąże?}{}{5}{lf3 1}{155}{}
+{211}{Z czym dokładnie się ona wiąże?}{}{5}{lf4 1}{147}{}
+{212}{Jakie są warunki?}{}{5}{}{163}{qu1104 2, ru 2143 }
+{213}{Nie chcę się w to mieszać. Żegnam pana...}{}{5}{}{}{co, fl 222}
+{214}{Tak, mam to już przemyślane. Zamiast króla zabiję CIEBIE, zdrajco...}{}{5}{}{}{co, fl 220}
+{215}{Muszę jeszcze się nad nią zastanowić.  Być może przyjdę później...}{}{5}{}{173}{}
+{216}{Ja chcieć zabić Król!}{}{-4}{}{195}{}
+{217}{Ja nie chcieć tego robić.  Ja sobie tera pójść...}{}{-4}{}{}{co, fl 218}
+{218}{Ja musieć jeszcze pomyśleć...}{}{-4}{}{199}{}
+{220}{To błąd, przyjacielu.  Jak powiedziałem, podczas każdej wojny są ofiary...}{To błąd, przyjaciółko.  Jak powiedziałem, podczas każdej wojny są ofiary...}{}{}{}{}
+{222}{Ach, wielka szkoda, proszę pana. Obawiam się, że nie możemy pozostawić niedomkniętych spraw...}{Ach, wielka szkoda, proszę pani. Obawiam się, że nie możemy pozostawić niedomkniętych spraw...}{}{}{}{}
+{224}{Witaj, mój przyjacielu.  Może masz ochotę kontynuować naszą ostatnią konwersację...?}{Witaj, moja przyjaciółko.  Może masz ochotę kontynuować naszą ostatnią konwersację...?}{}{}{}{}
+{225}{Tak... pytałeś o moją rozmowę z panem Willoughsby'm...}{}{5}{lf7 1}{11}{}
+{226}{Sugerowałeś coś na temat pana Willoughsby'ego...}{}{5}{lf8 1}{67}{}
+{227}{Raczej nie.  Miłego dnia życzę...}{}{5}{}{0}{}
+{229}{Tak, lecz jestem pewien, że nie będzie miał nic przeciwko, jeżeli spróbujesz jeszcze raz.  Przy odrobinie ogłady możesz się okazać dokładnie taką osobą, jakiej on szuka...}{Tak, lecz jestem pewien, że nie będzie miał nic przeciwko, jeżeli spróbujesz jeszcze raz.  Przy odrobinie ogłady możesz się okazać dokładnie taką osobą, jakiej on szuka...}{}{}{}{}
+{230}{Zajmę się tym.  I co, jeżeli uda mi się zdobyć nominację?}{}{5}{}{147}{}
+{232}{Jesteś prawdziwym mężczyzną, przyjacielu. Życzę ci powodzenia...}{Prawdziwa z pani patriotka. Życzę pani powodzenia...}{}{}{}{}
+

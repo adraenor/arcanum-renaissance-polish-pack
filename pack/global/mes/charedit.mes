@@ -1,0 +1,128 @@
+{0}{Punkty}
+{1}{Poziom}
+{2}{PD do nast.}
+{3}{}
+{4}{Rasa}
+{5}{Płeć}
+{6}{Wiek}
+{7}{Cechy Pochodne}
+{8}{Odporności}
+{9}{Bazowe} 
+{10}{Zm.}
+{11}{Całkowite}
+{12}{Obrażenia}
+{13}{Magia}
+{14}{Ogień}
+{15}{Trucizna}
+{16}{Elektryczność}
+{17}{Cecha osiągnęła maksymalną wartość.}
+{18}{Masz za mało Punktów Postaci.}
+{19}{Nie możesz obniżyć Cechy poniżej ostatnio ustalonego poziomu.}
+{20}{Cecha osiągnęła minimalną wartość.}
+{21}{Umiejętność osiągnęła maksymalną wartość.}
+{22}{Najpierw musisz podwyższyć Cechy.}
+{23}{Nie możesz obniżyć tej Umiejętności poniżej ostatnio ustalonego poziomu.}
+{24}{Nie masz żadnych punktów w tej Umiejętności.}
+{25}{Umiejętność osiągnęła minimalną wartość.}
+{26}{Musisz najpierw podnieść swoją Inteligencję.}
+{27}{Nie możesz cofnąć zakupu zatwierdzonego zaklęcia.}
+{28}{Nie można obniżyć tej cechy, ponieważ jej aktualna wartość jest wymagana przez jedną z umiejętności.}
+{29}{Nie można obniżyć Inteligencji, ponieważ jej aktualna wartość jest wymagana przez jedno z zaklęć.}
+{30}{Masz za niski poziom, aby nabyć ten czar.}
+{31}{Nie można obniżyć Inteligencji, ponieważ jej aktualna wartość jest wymagana przez jedną z dziedzin technologicznych.}
+{32}{Musisz najpierw podnieść swoją Siłę.}
+{33}{Musisz najpierw podnieść swoją Zręczność.}
+{34}{Musisz najpierw podnieść swoją Kondycję.}
+{35}{Musisz najpierw podnieść swoją Urodę.}
+{36}{Musisz najpierw podnieść swoją Siłę Woli.}
+{37}{Musisz najpierw podnieść swoją Percepcję.}
+{38}{Musisz najpierw podnieść swoją Charyzmę.}
+{39}{Nie można obniżyć Siły Woli, ponieważ jej aktualna wartość jest wymagana przez jedno z zaklęć.}
+{40}{Zmęczenie}
+{41}{Zadanie}
+{42}{sekunda}
+{43}{sekund}
+{44}{Minimalny Poziom}
+
+{100}{Portret 
+Oto wygląd postaci.}
+{101}{Informacje o postaci
+Oto garść podstawowych informacji o postaci.}
+{102}{Wskaźnik Charakteru
+Określa charakter postaci, czyli miarę dobra i zła.}
+{103}{Dostępne Punkty
+Te punkty możesz wydać na rozwój postaci. Z każdym awansem o poziom twoja postać zyskuje 1 punkt; dwa, jeśli osiągany poziom jest podzielny przez 5.}
+{104}{Poziom
+Aktualny poziom postaci. Punkty doświadczenia zdobywane w grze podnoszą poziom i zapewniają dodatkowe punkty do wydania.}
+{105}{Wymagane PD
+Liczba punktów doświadczenia potrzebnych do osiągnięcia następnego poziomu.}
+{106}{Zdrowie
+Obrażenia zmniejszają ilość Punktów Zdrowia. Jeśli Punkty te osiągną zero, twoja postać umiera. Zdrowie oparte jest na Sile i Sile Woli.}
+{107}{Zmęczenie
+Czary, obciążenie i niektóre obrażenia zmniejszają liczbę twoich Punktów Zmęczenia; jeśli osiągnie zero, postać traci przytomność. Oparte na Kondycji i Sile Woli.}
+{108}{Wskaźnik Magii lub Technologii
+Ta skala pokazuje uzdolnienia magiczne i technologiczne. Im wyżej wskazówka, tym silniejsze uzdolnienie magiczne; im niżej, tym silniejsze technologiczne.}
+{109}{Siła
+Miernik tężyzny fizycznej. Siła określa, ile obrażeń postać może zadać i przyjąć. Broń wymaga określonej minimalnej Siły, aby skutecznie jej używać.}
+{110}{Kondycja
+Wytrzymałość organizmu. Kondycja określa liczbę punktów zmęczenia oraz odporność na truciznę i niektóre zaklęcia.}
+{111}{Zręczność
+Ogólna koordynacja ciała. Zręczność wpływa na wyjściowy poziom większej liczby umiejętności niż jakakolwiek inna cecha.}
+{112}{Uroda
+Wygląd zewnętrzny postaci. Uroda wpływa na pierwszą reakcję innych postaci na nią.}
+{113}{Inteligencja
+Siła umysłu. Inteligencja wpływa na kilka umiejętności oraz ogranicza możliwość uczenia się zaklęć i umiejętności technologicznych.}
+{114}{Siła Woli
+Zdolność opierania się wpływom psychicznym. Siła Woli ogranicza rzucanie zaklęć, wpływa na Targowanie się oraz współokreśla punkty zdrowia, zmęczenia i odporność na niektóre zaklęcia.}
+{115}{Percepcja
+Zdolność postrzegania otoczenia. Percepcja wpływa też na skuteczność posługiwania się bronią dystansową.}
+{116}{Charyzma
+Połączenie osobowości i wdzięku. Charyzma wpływa na zdolność przekonywania innych oraz na zmianę ich początkowej reakcji na postać.}
+{117}{Cechy Pochodne
+Te cechy oparte są na powyższych cechach podstawowych. Czary i przedmioty mogą mieć również wpływ na Cechy Pochodne.}
+{118}{Udźwig
+Całkowity ciężar wyposażenia, które postać może unieść. Zależy od Siły.}
+{119}{Dodatkowe Obrażenia
+Dodatkowe obrażenia zadawane przy każdym ataku wręcz. Zależą od Siły.}
+{120}{Modyfikator Klasy Pancerza
+Premia do Klasy Pancerza, dzięki której trudniej trafić postać. Zależy od Zręczności.}
+{121}{Szybkość
+Im wyższa Szybkość, tym szybciej postać się porusza i tym więcej ataków wykonuje. Szybkość zależy od Zręczności; wpływają na nią też obciążenie i wybór broni.}
+{122}{Szybkość Leczenia
+Szybkość, z jaką odnawiają się Punkty Zdrowia. Parametr ten oparty jest na Kondycji.}
+{123}{Szybkość Odtruwania
+Szybkość, z jaką organizm neutralizuje truciznę, zmniejszając tym samym odnoszone od niej obrażenia. Parametr oparty na Kondycji.}
+{124}{Modyfikator Reakcji
+Zmiana reakcji początkowej innych postaci wobec twojej. Parametr ten oparty jest na Urodzie.}
+{125}{Maksymalna liczba współtowarzyszy
+Maksymalna liczba osób, które mogą podążać za postacią jako dowódcą. Zależy od Charyzmy.}
+{126}{Odporności
+Postać twoją cechuje pięć podstawowych typów odporności, których wartość może się wahać pomiędzy 0 a 95%. Przedmioty, pochodzenie, rasa oraz magia mogą mieć wpływ na każdą z odporności.}
+{127}{Odporność na Obrażenia
+To podstawowa odporność na obrażenia wywołane atakami bronią i innymi atakami fizycznymi.}
+{128}{Odporność na Magię
+Odporność na zaklęcia i efekty magiczne. W przeciwieństwie do Uzdolnienia Technologicznego nie wpływa na używanie przedmiotów ani zaklęć.}
+{129}{Odporność na Ogień
+To odporność na obrażenia wywołane ogniem oraz zaklęciami związanymi z ogniem.}
+{130}{Odporność na Trucizny
+Odporność na obrażenia wywołane każdym rodzajem zatrucia: naturalnym, sztucznie wytworzonym lub nadnaturalnym. Zależy od Kondycji.}
+{131}{Odporność na Elektryczność
+Odporność na obrażenia od elektryczności i błyskawic wywołanych zaklęciami lub urządzeniami technologicznymi.}
+{132}{Umiejętności
+Ten przycisk włącza wyświetlanie umiejętności w oknie poniżej. Umiejętności dzielą się na Bojowe, Złodziejskie, Społeczne oraz Technologiczne.}
+{133}{Dziedziny Technologiczne
+Ten przycisk wyświetla poniżej dziedziny technologiczne. Jest ich osiem, a w każdej można osiągnąć 7 stopni.}
+{134}{Szkoły Magii
+Ten przycisk włącza wyświetlanie Szkół Magii w oknie poniżej. Istnieje 16 szkół, w każdej z nich dostępne jest po 5 zaklęć.}
+{135}{Umiejętności Bojowe
+Te umiejętności stosuje się przy ataku i obronie podczas walki.}
+{136}{Umiejętności Złodziejskie
+Z tych umiejętności korzystają głównie złodzieje, choć mają one także zastosowania niekaralne.}
+{137}{Umiejętności Społeczne
+Umiejętności stosowane wobec innych osób lub w sytuacjach społecznych.}
+{138}{Umiejętności Technologiczne
+Umiejętności związane z technologią. Wydawanie punktów na te umiejętności zwiększa Uzdolnienie Technologiczne.}
+{139}{Aktualny Stopień
+Aktualny stopień w wybranej dziedzinie technologicznej. Liczba po prawej to Biegłość, która określa, z których schematów postać może korzystać.}
+{140}{Schematy Automatycznego Rozwoju Postaci
+Ten przycisk wyświetla dostępne schematy automatycznego rozwoju postaci. Schematy te automatycznie rozdzielają punkty postaci.}

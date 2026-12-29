@@ -1,0 +1,112 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Czy w tych okolicach można przeżyć jakąś przygodę?}{}{5}{qu1008 0, re 41}{10}{ }
+{3}{Przeszukam dla ciebie dom naukowca.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{4}{Jeszcze nie mam twojej zbroi.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{5}{Mam twoją zbroję.}{}{5}{qu1008 2, in 2803}{100}{ }
+{6}{Przepraszam pana.}{}{5}{re-40, ch-9}{215}{re45 }
+{7}{Przepraszam?}{}{5}{re-40, ch10}{226}{re50 }
+{8}{Jeśli jeszcze raz tak do mnie powiesz, zabiję cię!}{}{5}{re-40, ch-9, sk2 8}{240}{re45 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Zabawne, że o to pytasz. Mam pewien problem...}{Zabawne, że o to pytasz. Mam pewien problem...}{}{}{}{ }
+{11}{Niech zgadnę. Potrzebna ci moja pomoc?}{}{5}{}{80}{re -5 }
+{12}{Można się domyślić po twoim wyglądzie.}{}{5}{sk2 -7}{80}{re-15 }
+{13}{Słucham.}{}{5}{}{20}{ }
+{14}{Można się domyślić po twoim wyglądzie.}{}{5}{sk2 8}{250}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{W tym mieście mieszka dość ekscentryczny naukowiec. Od dwóch tygodni nikt go nie widział.}{W tym mieście mieszka dość ekscentryczny naukowiec. Od dwóch tygodni nikt go nie widział.}{}{}{}{ }
+{21}{Co to ma wspólnego z tobą?}{}{5}{}{30}{ }
+{30}{Zleciłem temu człowiekowi, by za pomocą swojej "technologii" ulepszył moją starą zbroję płytową.}{Zleciłem temu człowiekowi, by za pomocą swojej "technologii" ulepszył moją starą zbroję płytową.}{}{}{}{ }
+{31}{Czemu potrzebujesz mojej pomocy?}{}{5}{}{200}{ }
+{40}{To dla mnie za trudne, ale tak pomysłowy człowiek jak ty mógłby bez trudu wejść do jego domu i odzyskać dla mnie zbroję.}{To dla mnie za trudne, ale tak pomysłowa kobieta jak ty mogłaby bez trudu wejść do jego domu i odzyskać dla mnie zbroję.}{}{}{}{qu1008 1 }
+{41}{Co za to dostanę?}{}{5}{}{50}{ }
+{42}{Nic z tego. Wyczuwam podstęp.}{}{5}{}{60}{ }
+{50}{Dam ci 200 monet za odzyskanie mojej zbroi płytowej.}{Dam ci 200 monet za odzyskanie mojej zbroi płytowej.}{}{}{}{ }
+{51}{Coś mi mówi, że robię błąd, ale zgoda. Zrobię to.}{}{5}{}{70}{qu1008 2 }
+{52}{Przykro mi. To za mało, by ryzykować życiem.}{}{5}{}{60}{ }
+{53}{Przykro mi. To za mało, by ryzykować życiem. Do widzenia.}{}{5}{}{0}{ }
+{60}{Szkoda. Moglibyśmy na tym zarobić - i ty, i ja.}{Szkoda. Moglibyśmy na tym zarobić - i ty, i ja.}{}{}{}{ }
+{61}{Hmm. Dobrze, zrobię to.}{}{5}{}{70}{qu1008 2 }
+{62}{E:}{}{5}{}{0}{ }
+{70}{Świetnie! Będę tu czekał aż wrócisz.}{Świetnie! Będę tu czekał aż wrócisz.}{}{}{}{ }
+{71}{E:}{}{5}{}{0}{ }
+{80}{Nie potrzeba tu ani pana złośliwości, ani uwag w tym tonie.}{Nie potrzeba tu ani pani złośliwości, ani uwag w tym tonie.}{}{}{}{ }
+{81}{Przepraszam, w czym problem?}{}{5}{}{20}{ }
+{82}{A co z laniem?}{}{5}{}{0}{fl 210 ,co}
+{83}{E:}{}{5}{}{0}{ }
+{90}{Informuj mnie o postępach.}{Informuj mnie o postępach.}{}{}{}{ }
+{91}{E:}{}{5}{}{0}{ }
+{100}{Doskonale! Daj mi ją.}{Doskonale! Daj mi ją.}{}{}{}{ }
+{101}{Proszę.}{}{5}{}{110}{in 2803, qu1008 4 }
+{102}{Przedzieranie się tamtędy było warte więcej niż 200 monet.}{}{5}{ha4}{120}{ }
+{103}{Decyzja podjęta: zatrzymam ją.}{}{5}{}{160}{re-15 }
+{110}{A oto twoje 200 monet. Miłego dnia.}{A oto twoje 200 monet. Miłego dnia.}{}{}{}{$$200 }
+{111}{A:}{}{5}{}{0}{ }
+{120}{Oczywiście, że tak! Za twój trud dam ci 300 monet. A teraz proszę, daj mi zbroję.}{Oczywiście, że tak! Za twój trud dam ci 300 monet. A teraz proszę, daj mi zbroję.}{}{}{}{ }
+{121}{Proszę.}{}{5}{}{140}{in 2803, qu1008 4 }
+{122}{Decyzja podjęta: zatrzymam ją.}{}{5}{}{170}{ }
+{123}{Myślę, że w sklepie ze zbrojami dostanę za nią 400 monet.}{}{5}{ha8}{130}{ }
+{130}{Niech będzie 400. Ale to moja ostatnia oferta.}{Niech będzie 400. Ale to moja ostatnia oferta.}{}{}{}{ }
+{131}{Dobiliśmy targu, przyjacielu.}{}{5}{}{150}{in 2803, qu1008 4 }
+{132}{Jednak ją zatrzymam.}{}{5}{}{0}{fl 210 ,co}
+{140}{A oto twoje 300 monet. Miłego dnia.}{A oto twoje 300 monet. Miłego dnia.}{}{}{}{$$300 }
+{141}{A:}{}{5}{}{0}{ }
+{150}{A oto twoje monety. Miłego dnia, panie.}{A oto twoje monety. Miłego dnia, pani.}{}{}{}{$$400 }
+{151}{A:}{}{5}{}{0}{ }
+{160}{Proszę, daj mi ją. Dam ci 250 monet.}{Proszę, daj mi ją. Dam ci 250 monet.}{}{}{}{ }
+{161}{Dobiliśmy targu.}{}{5}{}{180}{in 2803, qu1008 4 }
+{162}{N:}{}{5}{}{0}{fl 210 ,co}
+{170}{Proszę, daj mi ją. Dam ci 350 monet.}{Proszę, daj mi ją. Dam ci 350 monet.}{}{}{}{ }
+{171}{Dobiliśmy targu.}{}{5}{}{190}{in 2803, qu1008 4 }
+{172}{N:}{}{5}{}{0}{fl 210 ,co}
+{180}{A oto twoje monety. Miłego dnia.}{A oto twoje monety. Miłego dnia.}{}{}{}{$$250 }
+{181}{A:}{}{5}{}{0}{ }
+{190}{A oto twoje monety. Miłego dnia.}{A oto twoje monety. Miłego dnia.}{}{}{}{$$350 }
+{191}{A:}{}{5}{}{0}{ }
+{200}{Dwa dni temu poszedłem do jego domu, żeby go odszukać. Drzwi nie były zamknięte na klucz, więc wszedłem. Natychmiast zaatakowały mnie najróżniejsze maszyny i musiałem uciekać.}{Dwa dni temu poszedłem do jego domu, żeby go odszukać. Drzwi nie były zamknięte na klucz, więc wszedłem. Natychmiast zaatakowały mnie najróżniejsze maszyny i musiałem uciekać.}{}{}{}{ }
+{201}{I ja mam tam pójść za ciebie?}{}{5}{}{40}{ }
+{202}{Nie muszę walczyć z wynalazkami jakiegoś naukowca.}{}{5}{}{60}{ }
+{210}{Nieokrzesany tępaku! Zapłacisz mi za to własną skórą!}{Nieokrzesana dziewko! Zapłacisz mi za to własną skórą!}{}{}{}{ }
+{215}{Czego chce ode mnie ktoś tak podły jak ty?}{Czego chce ode mnie tak nikczemna kobieta jak ty?}{}{}{}{ }
+{216}{Mój panie, czy mogę zamienić z tobą kilka słów?}{}{5}{}{220}{re+5 }
+{217}{Chcę sprawić byś niemiłosiernie cierpiał.}{}{5}{}{0}{fl 210 ,co}
+{220}{Skoro traktujesz lepszych od siebie z należytym szacunkiem, to chyba mogę ci pomóc. O czym chcesz porozmawiać?}{Skoro traktujesz lepszych od siebie z należytym szacunkiem, to chyba mogę ci pomóc. O czym chcesz porozmawiać?}{}{}{}{ }
+{221}{Czy w tych okolicach można przeżyć jakąś przygodę?}{}{5}{qu1008 0, re 41}{10}{ }
+{222}{Przeszukam dla ciebie dom naukowca.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{223}{Jeszcze nie mam twojej zbroi.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{224}{Mam twoją zbroję.}{}{5}{qu1008 2, in 2803}{100}{ }
+{225}{Wybacz, muszę odejść.}{}{5}{}{0}{ }
+{226}{Wybacz proszę moją nieuprzejmość. Wyrwało mi się. Nie wiem co we mnie wstąpiło. W czym mogę ci pomóc?}{Wybacz proszę moją nieuprzejmość. Wyrwało mi się. Nie wiem co we mnie wstąpiło. W czym mogę ci pomóc?}{}{}{}{ }
+{227}{Czy w tych okolicach można przeżyć jakąś przygodę?}{}{5}{qu1008 0, re 41}{10}{ }
+{228}{Przeszukam dla ciebie dom naukowca.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{229}{Jeszcze nie mam twojej zbroi.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{230}{Mam twoją zbroję.}{}{5}{qu1008 2, in 2803}{100}{ }
+{231}{Wybacz, muszę odejść.}{}{5}{}{0}{ }
+{240}{Proszę, nie rób mi krzywdy, panie. Nie wiem, co we mnie wstąpiło. Czy mogę coś dla ciebie zrobić?}{Proszę, nie rób mi krzywdy, pani. Nie wiem, co we mnie wstąpiło. Czy mogę coś dla ciebie zrobić?}{}{}{}{ }
+{241}{Czy w tych okolicach można przeżyć jakąś przygodę?}{}{5}{qu1008 0, re 41}{10}{ }
+{242}{Przeszukam dla ciebie dom naukowca.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{243}{Jeszcze nie mam twojej zbroi.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{244}{Mam twoją zbroję.}{}{5}{qu1008 2, in 2803}{100}{ }
+{245}{Żegnam.}{}{5}{}{0}{ }
+{249}{}{}{}{}{}{ }
+{250}{He he. To niezły żart.}{He he. To niezły żart.}{}{}{}{ }
+{251}{W czym problem?}{}{5}{}{20}{ }
+{260}{Hej! Masz na sobie moją zbroję!}{Hej! Masz na sobie moją zbroję!}{}{}{}{ }
+{261}{I co z tego?}{}{5}{sk2 8}{270}{ }
+{262}{I co z tego?}{}{5}{sk2 -7}{290}{ }
+{263}{To prawda. Proszę. [Dajesz mu ją.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{264}{Dam ci ją za 400 monet.}{}{5}{ha8}{280}{ }
+{270}{[Kuli się.] Eee...nic? Tylko, że ja... eee... chciałbym ją z powrotem.}{[Kuli się.] Eee...nic? Tylko, że ja... eee... chciałbym ją z powrotem.}{}{}{}{ }
+{271}{Naturalnie. Będzie cię kosztowała 400 monet.}{}{5}{}{280}{ }
+{272}{Oczywiście. Proszę. [Dajesz mu ją.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{280}{Ale to dwa razy więcej niż uzgodniliśmy!}{Ale to dwa razy więcej niż uzgodniliśmy!}{}{}{}{ }
+{281}{To aktualna stawka. Jeśli zechcę, mogę cię pobić i wziąć ją sobie bez twojej pomocy.}{}{5}{}{130}{ }
+{282}{Masz słuszność, moja pomyłka. Proszę. [Dajesz mu ją.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{290}{Jeśli będzie trzeba, odbiorę ją siłą.}{Jeśli będzie trzeba, odbiorę ją siłą.}{}{}{}{ }
+{291}{Spróbować możesz.}{}{5}{}{0}{fl 210 ,co}
+{292}{Nie ma takiej potrzeby. Proszę. [Dajesz mu ją.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{300}{Hej! Twój towarzysz ma moją zbroję!}{Hej! Twój towarzysz ma moją zbroję!}{}{}{}{ }
+{301}{I co z tego?}{}{5}{sk2 8}{270}{ }
+{302}{I co z tego?}{}{5}{sk2 -7}{290}{ }
+{303}{To prawda. Proszę. [Dajesz mu ją.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{304}{Dam ci ją za 400 monet.}{}{5}{ha8}{280}{ }
+

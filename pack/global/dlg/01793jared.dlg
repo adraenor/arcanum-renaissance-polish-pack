@@ -1,0 +1,126 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{3}{Słucham? To chyba nie było do mnie, prawda?}{}{5}{re-40, ch10}{55}{re41 }
+{4}{Proszę, dostojny panie, zabiorę tylko chwilkę.}{}{5}{re-40, ch-9}{50}{re+10 }
+{5}{Może chciałbyś spróbować, jak smakuje moja pięść, kapitalistyczny pachołku!}{}{5}{re-40}{40}{re-10 }
+{6}{Decyzja podjęta: porozmawiam z kamieniarzem w twoim imieniu.}{}{5}{qu1133 1}{0}{re+10, fl 195}
+{7}{Mam dla ciebie liścik od Wilhelminy.}{}{5}{in5242, qa1132 1, qb1132 3}{25}{in5242, al+50 }
+{8}{Ja pogadać z facet od kamienie.}{}{-4}{qu1133 1}{0}{re+10, fl 195}
+{9}{W:}{}{-4}{lf1 0}{65}{lf1 1 }
+{10}{Ja mieć list od martwa dziewczyna.}{}{-4}{in5242, qa1132 1, qb1132 3}{25}{in5242, al+50 }
+{11}{Ja iść na miejsce katastrofy sterowca dla ciebie.}{}{-4}{qu1132 1}{160}{qu1132 2 }
+{12}{Chcę z tobą porozmawiać o Wilhelminie.}{}{5}{lf5 1}{260}{ }
+{13}{Udało mi się porozmawiać z kamieniarzem. Wpadnie do ciebie.}{}{5}{qu1133 4}{0}{ fl 250}
+{14}{E:}{}{1}{}{0}{ }
+{15}{Nazywam się Jared. Jestem kapitanem straży Stacji Vermillion. Będziesz musiał wybaczyć mi mój ponury nastrój, ale ostatnio mam dużo zmartwień.}{Nazywam się Jared. Jestem kapitanem straży Stacji Vermillion. Będziesz musiała wybaczyć mi mój ponury nastrój, ale ostatnio mam dużo zmartwień.}{}{}{}{ }
+{16}{Co cię niepokoi?}{}{5}{}{20}{ }
+{17}{Ty jesteś Jared? Czy masz dziewczynę o imieniu Wilhelmina?}{}{5}{gf2346 1}{210}{ }
+{19}{E:}{}{1}{}{0}{lf1 0 }
+{20}{Moja dziewczyna, Wilhelmina, była na Zefirze. Wiesz, tym sterowcu, który rozbił się na Zamglonych Wzgórzach. Jak na razie nie ma żadnych wieści o ocalałych.}{Moja dziewczyna, Wilhelmina, była na Zefirze. Wiesz, tym sterowcu, który rozbił się na Zamglonych Wzgórzach. Jak na razie nie ma żadnych wieści o ocalałych.}{}{}{}{lf5 1 }
+{21}{Uch... mam dla ciebie liścik. Jestem z ekipy ratunkowej.}{}{5}{in5242}{25}{in5242 }
+{22}{Uch... jestem z ekipy ratunkowej. Muszę ci coś powiedzieć.}{}{5}{ni5242, gf2346 1}{35}{ }
+{23}{Uch... jestem z ekipy ratunkowej.}{}{5}{ni5242, gf2346 0}{110}{ }
+{24}{Przykro mi, ale nie wiem nic na ten temat. Miłego dnia.}{}{1}{}{0}{lf5 1 }
+{25}{[Czyta liścik.] Wilhelmina! Gdzie ona jest?}{[Czyta liścik.] Wilhelmina! Gdzie ona jest?}{}{}{}{lf5 0 }
+{26}{Przykro mi. Nie żyje.}{}{5}{}{30}{qu1132 4 }
+{27}{Ona nie żyć.}{}{-4}{}{30}{qu1132 4 }
+{30}{Nieeee! [Zaczyna płakać.]}{Nieeee! [Zaczyna płakać.]}{}{}{}{ }
+{31}{Proszę przyjąć moje kondolencje.}{}{5}{}{170}{ }
+{32}{Ja przykro.}{}{-4}{}{170}{ }
+{35}{Co?! Co to? Wiesz coś o niej?}{Co?! Co to? Wiesz coś o niej?}{}{}{}{lf5 0 }
+{36}{Przykro mi. Nie żyje.}{}{5}{}{30}{qu1132 4 }
+{37}{Porzuciła cię dla mężczyzny, którego poznała na sterowcu.}{}{5}{na-200}{80}{al-50, qu1132 4, lf10 1 }
+{40}{Zignoruję to, głupcze. A teraz wynoś się stąd, zanim zmuszę cię, byś dowiódł swych słów czynem.}{Zignoruję to, głupia kobieto. A teraz wynoś się stąd, zanim zmuszę cię, byś dowiodła swych słów czynem.}{}{}{}{ }
+{41}{Nie wiem, co mnie opętało. Błagam o wybaczenie.}{}{5}{}{45}{re+5 }
+{42}{Proponuję, żebyś najpierw pożegnał się z rodziną, psie.}{}{5}{}{0}{fl 240 ,co}
+{44}{Nie potrzebuję tego. Odchodzę.}{}{5}{}{0}{ }
+{45}{[Patrzy na ciebie podejrzliwie.] Skąd ta nagła zmiana zamiarów, głupcze?}{[Patrzy na ciebie podejrzliwie.] Skąd ta nagła zmiana zamiarów, głupia kobieto?}{}{}{}{ }
+{46}{Uch... mam osobiste problemy, które ciążą mi na duszy.}{}{5}{}{75}{re+5 }
+{47}{Żeby cię zaskoczyć, kiedy wbiję ci nóż w bebechy!}{}{5}{}{0}{fl 240 ,co}
+{49}{E:}{}{5}{}{0}{ }
+{50}{Tak, cóż, pewnie nie ma powodów, żeby tak traktować obywatela, niezależnie od moich problemów osobistych, co?}{Tak, cóż, pewnie nie ma powodów, żeby tak traktować obywatelkę, niezależnie od moich problemów osobistych, co?}{}{}{}{ }
+{51}{Problemy? Czy mogę ci jakoś pomóc?}{}{5}{re41}{20}{lf1 1 }
+{52}{Problemy? Czy mogę ci jakoś pomóc?}{}{5}{re-40}{20}{re41, lf1 1 }
+{54}{E:}{}{5}{}{0}{ }
+{55}{Och, panie, proszę wybaczyć mi ten brak taktu, musiałem pomylić pana z kimś innym. Mój umysł zaprzątnięty jest ostatnio innymi sprawami. Nie wiem, jak mam przepraszać.}{Och, pani, proszę wybaczyć mi ten brak taktu, musiałem pomylić panią z kimś innym. Mój umysł zaprzątnięty jest ostatnio innymi sprawami. Nie wiem, jak mam przepraszać.}{}{}{}{ }
+{56}{W porządku. Jak ci na imię?}{}{5}{}{15}{lf1 1 }
+{57}{Nie pozwolę się w ten sposób obrażać! Żądam satysfakcji!}{}{5}{}{60}{re-5 }
+{59}{E:}{}{5}{}{0}{ }
+{60}{Naprawdę bardzo mi przykro. Jak już panu powiedziałem, mój umysł zaprzątnięty był innymi sprawami.}{Naprawdę bardzo mi przykro. Jak już pani powiedziałem, mój umysł zaprzątnięty był innymi sprawami.}{}{}{}{ }
+{61}{W porządku, wybaczam ci. Jak ci na imię?}{}{5}{}{15}{lf1 1 }
+{62}{To przenieśmy gdzie indziej także twoją głowę, głupcze!}{}{5}{}{0}{fl 240 ,co}
+{64}{Przyjmuję przeprosiny, ale muszę już iść.}{}{5}{}{0}{ }
+{65}{Hę? Ach, rozumiem, jeden z tych nieszczęśników z fabryk. NAZYWAM SIĘ JARED. JESTEM TU STRAŻNIKIEM.}{Hę? Ach, rozumiem, jedna z tych biedaczek z fabryk. NAZYWAM SIĘ JARED. JESTEM TU STRAŻNIKIEM.}{}{}{}{ }
+{66}{Ty mieć praca?}{}{-4}{gf2346 0, ni5242}{70}{ }
+{67}{Ty Jared? Ty mieć dziewczyna Wilbehuma? [Daj mu liścik.]}{}{-4}{gf2346 1, in5242}{25}{in5242 }
+{68}{Ty Jared? Ty mieć dziewczyna Wilbehuma? Ona nie żyć.}{}{-4}{gf2346 1, ni5242}{30}{ }
+{70}{Tak, w rzeczy samej. Potrzebuję kogoś, kto pójdzie na miejsce katastrofy Zefira i sprawdzi, czy Wilhelmina... zginęła. Jeszcze nie ma żadnych wieści. Idź do Zamglonych Wzgórz i dowiedz się, czy ona żyje.}{Tak, w rzeczy samej. Potrzebuję kogoś, kto pójdzie na miejsce katastrofy Zefira i sprawdzi, czy Wilhelmina... zginęła. Jeszcze nie ma żadnych wieści. Idź do Zamglonych Wzgórz i dowiedz się, czy ona żyje.}{}{}{}{qu1132 1 }
+{71}{Dobra!}{}{1}{}{0}{qu1132 2 }
+{72}{Nie.}{}{1}{}{0}{fl 200}
+{74}{}{}{}{}{}{ }
+{75}{Tak, wiem, jak to jest. Mnie również nielekko na sercu.}{Tak, wiem, jak to jest. Mnie również nielekko na sercu.}{}{}{}{ }
+{76}{Problemy? Czy mogę ci jakoś pomóc?}{}{5}{}{20}{ }
+{80}{Co?! Zabiję ją! I jego też! Kim on jest?}{Co?! Zabiję ją! I jego też! Kim on jest?}{}{}{}{lf1 1 }
+{81}{Według mnie to był gnom, tak jak ja.}{}{5}{ra5}{90}{re-10 }
+{82}{Jakiś zasmarkany gnom.}{}{5}{ra-5}{220}{ }
+{83}{Nie wiem. Miłego dnia.}{}{5}{}{0}{ }
+{90}{Wy, małe łotry, myślicie, że skoro jesteście bogaci, możecie po prostu odbić komuś dziewczynę, co? Świat coraz bardziej gnije, odkąd wy, małe głupki, przejęliście nad nim władzę!}{Wy, małe łotry, myślicie, że skoro jesteście bogaci, możecie po prostu odbić komuś dziewczynę, co? Świat coraz bardziej gnije, odkąd wy, małe głupki, przejęliście nad nim władzę!}{}{}{}{ }
+{91}{Wybacz, panie, ale to nie ze mną uciekła. Ja po prostu...}{}{5}{}{100}{ }
+{92}{Ty psie! Zapłacisz za to życiem! Broń się!}{}{5}{}{0}{fl 240 ,co}
+{99}{Przykro mi, że tak to odbierasz. Miłego dnia.}{}{5}{}{0}{ }
+{100}{Nie obchodzi mnie to! Wszyscy jesteście tacy sami! Precz, zanim nadzieję cię na mój miecz!}{Nie obchodzi mnie to! Wszyscy jesteście tacy sami! Precz, zanim nadzieję cię na mój miecz!}{}{}{}{ }
+{101}{Proponuję, psie, żebyś najpierw pożegnał się z rodziną.}{}{5}{}{0}{fl 240 ,co}
+{104}{Przykro mi, że tak to odbierasz. Miłego dnia.}{}{5}{}{0}{ }
+{110}{Tak? I co, jakie wieści?}{Tak? I co, jakie wieści?}{}{}{}{ }
+{111}{Nie za dobre. Kiedy przybyliśmy, wszyscy pasażerowie byli martwi.}{}{5}{}{120}{ }
+{120}{Nie może być! Ona nie może być martwa! Ja... ja... muszę wiedzieć... na pewno. Czy nie wróciłbyś do... miejsca wypadku i nie sprawdził dla mnie, czy jest wśród mart... ofiar?}{Nie może być! Ona nie może być martwa! Ja... ja... muszę wiedzieć... na pewno. Czy nie wróciłabyś do... miejsca wypadku i nie sprawdziła dla mnie, czy jest wśród mart... ofiar?}{}{}{}{qu1132 1 }
+{121}{Oczywiście. Z przyjemnością pomogę.}{}{5}{}{130}{re+10 }
+{122}{Ile mi zapłacisz za moją pomoc? To dość daleko.}{}{5}{}{140}{ }
+{129}{Przykro mi, nie mogę. Pozostawię cię w samotności z twoim bólem.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{130}{Dziękuję panu. Żałuję, że nie mam pieniędzy, żeby panu zapłacić. Mogę zaoferować tylko wdzięczność.}{Dziękuję pani. Żałuję, że nie mam pieniędzy, żeby pani zapłacić. Mogę zaoferować tylko wdzięczność.}{}{}{}{ }
+{131}{W porządku.}{}{5}{}{0}{re+10, qu1132 2 }
+{132}{W takim razie zmieniam zdanie.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{140}{Żałuję, że nie mam pieniędzy, żeby ci zapłacić. Mogę zaoferować jedynie wdzięczność.}{Żałuję, że nie mam pieniędzy, żeby ci zapłacić. Wszystko, co mogę zaoferować, to moja wdzięczność.}{}{}{}{ }
+{141}{W porządku. I tak pomogę.}{}{5}{}{0}{re+10, qu1132 2, fl 160}
+{142}{W takim razie zmieniam zdanie.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{150}{Cóż, jeśli podchodzisz do sprawy w ten sposób, do widzenia panu.}{Cóż, jeśli podchodzisz do sprawy w ten sposób, do widzenia pani.}{}{}{}{ }
+{160}{Dziękuję. Proszę, daj mi jak najszybciej znać, czego się dowiesz.}{Dziękuję. Proszę, daj mi jak najszybciej znać, czego się dowiesz.}{}{}{}{ }
+{169}{E:}{}{1}{}{0}{ }
+{170}{[Płacze jeszcze przez chwilę, potem trochę się uspokaja.] Wiem, że nie mam prawa cię o to prosić, ale... czy wyświadczyłbyś mi przysługę?}{[Płacze jeszcze przez chwilę, potem trochę się uspokaja.] Wiem, że nie mam prawa cię o to prosić, ale... czy wyświadczyłabyś mi przysługę?}{}{}{}{ }
+{171}{Oczywiście.}{}{5}{}{180}{ }
+{172}{Może. To zależy od tego, o co poprosisz.}{}{5}{}{180}{ }
+{173}{Eee... no nie wiem.}{}{-4}{}{180}{ }
+{180}{Wstąpisz dla mnie do kamieniarza? Potrzebuję nagrobka dla mojej... Wilhelminy. To dla mnie bardzo ważne. Jego zakład jest na rogu zaułka Mulligan Bone i alei East End. Powiedz mu, żeby do mnie zajrzał. Nie mogę opuścić swojego stanowiska.}{Wstąpisz dla mnie do kamieniarza? Potrzebuję nagrobka dla mojej... Wilhelminy. To dla mnie bardzo ważne. Jego zakład jest na rogu zaułka Mulligan Bone i alei East End. Powiedz mu, żeby do mnie zajrzał. Nie mogę opuścić swojego stanowiska.}{}{}{}{qu1133 1, lf9 1 }
+{181}{Oczywiście.}{}{5}{}{0}{qu1133 2, fl 195}
+{182}{Pewnie oczekujesz, że zrobię to za darmo?}{}{5}{}{190}{ }
+{183}{Dobra.}{}{-4}{}{0}{qu1133 2, fl 195}
+{184}{Nie.}{}{-4}{}{0}{re-5,fl 200}
+{190}{Obawiam się, że nie mam pieniędzy, żeby zapłacić.}{Obawiam się, że nie mam pieniędzy, żeby zapłacić.}{}{}{}{ }
+{191}{I tak mogę ci pomóc.}{}{5}{}{0}{qu1133 2, fl 195}
+{192}{Więc nie masz szczęścia.}{}{5}{}{0}{re-5,fl 200}
+{195}{Dziękuję.}{Dziękuję.}{}{}{}{ }
+{200}{Wobec tego znikaj stąd.}{Wobec tego znikaj stąd.}{}{}{}{ }
+{210}{Co?! O co chodzi? Wiesz coś o niej?}{Co?! O co chodzi? Wiesz coś o niej?}{}{}{}{ }
+{211}{Mam dla ciebie liścik od niej.}{}{5}{in5242}{25}{in5242 }
+{212}{Uch... jestem z ekipy ratunkowej, która odnalazła miejsce katastrofy sterowca.}{}{5}{ni5242}{35}{ }
+{220}{Te małe łotry myślą, że skoro są bogaci, mogą po prostu odbić komuś dziewczynę, co? Świat coraz bardziej gnije, odkąd te małe głupki przejęły nad nim władzę!}{Te małe łotry myślą, że skoro są bogaci, mogą po prostu odbić komuś dziewczynę, co? Świat coraz bardziej gnije, odkąd te małe głupki przejęły nad nim władzę!}{}{}{}{lf1 1 }
+{221}{Zgadzam się. Miłego dnia.}{}{5}{}{0}{ }
+{222}{Nie wiem, nie wszyscy są źli.}{}{5}{}{230}{ }
+{230}{A właśnie, że są! Wszyscy są tacy sami! Precz, popleczniku gnomów, zanim nadzieję cię na mój miecz!}{A właśnie, że są! Wszyscy są tacy sami! Precz, popleczniczko gnomów, zanim nadzieję cię na mój miecz!}{}{}{}{ }
+{231}{Proponuję, psie, żebyś najpierw pożegnał się z rodziną.}{}{5}{}{0}{fl 240 ,co}
+{239}{Przykro mi, że tak to odbierasz. Miłego dnia.}{}{5}{}{0}{ }
+{240}{Sam wydałeś na siebie wyrok śmierci, głupcze. Straż!}{Sama wydałaś na siebie wyrok śmierci, głupia kobieto. Straż!}{}{}{}{ }
+{250}{Proszę, pozostaw mnie z mym bólem.}{Proszę, pozostaw mnie z mym bólem.}{}{}{}{ }
+{260}{Tak, o co chodzi? Wiesz coś o niej?}{Tak, o co chodzi? Wiesz coś o niej?}{}{}{}{ }
+{261}{Nie, ale mogę dla ciebie przeszukać miejsce katastrofy.}{}{5}{ni5242, gf2346 0}{160}{qu1132 2 }
+{262}{Tak, mam dla ciebie liścik. [Daj mu liścik.]}{}{5}{in5242}{25}{in5242 }
+{263}{Porzuciła cię dla mężczyzny, którego poznała na sterowcu.}{}{5}{na-200}{80}{al-50, qu1132 4, lf10 1 }
+{264}{Tak, ale obawiam się, że to niedobrze.}{}{5}{ni5242, gf2346 1}{35}{ }
+{269}{Nie, muszę już iść.}{}{5}{}{0}{ }
+{270}{[Jared powoli podnosi głowę w miarę, jak się zbliżasz. Widzisz łzy na jego policzkach, chociaż jego twarz wyraża stoicki spokój.] Tak, o co chodzi?}{[Jared powoli podnosi głowę w miarę, jak się zbliżasz. Widzisz łzy na jego policzkach, chociaż jego twarz wyraża stoicki spokój.] Tak, o co chodzi?}{}{}{}{ }
+{271}{Udało mi się porozmawiać z kamieniarzem. Wpadnie do ciebie.}{}{5}{qu1133 4}{0}{lf10 1, fl 250}
+{272}{Decyzja podjęta: porozmawiam z kamieniarzem w twoim imieniu.}{}{5}{qu1133 1}{0}{qu1133 2, re+10, fl 195}
+{273}{Ja rozmawiać z facet od kamieni. On przyjść.}{}{-4}{qu1133 4}{0}{lf10 1, fl 250}
+{274}{Ja pogadać z facet od kamienie.}{}{-4}{qu1133 1}{0}{qu1133 2, re+10, fl 195}
+{279}{E:}{}{1}{}{0}{ }
+

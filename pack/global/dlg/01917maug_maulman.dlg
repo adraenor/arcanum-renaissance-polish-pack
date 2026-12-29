@@ -1,0 +1,38 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj. Kim jesteś? Co tutaj robisz?}{}{5}{lf1 0, GF2381 0}{26}{}
+{3}{Maugu, dlaczego nie zabijesz tej okropnej kreatury?}{}{5}{lf1 1, GF2381 0}{32}{}
+{4}{Twój mistrz zginął z moich rąk.}{}{5}{GF2381 1}{}{fl 53}
+{15}{Uch... cześć. Ty jak się nazywać? Ty tu dlaczego być?}{}{-4}{lf1 0, GF2381 0}{26}{}
+{16}{Dlaczego Mog nie zabić złego elf?}{}{-4}{lf1 1, GF2381 0}{32}{}
+{17}{Ja zabić twój mistrz.}{}{-4}{GF2381 1}{}{fl 53}
+{25}{E:}{}{1}{}{0}{}
+{26}{Ja Maug. Niewolnik tu.}{Ja Maug. Niewolnik tu.}{}{}{}{lf1 1}
+{27}{Niewolnik? To właśnie dlatego nie zabiłeś tego urągającego wszelkiej godności stworzenia?}{}{5}{}{32}{}
+{28}{To dlatego pozwoliłeś temu... temu czemuś traktować się tak źle?}{}{5}{}{32}{}
+{29}{Niewolnik? Dlatego ty nie zabić ten elf?}{}{-4}{}{32}{}
+{30}{Dlatego ty pozwolić elf być okrutny?}{}{-4}{}{32}{}
+{31}{E:}{}{1}{}{0}{}
+{32}{[Wygląda na niezwykle sfrustrowanego.] Ja zabić. Chcieć zabić bardzo! Nienawidzić elfy... wszystkie tutaj. Bardzo źle dla nas! Nikt się nie móc bić. Duży czar. Duża magia i my się nie bić. Nikt nie móc się bić z elf... robi duży ból. Duży ból!}{[Wygląda na niezwykle sfrustrowanego.] Ja zabić. Chcieć zabić bardzo! Nienawidzić elfy... wszystkie tutaj. Bardzo źle dla nas! Nikt się nie móc bić. Duży czar. Duża magia i my się nie bić. Nikt nie móc się bić z elf... robi duży ból. Duży ból!}{}{}{}{}
+{33}{Duży czar? Ktoś cię tu zniewala magią? Kto?}{}{5}{}{36}{}
+{34}{Duży czar? Kto ciebie trzymać magia? Kto to robić?}{}{-4}{}{36}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{T'val N'or. Mroczny czarnoksiężnik. Bardzo silny. Ja go bardzo nienawidzić! Chcieć, żeby on umrzeć! Chcieć zgnieść jego kości w ręku... Maug byłby szczęśliwy! Ale Maug nie być szczęśliwy... nic nie móc zrobić!}{T'val N'or. Mroczny czarnoksiężnik. Bardzo silny. Ja go bardzo nienawidzić! Chcieć, żeby on umrzeć! Chcieć zgnieść jego kości w ręku... Maug byłby szczęśliwy! Ale Maug nie być szczęśliwy... nic nie móc zrobić!}{}{}{}{}
+{37}{Nie ma żadnej metody, aby przerwać to zaklęcie?}{}{5}{}{40}{}
+{38}{Nic nie wstrzymać magii?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{[Prycha z odrazą.] Tak. Można zatrzymać magia. Musieć zabić T'val N'or... Musieć zrobić to, co Maug chcieć zrobić, ale Maug nie móc. Maug jeszcze bardziej zły...}{[Prycha z odrazą.] Tak. Można zatrzymać magia. Musieć zabić T'val N'or... Musieć zrobić to, co Maug chcieć zrobić, ale Maug nie móc. Maug jeszcze bardziej zły...}{}{}{}{}
+{41}{Czy to właśnie ty musisz go zabić? Czy może to zrobić ktokolwiek inny?}{}{5}{}{44}{}
+{42}{Czar prysnąć tylko jak Mog zabić? Czy prysnąć jak ktoś inny zabić zły mag?}{}{-4}{}{44}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{Nie musieć być ja. On musieć umrzeć, wtedy czar prysnąć i Maug znowu walczyć. [Nagle jego twarz rozjaśnia się.] Ty zabić T'val N'or dla Maug?}{Nie musieć być ja. On musieć umrzeć, wtedy czar prysnąć i Maug znowu walczyć. [Nagle jego twarz rozjaśnia się.] Ty zabić T'val N'or dla Maug?}{}{}{}{}
+{45}{Być może... Zakładając, że by mi się udało - co byś zrobił?}{}{5}{}{48}{}
+{46}{Może tak. Co ty wtedy zrobić?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Maug zabić wszystkie złe elfy tutaj. Łamać kość po kości. Maug mieć dużo zabawy! Maug kochać drzeć ich na kawałki! Lug, Thrall... oni też chcieć ich zabić. [Wskazuje na wyzywającego go elfa.] Ten umrzeć pierwszy... Ty zrobić tak, że T'val N'or umrzeć?}{Maug zabić wszystkie złe elfy tutaj. Łamać kość po kości. Maug mieć dużo zabawy! Maug kochać drzeć ich na kawałki! Lug, Thrall... oni też chcieć ich zabić. [Wskazuje na wyzywającego go elfa.] Ten umrzeć pierwszy... Ty zrobić tak, że T'val N'or umrzeć?}{}{}{}{QU1140 1}
+{49}{Zobaczę, co mogę zrobić.}{}{5}{}{0}{QU1140 2}
+{50}{Ja spróbować.}{}{-4}{}{0}{QU1140 2}
+{51}{F:}{}{1}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Ty duży wojownik! Ty zrobić Maug zadowolony. Thrall i Lugg też zadowolony. Dziękuję bardzo ci. My zrobić, że złe elfy już nie żyć. Pa-pa.}{Ty duża kobieta-wojownik! Ty zrobić Maug zadowolony. Thrall i Lugg też zadowolony. Dziękuję bardzo ci. My zrobić, że złe elfy już nie żyć. Pa-pa.}{}{}{}{gf 2717 1}
+{54}{}{}{}{}{}{}
+

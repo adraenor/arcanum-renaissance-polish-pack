@@ -1,0 +1,52 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Co to za miejsce?}{}{5}{re41}{15}{lf1 1 }
+{3}{Słucham? To chyba nie było do mnie, prawda?}{}{5}{re-40, ch10}{25}{re45 }
+{4}{Proszę, wybacz biednej duszyczce, która potrzebuje tylko paru informacji.}{}{5}{re-40, ch-9}{30}{re+10 }
+{5}{Lepiej zmień ton, albo ja zmienię go za ciebie.}{}{5}{re-40}{60}{re-10 }
+{6}{Przepraszam, jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1, re -40}{70}{ }
+{7}{Jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1, re 41, lf1 1}{0}{fl 24}
+{9}{Co to być za miejsce?}{}{-4}{re-40}{80}{ }
+{10}{Co to być za miejsce?}{}{-4}{re41}{80}{re40 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{To jest Fabryka Maszyn Parowych Batesa. Co mogę dla pana zrobić?}{To jest Fabryka Maszyn Parowych Batesa. Co mogę dla pani zrobić?}{}{}{}{ }
+{16}{Jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{0}{fl 24}
+{17}{W tym momencie nic. Miłego dnia.}{}{5}{gf2438 0}{0}{ }
+{24}{Więc wchodź.}{Więc wchodź.}{}{}{}{lf2 1 }
+{25}{Och, em, proszę pana, proszę mi wybaczyć, pomyliłem pana z kimś innym. Eee, w czym mogę pomóc?}{Och, em, proszę pani, proszę mi wybaczyć, pomyliłem panią z kimś innym. Eee, w czym mogę pomóc?}{}{}{}{ }
+{26}{Co to za miejsce?}{}{5}{}{15}{ }
+{27}{Jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{0}{fl 24}
+{29}{W tym momencie nic. Miłego dnia.}{}{5}{}{0}{ }
+{30}{Dopóki na mnie nie patrzysz, chyba możemy chwilę porozmawiać. Nie lubię jak tacy jak ty się na mnie gapią.}{Dopóki na mnie nie patrzysz, chyba możemy chwilę porozmawiać. Nie lubię jak tacy jak ty się na mnie gapią.}{}{}{}{ }
+{31}{Tak, oczywiście. Można wiedzieć co to za miejsce?}{}{5}{re-30}{40}{lf1 1 }
+{32}{Tak, oczywiście. Można wiedzieć co to za miejsce?}{}{5}{re31}{51}{lf1 1 }
+{35}{A lubisz jak tacy jak ja szturchają cię zaostrzonym patykiem?}{}{5}{}{60}{re-10 }
+{36}{Będzie miło jeśli okażesz mi trochę szacunku. Jestem tu, żeby pomóc.}{}{5}{gf2438 1}{70}{ }
+{37}{Proszę pana, chcę tylko pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{50}{ }
+{39}{W takim razie odchodzę. Miłego dnia.}{}{5}{}{0}{ }
+{40}{To jest Fabryka Maszyn Parowych Batesa. A teraz proszę, idź stąd. Żołądek wywraca mi się na lewą stronę od twojego smrodu.}{To jest Fabryka Maszyn Parowych Batesa. A teraz proszę, idź stąd. Żołądek wywraca mi się na lewą stronę od twojego smrodu.}{}{}{}{ }
+{41}{Jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{0}{fl 50}
+{42}{Jeszcze trudniej będzie ci to znieść, gdy wyrwę ci żołądek.}{}{5}{}{0}{fl 95 ,co}
+{49}{Oczywiście. Do widzenia, proszę pana.}{}{5}{}{0}{ }
+{50}{A zatem wchodź. Ale będę mieć na ciebie oko. Równie dobrze możesz być w zmowie z sabotażystami, a może jesteś agentem starego Appleby'ego, co?}{A zatem wchodź. Ale będę mieć na ciebie oko. Równie dobrze możesz być w zmowie z sabotażystami, a może jesteś agentką starego Appleby'ego, co?}{}{}{}{lf2 1 }
+{51}{To jest Fabryka Maszyn Parowych Batesa.}{To jest Fabryka Maszyn Parowych Batesa.}{}{}{}{ }
+{52}{Jestem tu, żeby pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{0}{fl 50}
+{59}{Dziękuję. Miłego dnia.}{}{5}{}{0}{ }
+{60}{Radzę ci jak najszybciej się stąd wynieść, zanim okaże się, że już nie żyjesz.}{Radzę ci jak najszybciej się stąd wynieść, zanim okaże się, że już nie żyjesz.}{}{}{}{ }
+{61}{Będzie miło jeśli okażesz mi trochę szacunku. Jestem tu, żeby pomóc.}{}{5}{gf2438 1}{70}{ }
+{62}{Proszę pana, chcę tylko pomóc w sprawie sabotażystów.}{}{5}{gf2438 1}{50}{ }
+{64}{Wolę, żeby się okazało, że ty jesteś martwy, prosiaku!}{}{5}{}{0}{fl 95 ,co}
+{69}{Tak, proszę pana. Już wychodzę, proszę pana.}{}{5}{}{0}{ }
+{70}{[Krzywi się z pogardą, jakby wyczuł szczególnie odrażający zapach.] Ty? W czym niby możesz nam pomóc?}{[Krzywi się z pogardą, jakby wyczuł szczególnie odrażający zapach.] Ty? W czym niby możesz nam pomóc?}{}{}{}{ }
+{71}{Jestem tu, żeby powstrzymać sabotażystów.}{}{5}{}{0}{fl 50}
+{72}{Jestem tu by pomóc ci przedwcześnie zejść z tego świata.}{}{5}{}{0}{fl 95 ,co}
+{80}{Och, cudownie. Tego mi właśnie brakowało, konwersacji z wioskowym głupkiem. To jest Fabryka Maszyn Parowych Batesa, kretynie.}{Och, cudownie. Tego mi właśnie brakowało, konwersacji z wioskowym głupkiem. To jest Fabryka Maszyn Parowych Batesa, kretynko.}{}{}{}{ }
+{81}{Ja nie kretuun. Ja tu zatrzymać sabotaszyś-ci.}{}{-4}{gf2438 1}{50}{ }
+{82}{Ja nie kretuun. Ty kretuun!}{}{-4}{gf2438 0}{90}{ }
+{89}{Ja iść stąd.}{}{-4}{}{0}{ }
+{90}{Dobra, geniuszu, co tylko zechcesz.}{Dobra, geniuszko, co tylko zechcesz.}{}{}{}{ }
+{91}{Dobrze. Ja iść stąd. Teraz.}{}{-4}{}{0}{ }
+{95}{Z przyjemnością cię nadzieję na ostrze, lizusie!}{Z przyjemnością cię nadzieję na ostrze, lizusie!}{}{}{}{ }
+{96}{Dziękuję za pomoc, obywatelu.}{Dziękuję za pomoc, obywatelko.}{}{}{}{ }
+{97}{Życzę miłego dnia, obywatelu.}{Życzę miłego dnia, obywatelko.}{}{}{}{ }
+{98}{Wciąż mam na ciebie oko...}{Wciąż mam na ciebie oko...}{}{}{}{ }
+

@@ -1,0 +1,205 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę zapytać, kim jesteś, panie?}{}{5}{me 0}{11}{}
+{3}{Witaj, panie. Miło cię znów widzieć.}{}{5}{me 1, lf5 0, lf4 0}{34}{}
+{4}{Witaj, panie. Miło cię znów widzieć.}{}{5}{me 1, lf5 1, lf4 0}{44}{}
+{5}{Pragnę jeszcze raz złożyć najszczersze przeprosiny.}{}{5}{lf4 1}{}{fl 158}
+{6}{E:}{}{5}{lf4 0}{0}{}
+{11}{Jestem księciem Augustem Faradem, następcą tronu Arlandu. Proszę o wybaczenie, ale zastajesz mnie w trakcie... przygotowań.}{Jestem księciem Augustem Faradem, następcą tronu Arlandu. Proszę o wybaczenie, ale zastajesz mnie w trakcie... przygotowań.}{}{}{}{}
+{12}{Szukam pracy.}{}{5}{qb1001 1}{}{fl 83}
+{13}{Podziwiam twoje technologiczne cacka.}{}{5}{qb1001 1}{}{fl 83}
+{14}{Ja się tu tylko rozglądam.}{}{5}{qb1001 1}{}{fl 83}
+{15}{Zaskakuje mnie twoja zniewieściała natura.}{}{5}{qb1001 1ch -14}{59}{lf5 1, re -10}
+{16}{Zaskakuje mnie twoja zniewieściała natura.}{}{5}{qb1001 1, ch 15}{78}{}
+{17}{Do czego się przygotowujesz?}{}{5}{qu 1001 2}{90}{}
+{18}{Wydajesz się bardzo smutny, panie. Czy mogę w czymś pomóc?}{}{5}{pe 13, qu 1001 2}{102}{}
+{19}{Udało mi się znaleźć amulet, który dałeś Księżniczce Arii z Kambrii.}{}{5}{gf2696 1}{147}{}
+{21}{Muszę już iść, panie.}{}{5}{}{0}{}
+{34}{Tak, oczywiście... nietutejszy. Cóż sprowadza cię ponownie do Arlandu? Jak zwykle jestem bardzo zajęty... eee... przygotowaniami do pewnych spraw.}{Tak, oczywiście... nietutejsza. Cóż sprowadza cię ponownie do Arlandu? Jak zwykle jestem bardzo zajęty... eee... przygotowaniami do pewnych spraw.}{}{}{}{}
+{35}{Do czego się przygotowujesz?}{}{5}{lf1 0, qu1001 2}{90}{}
+{36}{Wydajesz się bardzo smutny, panie.  Czy mogę w czymś pomóc?}{}{5}{pe 13, lf1 0, qu1001 2}{102}{re +10}
+{37}{Chcę dokończyć naszą rozmowę o Arii.}{}{5}{lf1 1, qu1001 2}{185}{}
+{38}{Przybywam z wieściami o Arii i statku Elizabeth Dane.}{}{5}{lf1 1, gf2696 1}{147}{}
+{40}{Udało mi się znaleźć amulet, który dałeś Księżniczce Arii z Kambrii.}{}{5}{lf1 0, gf2696 1}{147}{}
+{42}{Rozumiem. Proszę, wybacz mi najście.}{}{5}{}{0}{}
+{44}{Ach... wrócił podróżnik o niewyparzonej gębie. Czy nauczyłeś się już trzymać język na wodzy?}{Ach... wróciła podróżniczka o niewyparzonej gębie. Czy nauczyłaś się już trzymać język na wodzy?}{}{}{}{}
+{45}{Nie, panie. Od czasu naszej ostatniej rozmowy udało mi się odnaleźć w sobie pokorę.}{}{5}{}{49}{lf5 0, re +10}
+{46}{To dziwne. Jesteś jeszcze bardziej zniewieściały niż przedtem.}{1}{5}{}{}{co, fl 136}
+{47}{To dziwne. Teraz jesteś bardziej zniewieściały ode mnie.}{0}{5}{}{}{co, fl 136}
+{48}{To chyba nie najlepszy moment na rozmowę. Do widzenia.}{}{5}{}{0}{}
+{49}{Od razu lepiej. Niestety, znów zastajesz mnie w trakcie... przygotowań.}{Widzę, że wróciłaś. Proszę o wybaczenie, ale znów zastajesz mnie w trakcie... przygotowań.}{}{}{}{}
+{50}{Do czego się przygotowujesz?}{}{5}{lf1 0, qu1001 2}{90}{}
+{51}{Wydajesz się bardzo smutny, panie. Czy mogę w czymś pomóc?}{}{5}{pe 13}{102}{re +10}
+{52}{Chcę dokończyć naszą rozmowę o Arii.}{}{5}{lf1 1, lf2 0, qu1001 2}{185}{}
+{53}{Przybywam z wieściami o Arii i statku Elizabeth Dane.}{}{5}{lf1 1, gf2696 1}{147}{}
+{55}{Udało mi się znaleźć amulet, który dałeś Księżniczce Arii z Kambrii.}{}{5}{lf1 0, gf2696 1}{147}{}
+{57}{Rozumiem. Proszę, wybacz mi najście.}{}{5}{}{0}{}
+{59}{Co?! Jak śmiesz obrażać księcia w jego własnym królestwie? Błagaj o wybaczenie i idź precz! W przeciwnym razie stracisz życie...}{Co?! Jak śmiesz obrażać księcia w jego własnym królestwie? Błagaj o wybaczenie i idź precz! W przeciwnym razie stracisz życie...}{}{}{}{}
+{60}{Tylko książę tak słaby, jak ty się wydajesz, zasługuje na moje obelgi.}{}{5}{}{}{co, fl 75}
+{61}{Widzę, że źle zaczęliśmy. Proszę o wybaczenie.}{}{5}{}{0}{}
+{70}{Bezczelny głupcze! Każę cię przebić mieczem! Straże!}{Bezczelna dziewko! Każę cię przebić mieczem! Straże!}{}{}{}{}
+{71}{Szkoda. A już zaczynałem cię lubić. Straże!}{Szkoda. A już zaczynałem cię lubić. Straże!}{}{}{}{}
+{72}{Czy twój język dostał już nauczkę? Jeśli tak, idź precz. Następnym razem cię nie oszczędzę.}{Czy twój język dostał już nauczkę? Jeśli tak, idź precz. Następnym razem cię nie oszczędzę.}{}{}{}{}
+{73}{Najpokorniej proszę o wybaczenie, panie. Życzę dobrego dnia.}{}{5}{}{}{fl 75}
+{74}{Przyjąć litość od bufona o gumowym kręgosłupie? Nigdy!}{}{5}{}{}{co, fl 71}
+{75}{Idź więc precz.}{Idź więc precz.}{}{}{}{}
+{76}{To bardzo, bardzo przykre. Straże, pozbądźcie się tego motłochu.}{To bardzo, bardzo przykre. Straże, pozbądźcie się tego motłochu.}{}{}{}{}
+{78}{Hmm. Czasami lekkomyślność i odwaga idą w parze. Ale moja cierpliwość powoli się kończy...}{Hmm. Czasami lekkomyślność i odwaga idą w parze. Ale moja cierpliwość powoli się kończy...}{}{}{}{}
+{79}{Nieco mnie poniosło. Czy znajdzie się praca dla kogoś takiego jak ja?}{}{5}{}{}{re +5, fl 83}
+{80}{Hmm. Czy dzieje się tu cokolwiek interesującego?}{}{5}{}{}{fl 83}
+{81}{Mądrzejsze słowa można usłyszeć z pysków kundli w Kambrii.}{}{5}{}{}{co, fl 76}
+{83}{Bardzo mi przykro, dobry panie, ale dzisiaj nie mam czasu na uprzejmości. Być może następnym razem.}{Bardzo mi przykro, dobra pani, ale dzisiaj nie mam czasu na uprzejmości. Być może następnym razem.}{}{}{}{}
+{85}{Widzę, że wróciłeś. Proszę o wybaczenie, ale znów zastajesz mnie w trakcie... przygotowań.}{Widzę, że wróciłaś. Proszę o wybaczenie, ale znów zastajesz mnie w trakcie... przygotowań.}{}{}{}{}
+{86}{Rozumiem. Proszę, wybacz mi najście.}{}{5}{}{0}{}
+{87}{Do czego się przygotowujesz?}{}{5}{}{90}{}
+{88}{Wydajesz się bardzo smutny, panie. Czy mogę w czymś pomóc?}{}{5}{pe 13}{102}{re +10}
+{90}{Nic, co zainteresowałoby takiego nietutejszego jak ty. Próbuję jedynie znaleźć rozwiązanie pewnego... problemu politycznego.}{Nic, co zainteresowałoby taką nietutejszą jak ty. Próbuję jedynie znaleźć rozwiązanie pewnego... problemu politycznego.}{}{}{}{}
+{91}{Pewnie masz rację. Dziękuję, dobrego dnia.}{}{5}{}{}{}
+{92}{Zawiłości monarchii zawsze mnie intrygowały...}{}{5}{}{95}{}
+{93}{Książę ma niewielu powierników, ale chętnie cię wysłucham.}{}{5}{ps 12}{113}{re +10}
+{95}{Naprawdę? Może myślałbyś inaczej, gdybyś musiał znosić tragedie, jakie sprowadziła ta korona...}{Naprawdę? Może myślałabyś inaczej, gdybyś musiała znosić tragedie, jakie sprowadziła ta korona...}{}{}{}{}
+{96}{O jakich tragediach mówisz?}{}{5}{}{119}{}
+{97}{Czy źródłem którejś z tych tragedii mogła być Kambria?}{}{5}{ch -13}{142}{}
+{98}{Czy źródłem którejś z tych tragedii mogła być Kambria?}{}{5}{ch 14}{125}{}
+{99}{Użalasz się nad sobą jak mało kto.}{}{5}{}{131}{}
+{100}{Niewątpliwie. Nie chcę dłużej marnować twojego czasu.}{}{5}{}{0}{}
+{102}{Jesteś bardzo spostrzegawczy. Faktycznie, jestem dziś wyjątkowo przybity. Nie widziałem mojej ukochanej już od wielu miesięcy.}{Jesteś bardzo spostrzegawcza. Faktycznie, jestem dziś wyjątkowo przybity. Nie widziałem mojej ukochanej już od wielu miesięcy.}{}{}{}{}
+{103}{Ach. Kochankowie - kwiaty serca, ciernie duszy.}{}{5}{ch 10}{108}{re +10}
+{104}{Wydaje się, że taki jegomość jak ty mógłby znaleźć inną kandydatkę.}{}{5}{}{168}{re -5}
+{105}{Z pewnością jest szczęśliwa, bez względu na to, z kim od ciebie uciekła.}{}{5}{}{138}{re -10}
+{106}{O kim mówisz?}{}{5}{}{113}{}
+{108}{Bratnia dusza! Ulżyłeś mi trochę w cierpieniach, bo widzę, że i ty cierpiałeś podobnie. Wielkie dzięki, przyjacielu...}{Bratnia dusza! Ulżyłaś mi, choćby dlatego, że wiem, iż i ty dźwigałaś ten ciężar. Dziękuję ci, przyjaciółko...}{}{}{}{}
+{109}{Nie ma za co. Kim jest twoja ukochana?}{}{5}{}{113}{}
+{110}{Zawsze miło jest pomóc. Do widzenia.}{}{5}{}{0}{}
+{113}{Niewielu opowiedziałem o moich kłopotach, ale tobie chyba mogę zaufać. Widzisz, jestem zakochany w Arii, księżniczce Kambrii.}{Niewielu opowiedziałem o moich kłopotach, ale tobie chyba mogę zaufać. Widzisz, jestem zakochany w Arii, księżniczce Kambrii.}{}{}{}{}
+{114}{Ach, opowiadano mi o niej. Obawiam się, że mam złe wieści.}{}{5}{gf2696 1}{147}{}
+{116}{Tak, wiem o tym. Jej ojciec posłał mnie po nią.}{}{5}{}{213}{}
+{117}{Jakże pięknie. Proszę, opowiedz mi więcej.}{}{5}{}{172}{re +10}
+{119}{Dramaty serca, przyjacielu. Nawet tacy mężczyźni jak my są bezsilni wobec miłości i jej przedziwnych ścieżek.}{Dramaty serca, moja droga. Z pewnością nieobce ci są miłość i jej przedziwne ścieżki.}{}{}{}{}
+{120}{Mów za siebie, mięczaku. Miłość jest dla poetów.}{1}{5}{}{131}{re -10}
+{121}{Nawet moje pokojówki miały grubszą skórę niż ty.}{0}{5}{}{131}{re -10}
+{122}{Tak, niestety wiem, jak to jest. Opowiesz mi o tym?}{}{5}{}{113}{}
+{123}{Nie mam pojęcia. Wybacz, muszę już iść.}{}{5}{}{0}{}
+{125}{Tak... ale skąd wiedziałeś? Niewiele dusz poznało źródło moich smutków i nie ma wśród nich nietutejszych. Czy Król Pretor przysłał cię tu na przeszpiegi?}{Tak... ale skąd wiedziałaś? Niewiele dusz poznało źródło moich smutków i nie ma wśród nich nietutejszych. Czy Król Pretor przysłał cię tu na przeszpiegi?}{}{}{}{}
+{126}{Nie. Po prostu można się tego domyślić, jako że Kambria jest zaciekłym wrogiem twojej krainy.}{}{5}{}{283}{}
+{127}{Nie jestem szpiegiem, ale król Pretor ze mną rozmawiał.}{}{5}{}{213}{re -5}
+{128}{Moje źródła informacji to moja sprawa.}{}{5}{}{142}{re -10}
+{129}{Zaradny człowiek zawsze trzyma oczy i uszy szeroko otwarte.}{}{5}{ch 15}{198}{}
+{131}{Co?! Twoja bezczelność jest niewybaczalna! Odejdź, albo każę cię wyrzucić siłą!}{Co?! Twoja bezczelność jest niewybaczalna! Odejdź, albo każę cię wyrzucić siłą!}{}{}{}{}
+{132}{Przepraszam, panie. Opowiedz mi, proszę, o swoich kłopotach.}{}{5}{}{90}{}
+{133}{Miałbyś kłopot z wydaleniem siłą nawet własnych odchodów.}{}{5}{}{}{co, fl 136}
+{134}{Wygląda na to, że nadużywam gościnności. Pozdrawiam.}{}{5}{}{0}{}
+{136}{Nie jesteś dżentelmenem. Obawiam się, że twoje niepoprawne maniery będą cię kosztowały życie. }{Nie jesteś damą. Obawiam się, że twoje niepoprawne maniery będą cię kosztowały życie. }{}{}{}{}
+{138}{Opuścił cię rozum? Za mówienie o niej w ten sposób każę obciąć ci głowę!}{Opuścił cię rozum? Za mówienie o niej w ten sposób każę obciąć ci głowę!}{}{}{}{}
+{139}{Wybacz moje prostactwo. Proszę, mów dalej, panie.}{}{5}{}{172}{}
+{140}{A jak można inaczej mówić o ladacznicy?}{}{5}{}{}{co, fl 136}
+{142}{Ktoś, kto przybywa do mojego królestwa z obcych stron i mówi o Kambrii, jest albo nierozsądny, albo niemile widziany. Oczekuję szybkiego wyjaśnienia i nie będę o nie pytał ponownie.}{Ktoś, kto przybywa do mojego królestwa z obcych stron i mówi o Kambrii, jest albo nierozsądny, albo niemile widziany. Oczekuję szybkiego wyjaśnienia i nie będę o nie pytał ponownie.}{}{}{}{}
+{143}{Chcę jedynie porozmawiać, panie. }{}{5}{}{283}{}
+{144}{Król Pretor udzielił mi audiencji.}{}{5}{}{213}{re -5}
+{145}{Twoje pogróżki są żałosne, marionetkowy książę.}{}{5}{}{}{co, fl 136}
+{147}{Dobry Boże! Mówże, człowieku! Czy grozi jej niebezpieczeństwo? Gdzie ona jest?}{Dobry Boże! Mówże, kobieto! Czy grozi jej niebezpieczeństwo? Gdzie ona jest?}{}{}{}{}
+{148}{Jej statek rozbił się niedaleko Ostrza Brzytwy, a ona sama nie żyje.}{}{5}{}{152}{}
+{149}{Podobno jest uwięziona i Pretor ją torturuje.}{}{5}{al -700}{}{lf6 1, fl 288}
+{150}{Wiem, ale w dzisiejszych czasach informacje drogo kosztują.}{}{5}{}{250}{}
+{152}{Nie. Nie moja droga Aria! Niestety to wszystko moja wina... wysłałem niekompetentnego kapitana! Jestem załamany. Gdybym chociaż miał po niej jakąś pamiątkę...}{Nie. Nie moja droga Aria! Niestety to wszystko moja wina... wysłałem niekompetentnego kapitana! Jestem załamany. Gdybym chociaż miał po niej jakąś pamiątkę...}{}{}{}{lf4 1}
+{153}{Proszę, przyjmij jej amulet i wyrazy współczucia.}{}{5}{in 2802}{}{$$ 500, re +10, in 2802, fl 156}
+{154}{Los bywa niełaskawy nawet dla najlepszych z nas.}{}{5}{}{}{fl 158}
+{156}{Dobry panie, przyjmij moje najgłębsze podziękowania i tę nieznaczną sumę. Nigdy się nie dowiesz, ile to dla mnie znaczy. }{Pani, przyjmij moje najgłębsze podziękowania i tę nieznaczną sumę. Nigdy się nie dowiesz, ile to dla mnie znaczy. }{}{}{}{$$ 500}
+{158}{Idę opłakiwać Arię. Muszę już odejść.}{Idę opłakiwać Arię. Muszę już odejść.}{}{}{}{}
+{160}{Być może jednak nie jesteś tak mądry, jak sądziłem z początku. Radzę ci szybko stąd odejść.}{Być może jednak nie jesteś tak mądra, jak sądziłem z początku. Radzę ci szybko stąd odejść.}{}{}{}{}
+{161}{Widzę, że znaleźliśmy się w impasie. Za pozwoleniem...}{}{5}{0}{}{}
+{162}{Pokażę ci, co moim zdaniem najlepiej mi posłuży...}{}{5}{}{}{co, fl 136}
+{164}{Co?! Jak śmiesz! Aria jest moja i tylko moja! Odwołaj to natychmiast!}{Co?! Jak śmiesz! Aria jest moja i tylko moja! Odwołaj to natychmiast!}{}{}{}{}
+{165}{Być może, gdyby starczyło ci męstwa.}{}{5}{}{}{co, fl 136}
+{166}{Oczywiście. To tylko przypuszczenie...}{}{5}{}{160}{}
+{168}{Co?! Nigdy! Jak można w ogóle coś takiego sugerować? Jak gdybym mógł kiedykolwiek kochać inną tak, jak kochałem moją drogą Arię!}{Co?! Nigdy! Jak można w ogóle coś takiego sugerować? Jak gdybym mógł kiedykolwiek kochać inną tak, jak kochałem moją drogą Arię!}{}{}{}{}
+{169}{Znam ją z wizerunków. Żadna rewelacja.}{}{5}{}{138}{}
+{170}{Nie było moim zamiarem jej urazić, dobry książę. Proszę, kontynuuj.}{}{5}{}{172}{}
+{172}{Bardzo dobrze. Opowieść jest bardzo smutna. Rok temu, podczas negocjacji pokojowych pomiędzy dwiema odległymi wsiami, poznałem księżniczkę Arię z Kambrii. Od razu wiedziałem, że jesteśmy sobie przeznaczeni, a po zaledwie kilku dniach przyrzekliśmy być ze sobą do końca naszych dni. }{Bardzo dobrze. Opowieść jest bardzo smutna. Rok temu, podczas negocjacji pokojowych pomiędzy dwiema odległymi wsiami, poznałem księżniczkę Arię z Kambrii. Od razu wiedziałem, że jesteśmy sobie przeznaczeni, a po zaledwie kilku dniach przyrzekliśmy być ze sobą do końca naszych dni. }{}{}{}{}
+{173}{Proszę, kontynuuj.}{}{5}{}{178}{}
+{174}{E:}{}{5}{}{0}{}
+{178}{Po powrocie do domu opowiedziałem ojcu o naszej przysiędze: o tym, że oddaliśmy się sobie nawzajem i sprawie trwałego pokoju między Arlandem a Kambrią. Nie chciał o tym słyszeć i zabronił mi się z nią widywać. Jak sądzę, ojciec Arii zareagował tak samo. }{Po powrocie do domu opowiedziałem ojcu o naszej przysiędze: o tym, że oddaliśmy się sobie nawzajem i sprawie trwałego pokoju między Arlandem a Kambrią. Nie chciał o tym słyszeć i zabronił mi się z nią widywać. Jak sądzę, ojciec Arii zareagował tak samo. }{}{}{}{lf1 1}
+{179}{Masz rację. W czasie mojego ostatniego spotkania z Pretorem król był wściekły.}{}{5}{}{213}{re -5}
+{180}{Jak myślisz, co się z nią stało?}{}{5}{}{193}{}
+{181}{Czuję, że to nie cała opowieść... możesz mi zaufać.}{}{5}{ps 12}{198}{}
+{182}{Pewnie tak jest dla ciebie lepiej. Podobno nie grzeszy cnotą.}{}{5}{}{164}{re -10}
+{183}{E:}{}{5}{}{0}{}
+{185}{Cóż... wiesz już o naszej miłości, naszych planach pokoju i o tym, że od miesięcy nie miałem od niej wieści. Mój ojciec był wściekły i Pretor zapewne też...}{Cóż... wiesz już o naszej miłości, naszych planach pokoju i o tym, że od miesięcy nie miałem od niej wieści. Mój ojciec był wściekły i Pretor zapewne też...}{}{}{}{}
+{186}{Masz rację. W czasie mojego ostatniego spotkania z Pretorem król był wściekły.}{}{5}{}{213}{re -5}
+{187}{Jak myślisz, co się z nią stało?}{}{5}{}{193}{}
+{188}{Czuję, że to nie cała opowieść... możesz mi zaufać.}{}{5}{ps 12}{198}{}
+{189}{Pewnie tak jest dla ciebie lepiej. Podobno nie grzeszy cnotą.}{}{5}{}{164}{re -10}
+{190}{E:}{}{5}{}{0}{}
+{193}{Bez wątpienia Pretor trzyma ją pod kluczem! Ten starzec jest szalony... obawiam się o jej bezpieczeństwo.}{Bez wątpienia Pretor trzyma ją pod kluczem! Ten starzec jest szalony... obawiam się o jej bezpieczeństwo.}{}{}{}{}
+{194}{Być może mam dla ciebie informacje na ten temat.}{}{5}{}{219}{}
+{195}{Wiem, że to nie jest prawda, jako że jestem na jego usługach.}{}{5}{}{213}{}
+{196}{E:}{}{5}{}{0}{}
+{198}{Widzę, że jesteś mężczyzną, któremu można powierzyć sekrety. Czy mogę liczyć zarówno na twoje zaufanie, jak i lojalność?}{Widzę, że jesteś kobietą, której można powierzyć sekrety. Czy mogę liczyć zarówno na twoje zaufanie, jak i lojalność?}{}{}{}{}
+{199}{Współczuję ci, ale wiąże mnie przysięga złożona Pretorowi.}{}{5}{qu1001 2}{213}{}
+{200}{Oczywiście.}{}{5}{}{204}{re +10}
+{201}{Mógłbyś liczyć, gdyby Arland był potężniejszym królestwem.}{}{5}{}{160}{}
+{202}{Myślę, że lepiej się nie angażować.  Do widzenia.}{}{5}{}{0}{}
+{204}{Dobrze. Wbrew woli ojca trzy miesiące temu wysłałem po Arię statek Elizabeth Dane. Popłynął południowym szlakiem, okrążając Ostrze Brzytwy. Od tamtej pory nie mam żadnych wieści. Obawiam się, że kapitan dostał się w ręce Pretora, a Pretor dowiedział się o moich zamiarach.}{Dobrze. Wbrew woli ojca trzy miesiące temu wysłałem po Arię statek Elizabeth Dane. Popłynął południowym szlakiem, okrążając Ostrze Brzytwy. Od tamtej pory nie mam żadnych wieści. Obawiam się, że kapitan dostał się w ręce Pretora, a Pretor dowiedział się o moich zamiarach.}{}{}{}{}
+{205}{Rozumiem. Być może zajmę się tą sprawą.}{}{5}{}{209}{re +5}
+{206}{Logika podpowiada, że kapitan właśnie teraz zabawia się z nią.}{}{5}{}{164}{re -10}
+{207}{Muszę już iść, panie.}{}{5}{}{0}{}
+{209}{Bardzo doceniłbym wszelką pomoc w rozwikłaniu tej zagadki. Z nawiązką ci się to opłaci.}{Bardzo doceniłbym wszelką pomoc w rozwikłaniu tej zagadki. Z nawiązką ci się to opłaci.}{}{}{}{lf2 1}
+{210}{Rozumiem. Być może jeszcze się spotkamy. Do widzenia.}{}{5}{}{0}{}
+{213}{Pretor! Bez wątpienia wiesz, że nasze królestwa nigdy nie żyły w zgodzie. Doceniam twoją szczerość, ale musisz zrozumieć moją sytuację. Naprawdę muszę cię prosić o opuszczenie tego miejsca.}{Pretor! Bez wątpienia wiesz, że nasze królestwa nigdy nie żyły w zgodzie. Doceniam twoją szczerość, ale musisz zrozumieć moją sytuację. Naprawdę muszę cię prosić o opuszczenie tego miejsca.}{}{}{}{}
+{214}{A to pech. Mam informację, która mogłaby ci się przydać.}{}{5}{ch -14}{275}{}
+{215}{A to pech. Mam informację, która mogłaby ci się przydać.}{}{5}{ch 15}{219}{}
+{216}{Rozumiem. Do widzenia.}{}{5}{}{0}{}
+{217}{Bez trudu opuszczę to żałosne, malutkie królestwo.}{}{5}{}{160}{re -10}
+{219}{Tak? Słucham.}{Tak? Słucham.}{}{}{}{}
+{220}{Wiem, że nie ma jej w Kambrii. Staram się ją odnaleźć.}{}{5}{}{246}{}
+{221}{To będzie kosztowało.}{}{5}{}{223}{}
+{223}{Oczywiście. Podaj cenę.}{Oczywiście. Podaj cenę.}{}{}{}{}
+{224}{100 sztuk złota.}{}{5}{}{233}{}
+{225}{200 sztuk złota.}{}{5}{ ha -9}{229}{}
+{226}{200 sztuk złota.}{}{5}{ha 10}{237}{}
+{227}{300 sztuk złota.}{}{5}{ha -14}{229}{}
+{228}{300 sztuk złota.}{}{5}{ha 15}{241}{}
+{229}{Chyba żartujesz.  Zapłacę 100 sztuk złota i ani sztuki więcej.}{Chyba żartujesz. Zapłacę 100 sztuk złota i ani sztuki więcej.}{}{}{}{}
+{230}{Zgoda.}{}{5}{}{233}{}
+{231}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{233}{Niech będzie 100 sztuk złota. A więc co masz mi do powiedzenia?}{Niech będzie 100 sztuk złota. A więc co masz mi do powiedzenia?}{}{}{}{}
+{234}{Wiem, że nie ma jej w Kambrii. Staram się ją odnaleźć.}{}{5}{}{246}{$$ 100, re +10}
+{235}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{237}{Potrafisz się targować... zgoda! Jakie masz informacje?}{Potrafisz się targować... zgoda! Jakie masz informacje?}{}{}{}{}
+{238}{Wiem, że nie ma jej w Kambrii.  Staram się ją odnaleźć.}{}{5}{}{246}{$$ 200, re +10}
+{239}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{241}{Przeważnie nie godzę się na tak wygórowane żądania, ale tym razem się zgadzam.  A więc, co masz mi do powiedzenia?}{Przeważnie nie godzę się na tak wygórowane żądania, ale tym razem się zgadzam.  A więc, co masz mi do powiedzenia?}{}{}{}{}
+{242}{Wiem, że nie ma jej w Kambrii. Staram się ją odnaleźć.}{}{5}{}{246}{$$ 300, re +10}
+{243}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{246}{To wspaniale! Być może udało jej się uciec i jest w drodze do mnie! Muszę ją odnaleźć! Pomożesz?}{To wspaniale! Być może udało jej się uciec i jest w drodze do mnie! Muszę ją odnaleźć! Pomożesz?}{}{}{}{lf3 1}
+{247}{Być może zajmę się tą sprawą.}{}{5}{}{209}{}
+{248}{Wolę się nie angażować. Do widzenia i powodzenia.}{}{5}{}{0}{}
+{250}{Rozumiem. Cóż, ile żądasz?}{Rozumiem. Cóż, ile żądasz?}{}{}{}{}
+{251}{100 sztuk złota.}{}{5}{}{263}{}
+{252}{200 sztuk złota.}{}{5}{ ha -9}{258}{}
+{253}{200 sztuk złota.}{}{5}{ha 10}{267}{}
+{254}{300 sztuk złota.}{}{5}{ha -14}{258}{}
+{255}{300 sztuk złota.}{}{5}{ha 15}{271}{}
+{258}{Chyba żartujesz. Zapłacę 100 sztuk złota i ani sztuki więcej.}{Chyba żartujesz. Zapłacę 100 sztuk złota i ani sztuki więcej.}{}{}{}{}
+{259}{Zgoda.}{}{5}{}{263}{}
+{260}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{263}{Niech będzie 100 sztuk złota. A więc co masz mi do powiedzenia?}{Niech będzie 100 sztuk złota. A więc co masz mi do powiedzenia?}{}{}{}{}
+{264}{Jej statek rozbił się niedaleko Ostrza Brzytwy, a ona sama nie żyje.}{}{5}{}{152}{$$ 100, re +10}
+{265}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{267}{Potrafisz się targować... zgoda! Jakie masz informacje?}{Potrafisz się targować... zgoda! Jakie masz informacje?}{}{}{}{}
+{268}{Jej statek rozbił się niedaleko Ostrza Brzytwy, a ona sama nie żyje.}{}{5}{}{152}{$$ 200, re +10}
+{269}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{271}{Przeważnie nie godzę się na tak wygórowane żądania, ale tym razem się zgadzam. A więc, co masz mi do powiedzenia?}{Przeważnie nie godzę się na tak wygórowane żądania, ale tym razem się zgadzam. A więc, co masz mi do powiedzenia?}{}{}{}{}
+{272}{Jej statek rozbił się niedaleko Ostrza Brzytwy, a ona sama nie żyje.}{}{5}{}{152}{$$ 300, re +10}
+{273}{To jednak nie dla mnie. Żegnam.}{}{5}{}{0}{}
+{275}{Ha! Z pewnością wysłano cię tu, by mnie zmylić! Nie będę marionetką w rękach Pretora! Precz stąd!}{Ha! Z pewnością wysłano cię tu, by mnie zmylić! Nie będę marionetką w rękach Pretora! Precz stąd!}{}{}{}{}
+{276}{Przykra sprawa. Życzę dobrego dnia.}{}{5}{}{0}{}
+{277}{Obawiam się, że brakuje ci odwagi, by się mnie pozbyć.}{}{5}{}{279}{}
+{279}{Gadasz nawet jak kambryjski pies. Ostrzegam cię: drugi raz nie poproszę grzecznie.}{Gadasz nawet jak kambryjski pies. Ostrzegam cię: drugi raz nie poproszę grzecznie.}{}{}{}{}
+{280}{Pokaż, na co cię stać, panno książę.}{}{5}{}{}{co,fl 136}
+{281}{Widzę, że mówisz poważnie. Czas już na mnie.}{}{5}{}{0}{}
+{283}{To dziwny temat jak na uprzejmą konwersację. Nie jestem pewien, czy chcę kontynuować tę rozmowę.}{To dziwny temat jak na uprzejmą konwersację. Nie jestem pewien, czy chcę kontynuować tę rozmowę.}{}{}{}{}
+{284}{Proszę, ja tylko chcę ci pomóc.}{}{5}{}{172}{}
+{285}{Chyba jesteś trochę przewrażliwiony.}{}{5}{}{275}{}
+{286}{Być może następnym razem.}{}{5}{}{0}{}
+{288}{Wiedziałem, że po Pretorze można spodziewać się wszystkiego! Szaleniec! Poleje się jego krew za krzywdę, którą wyrządził mojej biednej Arii! Wygląda na to, że moje przygotowania do wojny były uzasadnione. Dziękuję ci, przyjacielu, ale muszę teraz odbyć naradę z moimi generałami...}{Wiedziałem, że po Pretorze można spodziewać się wszystkiego! Szaleniec! Poleje się jego krew za krzywdę, którą wyrządził mojej biednej Arii!}{}{}{}{}
+

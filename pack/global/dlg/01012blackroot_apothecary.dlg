@@ -1,0 +1,103 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Kim jesteś?}{}{5}{me 0}{6}{}
+{3}{Witaj, Grunwalde. Czy masz chwilę?}{}{5}{lf6 1}{10}{}
+{4}{E:}{}{5}{}{0}{}
+{6}{Nazywam się Grunwalde.}{Nazywam się Grunwalde.}{}{}{}{lf6 1}
+{7}{Witaj, Grunwalde. Czy możemy chwilę porozmawiać?}{}{5}{}{10}{}
+{8}{E:}{}{5}{}{0}{}
+{10}{Oczywiście...}{Oczywiście...}{}{}{}{}
+{11}{Czym się tu zajmujesz, Grunwalde?}{}{5}{}{23}{}
+{12}{Chcę kupić trochę trucizny.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{lf8 1}
+{13}{Wracam, by kupić truciznę.}{}{5}{lf4 1, lf1 1, lf5 0}{63}{}
+{14}{Wracam, by kupić truciznę.}{}{5}{lf4 1, lf2 1, lf5 0}{68}{}
+{15}{Wracam, by kupić truciznę.}{}{5}{lf4 1, lf3 1, lf5 0}{68}{ }
+{16}{Wracam, by kupić truciznę.}{}{5}{lf4 1, lf1 0, lf2 0, lf3 0, lf5 0}{54}{}
+{17}{R: $0, 1175-1183}{}{5}{}{100}{}
+{18}{T: 3,10}{}{5}{}{100}{}
+{19}{E:}{}{5}{}{0}{}
+{23}{Niektórzy zwą mnie aptekarzem, ale z zawodu jestem alchemikiem. Mówią, że mam talent do sporządzania trucizn.}{Niektórzy zwą mnie aptekarzem, ale z zawodu jestem alchemikiem. Mówią, że mam talent do sporządzania trucizn.}{}{}{}{}
+{24}{Niektórzy mogliby to nazwać przekleństwem.}{}{5}{}{28}{}
+{25}{Ciekawe. Właśnie coś takiego chcę kupić.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{}
+{26}{K:}{}{5}{}{10}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{Owszem, niektórzy mogą tak sądzić. Ale świat potrzebuje takich ludzi jak ja równie bardzo jak kapłanów czy wojowników. Każdy z nas odgrywa rolę, którą mu przydzielono...}{Owszem, niektórzy mogą tak sądzić. Ale świat potrzebuje takich ludzi jak ja równie bardzo jak kapłanów czy wojowników. Każdy z nas odgrywa rolę, którą mu przydzielono...}{}{}{}{}
+{29}{Jeszcze trochę paplaniny, a zagrasz gnijącego trupa...}{}{5}{}{88}{re -10}
+{30}{K:}{}{5}{}{10}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{Naprawdę? Cóż, nie sprzedaję trucizn byle komu. Mam swoje zasady, nie chcę, by moje trucizny wpadły w niepowołane ręce.}{Naprawdę? Cóż, nie sprzedaję trucizn byle komu. Mam swoje zasady, nie chcę, by moje trucizny wpadły w niepowołane ręce.}{}{}{}{}
+{33}{Nie martw się. Dopilnuję, żeby znalazła dobre zastosowanie.}{}{5}{}{79}{}
+{34}{Oczywiście. Przecież oddam ją tylko niebezpiecznym złodziejom.}{}{5}{}{105}{re -5}
+{35}{Powiedzmy, że mam problem ze szkodnikami...}{}{5}{}{37}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{Chyba mogę ci w tym pomóc. W czym problem?}{Chyba mogę ci w tym pomóc. W czym problem?}{}{}{}{}
+{38}{Mam... eee... szczury. Mam problem ze szczurami...}{}{5}{}{43}{}
+{39}{Karaluchy upodobały sobie moją szufladę z bielizną.}{}{5}{}{110}{}
+{40}{To już moja sprawa.}{}{5}{}{79}{re -5}
+{41}{K:}{}{5}{}{10}{}
+{42}{E:}{}{5}{}{0}{}
+{43}{Hmm. Moje trucizny są silne. Jak duże są te szkodniki?}{Hmm. Moje trucizny są silne. Jak duże są te szkodniki?}{}{}{}{}
+{44}{Eee... są wielkie jak orki. I wyglądają jak orki.}{}{5}{}{49}{}
+{45}{Myszy bywają większe, ale te szczury są wredne.}{}{5}{}{110}{}
+{46}{Po prostu sprzedaj mi truciznę, wyrobniku.}{}{5}{}{83}{re -5}
+{47}{E:}{}{5}{}{0}{}
+{49}{Orki! Czemu nie mówiłeś od razu? Nie cierpię tych drani. Oczywiście, że ci sprzedam!}{Orki! Czemu nie mówiłaś od razu? Nie cierpię tych drani. Oczywiście, że ci sprzedam!}{}{}{}{lf4 1}
+{50}{Wybornie. Ile płacę?}{}{5}{}{54}{}
+{51}{A kto mówi o sprzedaży? Ja BIORĘ, co chcę...}{}{5}{}{88}{re -10}
+{52}{E:}{}{5}{}{0}{}
+{54}{100 sztuk złota. Ani mniej, ani więcej.}{100 sztuk złota. Ani mniej, ani więcej.}{}{}{}{}
+{55}{Brzmi nieźle.}{}{5}{$$100, ha -9}{63}{lf1 1}
+{56}{Brzmi nieźle.}{}{5}{$$-99, ha -9}{115}{lf1 1}
+{58}{A może 75?}{}{5}{ha 10, ha -14}{68}{lf2 1}
+{60}{50 monet to chyba lepsza cena.}{}{5}{ha 15}{68}{lf3 1}
+{61}{E:}{}{5}{}{0}{}
+{63}{Moja cena to 100 sztuk złota.}{Moja cena to 100 sztuk złota.}{}{}{}{}
+{64}{Zgoda. 100 sztuk złota!}{}{5}{ $$100}{74}{$$-100, lf1 1}
+{65}{Zgoda. 100 sztuk złota!}{}{5}{$$-99}{115}{lf1 1}
+{66}{Jednak nie interesuje mnie to. W związku z tym już się pożegnam.}{}{5}{}{0}{}
+{68}{Oczywiście. Cena jest ustalona. Zgoda?}{Oczywiście. Cena jest ustalona. Zgoda?}{}{}{}{}
+{69}{Zgoda. Niech będzie 75 monet.}{}{5}{lf2 1, $$75}{74}{$$-75}
+{70}{Zgoda. Niech będzie 75 monet.}{}{5}{lf2 1, $$-74}{115}{}
+{71}{Zgoda. Niech będzie 50 monet.}{}{5}{lf3 1, $$50}{74}{$$-50}
+{72}{Zgoda. Niech będzie 50 monet.}{}{5}{lf3 1, $$-49}{115}{}
+{74}{Trucizna jest twoja. Powodzenia z tymi "szczurami".}{Trucizna jest twoja. Powodzenia z tymi "szczurami".}{}{}{}{in -3611, lf5 1}
+{75}{Dziękuję, dobrego dnia.}{}{5}{}{0}{}
+{79}{Obawiam się, że tak nie można. Dyskrecja i trucizny rzadko idą w parze.}{Obawiam się, że tak nie można. Dyskrecja i trucizny rzadko idą w parze.}{}{}{}{}
+{80}{Moje ostrze z twoimi wnętrznościami też nie pójdzie w parze. Oddawaj truciznę.}{}{5}{}{88}{}
+{81}{Jeśli musisz wiedzieć, mam problem z... hm... SZCZURAMI....}{}{5}{}{43}{}
+{82}{E:}{}{5}{}{0}{}
+{83}{Milczenie tu nie pomoże. Może lepiej wyjdź.}{Milczenie tu nie pomoże. Może lepiej wyjdź.}{}{}{}{}
+{84}{Zaraz po tym, jak poprawię ci humor.}{}{5}{}{88}{}
+{85}{Dobrze. Te szczury wyglądają i śmierdzą jak orki.}{}{5}{}{49}{}
+{86}{K:}{}{5}{}{10}{}
+{87}{E:}{}{5}{}{0}{}
+{88}{Na twoim miejscu bym tego nie robił, przyjacielu. Moje ostrze jest zatrute i pewnie nie przeżyjesz jego ukąszenia.}{Na twoim miejscu bym tego nie robił, przyjaciółko. Moje ostrze jest zatrute i pewnie nie przeżyjesz jego ukąszenia.}{}{}{}{}
+{89}{Proszę. Boli mnie wysłuchiwanie pustych frazesów.}{}{5}{}{}{co, fl 93}
+{90}{Widzę, że z tobą nie przelewki. Możemy kontynuować?}{}{5}{}{95}{}
+{91}{K:}{}{5}{}{10}{}
+{92}{E:}{}{5}{}{0}{}
+{93}{Szkoda. Zaraz będziesz kolejnym przykładem skuteczności moich trucizn...}{Szkoda. Zaraz będziesz kolejnym przykładem skuteczności moich trucizn...}{}{}{}{}
+{95}{Zapewne. A więc, na czym polega twój problem?}{Zapewne. A więc na czym polega twój problem?}{}{}{}{}
+{96}{Dobrze. Muszę zająć się pewnymi... ech, orkami.}{}{5}{lf8 1}{49}{}
+{97}{Skoro to ty jesteś moim problemem, to znaczy, że mam do czynienia z tchórzostwem.}{}{5}{}{}{co, fl 93}
+{98}{K:}{}{5}{}{10}{}
+{99}{E:}{}{5}{}{0}{}
+{100}{Czy mogę jeszcze w czymś pomóc?}{Czy mogę jeszcze w czymś pomóc?}{}{}{}{}
+{101}{K:}{}{5}{}{10}{}
+{102}{E:}{}{5}{}{0}{}
+{105}{Złodzieje! Opuścił cię rozum? Czy wiesz, co mogliby zrobić z moimi truciznami?}{Złodzieje! Opuścił cię rozum? Czy wiesz, co mogliby zrobić z moimi truciznami?}{}{}{}{}
+{106}{Oczywiście. To, co zaraz mam zamiar zrobić tobie.}{}{5}{}{}{co, fl 93}
+{107}{To był tylko żart. Właściwie mam problem z... eee... SZCZURAMI.}{}{5}{}{43}{}
+{108}{E:}{}{5}{}{0}{}
+{110}{To chyba zbyt mała zwierzyna jak na trucizny, które wytwarzam. Może trzeba poszukać gdzie indziej.}{To chyba zbyt mała zwierzyna jak na trucizny, które wytwarzam. Może trzeba poszukać gdzie indziej.}{}{}{}{}
+{111}{Cóż, szczerze mówiąc, te stworzenia wyglądają zupełnie jak orki.}{}{5}{}{49}{}
+{112}{Odezwij się tak jeszcze raz, a spotkasz SWOJEGO stwórcę.}{}{5}{}{88}{re -10}
+{113}{E:}{}{5}{}{0}{}
+{115}{Przykro mi. Nie masz odpowiednich funduszy. Wróć, kiedy zdobędziesz więcej monet...}{Przykro mi. Nie masz odpowiednich funduszy. Wróć, kiedy zdobędziesz więcej monet...}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{120}{G:}{G:}{}{}{}{}
+{121}{Eee...}{}{-4}{}{}{}
+{125}{Ach, jakie to smutne. Kretyn zaplątał się do mojego sklepu. Proszę, weź te 5 monet. [Daje ci monety.] Bogowie mają w opiece ludzi łaskawych dla takich jak ty.}{Ach, jak przykro. Kretynka zaplątała się do mojego sklepu. Proszę, weź te 5 monet. [Daje ci monety.] Bogowie mają w opiece ludzi łaskawych dla takich jak ty.}{}{}{}{$$5}
+{126}{Eee? Ja nie idiota! Ja roztrzaskać twój czerep!}{}{-4}{}{}{co, fl 93}
+{127}{E:}{}{-4}{}{0}{lf7 1}
+{130}{Powodzenia. Niech bogowie zlitują się nad twą żałosną duszą...}{Powodzenia. Niech bogowie zlitują się nad twą żałosną duszą...}{}{}{}{}
+

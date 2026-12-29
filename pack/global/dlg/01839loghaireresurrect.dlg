@@ -1,0 +1,15 @@
+{1}{Achh! Znowu żyję! Wielkie dzięki za przywrócenie mnie do tego świata, bym mógł znów walczyć!}{Achh! Znowu żyję! Wielkie dzięki za przywrócenie mnie do tego świata, bym mógł znów walczyć!}{}{1}{}{}
+{2}{Nie ma o czym mówić, naprawdę. Czy ponownie zechcesz się do mnie przyłączyć?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Przyłącz siem.}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Oczywiście! Jak mógłbym odmówić?}{Oczywiście! Jak mógłbym odmówić?}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Co mogę dla ciebie zrobić?}{Co mogę dla ciebie zrobić?}{}{5}{}{}
+{8}{Czy zechcesz się do mnie ponownie przyłączyć?}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Przyłącz siem.}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{Czy coś jeszcze ode mnie chcesz?}{Czy coś jeszcze ode mnie chcesz?}{}{3}{}{}
+{12}{E:}{}{1}{}{0}{}
+{16}{Aargh! Ten ból! Bogowie, przyjacielu... uwolnij mnie od tej magii i przywróć mnie do życia!}{Aargh! Ten ból! Bogowie, przyjaciółko... uwolnij mnie od tej magii i przywróć mnie do życia!}{}{4}{}{}
+{17}{Wielkie dzięki za przywrócenie mnie do tego świata, bym mógł znów walczyć!}{Wielkie dzięki za przywrócenie mnie do tego świata, bym mógł znów walczyć!}{}{6}{}{}
+

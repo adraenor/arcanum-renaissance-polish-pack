@@ -1,0 +1,40 @@
+{1}{Witaj w Księgarni Uniwersyteckiej. Czy mogę ci w czymś pomóc?}{Witam... w czym mogę ci pomóc?}{}{}{}{}
+{2}{Jakiego rodzaju książki tu sprzedajecie?}{}{5}{}{8}{}
+{3}{Poproszę o parę podręczników technologicznych...}{}{5}{}{20}{}
+{4}{Co być to miejsce?}{}{-4}{}{8}{}
+{5}{Eee... ja kupić techne książki?}{}{-4}{}{20}{}
+{6}{E:}{}{1}{}{0}{}
+{8}{Jak na pewno wiesz, Uniwersytet Tarancki to instytucja poświęcona badaniom naukowym. Książki, które tu sprzedajemy, też dotyczą nauki i technologii...}{Jak na pewno wiesz, Uniwersytet Tarancki to instytucja poświęcona badaniom naukowym. Książki, które tu sprzedajemy, też dotyczą nauki i technologii...}{}{}{}{}
+{9}{Rozumiem. W czym mi pomogą te książki, przyjacielu?}{}{5}{}{15}{}
+{10}{Ciekawe. Chyba kupię parę podręczników technologicznych...}{}{5}{}{20}{}
+{11}{Eee... co te książki robić?}{}{-4}{}{15}{}
+{12}{Ja chcieć kupić książki!}{}{-4}{}{20}{}
+{13}{E:}{}{1}{}{0}{}
+{15}{Podręczniki, które sprzedajemy, bardzo pomagają zdobyć ogólną wiedzę o danej dyscyplinie technologicznej. Jeśli na przykład większość czasu poświęcasz nauce Elektryki, ale chciałbyś poznać też trochę Chemii, podręcznik Chemii pozwoli ci nieco poszerzyć wiedzę fachową bez konieczności pełnego studiowania tej dziedziny...}{Podręczniki, które sprzedajemy, bardzo pomagają zdobyć ogólną wiedzę o danej dyscyplinie technologicznej. Jeśli na przykład większość czasu poświęcasz nauce Elektryki, ale chciałabyś poznać też trochę Chemii, podręcznik Chemii pozwoli ci nieco poszerzyć wiedzę fachową bez konieczności pełnego studiowania tej dziedziny...}{}{}{}{}
+{16}{Hmm. Chyba kupię parę podręczników technologicznych...}{}{5}{}{20}{}
+{17}{Dobra! Ja chcieć kupić techne książki!}{}{-4}{}{20}{}
+{18}{E:}{}{1}{}{0}{}
+{20}{Cena jednego podręcznika wynosi 750 monet. Czy masz dość pieniędzy?}{Cena jednego podręcznika wynosi 750 monet. Czy masz dość pieniędzy?}{}{}{}{}
+{21}{Tak.}{}{1}{$$750}{25}{}
+{22}{Nie. Może wrócę później...}{}{1}{$$-749}{0}{}
+{25}{Jakie podręczniki chciałbyś nabyć?}{Jakie podręczniki chciałabyś nabyć?}{}{}{}{}
+{26}{Podręczniki Chemii...}{}{1}{}{-2}{$$-750}
+{27}{Podręczniki Pirotechniki...}{}{1}{}{-5}{$$-750}
+{28}{Podręczniki Zielarstwa...}{}{1}{}{-8}{$$-750}
+{29}{[Dalej.]}{}{1}{}{32}{}
+{30}{E:}{}{1}{}{0}{}
+{32}{Jakie podręczniki chciałbyś nabyć?}{Jakie podręczniki chciałabyś nabyć?}{}{}{}{}
+{33}{Podręczniki Kowalstwa...}{}{1}{}{-11}{$$-750}
+{34}{Podręczniki Terapeutyki...}{}{1}{}{-14}{$$-750}
+{35}{Podręczniki Rusznikarstwa...}{}{1}{}{-17}{$$-750}
+{36}{[Dalej.]}{}{1}{}{39}{}
+{37}{E:}{}{1}{}{0}{}
+{39}{Jakie podręczniki chciałbyś nabyć?}{Jakie podręczniki chciałabyś nabyć?}{}{}{}{}
+{40}{Podręczniki Elektryki...}{}{1}{}{-20}{$$-750}
+{41}{Podręczniki Mechaniki...}{}{1}{}{-23}{$$-750}
+{42}{[Wstecz.]}{}{1}{}{25}{}
+{43}{E:}{}{1}{}{0}{}
+{45}{[Podaje ci książkę.] Coś jeszcze?}{[Podaje ci książkę.] Coś jeszcze?}{}{}{}{}
+{46}{Chcę kupić jeszcze jeden podręcznik...}{}{1}{}{20}{}
+{47}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,101 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, mości panie. Czy mogę zapytać, jak się nazywasz?}{}{5}{me 0, re 41}{27}{}
+{3}{Witam, panie Winde. Ma pan może chwilkę?}{}{5}{me 1, re 41}{74}{}
+{4}{Ależ panie! Dlaczego mnie obrażasz?!}{}{5}{me 0, re -40}{11}{}
+{5}{Ależ, panie Winde. Skąd te ostre słowa?}{}{5}{me 1, re -40}{11}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{Cześć! Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Hej, Winde! Pogadać ze mnom...?}{}{-4}{me 1}{74}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Bardzo mi przykro, drogi panie, lecz nie mogę przymknąć oka na pana oczywistą niższość. Obawiam się, że wolę nie mieć z panem nic wspólnego...}{Bardzo mi przykro, droga pani, lecz nie mogę przymknąć oka na pani oczywistą niższość. Obawiam się, że wolę nie mieć z panią nic wspólnego...}{}{}{}{}
+{12}{Może moglibyśmy pójść na kompromis? Z chęcią spróbuję...}{}{5}{me 0}{23}{re +10}
+{13}{Panie Winde! Wydawało mi się, że już zażegnaliśmy nasze spory...}{}{5}{me 1}{23}{re +10}
+{14}{Taką gadką, elfie, prosisz się o guza...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Więc tak się sprawy mają, nieznajomy? Szkoda, że tak to odbierasz. [Przyjmuje pozycję bojową.] Nie szukam zwady, ale przeleję twoją krew, jeśli będzie trzeba...}{Więc tak się sprawy mają, nieznajoma? Szkoda, że tak to odbierasz. [Przyjmuje pozycję bojową.] Nie szukam zwady, ale przeleję twoją krew, jeśli będzie trzeba...}{}{}{}{}
+{17}{Nie musi do tego dojść. Proszę, wybacz mi ten wybuch gniewu...}{}{5}{}{23}{re +10}
+{18}{Z wielką przyjemnością udzielę ci tej lekcji...}{}{5}{ra -3}{}{co, fl 21}
+{19}{Wstyd mi, że w naszych żyłach płynie ta sama krew, ty tchórzu...}{}{5}{ra 3}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{Dobrze. Sam tego chciałeś...}{Dobrze. Sama tego chciałaś...}{}{}{}{}
+{23}{[Elf robi krok do tyłu i lekko się kłania.] Ty także mi wybacz. Chyba możemy porozmawiać jak istoty cywilizowane... [Uśmiecha się.]}{[Elf robi krok do tyłu i lekko się kłania.] Ty także mi wybacz. Chyba możemy porozmawiać jak istoty cywilizowane... [Uśmiecha się.]}{}{}{}{}
+{24}{Z przyjemnością. Kim więc jesteś, mój panie?}{}{5}{me 0}{27}{re +5}
+{25}{To doskonale, Winde. Czy mogę ci zająć chwilę?}{}{5}{me 1}{74}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Nazywam się Winde, jestem łowczym. Miło cię poznać. [Spogląda w niebo - wydaje się trochę rozkojarzony.]}{Nazywam się Winde, jestem łowczym. Miło cię poznać. [Spogląda w niebo - wydaje się trochę rozkojarzony.]}{}{}{}{}
+{28}{Cała przyjemność po mojej stronie. Powiedziałeś, że jesteś łowczym?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Cześć, Wind! Co to znaczyć... "łow-czy"?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{Mamy tu grupę myśliwych, którzy zaopatrują Qintarrę w żywność i inne potrzebne rzeczy. Ja jestem ich dowódcą...}{Mamy tu grupę myśliwych, którzy zaopatrują Qintarrę w żywność i inne potrzebne rzeczy. Ja jestem ich dowódcą...}{}{}{}{}
+{34}{Rozumiem. Czy w Qintarze jest wielu myśliwych?}{}{5}{}{40}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Eee... dobra. Dużo myśliwe?}{}{-4}{}{40}{}
+{37}{E:}{}{-4}{}{0}{}
+{40}{Nie, Qintarra to mała społeczność... nigdy nie potrzebujemy jednocześnie więcej niż trzech czy czterech myśliwych. [Ponownie spogląda w górę.] Nie wiesz przypadkiem, która to godzina?}{Nie, Qintarra to mała społeczność... nigdy nie potrzebujemy jednocześnie więcej niż trzech czy czterech myśliwych. [Ponownie spogląda w górę.] Nie wiesz przypadkiem, która to godzina?}{}{}{}{}
+{41}{Pewnie... [Powiedz mu.]}{}{5}{}{50}{}
+{42}{Uch... gadzina? O czym ty mówić?}{}{-4}{}{50}{}
+{50}{[Słucha cię tylko jednym uchem.] Bardzo się martwię... jeden z myśliwych poszedł wczoraj na polowanie i jeszcze nie wrócił. Zwykle nie byłoby czym się przejmować, ale polował w lesie niedaleko Mrocznych Bagien. Na tych moczarach kryją się dziwne rzeczy...}{[Słucha cię tylko jednym uchem.] Bardzo się martwię... jeden z myśliwych poszedł wczoraj na polowanie i jeszcze nie wrócił. Zwykle nie byłoby czym się przejmować, ale polował w lesie niedaleko Mrocznych Bagien. Na tych moczarach kryją się dziwne rzeczy...}{}{}{}{}
+{51}{To rzeczywiście niepokojące. Może mogę jakoś pomóc?}{}{5}{}{64}{re +5}
+{52}{K:}{}{5}{}{74}{}
+{53}{Może ja pomóc, Winde?}{}{-4}{}{114}{re +5}
+{54}{K:}{}{-4}{}{74}{}
+{64}{Zrobiłbyś to? Ja muszę udać się na kolejne łowy, ale mogę ci powiedzieć, gdzie polował, a ty mógłbyś się tam udać. Z pewnością to nic poważnego, ale martwię się o moich myśliwych. Jeżeli dopilnujesz, by bezpiecznie ruszył w drogę do domu, mógłbym ci ofiarować elfią kolczugę...}{Zrobiłabyś to? Ja muszę udać się na kolejne łowy, ale mogę ci powiedzieć, gdzie polował, a ty mogłabyś się tam udać. Z pewnością to nic poważnego, ale martwię się o moich myśliwych. Jeżeli dopilnujesz, by bezpiecznie ruszył w drogę do domu, mógłbym ci ofiarować elfią kolczugę...}{}{}{}{qu1079 1}
+{65}{Zgoda...}{}{5}{}{70}{qu1079 2, gf2158 1}
+{66}{Być może. Na razie życzę miłego dnia...}{}{5}{}{0}{}
+{67}{Pewnie! Ja pomóc, Winde!}{}{-4}{}{70}{qu1079 2, gf2158 1}
+{68}{Uch... my pogadać inna raza...}{}{-4}{}{0}{}
+{70}{Dziękuję bardzo. Zaznaczę na twojej mapie przybliżony obszar, na którym polował. [Czyni to.] Powodzenia!}{Dziękuję bardzo. Zaznaczę na twojej mapie przybliżony obszar, na którym polował. [Czyni to.] Powodzenia!}{}{}{}{mm 34}
+{71}{E:}{}{1}{}{0}{}
+{74}{Oczywiście. W czym mogę ci pomóc...?}{Oczywiście. W czym mogę ci pomóc...?}{}{}{}{}
+{76}{Panie Winde, czy może mnie pan wyszkolić na eksperta uników?}{}{5}{tr 1 -1}{87}{et 1 117}
+{77}{Panie Winde, czym się pan tu zajmuje...?}{}{5}{qu1079 0, lf2 0}{33}{}
+{78}{Może uda mi się odnaleźć zaginionego elfiego myśliwego...}{}{5}{qu1079 1, lf2 0}{64}{}
+{79}{Jeszcze nie udało mi się znaleźć zaginionego elfiego myśliwego...}{}{5}{qu1079 2, gf2741 0, lf2 0}{92}{}
+{80}{Udało mi się odnaleźć zaginionego elfiego myśliwego...}{}{5}{qu1079 2, gf2741 1, gf2156 0, lf2 0}{97}{}
+{81}{Udało mi się odnaleźć zaginionego elfiego myśliwego...}{}{5}{qu1079 2, gf2156 1, lf2 0}{100}{}
+{82}{Udało mi się odnaleźć zaginionego elfiego myśliwego...}{}{5}{qu1079 6, lf2 0}{140}{}
+{83}{Uch... ty mnie nauczyć na eks-perta uniki, Winde?}{}{-4}{tr 1 -1}{87}{et 1 117}
+{84}{Co ty robić tu w mieście na drzewach, Wind?}{}{-4}{lf2 0}{33}{}
+{85}{E:}{}{1}{}{0}{}
+{87}{Chcesz czegoś jeszcze?}{Chcesz czegoś jeszcze?}{}{}{}{}
+{88}{K:}{}{1}{}{74}{}
+{89}{E:}{}{1}{}{0}{}
+{92}{Rozumiem. Mam nadzieję, że znajdziesz nieco czasu na zbadanie tej sprawy...}{Rozumiem. Mam nadzieję, że znajdziesz nieco czasu na zbadanie tej sprawy...}{}{}{}{}
+{93}{E:}{}{5}{}{0}{}
+{97}{Tak... wrócił tu i opowiedział mi o tym, co miało miejsce u Bedokaan. Elfy Qintarry mają wobec ciebie dług wdzięczności, przyjacielu. Proszę... weź tę zbroję, którą ci obiecałem jako zapłatę za twoje męstwo. Bywaj zdrów i niech ci się wiedzie...}{Tak... wrócił tu i opowiedział mi o tym, co miało miejsce u Bedokaan. Elfy Qintarry mają wobec ciebie dług wdzięczności, przyjaciółko. Proszę... weź tę zbroję, którą ci obiecałem jako zapłatę za twoje męstwo. Bywaj zdrowa i niech ci się wiedzie...}{}{}{}{qu1079 4, in -2813, lf2 1}
+{98}{E:}{}{5}{}{0}{}
+{100}{To dziwne... nie wrócił tutaj. Czy wiesz, co się z nim stało?}{To dziwne... nie wrócił tutaj. Czy wiesz, co się z nim stało?}{}{}{}{}
+{101}{Nie... eee, wydawało mi się, że miał tutaj wracać...}{}{5}{}{104}{al -10}
+{102}{Niestety biedak nie żyje...}{}{5}{}{107}{al +20}
+{104}{Martwię się, że mogło mu się stać coś strasznego. [Przygląda ci się nieufnie.] Obawiam się, że nie będzie żadnej zapłaty, dopóki nie wróci. Mam szczerą nadzieję, że wróci...}{Martwię się, że mogło mu się stać coś strasznego. [Przygląda ci się nieufnie.] Obawiam się, że nie będzie żadnej zapłaty, dopóki nie wróci. Mam szczerą nadzieję, że wróci...}{}{}{}{}
+{105}{E:}{}{5}{}{0}{}
+{107}{Rozumiem. [Pan Winde wygląda na bardzo zasmuconego.] Dziękuję za szczerość. Niestety nie dam ci tej kolczugi, ale doceniam twoją uczciwość w tej sprawie. Miłego dnia życzę, panie...}{Rozumiem. [Pan Winde wygląda na bardzo zasmuconego.] Dziękuję za szczerość. Niestety nie dam ci tej kolczugi, ale doceniam twoją uczciwość w tej sprawie. Miłego dnia życzę, pani...}{}{}{}{lf2 1}
+{108}{E:}{}{5}{}{0}{}
+{114}{Przykro mi, przyjacielu. Doceniam twoją propozycję, ale chyba nie jesteś dostatecznie rozgarnięty, aby podołać takiemu zadaniu. Przykro mi. Do widzenia...}{Przykro mi, przyjaciółko. Doceniam twoją propozycję, ale chyba nie jesteś dostatecznie rozgarnięta, aby podołać takiemu zadaniu. Przykro mi. Do widzenia...}{}{}{}{}
+{115}{E:}{}{-4}{}{0}{}
+{117}{Ależ tak! I wygląda mi na to, że masz już za sobą pewien trening. Wiesz, elf widzi takie rzeczy po samym sposobie poruszania. Obawiam się, że będzie cię to kosztować 500 sztuk złota... wymaga tego tradycja...}{Ależ tak! I wygląda mi na to, że masz już za sobą pewien trening. Wiesz, elf widzi takie rzeczy po samym sposobie poruszania. Obawiam się, że będzie cię to kosztować 500 sztuk złota... wymaga tego tradycja...}{}{}{}{}
+{118}{Nie ma sprawy. Oto pieniądze... [Daj mu je.]}{}{5}{$$500}{126}{ $$-500}
+{119}{Rozumiem. Może przyjdę innym razem. Lecz mam jeszcze kilka pytań...}{}{5}{$$500}{74}{}
+{120}{W tej chwili nie mam takiej kwoty...}{}{5}{$$-499}{135}{}
+{121}{Ta! Masz piniondz...! [Daj mu pieniądze.]}{}{-4}{$$500}{126}{$$-500}
+{122}{Uch... może później. Ja mieć więcej pytania!}{}{-4}{$$500}{74}{}
+{123}{Ja tera nie mieć tyle piniondz...}{}{-4}{$$-499}{135}{}
+{124}{E:}{}{1}{}{0}{}
+{126}{Ach... widzisz, oto ćwiczenia, które musisz wykonywać, o tak... [Demonstruje ci je.] Dobrze! Chyba łapiesz, o co chodzi! Dobra robota...}{Ach... widzisz, oto ćwiczenia, które musisz wykonywać, o tak... [Demonstruje ci je.] Dobrze! Chyba łapiesz, o co chodzi! Dobra robota...}{}{}{}{tr 1 2, rq2178}
+{127}{Powiedz mi... kto jest Mistrzem Uników?}{}{5}{}{130}{}
+{128}{Uch... kto być najlepszy od uniki?}{}{-4}{}{130}{}
+{130}{Cóż, oczywiście nie powinienem ci mówić, kim on jest, ale... [Przysuwa się do ciebie bliżej.] Słyszałeś kiedyś o Stillwater, mój przyjacielu? O tej porze roku to bardzo miłe miejsce, może warto, żebyś je odwiedził. Odszukaj mężczyznę, który nazywa się Adkin Chambers...}{Cóż, oczywiście nie powinienem ci mówić, kim on jest, ale... [Przysuwa się do ciebie bliżej.] Słyszałaś kiedyś o Stillwater, moja przyjaciółko? O tej porze roku to bardzo miłe miejsce, może warto, żebyś je odwiedziła. Odszukaj mężczyznę, który nazywa się Adkin Chambers...}{}{}{}{ru 2163}
+{131}{Dziękuję, panie Winde. Czy mogę zadać panu jeszcze kilka pytań?}{}{5}{}{74}{}
+{132}{Dobra, Winde! Jeszcze pare pytań?}{}{-4}{}{74}{}
+{133}{E:}{}{1}{}{0}{}
+{135}{Cóż, jeżeli zdobędziesz pieniądze, to możesz wrócić, kiedy zechcesz...}{Cóż, jeżeli zdobędziesz pieniądze, to możesz wrócić, kiedy zechcesz...}{}{}{}{}
+{136}{K:}{}{1}{}{74}{}
+{137}{E:}{}{1}{}{0}{}
+{140}{Naprawdę? Co się z nim stało?}{Naprawdę? Co się z nim stało?}{}{}{}{}
+{141}{On... uch... został zabity przez Bedokaan!}{}{1}{}{107}{al -20}
+{142}{Gdy udało mi się go znaleźć, już nie żył...}{}{1}{}{107}{al -20}
+{143}{Wydanie jego i Bedokaan w ręce kłusownika całkiem dobrze mi się opłaciło...}{}{1}{}{}{co, fl 150}
+{144}{E:}{}{1}{}{0}{}
+{150}{Co? Pomszczę jego śmierć! Giń!}{Co? Pomszczę jego śmierć! Giń!}{}{}{}{}
+

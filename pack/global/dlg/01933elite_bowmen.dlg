@@ -1,0 +1,61 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj panie. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 0}{11}{}
+{3}{Witaj. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{22}{}
+{4}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{11}{}
+{5}{Um... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{22}{}
+{6}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{11}{}
+{7}{Um... Ja o coś więcej zapytać?}{}{-4}{re 41, lf1 1}{22}{}
+{8}{Hej! Um... Ja o coś zapytać?}{}{-4}{re -40, lf1 0}{11}{}
+{9}{Um... Ja o coś więcej zapytać? Prosięę?}{}{-4}{re -40, lf1 1}{22}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Oczywiście. Czego potrzebujesz?}{Oczywiście. Czego potrzebujesz?}{}{}{}{lf1 1}
+{12}{T:0, 6}{}{1}{}{17}{}
+{13}{Kto może mnie wyszkolić na eksperta w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{14}{Ja chcieć być ekspert od łuka.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{15}{R:$0, 1110-1117}{}{1}{}{17}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Czy jest jeszcze coś?}{Czy jest jeszcze coś?}{}{}{}{}
+{18}{T:0, 6}{}{1}{}{17}{}
+{19}{Kto może mnie wyszkolić do poziomu eksperckiego w skradaniu się?}{}{5}{tr6 1, tr6 -1, sk6 9}{28}{}
+{20}{Ja chcieć być ekspert w skradaniu się.}{}{-4}{tr6 1, tr6 -1, sk6 9}{28}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{Oczywiście, @pcname@.}{Oczywiście, @pcname@.}{}{}{}{}
+{23}{T:0, 6}{}{1}{}{17}{}
+{24}{Kto może mnie wyszkolić na eksperta w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{25}{Ja chcieć być ekspert od łuka.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf3 0}{28}{}
+{26}{R:$0, 1110-1117}{}{1}{}{17}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Powinieneś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{Powinnaś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{}{}{}{lf3 1}
+{29}{K:}{}{1}{}{17}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{Witaj panie.}{Witaj, pani.}{}{}{}{}
+{32}{Witaj panie. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 0}{41}{}
+{33}{Witaj Panie. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{52}{}
+{34}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{41}{}
+{35}{Um... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{52}{}
+{36}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{41}{}
+{37}{Cześć! Ja o coś więcej zapytać?}{}{-4}{re 41, lf1 1}{52}{}
+{38}{Hej! Um... Ja o coś zapytać?}{}{-4}{re -40, lf1 0}{41}{}
+{39}{Um... Ja o coś więcej zapytać? Prosięę?}{}{-4}{re -40, lf1 1}{52}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Jak mogę ci pomóc?}{Jak mogę ci pomóc?}{}{}{}{lf1 1}
+{42}{T:0, 6}{}{1}{}{47}{}
+{43}{Kto może mnie wyszkolić na eksperta w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{44}{Ja chcieć być ekspert od łuka.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{45}{R:$0, 1155-1165}{}{1}{}{47}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{}
+{48}{T:0, 6}{}{1}{}{47}{}
+{49}{Kto może mnie wyszkolić do poziomu eksperckiego w skradaniu się?}{}{5}{tr6 1, tr6 -1, sk6 9}{58}{}
+{50}{Ja chcieć być ekspert w skradaniu się.}{}{-4}{tr6 1, tr6 -1, sk6 9}{58}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Jak mogę ci pomóc, @pcname@?}{Jak mogę ci pomóc, @pcname@?}{}{}{}{}
+{53}{T:0, 6}{}{1}{}{47}{}
+{54}{Kto może mnie wyszkolić na eksperta w łucznictwie?}{}{5}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{55}{Ja chcieć być ekspert od łuka.}{}{-4}{tr0 1, tr0 -1, sk0 9, lf2 0}{58}{}
+{56}{R:$0, 1155-1165}{}{1}{}{47}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Powinieneś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{Powinnaś porozmawiać z naszym Kapitanem... Prawdopodobnie może ci pomóc.}{}{}{}{lf2 1}
+{59}{K:}{}{1}{}{47}{}
+{60}{E:}{}{1}{}{0}{}
+

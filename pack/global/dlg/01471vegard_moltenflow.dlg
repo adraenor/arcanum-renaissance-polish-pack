@@ -1,0 +1,165 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witaj, dobry krasnoludzie. Mogę zapytać, jak masz na imię?}{}{5}{me 0, re 41}{28}{}
+{3}{Witaj Vegardzie. Masz chwilkę czasu?}{}{5}{me 1, re 41}{91}{}
+{4}{Proszę pana! Nawet mnie pan nie zna!}{}{5}{me 0, re -40}{11}{}
+{5}{Vegard! Coś nie w porządku?}{}{5}{me 1, re -40}{11}{}
+{7}{Haj! Kto ty?}{}{-4}{me 0}{28}{}
+{8}{Hej Wek-kart! Ty rozmawiać z mną...?}{}{-4}{me 1}{91}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Hmm. Cholerny barbarzyńca. Nie wiem, po co sobie w ogóle zawracam głowę. Odejdź ode mnie...}{Hmm. Cholerna barbarzynka. Nie wiem, po co sobie w ogóle zawracam głowę. Odejdź ode mnie...}{}{}{}{}
+{12}{Wiem, że krasnoludy to stoicy, ale czy są też nierozsądni?}{}{5}{me 0}{24}{re +10}
+{13}{Vegardzie... musi być jakiś sposób, żeby to obejść...}{}{5}{me 1}{24}{re +10}
+{14}{Zbliżasz się niebezpiecznie do otrzymania przykrej nauczki, krasnoludzie...}{}{5}{}{17}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{17}{[Krasnolud patrzy na ciebie oschle.] Lepiej, chłopcze, żebyś sobie tylko żartował. Nie rozmawia się w ten sposób w grotach Klanu Koła, chyba że chce się wszcząć bójkę. Więc co wybierasz?}{[Krasnolud patrzy na ciebie oschle.] Lepiej, dziewczyno, żebyś sobie tylko żartowała. Nie lubię bić kobiet, ale nie rozmawia się w ten sposób w grotach Klanu Koła, chyba że chce się wszcząć bójkę. Więc co wybierasz?}{}{}{}{}
+{18}{Chyba nie musimy się posuwać aż tak daleko. Możemy zacząć od początku?}{}{5}{}{24}{re +10}
+{19}{Wcale nie żartuję. Dowodem na to będzie twój rozbity czerep.}{}{5}{}{}{co, fl 22}
+{20}{E:}{}{5}{}{0}{}
+{22}{To był błąd, chłopcze. Prawie mi przykro, że muszę to robić...}{To był błąd, panienko. Prawie mi przykro, że muszę to robić...}{}{}{}{}
+{24}{[Na jego kamiennej twarzy prawie pojawia się uśmiech.] Może byłem dla ciebie trochę za szorstki, chłopcze. Zapomnijmy, że to się w ogóle wydarzyło...}{[Na jego kamiennej twarzy prawie pojawia się uśmiech.] Może byłem dla ciebie trochę za szorstki, panienko. Zapomnijmy, że to się w ogóle wydarzyło...}{}{}{}{}
+{25}{Bardzo chętnie. Jak się pan nazywa?}{}{5}{me 0}{28}{re +5}
+{26}{Już zapomniane, Vegardzie. Masz chwilkę czasu?}{}{5}{me 1}{91}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{[Krasnolud przed tobą jest stary, ma mnóstwo siwych pasm we włosach i brodzie. Jest barczysty nawet jak na krasnoluda, ma duże dłonie i przedramiona.] Nazywam się Vegard. Vegard MoltenFlow. Miło cię poznać, chłopcze.}{[Krasnolud przed tobą jest stary, ma mnóstwo siwych pasm we włosach i brodzie. Jest barczysty nawet jak na krasnoluda, ma duże dłonie i przedramiona.] Nazywam się Vegard. Vegard MoltenFlow. Miło cię poznać, panienko.}{}{}{}{}
+{29}{Witaj, Vegard. Nazywam się @PCNAME@...}{}{5}{}{34}{}
+{31}{Ja nazwany @PCNAME@!}{}{-4}{}{34}{}
+{32}{E:}{}{-4}{}{0}{}
+{34}{Miło cię poznać, @PCNAME@. Witaj u Klanu Koła. Czy mogę ci w czymś pomóc?}{Miło cię poznać, @PCNAME@. Witaj u Klanu Koła. Czy mogę ci w czymś pomóc?}{}{}{}{}
+{35}{Tak właściwie to mam parę pytań...}{}{5}{}{91}{}
+{36}{Nie bardzo. Już sobie idę...}{}{5}{}{0}{}
+{37}{Uch... ja mieć pytania!}{}{-4}{}{91}{}
+{38}{E:}{}{-4}{}{0}{}
+{47}{Ja? Jestem tylko starym krasnoludem, który nie chce nikomu wchodzić w drogę. Byłem górnikiem, dawno temu, kiedy Głębia jeszcze działała...}{Ja? Jestem tylko starym krasnoludem, który nie chce nikomu wchodzić w drogę. Byłem górnikiem, dawno temu kiedy Głębia jeszcze działała...}{}{}{}{}
+{48}{Głębia? Czym jest Głębia?}{}{5}{}{53}{}
+{49}{Jaka Głębia?}{}{-4}{}{53}{}
+{53}{Głębia? To system grot, gdzie kiedyś była kopalnia żelaza. Wejście jest niedaleko stąd... tuż obok królewskiego pałacu...}{Głębia? To system grot, gdzie kiedyś była kopalnia żelaza. Wejście jest niedaleko stąd... tuż obok królewskiego pałacu...}{}{}{}{}
+{54}{Dlaczego już tam się nie kopie?}{}{5}{}{61}{}
+{55}{Nie ma więcej kopania w Głębia?}{}{-4}{}{61}{}
+{61}{Nie... nie ma tam już żelaza, chłopcze. Sam dużo wydobyłem. Jedyne co pozostało w Głębi to ciemność i potwory. Nie najlepsze miejsce na przechadzki. To przykre... Zgubiłem tam coś dawno temu, ale nikt już tam nie wchodzi. Rozkaz Króla, i inne takie...}{Nie... nie ma tam już żelaza, panienko. Sam dużo wydobyłem. Jedyne co pozostało w Głębi to ciemność i potwory. Nie najlepsze miejsce na przechadzki. To przykre... Zgubiłem tam coś dawno temu, ale nikt już tam nie wchodzi. Rozkaz Króla, i inne takie...}{}{}{}{lf3 1}
+{62}{Co tam zgubiłeś, Vegardzie?}{}{5}{}{125}{}
+{63}{Król? Co to za Król?}{}{5}{}{71}{}
+{66}{Co ty zgubić?}{}{-4}{}{125}{}
+{67}{Uch... Król? Kto Król?}{}{-4}{}{71}{}
+{69}{E:}{}{1}{}{0}{}
+{71}{Król? Cóż... to trochę dłuższa historia, chłopcze. Czy wiesz cokolwiek o Klanie Koła?}{Król? Cóż... to trochę dłuższa historia, panienko. Czy wiesz cokolwiek o Klanie Koła?}{}{}{}{}
+{72}{Vegardzie, co takiego zgubiłeś w Głębi?}{}{5}{}{125}{}
+{73}{Opowiedz mi o Klanie Koła...}{}{5}{}{148}{}
+{74}{Mam też parę innych pytań...}{}{5}{}{91}{}
+{76}{Co ty zgubić w Głębia Vegard?}{}{-4}{}{125}{}
+{77}{Opowiedz mi o Klanie Koła...}{}{-4}{}{148}{}
+{78}{Mam inne pytania...}{}{-4}{}{91}{}
+{79}{E:}{}{1}{}{0}{}
+{81}{Hmm. No nie wiem... przy wejściu do Głębi zawsze stoją strażnicy, a nie chcę, żeby przez ciebie doszło do kłopotów. ALE! Jeżeli przypadkiem dostaniesz pozwolenie na wejście do tych starych grot i odzyskasz moje dziedzictwo, byłbym skłonny podarować ci mocny hełm krasnoludzkiego górnika... dobrze pomaga w widzeniu w ciemnościach...}{Hmm. No nie wiem... przy wejściu do Głębi zawsze stoją strażnicy, a nie chcę, żeby przez ciebie doszło do kłopotów. ALE! Jeżeli przypadkiem dostaniesz pozwolenie na wejście do tych starych grot i odzyskasz moje dziedzictwo, byłbym skłonny podarować ci mocny hełm krasnoludzkiego górnika... dobrze pomaga w widzeniu w ciemnościach...}{}{}{}{qu1092 1}
+{82}{Zgoda. Niedługo z nim wrócę.}{}{5}{}{0}{qu1092 2}
+{83}{Uch... Dobra! Wrócić z tym...!}{}{-4}{}{0}{qu1092 2}
+{84}{Zgoda. Czy możemy to jeszcze raz omówić?}{}{5}{}{87}{qu1092 2}
+{85}{Dobra! Ale ja nie rozumieć... co mieć zrobić?}{}{-4}{}{87}{qu1092 2}
+{86}{E:}{}{1}{}{0}{}
+{87}{Są dwie rzeczy, które musisz zrobić. Po pierwsze, gdzieś w grotach jest stary klucz, który zgubiłem. Jak już go znajdziesz, musisz znaleźć drzwi w jednej ze ścian groty... zostały wykute bezpośrednio w kamieniu i tylko ten klucz je otworzy. Za tymi drzwiami znajduje się czarna drewniana skrzynia. W tej skrzyni jest moja scheda. Powodzenia, chłopcze...}{Są dwie rzeczy, które musisz zrobić. Po pierwsze, gdzieś w grotach jest stary klucz, który zgubiłem. Jak już go znajdziesz, musisz znaleźć drzwi w jednej ze ścian groty... zostały wykute bezpośrednio w kamieniu i tylko ten klucz je otworzy. Za tymi drzwiami znajduje się czarna drewniana skrzynia. W tej skrzyni jest moja scheda. Powodzenia...}{}{}{}{}
+{88}{E:}{}{1}{}{0}{}
+{91}{Co takiego chcesz wiedzieć?}{Co takiego chcesz wiedzieć?}{}{}{}{}
+{92}{Czy mógłbyś, Vegardzie, wyszkolić mnie na eksperta w wykrywaniu pułapek?}{}{5}{tr 7 -1}{107}{et 7 201}
+{93}{Opowiedz mi o Klanie Koła...}{}{5}{ni 5648, lf2 0}{148}{}
+{94}{Vegardzie, powiedz mi czym się tu zajmujesz...}{}{5}{qu1092 0, lf3 0, lf2 0}{47}{}
+{95}{Vegardzie, co takiego zgubiłeś w Głębi?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{96}{Może uda mi się wrócić z twoim rodzinnym dziedzictwem...}{}{5}{qu1092 1, ni 5648, lf2 0}{81}{}
+{97}{Jeszcze nie udało mi się znaleźć twojego dziedzictwa...}{}{5}{qu1092 2, ni 5648, lf2 0}{111}{}
+{98}{Udało mi się znaleźć twoje... uch... "dziedzictwo". Oto ono...}{}{5}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{99}{Uch... ty wyszkolić mnie widzieć pułapki, Wek-kart? }{}{-4}{tr 7 -1}{107}{et 7 201}
+{100}{Uch... powiedz mi o Klan Koła...}{}{-4}{ni 5648, lf2 0}{148}{}
+{101}{Jaka twój praca, Wek-kart?}{}{-4}{qu1092 0, lf3 0, lf2 0}{47}{}
+{102}{Co ty zgubić w Głębia, Wek-kart?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{103}{Może ja znaleźć dzie-cictwo!}{}{-4}{qu1092 1, ni 5648, lf2 0}{81}{}
+{104}{Uch... wciąż nie znaleźć dzie-cictwo...}{}{-4}{qu1092 2, ni 5648, lf2 0}{111}{}
+{105}{Ja znaleźć dzie-cictwo! Ja znaleźć dzie-cictwo!}{}{-4}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{106}{E:}{}{1}{}{0}{}
+{107}{Czy potrzebujesz czegoś jeszcze, przyjacielu?}{Czy potrzebujesz czegoś jeszcze, przyjaciółko?}{}{}{}{}
+{108}{K:}{}{1}{}{91}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{Mam nadzieję, chłopcze, że pozwolą ci poszukać. Powodzenia...}{Mam nadzieję, panienko, że pozwolą ci poszukać. Powodzenia...}{}{}{}{}
+{112}{Poczekaj sekundę... czy mógłbyś mi jeszcze raz powiedzieć, co mam zrobić?}{}{5}{}{87}{}
+{113}{Zaraz! Zapomnieć... co ja mieć zrobić?}{}{-4}{}{87}{}
+{114}{K:}{}{1}{}{91}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Naprawdę? Podziwiam twoją odwagę... Głębia to nie miejsce dla tchórzy. Bardzo ci dziękuję za odzyskanie tego dla mnie... oto hełm, który ci obiecałem... }{Naprawdę? Podziwiam twoją odwagę... Głębia to nie miejsce dla tchórzy. Bardzo ci dziękuję za odzyskanie tego dla mnie... oto hełm, który ci obiecałem... }{}{}{}{qu1092 4}
+{117}{Bez obrazy, ale ta cała sprawa mnie zdumiewa. Dlaczego akurat zabawkowy wagonik?}{}{5}{}{-2}{}
+{119}{Uch... czemu ty lubić zabawka tak bardzo, Wek-kart?}{}{-4}{}{-2}{}
+{125}{Dawno temu zgubiłem pewien klucz. Ten klucz otwiera drzwi do sekretnej komnaty daleko w grotach Głębi, komnaty, którą wyrzeźbiłem własnymi rękoma. W tym pokoju znajduje się moja rodzinna scheda i chciałbym ją zobaczyć przed śmiercią. Kiedyś często szukałem tego klucza, ale odkąd zamknęli Głębię, nie mogłem już więcej szukać.}{Dawno temu zgubiłem pewien klucz. Ten klucz otwiera drzwi do sekretnej komnaty daleko w grotach Głębi, komnaty, którą wyrzeźbiłem własnymi rękoma. W tym pokoju znajduje się moja rodzinna scheda i chciałbym ją zobaczyć przed śmiercią. Kiedyś często szukałem tego klucza, ale odkąd zamknęli Głębię, nie mogłem już więcej szukać.}{}{}{}{lf4 1}
+{126}{Może ja mogę odzyskać to dziedzictwo?}{}{5}{}{81}{re +5}
+{127}{Czym jest Głębia i jak mam tam się dostać?}{}{5}{}{133}{}
+{129}{Uch... może ja znaleźć dzie-cictwo dla ciebie?}{}{-4}{}{81}{re +5}
+{130}{Co Głębia? Gdzie Głębia?}{}{-4}{}{133}{}
+{131}{E:}{}{1}{}{0}{}
+{133}{Głębia? To system grot, gdzie kiedyś była kopalnia żelaza. Wejście jest niedaleko stąd... tuż obok królewskiego pałacu. Okropne miejsce, pełne potworów i zła...}{Głębia? To system grot, gdzie kiedyś była kopalnia żelaza. Wejście jest niedaleko stąd... tuż obok królewskiego pałacu. Okropne miejsce, pełne potworów i zła...}{}{}{}{}
+{134}{Może ja mogę odzyskać to dziedzictwo?}{}{5}{}{81}{}
+{135}{Mam jeszcze parę pytań...}{}{5}{}{91}{}
+{137}{Uch... może ja znaleźć dzie-cictwo dla ciebie?}{}{-4}{}{81}{}
+{138}{Ja mieć pytania!}{}{-4}{}{91}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Oddałeś mi ogromną przysługę, przyjacielu! Dziękuję ci z głębi mojego kamiennego serca!}{Oddałaś mi ogromną przysługę, przyjaciółko! Dziękuję ci z głębi mojego kamiennego serca!}{}{}{}{}
+{141}{[Śmieje się.] Tak, przypuszczam, że mogłem cię uprzedzić, czego będziesz szukać. Ten wagonik jest w mojej rodzinie od 1000 lat... legenda mówi, że jest to pierwsza rzecz stworzona przez mojego pradziadka, kiedy był jeszcze dzieckiem.}{[Śmieje się.] Tak, przypuszczam, że mogłem cię uprzedzić, czego będziesz szukać. Ten wagonik jest w mojej rodzinie od 1000 lat... legenda mówi, że jest to pierwsza rzecz stworzona przez mojego pradziadka, kiedy był jeszcze dzieckiem.}{}{}{}{}
+{142}{Tak, ale tyle niebezpieczeństw... i tyle czekania... dla zabawki...}{}{5}{}{145}{}
+{143}{Ta... ale tyle zła rzecz dla pociąg z drzewa!}{}{-4}{}{145}{}
+{145}{[Uśmiecha się ciepło.] Czy tak trudno w to uwierzyć? Spodziewałeś się jakiegoś starożytnego krasnoludzkiego artefaktu, może jakiejś zaginionej technologii? [Śmieje się.] Czy w tym świecie magii i mitów nie jest możliwe, żeby coś tak prostego jak zabawkowy wagonik miało wartość? To cenna lekcja, przyjacielu... często w najbardziej niepozornych rzeczach kryje się moc. Żegnaj...}{[Uśmiecha się ciepło.] Czy tak trudno w to uwierzyć? Spodziewałaś się jakiegoś starożytnego krasnoludzkiego artefaktu, może jakiejś zaginionej technologii? [Śmieje się.] Czy w tym świecie magii i mitów nie jest możliwe, żeby coś tak prostego jak zabawkowy wagonik miało wartość? To cenna lekcja, przyjaciółko... często w najbardziej niepozornych rzeczach kryje się moc. Żegnaj...}{}{}{}{}
+{146}{E:}{}{5}{}{0}{lf2 1}
+{148}{Klan Koła jest najstarszym ze wszystkich klanów. Loghaire Grzmiący Kamień jest wodzem naszego klanu, a także królem wszystkich krasnoludów. Rządził przez ponad 600 lat, aż... cóż...}{Klan Koła jest najstarszym ze wszystkich klanów. Loghaire Grzmiący Kamień jest wodzem naszego klanu, a także królem wszystkich krasnoludów. Rządził przez ponad 600 lat, aż... cóż...}{}{}{}{}
+{149}{Co? Co stało się z Loghairem?}{}{5}{ra 2}{182}{}
+{150}{Co? Co stało się z Loghairem?}{}{5}{ra -2}{166}{}
+{151}{Mówiłeś, że zgubiłeś coś w Głębi?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{152}{Co jeszcze możesz mi powiedzieć o Klanie Koła?}{}{5}{}{195}{}
+{153}{Mam jeszcze parę ogólnych pytań...}{}{5}{}{91}{}
+{155}{Co stać się z król?}{}{-4}{}{161}{}
+{156}{Co ty zgubić w Głembia?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{157}{Uch... coś jeszcze o Klan Koła?}{}{-4}{}{195}{}
+{158}{Inne pytań!}{}{-4}{}{91}{}
+{159}{E:}{}{1}{}{0}{}
+{161}{Przykro mi chłopcze. Nie obraź się, ale nie jesteś zbyt bystry, a ja i tak nie powinienem rozmawiać o Królu.}{Przykro mi panienko. Nie obraź się, ale nie jesteś zbyt bystra, a ja i tak nie powinienem rozmawiać o Królu.}{}{}{}{}
+{162}{Uch... coś jeszcze o Klan Koła?}{}{-4}{}{195}{}
+{163}{Więcej pytania!}{}{-4}{}{91}{}
+{164}{E:}{}{-4}{}{0}{}
+{166}{Przykro mi chłopcze. Nie jesteś krasnoludem, więc nie powinienem rozmawiać z tobą o Królu i jego sprawach.}{Przykro mi panienko. Nie jesteś krasnoludką, więc nie powinienem rozmawiać z tobą o Królu i jego sprawach.}{}{}{}{}
+{167}{Jesteś pewien? Możesz mi zaufać...}{}{5}{ps 20}{173}{}
+{168}{Jesteś pewien? Możesz mi zaufać...}{}{5}{ps -19}{177}{}
+{169}{Jasne. Co jeszcze możesz mi powiedzieć o Klanie Koła?}{}{5}{}{195}{}
+{170}{Mam jeszcze parę ogólnych pytań...}{}{5}{}{91}{}
+{171}{E:}{}{5}{}{0}{}
+{173}{Hmm. [Przygląda ci się z namysłem.] Może masz rację. W każdym razie mówisz jak ktoś godny zaufania. [Zniża głos.] Loghaire miał jakieś kłopoty z elfami około 50 czy 60 lat temu. Wyruszył na jakieś obrady, a kiedy wrócił... cóż... wpadł w kamienną furię. Walił w ściany, krzyczał coś o zdradzie i krwi...}{Hmm. [Przygląda ci się z namysłem.] Może masz rację. W każdym razie mówisz jak ktoś godny zaufania. [Zniża głos.] Loghaire miał jakieś kłopoty z elfami około 50 czy 60 lat temu. Wyruszył na jakieś obrady, a kiedy wrócił... cóż... wpadł w kamienną furię. Walił w ściany, krzyczał coś o zdradzie i krwi...}{}{}{}{}
+{174}{Naprawdę? Co się stało?}{}{5}{}{186}{}
+{175}{E:}{}{5}{}{0}{}
+{177}{Hmm. [Przygląda ci się z namysłem.] Przykro mi, chłopcze. Krasnoludy nie ufają byle komu. Może powinniśmy porozmawiać o czymś innym...}{Hmm. [Przygląda ci się z namysłem.] Przykro mi, panienko. Krasnoludy nie ufają byle komu. Może powinniśmy porozmawiać o czymś innym...}{}{}{}{}
+{178}{Rozumiem. Co jeszcze możesz mi powiedzieć o Klanie Koła?}{}{5}{}{195}{}
+{179}{Mam jeszcze parę ogólnych pytań...}{}{5}{}{91}{}
+{180}{E:}{}{5}{}{0}{}
+{182}{Zwykle bym o tym nie rozmawiał... ale skoro jesteś krasnoludem, to chyba w porządku. [Zniża głos.] Loghaire miał jakieś kłopoty z elfami około 50 czy 60 lat temu. Wyruszył na jakieś obrady, a kiedy wrócił... cóż... wpadł w kamienną furię. Walił w ściany, krzyczał coś o zdradzie i krwi...}{Zwykle bym o tym nie rozmawiał... ale skoro jesteś krasnoludką, to chyba w porządku. [Zniża głos.] Loghaire miał jakieś kłopoty z elfami około 50 czy 60 lat temu. Wyruszył na jakieś obrady, a kiedy wrócił... cóż... wpadł w kamienną furię. Walił w ściany, krzyczał coś o zdradzie i krwi...}{}{}{}{}
+{183}{Naprawdę? Co się stało?}{}{5}{}{186}{}
+{184}{E:}{}{5}{}{0}{}
+{186}{Nikt nie wie. Ale już następnego dnia wyszedł z domu nagi i z rodowym toporem w ręku. Zniknął w Głębi. Od tamtej pory ani go nie widzieliśmy, ani o nim nie słyszeliśmy...}{Nikt nie wie. Ale już następnego dnia wyszedł z domu nagi i z rodowym toporem w ręku. Zniknął w Głębi. Od tamtej pory ani go nie widzieliśmy, ani o nim nie słyszeliśmy...}{}{}{}{}
+{187}{A kto rządzi zamiast niego?}{}{5}{}{190}{}
+{188}{E:}{}{5}{}{0}{}
+{190}{Jego syn, Randver. Jeżeli chcesz z nim pomówić, to jest w Wielkiej Sali. Nie przyjmuje ludzi zbyt często...}{Jego syn, Randver. Jeżeli chcesz z nim pomówić, to jest w Wielkiej Sali. Nie przyjmuje ludzi zbyt często...}{}{}{}{}
+{191}{Rozumiem. Co jeszcze możesz mi powiedzieć o Klanie Koła?}{}{5}{}{195}{}
+{192}{Mam jeszcze parę ogólnych pytań...}{}{5}{}{91}{}
+{193}{E:}{}{5}{}{0}{}
+{195}{Nie ma dużo więcej do opowiadania. Mamy paru kupców tu i tam, zawsze chętnych ubić interes. W sumie jesteśmy dobrą grupą, tu w Klanie Koła, ale nie wychylaj się za bardzo. W związku z Głębią i zaginięciem Króla... cóż... jest jak jest. Po prostu uważaj na siebie...}{Nie ma dużo więcej do opowiadania. Mamy paru kupców tu i tam, zawsze chętnych ubić interes. W sumie jesteśmy dobrą grupą, tu w Klanie Koła, ale nie wychylaj się za bardzo. W związku z Głębią i zaginięciem Króla... cóż... jest jak jest. Po prostu uważaj na siebie...}{}{}{}{}
+{196}{Mam jeszcze parę ogólnych pytań...}{}{5}{}{91}{}
+{198}{Więcej pytania!}{}{-4}{}{91}{}
+{199}{E:}{}{-4}{}{0}{}
+{201}{Jasne chłopcze. Wydajesz się wiedzieć dosyć. Oczywiście, będziesz musiał zapłacić 500 sztuk złota. Rodzaj tradycji... wiesz jak to jest...}{Jasne panienko. Wydajesz się wiedzieć dosyć. Oczywiście, będziesz musiała zapłacić 500 sztuk złota. Rodzaj tradycji... wiesz jak to jest...}{}{}{}{}
+{202}{Jasne. Oto pieniądze... [Daj mu je.]}{}{5}{$$500}{210}{$$-500}
+{203}{Rozumiem. Może wrócę innym razem. Ale mam jeszcze parę pytań...}{}{5}{$$500}{91}{}
+{204}{Nie mam w tej chwili pieniędzy...}{}{5}{$$-499}{219}{}
+{205}{Tak! Tu mieć moneta! [Daj mu pieniądze.]}{}{-4}{$500}{210}{$$-500}
+{206}{Uch... może potem. Ja mieć pytania!}{}{-4}{$$500}{91}{}
+{207}{Nie mieć teraz piniądze...}{}{-4}{$$-499}{219}{}
+{208}{E:}{}{1}{}{0}{}
+{210}{I to koniec, chłopcze! Jesteś teraz ekspertem w wykrywaniu pułapek!}{I to koniec, panienko! Jesteś teraz ekspertką w wykrywaniu pułapek!}{}{}{}{tr 7 2, rq2181}
+{211}{Powiedz mi... kto jest Mistrzem wykrywania Pułapek?}{}{5}{}{214}{}
+{212}{Uch... kto mistrz w widzieć pułapki?}{}{-4}{}{214}{}
+{214}{Człowiek, którego szukasz to Frederick T. Fitzgerald. Jeżeli będziesz w Tarancie, to on tam ma dom...}{Człowiek, którego szukasz to Frederick T. Fitzgerald. Jeżeli będziesz w Tarancie, to on tam ma dom...}{}{}{}{ru 2167}
+{215}{Dziękuję, Vegardzie. Mam jeszcze parę pytań?}{}{5}{}{91}{}
+{216}{Dobra, Wek-kart! Więcej pytanie?}{}{-4}{}{91}{}
+{217}{E:}{}{1}{}{0}{}
+{219}{Cóż, zawsze możesz wrócić, kiedy już będziesz mieć pieniądze...}{Cóż, zawsze możesz wrócić, kiedy już będziesz mieć pieniądze...}{}{}{}{}
+{220}{K:}{}{1}{}{91}{}
+{221}{E:}{}{1}{}{0}{}
+

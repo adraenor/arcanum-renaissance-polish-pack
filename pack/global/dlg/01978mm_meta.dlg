@@ -1,0 +1,126 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, o wielki magu?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, magu?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, jeśli poczułeś się urażony, magu. Czy mogę spytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę spytać o twoje imię, panie?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Dość nieuprzejmy jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Raymondzie? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Panie Raymond, czy mógłby mi pan poświęcić chwilkę czasu?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Proszę wybaczyć, że przeszkadzam, panie Raymondzie. Czy mogę zadać pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Panie Raymondzie, czy mógłby mi pan poświęcić chwilę?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja o coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja o coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Raymondzie, moje umiejętności w Szkole Metamagii się poprawiły.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{19}{Mistrzu Raymondzie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Metamagii.}{}{5}{gf2411 0, ma30, lf1 1, sc8 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, panie Raymondzie.}{}{5}{LF7 1, gf2420 0}{115}{}
+{22}{Test ukończony! Mistrzostwo w Szkole Metamagii zdobyte!}{}{5}{gf2420 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Nazywam się Liam Raymond i jestem Mistrzem Metamagii. Co mogę dla ciebie zrobić?}{Nazywam się Liam Raymond i jestem Mistrzem Metamagii. Co mogę dla ciebie zrobić?}{}{}{}{lf1 1}
+{29}{To dla mnie zaszczyt móc cię poznać, panie.}{}{5}{sc8 1, sc8 -4, lf4 0}{73}{}
+{30}{To dla mnie zaszczyt móc cię poznać, panie.}{}{5}{sc8 5, lf5 0}{78}{}
+{31}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{sc8 0, lf3 0}{65}{}
+{32}{Proszę, objaśnij mi Szkołę Metamagii.}{}{5}{sc8 0, lf2 0}{57}{}
+{33}{Meta-co?}{}{-4}{sc8 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika ci szkodzić?}{}{-4}{sc8 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc8 0}{0}{}
+{36}{Jak mogę ci pomóc, @pcname@?}{Jak mogę ci pomóc, @pcname@?}{}{}{}{}
+{37}{Mistrzu Raymondzie, moje umiejętności w Szkole Metamagii się poprawiły.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{38}{Mistrzu Raymondzie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Metamagii.}{}{5}{gf2411 0, ma30, sc8 5}{101}{}
+{40}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{41}{Proszę, objaśnij mi Szkołę Metamagii.}{}{5}{lf2 0}{57}{}
+{42}{Meta-co?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{47}{Mistrzu Raymondzie, moje umiejętności w Szkole Metamagii się poprawiły.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{48}{Mistrzu Raymondzie, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Metamagii.}{}{5}{gf2411 0, ma30, sc8 5}{101}{}
+{50}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{51}{Proszę, objaśnij mi Szkołę Metamagii.}{}{5}{lf2 0}{57}{}
+{52}{Nie. Dziękuję za poświęcony mi czas.}{}{5}{}{0}{}
+{53}{Meta-co?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{55}{Nie, dzięki.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Najprostszy sposób na opisanie Szkoły Metamagii to przedstawienie jej jako zestawu zaklęć obronnych. Służą do ochrony przed wrogą magią lub rozproszenia wrogiej magii, która została użyta przeciwko komuś lub czemuś. Uważam, że metamagia jest niezbędna każdemu "prawdziwemu" magowi.}{Najprostszy sposób na opisanie Szkoły Metamagii to przedstawienie jej jako zestawu zaklęć obronnych. Służą do ochrony przed wrogą magią lub rozproszenia wrogiej magii, która została użyta przeciwko komuś lub czemuś. Uważam, że metamagia jest niezbędna każdemu "prawdziwemu" magowi.}{}{}{}{lf2 1}
+{58}{Tak. Być bezbronnym wobec wrogiej magii to najwyższa głupota.}{}{5}{}{46}{re+2}
+{59}{Hmm... Fascynujące.}{}{5}{}{46}{}
+{60}{Całkowicie bezwartościowe przeciwko wrogiemu technikowi!}{}{5}{ma-29}{123}{re-2}
+{61}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Zagrożony? Czasami, być może. Wiesz, @pcname@, wszystkie rzeczy mają swój czas. Wydaje mi się, że czas magii dobiega powoli końca, a rozpoczyna się okres techniki. Zasmuca mnie to, ale nie chciałbym ingerować w naturalną kolej rzeczy. Nawet gdybym mógł.}{Zagrożony? Czasami, być może. Wiesz, @pcname@, wszystkie rzeczy mają swój czas. Wydaje mi się, że czas magii dobiega powoli końca, a rozpoczyna się okres techniki. Zasmuca mnie to, ale nie chciałbym ingerować w naturalną kolej rzeczy. Nawet gdybym mógł.}{}{}{}{lf3 1}
+{66}{[W szoku.] Ale... Jak możesz tak myśleć?}{}{5}{}{127}{re-3}
+{67}{Aż trudno uwierzyć, że w Tulii można usłyszeć tak szczerą opinię.}{}{5}{ma-29}{46}{re+3}
+{68}{Wątpię, aby wielu tutejszych czarodziei podzielało twoje zdanie. }{}{5}{}{127}{re-3}
+{69}{Proszę, objaśnij mi Szkołę Metamagii.}{}{5}{lf2 0}{57}{}
+{70}{Meta-co?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Widzę, że studiujesz Szkołę Metamagii. Dokonałeś, panie, znakomitego wyboru dziedziny studiów. Ja również czuję się zaszczycony, że mogę cię poznać.}{Ach... Widzę, że studiujesz Szkołę Metamagii. Dokonałaś, pani, znakomitego wyboru dziedziny studiów. Ja również czuję się zaszczycony, że mogę cię poznać.}{}{}{}{lf4 1}
+{74}{Dziękuję. Czy czujesz się zagrożony rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję ci, panie. Czy mógłbyś mi jeszcze trochę objaśnić sztukę Metamagii?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, Mistrzu.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że opanowałeś wszystkie dziedziny Metamagii. Jestem pod wielkim wrażeniem. Jesteś przygotowany na każdą sytuację, jaka może zaistnieć. Czy sprawiło ci trudność opanowanie zaklęcia Odbijającej Tarczy?}{Widzę, że opanowałaś wszystkie dziedziny Metamagii. Jestem pod wielkim wrażeniem. Jesteś przygotowana na każdą sytuację, jaka może zaistnieć. Czy sprawiło ci trudność opanowanie zaklęcia Odbijającej Tarczy?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zabrało mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, proszę pana. Jednak moja wytrwałość się opłaciła.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Odniosłeś sukces we wszystkich aspektach sztuki Metamagii, a jednak mogę wyczuć, iż twoja magiczna aura jest słaba. Domyślam się, że studiowałeś także technikę. Ach... przyszłość nadchodzi coraz większymi krokami... Jeśli kiedykolwiek poprawisz swoje umiejętności magiczne, wróć do mnie. Jest jeszcze więcej do nauczenia się...}{Opanowałaś wszystkie aspekty Metamagii, a jednak twoja magiczna aura wydaje się słaba. Obawiam się, że skaziła cię kapryśna moda na technikę. Szkoda. ...Jeśli kiedykolwiek wzmocnisz swoje umiejętności magiczne, wróć do mnie. Być może będę miał dla ciebie propozycję.}{}{}{}{lf8 1}
+{90}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{lf3 0}{65}{}
+{91}{Wolę pozostawać w równowadze między magią i techniką. }{}{5}{}{46}{}
+{92}{Tak. Szukam wiedzy zarówno w magii, jak i technice.}{}{5}{}{46}{}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłbyś zainteresowany tym, by zostać mistrzem Szkoły Metamagii?}{Hmm... Zaprawdę wyczuwam wokół ciebie silną aurę magiczną... Zastanawiam się, czy byłabyś zainteresowana tym, by zostać mistrzynią Szkoły Metamagii?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby stać się mistrzem, musisz wpierw przejść trudny i niebezpieczny test. Ci, którym się on powiedzie, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze Szkoły Metamagii zostanie znacznie zmniejszony! Czy jesteś zainteresowany przystąpieniem do tego sprawdzianu?}{Aby stać się mistrzynią, musisz wpierw przejść trudny i niebezpieczny test. Ci, którym się on powiedzie, otrzymają w nagrodę wspaniały podarunek... wysiłek niezbędny do rzucenia jakiegokolwiek czaru ze Szkoły Metamagii zostanie znacznie zmniejszony! Czy jesteś zainteresowana przystąpieniem do tego sprawdzianu?}{}{}{}{}
+{102}{Tak, panie, interesuje mnie to.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się mistrzem Szkoły Metamagii, uznając ją za ważniejszą od wszystkich pozostałych?}{Muszę cię jednak ostrzec... Stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy chcesz przystąpić do sprawdzianu i stać się mistrzynią Szkoły Metamagii, uznając ją za ważniejszą od wszystkich pozostałych?}{}{}{}{}
+{107}{Tak, tego chcę.}{}{5}{}{111}{}
+{108}{Przemyślę to.}{}{5}{}{46}{}
+{109}{Nie tym razem, dziękuję.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Dobry wybór. Proszę. [Zdejmuje medalion, który miał na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{Dobry wybór. Proszę. [Zdejmuje medalion, który miał na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, by sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się na środku tej sali. W ten sposób rozpoczniesz swój test. Życzę ci powodzenia.}{}{}{}{in-2840, lf7 1, gf2411 1}
+{112}{Dziękuję.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotów, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{Tak... Czasem trudno się przygotować do takiej próby. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w sercu Tulii. Pamiętaj, musisz mieć na sobie medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i przystąpię do próby. Do widzenia.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Do widzenia.}{}{5}{}{0}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{Gratuluję! @pcname@, naprawdę tego dokonałeś! Tylko niewielu mogłem pogratulować osiągnięcia takiego sukcesu. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebował jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{Gratuluję! @pcname@, naprawdę tego dokonałaś! Tylko niewielu mogłem pogratulować osiągnięcia takiego sukcesu. Niedługo poczujesz, że twoja moc w naszej szkole została dwukrotnie powiększona. Dzięki temu do rzucenia czarów będziesz potrzebowała jedynie połowy dotychczasowego wysiłku. Niech pogratuluję ci raz jeszcze.}{}{}{}{lf9 1}
+{120}{Dziękuję ci, Mistrzu.}{}{5}{}{0}{}
+{121}{Dziękuję, panie Raymondzie. Czy mogę jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{To właśnie dlatego wszyscy studenci w Tulii specjalizują się w co najmniej dwóch szkołach magii. Jedna jest zasadniczo ofensywna, a druga - obronna.}{To właśnie dlatego wszyscy studenci w Tulii specjalizują się w co najmniej dwóch szkołach magii. Jedna jest zasadniczo ofensywna, a druga - obronna.}{}{}{}{}
+{124}{Ach tak. To mądra zasada...}{}{5}{}{46}{}
+{125}{Rozumiem...}{}{5}{}{46}{}
+{126}{E:}{}{1}{}{0}{}
+{127}{Znaki są oczywiste dla tych, którzy chcą je dostrzec, @pcname@. Niestety, moi współbracia z Tulii wolą przymykać oczy na prawdę. To ich zgubi.}{Znaki są oczywiste dla tych, którzy chcą je dostrzec, @pcname@. Niestety, moi współbracia z Tulii wolą przymykać oczy na prawdę. To ich zgubi.}{}{}{}{}
+{128}{Cóż, takie jest przynajmniej twoje zdanie.}{}{5}{}{46}{}
+{129}{Musisz się mylić! Nie będę więcej tego słuchać! Żegnam!}{}{5}{}{0}{}
+{130}{E:}{}{1}{}{0}{}
+

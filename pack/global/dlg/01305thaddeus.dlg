@@ -1,0 +1,458 @@
+{1}{G: 1 65, 2 65, 3 65, 5 65, 6 65, 7 75, 8 75, 9 2}{G: 1 65, 2 65, 3 65, 5 65, 6 65, 7 75, 8 75, 9 2}{}{}{}{ }
+{2}{Hej! Co ty tu robisz? Będę wdzięczny, jeśli opuścisz mój dom.}{Hej! Co ty tu robisz? Będę wdzięczny, jeśli opuścisz mój dom.}{}{}{}{ }
+{3}{Przepraszam, ja tylko szukam pracy.}{}{5}{re40}{16}{ }
+{4}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch-15}{46}{ }
+{5}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch16}{60}{re+15 }
+{6}{Ja potrzebować praca za pieniądze.}{}{-4}{}{46}{ }
+{7}{Myślę, że raczej zostanę tu na chwilę.}{}{5}{ch15}{31}{ }
+{8}{To dość niegrzeczne zachowanie.}{}{5}{ch-14}{26}{re-15 }
+{9}{E:}{}{1}{}{0}{ }
+{16}{[Przygląda ci się, jakby coś rozważał.] Tak się składa, że nie mam żadnej roboty. Jest jakiś konkretny powód, dlaczego pytasz o nią właśnie mnie?}{[Przygląda ci się, jakby coś rozważał.] Tak się składa, że nie mam żadnej roboty. Jest jakiś konkretny powód, dlaczego pytasz o nią właśnie mnie?}{}{}{}{ }
+{17}{Nie, próbuję po prostu zarobić dniówkę.}{}{5}{}{21}{ }
+{21}{W takim razie... hm... nie wiem, dlaczego przyłazisz tu i wypytujesz mnie o pracę.}{W takim razie... hm... nie wiem, dlaczego przyłazisz tu i wypytujesz mnie o pracę.}{}{}{}{lf1 1 }
+{22}{Dobrze. Może się jeszcze kiedyś zobaczymy.}{}{5}{}{0}{ }
+{26}{Wynoś się stąd, zanim cię wywalę na zbity pysk!}{Wynoś się stąd, zanim cię wywalę na zbity pysk!}{}{}{}{lf2 1 }
+{27}{Życzę powodzenia, niewychowany bucu.}{}{5}{}{0}{fl 85 ,co}
+{28}{Proszę o wybaczenie mego braku ogłady, to był jedynie żart.}{}{5}{}{495}{ }
+{31}{Ach! Bystry i odważny mężczyzna! To rzadkie połączenie. Co cię tu sprowadza, stary?}{Ach! Bystra i odważna kobieta! To rzadkie połączenie. Co cię tu sprowadza, panienko?}{}{}{}{ }
+{32}{Nic konkretnego. Tak sobie po prostu łażę.}{}{5}{}{36}{ }
+{33}{Po prostu szukam sposobu, żeby uczciwie zarobić na chleb.}{}{5}{}{21}{ }
+{36}{Mimo iż spodobał mi się twój charakter, będę ci wdzięczny, jeśli ruszysz dalej. Mam sporo na głowie.}{Mimo iż spodobał mi się twój charakter, będę ci wdzięczny, jeśli ruszysz dalej. Mam sporo na głowie.}{}{}{}{ }
+{37}{Może mogę pomóc?}{}{5}{}{41}{ }
+{38}{A więc do widzenia.}{}{5}{}{0}{ }
+{41}{Byłby to bardzo hojny gest z twojej strony, ale na razie nie ma takiej potrzeby. Wróć, jeśli... A, nieważne. Jeszcze raz dziękuję.}{Byłby to bardzo hojny gest z twojej strony, ale na razie nie ma takiej potrzeby. Wróć, jeśli... A, nieważne. Jeszcze raz dziękuję.}{}{}{}{lf1 1 }
+{42}{A więc do widzenia.}{}{5}{}{0}{ }
+{46}{Na co ci to wygląda? Na dom pracy dla ubogich? Zmiataj stąd, nie przepadam za takimi jak ty.}{Na co ci to wygląda? Na dom pracy dla ubogich? Zmiataj stąd, nie przepadam za takimi jak ty.}{}{}{}{ }
+{47}{Przepraszam pana, nie chodziło mi o to, by pana obrazić.}{}{5}{}{52}{re+5 }
+{48}{Ja przepraszać.}{}{-4}{}{52}{re+5 }
+{49}{A co powiesz na spotkanie mojego buta z twoją twarzą, łobuzie?}{}{5}{}{0}{fl 85 ,co}
+{50}{Ty zginąć. Już.}{}{-4}{}{0}{fl 85 ,co}
+{51}{E:}{}{1}{}{0}{ }
+{52}{Może jednak nie powinienem cię tak surowo oceniać. W końcu to nie twoja wina, że się taki urodziłeś, co? Wracając do twojego pierwszego pytania: nie, nie mam teraz... to znaczy nie mam żadnej roboty. Do widzenia.}{Może jednak nie powinienem cię tak surowo oceniać. W końcu to nie twoja wina, że się taka urodziłaś, co? Wracając do twojego pierwszego pytania: nie, nie mam teraz... to znaczy nie mam żadnej roboty. Do widzenia.}{}{}{}{ }
+{53}{Dziękuję. Do widzenia. }{}{5}{}{0}{lf1 1 }
+{54}{E:}{}{-4}{}{0}{lf1 1 }
+{55}{Mam dość twoich obelg. Zaraz cię surowo ukarzę.}{}{5}{}{0}{fl 85 ,co}
+{56}{Teraz ja cię zabić, gupi wredny gość.}{}{-4}{}{0}{fl 85 ,co}
+{60}{O! Bardzo pana przepraszam. Nie wiedziałem... to znaczy wziąłem pana za jakiegoś łobuza z plebsu. Przepraszam. [Przygląda się panu, jakby coś rozważał.] Tak się składa, że nie mam żadnej roboty. Czy jest jakiś konkretny powód, dla którego pyta pan o nią właśnie mnie?}{O! Bardzo panią przepraszam. Nie wiedziałem... to znaczy wziąłem panią za jakąś ladacznicę z plebsu. Przepraszam. [Przygląda się pani, jakby coś rozważał.] Tak się składa, że nie mam żadnej roboty. Czy jest jakiś konkretny powód, dla którego pyta pani o nią właśnie mnie?}{}{}{}{ }
+{61}{Nie, próbuję po prostu zarobić dniówkę.}{}{5}{}{21}{ }
+{65}{Hej! Co ty tu robisz? Wynoś się z mojego domu i zabierz ze sobą swoje niedorobione sztuczki!}{Hej! Co ty tu robisz? Wynoś się z mojego domu i zabierz ze sobą swoje niedorobione sztuczki!}{}{}{}{ }
+{66}{Przepraszam, ja tylko szukam pracy.}{}{5}{re40}{16}{ }
+{67}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch-15}{46}{ }
+{68}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch16}{60}{re+15 }
+{69}{Ja potrzebować praca za pieniądze.}{}{-4}{}{46}{ }
+{70}{Myślę, że raczej zostanę tu na chwilę.}{}{5}{ch15}{31}{ }
+{71}{To dość niegrzeczne zachowanie.}{}{5}{ch-14}{26}{re-15 }
+{72}{E:}{}{1}{}{0}{ }
+{75}{Hej! Co ty tu robisz? Wynoś się z mojego domu i przy okazji włóż na siebie coś porządnego.}{Hej! Co ty tu robisz? Wynoś się z mojego domu i przy okazji włóż na siebie coś porządnego.}{}{}{}{ }
+{76}{Przepraszam, ja tylko szukam pracy.}{}{5}{re40}{16}{ }
+{77}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch-15}{46}{ }
+{78}{Przepraszam, ja tylko szukam pracy.}{}{5}{re-39, ch16}{60}{re+15 }
+{79}{Ja potrzebować praca za pieniądze.}{}{-4}{}{46}{ }
+{80}{Myślę, że raczej zostanę tu na chwilę.}{}{5}{ch15}{31}{ }
+{81}{To dość niegrzeczne zachowanie.}{}{5}{ch-14}{26}{re-15 }
+{82}{E:}{}{1}{}{0}{ }
+{85}{Rozwalę ci łeb, durny ćwoku!}{Rozwalę ci łeb, durna dziewucho!}{}{}{}{ }
+{90}{Hej! Czyż to nie ten sam gość, który dokonał niemożliwego! Włamać się do Batesa! Muszę przyznać, że jestem pod wrażeniem, chłopcze!}{Hej! Czyż to nie ta sama panna, która dokonała niemożliwego! Włamać się do Batesa! Muszę przyznać, że jestem pod wrażeniem, mała!}{}{}{}{ }
+{91}{Skąd o tym wiesz?}{}{5}{}{98}{ }
+{92}{Obawiam się, że musiałeś mnie z kimś pomylić.}{}{5}{}{115}{ }
+{93}{Yyy?}{}{-4}{}{98}{ }
+{94}{Muszę iść. Do widzenia. }{}{1}{}{0}{ }
+{98}{Eee tam... Thaddeus ma swoje sposoby!}{Eee tam... Thaddeus ma swoje sposoby!}{}{}{}{ }
+{99}{To ty jesteś Thaddeus?}{}{5}{}{110}{ }
+{100}{Kto tadeus? Ty tadimus?}{}{-4}{}{110}{ }
+{110}{Tak, ja. Thaddeus Mynor. Chciałem ci przekazać swego rodzaju zaproszenie, na które zresztą solidnie zapracowałeś.}{Tak, ja. Thaddeus Mynor. Chciałem ci przekazać swego rodzaju zaproszenie, na które zresztą solidnie zapracowałaś.}{}{}{}{ }
+{111}{Zaproszenie do czego?}{}{5}{}{140}{ }
+{112}{Hę?}{}{-4}{}{140}{ }
+{113}{Po ten zaszczyt przyjdzie wrócić później. Do widzenia.}{}{5}{}{0}{lf3 1 }
+{114}{E:}{}{-4}{}{0}{lf3 1 }
+{115}{Dość już tej fałszywej skromności. Wiem, kim jesteś, i tyle. Mam dla ciebie propozycję. Jesteś nią zainteresowany?}{Dość już tej fałszywej skromności. Wiem, kim jesteś, i tyle. Mam dla ciebie propozycję. Jesteś nią zainteresowana?}{}{}{}{ }
+{116}{Być może. Zależy to oczywiście od jej charakteru.}{}{5}{}{140}{ }
+{120}{Mówi się na mieście, że chcesz się przyłączyć do Gildii, co?}{Mówi się na mieście, że chcesz się przyłączyć do Gildii, co?}{}{}{}{ }
+{121}{Tak, to prawda.}{}{5}{}{130}{ }
+{122}{Y:}{}{-4}{}{130}{ }
+{123}{Chyba to nie ten adres. Do widzenia. }{}{5}{}{0}{ }
+{124}{E:}{}{1}{}{0}{ }
+{130}{Dobrze, dobrze. Mam dla ciebie akurat takie zadanie, które da ci status pełnoprawnego członka, ale zanim wyślę cię na twoją pierwszą robotę, musimy omówić podstawy działalności Gildii.}{Dobrze, dobrze. Mam dla ciebie akurat takie zadanie, które da ci status pełnoprawnej członkini, ale zanim wyślę cię na twoją pierwszą robotę, musimy omówić podstawy działalności Gildii.}{}{}{}{ }
+{131}{Słucham.}{}{5}{}{150}{ }
+{132}{Co?}{}{-4}{}{150}{ }
+{133}{Wrócę później. Do widzenia. }{}{5}{}{0}{ }
+{134}{E:}{}{1}{}{0}{ }
+{140}{Proponuję ci członkostwo w Gildii Złodziei.}{Proponuję ci członkostwo w Gildii Złodziei.}{}{}{}{ }
+{141}{Co to jest?}{}{5}{}{150}{ }
+{142}{Co to?}{}{-4}{}{150}{ }
+{150}{Gildia Złodziei to luźne stowarzyszenie wszystkich poważniejszych złodziei w większych miastach. Dbamy o siebie nawzajem i zbieramy przydatne informacje o tym, co się dzieje w poszczególnych miastach. Należąc do Gildii, w każdym mieście znajdziesz kogoś, kto ci powie, na co trzeba uważać, jakie są zlecenia i tak dalej.}{Gildia Złodziei to luźne stowarzyszenie wszystkich poważniejszych złodziei w większych miastach. Dbamy o siebie nawzajem i zbieramy przydatne informacje o tym, co się dzieje w poszczególnych miastach. Należąc do Gildii, w każdym mieście znajdziesz kogoś, kto ci powie, na co trzeba uważać, jakie są zlecenia i tak dalej.}{}{}{}{ }
+{151}{A więc zwracam się do Gildii, gdy potrzebuję roboty?}{}{5}{}{160}{ }
+{152}{Ja iść do Gildia po robota za pieniądze?}{}{-4}{}{160}{ }
+{160}{Zajmujemy się większością popłatnych zajęć, ale to nie znaczy, że nie możesz troszkę popracować na własną rękę - rozumiesz, o co mi chodzi. Jednak gdy podejmujesz się czegoś dzięki nam, z reguły cała sprawa jest już rozpracowana, a wszelkie potrzebne szczegóły zebrane. W zamian prosimy tylko o małą część zdobyczy.}{Zajmujemy się większością popłatnych zajęć, ale to nie znaczy, że nie możesz troszkę popracować na własną rękę - rozumiesz, o co mi chodzi. Jednak gdy podejmujesz się czegoś dzięki nam, z reguły cała sprawa jest już rozpracowana, a wszelkie potrzebne szczegóły zebrane. W zamian prosimy tylko o małą część zdobyczy.}{}{}{}{ }
+{161}{A jeśli się nie zgodzę?}{}{5}{}{170}{ }
+{162}{Co, jeśli ja nie chcieć?}{}{-4}{}{170}{ }
+{170}{Nie zrozum mnie źle - nikogo do niczego nie zmuszamy. Jeśli nie chcesz mieć z tym nic wspólnego, po prostu ruszasz swoją drogą. Ostrzegam jednak, abyś nigdy o tym nikomu nie wspominał, niezależnie od tego, czy się przyłączysz, czy nie. Musimy się w końcu zabezpieczać, rozumiesz.}{Nie zrozum mnie źle - nikogo do niczego nie zmuszamy. Jeśli nie chcesz mieć z tym nic wspólnego, po prostu ruszasz swoją drogą. Ostrzegam jednak, abyś nigdy o tym nikomu nie wspominała, niezależnie od tego, czy się przyłączysz, czy nie. Musimy się w końcu zabezpieczać, rozumiesz.}{}{}{}{ }
+{171}{Nie przeszkadzałoby wam, jeśli okazałoby się, że macie w waszych miastach konkurencję?}{}{5}{}{180}{ }
+{172}{Wy nie mieć nic przeciw, jak ja coś ukraść bez pytanie?}{}{-4}{}{180}{ }
+{180}{A dlaczego miałoby nam to przeszkadzać? Tak jak wspomniałem, zajmujemy się każdą robotą, która jest tego warta. Jedynym sposobem na zaangażowanie się w ważniejsze przedsięwzięcia jest przyłączenie się do nas. Ale przecież pod dostatkiem jest sklepów i innych miejsc, które można okraść. Nas najczęściej interesuje grubsza forsa.}{A dlaczego miałoby nam to przeszkadzać? Tak jak wspomniałem, zajmujemy się każdą robotą, która jest tego warta. Jedynym sposobem na zaangażowanie się w ważniejsze przedsięwzięcia jest przyłączenie się do nas. Ale przecież pod dostatkiem jest sklepów i innych miejsc, które można okraść. Nas najczęściej interesuje grubsza forsa.}{}{}{}{lf4 1 }
+{181}{Brzmi nieźle. Przyłączam się.}{}{5}{qu1039 4}{192}{ }
+{182}{Dobra. Ja też być w Gildia.}{}{-4}{qu1039 4}{192}{ }
+{183}{Brzmi nieźle. Przyłączam się.}{}{5}{qb1039 2, lf16 0}{505}{ }
+{184}{Dobra. Ja też być w Gildia.}{}{-4}{qb1039 2}{505}{ }
+{185}{Brzmi nieźle. Przyłączam się.}{}{5}{lf16 1}{505}{ }
+{186}{Co ja robić, żeby się przyłączyć?}{}{-4}{lf16 1}{505}{ }
+{187}{Muszę to przemyśleć.  Do widzenia. }{}{5}{}{0}{ }
+{188}{Nie wiedzieć. Ja musieć iść.}{}{-4}{}{0}{ }
+{192}{Witam zatem w naszej organizacji. [Ściska ci dłoń.] Ach, zanim zapomnę - przy Low Dervish 11 blisko Devonshire znajdziesz pasera. Jeśli będziesz kiedykolwiek potrzebował pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje. Tak się również składa, że mam tu robotę czekającą na kogoś z odpowiednimi zdolnościami, jeśli cię to interesuje.}{Witam zatem w naszej organizacji. [Ściska ci dłoń.] Ach, zanim zapomnę - przy Low Dervish 11 blisko Devonshire znajdziesz pasera. Jeśli będziesz kiedykolwiek potrzebowała pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje. Tak się również składa, że mam tu robotę czekającą na kogoś z odpowiednimi zdolnościami, jeśli cię to interesuje.}{}{}{}{rp1001, ru2158 }
+{193}{Oczywiście. Jaka to robota?}{}{5}{}{202}{ }
+{194}{Dobra?}{}{-4}{}{202}{ }
+{195}{Może później. Teraz muszę iść.}{}{5}{}{0}{ }
+{196}{N:}{}{-4}{}{0}{ }
+{202}{Dobrze więc. Tarant dysponuje dosyć rozbudowanym systemem kanałów, prawda?  Ktoś mógłby wykorzystać te kanały do dostania się do wielu miejsc, gdzie go nie powinno być, co? Problem polega na tym, że łatwo się tam zgubić. Wiele osób próbowało sporządzić dla nas mapę, z marnymi wynikami. Większość z nich nie wróciła.}{Dobrze więc. Tarant dysponuje dosyć rozbudowanym systemem kanałów, prawda?  Ktoś mógłby wykorzystać te kanały do dostania się do wielu miejsc, gdzie go nie powinno być, co? Problem polega na tym, że łatwo się tam zgubić. Wiele osób próbowało sporządzić dla nas mapę, z marnymi wynikami. Większość z nich nie wróciła.}{}{}{}{ }
+{203}{Mam sporządzić dla was tę mapę?}{}{5}{}{212}{ }
+{204}{Ja zrobić mapa?}{}{-4}{}{212}{ }
+{212}{Nie bądź głupi, kolego! Właśnie ci powiedziałem, że już straciliśmy kilku dobrych ludzi, którzy próbowali sporządzić mapę kanałów! Potrzeba, aby ktoś zdobył stare plany miejskie zawierające pełen plan kanałów. Zarząd miasta zdecydował, że wgląd w nie mają tylko upoważnione osoby. Pewnie myślą, że ktoś mógłby je wykorzystać w niecnych celach!}{Nie bądź głupia, kobieto! Właśnie ci powiedziałem, że już straciliśmy kilku dobrych ludzi, którzy próbowali sporządzić mapę kanałów! Potrzeba, aby ktoś zdobył stare plany miejskie zawierające pełen plan kanałów. Zarząd miasta zdecydował, że wgląd w nie mają tylko upoważnione osoby. Pewnie myślą, że ktoś mógłby je wykorzystać w niecnych celach!}{}{}{}{ }
+{213}{Gdzie znajdę te plany?}{}{5}{qu1039 4, ni5222}{227}{qu1067 1 }
+{214}{Zacne cele?}{}{-4}{qu1039 4, ni5222}{221}{qu1067 1 }
+{215}{Gdzie znajdę te plany?}{}{5}{qb1039 2, ni5222}{231}{qu1067 1 }
+{216}{Zacne cele?}{}{-4}{qb1039 2, ni5222}{224}{qu1067 1 }
+{217}{TE plany? [Pokaż mu mapę kanałów.]}{}{5}{in5222, qu1039 4}{286}{ }
+{218}{TE plany? [Pokaż mu mapę kanałów.]}{}{5}{in5222, qb1039 2}{286}{ }
+{219}{Ja mieć plany. [Pokaż mu mapę kanałów.]}{}{-4}{in5222, qu1039 4}{286}{ }
+{220}{Ja mieć plany. [Pokaż mu mapę kanałów.]}{}{-4}{in5222, qb1039 2}{286}{ }
+{221}{Na bogów, rzeczywiście jesteś kompletnym idiotą! Miałem wątpliwości co do pracy twojego mózgu, ale jest gorzej, niż myślałem. A co mi tam. ZDOBĄDŹ PLANY Z RATUSZA! NIE DAJ SIĘ ZŁAPAĆ!}{Na bogów, rzeczywiście jesteś kompletną idiotką! Miałem wątpliwości co do pracy twojego mózgu, ale jest gorzej, niż myślałem. A co mi tam. ZDOBĄDŹ PLANY Z RATUSZA! NIE DAJ SIĘ ZŁAPAĆ!}{}{}{}{ }
+{222}{Nie chcem.}{}{-4}{}{250}{lf10 1 }
+{223}{Dobra.}{}{-4}{}{0}{qu1067 2 }
+{224}{Na bogów, rzeczywiście jesteś kompletnym idiotą! Miałem wątpliwości co do pracy twojego mózgu, ale jest gorzej, niż myślałem. A co mi tam. ZDOBĄDŹ PLANY Z RATUSZA! NIE DAJ SIĘ ZŁAPAĆ!}{Na bogów, rzeczywiście jesteś kompletną idiotką! Miałem wątpliwości co do pracy twojego mózgu, ale jest gorzej, niż myślałem. A co mi tam. ZDOBĄDŹ PLANY Z RATUSZA! NIE DAJ SIĘ ZŁAPAĆ!}{}{}{}{ }
+{225}{Nie chcem.}{}{-4}{}{250}{lf10 1 }
+{226}{Dobra.}{}{-4}{}{0}{qu1067 2 }
+{227}{Znajdziesz je w Departamencie d/s Wody w Ratuszu przy al. East End 87, zaraz za posiadłością Batesa. Gdy je przyniesiesz, dam ci 300 sztuk złota. Powodzenia.}{Znajdziesz je w Departamencie d/s Wody w Ratuszu przy al. East End 87, zaraz za posiadłością Batesa. Gdy je przyniesiesz, dam ci 300 sztuk złota. Powodzenia.}{}{}{}{lf11 1 }
+{228}{Chyba jednak nie chcę tej pracy.}{}{5}{}{250}{lf10 1 }
+{229}{Przyjmuję twoją propozycję. Wrócę tu z planami. Do widzenia. }{}{5}{ni5627}{0}{qu1067 2 }
+{230}{Przyjmuję twoją propozycję. Wrócę tu z planami. Do widzenia. }{}{5}{in5627, lf25 0}{235}{qu1067 2 }
+{231}{Znajdziesz je w Departamencie d/s Wody w Ratuszu przy al. East End 87, zaraz za posiadłością Batesa. Gdy je przyniesiesz, staniesz się pełnoprawnym członkiem.}{Znajdziesz je w Departamencie d/s Wody w Ratuszu przy al. East End 87, zaraz za posiadłością Batesa. Gdy je przyniesiesz, staniesz się pełnoprawną członkinią.}{}{}{}{ }
+{232}{Chyba jednak nie chcę tej pracy.}{}{5}{}{250}{lf10 1 }
+{233}{Przyjmuję twoją propozycję. Wrócę tu z planami. Do widzenia. }{}{5}{ni5627}{0}{qu1067 2 }
+{234}{Przyjmuję twoją propozycję. Wrócę tu z planami. Do widzenia. }{}{5}{in5627, lf25 0}{235}{qu1067 2 }
+{235}{Aha, zapomniałem spytać: czy nie byłbyś zainteresowany sprzedażą pewnego obrazu, który najwyraźniej udało ci się zdobyć?}{Aha, zapomniałem spytać: czy nie byłabyś zainteresowana sprzedażą pewnego obrazu, który najwyraźniej udało ci się zdobyć?}{}{}{}{ }
+{236}{Skąd o tym wiesz?}{}{5}{}{245}{ }
+{237}{Pewnie. Ile mi za niego dasz?}{}{5}{}{255}{ }
+{238}{Ile ty mi dać?}{}{-4}{}{255}{ }
+{239}{Przykro mi, ale nie.}{}{5}{}{250}{lf5 1 }
+{240}{N:}{}{-4}{}{250}{lf5 1 }
+{245}{Powiedziałem ci już, że Gildia wie o wszystkich ważnych sprawach w naszym mieście. Chcesz sprzedać ten obraz? Dam ci za niego znacznie więcej niż wyciągniesz na ulicy.}{Powiedziałem ci już, że Gildia wie o wszystkich ważnych sprawach w naszym mieście. Chcesz sprzedać ten obraz? Dam ci za niego znacznie więcej niż wyciągniesz na ulicy.}{}{}{}{ }
+{246}{Ile konkretnie?}{}{5}{}{255}{ }
+{247}{Przykro mi, ale nie.}{}{5}{}{250}{lf5 1 }
+{250}{Szkoda. Daj znać, jak zmienisz zdanie.}{Szkoda. Daj znać, jak zmienisz zdanie.}{}{}{}{ }
+{251}{E:}{}{1}{}{0}{ }
+{255}{Mogę ci dać, powiedzmy, 300 sztuk złota.}{Mogę ci dać, powiedzmy, 300 sztuk złota.}{}{}{}{ }
+{256}{Zgoda.}{}{5}{ha-11}{265}{in5627, lf25 1, lf11 1 }
+{257}{Daj spokój, dobrze przecież wiemy, że jest wart więcej.}{}{5}{ha12, ha-12}{267}{ }
+{258}{Daj spokój, dobrze przecież wiemy, że jest wart więcej.}{}{5}{ha13, ha-13}{273}{ }
+{259}{Daj spokój, dobrze przecież wiemy, że jest wart więcej.}{}{5}{ha14}{279}{ }
+{260}{Dobra.}{}{-4}{ha-11}{265}{in5627, lf 25 1, lf11 1 }
+{261}{Ja chcieć więcej.}{}{-4}{ha12, ha-12}{267}{ }
+{262}{Ja chcieć więcej.}{}{-4}{ha13, ha-13}{273}{ }
+{263}{Ja chcieć więcej.}{}{-4}{ha14}{279}{ }
+{264}{N:}{}{1}{}{250}{lf6 1  }
+{265}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{}{}{}{$$300 }
+{266}{E:}{}{1}{}{0}{ }
+{267}{Sprytny jesteś. Dobrze, dam ci 350.}{Sprytna jesteś. Dobrze, dam ci 350.}{}{}{}{ }
+{268}{Zgoda.}{}{5}{}{271}{in5627, lf25 1 }
+{269}{Dobra.}{}{-4}{}{271}{in5627, lf25 1 }
+{270}{N:}{}{1}{}{250}{lf7 1 }
+{271}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{}{}{}{$$350 }
+{272}{E:}{}{1}{}{0}{ }
+{273}{Sprytny jesteś. Dobrze, dam ci 400.}{Sprytna jesteś. Dobrze, dam ci 400.}{}{}{}{ }
+{274}{Zgoda.}{}{5}{}{277}{in5627, lf25 1 }
+{275}{Dobra.}{}{-4}{}{277}{in5627, lf25 1 }
+{276}{N:}{}{1}{}{250}{lf8 1 }
+{277}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{}{}{}{$$400 }
+{278}{E:}{}{1}{}{0}{ }
+{279}{Sprytny jesteś. Dobrze, dam ci 450.}{Sprytna jesteś. Dobrze, dam ci 450.}{}{}{}{ }
+{280}{Zgoda.}{}{5}{}{283}{in5627, lf25 1 }
+{281}{Dobra.}{}{-4}{}{283}{in5627, lf25 1 }
+{282}{N:}{}{1}{}{250}{lf9 1 }
+{283}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, co?}{}{}{}{$$450 }
+{284}{E:}{}{1}{}{0}{ }
+{286}{Świetnie! Widzę, że dokonałem właściwego wyboru, proponując ci członkostwo. 300 sztuk złota to chyba uczciwa cena?}{Świetnie! Widzę, że dokonałem właściwego wyboru, proponując ci członkostwo. 300 sztuk złota to chyba uczciwa cena?}{}{}{}{ }
+{287}{A:}{}{1}{ha-12}{520}{in5222, $$300, qu1067 4 }
+{288}{Wydaje mi się, że ta robota była warta więcej.}{}{5}{ha13, ha-13}{307}{ }
+{289}{Wydaje mi się, że ta robota była warta więcej.}{}{5}{ha14, ha-14}{313}{ }
+{290}{Wydaje mi się, że ta robota była warta więcej.}{}{5}{ha15}{317}{ }
+{291}{Ja myśleć, że robota warta więcej.}{}{-4}{ha13, ha-13}{307}{ }
+{292}{Ja myśleć, że robota warta więcej.}{}{-4}{ha14, ha-14}{313}{ }
+{293}{Ja myśleć, że robota warta więcej.}{}{-4}{ha15}{317}{ }
+{296}{N:}{}{1}{}{0}{lf11 1 }
+{297}{Kaska leci, co?}{Kaska leci, co?}{}{}{}{lf16 1 }
+{298}{Jeszcze jakieś zlecenia?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{299}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{300}{Jeszcze jakieś zlecenia?}{}{1}{le-17, gf1009 1}{422}{ }
+{301}{Jeszcze jakieś zlecenia?}{}{1}{le18, gf1009 1}{427}{ }
+{302}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{303}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{304}{Jeszcze jakieś zlecenia?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{306}{E:}{}{1}{}{0}{ }
+{307}{Sprytny jesteś. Dobrze, dam ci 400.}{Sprytna jesteś. Dobrze, dam ci 350.}{}{}{}{ }
+{308}{Zgoda.}{}{5}{}{520}{in5222, $$400, qu1067 4 }
+{309}{Dobra.}{}{-4}{}{520}{in5222, $$400, qu1067 4 }
+{310}{N:}{}{1}{}{322}{lf12 1 }
+{313}{Sprytny jesteś. Dobrze, dam ci 450.}{Sprytna jesteś. Dobrze, dam ci 400.}{}{}{}{ }
+{314}{Zgoda.}{}{5}{}{520}{in5222, $$450, qu1067 4 }
+{315}{Dobra.}{}{-4}{}{520}{in5222, $$450, qu1067 4 }
+{316}{N:}{}{1}{}{322}{lf13 1 }
+{317}{Sprytny jesteś. Dobrze, dam ci 500.}{Sprytna jesteś. Dobrze, dam ci 450.}{}{}{}{ }
+{318}{Zgoda.}{}{5}{}{520}{in5222, $$500, qu1067 4 }
+{319}{Dobra.}{}{-4}{}{520}{in5222, $$500, qu1067 4 }
+{320}{N:}{}{1}{}{322}{lf14 1 }
+{322}{Dobrze, jeśli tak uważasz... Wróć, jeśli zmienisz zdanie.}{Dobrze, jeśli tak uważasz... Wróć, jeśli zmienisz zdanie.}{}{}{}{ }
+{323}{E:}{}{1}{}{0}{ }
+{327}{Mam coś, nie jest to jedno z naszych zwykłych zleceń, tylko prośba z zewnątrz. Cedric Appleby chce, aby ukradziono coś z domu Gilberta Batesa. Ma klucz do jakiegoś tajemnego wejścia do domu Batesa. He, ten Appleby to go dopiero nienawidzi... Znajdziesz go przy Low Dervish 29, jeśli cię to interesuje.}{Mam coś, nie jest to jedno z naszych zwykłych zleceń, tylko prośba z zewnątrz. Cedric Appleby chce, aby ukradziono coś z domu Gilberta Batesa. Ma klucz do jakiegoś tajemnego wejścia do domu Batesa. He, ten Appleby to go dopiero nienawidzi... Znajdziesz go przy Low Dervish 29, jeśli cię to interesuje.}{}{}{}{ru2195 }
+{328}{Spróbuję.}{}{5}{}{337}{gf1006 1 }
+{329}{Dobra.}{}{-4}{}{337}{gf1006 1 }
+{330}{Raczej nie. Nie zajmuję się szantażem. Coś innego?}{}{5}{}{332}{gf1006 1 }
+{331}{Nie. Ja chcieć inna robota.}{}{-4}{}{332}{gf1006 1 }
+{332}{Nie dla kogoś z twoim doświadczeniem. Będziesz się musiał podszkolić, zanim się zabierzesz za inne robótki, które tu mam.}{Nie dla kogoś z twoim doświadczeniem. Będziesz się musiała podszkolić, zanim się zabierzesz za inne robótki, które tu mam.}{}{}{}{ }
+{333}{Hmm. W takim razie wezmę zlecenie Appleby'ego.}{}{5}{}{337}{ }
+{334}{Dobra. Ja wziąć robota dla Apel-bi.}{}{-4}{}{337}{ }
+{335}{W takim razie wrócę później.}{}{5}{}{0}{lf15 1 }
+{336}{E:}{}{-4}{}{0}{lf15 1 }
+{337}{Jak już wspomniałem, to nie nasza sprawa, więc szczegóły będziesz musiał obgadać osobiście z panem Applebym.}{Jak już wspomniałem, to nie nasza sprawa, więc szczegóły będziesz musiała obgadać osobiście z panem Applebym.}{}{}{}{ }
+{338}{E:}{}{1}{}{0}{ }
+{352}{Wróciłeś.}{Wróciłaś.}{}{}{}{ }
+{354}{Tak, masz coś do powiedzenia na ten temat?}{}{5}{qu1039 4, gf1067 0}{412}{re +15 }
+{355}{Yyy?}{}{-4}{qu1039 4, gf1067 0}{412}{re +15 }
+{356}{Jednak sprzedam ci ten obraz.}{}{5}{lf6 1, in5627, lf25 0}{442}{in5627, lf25 1 }
+{357}{Jednak sprzedam ci ten obraz.}{}{5}{lf7 1, in5627, lf25 0}{448}{in5627, lf25 1 }
+{358}{Jednak sprzedam ci ten obraz.}{}{5}{lf8 1, in5627, lf25 0}{454}{in5627, lf25 1 }
+{359}{Jednak sprzedam ci ten obraz.}{}{5}{lf9 1, in5627, lf25 0}{460}{in5627, lf25 1 }
+{360}{Ja ci sprzedać obraz.}{}{-4}{lf6 1, in5627, lf25 0}{442}{in5627, lf25 1 }
+{361}{Ja ci sprzedać obraz.}{}{-4}{lf7 1, in5627, lf25 0}{448}{in5627, lf25 1 }
+{362}{Ja ci sprzedać obraz.}{}{-4}{lf8 1, in5627, lf25 0}{454}{in5627, lf25 1 }
+{363}{Ja ci sprzedać obraz.}{}{-4}{lf9 1, in5627, lf25 0}{460}{in5627, lf25 1 }
+{364}{Na pewno nic dla mnie nie masz?}{}{5}{lf1 1, lf10 0, lf3 0, qb1062 2, qb1039 2}{0}{fl 468}
+{365}{Chcę się tylko przywitać.}{}{5}{lf1 1, lf10 0, lf3 0, qu1062 4, qb1039 2}{472}{ }
+{366}{Ty mieć dla mnie robota za pieniądze?}{}{-4}{lf1 1, lf10 0, lf3 0, qb1062 2, qb1039 2}{0}{fl 468}
+{367}{Ty mieć dla mnie robota za pieniądze?}{}{-4}{lf1 1, lf10 0, lf3 0, qu1062 4, qb1039 2}{472}{ }
+{368}{Jednak zdobędę dla was te plany.}{}{5}{lf10 1}{0}{qu1067 2, fl 469}
+{369}{Ja zdobyć dla was plany.}{}{-4}{lf10 1}{0}{qu1067 2, fl 469}
+{370}{Mówiłeś coś o jakiejś ofercie?}{}{5}{lf3 1, lf10 0}{140}{ }
+{371}{Powiedziano mi, że mam pomówić z tobą o Gildii.}{}{5}{gf2122 1, lf3 0, lf4 0, lf5 0, qu1039 4}{412}{ }
+{372}{Praca?}{}{-4}{lf3 1, lf10 0}{140}{ }
+{374}{Jeszcze nie mam waszej mapy.}{}{5}{qu1067 2, ni5222}{0}{fl 467}
+{376}{Ja nie mieć plany.}{}{-4}{qu1067 2, ni5222}{0}{fl 467}
+{377}{Mam waszą mapę kanałów.}{}{5}{qu1067 2, in5222}{286}{ }
+{379}{Ja mieć kwaśna mapa.}{}{-4}{qu1067 2, in5222}{286}{ }
+{381}{Jednak sprzedam ci te plany.}{}{5}{in5222, lf11 1}{402}{$$300 }
+{382}{Jednak sprzedam ci te plany.}{}{5}{lf12 1, in5222}{402}{$$400 }
+{383}{Jednak sprzedam ci te plany.}{}{5}{lf13 1, in5222}{402}{$$450 }
+{384}{Jednak sprzedam ci te plany.}{}{5}{lf14 1, in5222}{402}{$$500 }
+{385}{Ja ci sprzedać plany.}{}{-4}{in5222, lf11 1}{402}{$$300 }
+{386}{Ja ci sprzedać plany.}{}{-4}{lf12 1, in5222}{402}{$$400 }
+{387}{Ja ci sprzedać plany.}{}{-4}{lf13 1, in5222}{402}{$$450 }
+{388}{Ja ci sprzedać plany.}{}{-4}{lf14 1, in5222}{402}{$$500 }
+{389}{Tak, szukam pracy.}{}{5}{qu1039 4, gf1067 0}{412}{re +15 }
+{390}{Powiedziano mi, że mam pomówić z tobą o Gildii.}{}{5}{gf2122 1, lf3 0, lf4 0, lf5 0, qb1039 3}{130}{ }
+{391}{Gość mówić, żeby ja z tobą pomówić o Gildia, panie Tadełóż.}{}{-4}{gf2122 1, lf3 0, lf4 0, lf5 0}{130}{ }
+{392}{Pragnę przyłączyć się do waszej... "organizacji".}{}{5}{lf4 1, lf10 0, qu1067 0, qb1039 2}{505}{ }
+{393}{Ja chcieć być w giligili! Ja chcieć być w gulgul!}{}{-4}{lf4 1, lf10 0, qu1067 0, qb1039 2}{505}{ }
+{394}{Pragnę przyłączyć się do waszej... "organizacji".}{}{5}{lf4 1, lf10 0, qu1067 0, qu1039 4}{192}{ }
+{395}{Ja chcieć być w giligili! Ja chcieć być w gulgul!}{}{-4}{lf4 1, lf10 0, qu1067 0, qu1039 4}{192}{ }
+{396}{Masz coś dla mnie?}{}{5}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001}{327}{ }
+{397}{Ile zapłaciłbyś mi za obraz?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{398}{Ty mieć dla mnie robota?}{}{-4}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001}{327}{ }
+{399}{Ile ty mi dać za obraz?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{401}{E:}{}{1}{}{0}{ }
+{402}{Świetnie. Oto twoja zapłata. Dobra robota, stary, naprawdę dobra. Skoro już jesteś jednym z nas, to powinienem wspomnieć o paserze przy Low Dervish 11, blisko Devonshire. Jeśli będziesz kiedykolwiek potrzebował pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje.}{Świetnie. Oto twoja zapłata. Dobra robota, panienko, naprawdę dobra. Skoro już jesteś jedną z nas, to powinienem wspomnieć o paserze przy Low Dervish 11, blisko Devonshire. Jeśli będziesz kiedykolwiek potrzebowała pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje.}{}{}{}{rp1001, qu1067 4, in5222, ru2158 }
+{403}{Jeszcze jakieś zlecenia?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{404}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{405}{Jeszcze jakieś zlecenia?}{}{1}{le-17, gf1009 1}{422}{ }
+{406}{Jeszcze jakieś zlecenia?}{}{1}{le18, gf1009 1}{427}{ }
+{407}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{408}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{409}{Jeszcze jakieś zlecenia?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{411}{E:}{}{1}{}{0}{ }
+{412}{[Potężny mężczyzna przez chwilę mierzy cię gniewnym wzrokiem, jakby zastanawiał się, jak sprawić ci jak najwięcej bólu. Z wolna jednak na jego twarzy pojawia się szeroki uśmiech.] Włamać się do Batesa! Muszę przyznać, że jestem pod wrażeniem, chłopcze! Dokonałeś niemożliwego!}{[Potężny mężczyzna przez chwilę mierzy cię gniewnym wzrokiem, jakby zastanawiał się, jak sprawić ci jak najwięcej bólu. Z wolna jednak na jego twarzy pojawia się szeroki uśmiech.] Włamać się do Batesa! Muszę przyznać, że jestem pod wrażeniem, mała! Dokonałaś niemożliwego!}{}{}{}{ }
+{413}{Skąd o tym wiesz?}{}{5}{}{98}{ }
+{414}{Obawiam się, że musiałeś mnie z kimś pomylić.}{}{5}{}{115}{ }
+{415}{Eeee?}{}{-4}{}{98}{ }
+{416}{Muszę iść. Do widzenia. }{}{1}{}{0}{ }
+{422}{Nie dla kogoś z twoim doświadczeniem. Będziesz się musiał podszkolić, zanim się zabierzesz za inne robótki, które tu mam.}{Nie dla kogoś z twoim doświadczeniem. Będziesz się musiała podszkolić, zanim się zabierzesz za inne robótki, które tu mam.}{}{}{}{ }
+{423}{E:}{}{1}{}{0}{ }
+{427}{Prawdę mówiąc mam tu coś niebezpiecznego, jeśli czujesz się na siłach.}{Prawdę mówiąc mam tu coś niebezpiecznego, jeśli czujesz się na siłach.}{}{}{}{ }
+{428}{Niebezpieczeństwo się nie liczy, jeśli cena jest odpowiednia.}{}{5}{}{540}{ }
+{429}{Ja chcieć praca za pieniądze.}{}{-4}{}{540}{ }
+{431}{Ja nie chcieć niebezpieczeństwo. Ja stąd iść.}{}{-4}{}{0}{lf19 1 }
+{432}{Dziękuję, ale wolę nie narażać swojej skóry. Do widzenia.}{}{5}{}{0}{lf19 1 }
+{442}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci.}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, gdy wrócisz z planami.}{}{}{}{$$300 }
+{443}{Mam też wasze plany.}{}{5}{in5222}{286}{ }
+{444}{Ja mieć plany.}{}{-4}{in5222}{286}{ }
+{445}{Idę więc po te plany.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{446}{Ja iść po plany.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{447}{E:}{}{1}{}{0}{ }
+{448}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci.}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, gdy wrócisz z planami.}{}{}{}{$$350 }
+{449}{Mam też wasze plany.}{}{5}{in5222}{286}{ }
+{450}{Ja mieć plany.}{}{-4}{in5222}{286}{ }
+{451}{Idę więc po te plany.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{452}{Ja iść po plany.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{453}{E:}{}{1}{}{0}{ }
+{454}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci.}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, gdy wrócisz z planami.}{}{}{}{$$400 }
+{455}{Mam też wasze plany.}{}{5}{in5222}{286}{ }
+{456}{Ja mieć plany.}{}{-4}{in5222}{286}{ }
+{457}{Idę więc po te plany.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{458}{Ja iść po plany.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{459}{E:}{}{1}{}{0}{ }
+{460}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci.}{Widzisz? Mówiłem ci, że związanie się z nami ci się opłaci. Do zobaczenia, gdy wrócisz z planami.}{}{}{}{$$450 }
+{461}{Mam też wasze plany.}{}{5}{in5222}{286}{ }
+{462}{Ja mieć plany.}{}{-4}{in5222}{286}{ }
+{463}{Idę więc po te plany.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{464}{Ja iść po plany.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{465}{E:}{}{1}{}{0}{ }
+{467}{Wróć, gdy zdobędziesz to, co potrzeba. Jestem zajęty. Do widzenia.}{Wróć, gdy zdobędziesz to, co potrzeba. Jestem zajęty. Do widzenia.}{}{}{}{ }
+{468}{Kto ci nagadał głupot, że mam dla ciebie robotę? Nie mam!}{Kto ci nagadał głupot, że mam dla ciebie robotę? Nie mam!}{}{}{}{ }
+{469}{Znajdziesz je w Departamencie d/s Wody w Ratuszu, przy al. East End 87. Nie daj się złapać, ale jeśli tak się stanie, pamiętaj, żeby trzymać gębę na kłódkę.}{Znajdziesz je w Departamencie d/s Wody w Ratuszu, przy al. East End 87. Nie daj się złapać, ale jeśli tak się stanie, pamiętaj, żeby trzymać gębę na kłódkę.}{}{}{}{ }
+{472}{Momencik - to ty pomogłeś pani Pettibone! Jesteś we właściwym miejscu, chłopcze!}{Momencik - to ty pomogłaś pani Pettibone! Jesteś we właściwym miejscu, panienko!}{}{}{}{ }
+{473}{To prawda. Chcę wstąpić do Gildii Złodziei.}{}{5}{gf2122 1}{130}{ }
+{474}{Ja chcieć do giligili!}{}{-4}{gf2122 1}{130}{ }
+{475}{Ja... eee... nie wiem, o czym mówisz.}{}{5}{gf2122 0}{478}{ }
+{476}{Co?}{}{-4}{gf2122 0}{478}{ }
+{477}{E:}{}{1}{}{0}{ }
+{478}{W takim razie chyba nie będę ci mógł zaoferować pomocy organizacji, którą reprezentuję...}{W takim razie chyba nie będę ci mógł zaoferować pomocy organizacji, którą reprezentuję...}{}{}{}{ }
+{479}{Organizacji?}{}{5}{}{482}{ }
+{480}{Co?}{}{-4}{}{482}{ }
+{482}{Tak. To organizacja złodziei, a ty, jako uczciwy obywatel, nie chciałbyś pewnie mieć z tym nic do czynienia, co?}{Tak. To organizacja złodziei, a ty, jako uczciwa obywatelka, nie chciałabyś pewnie mieć z tym nic do czynienia, co?}{}{}{}{ }
+{483}{A może tak? Co proponujesz?}{}{5}{}{150}{lf16 1 }
+{484}{Co?}{}{-4}{}{150}{lf16 1 }
+{485}{To prawda. Muszę teraz iść.}{}{5}{}{487}{lf3 1 }
+{486}{Ja musieć iść.}{}{-4}{}{487}{lf3 1 }
+{487}{Dobrze, ale ostrzegam, abyś nikomu o tym nie mówił. Mogłoby się to dla ciebie okazać... niezdrowe.}{Dobrze, ale ostrzegam, abyś nikomu o tym nie mówiła. Mogłoby się to dla ciebie okazać... niezdrowe.}{}{}{}{ }
+{488}{Niezdrowe jest grożenie mi, durniu. Broń się!}{}{5}{}{0}{fl 85 ,co}
+{489}{Ja cię teraz pobić.}{}{-4}{}{0}{fl 85 ,co}
+{490}{E:}{}{1}{}{0}{ }
+{495}{Dobrze więc. Ale wciąż będę wdzięczny, jeśli opuścisz mój dom.}{Dobrze więc. Ale wciąż będę wdzięczny, jeśli opuścisz mój dom.}{}{}{}{ }
+{496}{Nie wiesz, gdzie tu można znaleźć zatrudnienie?}{}{5}{}{46}{ }
+{497}{E:}{}{5}{}{0}{ }
+{505}{To, że złożyłem ci propozycję, nie znaczy jeszcze, że jesteś w Gildii, chłopcze. Musisz najpierw wykonać dla nas zlecenie, a wtedy zostaniesz członkiem.}{To, że złożyłem ci propozycję, nie znaczy jeszcze, że jesteś w Gildii, panienko. Musisz najpierw wykonać dla nas zlecenie, a wtedy zostaniesz członkinią.}{}{}{}{ }
+{506}{Dobra. Na czym polega moje zadanie?}{}{5}{}{202}{ru2147 }
+{507}{Co to za robota?}{}{-4}{}{202}{ru2147 }
+{508}{Muszę to jeszcze przemyśleć. Do widzenia. }{}{5}{}{0}{lf3 1 }
+{509}{Ja stąd iść.}{}{-4}{}{0}{lf3 1 }
+{520}{Skoro już należysz do Gildii, widzę w twojej przyszłości same zyski, co? Ach, zanim zapomnę - przy Low Dervish 11 blisko Devonshire znajdziesz pasera. Jeśli będziesz kiedykolwiek potrzebował pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje.}{Skoro już należysz do Gildii, widzę w twojej przyszłości same zyski, co? Ach, zanim zapomnę - przy Low Dervish 11 blisko Devonshire znajdziesz pasera. Jeśli będziesz kiedykolwiek potrzebowała pozbyć się kilku kradzionych fantów, to właśnie tam. Nieźle się tam również kupuje.}{}{}{}{rp1001, ru2158 }
+{521}{Jeszcze jakieś zlecenia?}{}{1}{le-17, qb1039 1, gf1009 0, ss2, gf1012 0}{327}{ }
+{522}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{523}{Jeszcze jakieś zlecenia?}{}{1}{le-17, gf1009 1}{422}{ }
+{524}{Jeszcze jakieś zlecenia?}{}{1}{le18, gf1009 1}{427}{ }
+{525}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{526}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{527}{Jeszcze jakieś zlecenia?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{528}{Czy paser nie byłby zainteresowany tym obrazem?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{529}{Paser chcieć obraz?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{539}{E:}{}{1}{}{0}{ }
+{540}{Jak zwykle, przyjacielu - cena jest zawsze odpowiednia, gdy ubijasz interesy z Thaddeusem. 1000 sztuk złota powinno wystarczyć, nie sądzisz?}{Jak zwykle, przyjaciółko - cena jest zawsze odpowiednia, gdy ubijasz interesy z Thaddeusem. 1000 sztuk złota powinno wystarczyć, nie sądzisz?}{}{}{}{ }
+{541}{To rozsądna cena.}{}{5}{ha-16}{590}{lf20 1 }
+{542}{Dobra.}{}{-4}{ha-16}{590}{lf20 1 }
+{543}{1500 bardziej by mi odpowiadało.}{}{5}{ha17, ha-17}{560}{lf21 1 }
+{544}{1750 bardziej by mi odpowiadało.}{}{5}{ha18, ha-18}{570}{lf22 1 }
+{545}{2000 bardziej by mi odpowiadało.}{}{5}{ha19}{580}{lf23 1 }
+{546}{Raczej nie. Do widzenia. }{}{5}{}{0}{ }
+{547}{Ja chcieć 1500.}{}{-4}{ha17, ha-17}{560}{lf21 1 }
+{548}{Ja chcieć 1750.}{}{-4}{ha18, ha-18}{570}{lf22 1 }
+{549}{Ja chcieć 2000.}{}{-4}{ha19}{580}{lf23 1 }
+{550}{Nie. Ja sobie iść.}{}{-4}{}{0}{ }
+{560}{No tak, zapomniałem, że mam do czynienia z przebiegłym negocjatorem. Niech więc będzie 1500.}{No tak, zapomniałem, że mam do czynienia z przebiegłą negocjatorką. Niech więc będzie 1500.}{}{}{}{ }
+{561}{Co to za robota?}{}{5}{}{590}{ }
+{562}{Co to być za robota?}{}{-4}{}{590}{ }
+{570}{No tak, zapomniałem, że mam do czynienia z przebiegłym negocjatorem. Niech więc będzie 1750.}{No tak, zapomniałem, że mam do czynienia z przebiegłą negocjatorką. Niech więc będzie 1750.}{}{}{}{ }
+{571}{Co to za robota?}{}{5}{}{590}{ }
+{572}{Co to być za robota?}{}{-4}{}{590}{ }
+{580}{No tak, zapomniałem, że mam do czynienia z przebiegłym negocjatorem. Niech więc będzie 2000.}{No tak, zapomniałem, że mam do czynienia z przebiegłą negocjatorką. Niech więc będzie 2000.}{}{}{}{ }
+{581}{Co to za robota?}{}{5}{}{590}{ }
+{582}{Co to być za robota?}{}{-4}{}{590}{ }
+{590}{Jak już wspomniałem, niebezpieczeństwo jest spore. Słyszałeś o Barbarzyńcach z Kree?}{Jak już wspomniałem, niebezpieczeństwo jest spore. Słyszałaś o Barbarzyńcach z Kree?}{}{}{}{lf19 0 }
+{591}{H.T. Parnell wspomniał mi o nich co nieco, ale niewiele.}{}{5}{gf2264 1}{600}{ }
+{592}{Gupi gość w muzeum mi o nich powiedzieć.}{}{-4}{gf2264 1}{600}{ }
+{593}{Nie.}{}{5}{gf2264 0}{600}{ }
+{594}{Nie-e.}{}{-4}{gf2264 0}{600}{ }
+{600}{No cóż, nazwa jest właściwa. To wyznawcy tego porąbańca Zagłady Kree. Zdobył swe miano, gdy wymordował całe miasto Kree, jakieś 2000 lat temu. Barbarzyńcy są potomkami jego łupieżczych hord. Na ironię zakrawa fakt, że zamieszkują ruiny starego Kree.}{No cóż, nazwa jest właściwa. To wyznawcy tego porąbańca Zagłady Kree. Zdobył swe miano, gdy wymordował całe miasto Kree, jakieś 2000 lat temu. Barbarzyńcy są potomkami jego łupieżczych hord. Na ironię zakrawa fakt, że zamieszkują ruiny starego Kree.}{}{}{}{ }
+{601}{Więc co mam zrobić?}{}{5}{}{610}{ }
+{602}{Co ja musieć zrobić?}{}{-4}{}{610}{ }
+{610}{Cieszę się, że zapytałeś. [Szczerzy zęby w uśmiechu.] Te dzikusy mają posążek z czystego złota! Szkoda go na nich. Masz się tylko zakraść do Kree i go ukraść. Niezbyt trudne zadanie dla kogoś o twoich umiejętnościach, co?}{Cieszę się, że zapytałaś. [Szczerzy zęby w uśmiechu.] Te dzikusy mają posążek z czystego złota! Szkoda go na nich. Masz się tylko zakraść do Kree i go ukraść. Niezbyt trudne zadanie dla kogoś o twoich umiejętnościach, co?}{}{}{}{mm43 }
+{611}{A jak mnie złapią, to skończę ze skurczoną głową, co?}{}{5}{gf2264 1, ni5661}{620}{ }
+{612}{Dobrze. Idę więc ukraść ten posążek.}{}{5}{ni5661}{0}{qu1107 2 }
+{613}{Dobra. Ja iść do Kree.}{}{-4}{ni5661}{0}{qu1107 2 }
+{614}{A, to. Kradzież tego posążka mam już za sobą.}{}{5}{in5661}{720}{ }
+{615}{Ja już mieć rzecz!!}{}{-4}{in5661}{720}{ }
+{620}{Nie daj się oszukać opowieściom starego Parnella. Ta skurczona głowa, którą wszystkim pokazuje, jest z plastyku. Krążą tylko pogłoski, że Barbarzyńcy zmniejszają głowy, ale nikt nie wie tego na pewno. Nikt nigdy stamtąd nie wrócił, aby to potwierdzić. Ale wierzę w ciebie.}{Nie daj się oszukać opowieściom starego Parnella. Ta skurczona głowa, którą wszystkim pokazuje, jest z plastyku. Krążą tylko pogłoski, że Barbarzyńcy zmniejszają głowy, ale nikt nie wie tego na pewno. Nikt nigdy stamtąd nie wrócił, aby to potwierdzić. Ale wierzę w ciebie.}{}{}{}{ }
+{621}{To bardzo pocieszające. Idę więc ukraść ten posążek.}{}{5}{}{0}{qu1107 2 }
+{640}{Ach, bracie. Co mogę dla ciebie zrobić?}{Ach, siostro. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{641}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{qu1067 4, le-17, ru2195}{422}{ }
+{642}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{qu1107 4}{670}{ }
+{643}{Mam waszą mapę.}{}{5}{qa1067 1, in5222}{680}{ }
+{644}{Jestem tu po złodziejskie zlecenie.}{}{5}{qu1067 0}{202}{ }
+{645}{Jednak zdobędę dla was te plany.}{}{5}{lf10 1, qb1067 2, ni5222}{0}{fl 469}
+{646}{Jeszcze nie mam tego posążka.}{}{5}{qu1107 2, ni5661}{0}{fl 710}
+{647}{Mam posążek Barbarzyńców.}{}{5}{qu1107 2, in5661}{720}{ }
+{648}{Podejmę się tej niebezpiecznej roboty, o której wspominałeś, oczywiście za odpowiednią zapłatą.}{}{5}{ lf19 1}{540}{ }
+{649}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{qu1107 0, lf19 0, le18}{427}{ }
+{650}{Ja chcieć następna praca.}{}{-4}{qu1107 0, lf19 0, le18}{427}{ }
+{651}{Ja chcieć następna praca.}{}{-4}{qu1107 4}{670}{ }
+{652}{Ja mieć mapa!}{}{-4}{qa1067 1, in5222}{680}{ }
+{653}{Ja chcieć być złodziej.}{}{-4}{qu1067 0}{202}{ }
+{654}{Ja zdobyć dla was plany.}{}{-4}{lf10 1, qb1067 2, ni5222}{0}{fl 469}
+{655}{Nie mieć ta złota rzecz.}{}{-4}{qu1107 2, ni5661}{0}{fl 710}
+{656}{Ja mieć złota rzecz!}{}{-4}{qu1107 2, in5661}{720}{ }
+{657}{Ja chcieć groźna praca za pieniądze. Za pieniądze.}{}{-4}{lf19 1}{540}{ }
+{658}{Ja chcieć następna praca.}{}{-4}{qu1067 4, le-17, ru2195}{422}{ }
+{659}{Masz coś dla mnie?}{}{5}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001, ru-2195}{327}{ }
+{660}{Interesowałby cię zakup tego obrazu?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{661}{Ty mieć dla mnie robota?}{}{-4}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001, ru-2195}{327}{ }
+{662}{Ty chcieć ten obraz?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{669}{E:}{}{1}{}{0}{ }
+{670}{Przykro mi, stary, ale ostatnio panuje niezła posucha. Nasi złodzieje są po prostu za dobrzy. Może w innych miastach są jakieś zlecenia, ja o niczym ostatnio nie słyszałem.}{Przykro mi, mała, ale ostatnio panuje niezła posucha. Nasi złodzieje są po prostu za dobrzy. Może w innych miastach są jakieś zlecenia, ja o niczym ostatnio nie słyszałem.}{}{}{}{ }
+{671}{E:}{}{1}{}{0}{ }
+{680}{Świetnie! Na ile się umawialiśmy?}{Świetnie! Na ile się umawialiśmy?}{}{}{}{ }
+{681}{Cenę ustaliliśmy na 300 sztuk złota.}{}{5}{lf11 1}{700}{$$300, in5222 }
+{682}{Cenę ustaliliśmy na 400 sztuk złota.}{}{5}{lf12 1}{700}{$$400, in5222 }
+{683}{Cenę ustaliliśmy na 450 sztuk złota.}{}{5}{lf13 1}{700}{$$450, in5222 }
+{684}{Cenę ustaliliśmy na 500 sztuk złota.}{}{5}{lf14 1}{700}{$$500, in5222 }
+{685}{Ty powiedzieć, że dać mi 300.}{}{-4}{lf11 1}{700}{$$300, in5222 }
+{686}{Ty powiedzieć, że dać mi 400.}{}{-4}{lf12 1}{700}{$$400, in5222 }
+{687}{Ty powiedzieć, że dać mi 450.}{}{-4}{lf13 1}{700}{$$450, in5222 }
+{688}{Ty dać 500.}{}{-4}{lf14 1}{700}{$$500, in5222 }
+{699}{E:}{}{1}{}{0}{ }
+{700}{Kaska leci, co?}{Kaska leci, co?}{}{}{}{ }
+{701}{Jeszcze jakieś zlecenia?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{702}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{703}{Jeszcze jakieś zlecenia?}{}{1}{le-17, gf1009 1}{422}{ }
+{704}{Jeszcze jakieś zlecenia?}{}{1}{le18, gf1009 1}{427}{ }
+{705}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{706}{Jeszcze jakieś zlecenia?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{707}{Jeszcze jakieś zlecenia?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{709}{E:}{}{1}{}{0}{ }
+{710}{Uważaj na siebie w Kree. Nie chciałbym, abyś tam stracił głowę! Hahaha.}{Uważaj na siebie w Kree. Nie chciałbym, abyś tam straciła głowę! Hahaha.}{}{}{}{ }
+{720}{Świetnie! Na ile się umawialiśmy?}{Świetnie! Na ile się umawialiśmy?}{}{}{}{ }
+{721}{Cenę ustaliliśmy na 1000 sztuk złota.}{}{5}{lf20 1}{740}{$$1000, in5661 }
+{722}{Cenę ustaliliśmy na 1500 sztuk złota.}{}{5}{lf21 1}{740}{$$1500, in5661 }
+{723}{Cenę ustaliliśmy na 1750 sztuk złota.}{}{5}{lf22 1}{740}{$$1750, in5661 }
+{724}{Cenę ustaliliśmy na 2000 sztuk złota.}{}{5}{lf23 1}{740}{$$2000, in5661 }
+{725}{Ty mówić 1000.}{}{-4}{lf20 1}{740}{$$1000, in5661 }
+{726}{Ty mówić 1500.}{}{-4}{lf21 1}{740}{$$1500, in5661 }
+{727}{Ty mówić 1750.}{}{-4}{lf22 1}{740}{$$1750, in5661 }
+{728}{Ty mówić 2000.}{}{-4}{lf23 1}{740}{$$2000, in5661 }
+{729}{E:}{}{1}{}{0}{ }
+{740}{Masz. [Wręcza ci pieniądze.] To zawsze przyjemność robić z tobą interesy.}{Masz. [Wręcza ci pieniądze.] To zawsze przyjemność robić z tobą interesy.}{}{}{}{qu1107 4 }
+{741}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{gf2721 1}{670}{ }
+{742}{Więcej robota za pieniądze?}{}{-4}{gf2721 1}{670}{ }
+{743}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{gf2721 0, gf2720 0}{670}{fp }
+{744}{Więcej robota za pieniądze?}{}{-4}{gf2721 0, gf2720 0}{670}{fp }
+{745}{Może jeszcze jakieś zlecenia do wzięcia?}{}{5}{gf2720 1}{670}{ }
+{746}{Więcej robota za pieniądze?}{}{-4}{gf2720 1}{670}{ }
+{747}{E:}{}{1}{gf2720 1}{0}{ }
+{748}{E:}{}{1}{gf2721 0, gf2720 0}{0}{fp }
+{749}{E:}{}{1}{gf2721 1}{0}{ }
+{750}{Mam coś, nie jest to jedno z naszych zwykłych zleceń, tylko prośba z zewnątrz. Cedric Appleby chce, aby ukradziono coś z domu Gilberta Batesa. Ma klucz do jakiegoś tajemnego wejścia do domu Batesa. He, ten Appleby to go dopiero nienawidzi... Znajdziesz go przy Low Dervish 29, jeśli cię to interesuje.}{Mam coś, nie jest to jedno z naszych zwykłych zleceń, tylko prośba z zewnątrz. Cedric Appleby chce, aby ukradziono coś z domu Gilberta Batesa. Ma klucz do jakiegoś tajemnego wejścia do domu Batesa. He, ten Appleby to go dopiero nienawidzi... Znajdziesz go przy Low Dervish 29, jeśli cię to interesuje.}{}{}{}{ru2195 }
+{751}{Spróbuję.}{}{5}{}{760}{gf1006 1 }
+{752}{Dobra.}{}{-4}{}{760}{gf1006 1 }
+{753}{Raczej nie. Nie zajmuję się szantażem. Coś innego?}{}{5}{}{427}{gf1006 1 }
+{754}{Nie. Ja chcieć inna robota.}{}{-4}{}{427}{gf1006 1 }
+{760}{Jak już wspomniałem, to nie nasza sprawa, więc szczegóły będziesz musiał obgadać osobiście z panem Applebym. Mam również pod ręką coś naszego, ale to dość niebezpieczne zlecenie, więc nie wiem, czy czujesz się na siłach.}{Jak już wspomniałem, to nie nasza sprawa, więc szczegóły będziesz musiała obgadać osobiście z panem Applebym. Mam również pod ręką coś naszego, ale to dość niebezpieczne zlecenie, więc nie wiem, czy czujesz się na siłach.}{}{}{}{ }
+{761}{Niebezpieczeństwo się nie liczy, jeśli cena jest odpowiednia.}{}{5}{}{540}{ }
+{762}{Ja chcieć praca za pieniądze.}{}{-4}{}{540}{ }
+{764}{Ja nie chcieć niebezpieczeństwo. Ja stąd iść.}{}{-4}{}{0}{lf19 1 }
+{765}{Dziękuję, ale wolę nie narażać swojej skóry. Do widzenia. }{}{5}{}{0}{lf19 1 }
+

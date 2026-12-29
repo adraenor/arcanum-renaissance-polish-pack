@@ -1,0 +1,148 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Być może. Czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{27}{}
+{3}{Witaj, Caleb. Masz może chwilkę?}{}{5}{me 1, re 41}{84}{}
+{4}{Ależ mój panie! Co takiego mam na sumieniu, że pan mnie tak traktuje?}{}{5}{me 0, re -40}{11}{}
+{5}{Co się stało Caleb? Czy zdarzyło mi się ciebie obrazić?}{}{5}{me 1, re -40}{11}{}
+{7}{Uch... ja nie mieć zbyt mondra głowa... Kto ty?}{}{-4}{me 0}{27}{}
+{8}{Cześć, Caleb! Ja mieć pytania...}{}{-4}{me 1}{84}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Po prostu cię nie lubię. To wszystko, co mam na ten temat do powiedzenia.}{Po prostu cię nie lubię, nieznajoma. To wszystko, co mam na ten temat do powiedzenia.}{}{}{}{}
+{12}{Nie szukam zwady, chcę z tobą po prostu porozmawiać...}{}{5}{me 0}{23}{re +10}
+{13}{Ależ Caleb! Czy nie powinniśmy być ponad takimi sprawami?}{}{5}{me 1}{23}{re +10}
+{14}{Radzę szynkarzu, żebyś pilnował języka...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Marszczy brwi i chmurzy się coraz bardziej.] Czy ja się nie przesłyszałem? Obrażasz mnie, chłopcze, w moim własnym barze? Nawet nie wiesz, jak poważny błąd właśnie popełniłeś...}{[Marszczy brwi i chmurzy się coraz bardziej.] Czy ja się nie przesłyszałem? Obrażasz mnie, dziewczyno, w moim własnym barze? Nawet nie wiesz, jak poważny błąd właśnie popełniłaś...}{}{}{}{}
+{17}{Przepraszam, wyrwało mi się. Zechciej mi panie wybaczyć...}{}{5}{}{23}{re +10}
+{18}{To twój lokal? Co za żałosna kupa gnoju...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Miarka się przebrała, chłopcze. Nikt nie będzie się tak odzywać do Caleba Malloya...}{Miarka się przebrała, panienko. Nikt nie będzie się tak odzywać do Caleba Malloya...}{}{}{}{}
+{23}{[Pociera brodę patrząc na ciebie z ukosa.] Cóż, może jednak nie jesteś taki zły, chłopcze. Czego ci trzeba?}{[Pociera brodę patrząc na ciebie z ukosa.] Cóż, może jednak nie jesteś taka zła, dziewczyno. Czego ci trzeba?}{}{}{}{}
+{24}{Czy na początku mogę zapytać, kim jesteś?}{}{5}{me 0}{27}{re +5}
+{25}{To świetnie, Caleb. Czy mogę zadać ci kilka pytań?}{}{5}{me 1}{84}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{[Mężczyzna przed tobą jest potężnie zbudowany, ma szeroką klatkę piersiową, nosi fartuch i wydaje się wiecznie patrzeć wilkiem. Przygląda ci się spokojnie.] Nazywam się Malloy... Caleb Malloy, a to jest moja knajpa.}{[Mężczyzna przed tobą jest potężnie zbudowany, ma szeroką klatkę piersiową, nosi fartuch i wydaje się wiecznie patrzeć wilkiem. Przygląda ci się spokojnie.] Nazywam się Malloy... Caleb Malloy, a to jest moja knajpa.}{}{}{}{}
+{28}{Miło cię poznać, Caleb.}{}{5}{}{33}{}
+{30}{Cześć, Caleb!}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Ciebie też, kolego. [Rozgląda się wokoło, po czym przysuwa się do ciebie.] Posłuchaj, jesteś tu nowy... na pierwszy rzut oka widać, kto zna Kocioł, a kto nie. Nie jest to najprzyjemniejsze miejsce do zwiedzania, szczególnie jeżeli nie znasz tutejszych układów...}{Ciebie też, panienko. [Rozgląda się wokoło, po czym przysuwa się do ciebie.] Posłuchaj, jesteś tu nowa... na pierwszy rzut oka widać, kto zna Kocioł, a kto nie. Nie jest to najprzyjemniejsze miejsce do zwiedzania, szczególnie jeżeli nie znasz tutejszych układów...}{}{}{}{}
+{34}{Co rozumiesz przez "Kocioł"?}{}{5}{lf1 0}{41}{}
+{35}{Dzięki za radę, ale chyba sobie poradzę...}{}{5}{}{191}{re -5}
+{37}{O co chodzić z "Kociołem"?}{}{-4}{}{41}{}
+{38}{E:}{}{1}{}{0}{}
+{41}{Kocioł... tak się nazywa ta śmierdząca okolica. [Śmieje się wycierając szynkwas.] Cholerna jaskinia złodziei, bandytów i morderców. Plus parę biednych rodzin tu i tam... starających się związać koniec z końcem i nie wchodzić w drogę Gangowi Pollocka i Klanowi Mauga...}{Kocioł... tak się nazywa ta śmierdząca okolica. [Śmieje się wycierając szynkwas.] Cholerna jaskinia złodziei, bandytów i morderców. Plus parę biednych rodzin tu i tam... starających się związać koniec z końcem i nie wchodzić w drogę Gangowi Pollocka i Klanowi Mauga...}{}{}{}{}
+{42}{Klan Mauga i Gang Pollocka... co to za jedni?}{}{5}{lf1 0}{159}{}
+{43}{Czy możesz powiedzieć mi coś jeszcze o Kotle?}{}{5}{lf1 0}{145}{}
+{44}{Szukam pracy...}{}{5}{}{54}{}
+{45}{Uch... kto być Klan Mog i Gang Po-o-ll-a-ka...?}{}{-4}{}{159}{}
+{53}{Ja chcieć robota...}{}{-4}{}{54}{}
+{54}{Cóż... mógłbyś pogadać z paroma z chłopców, którzy tu piją. To oczywiście znaczy, że musiałbyś wybrać, do której bandy chciałbyś się przyłączyć... albo Mauga, albo Pollocka... a wtedy ci z drugiego gangu będą chcieli cię zabić. Sporo mamy tu awantur... [Chichocze pod nosem.]}{Cóż... mogłabyś pogadać z paroma z chłopców, którzy tu piją. To oczywiście znaczy, że musiałabyś wybrać, do której bandy chciałabyś się przyłączyć... albo Mauga, albo Pollocka... a wtedy ci z drugiego gangu będą chcieli cię zabić. Sporo mamy tu awantur... [Chichocze pod nosem.]}{}{}{}{}
+{55}{Kim są Maug i Pollock?}{}{5}{lf1 0}{159}{}
+{56}{Czy są jakieś inne możliwości?}{}{5}{}{60}{}
+{57}{Kto być Mog i Po-o-ll-a-k?}{}{-4}{}{159}{}
+{58}{Co inne ja muc zrobić, Caleb?}{}{-4}{}{60}{}
+{60}{Hmm. [Przygląda ci się od stóp do głów.] Mam jedno zadanie do zrobienia. Może pójść łatwo, a może się zrobić nieprzyjemnie. W Kotle nigdy nic nie wiadomo...}{Hmm. [Przygląda ci się od stóp do głów.] Mam jedno zadanie do zrobienia. Może pójść łatwo, a może się zrobić nieprzyjemnie. W Kotle nigdy nic nie wiadomo...}{}{}{}{}
+{61}{Chętnie dowiem się czegoś więcej na ten temat...}{}{5}{}{68}{}
+{62}{Jakie zadanie?}{}{-4}{}{68}{}
+{63}{K:}{}{1}{}{84}{}
+{64}{E:}{}{1}{}{0}{}
+{68}{Cóż, dostawy whisky przychodzą dość regularnie, co tydzień. Jednak ostatnio jeden z gangów zaczął je kraść. Zazwyczaj nie sprawiają mi kłopotów i żaden z nich nie chce się do tego przyznać, bo wiedzą, że rozwalę komuś łeb, gdy się dowiem, kto za tym stoi...}{Cóż, dostawy whisky przychodzą dość regularnie, co tydzień. Jednak ostatnio jeden z gangów zaczął je kraść. Zazwyczaj nie sprawiają mi kłopotów i żaden z nich nie chce się do tego przyznać, bo wiedzą, że rozwalę komuś łeb, gdy się dowiem, kto za tym stoi...}{}{}{}{}
+{69}{Rozumiem. Jaka miałaby być moja rola?}{}{5}{}{74}{}
+{70}{Wolę się do tego nie mieszać. Czy mogę zadać ci kilka pytań?}{}{5}{}{0}{}
+{71}{Co ja mieć zrobić, Caleb?}{}{-4}{}{74}{}
+{72}{Uch... Mie sie to nie podobać... Ja mieć wiencej pytania!}{}{-4}{}{0}{}
+{74}{Cóż, potrzebuję kogoś, kto odebrałby i dostarczył mi whisky. Moje zapasy są już na wykończeniu. Jeżeli po nią pójdziesz, to dam ci 500 sztuk złota, kiedy mi ją tu przyniesiesz. Co ty na to?}{Cóż, potrzebuję kogoś, kto odebrałby i dostarczył mi whisky. Moje zapasy są już na wykończeniu. Jeżeli po nią pójdziesz, to dam ci 500 sztuk złota, kiedy mi ją tu przyniesiesz. Co ty na to?}{}{}{}{qu1086 1}
+{75}{Brzmi nieźle. Co mam zrobić?}{}{5}{}{80}{qu1086 2, gf2178 1}
+{76}{Nie, dziękuję. Mam jeszcze kilka pytań...}{}{5}{}{84}{}
+{77}{Wchodzem! Gdzie ja mieć odebrać?}{}{-4}{}{80}{qu1086 2, gf2178 1}
+{78}{Ja to nie zrobić...ale mieć wiencej pytania...}{}{-4}{}{84}{}
+{80}{Mężczyzna, z którym masz się spotkać, nazywa się Biggs. Będzie czekał na ciebie na środku Mostu Garillion, przy wieżach. Poślę do niego chłopaka z wiadomością, że ma się ciebie spodziewać. Uważaj na siebie, kolego... w Kotle trzeba być ostrożnym, rozumiesz?}{Mężczyzna, z którym masz się spotkać, nazywa się Biggs. Będzie czekał na ciebie na środku Mostu Garillion, przy wieżach. Poślę do niego chłopaka z wiadomością, że ma się ciebie spodziewać. Uważaj na siebie, panienko... w Kotle trzeba być ostrożnym, rozumiesz?}{}{}{}{}
+{81}{E:}{}{1}{}{0}{}
+{84}{Oczywiście. W czym mogę ci pomóc...?}{Oczywiście. W czym mogę ci pomóc...?}{}{}{}{}
+{86}{Co możesz mi powiedzieć o "Kotle"?}{}{5}{lf1 0}{145}{}
+{87}{Czy można tu znaleźć jakąś pracę?}{}{5}{qu1086 0}{54}{}
+{88}{Mówiłeś, że mógłbyś mieć dla mnie jakąś pracę przy odbieraniu whisky...?}{}{5}{qu1086 1}{68}{}
+{90}{Muszę jeszcze odebrać twoją whisky, Caleb...}{}{5}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{91}{Mam twoją whisky, Caleb... oto ona...}{}{5}{qu1086 2, in 5647}{109}{in 5647}
+{92}{Podczas próby odebrania whisky ktoś na mnie napadł...}{}{5}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{94}{Ty powiedzieć mi o "Kotle", Caleb!}{}{-4}{}{145}{}
+{95}{Ja chcieć robota, Caleb...}{}{-4}{qu1086 0}{54}{}
+{96}{Ty powiedzieć, że ty mieć dla mnie robota, Caleb...?}{}{-4}{qu1086 1}{68}{}
+{97}{Ja jeszcze nie odebrać łyski, Caleb...}{}{-4}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{98}{Ja mieć łyski, Caleb! Masz...!}{}{-4}{qu1086 2, in 5647}{109}{in 5647}
+{99}{Ja próbować przynieść łyski, ale złe dziady jom zabrać...!}{}{-4}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{100}{E:}{}{1}{}{0}{}
+{104}{Kolego, im szybciej się tym zajmiesz, tym lepiej. Tutejsi chłopcy nie lubią, gdy staremu Calebowi brakuje whisky...}{Panienko, im szybciej się tym zajmiesz, tym lepiej. Tutejsi chłopcy nie lubią, gdy staremu Calebowi brakuje whisky...}{}{}{}{}
+{105}{K:}{}{1}{}{84}{}
+{106}{E:}{}{1}{}{0}{}
+{109}{Udało ci się! To świetnie, chłopcze. Jestem ci ogromnie wdzięczny za pomoc. Oto twoja zapłata... [Podaje ci garść złotych monet.] Zawsze będziesz u Malloya mile widzianym gościem...}{Udało ci się! To świetnie, panienko. Jestem ci ogromnie wdzięczny za pomoc. Oto twoja zapłata... [Podaje ci garść złotych monet.] U Malloya zawsze będziesz mile widziana...}{}{}{}{qu1086 4, $$500}
+{110}{K:}{}{1}{}{84}{}
+{111}{E:}{}{1}{}{0}{}
+{114}{Naprawdę? Przykra sprawa, chłopcze. Spodziewałem się, że coś takiego może się stać. Przyjrzałeś się dobrze napastnikom?}{Naprawdę? Przykra sprawa, panienko. Spodziewałem się, że coś takiego może się stać. Przyjrzałaś się dobrze napastnikom?}{}{}{}{qu1086 6}
+{115}{Nie... ech, nie przedstawili się...}{}{5}{}{120}{}
+{116}{Tak... to był Malek Nebbs z Klanu Mauga...}{}{5}{}{125}{gf2180 1}
+{117}{Uch... ja nie wiedzieć...}{}{-4}{}{120}{}
+{118}{No! On być Ka-a-l-le-bb Ne-e-bb-bs?}{}{-4}{}{125}{gf2180 1}
+{120}{Bardzo mi przykro, chłopcze. Mimo to dziękuję, że próbowałeś mi pomóc... masz tu 100 sztuk złota za fatygę...}{Bardzo mi przykro, panienko. Mimo to dziękuję, że próbowałaś mi pomóc... masz tu 100 sztuk złota za fatygę...}{}{}{}{$$100}
+{121}{K:}{}{1}{}{84}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{Nebbs! Ten sku... zabiję go! Przysięgam, że go zabiję!}{Nebbs! Ten sku... zabiję go! Przysięgam, że go zabiję!}{}{}{}{}
+{126}{Ciii! Caleb! Mów trochę ciszej!}{}{5}{}{135}{}
+{127}{Racja! Pójdę z tobą, Caleb... zatłuczmy sukinsyna!}{}{5}{}{-2}{}
+{128}{Chyba muszę już iść... do widzenia, Caleb...}{}{5}{}{-2}{}
+{130}{Caleb! Być cicho! Tu być złe typy...}{}{-4}{}{135}{}
+{132}{Taa! Rozwalić Nebbsa!}{}{-4}{}{-2}{}
+{133}{E:}{}{-4}{}{-2}{}
+{134}{}{}{}{}{}{}
+{135}{Nie boję się żadnego z tych chłystków! Caleba Malloya się nie okrada! Nebbs właśnie popełnił wielki błąd!}{Nie boję się żadnego z tych chłystków! Caleba Malloya się nie okrada! Nebbs właśnie popełnił wielki błąd!}{}{}{}{}
+{136}{Nie chcę dłużej tego słuchać... do widzenia Caleb...}{}{5}{}{-2}{}
+{137}{Uch... ja musieć spadać! Pa, pa!}{}{-4}{}{-2}{}
+{138}{Stary Nebbs ma szczęście, że go tu nie ma. Gdy go spotkam następnym razem, będzie trupem! I niech diabli wezmą Klan Mauga!}{Stary Nebbs ma szczęście, że go tu nie ma. Gdy go spotkam następnym razem, będzie trupem! I niech diabli wezmą Klan Mauga!}{}{}{}{}
+{139}{K:}{}{1}{}{84}{}
+{140}{E:}{}{1}{}{0}{}
+{143}{Tu jesteś Nebbs! Złamię ci ten twój chudy karczek!}{Tu jesteś Nebbs! Złamię ci ten twój chudy karczek!}{}{}{}{}
+{145}{Co chcesz wiedzieć o Kotle?}{Co chcesz wiedzieć o Kotle?}{}{}{}{}
+{146}{Co to za jedni, ten Klan Mauga i Gang Pollocka?}{}{5}{}{159}{}
+{147}{Czy są w Kotle jakieś sklepy?}{}{5}{}{175}{}
+{148}{Gdzie mężczyzna może zatrzymać się na nocleg w Kotle?}{1}{5}{}{183}{}
+{149}{Gdzie kobieta może zatrzymać się na nocleg w Kotle?}{0}{5}{}{183}{}
+{150}{Mam kilka bardziej ogólnych pytań...}{}{5}{}{84}{}
+{152}{Uch... kto być Klan Mog i Gang Po-o-ll-a-ka...?}{}{-4}{}{159}{}
+{153}{Gdzie w Kotle ja muc kupić rzeczy?}{}{-4}{}{175}{}
+{154}{Gdzie w Kotle ja muc spać?}{}{-4}{}{183}{}
+{155}{Uch... ja mieć pare innych pytań...}{}{-4}{}{84}{}
+{156}{E:}{}{1}{}{0}{}
+{159}{Pollock to półogr, który dowodzi tu w Kotle mieszaną bandą chuliganów - niezbyt dobrze zorganizowaną, ale brutalną i okrutną.}{Pollock to półogr, który dowodzi tu w Kotle mieszaną bandą chuliganów - niezbyt dobrze zorganizowaną, ale brutalną i okrutną.}{}{}{}{}
+{160}{A Klan Mauga?}{}{5}{}{163}{}
+{161}{A co z Klanem Mog?}{}{-4}{}{163}{}
+{163}{Klan Damiana Mauga to głównie orki i półorki. Stara się działać nieco ciszej, lecz jest tak samo godny zaufania jak bangeliańska żmija.}{Klan Damiana Mauga to głównie orki i półorki. Stara się działać nieco ciszej, lecz jest tak samo godny zaufania jak bangeliańska żmija. Tak czy siak, jeżeli zwiążesz się z jednymi, drudzy będą mieli cię na celowniku. W Kotle trzeba uważać, dla kogo się pracuje...}{}{}{}{}
+{164}{Dla którego z gangów lepiej pracować?}{}{5}{}{167}{}
+{165}{Dla kogo lepiej pracować?}{}{-4}{}{167}{}
+{167}{Cóż kolego, ciężko powiedzieć. Jeżeli zwiążesz się z jednymi, drudzy będą mieli cię na celowniku. W Kotle trzeba uważać, dla kogo się pracuje... gdy raz już podejmiesz decyzję, to nie będzie odwrotu...}{Cóż panienko, ciężko powiedzieć. Jeżeli zwiążesz się z jednymi, drudzy będą mieli cię na celowniku. W Kotle trzeba uważać, dla kogo się pracuje... gdy raz już podejmiesz decyzję, to nie będzie odwrotu...}{}{}{}{}
+{168}{Rozumiem. Mam jeszcze kilka pytań dotyczących Kotła...}{}{5}{}{145}{}
+{169}{Mam jeszcze kilka bardziej ogólnych pytań...}{}{5}{}{84}{}
+{171}{Dobra! Jeszcze pare pytań o Kotle...}{}{-4}{}{145}{}
+{172}{Uch... ja mieć pare innych pytań...}{}{-4}{}{84}{}
+{173}{E:}{}{1}{}{0}{}
+{175}{Nie ma w okolicy zbyt wiele do kupienia. Stary Mellin Bungerton, niziołek, rozstawił swój wóz gdzieś w okolicy. Zazwyczaj ma coś na sprzedaż, w większości trefne fanty...}{Nie ma w okolicy zbyt wiele do kupienia. Stary Mellin Bungerton, niziołek, rozstawił swój wóz gdzieś w okolicy. Zazwyczaj ma coś na sprzedaż, w większości trefne fanty...}{}{}{}{}
+{176}{Ach tak. Mam jeszcze kilka pytań dotyczących Kotła...}{}{5}{}{145}{}
+{177}{Mam jeszcze kilka bardziej ogólnych pytań...}{}{5}{}{84}{}
+{179}{Dobra! Jeszcze pare pytań o Kotle...}{}{-4}{}{145}{}
+{180}{Uch... ja mieć pare innych pytań...}{}{-4}{}{84}{}
+{181}{E:}{}{1}{}{0}{}
+{183}{Nie ma w Kotle zbyt wielu miejsc, gdzie wędrowiec mógłby przenocować, kolego. Możesz spróbować u starej Matki Tilley... Jej chatka stoi niedaleko stąd, na zachód. Czasem wynajmuje pryczę lub dwie, jeżeli uzna, że może zaufać gościom...}{Nie ma w Kotle zbyt wielu miejsc, gdzie wędrowiec mógłby przenocować, panienko. Możesz spróbować u starej Matki Tilley... Jej chatka stoi niedaleko stąd, na zachód. Czasem wynajmuje pryczę lub dwie, jeżeli uzna, że może zaufać gościom...}{}{}{}{}
+{184}{Ach tak. Mam jeszcze kilka pytań dotyczących Kotła...}{}{5}{}{145}{}
+{185}{Mam jeszcze kilka bardziej ogólnych pytań...}{}{5}{}{84}{}
+{187}{Dobra! Jeszcze pare pytań o Kotle...}{}{-4}{}{145}{}
+{188}{Uch... ja mieć pare innych pytań...}{}{-4}{}{84}{}
+{189}{E:}{}{1}{}{0}{}
+{191}{[Częstuje cię złośliwym uśmiechem.] Więc to tak? Myślisz, że dobrze znasz Kocioł, co? W takim razie nie będziesz już potrzebował moich rad. Więc zamknę gębę i nie powiem ci, co się tu dzieje...}{[Częstuje cię złośliwym uśmiechem.] Więc to tak? Myślisz, że dobrze znasz Kocioł, co? W takim razie nie będziesz już potrzebowała moich rad. Więc zamknę gębę i nie powiem ci, co się tu dzieje...}{}{}{}{}
+{192}{O, to mi się podoba. A teraz powiedz mi, czy można tu znaleźć jakąś pracę?}{}{5}{}{54}{lf1 1}
+{193}{Zaczekaj! Przepraszam, wyrwało mi się, Caleb...}{}{5}{}{196}{re +5}
+{194}{E:}{}{5}{}{0}{}
+{196}{[Śmieje się, klepiąc dłonią o szynkwas.] Może jednak, chłopcze, nie jesteś taki głupi, na jakiego wyglądasz. Nie zaszkodzi ci posłuchać, co stary Caleb ma do powiedzenia o Kotle...}{[Śmieje się, klepiąc dłonią o szynkwas.] Może jednak, panienko, nie jesteś taka głupia, na jaką wyglądasz. Nie zaszkodzi ci posłuchać, co stary Caleb ma do powiedzenia o Kotle...}{}{}{}{}
+{197}{K:}{}{5}{}{84}{}
+{198}{E:}{}{5}{}{0}{}
+{200}{[Caleb spogląda na zwłoki Nebbsa.] Ha. Wygląda na to, że ktoś już się nim zajął. Ma sukinsyn za swoje...}{[Caleb spogląda na zwłoki Nebbsa.] Ha. Wygląda na to, że ktoś już się nim zajął. Ma sukinsyn za swoje...}{}{}{}{}
+{201}{K:}{}{5}{}{84}{}
+{202}{E:}{}{5}{}{0}{}
+

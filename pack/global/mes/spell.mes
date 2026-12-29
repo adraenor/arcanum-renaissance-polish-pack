@@ -1,0 +1,569 @@
+//
+// Spell Names
+//
+{0}{Rozbrojenie}
+{1}{Otwieranie Zamków}
+{2}{Niewidzialna Siła}
+{3}{Zawirowanie Przestrzeni}
+{4}{Teleportacja}
+{5}{Wyczucie Charakteru}
+{6}{Zbadanie Zawartości}
+{7}{Wyczucie Aury}
+{8}{Wyczucie Ukrytego}
+{9}{Olśnienie}
+{10}{Witalność Powietrza}
+{11}{Trujące Opary}
+{12}{Przywołanie Wichrów}
+{13}{Ciało z Powietrza}
+{14}{Żywiołak Powietrza}
+{15}{Siła Ziemi}
+{16}{Rzut Kamieniem}
+{17}{Ściana Kamienia}
+{18}{Ciało z Kamienia}
+{19}{Żywiołak Ziemi}
+{20}{Zwinność Ognia}
+{21}{Ściana Ognia}
+{22}{Ognista Kula}
+{23}{Ciało z Płomienia}
+{24}{Żywiołak Ognia}
+{25}{Czystość Wody}
+{26}{Przywołanie Mgły}
+{27}{Lodowa Burza}
+{28}{Ciało z Wody}
+{29}{Żywiołak Wody}
+{30}{Tarcza Ochronna}
+{31}{Wstrząs}
+{32}{Ściana Mocy}
+{33}{Uderzenie Pioruna}
+{34}{Dezintegracja}
+{35}{Urok Osobisty}
+{36}{Ogłuszenie}
+{37}{Pozbawienie Siły Woli}
+{38}{Koszmar}
+{39}{Kontrola Umysłu}
+{40}{Odporność na Magię}
+{41}{Rozproszenie Magii}
+{42}{Dwimerytowa Tarcza}
+{43}{Blokada Magii}
+{44}{Odbijająca Tarcza}
+{45}{Stwardniałe Ręce}
+{46}{Osłabienie}
+{47}{Kurczenie}
+{48}{Przemiana w Kamień}
+{49}{Polimorfia}
+{50}{Zauroczenie Bestii}
+{51}{Oplątanie}
+{52}{Kontrola nad Bestią}
+{53}{Wsparcie Bestii}
+{54}{Regeneracja}
+{55}{Krzywda}
+{56}{Rozmowa ze Zmarłym}
+{57}{Przyzwanie Nieumarłego}
+{58}{Stworzenie Nieumarłego}
+{59}{Gaszenie Życia}
+{60}{Mniejsze Uleczenie}
+{61}{Wstrzymanie Trucizny}
+{62}{Większe Uleczenie}
+{63}{Azyl}
+{64}{Wskrzeszenie}
+{65}{Rozświetlenie}
+{66}{Błysk}
+{67}{Zaburzenie Widzenia}
+{68}{Iluzoryczny Potwór}
+{69}{Niewidzialność}
+{70}{Plaga Insektów}
+{71}{Orkowy Mistrz}
+{72}{Ogr Strażnik}
+{73}{Brama Piekieł}
+{74}{Przyzwanie Chowańca}
+{75}{Magiczne Zamknięcie}
+{76}{Spowolnienie Czasu}
+{77}{Przyspieszenie}
+{78}{Unieruchomienie}
+{79}{Tempus Fugit}
+
+//
+// "Hidden" (Magick-Item Only) Spell Names (60 of them)
+//
+//...
+// Asterisks ("*") means that the spell does NOT currently work or is unfinished.
+// Three asterisks ("***") mean that it *really* doesn't work, one ("*") means it is just
+//   somewhat broken.  No stars means that it *should* be working.  ;)
+// "Passive" means that the spell only triggers when the item it is attached to wishes it.
+{80}{MI: Nieużywane} Regeneration ***
+{81}{MI: Nieużywane} Drain Life ***
+{82}{MI: Ognista Tarcza (Pasywnie: Podmiot otrzymuje obrażenia)}
+{83}{MI: Tarcza (Czas Trwania)}
+{84}{MI: Niewidzialność}
+{85}{MI: Demoniczna Zbroja: Podstawowa (Pasywnie: Założona)}
+{86}{MI: Demoniczna Zbroja: Tarcza (Pasywnie: Podmiot otrzymuje obrażenia)}
+{87}{MI: Elektryczna Tarcza (Pasywnie: Podmiot otrzymuje obrażenia)}
+{88}{MI: Wężowe Ciało}
+{89}{MI: Trzęsienie Ziemi (Pasywnie: Podmiot atakuje cel)}
+{90}{MI: Krzywdzenie Nieumarłego}
+{91}{MI: Nieużywane} Area Fear Undead ***
+{92}{MI: Święte Uderzenie}
+{93}{MI: Mordercza Siła (Pasywnie: Podmiot atakuje cel lub otrzymuje od niego cios)}
+{94}{MI: Młot Ziemi (Pasywnie: Dobyty)}
+{95}{MI: Topór Wichrów (Pasywnie: Dobyty)}
+{96}{MI: Sztylet Bólu (Pasywnie: Dobyty)}
+{97}{MI: Ożywienie Zwłok ***} Animate Corpse ***
+{98}{MI: Łamacz Zaklęć ***} Spell Breaker ***
+{99}{MI: Uderzanie ***} Bashing ***
+{100}{MI: Pieczęć Życia *} LifeWard *
+{101}{MI: Wyładowanie Łańcuchowe ***} Chain Lightning ***
+{102}{MI: Większe Uleczenie ***} Greater Healing ***
+{103}{MI: Kradzież Życia *} Life Steal *
+{104}{MI: Zmącenie Umysłu ***} Mind Warp ***
+{105}{MI: Nieumarły, którego nie można wskrzesić}
+{106}{MI: Strach Obszarowy ***} Area Fear ***
+{107}{MI: Zmęczenie Obszarowe ***} Area Fatigue ***
+{108}{MI: Strach Obszarowy (Zwierzęta) ***} Area Fear (Animals) ***
+{109}{MI: Ożywienie Obszarowe *} Area Reanimate *
+{110}{MI: Wilcza Forma ***} Wolf Form ***
+{111}{MI: Powrót ***} Returning ***
+{112}{MI: Laska Nekromanty}
+{113}{MI: Sparaliżowanie (Zła) ***} Paralyze (Evil) ***
+{114}{MI: Elfie Perfumy}
+{115}{MI: Leczące Światło (Błędny Ognik)}
+{116}{MI: Oświetlenie1 (NOT A SPELL)}
+{117}{MI: Oświetlenie2 (NOT A SPELL)}
+{118}{MI: Oświetlenie3 (NOT A SPELL)}
+{119}{MI: Oświetlenie4 (NOT A SPELL)}
+{120}{MI: Oświetlenie5 (NOT A SPELL)}
+{121}{MI: Superleczenie}
+// These are primarily for Special Creatures (Lich, etc.)
+{122}{MI: Pocisk Arayi}
+{123}{MI: Przyzwanie Awanturnika}
+{124}{MI: Przyzwanie Szczurołaka}
+{125}{MI: Przyzwanie Demona Bojowego}
+{126}{MI: Przyzwanie Wściekłego Ogara}
+{127}{MI: Przemiana w Kamień (Czas Trwania)}
+{128}{MI: Spowolnienie Drużyny ***} Slow Party ***
+{129}{MI: Trucizna DOT ***} Poison DOT ***
+{130}{MI: Zmęczenie DOT ***} Fatigue DOT ***
+{131}{MI: Przywołanie Wichrów (Wszyscy)}
+{132}{MI: Niewidzialna Siła (Wszyscy)}
+{133}{MI: Unieruchomienie (Czas Trwania)}
+{134}{MI: Zamrożenie}
+{135}{MI: Przyzwanie Nieumarłego}
+{136}{MI: Wywołanie Ducha II}
+{137}{MI: Mikstura Uzdrawiająca}
+{138}{MI: Buty Prędkości}
+{139}{MI: 60}
+
+
+// "Tech" Spell Names:
+// WIP! JLR! Probably should move these for clarity...
+{140}{Tech: Pułapka}
+{141}{Tech: Eliksir Rozwoju Intelektu}
+{142}{Tech: Eliksir Sugestii Hipnotycznej}
+{143}{Tech: Podstawowy Efekt Paraliżujący}
+{144}{Tech: Eliksir Rozbudowy Fizycznej}
+{145}{Tech: Poprawiacz Zręczności}
+{146}{Tech: Wykrycie Magii}
+{147}{Tech: Wstrząs}
+{148}{Tech: Eksplozja (Halucynacja)}
+{149}{Tech: Regeneracja}
+{150}{Tech: Uzdrawiające Światło}
+{151}{Tech: Lek na Zmęczenie}
+{152}{Tech: Odtrutka}
+{153}{Tech: Spowalniacz Zmęczenia}
+{154}{Tech: Przyspieszacz Zdrowienia}
+{155}{Tech: Cudowny Lek}
+{156}{Tech: Pełne Uzdrowienie}
+{157}{Tech: Podniesienie Inteligencji}
+{158}{Tech: Podniesienie Siły}
+{159}{Tech: Podniesienie Percepcji}
+{160}{Tech: Podniesienie Zręczności}
+{161}{Tech: Podniesienie Cech Psychicznych}
+{162}{Tech: Podniesienie Cech Fizycznych}
+{163}{Tech: Podniesienie Wszystkich Atrybutów}
+{164}{Tech: Trucizna}
+{165}{Tech: Halucynogen}
+{166}{Tech: Kwas}
+{167}{Tech: Zwierzęcy Zapach}
+{168}{Tech: Naładowany Regenerator}
+{169}{Tech: Jad}
+{170}{Tech: Oczyszczacz}
+{171}{Tech: Silna Trucizna}
+{172}{Tech: Wino}
+{173}{Tech: Woda Życia}
+{174}{Tech: Tarcza Elektryczna}
+{175}{Tech: Eksplozja}
+{176}{Tech: Dynamit}
+{177}{Tech: Eksplozja (Błysk)}
+{178}{Tech: Eksplozja (Dym)}
+{179}{Tech: Eksplozja (Ogłuszenie)}
+{180}{Tech: Eksplozja (Ogień)}
+{181}{Tech: Alkohol)}
+{182}{Tech: Inwersja Magnetyczna}
+{183}{Tech: Sidła}
+{184}{Tech: Zwalniacz Pułapek}
+{185}{Tech: Eksplozja (Trucizna)}
+{186}{Tech: Błysk}
+{187}{Tech: Ładunek Magnetycznej Inwersji}
+{188}{Tech: Uzbrój/Rozbrój}
+{189}{Tech: Otrzeźwiacz}
+{190}{Tech: Reanimator}
+{191}{Tech: Zastrzyk Uzdrawiający}
+{192}{Tech: Niezwykłe Lekarstwo}
+{193}{Tech: Wytłumiacz Mentalny}
+{194}{Tech: Nekromizer}
+{195}{Tech: Wzmacniacz}
+{196}{Tech: Środek Nasenny}
+{197}{Tech: Eliksir Paraliżujący}
+{198}{Tech: Gaz Obezwładniający}
+{199}{Tech: Eksplozja (Elektryczna)}
+{200}{Tech: Gaz Musztardowy}
+{201}{Tech: Eksplozja (Wstrząs)}
+{202}{Tech: Eksplozja (Paraliż)}
+{203}{Tech: Granatnik}
+{204}{Tech: Broń na Naboje Usypiające}
+{205}{Tech: Eksplozja (Granatnik)}
+{206}{Tech: Ożywiacz}
+
+//
+// "Hidden" (Magick-Item Only) Spell Names  Part 2 (11 of them)
+//
+//...
+{207}{MI2: Zaklęcie Śmierci Kerghana}
+{208}{MI2: Zaklęcie Ataku Kerghana}
+{209}{MI2: Zaklęcie Uleczenia Kerghana}
+{210}{MI2: Eliksir Spowolnienia Zmęczenia}
+{211}{MI2: Eliksir Esencji Intelektu}
+{212}{MI2: Eliksir Przyspieszenia}
+{213}{MI2: Eliksir Stwardniałej Skóry}
+{214}{MI2: Eliksir Jadu Kalispi}
+{215}{MI2: Eliksir Przywrócenia}
+{216}{MI2: Trwała Rozmowa ze Zmarłym}
+{217}{MI2: Śmierć Rycerza Cienia}
+{218}{Wyjście}
+{219}{Koktajl Mołotowa}  // No Translation needed
+{220}{Bomba czasowa}  // No Translation needed
+{221}{Zgaś życie}  // No Translation needed
+{222}{Postać wilka (trwała)}  // No Translation needed
+
+
+
+
+//
+// College Names
+//
+{500}{Przenoszenie}
+{501}{Objawienie}
+{502}{Powietrze}
+{503}{Ziemia}
+{504}{Ogień}
+{505}{Woda}
+{506}{Moc}
+{507}{Umysł}
+{508}{Metamagia}
+{509}{Przemiana}
+{510}{Natura}
+{511}{Czarna Nekromancja}
+{512}{Biała Nekromancja}
+{513}{Iluzja}
+{514}{Przyzywanie}
+{515}{Czasowe}
+
+//
+// Spell Error Messages
+//
+{600}{Za mało Energii.}
+{601}{Zakończono podtrzymywanie zaklęcia.}
+{602}{Tracisz koncentrację.}
+{603}{Efekt został zniesiony.}
+{604}{Nie widzisz celu.}
+{605}{Nie można przywrócić życia.}
+{606}{Cel jest już w pełni zdrowy.}
+
+//
+// Spell Descriptions
+//
+{700}{To zaklęcie wytrąca broń z ręki celu, jeśli cel nie zda rzutu obronnego.}
+{701}{To zaklęcie otwiera dany zamek.}
+{702}{To zaklęcie odpycha cel o kilka pól bezpośrednio od rzucającego czar.}
+{703}{To zaklęcie magicznie przenosi rzucającego czar na wskazane puste pole.}
+{704}{To zaklęcie pozwala rzucającemu i jego drużynie przenieść się do dowolnej znanej lokacji.}
+{705}{To zaklęcie ujawnia Charakter wszystkich stworzeń w pobliżu rzucającego.}
+{706}{To zaklęcie ujawnia zawartość pojemnika.}
+{707}{To zaklęcie ujawnia wszystkie ukryte cechy celu.}
+{708}{To zaklęcie ujawnia wszystkie niewidzialne stworzenia i przedmioty, a także pułapki oraz przedmioty z pułapkami w pobliżu.}
+{709}{To zaklęcie ujawnia wszystkie magiczne właściwości jednego przedmiotu znajdującego się w ekwipunku rzucającego.}
+{710}{To zaklęcie podnosi Kondycję celu.}
+{711}{To zaklęcie tworzy wielką chmurę palącego gazu wokół wskazanego pola.}
+{712}{To zaklęcie wywołuje podmuchy wiatru, wiejącego od rzucającego czar we wszystkich kierunkach.}
+{713}{To zaklęcie zamienia ciało celu w powietrze, czyniąc je półprzezroczystym i niematerialnym oraz umożliwiając unoszenie się.}
+{714}{To zaklęcie przyzywa Żywiołaka Powietrza, który pojawia się na wskazanym polu i natychmiast atakuje wrogów rzucającego.}
+{715}{To zaklęcie podnosi Siłę celu.}
+{716}{To zaklęcie tworzy kamienny pocisk, który przelatuje od rzucającego czar wprost w cel.}
+{717}{To zaklęcie tworzy kamienny blok na wskazanym przez rzucającego pustym polu.}
+{718}{To zaklęcie zamienia ciało celu w kamień: zwiększa jego odporność na obrażenia i zadawane obrażenia, lecz zmniejsza Szybkość.}
+{719}{To zaklęcie przyzywa Żywiołaka Ziemi, który pojawia się na wskazanym polu i natychmiast atakuje wrogów rzucającego.}
+{720}{To zaklęcie podnosi Zręczność celu.}
+{721}{To zaklęcie tworzy ścianę płomieni biegnącą przez wskazane puste pole.}
+{722}{To zaklęcie tworzy kulę wrzącej plazmy, która uderza we wskazane pole i eksploduje.}
+{723}{To zaklęcie przemienia cel w płonącą istotę, zwiększa jego odporność na ogień i zapewnia dodatkowe obrażenia od ognia przy każdym ataku bez broni.}
+{724}{To zaklęcie przyzywa Żywiołaka Ognia, który pojawia się na wskazanym polu i natychmiast atakuje wrogów rzucającego.}
+{725}{To zaklęcie podwyższa Urodę celu.}
+{726}{To zaklęcie wywołuje gęste kłęby mgły wokół wskazanego pola.}
+{727}{To zaklęcie wywołuje lodową burzę ze śniegiem i deszczem wokół wskazanego pola.}
+{728}{To zaklęcie upłynnia ciało celu, czyniąc je półprzezroczystym i umożliwiając poruszanie się w wodzie.}
+{729}{To zaklęcie przyzywa Żywiołaka Wody, który pojawia się na wskazanym polu i natychmiast atakuje wrogów rzucającego.}
+{730}{To zaklęcie wytwarza ekran ochronny wokół celu, zwiększając jego Klasę Pancerza i odporności.}
+{731}{To zaklęcie wywołuje silne wyładowanie elektryczne, przepływające przez wszystkie istoty w bardzo bliskim zasięgu.}
+{732}{To zaklęcie tworzy lśniącą ścianę mocy na wskazanym pustym polu.}
+{733}{To zaklęcie pozwala rzucającemu cisnąć błyskawicą w cel.}
+{734}{To zaklęcie rozrywa wiązania między atomami, rozkładając ciało celu na pojedyncze cząsteczki.}
+{735}{To zaklęcie sprawia, że cel staje się przyjaźnie nastawiony do rzucającego, jeśli nie zda rzutu obronnego.}
+{736}{To zaklęcie ogłusza cel na kilka sekund, jeśli nie zda on rzutu obronnego.}
+{737}{To zaklęcie powoduje spadek Siły Woli celu o połowę na jedną do dwóch godzin, o ile nie uda mu się rzut obronny.}
+{738}{To zaklęcie zmusza wszystkie istoty w pobliżu rzucającego czar do rzutu obronnego; jeśli go nie zdadzą, uciekną w przerażeniu.}
+{739}{To zaklęcie pozwala rzucającemu przejąć kontrolę nad umysłem celu, jeśli cel nie zda rzutu obronnego.}
+{740}{Cel nabiera odporności na magię.}
+{741}{To zaklęcie niweluje wszystkie zaklęcia mające w danej chwili wpływ na cel.}
+{742}{To zaklęcie ochrania cel przed jakimikolwiek wpływami magii.}
+{743}{To zaklęcie nie pozwala celowi rzucać jakichkolwiek czarów.}
+{744}{Rzucającego czar otacza bariera, która dodatkowym kosztem odbija każde skierowane weń zaklęcie z powrotem do osoby, która je rzuciła.}
+{745}{To zaklęcie podnosi obrażenia, jakie zadają dłonie celu.}
+{746}{To zaklęcie osłabia cel, zmniejszając czasowo jego odporność na obrażenia.}
+{747}{To zaklęcie zmniejsza wskazaną istotę do połowy jej naturalnych rozmiarów.}
+{748}{To zaklęcie czasowo zamienia ciało w kamień.}
+{749}{To zaklęcie przekształca wskazany cel w owcę na czas podtrzymywania czaru.}
+{750}{To zaklęcie sprawia, że reakcja wszystkich zwierząt w okolicy na postać gracza staje się dobra.}
+{751}{To zaklęcie ożywia kępę roślinności, uniemożliwiając wskazanej istocie chodzenie.}
+{752}{To zaklęcie daje rzucającemu kontrolę nad umysłem zwierzęcia, o ile temu nie uda się rzut obronny.}
+{753}{To zaklęcie przyzywa zwierzę, które pojawia się na wskazanym polu i natychmiast atakuje wrogów rzucającego.}
+{754}{To zaklęcie znacznie przyspiesza leczenie zarówno rzucającego, jak i wszystkich jego towarzyszy.}
+{755}{To zaklęcie zadaje celowi pewną ilość obrażeń.}
+{756}{To zaklęcie pozwala rzucającemu rozmawiać z duchem zmarłego, na którego zwłoki je rzucono.}
+{757}{To zaklęcie przyzywa nieumarłego potwora, który atakuje wszystko.}
+{758}{To zaklęcie ożywia wskazane zwłoki, które będą podążać za rzucającym.}
+{759}{To zaklęcie zabija wskazany cel, o ile nie uda mu się rzut obronny.}
+{760}{To zaklęcie przywraca kilka Punktów Zdrowia wskazanej istocie.}
+{761}{To zaklęcie zmniejsza Poziom Zatrucia wskazanego celu.}
+{762}{To zaklęcie przywraca wskazanej istocie znaczną liczbę punktów zdrowia.}
+{763}{To zaklęcie chroni rzucającego przed nieumarłymi.}
+{764}{To zaklęcie przywraca wskazaną istotę do życia, z pełnią punktów zdrowia i zerowym poziomem zatrucia.}
+{765}{To zaklęcie rozjaśnia otoczenie celu.}
+{766}{To zaklęcie chwilowo oślepia wskazany cel.}
+{767}{To zaklęcie sprawia, iż rzucający staje się trudniejszy do zauważenia i trafienia.}
+{768}{To zaklęcie stwarza iluzję potężnego potwora.}
+{769}{Cel staje się niewidzialny, z wyjątkiem chwil, gdy atakuje.}
+{770}{To zaklęcie przyzywa rój owadów, który otacza i spowalnia wskazany cel.}
+{771}{To zaklęcie przyzywa orka na wskazane puste pole.}
+{772}{To zaklęcie przyzywa ogra na wskazane puste pole.}
+{773}{To zaklęcie przyzywa demona na wskazane puste pole.}
+{774}{To zaklęcie przyzywa chowańca dla rzucającego.}
+{775}{To zaklęcie zamyka dowolne przejście. Tak zamkniętych drzwi ani okien nie można otworzyć wytrychem.}
+{776}{To zaklęcie zmniejsza o połowę szybkość wszystkich istot w pobliżu rzucającego, którym nie uda się rzut obronny.}
+{777}{To zaklęcie podwaja szybkość celu.}
+{778}{To zaklęcie paraliżuje wskazany cel, o ile nie powiedzie mu się rzut obronny.}
+{779}{To potężne zaklęcie przyspiesza rzucającego i całą jego drużynę, spowalniając wszystkie inne istoty na świecie.}
+//
+// Magick-Item Spell Descriptions
+//
+{780}{Noszący ma zwiększone tempo regeneracji Punktów Zdrowia.}
+{782}{Ten przedmiot odbiera trafionemu celowi część punktów zdrowia i przekazuje je użytkownikowi.}
+{783}{Noszący otoczony jest tarczą ognia, która zadaje obrażenia atakującym.}
+{784}{Użytkownika otacza mistyczna tarcza.}
+{785}{Noszący staje się niewidzialny.}
+{786}{Użytkownik zyskuje kilka zdolności. Wiąże się z nimi piętno zła.}
+{787}{Użytkownika otacza demoniczna ognista tarcza, zadająca obrażenia atakującym.}
+{788}{Noszący otoczony jest elektryczną tarczą, zadającą obrażenia atakującym.}
+{789}{Rzucający zaklęcie zmienia się w Wężoluda.}
+{790}{Broń wywołuje czasem małe trzęsienia ziemi, które mogą wyrządzić szkodę istotom znajdującym się w pobliżu.}
+{791}{Tę broń skonstruowano specjalnie w ten sposób, aby wyrządzała krzywdę nieumarłym istotom.}
+{792}{Wszystkich nieumarłych w okolicy ogarnia strach.}
+{793}{Tę broń skonstruowano specjalnie w ten sposób, aby wyrządzała krzywdę złym istotom.}
+{794}{Ta broń dodaje użytkownikowi sił w walce z nieumarłymi.}
+{795}{Ten przedmiot zwiększa sprawność fizyczną użytkownika kosztem jego zdolności umysłowych.}
+{796}{Użytkownik staje się szybszy.}
+{797}{Ten przedmiot sprawia, że jego użytkownik wydaje się w jakiś sposób odpychający.}
+{798}{Ten przedmiot czasowo ożywia istoty zabite przy jego użyciu.}
+{799}{Ten przedmiot może przerwać zaklęcia nałożone na trafiony obiekt.}
+{800}{Ten przedmiot ma zwiększoną szansę na ogłuszenie trafionej istoty.}
+{801}{Ten przedmiot chroni życie właściciela, jednokrotnie przywracając go do życia po śmierci.}
+{802}{To zaklęcie miota we wszystkich kierunkach błyskawice, trafiające wrogów.}
+{803}{To zaklęcie leczy wszystkie rany i niweluje wszelkie zatrucia danej istoty i jej drużyny.}
+{804}{Ten przedmiot wysysa energię życiową stworzeń zabitych przy jego pomocy, czasowo przekazując ją noszącemu.}
+{805}{Ten przedmiot może czasowo zmącić umysł trafionej istoty, wskutek czego zaczyna ona walczyć u boku noszącego.}
+{806}{Nieumarli zniszczeni tą bronią zostają rozerwani, co uniemożliwia ich ponowne ożywienie.}
+{807}{Wszystkie istoty w pobliżu rzucającego zaczynają uciekać, jeżeli nie uda im się rzut obronny.}
+{808}{Wszystkie istoty w pobliżu rzucającego odczuwają stały spadek energii.}
+{809}{Wszystkie zwierzęta wokół użytkownika uciekają z przerażenia.}
+{810}{Wszystkie martwe istoty znajdujące się w pobliżu rzucającego są czasowo przywracane do życia i stają po jego stronie.}
+{811}{Rzucający zmienia się w wilka.}
+{812}{Ten przedmiot powraca do użytkownika.}
+{813}{Ten przedmiot daje zwiększoną odporność na trucizny.}
+{814}{Ten przedmiot może na krótko sparaliżować przeciwnika. Słabo działa jednak w rękach istot o dobrym charakterze.}
+{815}{MI: Ten przedmiot ma kwiatowy zapach.}
+{816}{MI: Ten przedmiot dziwnie lśni.}
+{817}{MI: Oświetlenie1}
+{818}{MI: Oświetlenie2}
+{819}{MI: Oświetlenie3}
+{820}{MI: Oświetlenie4}
+{821}{MI: Oświetlenie5}
+{822}{MI: SuperLeczenie}
+{823}{MI: Pocisk Arayi}
+{824}{MI: Przyzwanie Awanturnika}
+{825}{MI: Przyzwanie Szczurołaka}
+{826}{MI: Przyzwanie Demona Bojowego}
+{827}{MI: Przyzwanie Wściekłego Ogara}
+{828}{MI: Przemiana w Kamień}
+{829}{MI: Spowolnienie Drużyny}
+{830}{MI: Trucizna DOT}
+{831}{MI: Zmęczenie DOT}
+{832}{MI: Wezwanie Wichrów (Wszyscy)}
+{833}{MI: Niewidzialna Siła (Wszyscy)}
+{834}{MI: Unieruchomienie (Czas Trwania)}
+{835}{MI: Zamrożenie}
+{836}{MI: Przyzwanie Nieumarłego}
+{837}{MI: Rozmowa ze Zmarłym II}
+{838}{MI: Mikstura Uzdrawiająca}
+{839}{MI: Buty Prędkości}
+{840}{MI: 60}
+//
+// Tech-Spell Descriptions
+//
+{841}{Tech: Pułapka}
+{842}{Tech: Eliksir Rozwoju Intelektu}
+{843}{Tech: Eliksir Sugestii Hipnotycznej}
+{844}{Tech: Podstawowy Efekt Paraliżu}
+{845}{Tech: Eliksir Rozbudowy Fizycznej}
+{846}{Tech: Poprawiacz Zręczności}
+{847}{Tech: Wykrycie Magii}
+{848}{Tech: Wstrząs}
+{849}{Tech: Eksplozja (Halucynacja)}
+{850}{Tech: Regeneracja}
+{851}{Tech: Uzdrawiające Światło}
+{852}{Tech: Odnowienie punktów zmęczenia}
+{853}{Tech: Odtrutka}
+{854}{Tech: Spowalniacz Zmęczenia}
+{855}{Tech: Przyspieszacz Zdrowienia}
+{856}{Tech: Cudowny Lek}
+{857}{Tech: Pełne Uzdrowienie}
+{858}{Tech: Podniesienie Inteligencji}
+{859}{Tech: Podniesienie Siły}
+{860}{Tech: Podniesienie Percepcji}
+{861}{Tech: Podniesienie Zręczności}
+{862}{Tech: Podniesienie Cech Psychicznych}
+{863}{Tech: Podniesienie Cech Fizycznych}
+{864}{Tech: Podniesienie Wszystkich Cech}
+{865}{Tech: Trucizna}
+{866}{Tech: Halucynogen}
+{867}{Tech: Kwas}
+{868}{Tech: Zwierzęcy Zapach}
+{869}{Tech: Naładowany Regenerator}
+{870}{Tech: Jad}
+{871}{Tech: Oczyszczacz}
+{872}{Tech: Silna Trucizna}
+{873}{Tech: Wino}
+{874}{Tech: Woda Życia}
+{875}{Tech: Tarcza Elektryczna}
+{876}{Tech: Eksplozja}
+{877}{Tech: Dynamit}
+{878}{Tech: Eksplozja (Błysk)}
+{879}{Tech: Eksplozja (Dym)}
+{880}{Tech: Eksplozja (Ogłuszenie)}
+{881}{Tech: Eksplozja (Ogień)}
+{882}{Tech: Alkohol)}
+{883}{Tech: Inwersja Magnetyczna}
+{884}{Tech: Przynęta na Zwierzęta}
+{885}{Tech: Zwalniacz Pułapki}
+{886}{Tech: Eksplozja (Trucizna)}
+{887}{Tech: Błysk}
+{888}{Tech: Ładunek Magnetycznej Inwersji}
+{889}{Tech: Wzmocnienie Umiejętności Pułapek}
+{890}{Tech: Otrzeźwiacz}
+{891}{Tech: Reanimator}
+{892}{Tech: Zastrzyk Uzdrawiający}
+{893}{Tech: Niezwykłe Lekarstwo}
+{894}{Tech: Wytłumiacz Mentalny}
+{895}{Tech: Nekromizer}
+{896}{Tech: Wzmacniacz}
+{897}{Tech: Środek Nasenny}
+{898}{Tech: Eliksir Paraliżujący}
+{899}{Tech: Gaz Obezwładniający}
+{900}{Tech: Eksplozja (Elektryczna)}
+{901}{Tech: Gaz Musztardowy}
+{902}{Tech: Eksplozja (Wstrząs)}
+{903}{Tech: Eksplozja (Paraliż)}
+{904}{Tech: Granatnik}
+{905}{Tech: Broń na Naboje Usypiające}
+{906}{Tech: Eksplozja (Granatnik)}
+{907}{Tech: Ożywiacz}
+
+
+//
+// Magick-Item Spell Descriptions Part 2
+//
+{908}{MI2: Zaklęcie Śmierci Kerghana}
+{909}{MI2: Zaklęcie Ataku Kerghana}
+{910}{MI2: Zaklęcie Uleczenia Kerghana}
+{911}{MI2: Eliksir Spowolnienia Zmęczenia}
+{912}{MI2: Eliksir Esencji Intelektu}
+{913}{MI2: Eliksir Przyspieszenia}
+{914}{MI2: Eliksir Pogrubienia Skóry}
+{915}{MI2: Eliksir Jadu Kalispi}
+{916}{MI2: Eliksir Przywrócenia}
+{917}{MI2: Trwała Rozmowa ze Zmarłym}
+{918}{MI2: Śmierć Rycerza Cienia}
+{919}{Teleportuje rzucającego do punktu wejścia do bieżącej lokacji.}
+{920}{Koktajl Mołotowa}  // No Translation needed
+{921}{Bomba czasowa}  // No Translation needed
+{922}{Zgaś życie}  // No Translation needed
+{923}{Postać wilka (trwała)}  // No Translation needed
+
+
+
+
+
+
+//
+// College Descriptions
+//
+{8000}{Szkoła Przenoszenia zawiera czary związane z ruchem i transportem.}
+{8001}{Szkoła Objawienia koncentruje się na pozyskiwaniu wiedzy przy pomocy magii.}
+{8002}{Szkoła Powietrza zawiera czary działające w sferze pierwszego żywiołu, posługujące się powietrzem i wiatrem.}
+{8003}{Szkoła Ziemi zawiera czary działające w sferze drugiego żywiołu, posługujące się ziemią i skałą.}
+{8004}{Szkoła Ognia zawiera czary działające w sferze trzeciego żywiołu, posługujące się ogniem i ciepłem.}
+{8005}{Szkoła Wody zawiera czary działające w sferze czwartego żywiołu, posługujące się wodą i lodem.}
+{8006}{Szkoła Mocy zawiera czary posługujące się czystą energią i kierujące jej przepływem.}
+{8007}{Szkoła Umysłu zawiera czary wpływające na umysły wskazanych istot i pozwalające nimi kierować.  }
+{8008}{Szkoła Metamagii zawiera czary wpływające na działanie innych zaklęć.}
+{8009}{Szkoła Przemiany zawiera czary zmieniające materię, z której zbudowany jest cel.}
+{8010}{Szkoła Natury zawiera czary kontrolujące rośliny, zwierzęta i siły natury.}
+{8011}{Szkoła Czarnej Nekromancji zawiera czary o negatywnym wpływie na siły życiowe innych istot.}
+{8012}{Szkoła Białej Nekromancji zawiera czary o pozytywnym wpływie na siły życiowe innych istot.}
+{8013}{Szkoła Iluzji zawiera czary manipulujące światłem i wywołujące złudzenia.}
+{8014}{Szkoła Przyzywania zawiera czary pozwalające przyzywać istoty o coraz większej mocy.}
+{8015}{Szkoła Czasu zawiera czary mające wpływ na bieg czasu.}
+
+//
+// College Mastery Descriptions
+//
+{9000}{Jesteś Mistrzem wszystkich czarów związanych z ruchem i transportem.}
+{9001}{Jesteś Mistrzem wszystkich czarów dotyczących magicznych sposobów pozyskiwania wiedzy.}
+{9002}{Jesteś Mistrzem wszystkich czarów działających w sferze pierwszego żywiołu, posługujących się powietrzem i wiatrem.}
+{9003}{Jesteś Mistrzem wszystkich czarów działających w sferze drugiego żywiołu, posługujących się ziemią i skałą.}
+{9004}{Jesteś Mistrzem wszystkich czarów działających w sferze trzeciego żywiołu, posługujących się ogniem i ciepłem.}
+{9005}{Jesteś Mistrzem wszystkich czarów działających w sferze czwartego żywiołu, posługujących się wodą i lodem.}
+{9006}{Jesteś Mistrzem wszystkich czarów posługujących się czystą energią i kierujących jej przepływem.}
+{9007}{Jesteś Mistrzem wszystkich czarów wpływających na umysły wskazanych istot i pozwalających nimi kierować.  }
+{9008}{Jesteś Mistrzem wszystkich czarów wpływających na działanie innych zaklęć.}
+{9009}{Jesteś Mistrzem wszystkich czarów zmieniających materię, z której zbudowany jest cel.}
+{9010}{Jesteś Mistrzem wszystkich czarów kontrolujących rośliny, zwierzęta i siły natury.}
+{9011}{Jesteś Mistrzem wszystkich czarów wpływających negatywnie na siły życiowe innych istot.}
+{9012}{Jesteś Mistrzem wszystkich czarów wpływających pozytywnie na siły życiowe innych istot.}
+{9013}{Jesteś Mistrzem wszystkich czarów manipulujących światłem i wywołujących iluzje.}
+{9014}{Jesteś Mistrzem wszystkich czarów pozwalających przyzywać istoty o coraz większej mocy.}
+{9015}{Jesteś Mistrzem wszystkich czarów mających wpływ na bieg czasu.}
+
+
+//
+//  Error Message Descriptions
+//
+
+{10000}{To miejsce zdaje się blokować twoje próby teleportacji.}

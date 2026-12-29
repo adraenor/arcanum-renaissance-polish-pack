@@ -1,0 +1,230 @@
+{1}{G:}{G:}{}{}{}{lf 8 0, lf 7 0}
+{2}{Żadne z moich zachowań nie uzasadnia takiej uwagi.}{}{5}{re -40, me 0}{12}{re41}
+{3}{Witam pana. Czy mogę zapytać, jak się pan nazywa?}{}{5}{re 41, me 0}{19}{}
+{4}{Widzę, że jesteś dziś nieprzyjemny jak zawsze!}{}{5}{re -40, me 1}{34}{re41}
+{5}{Miło cię znowu zobaczyć.}{}{5}{re 41, me 1}{34}{}
+{6}{Pragnę porozmawiać z tobą na temat szkolenia.}{}{5}{lf 13 1}{155}{}
+{7}{Ty nie powinien być dla mnie wredny!}{}{-4}{re -40, me 0}{12}{re41}
+{8}{Ja mówić cześć!}{}{-4}{re 41, me 0}{19}{}
+{9}{Ty nie powinien być dla mnie wredny!}{}{-4}{re -40, me 1}{34}{re41}
+{10}{Ja mówić cześć!}{}{-4}{re 41, me 1}{34}{}
+{11}{Ja chcieć sie uczyć.}{}{-4}{lf 13 1}{155}{}
+{12}{Co prawda, to prawda. Masz rację, czasem zapominam o dobrych manierach. Proszę, wybacz mi gburowatość.}{Co prawda, to prawda. Masz rację, czasem zapominam o dobrych manierach. Proszę, wybacz mi gburowatość.}{}{}{}{}
+{13}{Nic nie szkodzi.}{}{5}{}{19}{re +10}
+{14}{Pozwól, że nauczę cię dobrych manier, psie!}{}{5}{}{0}{co, fl 255}
+{15}{Nie ma sprawy! Ja sie nie gniewać!}{}{-4}{}{19}{re +10}
+{16}{Ja cie tera ubić!}{}{-4}{}{0}{co, fl 255}
+{18}{E:}{}{1}{}{0}{}
+{19}{Pozwolisz, że się przedstawię. Jestem Herkemer Oggdoddler.  A kim ty jesteś, jeżeli wolno zapytać?}{Pozwolisz, że się przedstawię. Jestem Herkemer Oggdoddler.  A kim ty jesteś, jeżeli wolno zapytać?}{}{}{}{lf 1 1}
+{20}{Zwą mnie @pcname@.}{}{5}{}{34}{}
+{21}{To, jak się nazywam, jest tutaj nieistotne.}{}{5}{}{24}{}
+{22}{Ja być @pcname@.}{}{-4}{}{34}{}
+{23}{Ja nie powiedzieć moja imię.}{}{-4}{}{24}{}
+{24}{Proszę pana, nie rozmawiam z bezimiennymi nieznajomymi. Imię mężczyzny jest miarą jego wartości. To staroświeckie przekonanie w dzisiejszych czasach, ale jestem w nim stanowczy. Jak się pan nazywa?}{Proszę pani, nie rozmawiam z bezimiennymi nieznajomymi. Dobre imię kobiety jest ucieleśnieniem jej charakteru i cnoty. Czynię pewne ustępstwa na rzecz nowych czasów, ale w tej sprawie jestem stanowczy. Jak się pani nazywa?}{}{}{}{}
+{25}{Jest pan staroświecki. Niech pan pozwoli, że odeślę pana na spoczynek, staruchu!}{}{5}{}{0}{co, fl 255}
+{26}{Zwą mnie @pcname@.}{}{5}{}{34}{}
+{27}{Ja mówić, że ty zdechnąć!}{}{-4}{}{0}{co, fl 255}
+{28}{Ja być @pcname@!}{}{-4}{}{34}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{Co mogę dla ciebie zrobić, @pcname@?}{Co mogę dla ciebie zrobić, @pcname@?}{}{}{}{}
+{35}{Czym się zajmujesz?}{}{5}{lf 13 0, lf 14 0}{68}{}
+{36}{Pragnę wysłuchać twojej historii.}{}{5}{lf 13 0 , lf 14 1}{88}{}
+{37}{Porozmawiajmy o szkoleniu.}{}{5}{lf 13 1}{155}{}
+{38}{C:}{}{5}{lf 8 0}{47}{lf 8 1}
+{39}{R:$0,1175 - 1184}{}{5}{lf 7 0}{47}{lf 7 1}
+{41}{Kto ty?}{}{-4}{lf 13 0, lf 14 0}{68}{}
+{42}{Ty opowiedzieć mi wiencej o sobie prosze.}{}{-4}{lf 13 0 , lf 14 1}{88}{}
+{43}{Ja chcieć sie uczyć.}{}{-4}{lf 13 1}{155}{}
+{44}{C:}{}{-4}{lf 8 0}{47}{lf 8 1}
+{45}{R:$0,1175 - 1184}{}{-4}{lf 7 0}{47}{lf 7 1}
+{46}{E:}{}{1}{}{0}{}
+{47}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{48}{Czym się zajmujesz?}{}{5}{lf 13 0, lf 14 0}{68}{}
+{49}{Pragnę wysłuchać twojej historii.}{}{5}{lf 13 0 , lf 14 1}{88}{}
+{50}{Porozmawiajmy o szkoleniu.}{}{5}{lf 13 1}{155}{}
+{51}{C:}{}{5}{lf 8 0}{47}{lf 8 1}
+{52}{R:$0,1175 - 1184}{}{5}{lf 7 0}{47}{lf 7 1}
+{53}{E:}{}{5}{}{0}{}
+{54}{Kto ty?}{}{-4}{lf 13 0, lf 14 0}{68}{}
+{55}{Ty opowiedzieć mi wiencej o sobie, prosze.}{}{-4}{lf 13 0 , lf 14 1}{88}{}
+{56}{Ja chcieć sie uczyć.}{}{-4}{lf 13 1}{155}{}
+{57}{C:}{}{-4}{lf 8 0}{47}{lf 8 1}
+{58}{R:$0,1175 - 1184}{}{-4}{lf 7 0}{47}{lf 7 1}
+{59}{E:}{}{-4}{}{0}{}
+{60}{Nie wymagam niczego nadzwyczajnego. Potrzebujesz tylko 500 monet i zapału do nauki. Myślę jednak, że musisz zdobyć jeszcze nieco doświadczenia, zanim zgodzę się przyjąć twoje pieniądze. Wróć, kiedy będziesz gotów.}{Nie wymagam niczego nadzwyczajnego. Potrzebujesz tylko 500 monet i zapału do nauki. Myślę jednak, że musisz zdobyć jeszcze nieco doświadczenia, zanim zgodzę się przyjąć twoje pieniądze. Wróć, kiedy będziesz gotowa.}{}{}{}{}
+{61}{K:}{}{1}{}{47}{}
+{62}{E:}{}{1}{}{0}{}
+{68}{Jestem prostym żołnierzem... Weteranem wojen z Tarantem i Dernholmem. [Z odrobiną wahania] Przeszedłem już w stan spoczynku i mieszkam tutaj, w Czarnokorzeniu. Czasem udzielam nauk w sztukach walki tym, którzy spełniają warunki i mają szczerą chęć nauki. To uczciwy zarobek, a do tego cieszy mnie towarzystwo.}{Jestem prostym żołnierzem... Weteranem wojen z Tarantem i Dernholmem. [Z odrobiną wahania] Przeszedłem już w stan spoczynku i mieszkam tutaj, w Czarnokorzeniu. Czasem udzielam nauk w sztukach walki tym, którzy spełniają warunki i mają szczerą chęć nauki. To uczciwy zarobek, a do tego cieszy mnie towarzystwo.}{}{}{}{}
+{69}{Być może pewnego dnia zgłoszę się do ciebie na nauki.}{}{5}{}{47}{}
+{70}{Nie chcę się narzucać, ale czy mógłbyś opowiedzieć mi o tej wojnie?}{}{5}{lf 14 0}{73}{lf 14 1}
+{71}{Może ja sie kiedyś od ciebie czegoś nauczyć.}{}{-4}{}{47}{}
+{72}{Ty opowiedzieć mi o duża wojna.}{}{-4}{lf 14 0}{73}{lf 14 1}
+{73}{[Z dumą, lecz i z goryczą] Jestem jednym z ostatnich, którzy pamiętają te wojny, choć wolałbym o nich zapomnieć. Od dnia, kiedy Kambria poniosła klęskę, polityka Taranckiej Rady Przemysłowej wyeksploatowała królestwo Kambrii do cna i obróciła jej stolicę, Dernholm, w ruinę.}{[Z dumą, lecz i z goryczą] Jestem jednym z ostatnich, którzy pamiętają te wojny, choć wolałbym o nich zapomnieć. Od dnia, kiedy Kambria poniosła klęskę, polityka Taranckiej Rady Przemysłowej wyeksploatowała królestwo Kambrii do cna i obróciła jej stolicę, Dernholm, w ruinę.}{}{}{}{}
+{74}{No i bardzo dobrze. Kambria jest beznadziejnie zacofana!}{}{5}{}{193}{}
+{75}{Kontynuuj proszę.}{}{5}{}{81}{}
+{77}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{81}{}
+{79}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{80}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{81}{Podczas wojny służyłem w elitarnej gwardii kambryjskiej, zwanej Smoczymi Rycerzami. Byliśmy niedoścignieni w walce mieczem, buławą czy toporem. Trenowano nas od dzieciństwa. Najpierw byliśmy giermkami, później zbrojnymi, a w końcu rycerzami służącymi naszemu Królowi. Walczyliśmy z honorem i cnotą.}{Podczas wojny służyłem w elitarnej gwardii kambryjskiej, zwanej Smoczymi Rycerzami. Byliśmy niedoścignieni w walce mieczem, buławą czy toporem. Trenowano nas od dzieciństwa. Najpierw byliśmy giermkami, później zbrojnymi, a w końcu rycerzami służącymi naszemu Królowi. Walczyliśmy z honorem i cnotą.}{}{}{}{}
+{82}{Kontynuuj proszę.}{}{5}{}{88}{}
+{83}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{88}{}
+{86}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{87}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{88}{Wojna z Tarantem była inna niż wszystkie. Był to koniec epoki rycerstwa.  Szlachetnego rycerza zastąpił szereg świeżo upieczonych rekrutów z bronią palną.}{Wojna z Tarantem była inna niż wszystkie. Był to koniec epoki rycerstwa.  Szlachetnego rycerza zastąpił szereg świeżo upieczonych rekrutów z bronią palną.}{}{}{}{}
+{89}{Kontynuuj proszę.}{}{5}{}{96}{}
+{90}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{96}{}
+{94}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{95}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{96}{Na początku wojny karabiny wydawano wyłącznie taranckim strzelcom wyborowym, lecz pod jej koniec były podstawowym wyposażeniem każdego rekruta taranckiej armii! W połączeniu z wieloszeregowym szykiem oddziałów, mającym na celu skoncentrowanie ognia, Tarantczycy byli w stanie kontrolować pole bitwy. I to przy pomocy podrzędnych żołnierzy!}{Na początku wojny karabiny wydawano wyłącznie taranckim strzelcom wyborowym, lecz pod jej koniec były podstawowym wyposażeniem każdego rekruta taranckiej armii! W połączeniu z wieloszeregowym szykiem oddziałów, mającym na celu skoncentrowanie ognia, Tarantczycy byli w stanie kontrolować pole bitwy. I to przy pomocy podrzędnych żołnierzy!}{}{}{}{}
+{97}{W rzeczy samej, broń palna zawsze będzie schronieniem tchórza.}{}{5}{}{103}{re+10}
+{98}{Kontynuuj proszę.}{}{5}{}{103}{}
+{99}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{100}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{103}{}
+{101}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{103}{Był to koniec 500 lat tradycji! [Potrząsa ze smutkiem głową] Na własne oczy widziałem, jak strzelano do rycerzy wyzywających przeciwników na honorowy pojedynek.  Tchórzostwo tej nowoczesnej wojny jest haniebne!}{Był to koniec 500 lat tradycji! [Potrząsa ze smutkiem głową] Na własne oczy widziałem, jak strzelano do rycerzy wyzywających przeciwników na honorowy pojedynek.  Tchórzostwo tej nowoczesnej wojny jest haniebne!}{}{}{}{}
+{104}{Rycerstwo?! Tradycja?! W wojnie nie ma nic honorowego!}{}{5}{}{193}{re-10}
+{105}{Kontynuuj proszę.}{}{5}{}{110}{}
+{106}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{107}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{110}{}
+{108}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{110}{Jedyną słabością ich formacji było to, że nie wytrzymywały natarcia w walce wręcz. Gdy udawało nam się związać ich walką wręcz, zwycięstwo było nasze! Przyjęliśmy więc taktykę zasadzek, potyczek w lasach, na wzgórzach i w górach, gdzie trudny teren i ograniczone pole manewru odpowiadały naszemu stylowi walki.}{Jedyną słabością ich formacji było to, że nie wytrzymywały natarcia w walce wręcz. Gdy udawało nam się związać ich walką wręcz, zwycięstwo było nasze! Przyjęliśmy więc taktykę zasadzek, potyczek w lasach, na wzgórzach i w górach, gdzie trudny teren i ograniczone pole manewru odpowiadały naszemu stylowi walki.}{}{}{}{}
+{111}{Kontynuuj proszę.}{}{5}{}{117}{}
+{112}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{117}{}
+{113}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{115}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{117}{Lecz to jest taktyka stosowana przez słabszego w walce z silniejszym przeciwnikiem. Odnieśliśmy wiele chwalebnych zwycięstw w bitwach lecz w końcu, kosztem ogromnych strat, Tarantczycy wzięli górę i zostaliśmy pokonani. Wojska Kambrii zostały rozbite, rozbrojone i zdemobilizowane. Królestwo Kambrii przestało być militarną potęgą Arcanum.}{Lecz jest to taktyka stosowana przez słabszego w walce z silniejszym przeciwnikiem. Odnieśliśmy wiele chwalebnych zwycięstw w bitwach lecz w końcu, kosztem ogromnych strat, Tarantczycy wzięli górę i zostaliśmy pokonani. Wojska Kambrii zostały rozbite, rozbrojone i zdemobilizowane. Królestwo Kambrii przestało być militarną potęgą Arcanum.}{}{}{}{}
+{118}{Więc uznajesz wyższość Tarantu?}{}{5}{}{193}{}
+{119}{Kontynuuj proszę.}{}{5}{}{124}{}
+{120}{Dziękuję, że podzieliłeś się ze mną swoją historią.}{}{5}{}{47}{}
+{121}{Ja chcieć usłyszeć wiencej!}{}{-4}{}{124}{}
+{122}{Ja mieć już dosyć twoja opowieść.}{}{-4}{}{47}{}
+{124}{Przez dwa pokolenia Kambria marniała jako wyzyskiwany gospodarczo i zacofany technologicznie kraj w cieniu Tarantu. Jej niegdyś świetna stolica, Dernholm, popadła w ruinę. Wyjechałem, aby tu, w Czarnokorzeniu, odnaleźć spokój. Pogodziłem się z tym. Wojna była dawno temu i przegraliśmy ją... [Spogląda na ciebie, jakby zapomniał, że tu jesteś.] Wybacz starcowi ględzenie, byłeś bardzo cierpliwy.}{Przez dwa pokolenia Kambria marniała jako wyzyskiwany gospodarczo i zacofany technologicznie kraj w cieniu Tarantu. Jej niegdyś świetna stolica, Dernholm, popadła w ruinę. Wyjechałem, aby tu, w Czarnokorzeniu, odnaleźć spokój. Pogodziłem się z tym. Wojna była dawno temu i przegraliśmy ją... [Spogląda na ciebie, jakby zapomniał, że tu jesteś.] Wybacz starcowi ględzenie, byłaś bardzo cierpliwa.}{}{}{}{}
+{125}{Ależ proszę pana, to nie było ględzenie. Wysłuchanie pana było dla mnie przyjemnością.}{}{5}{}{131}{}
+{126}{Porażka jest bolesna, lecz Tarant zwyciężył dzięki swej wyższości.}{}{5}{}{193}{re -25}
+{127}{Nie szkodzi... Życzę szczęścia.}{}{5}{}{131}{}
+{128}{Opowieść mi sie podobać!}{}{-4}{}{131}{}
+{129}{Ja tam myśleć, że Tarant być lepszy!}{}{-4}{}{193}{re -25}
+{130}{Mi być ciebie żal.}{}{-4}{}{131}{}
+{131}{Byłeś bardzo cierpliwy... To cecha dobrego ucznia. Jeżeli kiedykolwiek będziesz potrzebował szkolenia w walce wręcz, unikach, wykrywaniu pułapek lub posługiwaniu się bronią palną, przyjmę cię na ucznia.}{Byłaś bardzo cierpliwa... To cecha dobrej uczennicy. Jeżeli kiedykolwiek będziesz potrzebowała szkolenia w walce wręcz, unikach, wykrywaniu pułapek lub posługiwaniu się bronią palną, przyjmę cię na uczennicę.}{}{}{}{lf 13 1, re +25}
+{132}{Jesteś bardzo uprzejmy.}{}{5}{}{47}{}
+{133}{A:}{}{5}{}{47}{}
+{134}{Co dokładnie proponujesz? }{}{5}{}{138}{}
+{135}{Ty być fajny gość.}{}{-4}{}{47}{}
+{136}{A:}{}{-4}{}{47}{}
+{137}{Ja nie rozumieć.}{}{-4}{}{138}{}
+{138}{Obecnie jestem w stanie spoczynku, ale kiedyś byłem mistrzem sztuk walki w armii kambryjskiej. Rycerze, których szkoliłem, zostawali ekspertami w walce wręcz i w unikach. Pod koniec mojej kariery szkoliłem się też w posługiwaniu się bronią palną i w wykrywaniu pułapek. Za skromną opłatą wyszkolę cię w dowolnej z tych umiejętności.}{Obecnie jestem w stanie spoczynku, ale kiedyś byłem mistrzem sztuk walki w armii kambryjskiej. Rycerze, których szkoliłem, zostawali ekspertami w walce wręcz i w unikach. Pod koniec mojej kariery szkoliłem się też w posługiwaniu się bronią palną i w wykrywaniu pułapek. Za skromną opłatą wyszkolę cię w dowolnej z tych umiejętności.}{}{}{}{}
+{139}{Powiedz mi coś więcej na temat szkolenia.}{}{5}{}{144}{}
+{140}{K:}{}{5}{}{47}{}
+{141}{Ja chcieć wiedzieć wiencej!}{}{-4}{}{144}{}
+{142}{K:}{}{-4}{}{47}{}
+{144}{Nie wymagam niczego nadzwyczajnego. Potrzebujesz tylko 500 monet i zapału do nauki. Jednak aby zostać ekspertem, musisz mieć podstawowe wyszkolenie i posiadać wystarczające zdolności.}{Nie wymagam niczego nadzwyczajnego. Potrzebujesz tylko 500 monet i zapału do nauki. Jednak aby zostać ekspertem, musisz mieć podstawowe wyszkolenie i posiadać wystarczające zdolności.}{}{}{}{}
+{146}{To jak najbardziej rozsądne podejście.}{}{5}{}{47}{}
+{147}{Chcę od razu rozpocząć naukę.}{}{5}{}{155}{}
+{150}{Aha.}{}{-4}{}{47}{}
+{151}{Ja chcieć sie uczyć! Tera!}{}{-4}{}{155}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Udzielam nauki w czterech umiejętnościach: unikach, walce wręcz, wykrywaniu pułapek i posługiwaniu się bronią palną, jak już mówiłem, za 500 monet. Musisz już mieć stopień ucznia i odpowiednie umiejętności.}{Udzielam nauki w czterech umiejętnościach: unikach, walce wręcz, wykrywaniu pułapek i posługiwaniu się bronią palną, jak już mówiłem, za 500 monet. Musisz już mieć stopień ucznia i odpowiednie umiejętności.}{}{}{}{}
+{156}{Chcę otrzymać szkolenie w umiejętności uników.}{}{5}{tr 1 1, tr 1 -1, sk 1 9,  $$ 500}{204}{tr 1 2,  $$ -500, rq2178}
+{157}{Chcę otrzymać szkolenie w walce wręcz.}{}{5}{tr 2 1, tr 2 -1, sk 2 9,  $$ 500}{213}{tr 2 2, $$ -500, rq2179}
+{158}{Chcę otrzymać szkolenie w wykrywaniu pułapek.}{}{5}{tr 7 1, tr 7 -1, sk 7 9,  $$ 500}{235}{tr 7 2, $$ -500, rq2181}
+{159}{Chcę otrzymać szkolenie w posługiwaniu się bronią palną.}{}{5}{tr 13 1, tr 13 -1, sk 13 9,  $$ 500}{244}{tr 13 2,  $$ -500, rq2182}
+{160}{Kto może mnie wyszkolić na Mistrza Uników?}{}{5}{tr 1 2, tr 1 -2}{209}{}
+{161}{Kto może mnie wyszkolić na Mistrza w Walce Wręcz?}{}{5}{tr 2 2, tr 2 -2}{218}{}
+{162}{Kto może mnie wyszkolić na Mistrza Wykrywania Pułapek?}{}{5}{tr 7 2, tr 7 -2}{240}{}
+{163}{Kto może mnie wyszkolić na Mistrza Broni Palnej?}{}{5}{tr 13 2, tr 13 -2}{249}{}
+{164}{Przykro mi, ale nie stać mnie na opłatę wysokości 500 monet.}{}{5}{$$ -499}{178}{}
+{165}{Czy byłbyś skłonny negocjować wysokość opłaty?}{}{5}{ha 11}{181}{}
+{166}{Ja chcieć sie tera uczyć uniki.}{}{-4}{tr 1 1, tr 1 -1, sk 1 9,  $$ 500}{204}{tr 1 2,  $$ -500, rq2178}
+{167}{Ja chcieć sie tera uczyć walka wrencz.}{}{-4}{tr 2 1, tr 2 -1, sk 2 9,  $$ 500}{213}{tr 2 2, $$ -500, rq2179}
+{168}{Ja chcieć sie tera uczyć wykrywać pułapki.}{}{-4}{tr 7 1, tr 7 -1, sk 7 9,  $$ 500}{235}{tr 7 2, $$ -500, rq2181}
+{169}{Ja chcieć sie tera uczyć broń palna.}{}{-4}{tr 13 1, tr 13 -1, sk 13 9,  $$ 500}{244}{tr 13 2,  $$ -500, rq2182}
+{170}{Kto może mnie zrobić Mistrz Uniki?}{}{-4}{tr 1 2, tr 1 -2}{209}{}
+{171}{Kto może mnie zrobić Mistrz Walka Wręcz?}{}{-4}{tr 2 2, tr 2 -2}{218}{}
+{172}{Kto może mnie zrobić Mistrz Wykrywanie Pułapek?}{}{-4}{tr 7 2, tr 7 -2}{240}{}
+{173}{Kto mnie zrobić Mistrz BRONIA PALNA?}{}{-4}{tr 13 2, tr 13 -2}{249}{}
+{174}{Ja nie mieć 500 moneta.}{}{-4}{$$ -499}{178}{}
+{175}{Ja chcieć lepsza oferta!}{}{-4}{ha 11}{181}{}
+{176}{K:}{}{1}{}{47}{}
+{177}{E:}{}{1}{}{0}{}
+{178}{Wróć więc, gdy będzie cię stać. Wówczas z przyjemnością ciebie wyszkolę.}{Wróć więc, gdy będzie cię stać. Wówczas z przyjemnością ciebie wyszkolę.}{}{}{}{}
+{179}{K:}{}{1}{}{47}{}
+{180}{E:}{}{1}{}{0}{}
+{181}{Cóż... Mógłbym dla ciebie zrobić wyjątek. Ostatnio nie miałem zbyt wielu uczniów. Zgodzę się ciebie wytrenować za 300 monet.}{Cóż... Mógłbym dla ciebie zrobić wyjątek. Ostatnio nie miałem zbyt wielu uczniów. Zgodzę się ciebie wytrenować za 300 monet.}{}{}{}{}
+{182}{Naucz mnie teraz uników.}{}{5}{tr 1 1, tr 1 -1, sk 1 9,  $$ 300}{204}{tr 1 2,  $$ -300, rq2178}
+{183}{Naucz mnie teraz walki wręcz.}{}{5}{tr 2 1, tr 2 -1, sk 2 9,  $$ 300}{213}{tr 2 2, $$ -300, rq2179}
+{184}{Naucz mnie teraz wykrywania pułapek.}{}{5}{tr 7 1, tr 7 -1, sk 7 9,  $$ 300}{235}{tr 7 2, $$ -300, rq2181}
+{185}{Naucz mnie teraz posługiwać się bronią palną.}{}{5}{tr 13 1, tr 13 -1, sk 13 9,  $$ 300}{244}{tr 13 2, $$ -300, rq2182}
+{186}{Ja chcieć sie tera uczyć uniki.}{}{-4}{tr 1 1, tr 1 -1, sk 1 9,  $$ 300}{204}{tr 1 2,  $$ -300, rq2178}
+{187}{Ja chcieć sie tera uczyć walka wręcz.}{}{-4}{tr 2 1, tr 2 -1, sk 2 9,  $$ 300}{213}{tr 2 2, $$ -300, rq2179}
+{188}{Ja chcieć sie tera uczyć wykrywać pułapki.}{}{-4}{tr 7 1, tr 7 -1, sk 7 9,  $$ 300}{235}{tr 7 2, $$ -300, rq2181}
+{189}{Ja chcieć sie tera uczyć broń palna.}{}{-4}{tr 13 1, tr 13 -1, sk 13 9,  $$ 300}{244}{tr 13 2, $$ -300, rq2182}
+{190}{F:}{}{1}{}{47}{}
+{191}{E:}{}{1}{}{0}{}
+{193}{Proszę pana, dał mi pan powód do zwady! Proszę cofnąć te słowa, bo będę domagał się satysfakcji. Proszę rozważnie dobierać słowa...}{Proszę pani, dała mi pani powód do zwady! Proszę cofnąć te słowa, bo będę domagał się satysfakcji. Proszę rozważnie dobierać słowa...}{}{}{}{}
+{194}{Przepraszam i wycofuję swoje słowa.}{}{5}{}{47}{}
+{195}{Tarantczycy wygrali wojnę, więc są lepsi. Niczego nie wycofam.}{}{5}{}{0}{lf 5 1,co , fl 254}
+{196}{Ja być przykro.}{}{-4}{}{47}{}
+{197}{Ja nie przeprosić. Ja mówić, że ty zdechnonć!}{}{-4}{}{0}{lf 5 1,co , fl 254}
+{198}{Chambers został oślepiony w pojedynku z Garrickiem Stoutem. Bronił honoru swojej narzeczonej, pięknej i cnotliwej damy znanej jako Lady Druella. Wstydzę się szczegółów tej sprawy i nie będę o nich mówić. Pojedynek sądowy dowiódł niewinności Stouta, gdyż odniósł zwycięstwo. Jednakże okrył się hańbą, atakując po tym, jak jego przeciwnik się poddał.}{Chambers został oślepiony w pojedynku z Garrickiem Stoutem. Bronił honoru swojej narzeczonej, pięknej i cnotliwej damy znanej jako Lady Druella. Wstydzę się szczegółów tej sprawy i nie będę o nich mówić. Pojedynek sądowy dowiódł niewinności Stouta, gdyż odniósł zwycięstwo. Jednakże okrył się hańbą, atakując po tym, jak jego przeciwnik się poddał.}{}{}{}{}
+{199}{Kto to jest Garrick Stout?}{}{5}{}{218}{}
+{200}{Dziękuję! Byłeś bardzo pomocny.}{}{5}{}{47}{}
+{201}{Kto to być Garik Stout?}{}{-4}{}{218}{}
+{202}{Dzienki. Ty mi pomóc.}{}{-4}{}{47}{}
+{203}{E:}{}{1}{}{0}{}
+{204}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{}{}{}{}
+{205}{Kto mógłby mnie wyszkolić na mistrza uników?}{}{5}{}{209}{}
+{206}{Dziękuję za pomoc.}{}{5}{}{0}{}
+{207}{Ja chcieć wiedzieć kto być mistrz uników?}{}{-4}{}{209}{}
+{208}{Ja mówić dzienki!}{}{-4}{}{0}{}
+{209}{Choć może się to wydawać nieprawdopodobne, mistrzem uników jest niewidomy pustelnik, który nazywa się Adkin Chambers. Został oślepiony i oszpecony w pojedynku przez niegodny rycerza cios zadany po tym, jak już się poddał. Takich rzeczy można spodziewać się podczas wojny, lecz nie podczas pojedynku. Obecnie Adkin szuka odosobnienia na obrzeżach Stillwater.}{Choć może się to wydawać nieprawdopodobne, mistrzem uników jest niewidomy pustelnik, który nazywa się Adkin Chambers. Został oślepiony i oszpecony w pojedynku przez niegodny rycerza cios zadany po tym, jak już się poddał. Takich rzeczy można spodziewać się podczas wojny, lecz nie podczas pojedynku. Obecnie Adkin szuka odosobnienia na obrzeżach Stillwater.}{}{}{}{ru 2163}
+{210}{Powiedz mi coś więcej o tym pojedynku.}{}{5}{}{198}{}
+{211}{Ja chcieć wiedzieć wiencej!}{}{-4}{}{198}{}
+{213}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{}{}{}{}
+{214}{Kto mógłby mnie wyszkolić na mistrza walki wręcz?}{}{5}{}{218}{}
+{215}{Dziękuję za twoje światłe wskazówki.}{}{5}{}{0}{}
+{216}{Ja chcieć wiedzieć kto być mistrz walka wrencz.}{}{-4}{}{218}{}
+{217}{Dzienki!}{}{-4}{}{0}{}
+{218}{Mistrzem walki wręcz jest Garrick Stout. W wielu potyczkach dowiódł, że jest najlepszy. Jego legendarna biegłość budzi szacunek w całym Arcanum, lecz zrodziła w nim zarozumiałość. Godne pożałowania jest, że tak wielu zabiega o jego "mądrość".}{Mistrzem walki wręcz jest Garrick Stout. W wielu potyczkach dowiódł, że jest najlepszy. Jego legendarna biegłość budzi szacunek w całym Arcanum, lecz zrodziła w nim zarozumiałość. Godne pożałowania jest, że tak wielu zabiega o jego "mądrość".}{}{}{}{ru 2164}
+{219}{Nie powinieneś mieć mistrzowi za złe jego umiejętności.}{}{5}{}{257}{}
+{220}{To szkoda... Tylko głupiec może pozwolić sobie na arogancję.}{}{5}{}{227}{}
+{221}{Nie mówmy o tym więcej.}{}{5}{}{47}{}
+{222}{I:}{}{-4}{}{257}{}
+{223}{Ja nie lubić Garik Stout.}{}{-4}{}{227}{}
+{224}{Ja się zmęczyć.}{}{-4}{}{47}{}
+{225}{Gdzie jest Dernholm?}{}{5}{}{262}{}
+{226}{Gdzie być Dernholm?}{}{-4}{}{262}{}
+{227}{To prostacki człowiek. Nierycerski i lubieżny. Jeżeli porzucenie wszystkiego, co czyste i dobre, jest konsekwencją mistrzostwa, nigdy nie zamierzam do niego dążyć. Niczego nie mógłbym się nauczyć od takiego jegomościa. Nadal mieszka w Dernholmie i, jak sądzę, mianowano go Kapitanem Gwardii. Pamiętam czasy, gdy stanowisko to zajmowali ludzie honoru. Odrażające...}{To prostacki człowiek. Nierycerski i lubieżny. Jeżeli porzucenie wszystkiego, co czyste i dobre, jest konsekwencją mistrzostwa, nigdy nie zamierzam do niego dążyć. Niczego nie mógłbym się nauczyć od takiego jegomościa. Nadal mieszka w Dernholmie i, jak sądzę, mianowano go Kapitanem Gwardii. Pamiętam czasy, gdy stanowisko to zajmowali ludzie honoru. Odrażające...}{}{}{}{}
+{228}{Taki ktoś nie zasługuje na szacunek.}{}{5}{}{47}{re +10}
+{229}{Jeszcze dostanie za swoje. Mam co do tego pewność.}{}{5}{}{47}{}
+{230}{Ja nienawidzić Garik Stout.}{}{-4}{}{47}{re +10}
+{231}{Ja zabić Garik Stout. Ja zrobić on umrzeć.}{}{-4}{}{47}{}
+{232}{Gdzie jest Dernholm?}{}{5}{}{262}{}
+{233}{Gdzie być Dernholm?}{}{-4}{}{262}{}
+{234}{E:}{}{1}{}{0}{}
+{235}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{}{}{}{}
+{236}{Kto mógłby mnie wyszkolić na mistrza wykrywania pułapek?}{}{5}{}{240}{}
+{237}{Dziękuję za pomoc.}{}{5}{}{0}{}
+{238}{Ja chcieć wiedzieć kto być mistrz wykrywanie pułapek.}{}{-4}{}{240}{}
+{239}{Dzienki!}{}{-4}{}{0}{}
+{240}{Uczyłem się wykrywania pułapek od mężczyzny, który zginął podczas wojny. Słyszałem, że w Tarancie mieszka niejaki Frederick T. Fitzgerald, który obecnie jest mistrzem.}{Uczyłem się wykrywania pułapek od mężczyzny, który zginął podczas wojny. Słyszałem, że w Tarancie mieszka niejaki Frederick T. Fitzgerald, który obecnie jest mistrzem.}{}{}{}{ru 2167}
+{242}{E:}{}{1}{}{0}{}
+{244}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{Twoja nauka jest zakończona. Czy chcesz czegoś jeszcze?}{}{}{}{}
+{245}{Kto mógłby mnie wyszkolić na mistrza broni palnej?}{}{5}{}{249}{}
+{246}{Dziękuję za pomoc.}{}{5}{}{0}{}
+{247}{Ja chcieć wiedzieć kto mnie wyszkolić na mistrz bronia palna.}{}{-4}{}{249}{}
+{248}{Ja sie cieszyć.}{}{-4}{}{0}{}
+{249}{Uczyłem się posługiwania się bronią palną od mężczyzny, który zginął podczas wojny. Najlepszy strzelec, o jakim słyszałem to William Thorndop, który, kiedy ostatnio o nim słyszałem, mieszkał w Ashbury... Ale już od dość dawna nie miałem o nim żadnych wieści.}{Uczyłem się posługiwania się bronią palną od mężczyzny, który zginął podczas wojny. Najlepszy strzelec, o jakim słyszałem to William Thorndop, który, kiedy ostatnio o nim słyszałem, mieszkał w Ashbury... Ale już od dość dawna nie miałem o nim żadnych wieści.}{}{}{}{ru2172}
+{250}{Dziękuję za informację.}{}{5}{}{47}{re +10}
+{252}{Ja sie cieszyć.}{}{-4}{}{47}{re +10}
+{253}{E:}{}{1}{}{0}{}
+{254}{Niech się pan broni! Nie okażę żadnej litości.}{Niech się pani broni! Nie okażę żadnej litości.}{}{}{}{}
+{255}{To ty dostaniesz nauczkę!}{To ty dostaniesz nauczkę!}{}{}{}{}
+{257}{I:}{I:}{}{}{}{}
+{258}{I:}{}{1}{}{0}{}
+{259}{Przepraszam i wycofuję swoje oświadczenie.}{}{5}{}{47}{}
+{260}{Ja przepraszać, ja nie chcieć powiedzieć nic złego.}{}{-4}{}{47}{}
+{261}{E:}{}{1}{}{0}{}
+{262}{O tu.  Zaznaczę je na twojej mapie.}{O tu.  Zaznaczę je na twojej mapie.}{}{}{}{mm5}
+{263}{E:}{}{1}{}{0}{}
+{264}{K:}{}{1}{}{47}{}
+

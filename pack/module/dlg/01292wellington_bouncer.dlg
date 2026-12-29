@@ -1,0 +1,81 @@
+{1}{Witam pana. W czym mogę panu pomóc?}{Witam panią. W czym mogę pani pomóc?}{}{}{}{}
+{2}{Czy mogę wejść na drinka?}{1}{5}{}{9}{}
+{3}{Czy mogę wejść na drinka?}{0}{5}{}{12}{}
+{4}{Mam pytanie czy dwa w sprawie kradzieży u Garringsburgów...}{}{5}{qa1063 1, qb1063 3, gf2268 0}{27}{}
+{5}{Na podanej przez ciebie liście jest pewne nazwisko... Rorry Limes. Kto to?}{}{5}{gf2268 1, lf2 0}{90}{}
+{6}{Eee... ja wejść do środek?}{1}{-4}{}{9}{}
+{7}{Eee... ja wejść do środek?}{0}{-4}{}{12}{}
+{8}{Eee... ja pytać o na-p-p-ad na Gar-r-ing-b-urg?}{}{-4}{qa1063 1, qb1063 3}{27}{}
+{9}{Oczywiście, proszę pana. Proszę tylko zachowywać się tak, jak na dżentelmena przystało. Pozwoli pan, że otworzę drzwi. [Tak robi.] Proszę... dobrej zabawy.}{Oczywiście, proszę pani. Proszę tylko zachowywać się tak, jak na damę przystało. Pozwoli pani, że otworzę drzwi. [Tak robi.] Proszę... dobrej zabawy.}{}{}{}{}
+{10}{Dziękuję, tak będzie.}{}{5}{}{-2}{}
+{11}{Dzięki!}{}{-4}{}{-2}{}
+{12}{Przykro mi, proszę pani. To klub dla dżentelmenów. Bez obrazy, ale damy nie mają tu wstępu.}{Przykro mi, proszę pani. To klub dla dżentelmenów. Bez obrazy, ale damy nie mają tu wstępu.}{}{}{}{}
+{13}{Czy nie ma żadnego sposobu, aby pozwolono mi wejść...?}{}{5}{ni 5231}{94}{}
+{14}{Eee... ty pewien, że ja nie móc wejść?}{}{-4}{ni 5231}{94}{}
+{17}{Proszę pana, wręczono mi to specjalne zaproszenie...}{}{5}{in 5231}{86}{}
+{18}{Ja mieć za-p-ro-sze-nie! Widzisz?}{}{-4}{in 5231}{86}{}
+{19}{Rozumiem. W takim razie żegnam.}{}{5}{}{0}{}
+{20}{Eee... pa-pa.}{}{-4}{}{0}{}
+{27}{Napad na Garringsburgów? Tak... okropna sprawa. Nie jestem jednak zdziwiony...stary James był tu tydzień temu, chwaląc się swoim obrazem i jego wartością. Zanim go stąd wyciągnięto, wszyscy mieszkańcy Tarantu wiedzieli, że go ma...}{Napad na Garringsburgów? Tak... okropna sprawa. Nie jestem jednak zdziwiony...stary James był tu tydzień temu, chwaląc się swoim obrazem i jego wartością. Zanim go stąd wyciągnięto, wszyscy mieszkańcy Tarantu wiedzieli, że go ma...}{}{}{}{}
+{28}{Czy mogę ci zadać kilka pytań dotyczących tej nocy?}{}{5}{}{37}{}
+{29}{Chciałbym wejść do środka i się rozejrzeć...}{1}{5}{}{9}{}
+{30}{Chciałabym wejść do środka i się rozejrzeć...}{0}{5}{}{12}{}
+{32}{Ja ci zadać kilka pytań? }{}{-4}{}{37}{}
+{33}{Ja wejść do baru?}{1}{-4}{}{9}{}
+{34}{Ja wejść do baru?}{0}{-4}{}{12}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{}{}{}{}{}{}
+{37}{Co chce pan wiedzieć?}{Co chce pani wiedzieć?}{}{}{}{}
+{38}{Z kim był tu pan Garringsburg tamtego wieczora?}{}{5}{}{50}{}
+{39}{Kto mógł źle życzyć panu Garringsburgowi?}{}{5}{}{54}{}
+{40}{Czy tamtego wieczora zauważyłeś kogoś dziwnego?}{}{5}{lf1 0}{58}{}
+{41}{Czy tamtego wieczora zauważyłeś kogoś dziwnego?}{}{5}{lf1 1}{83}{}
+{42}{Może mógłbym się rozejrzeć wewnątrz?}{1}{5}{}{9}{}
+{43}{Może mogłabym się rozejrzeć wewnątrz?}{0}{5}{}{12}{}
+{45}{Eee... ja nie bardzo mądrala... potrzebować pomoc...}{}{-4}{}{78}{}
+{46}{Ja wejść do baru?}{1}{-4}{}{9}{}
+{47}{Ja wejść do baru?}{0}{-4}{}{12}{}
+{48}{E:}{}{1}{}{0}{}
+{50}{Och... wie pan, zwykłe towarzystwo... pan Willoughsby, pan Pettibone i większość gnomich dżentelmenów oraz kilku bardziej... dekadenckich miejskich elfów. To ci, z którymi zwykle się obraca...}{Och... wie pani, zwykłe towarzystwo... pan Willoughsby, pan Pettibone i większość gnomich dżentelmenów oraz kilku bardziej... dekadenckich miejskich elfów. To ci, z którymi zwykle się obraca...}{}{}{}{}
+{51}{Rozumiem. Jeszcze kilka pytań dotyczących tamtej nocy...}{}{5}{}{37}{}
+{52}{E:}{}{5}{}{0}{}
+{54}{Nie słyszałem o nikim takim... pan Garringsburg to wesoły gość. Zawsze stawia wszystkim kolejkę... ależ mógłbym opowiadać historie...}{Nie słyszałem o nikim takim... pan Garringsburg to wesoły gość. Zawsze stawia wszystkim kolejkę... ależ mógłbym opowiadać historie...}{}{}{}{}
+{55}{Tak, z pewnością. Jeszcze kilka pytań dotyczących tamtej nocy...}{}{5}{}{37}{}
+{56}{E:}{}{5}{}{0}{}
+{58}{Cóż... Nie jestem zupełnie pewny. No i ten rodzaj informacji może trochę kosztować... Może jakieś 50 sztuk złota?}{Cóż... Nie jestem zupełnie pewny. No i ten rodzaj informacji może trochę kosztować... Może jakieś 50 sztuk złota?}{}{}{}{}
+{59}{Zgoda.}{}{5}{$$50}{74}{$$-50}
+{60}{Przykro mi... Nie mam ze sobą gotówki.}{}{5}{$$-49}{64}{}
+{61}{Może dasz się namówić na obniżenie ceny?}{}{5}{ha 6, $$45}{68}{}
+{62}{Raczej nie. Może jeszcze kilka pytań?}{}{5}{}{37}{}
+{64}{Nie ma sprawy... ja się stąd nie ruszam. Jak znajdzie pan trochę monet, proszę znowu wpaść...}{Nie ma sprawy... ja się stąd nie ruszam. Jak znajdzie pani trochę monet, proszę znowu wpaść...}{}{}{}{}
+{65}{Tak zrobię... jeszcze kilka pytań?}{}{5}{}{37}{}
+{66}{E:}{}{5}{}{0}{}
+{68}{O jakiej cenie pan myśli?}{O jakiej cenie pani myśli?}{}{}{}{}
+{69}{Może bardziej stosowne byłoby 45 sztuk złota...}{}{5}{ha -7}{74}{$$-45}
+{70}{Powiedzmy 40 sztuk złota i miejmy to z głowy...}{}{5}{ha 8, ha -8}{74}{$$-40}
+{71}{35 sztuk złota byłoby lepsze...}{}{5}{ha 9}{74}{$$-35}
+{72}{Zmiana planów. Może jeszcze kilka pytań... }{}{5}{}{37}{}
+{74}{Brzmi dobrze. [Wyjmuje z marynarki kartkę papieru.] To strona z księgi gości... z tamtego wieczora. Może znajdzie na niej pan coś przydatnego...}{Brzmi dobrze. [Wyjmuje z marynarki kartkę papieru.] To strona z księgi gości... z tamtego wieczora. Może znajdzie na niej pani coś przydatnego...}{}{}{}{lf1 1, in -5221}
+{75}{Dziękuję za pomoc. Może jeszcze kilka pytań...? }{}{5}{}{37}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[Patrzy na ciebie z krzywym uśmiechem.] Ależ owszem. Posłuchaj, przyjacielu... nie jesteś zbyt bystry, ale serce masz na właściwym miejscu. Jeśli szukasz odpowiedzi, powinieneś zwrócić się do Madame Toussaude... to Romka, która prowadzi sklep przy Rue de Avellone. Dziwna starucha, ale czasem wie przedziwne rzeczy...}{[Patrzy na ciebie z krzywym uśmiechem.] Ależ owszem. Posłuchaj, proszę pani... nie jesteś zbyt bystra, ale serce masz na właściwym miejscu. Jeśli szukasz odpowiedzi, powinnaś zwrócić się do Madame Toussaude... to Romka, która prowadzi sklep przy Rue de Avellone. Dziwna starucha, ale czasem wie przedziwne rzeczy...}{}{}{}{gf2114 1}
+{79}{Eee... Dobra! Ja pójść do niej... dzięki!}{}{-4}{}{0}{}
+{80}{Dzięki! Ja wejść w środek?}{1}{-4}{}{9}{}
+{81}{Dzięki! Ja wejść w środek?}{0}{-4}{}{12}{}
+{83}{Już o tym rozmawialiśmy, pamięta pan? [Mruga do ciebie.] Z pewnością ta strona z księgi gości okaże się bardzo pomocna...}{Już o tym rozmawialiśmy, pamięta pani? [Mruga do ciebie.] Z pewnością ta strona z księgi gości okaże się bardzo pomocna...}{}{}{}{}
+{84}{A tak. Może jeszcze kilka pytań...}{}{5}{}{37}{}
+{85}{E:}{}{5}{}{0}{}
+{86}{[Widzisz, że mu się to nie podoba.] Rozumiem. Cóż, proszę pani, nie mogę pani powstrzymać przed wejściem. Ale to wyjątkowo niezgodne z naszymi zasadami. Obawiam się, że stałym członkom klubu wcale się to nie spodoba. Błagam... proszę załatwić swoją sprawę i jak najszybciej odejść. [Otwiera przed tobą drzwi.]}{[Widzisz, że mu się to nie podoba.] Rozumiem. Cóż, proszę pani, nie mogę pani powstrzymać przed wejściem. Ale to wyjątkowo niezgodne z naszymi zasadami. Obawiam się, że stałym członkom klubu wcale się to nie spodoba. Błagam... proszę załatwić swoją sprawę i jak najszybciej odejść. [Otwiera przed tobą drzwi.]}{}{}{}{}
+{87}{E:}{}{1}{}{-2}{}
+{90}{[Odciąga cię na bok, szepcząc ze złością.] Na boga, człowieku! Zamknij się wreszcie! Jeśli ktokolwiek się dowie, że dostałeś to ode mnie... [Nieco się uspokaja.] Słuchaj, nie wiem, kim jest Limes, ale zawsze możesz sprawdzić w Archiwum Danych Osobowych. Mogą mieć jakieś informacje...}{[Odciąga cię na bok, szepcząc ze złością.] Na boga, kobieto! Zamknij się wreszcie! Jeśli ktokolwiek się dowie, że dostałaś to ode mnie... [Nieco się uspokaja.] Słuchaj, nie wiem, kim jest Limes, ale zawsze możesz sprawdzić w Archiwum Danych Osobowych. Mogą mieć jakieś informacje...}{}{}{}{lf2 1}
+{91}{Rozumiem. Dziękuję. Mogę wejść do środka?}{1}{5}{}{9}{}
+{92}{Rozumiem. Dziękuję. Mogę wejść do środka?}{0}{5}{}{12}{}
+{93}{E:}{}{5}{}{0}{}
+{94}{[Spogląda na ciebie wyniośle.] Przykro mi, proszę PANI. To klub dla dżentelmenów i od dawna obowiązują w nim pewne zasady dotyczące... eee... płci pięknej. Założył go pan Wendell Wellington 30 lat temu, a jeśli on mówi, że kobietom wstęp wzbroniony, to na mojej zmianie żadna kobieta nie wejdzie. Przykro mi, ale tak właśnie jest.}{[Spogląda na ciebie wyniośle.] Przykro mi, proszę PANI. To klub dla dżentelmenów i od dawna obowiązują w nim pewne zasady dotyczące... eee... płci pięknej. Założył go pan Wendell Wellington 30 lat temu, a jeśli on mówi, że kobietom wstęp wzbroniony, to na mojej zmianie żadna kobieta nie wejdzie. Przykro mi, ale tak właśnie jest.}{}{}{}{gf2649 1}
+{95}{Rozumiem. A gdzie znajdę tego pana Wellingtona?}{}{5}{}{100}{}
+{96}{Eee... gdzie ten Łen-del Łel-lin-kton?}{}{-4}{}{100}{}
+{97}{Żegnam więc...}{}{5}{}{0}{}
+{98}{E:}{}{-4}{}{0}{}
+{100}{[Bramkarz patrzy na ciebie z niedowierzaniem.] Proszę pani! Jakbym miał pani powiedzieć, gdzie mieszka szanowny pan Wellington! Proszę uszanować jego życzenia i prywatność. Muszę prosić panią o opuszczenie terenu...}{[Bramkarz patrzy na ciebie z niedowierzaniem.] Proszę pani! Jakbym miał pani powiedzieć, gdzie mieszka szanowny pan Wellington! Proszę uszanować jego życzenia i prywatność. Muszę prosić panią o opuszczenie terenu...}{}{}{}{ru 2213}
+{101}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,339 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Panie, dopiero co udało mi się przeżyć straszliwą katastrofę sterowca!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{3}{Eee... ja dopiero być w strasznym rozbiciu latającego statku!}{}{-4}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{4}{Posterunkowy! Jacyś bandyci blokują most!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{5}{Chyba źle słyszę. Mówiłeś coś do mnie?}{}{5}{re-40, ch9}{530}{re50}
+{6}{Szanowny panie, czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{13}{}
+{7}{Witaj ponownie, posterunkowy, miło mi. Czy masz dla mnie chwilę?}{}{5}{me 1, re 41}{23}{}
+{8}{Proszę wybaczyć, jeśli razi pana moja obecność tutaj.}{}{5}{re -40}{398}{}
+{9}{Zechciej zwracać się do mnie z szacunkiem, panie.}{}{5}{re-40, sk2 4}{540}{re45}
+{10}{Eee. Ja mieć mało rozumu.}{}{-4}{me 0}{306}{}
+{11}{Hej! Posterunkowy!}{}{-4}{me 1}{294}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{Jestem posterunkowy Owens... pilnuję tu porządku i przestrzegania prawa. W czym mogę pomóc?}{Jestem posterunkowy Owens... pilnuję tu porządku i przestrzegania prawa. W czym mogę pomóc?}{}{}{}{}
+{14}{Jeśli możesz mi poświęcić chwilę czasu, to mam kilka pytań.}{}{5}{}{35}{}
+{15}{Podobno masz kłopot ze swoją maszyną parową.}{}{5}{gf1017 1, qb1035 2}{245}{}
+{16}{Szanowny panie, na twoim moście nie ma już bandytów.}{}{5}{gf1016 1, gf1015 0}{125}{}
+{17}{Szanowny panie, na twoim moście nie ma już bandytów}{}{5}{gf1016 1, gf1015 1}{125}{}
+{18}{Szanowny panie, na twoim moście nie ma już bandytów}{}{5}{gf1016 0, gf1015 1}{125}{}
+{19}{Muszę ci coś powiedzieć, panie.}{}{5}{}{430}{}
+{20}{Posterunkowy! Jacyś bandyci blokują most!}{}{5}{qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{21}{E:}{}{5}{}{0}{}
+{23}{Naturalnie.}{Ach... witaj ponownie, przyjaciółko. W czym mogę ci pomóc?}{}{}{}{}
+{24}{Mam kilka pytań.}{}{5}{}{35}{}
+{25}{Muszę ci o czymś powiedzieć.}{}{5}{}{430}{}
+{26}{Porozmawiajmy o usunięciu tych bandytów, o których wspominałeś.}{}{5}{lf1 1, lf2 0, qu1032 1,gf1016 0}{115}{}
+{27}{Most jest już odblokowany.}{}{5}{gf1016 1, gf1015 0, qb1032 2, lf30 0}{125}{}
+{28}{Most jest już odblokowany.}{}{5}{gf1016 1, gf1015 1, qb1032 2, lf30 0}{125}{}
+{29}{Most jest już odblokowany.}{}{5}{gf1016 0, gf1015 1, qb1032 2, lf30 0}{125}{}
+{30}{Podobno masz kłopot ze swoją maszyną parową.}{}{5}{lf4 0, gf1017 1, qb1035 2}{245}{}
+{31}{Chcę porozmawiać o naprawieniu twojej maszyny parowej.}{}{5}{lf4 1, qu1035 1, ni5605}{255}{}
+{32}{Mam tu element potrzebny do naprawienia twojej maszyny parowej.}{}{5}{lf4 1, lf5 0, in 5605, qb1035 2}{265}{}
+{33}{Mogę sprzedać ci element potrzebny do naprawy maszyny parowej.}{}{5}{lf5 1, in 5605, qb1035 2}{287}{}
+{34}{E:}{}{5}{}{0}{}
+{35}{Naturalnie... proszę bardzo.}{Naturalnie... proszę bardzo.}{}{}{}{}
+{36}{Co możesz mi powiedzieć o tym miejscu?}{}{5}{}{45}{}
+{37}{Czy wiesz coś o ołtarzu w górach?}{}{5}{gf2128 1, lf9 0}{185}{lf 9 1}
+{38}{Czy możesz mi powiedzieć cokolwiek o tym pierścieniu?}{}{5}{ss -1, lf8 0}{175}{lf8 1}
+{39}{Powiedz mi - gdzie leży Tarant?}{}{5}{gf1100 1, lf7 0}{71}{mm 21, lf7 1}
+{41}{E:}{}{5}{}{0}{}
+{45}{Oczywiście. To Zamglone Wzgórza, miasteczko na wskroś górnicze. Jak na miasto jest dość stare, ale mamy tu większość rzeczy, których człowiek może potrzebować.}{Oczywiście. To Zamglone Wzgórza, miasteczko na wskroś górnicze. Jak na miasto jest dość stare, ale mamy tu większość rzeczy, których człowiek może potrzebować.}{}{}{}{}
+{46}{Co się wydobywa w tutejszych kopalniach?}{}{5}{rp-1047}{65}{}
+{47}{Jakie sklepy i punkty usługowe są w tym mieście?}{}{5}{}{55}{}
+{48}{Kto tu rządzi?}{}{5}{}{60}{}
+{49}{Którędy można najszybciej opuścić miasto?}{}{5}{ lf2 0, gf1016 0, qu1032 0}{75}{}
+{50}{E:}{}{5}{}{0}{}
+{55}{Zwykłe rzeczy... kowal, sklep wielobranżowy, gospoda z pubem. Jeśli potrzebujesz leczenia, stary doktor Roberts ci pomoże. Znajdziesz go tuż na północ stąd...}{Zwykłe rzeczy... kowal, sklep wielobranżowy, gospoda z pubem. Jeśli potrzebujesz leczenia, stary doktor Roberts ci pomoże. Znajdziesz go tuż na północ stąd...}{}{}{}{}
+{56}{Rozumiem. Co jest wydobywane w tutejszych kopalniach?}{}{5}{rp-1047}{65}{}
+{57}{Kto tu rządzi?}{}{5}{}{60}{}
+{58}{Którędy można najszybciej opuścić miasto?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{59}{E:}{}{5}{}{0}{}
+{60}{Cóż, jestem niejako posterunkowym i burmistrzem zarazem... można powiedzieć, że to do mnie należy się zwracać.}{Cóż, jestem niejako posterunkowym i burmistrzem zarazem... można powiedzieć, że to do mnie należy się zwracać.}{}{}{}{}
+{61}{Jakie sklepy i punkty usługowe są w tym mieście?}{}{5}{}{55}{}
+{62}{Co się w zasadzie tutaj wydobywa?}{}{5}{rp-1047}{65}{}
+{63}{Którędy można najszybciej opuścić miasto?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{64}{E:}{}{5}{}{0}{}
+{65}{Głównie wydobywa się rudy, choć i tego ostatnio coraz mniej. Przed laty stara kopalnia srebra Bessie Toone zapewniała Zamglonym Wzgórzom niemały dochód. Żyła się wyczerpała, a wraz z nią podupadł miejscowy handel... dziś ze starej Bessie wydobywa się tylko rudę żelaza...}{Głównie wydobywa się rudy, choć i tego ostatnio coraz mniej. Przed laty stara kopalnia srebra Bessie Toone zapewniała Zamglonym Wzgórzom niemały dochód. Żyła się wyczerpała, a wraz z nią podupadł miejscowy handel... dziś ze starej Bessie wydobywa się tylko rudę żelaza...}{}{}{}{}
+{66}{Gdzie leży stara kopalnia srebra Bessie Toone?}{}{5}{}{140}{}
+{67}{Kim była Bessie Toone?}{}{5}{}{150}{}
+{68}{Kto jest teraz właścicielem kopalni?}{}{5}{}{160}{}
+{69}{E:}{}{5}{}{0}{}
+{71}{Oczywiście... to jedno z największych miast w Arcanum. Pokażę ci, gdzie się znajduje... [Zaznacza miasto na twojej mapie.]}{Oczywiście... to jedno z największych miast w Arcanum. Pokażę ci, gdzie się znajduje... [Zaznacza miasto na twojej mapie.]}{}{}{}{}
+{72}{Dziękuję. Czy mogę zadać ci jeszcze parę pytań?}{}{5}{}{23}{}
+{73}{Rozumieć siem. Ja zadać pytanie?}{}{-4}{}{294}{}
+{75}{Taak... cóż, sytuacja jest kłopotliwa. Widzisz, na wschód od miasta jest tylko jeden most i właśnie ten most blokuje teraz grupa bandytów...}{Taak... cóż, sytuacja jest kłopotliwa. Widzisz, na wschód od miasta jest tylko jeden most i właśnie ten most blokuje teraz grupa bandytów...}{}{}{}{}
+{76}{Kontynuuj, proszę...}{}{5}{}{80}{}
+{80}{Budujemy drugi most dalej w dół rzeki, ale bandyci każą każdemu, kto przechodzi przez istniejący most, płacić wysoką opłatę. Nie muszę dodawać, że mieszkańcy nie są zadowoleni.}{Budujemy drugi most dalej w dół rzeki, ale bandyci każą każdemu, kto przechodzi przez istniejący most, płacić wysoką opłatę. Nie muszę dodawać, że mieszkańcy nie są zadowoleni.}{}{}{}{}
+{81}{Dlaczego dotąd nic z tym nie zrobiłeś, posterunkowy?}{}{5}{}{90}{}
+{82}{Kim są ci bandyci?}{}{5}{}{95}{}
+{83}{To trudna sytuacja. Może będę w stanie ci pomóc?}{}{5}{}{100}{}
+{84}{Wygląda na to, że masz poważny problem. Nie będę ci więc przeszkadzać.}{}{5}{}{0}{}
+{90}{Eee... no cóż... ja, hm... miałem wiele innych spraw na głowie... eee, oczywiście planuję zająć się nimi, jak tylko będzie to po ludzku możliwe...}{Eee... no cóż... ja, hm... miałem wiele innych spraw na głowie... eee, oczywiście planuję zająć się nimi, jak tylko będzie to po ludzku możliwe...}{}{}{}{}
+{91}{Nie wątpię, że jesteś bardzo zajęty. Może mogę w czymś pomóc?}{}{5}{}{100}{}
+{92}{Kim są ci bandyci?}{}{5}{}{95}{}
+{93}{Jesteś najbardziej tchórzliwym posterunkowym, jakiego zdarzyło mi się widzieć w całym życiu.}{}{5}{}{130}{re -5}
+{94}{E:}{}{5}{}{0}{}
+{95}{To jakieś szumowiny, pojawili się w mieście niedawno. Ja... eee... zajmę się nimi, eee... jutro, jak już skończę z tym... no... innym pilnym zadaniem...}{To jakieś szumowiny, pojawili się w mieście niedawno. Ja... eee... zajmę się nimi, eee... jutro, jak już skończę z tym... no... innym pilnym zadaniem...}{}{}{}{}
+{96}{Z pewnością jesteś bardzo zajęty. Może mogę ci pomóc?}{}{5}{}{100}{}
+{97}{Lepiej by ci szło, gdybyś przestał drżeć ze strachu.}{}{5}{}{130}{re -5}
+{98}{E:}{}{5}{}{0}{}
+{100}{Naprawdę? To znaczy... nie to, żebym potrzebował pomocy... ale wyglądasz na odpowiednią osobę do tego zadania... zawsze myślałem o zatrudnieniu zastępcy. Dobrze! Jeśli chcesz, jestem gotów dać ci szansę.}{Naprawdę? To znaczy... nie to, żebym potrzebował pomocy... ale wyglądasz na odpowiednią osobę do tego zadania... zawsze myślałem o zatrudnieniu zastępcy. Dobrze! Jeśli chcesz, jestem gotów dać ci szansę.}{}{}{}{}
+{101}{Usunięcie tych bandytów będzie dla mnie zaszczytem. Jaka czeka mnie zapłata?}{}{5}{}{105}{}
+{102}{Doskonale! A to, że jesteś tchórzem, pozostanie między nami!}{}{5}{}{130}{re -5}
+{105}{Jesteś amatorem, ale za wykonanie zadania mogę chyba zaoferować ci 50 sztuk złota.}{Jesteś amatorką, ale za wykonanie zadania mogę chyba zaoferować ci 50 sztuk złota.}{}{}{}{lf1 1, qu1032 1}
+{106}{Zgoda.}{}{5}{}{120}{qu1032 2, lf2 1}
+{107}{To twoje wynagrodzenie? W końcu to JA wykonuję twoją robotę...}{}{5}{}{130}{re -5}
+{108}{Interesująca propozycja. Rozważę ją. Jeszcze jedno...}{}{5}{}{23}{}
+{110}{Rozumiem. Wynagrodzenie nadal wynosi 50 sztuk złota. Zgoda?}{Rozumiem. Wynagrodzenie nadal wynosi 50 sztuk złota. Zgoda?}{}{}{}{}
+{111}{Zgoda.}{}{5}{}{120}{qu1032 2}
+{112}{Być może. Jeszcze jedno...}{}{5}{}{23}{}
+{115}{Powiedziałem ci już o bandytach i złożyłem ofertę. Czy zajmiesz się nimi za 50 sztuk złota?}{Powiedziałem ci już o bandytach i złożyłem ofertę. Czy zajmiesz się nimi za 50 sztuk złota?}{}{}{}{}
+{116}{Zgoda.}{}{5}{}{120}{qu1032 2}
+{117}{Być może. Jeszcze jedno...}{}{5}{}{23}{}
+{120}{Świetnie! Liczę, że szybko sobie z nimi poradzisz! Przyjdź do mnie, kiedy rozwiążesz już nasz problem...}{Świetnie! Liczę, że szybko sobie z nimi poradzisz! Przyjdź do mnie, kiedy rozwiążesz już nasz problem...}{}{}{}{}
+{121}{Wrócę tu, kiedy już uporam się z zadaniem.}{}{5}{}{0}{}
+{125}{Świetna robota! Oto twoje 50 sztuk złota za wykonanie zadania!}{Świetna robota! Oto twoje 50 sztuk złota za wykonanie zadania!}{}{}{}{$$ 50, qu1032 4, lf30 1}
+{126}{Dziękuję. Mam jeszcze drobną sprawę...}{}{5}{}{23}{}
+{127}{Wielkie dzięki. Czas na mnie.}{}{5}{}{0}{}
+{130}{Co? Obrażasz mnie? Nie pozwolę się obrażać t-t-takim jak t-t-y...}{Co? Obrażasz mnie? Nie pozwolę się obrażać t-t-takim jak t-t-y...}{}{}{}{}
+{131}{Jesteś żałosny, przynosisz wstyd swojej odznace.}{}{5}{}{}{co, fl 135}
+{132}{Tylko żartuję. Jaka czeka mnie nagroda za "zaopiekowanie" się nimi?}{}{5}{}{105}{}
+{133}{Ha! Tylko się z tobą droczę! Kim są ci degeneraci?}{}{5}{}{95}{}
+{134}{E:}{}{5}{}{0}{}
+{135}{P-p-p-pożałujesz t-t-tego! B-b-b-broń się!}{P-p-p-pożałujesz t-t-tego! B-b-b-broń się!}{}{}{}{}
+{140}{Stara kopalnia Bessie leży tuż na zachód od miasta, a potem kawałek na północ. Ludzie rzadko już tam chodzą... Mieszkańcy Zamglonych Wzgórz zawsze byli nieco przesądni w sprawie starej Bessie...}{Stara kopalnia Bessie leży tuż na zachód od miasta, a potem kawałek na północ. Ludzie rzadko już tam chodzą... Mieszkańcy Zamglonych Wzgórz zawsze byli nieco przesądni w sprawie starej Bessie...}{}{}{}{}
+{141}{A to dlaczego? Kim była Bessie Toone?}{}{5}{}{150}{}
+{142}{Kto jest właścicielem kopalni?}{}{5}{}{160}{}
+{143}{E:}{}{5}{}{0}{}
+{150}{Bessie Toone? Starsza kobieta, która kiedyś tu mieszkała. Była właścicielką kopalni srebra. Naprawdę dziwna starsza pani...}{Bessie Toone? Starsza kobieta, która kiedyś tu mieszkała. Była właścicielką kopalni srebra. Naprawdę dziwna starsza pani...}{}{}{}{}
+{151}{Dziwna? Dlaczego?}{}{5}{}{153}{}
+{153}{Ludzie mawiają, że nigdy nie spała i robiła zapiekankę pasterską z ryjówek... typowe miejskie plotki. Ktoś mówił, że stary Zeph Yeats dostał czyraków na tyłku, kiedy usiadł na jej kanapie...}{Ludzie mawiają, że nigdy nie spała i robiła zapiekankę pasterską z ryjówek... typowe miejskie plotki. Ktoś mówił, że stary Zeph Yeats dostał czyraków na tyłku, kiedy usiadł na jej kanapie...}{}{}{}{}
+{154}{Rozumiem. I to wszystko?}{}{5}{}{156}{}
+{156}{Nie. Kiedy złoże w kopalni zaczęło się wyczerpywać, chyba naprawdę postradała rozum. Któregoś dnia poszła tam, zwolniła wszystkich górników i zeszła w głąb kopalni. Podobno nigdy więcej jej nie widziano...}{Nie. Kiedy złoże w kopalni zaczęło się wyczerpywać, chyba naprawdę postradała rozum. Któregoś dnia poszła tam, zwolniła wszystkich górników i zeszła w głąb kopalni. Podobno nigdy więcej jej nie widziano...}{}{}{}{gf2574 1}
+{157}{Dziwna historia. Kto jest teraz właścicielem kopalni?}{}{5}{}{160}{}
+{158}{E:}{}{5}{}{0}{}
+{160}{Nie jestem pewien... Przypuszczam, że teraz należy do jej syna, Percivala Toone.}{Nie jestem pewien... Przypuszczam, że teraz należy do jej syna, Percivala Toone.}{}{}{}{}
+{161}{Wielkie dzięki. Czy mogę zadać ci jeszcze parę pytań?}{}{5}{}{35}{}
+{162}{Gdzie mieszka ten Percival Toone?}{}{5}{}{520}{}
+{164}{E:}{}{5}{}{0}{}
+{165}{Wielkie nieba! Masz na myśli sterowiec IFS Zefir? Wydawało mi się, że zeszłej nocy coś słyszałem... gdzie to się wydarzyło?}{Wielkie nieba! Masz na myśli sterowiec IFS Zefir? Wydawało mi się, że zeszłej nocy coś słyszałem... gdzie to się wydarzyło?}{}{}{}{}
+{166}{Tuż stąd pod górę. Radzę zabrać ze sobą koronera.}{}{5}{}{225}{}
+{167}{Eee... w tamtą stronę... [Wskazujesz.]}{}{-4}{}{225}{}
+{175}{Hmm. Wygląda dość ozdobnie. Nie mnie o to pytać. Może spróbuj u handlarza osobliwościami, Ristezze... ma w mieście sklep.}{Hmm. Wygląda dość ozdobnie. Nie mnie o to pytać. Może spróbuj u handlarza osobliwościami, Ristezze... ma w mieście sklep.}{}{}{}{ru 2030}
+{176}{Dziękuję. Czy mogę zadać ci jeszcze kilka pytań?}{}{5}{}{35}{}
+{177}{E:}{}{5}{}{0}{}
+{185}{Dziwna sprawa. Należy to do miejscowej grupy wyznaniowej zwanej Panarii. Chyba sądzą, że ma się tu wydarzyć coś dziwnego, więc wciąż chodzą tam na to czekać.}{Dziwna sprawa. Należy to do miejscowej grupy wyznaniowej zwanej Panarii. Chyba sądzą, że ma się tu wydarzyć coś dziwnego, więc wciąż chodzą tam na to czekać.}{}{}{}{}
+{186}{Czy sterowiec spadający w płomieniach pasowałby do tej przepowiedni?}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
+{187}{W co właściwie wierzą ci Panarii?}{}{5}{pa 6409}{190}{}
+{188}{W co właściwie wierzą ci Panarii?}{}{5}{pa -6409}{195}{}
+{189}{E:}{}{1}{}{0}{}
+{190}{[Spogląda na Virgila, jakby dopiero teraz go dostrzegł.] Myślę, że twój towarzysz z Panarii wie o tym o wiele więcej. Czemu go nie spytasz?}{[Spogląda na Virgila, jakby dopiero teraz go dostrzegł.] Myślę, że twój towarzysz z Panarii wie o tym o wiele więcej. Czemu go nie spytasz?}{}{}{}{}
+{191}{Dziękuję. Czy mogę zadać ci jeszcze kilka pytań?}{}{5}{}{35}{}
+{192}{Tak zrobię. Do widzenia.}{}{5}{}{0}{}
+{195}{Dziwni ci Panarii. Wierzą w najróżniejsze rzeczy... w elfich bogów i tym podobne. Sam niewiele o tym wiem. }{Dziwni ci Panarii. Wierzą w najróżniejsze rzeczy... w elfich bogów i tym podobne. Sam niewiele o tym wiem. }{}{}{}{}
+{197}{Czy mają tu gdzieś w pobliżu świątynię?}{}{5}{}{215}{}
+{198}{E:}{}{5}{}{}{}
+{215}{Oficjalnej już nie mają. Być może w drodze do miasta zauważyłeś dużą świątynię, ale teraz służy nam ona za ratusz w Zamglonych Wzgórzach. Może kiedyś była świątynią Panarii, lecz nikt tu nie pamięta, kiedy to było...}{Oficjalnej już nie mają. Być może w drodze do miasta zauważyłaś dużą świątynię, ale teraz służy nam ona za ratusz w Zamglonych Wzgórzach. Może kiedyś była świątynią Panarii, lecz nikt tu nie pamięta, kiedy to było...}{}{}{}{}
+{216}{To ciekawe. Jeszcze kilka pytań...}{}{5}{}{35}{}
+{217}{E:}{}{5}{}{0}{}
+{225}{O nie! A miejscowy chirurg? Czy są jeszcze inni ocaleni?}{O nie! A miejscowy chirurg? Czy są jeszcze inni ocaleni?}{}{}{}{}
+{226}{Nie. Wygląda na to, że los oszczędził tylko mnie.}{}{5}{}{230}{gf1005 1}
+{227}{Hmm... być może. Musisz udać się na miejsce katastrofy i sprawdzić to.}{}{5}{}{235}{}
+{228}{Ta... tylko ja żyć...}{}{-4}{}{230}{gf1005 1}
+{229}{Nie wiem... może powinieneś sprawdzić...}{}{-4}{}{235}{}
+{230}{Masz naprawdę szczęście. I dobrze trafiłeś! Jako miejscowy posterunkowy muszę podjąć działania! Trzeba jak najszybciej wysłać ludzi na miejsce katastrofy!}{Masz naprawdę szczęście. I dobrze trafiłaś! Jako miejscowy posterunkowy muszę podjąć działania! Trzeba jak najszybciej wysłać ludzi na miejsce katastrofy!}{}{}{}{}
+{231}{Tak, tak... Mam jeszcze kilka pytań...}{}{5}{}{35}{}
+{233}{Uch... dobrze. Ja mieć mało rozumu.... Ja potrzebować pomocy...}{}{-4}{}{306}{}
+{234}{E:}{}{-4}{}{0}{}
+{235}{Oczywiście, oczywiście... natychmiast! I dobrze trafiłeś! Jako miejscowy posterunkowy muszę podjąć działania! Zaraz wezwę ochotników!}{Oczywiście, oczywiście... natychmiast! I dobrze trafiłaś! Jako miejscowy posterunkowy muszę podjąć działania! Zaraz wezwę ochotników!}{}{}{}{}
+{236}{Dobra myśl. Jeszcze parę pytań...}{}{5}{}{35}{}
+{238}{Uch... dobrze. Ja mieć mało rozumu.... Ja potrzebować pomocy...}{}{-4}{}{306}{}
+{239}{E:}{}{-4}{}{0}{}
+{240}{O niebiosa! Ależ oczywiście, musimy tam natychmiast wysłać ochotników! }{O niebiosa! Ależ oczywiście, musimy tam natychmiast wysłać ochotników! }{}{}{}{}
+{241}{Tak, tak... Mam jednak jeszcze kilka pytań...}{}{5}{}{35}{}
+{242}{E:}{}{5}{}{0}{}
+{245}{Tak, rzeczywiście mamy z tym starym ustrojstwem drobny problem. Wygląda na to, że ktoś je unieruchomił, niszcząc jeden z niezbędnych elementów. A dokładniej koło zębate. Gdyby ktoś znalazł część zamienną...}{Tak, rzeczywiście mamy z tym starym ustrojstwem drobny problem. Wygląda na to, że ktoś je unieruchomił, niszcząc jeden z niezbędnych elementów. A dokładniej koło zębate. Gdyby ktoś znalazł część zamienną...}{}{}{}{qu1035 1}
+{246}{Być może mogę ci w tym pomóc.}{}{5}{ni 5605}{250}{}
+{247}{Czy może to coś takiego? [Pokazujesz mu Stare Koło Zębate.]}{}{5}{in 5605}{265}{}
+{248}{Przykra historia. Powodzenia!}{}{5}{}{0}{}
+{250}{Cudownie! Byłbym ci bardzo wdzięczny... Całe miasto cierpi, kiedy maszyna stoi w bezruchu. Jeśli ci się uda, w nagrodę otrzymasz ze skarbu miasta 100 złotych monet.}{Cudownie! Byłbym ci bardzo wdzięczny... Całe miasto cierpi, kiedy maszyna stoi w bezruchu. Jeśli ci się uda, w nagrodę otrzymasz ze skarbu miasta 100 złotych monet.}{}{}{}{lf4 1}
+{251}{Zgoda!}{}{5}{}{260}{qu1035 2}
+{252}{Hmm. Całkiem możliwe... Aha, jeszcze jedno...}{}{5}{}{23}{}
+{253}{E:}{}{1}{}{0}{}
+{255}{Bardzo się cieszę. Oferta 100 złotych monet nadal jest aktualna. Podejmiesz się zadania?}{Bardzo się cieszę. Oferta 100 złotych monet nadal jest aktualna. Podejmiesz się zadania?}{}{}{}{}
+{256}{Tak, rozwiążę ten problem.}{}{5}{}{260}{qu1035 2}
+{257}{Jeszcze do tego wrócimy. Mam pytanie...}{}{5}{}{23}{}
+{258}{E:}{}{1}{}{0}{}
+{260}{Będę czekał na pomyślne wieści od ciebie. Z góry bardzo dziękuję...}{Będę czekał na pomyślne wieści od ciebie. Z góry bardzo dziękuję...}{}{}{}{}
+{261}{Naturalnie. Jeszcze jeden drobiazg...}{}{5}{}{23}{}
+{262}{E:}{}{1}{}{0}{}
+{265}{Na boga, to dokładnie ta brakująca część, której szukaliśmy! Proponuję ci za nią 100 złotych monet. Co ty na to?}{Na boga, to dokładnie ta brakująca część, której szukaliśmy! Proponuję ci za nią 100 złotych monet. Co ty na to?}{}{}{}{}
+{266}{Zgoda!}{}{5}{}{290}{}
+{267}{Myślę, że jest warta trochę więcej...}{}{5}{}{270}{}
+{270}{Rozumiem. Co miałeś na myśli?}{Rozumiem. Co miałaś na myśli?}{}{}{}{}
+{271}{Myślę, że ta część jest warta co najmniej 110 monet.}{}{5}{ha 5}{278}{}
+{272}{Myślę, że ta część jest warta co najmniej 110 monet.}{}{5}{ha -4}{287}{}
+{273}{Nie oddam tej części za mniej niż 120 monet.}{}{5}{ha 6}{281}{}
+{274}{Nie oddam tej części za mniej niż 120 monet.}{}{5}{ha -5}{287}{}
+{275}{Bez tej części WSZYSCY cierpią. 130 i ani monety mniej.}{}{5}{ha 7}{284}{}
+{276}{Bez tej części WSZYSCY cierpią. 130 i ani monety mniej.}{}{5}{ha -6}{287}{}
+{278}{Hmm. To rzadki element. Zgoda!}{Hmm. To rzadki element. Zgoda!}{}{}{}{in 5605, $$ 110, qu1035 4}
+{279}{Wielkie dzięki. Jeszcze jedno...}{}{5}{}{23}{}
+{280}{E:}{}{5}{}{0}{}
+{281}{Umiesz się targować! Zgoda!}{Umiesz się targować! Zgoda!}{}{}{}{in 5605, $$ 120, qu1035 4}
+{282}{Wielkie dzięki. Jeszcze jedno...}{}{5}{}{23}{}
+{283}{E:}{}{5}{}{0}{}
+{284}{Dość wygórowana cena... ale... skoro tak ją argumentujesz... Zgoda!}{Dość wygórowana cena... ale... skoro tak ją argumentujesz... Zgoda!}{}{}{}{in 5605, $$ 130, qu1035 4}
+{285}{Wielkie dzięki. Jeszcze jedno...}{}{5}{}{23}{}
+{286}{E:}{}{5}{}{0}{}
+{287}{Nie zmienię zdania. 100 złotych monet.}{Nie zmienię zdania. 100 złotych monet.}{}{}{}{lf5 1}
+{288}{Zgoda.}{}{5}{}{290}{}
+{289}{Chyba nie dojdziemy do porozumienia. Żegnam pana.}{}{5}{}{0}{}
+{290}{A więc 100 złotych monet! Oto twoja zapłata.}{A więc 100 złotych monet! Oto twoja zapłata.}{}{}{}{in 5605, $$ 100, qu1035 4}
+{291}{Wielkie dzięki. Jeszcze kilka pytań, jeśli można...}{}{5}{}{23}{}
+{292}{E:}{}{5}{}{0}{}
+{294}{Ach... oczywiście. CZEGO POTRZEBUJESZ?}{Ach... oczywiście. CZEGO POTRZEBUJESZ?}{}{}{}{}
+{295}{Ja pozbyć się ludzi z mostu! Chcieć pieniędzy!}{}{-4}{gf1016 1, qb1032 2}{350}{}
+{296}{Ja znaleźć ładna rzecz! (Stare Koło Zębate)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{297}{Ja znaleźć metalowe ko-ło zę-bate...}{}{-4}{qu1035 2, in 5605, gf1017 1}{373}{}
+{298}{Ja trzeba pieniędzy!}{}{-4}{qu1032 0, qu1035 0}{321}{}
+{299}{Mnie trzeba dużo dużo pieniądze!}{}{-4}{qa1032 4, qu1035 0, ni 5605, lf6 0, gf1017 1}{359}{}
+{300}{Hej! Postrunkowy! Niedobre typy na moście!}{}{-4}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{321}{}
+{301}{Wiesz gdzie Ta-r-ran-t?}{}{-4}{gf1100 1, lf7 0}{420}{lf7 1, mm 21}
+{302}{Dwa głupie człeki martwe w gospodzie!}{}{-4}{gf2524 1, lf25 0}{490}{lf25 1}
+{303}{Śmierdzący facet chcieć, żebym ja dla niego obrabować bank!}{}{-4}{qa1059 1, qb1059 2}{500}{}
+{304}{Dżangyl Dżim chcieć, żebym ja popsuć maszyna.}{}{-4}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{305}{Ja chcieć bawić. Papa.}{}{-4}{}{0}{}
+{306}{Rozumiem. Postaram się używać bardzo małych słów...}{Rozumiem. Postaram się używać bardzo małych słów...}{}{}{}{}
+{307}{Ma-ałe?}{}{-4}{}{311}{}
+{308}{Ja nie lubić ciebie. Ty śmiesznie wyglądać.}{}{-4}{}{330}{re -10}
+{309}{Czas iść.}{}{-4}{}{0}{}
+{311}{To przykre. Jak mogę to wyrazić prostymi słowami? TO SĄ ZAMGLONE WZGÓRZA...}{To przykre. Jak mogę to wyrazić prostymi słowami? TO SĄ ZAMGLONE WZGÓRZA...}{}{}{}{}
+{312}{Uchhh...tak...}{}{-4}{}{316}{}
+{313}{Ty brzydko pachnieć.}{}{-4}{}{334}{re -10}
+{314}{Musi iść.}{}{-4}{}{0}{}
+{316}{MAMY KILKA SKLEPÓW, MOŻESZ W NICH KUPOWAĆ RZECZY. MAMY DOKTORA, ON LECZY RANY...}{MAMY KILKA SKLEPÓW, MOŻESZ W NICH KUPOWAĆ RZECZY. MAMY DOKTORA, ON LECZY RANY...}{}{}{}{}
+{317}{Ahaaa.}{}{-4}{}{321}{}
+{318}{Posterunkowy nieładny.}{}{-4}{}{338}{re -10}
+{319}{Papa.}{}{-4}{}{0}{}
+{321}{Hmm. Ten jegomość nie jest zbyt bystry... Ale może nam się przyda. Eee... posłuchaj. ŹLI LUDZIE NA MOŚCIE. ZRÓB, ŻEBY ICH NIE BYŁO, DOSTANIESZ PIENIĄDZE. Dobrze?}{Hmm. Ta dama nie jest zbyt bystra... Ale może nam się przyda. Eee... posłuchaj. ŹLI LUDZIE NA MOŚCIE. ZRÓB, ŻEBY ICH NIE BYŁO, DOSTANIESZ PIENIĄDZE. Dobrze?}{}{}{}{}
+{322}{Pieniądze! Duużo, duużo! Jak dużo?}{}{-4}{}{326}{}
+{323}{Ty nudny. Ja iść.}{}{-4}{}{0}{}
+{326}{Tak, tak... duużo! Dam ci całe 25 złotych monet!}{Tak, tak... duużo! Dam ci całe 25 złotych monet!}{}{}{}{}
+{327}{Hurra! Ja pozbyć się ludzi!}{}{-4}{}{347}{qu1032 2}
+{328}{Nie. Ja nie chcieć. Chcieć iść.}{}{-4}{}{0}{}
+{330}{Co? Idiota mnie obraża? Moja cierpliwość też ma granice...}{Co? Idiotka mnie obraża? Moja cierpliwość też ma granice...}{}{}{}{}
+{331}{Ja przepraszać. Ja słuchać teraz...}{}{-4}{}{311}{}
+{332}{Wyglądasz jak małpa z czerwona twarzy! Ha ha!}{}{-4}{}{}{co, fl 345}
+{334}{Jesteś szaleńcem? Ledwie potrafisz sklecić zdanie! Licz się ze słowami!}{Jesteś szalona? Ledwie potrafisz sklecić zdanie! Licz się ze słowami!}{}{}{}{}
+{335}{Ja przepraszać. Ja teraz słuchać...}{}{-4}{}{316}{}
+{336}{Ja słyszeć, twoja żona też śmierdzieć...}{}{-4}{}{}{co, fl 345}
+{338}{Głupcze! W TWOIM stanie umysłu masz jeszcze czelność mnie obrażać? Radzę ci już nic nie mówić!}{Głupia! W TWOIM stanie umysłu masz jeszcze czelność mnie obrażać? Radzę ci już nic nie mówić!}{}{}{}{}
+{339}{Ja przepraszać. Ja teraz słuchać...}{}{-4}{}{321}{}
+{340}{HA HA! Śmieszny człowiek robić śmieszna dźwięki! Głupie dźwięki!}{}{-4}{}{}{co, fl 345}
+{345}{Dość tego bełkotu! Moja cierpliwość też ma granice! Broń się, błaźnie!}{Dość tego bełkotu! Moja cierpliwość też ma granice! Broń się, błaźnie!}{}{}{}{}
+{347}{ŚWIETNIE! PRZYJDŹ DO MNIE, JAK ZROBISZ CO TRZEBA!  (On jest bezcenny...!)}{ŚWIETNIE! PRZYJDŹ DO MNIE, JAK ZROBISZ CO TRZEBA!  (Ona jest bezcenna...!)}{}{}{}{}
+{348}{Dobrze, pan posterunkowy!}{}{-4}{}{0}{}
+{350}{ŚWIETNA ROBOTA! PROSZĘ, TO DLA CIEBIE...}{ŚWIETNA ROBOTA! PROSZĘ, TO DLA CIEBIE...}{}{}{}{$$ 25, qu1032 4}
+{351}{Ha!}{}{-4}{}{354}{}
+{352}{Ja zmęczyć siem. Może wrócić później.}{}{-4}{}{0}{}
+{354}{DOBRY CHŁOPIEC! POGADAMY PÓŹNIEJ... MOŻE BĘDĘ MIAŁ DLA CIEBIE WIĘCEJ PRACY ZA PIENIĄDZE! (Trzeba go wykorzystać, ile się da...)}{DOBRA DZIEWCZYNKA! POGADAMY PÓŹNIEJ... MOŻE BĘDĘ MIAŁ DLA CIEBIE WIĘCEJ PRACY ZA PIENIĄDZE! (Trzeba ją wykorzystać, ile się da...)}{}{}{}{}
+{355}{No dobrze.}{}{-4}{}{0}{}
+{356}{Czekaj! Ja znaleźć ładna rzecz! (Stare Koło Zębate)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{359}{DOBRZE! MUSISZ ZNALEŹĆ METALOWE KOŁO ZĘBATE! (Pewnie nigdy tego nie zrozumie...)}{DOBRZE! MUSISZ ZNALEŹĆ METALOWE KOŁO ZĘBATE! (Pewnie nigdy tego nie zrozumie...)}{}{}{}{}
+{360}{Ko-ło zęę-batte?}{}{-4}{}{363}{}
+{361}{Nie. Musi iść.}{}{-4}{}{0}{}
+{363}{(Wiedziałem... ach... muszę mu pokazać zepsutą część...) TAK TO WYGLĄDA... DOBRZE?}{(Wiedziałem... ach... muszę jej pokazać zepsutą część...) TAK TO WYGLĄDA... DOBRZE?}{}{}{}{}
+{364}{Jak dużo pieniędzy?}{}{-4}{}{366}{}
+{365}{Ja idę.}{}{-4}{}{}{}
+{366}{DUŻO PIENIĘDZY! 50 ZŁOTYCH MONET! MNÓSTWO PIENIĘDZY!}{DUŻO PIENIĘDZY! 50 ZŁOTYCH MONET! MNÓSTWO PIENIĘDZY!}{}{}{}{}
+{367}{Tak! TAK! Pieniądze, pieniądze, PIENIĄDZE!}{}{-4}{}{369}{qu1035 2, lf6 1}
+{368}{Uchhh...Ja nie lubić. Iść sobie.}{}{-4}{}{0}{}
+{369}{TAK! PRZYNIEŚ TO, JAK ZNAJDZIESZ... DOBRZE?}{TAK! PRZYNIEŚ TO, JAK ZNAJDZIESZ... DOBRZE?}{}{}{}{}
+{370}{No dobrze.}{}{-4}{}{0}{}
+{373}{TAK! SZUKALIŚMY TEGO! PROSZĘ, TO TWOJE 50 SZTUK ZŁOTA!}{TAK! SZUKALIŚMY TEGO! PROSZĘ, TO TWOJE 50 SZTUK ZŁOTA!}{}{}{}{in 5605, $$ 50, qu1035 4}
+{374}{Pieniądze! Pieniądze! TAK!}{}{-4}{}{378}{}
+{375}{Nie. Ja lubić ko-ło zę-bate. Ja zatrzymać. Papa.}{}{-4}{}{0}{}
+{378}{BARDZO GRZECZNY CHŁOPIEC! MUSZĘ IŚĆ! PAPA! (Niewiarygodne...)}{BARDZO GRZECZNA DZIEWCZYNKA! MUSZĘ IŚĆ! PAPA! (Niewiarygodne...)}{}{}{}{}
+{379}{Papa, pan posterunkowy!}{}{-4}{}{0}{}
+{383}{Och, to ty. Ktoś dokonał sabotażu mostu w dole rzeki, a ty jesteś jedyną obcą osobą w okolicy. Radzę trzymać się z daleka, przyjacielu.}{Och, to ty. Ktoś dokonał sabotażu mostu w dole rzeki, a ty jesteś jedyną obcą osobą w okolicy. Radzę trzymać się z daleka, przyjaciółko.}{}{}{}{}
+{384}{Dlaczego uważasz, że to moja sprawka?}{}{5}{}{389}{}
+{385}{Nie podoba mi się twój ton, posterunkowy.}{}{5}{}{394}{re -5}
+{386}{Przykro mi, że tak uważasz. Odchodzę.}{}{5}{}{0}{}
+{387}{Czego? M-m-moost? Chyba już musi papa.}{}{-4}{}{0}{}
+{389}{Wystawiamy strażników, by uważali na złodziei, ale oni wszyscy byli na górnym moście, kiedy materiały zostały zniszczone. Nie mam dowodów, ale ty wydajesz się podejrzany.}{Wystawiamy strażników, by uważali na złodziei, ale oni wszyscy byli na górnym moście, kiedy materiały zostały zniszczone. Nie mam dowodów, ale ty wydajesz się podejrzana.}{}{}{}{}
+{390}{Jeszcze raz wskażesz na mnie palcem, a obetnę ci go.}{}{5}{}{394}{re -5}
+{391}{Przykro mi, że tak uważasz. Do widzenia.}{}{5}{}{0}{}
+{394}{M-m-myślisz, ż-że mnie p-p-przestraszysz? J-j-ja tu reprezentuję p-p-prawo...}{M-m-myślisz, ż-że mnie p-p-przestraszysz? J-j-ja tu reprezentuję p-p-prawo...}{}{}{}{}
+{395}{Zachowujesz się jak jąkający ślimak. Twoja żona bardziej mnie przeraża niż ty.}{}{5}{}{}{co, fl 135}
+{396}{E:}{}{5}{}{0}{}
+{398}{Jako miejski posterunkowy mam wiele cierpliwości, ale ciebie po prostu nie mogę już znieść...}{Jako miejski posterunkowy mam wiele cierpliwości, ale ciebie po prostu nie mogę już znieść...}{}{}{}{}
+{399}{Czy mogę zabrać chwilkę twojego cennego czasu, dobry panie?}{}{5}{}{407}{re +10}
+{400}{Mam już dość twojego paplania. Stawaj do walki!}{}{5}{}{}{co, fl 135}
+{403}{Widzę, że nie sposób zmienić twojego zdania. Bywaj.}{}{5}{}{0}{}
+{407}{No nie wiem... jesteś trochę denerwujący. Hmm. [Mierzy cię wzrokiem.] Cóż, wygląda na to, że znasz swoje miejsce, to dobry znak. Może jest jeszcze dla ciebie nadzieja, nawet jeśli jesteś tak zdegenerowaną i poślednią osobą...}{No nie wiem... jesteś trochę denerwująca. Hmm. [Mierzy cię wzrokiem.] Cóż, wygląda na to, że znasz swoje miejsce, to dobry znak. Może jest jeszcze dla ciebie nadzieja, nawet jeśli jesteś tak zdegenerowaną i poślednią osobą...}{}{}{}{}
+{408}{Dziękuję, panie. Doceniam twoją cierpliwość.}{}{5}{}{412}{re +10}
+{409}{Powiem raczej, że to TY jesteś utrapieniem, którego dłużej znosić nie mogę.}{}{5}{}{}{co, fl 135}
+{410}{Przykro mi, że tak uważasz. Czas na mnie.}{}{5}{}{0}{}
+{412}{Czego ode mnie chcesz?}{Czego ode mnie chcesz?}{}{}{}{}
+{413}{Mogę ci zadać pytanie?}{}{5}{}{23}{}
+{420}{Naturalnie... to jedno z największych miast w Arcanum. Pokażę ci gdzie się znajduje...[Zaznacza miasto na twojej mapie.]}{Naturalnie... to jedno z największych miast w Arcanum. Pokażę ci gdzie się znajduje...[Zaznacza miasto na twojej mapie.]}{}{}{}{}
+{421}{Dziękuję. Czy mogę ci zadać jeszcze kilka pytań?}{}{5}{}{23}{}
+{422}{Dobra. Może pytać więcej?}{}{-4}{}{294}{}
+{430}{O co chodzi?}{O co chodzi?}{}{}{}{}
+{431}{Ta straszna katastrofa sterowca nieomal kosztowała mnie życie. Coś potwornego.}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
+{432}{W gospodzie są dwa trupy!}{}{5}{gf2524 1, lf25 0}{440}{lf25 1}
+{433}{Jakub Bens poprosił mnie o obrabowanie dla niego banku!}{}{5}{qa1059 1, qb1059 2, lf26 0}{450}{lf26 1}
+{434}{Jongle Dunne chce ode mnie zniszczenia twojej maszyny parowej.}{}{5}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{439}{Właściwie nic do ciebie nie mam. Bywaj.}{}{5}{}{0}{}
+{440}{[Wygląda na nieco wstrząśniętego.] C-c-c-cóż, hm, przewija się tu sporo włóczęgów, eee, ja... staram się nie mieszać w takie sprawy, rozumiesz....}{[Wygląda na nieco wstrząśniętego.] C-c-c-cóż, hm, przewija się tu sporo włóczęgów, eee, ja... staram się nie mieszać w takie sprawy, rozumiesz....}{}{}{}{}
+{441}{Rozumiem... chcę cię jeszcze o coś spytać.}{}{5}{}{430}{}
+{442}{Jesteś strasznym tchórzem, prawda posterunkowy?}{}{5}{}{470}{re-10}
+{443}{K:}{}{1}{}{35}{}
+{449}{E:}{}{1}{}{0}{}
+{450}{To, hm, n-n-n-naprawdę n-n-nie moja dziedzina... Może porozmawiaj o tym z doktorem Robertsem. On może wiedzieć, co robić... t-t-t-tak, właśnie, porozmawiaj z doktorem Robertsem.}{To, hm, n-n-n-naprawdę n-n-nie moja dziedzina... Może porozmawiaj o tym z doktorem Robertsem. On może wiedzieć, co robić... t-t-t-tak, właśnie, porozmawiaj z doktorem Robertsem.}{}{}{}{}
+{451}{Rozumiem...chcę jeszcze cię o coś spytać.}{}{5}{}{430}{}
+{452}{Jesteś niewiarygodnie żałosny.}{}{5}{}{470}{re-10}
+{453}{K:}{}{1}{}{35}{}
+{459}{E:}{}{1}{}{0}{}
+{460}{Zajmę się tą sprawą! Naślę swoich ludzi, aby porozmawiali z tym zwariowanym czarodziejem... może wystawię też straże w świątyni...}{Zajmę się tą sprawą! Naślę swoich ludzi, aby porozmawiali z tym zwariowanym czarodziejem... może wystawię też straże w świątyni...}{}{}{}{al+15}
+{461}{Jest jeszcze coś, o co chcę cię spytać.}{}{5}{}{430}{}
+{462}{K:}{}{5}{}{35}{}
+{463}{Dobra. Może jeszcze coś mówić więcej?}{}{-4}{}{294}{}
+{469}{E:}{}{1}{}{0}{}
+{470}{Co? Obrażasz mnie? Nie pozwolę się obrażać t-t-takim jak t-t-y...}{Co? Obrażasz mnie? Nie pozwolę się obrażać t-t-takim jak t-t-y...}{}{}{}{}
+{471}{Oczywiście, proszę wybaczyć mi mój brak ogłady.}{}{5}{}{480}{re+5}
+{472}{Tacy jak ja za chwilę porządnie cię stłuką.}{}{5}{}{0}{co, fl 135}
+{479}{E:}{}{1}{}{0}{}
+{480}{N-n-no d-d-dobrze już...}{N-n-no d-d-dobrze już...}{}{}{}{}
+{481}{Jest jeszcze coś, o co chcę cię spytać.}{}{5}{}{430}{}
+{482}{K:}{}{1}{}{35}{}
+{489}{E:}{}{1}{}{0}{}
+{490}{[Wygląda na nieco wstrząśniętego.] C-c-c-cóż, hm, przewija się tu sporo włóczęgów, eee, ja... staram się nie mieszać w takie sprawy, rozumiesz.... nie, chyba nie... JA WAŻNY CZŁOWIEK. JA NIE MAM CZASU NA TWOJE KŁOPOTY.}{[Wygląda na nieco wstrząśniętego.] C-c-c-cóż, hm, przewija się tu sporo włóczęgów, eee, ja... staram się nie mieszać w takie sprawy, rozumiesz.... nie, chyba nie... JA WAŻNY CZŁOWIEK. JA NIE MAM CZASU NA TWOJE KŁOPOTY.}{}{}{}{}
+{491}{Dobra. Mogę jeszcze coś mówić więcej?}{}{-4}{}{294}{}
+{499}{E:}{}{1}{}{0}{}
+{500}{To, hm, n-n-n-naprawdę n-n-nie moja dziedzina... Może porozmawiaj o tym z doktorem Robertsem. On może wiedzieć, co robić... t-t-t-tak, właśnie, porozmawiaj z doktorem Robertsem.}{To, hm, n-n-n-naprawdę n-n-nie moja dziedzina... Może porozmawiaj o tym z doktorem Robertsem. On może wiedzieć, co robić... t-t-t-tak, właśnie, porozmawiaj z doktorem Robertsem.}{}{}{}{}
+{503}{Dobra. Może jeszcze coś mówić więcej?}{}{1}{}{294}{}
+{509}{E:}{}{1}{}{0}{}
+{515}{[Patrzy na ciebie z jawną wrogością w oczach.] Hervor powiedział mi, co zrobiłeś. Gdybym miał świadka zdolnego do składania zeznań, wsadziłbym cię teraz do więzienia za zniszczenie naszej maszyny parowej. Masz szczęście, że Hervor się na świadka nie nadaje. Radzę ci zostawić mnie w spokoju, psie, nim znajdę powód, by cię aresztować.}{[Patrzy na ciebie z jawną wrogością w oczach.] Hervor powiedział mi, co zrobiłaś. Gdybym miał świadka zdolnego do składania zeznań, wsadziłbym cię teraz do więzienia za zniszczenie naszej maszyny parowej. Masz szczęście, że Hervor się na świadka nie nadaje. Radzę ci zostawić mnie w spokoju, psie, nim znajdę powód, by cię aresztować.}{}{}{}{al-10}
+{516}{Jak dalej będziesz tak kłapał wargami, oderwę ci je.}{}{5}{sk2 10}{394}{re-5}
+{517}{Jak ty dalej niedobry dla mnie, ja cię pobiję.}{}{-4}{sk2 10}{394}{re-5}
+{518}{Jeśli naprawdę tak uważasz, to chyba już sobie pójdę.}{}{5}{}{0}{}
+{519}{Ja teraz iść.}{}{-4}{}{0}{}
+{520}{Mieszka nieopodal kopalni. Nie da się tam nie trafić.}{Mieszka nieopodal kopalni. Nie da się tam nie trafić.}{}{}{}{}
+{521}{Wielkie dzięki. Czy mogę zadać jeszcze parę pytań?}{}{5}{}{35}{}
+{529}{E:}{}{1}{}{0}{}
+{530}{Och... nie, ja, tego, myślałem, no... po prostu myślałem, że... akhem, czym mogę służyć, dobry panie?}{Och... nie, ja, tego, myślałem, no... po prostu myślałem, że... akhem, czym mogę służyć, dobra pani?}{}{}{}{}
+{531}{Panie, dopiero co udało mi się przeżyć straszliwą katastrofę sterowca!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{532}{Jacyś bandyci blokują most!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{533}{Szanowny panie, czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{13}{}
+{534}{Mam kilka pytań...}{}{5}{}{35}{}
+{539}{E:}{}{1}{}{0}{}
+{540}{[Zaczyna się lekko pocić.] Tak, oczywiście, przepraszam, panie! Nie trzeba być niegrzecznym, prawda? Nie chcę żadnych kłopotów...}{[Zaczyna się lekko pocić.] Tak, oczywiście, przepraszam, pani! Nie trzeba być niegrzecznym, prawda? Nie chcę żadnych kłopotów...}{}{}{}{}
+{541}{Panie, dopiero co udało mi się przeżyć straszliwą katastrofę sterowca!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{542}{Jacyś bandyci blokują most!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{543}{Szanowny panie, czy mogę zapytać, kim pan jest?}{}{5}{me 0, re 41}{13}{}
+{544}{Mam kilka pytań...}{}{5}{}{35}{}
+{545}{Za późno, ty psie! Żądam satysfakcji! [Policzkujesz go.]}{}{5}{}{0}{co, fl 135}
+{549}{E:}{}{1}{}{0}{}
+

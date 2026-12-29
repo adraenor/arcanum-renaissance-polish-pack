@@ -1,0 +1,49 @@
+{1}{G: 1 43, 2 43, 3 43, 5 43, 6 43, 7 54}{G: 1 43, 2 43, 3 43, 5 43, 6 43, 7 54}{}{}{}{}
+{2}{Co to za miejsce?}{}{5}{qb1020 3}{10}{}
+{3}{Chcę się zobaczyć z M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{4}{Co to za miejsce?}{}{-4}{qb1020 3}{10}{}
+{5}{Ja tu do Mini Grad.}{}{-4}{qu1020 4}{19}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Nie powinno cię tu być. Sugeruję, byś natychmiast odszedł.}{Nie powinno cię tu być. Sugeruję, byś natychmiast odeszła.}{}{}{}{}
+{11}{Sugeruję, żebyś sczezł.}{}{5}{}{0}{fl 34 ,co}
+{12}{Ja cię zabić!}{}{-4}{}{0}{fl 34 ,co}
+{16}{No to chyba lepiej będzie, jak sobie pójdę.}{}{5}{}{0}{}
+{17}{Ja teraz iść.}{}{-4}{}{0}{}
+{19}{Znasz procedurę. Gdzie twój amulet, Molochaninie?}{Znasz procedurę. Gdzie twój amulet, Molochanko?}{}{}{}{gf1085 1}
+{20}{Oto on. [Pokaż mu Amulet Ręki Molochańskiej.]}{}{5}{in2807}{25}{}
+{21}{Nie mam go przy sobie.}{}{5}{}{29}{re -5}
+{22}{Tu jest. [Pokaż mu Amulet Ręki Molochańskiej.]}{}{-4}{in2807}{25}{}
+{23}{Nie mieć go. Tutaj.}{}{-4}{}{29}{re -5}
+{25}{Możesz wejść.}{Możesz wejść.}{}{}{}{lf2 1, gf2541 1}
+{26}{A:}{}{5}{}{0}{}
+{27}{Baldzio dziękować.}{}{-4}{}{0}{}
+{29}{[Mruży oczy i przygląda ci się.] Nigdy już tu nie przychodź bez amuletu. Następnym razem, gdy tak zrobisz, uznamy cię za oszusta i zabijemy, psie.}{[Mruży oczy i przygląda ci się.] Nigdy już tu nie przychodź bez amuletu. Następnym razem, gdy tak zrobisz, uznamy cię za oszusta i zabijemy, suko.}{}{}{}{lf3 1}
+{30}{Więc ja po prostu uznam cię za trupa.}{}{5}{}{0}{fl 34 ,co}
+{31}{Ja cię zabić!}{}{-4}{}{0}{fl 34 ,co}
+{32}{Dziękuję za ostrzeżenie.}{}{5}{}{0}{}
+{33}{Dobra. Paaa.}{}{-4}{}{0}{}
+{34}{I:}{I:}{}{}{}{}
+{35}{Możesz wejść.}{Możesz wejść.}{}{}{}{}
+{36}{Tym razem masz amulet, czyż nie?}{Tym razem masz amulet, czyż nie?}{}{}{}{}
+{37}{Oto on. [Pokaż mu Amulet Ręki Molochańskiej.]}{}{5}{in2807}{25}{}
+{38}{Musiał mi się gdzieś zapodziać.}{}{5}{}{0}{fl 42 ,co}
+{39}{Tu amuletuś. [Pokaż mu Amulet Ręki Molochańskiej.]}{}{-4}{in2807}{25}{}
+{40}{Nie mieć go. Tutaj.}{}{-4}{}{0}{fl 42 ,co}
+{42}{Ostrzegałem cię, żebyś nie wracał bez niego, oszuście! Teraz zginiesz!}{Ostrzegałem cię, żebyś nie wracała bez niego, oszustko! Teraz zginiesz!}{}{}{}{}
+{43}{Nie podoba nam się twój skandaliczny pokaz zdolności magicznych, wieśniaku.}{Nie podoba nam się twój skandaliczny pokaz zdolności magicznych, wieśniaczko.}{}{}{}{}
+{44}{Co to za miejsce?}{}{5}{qb1020 3}{10}{}
+{45}{Chcę się zobaczyć z M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{46}{Co to za miejsce?}{}{-4}{qb1020 3}{10}{}
+{47}{Ja tu do Mini Grad.}{}{-4}{qu1020 4}{19}{}
+{51}{A mnie się nie podoba fakt, że jeszcze oddychasz. Pomogę ci przestać.}{}{5}{}{0}{fl 34 ,co}
+{52}{Ja Cię zabić!}{}{-4}{}{0}{fl 34 ,co}
+{53}{E:}{}{1}{}{0}{}
+{54}{Głupcze. Załóż coś na siebie.}{Głupia babo. Załóż coś na siebie.}{}{}{}{}
+{55}{Co to za miejsce?}{}{5}{qb1020 3}{10}{}
+{56}{Chcę się zobaczyć z M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{57}{Co to za miejsce?}{}{-4}{qb1020 3}{10}{}
+{58}{Ja tu do Mini Grad.}{}{-4}{qu1020 4}{19}{}
+{62}{A mnie się nie podoba fakt, że jeszcze oddychasz. Pomogę ci przestać.}{}{5}{}{0}{fl 34 ,co}
+{63}{Ja ciebie zabić!}{}{-4}{}{0}{fl 34 ,co}
+{64}{E:}{}{1}{}{0}{}
+

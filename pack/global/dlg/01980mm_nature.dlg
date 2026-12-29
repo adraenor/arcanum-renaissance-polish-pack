@@ -1,0 +1,120 @@
+{1}{G:}{}{}{}{}{}
+{2}{Witaj, Mistrzu. Czy mogę się dowiedzieć, w której szkole osiągnąłeś mistrzostwo?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Jakiej szkoły jesteś mistrzem, wielki magu?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Zatem czego jesteś mistrzem, czarodzieju?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Przepraszam, jeśli poczułeś się urażony, czarodzieju. Czy mogę zapytać o twe imię?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Eee... Czy mogę zapytać o twoje imię?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Nieco niegrzeczny jak na "mistrza". Kim właściwie jesteś?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Mam pytanie.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Mistrzu Ferko? Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Mistrzu Ferko, czy mógłbyś mi poświęcić chwilę?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Hm! ...Mam pytanie... "mistrzu".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Wybacz, że przeszkadzam, Mistrzu Ferko. Czy mogę ci zadać pytanie?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Mistrzu Ferko, czy mógłbyś mi poświęcić chwilkę czasu?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Uch... Ty jak się nazywać?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Uch... Ty jak się nazywać, niedobry?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uch... Ja coś zapytać?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Uch... Ja coś zapytać, niedobry?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Mistrzu Ferko, moje umiejętności w Szkole Natury się poprawiły.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{19}{Mistrzu Ferko, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Interesuje mnie osiągnięcie mistrzostwa w Szkole Natury.}{}{5}{gf2411 0, ma30, lf1 1, sc10 5}{101}{}
+{21}{Nie udało mi się jeszcze ukończyć próby mistrzowskiej, Ferko.}{}{5}{LF7 1, gf2422 0}{115}{}
+{22}{Panie! Test ukończony! Mistrzostwo w Szkole Natury zdobyte!}{}{5}{gf2422 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Jestem Ferko Lydell, Mistrz Natury.}{Jestem Ferko Lydell, Mistrz Natury.}{}{}{}{lf1 1}
+{29}{To zaszczyt, panie, móc cię poznać.}{}{5}{sc10 1, sc10 -4, lf4 0}{73}{}
+{30}{To zaszczyt, panie, móc cię poznać.}{}{5}{sc10 5, lf5 0}{78}{}
+{31}{Czy czujesz się zagrożony rozwojem techniki?}{}{5}{sc10 0, lf3 0}{65}{}
+{32}{Czy mógłbyś mi opowiedzieć o Szkole Natury?}{}{5}{sc10 0, lf2 0}{57}{}
+{33}{Co być natura?}{}{-4}{sc10 0, lf2 0}{57}{}
+{34}{Ty myśleć, że technika ci szkodzić?}{}{-4}{sc10 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc10 0}{0}{}
+{36}{Oczywiście. Jak mogę ci pomóc?}{Oczywiście. Jak mogę ci pomóc?}{}{}{}{}
+{37}{Mistrzu Ferko, moje umiejętności w Szkole Natury się poprawiły.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{38}{Mistrzu Ferko, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Chcę osiągnąć mistrzostwo w Szkole Natury.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{40}{Czy sądzisz, że zagraża ci rozwój techniki?}{}{5}{lf3 0}{65}{}
+{41}{Czy mógłby mi pan opowiedzieć o Szkole Natury?}{}{5}{lf2 0}{57}{}
+{42}{Co ta natura?}{}{-4}{lf2 0}{57}{}
+{43}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{47}{Mistrzu Ferko, moje umiejętności w Szkole Natury się poprawiły.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{48}{Mistrzu Ferko, moja aura magiczna się wzmocniła.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Chcę osiągnąć mistrzostwo w Szkole Natury.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{50}{Czy sądzisz, że zagraża ci rozwój techniki?}{}{5}{lf3 0}{65}{}
+{51}{Czy mógłby mi pan opowiedzieć o Szkole Natury?}{}{5}{lf2 0}{57}{}
+{52}{Nie, panie. Dziękuję za poświęcony czas.}{}{5}{}{0}{}
+{53}{Co ta natura?}{}{-4}{lf2 0}{57}{}
+{54}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{55}{Nie-e.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Magia Natury dotyczy tego, co nas otacza, na przykład roślinności i dzikich zwierząt. To przeważnie dobroczynna magia, pozwalająca rzucającemu czar oczarowywać stworzenia i przyspieszać leczenie. Można jej jednak używać również w obronie, jeśli ktoś sobie tego życzy.}{Magia Natury dotyczy tego, co nas otacza, na przykład roślinności i dzikich zwierząt. To przeważnie dobroczynna magia, pozwalająca rzucającemu czar oczarowywać stworzenia i przyspieszać leczenie. Można jej jednak używać również w obronie, jeśli ktoś sobie tego życzy.}{}{}{}{lf2 1}
+{58}{Wygląda na to, że Natura jest bardzo wszechstronną i potężną szkołą.}{}{5}{}{46}{re+2}
+{59}{Hmm... interesujące.}{}{5}{}{46}{}
+{60}{Uważasz przyzwanie królika za wielką magię?}{}{5}{ma-29}{}{re-5, fl 123}
+{61}{Czy sądzisz, że zagraża ci rozwój techniki?}{}{5}{lf3 0}{65}{}
+{62}{Ty myśleć, że technika ci szkodzić?}{}{-4}{lf3 0}{65}{}
+{63}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Hmm... Wiele ostatnio słyszałem o tej "technologii". Zdecydowanie NIE uważam jej za zagrożenie... Moim zdaniem to raczej namiastka magii dla ubogich. Brakuje jej zarówno siły, jak i dyscypliny, jaką zapewnia magia. Gdy ludzie zdadzą sobie z tego sprawę, wątpię, by długo przetrwała.}{Hmm... Wiele ostatnio słyszałem o tej "technologii". Zdecydowanie NIE uważam jej za zagrożenie... Moim zdaniem to raczej namiastka magii dla ubogich. Brakuje jej zarówno siły, jak i dyscypliny, jaką zapewnia magia. Gdy ludzie zdadzą sobie z tego sprawę, wątpię, by długo przetrwała.}{}{}{}{lf3 1}
+{66}{Tak. Jesteś niezmiernie mądry, Mistrzu Ferko, dostrzegając samą prawdę.}{}{5}{}{46}{re+3}
+{67}{Zdecydowanie zbyt naiwnie wyobrażasz sobie technikę, magu.}{}{5}{ma-29}{}{re-5, fl 124}
+{68}{Hmm... Ciekawa opinia. Dziękuję, że się nią ze mną podzieliłeś.}{}{5}{}{46}{}
+{69}{Czy mógłby mi pan objaśnić Szkołę Natury?}{}{5}{lf2 0}{57}{}
+{70}{Co ta natura?}{}{-4}{lf2 0}{57}{}
+{71}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ach... Widzę, że studiował pan Szkołę Natury... Mądry wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycony, że mogę pana poznać.}{Ach... Widzę, że studiowała pani Szkołę Natury... Mądry wybór dziedziny studiów, @pcname@. Ja również czuję się zaszczycony, że mogę panią poznać.}{}{}{}{lf4 1}
+{74}{Dziękuję, proszę pana. Czy nie czuje się pan zagrożony przez technologię?}{}{5}{lf3 0}{65}{}
+{75}{Dziękuję, proszę pana. Czy może mi pan opowiedzieć więcej o Szkole Natury?}{}{5}{lf2 0}{57}{}
+{76}{Dziękuję ci, Mistrzu.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Widzę, że opanowałeś wszystkie dziedziny Szkoły Natury. Imponujące. Powiedz mi, proszę pana, czy trudno było ci opanować zaklęcie Regeneracji?}{Widzę, że opanowałaś wszystkie dziedziny Szkoły Natury. Imponujące. Powiedz mi, proszę pani, czy trudno było ci opanować zaklęcie Regeneracji?}{}{}{}{lf5 1}
+{79}{Mam do tego wrodzony talent, panie.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Niezwykle trudno, panie. Jednak czuję, że mój wysiłek się opłacił.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{Nie, panie. Mam do tego wrodzony talent.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Niezwykle trudno, panie. Sądzę jednak, że zdecydowanie było warto.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Nie, panie. Mam do tego wrodzony talent.}{}{5}{gf2411 1}{46}{}
+{86}{Cóż, zajęło mi to trochę czasu, ale było warto.}{}{5}{gf2411 1}{46}{}
+{87}{Niezwykle trudno, panie. Sądzę jednak, że zdecydowanie było warto.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Proszę mi powiedzieć, widać przecież, że zgłębił pan wszystkie dziedziny magii Natury, lecz czuję w panu słabość. Czy nie obcował pan zbyt długo z technologią? Jeśli kiedyś wzmocni pan swoją moc magiczną, chętnie porozmawiam z panem o dodatkowej nauce.}{Proszę mi powiedzieć, widać przecież, że zgłębiła pani wszystkie dziedziny magii Natury, lecz czuję w pani słabość. Czy nie obcowała pani zbyt długo z technologią? Jeśli kiedyś wzmocni pani swoją moc magiczną, chętnie porozmawiam z panią o dodatkowej nauce.}{}{}{}{lf8 1}
+{90}{Czy sądzisz, że zagraża ci rozwój techniki?}{}{5}{lf3 0}{65}{}
+{91}{Próbuję zachować równowagę między magią a techniką.}{}{5}{}{46}{re-2}
+{92}{Magia ustąpiła u mnie miejsca technice.}{}{5}{}{46}{re-5}
+{93}{Pracuję nad poprawieniem swoich magicznych umiejętności, panie.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Wyczuwam w tobie silną magię... Zastanawiam się, czy byłbyś zainteresowany tym, aby zostać Mistrzem Natury?}{Hmm... Wyczuwam w tobie silną magię... Zastanawiam się, czy byłabyś zainteresowana tym, aby zostać Mistrzynią Natury?}{}{}{}{lf6 1}
+{96}{Mistrzostwo? Co trzeba zrobić, żeby zdobyć taki tytuł?}{}{5}{}{101}{}
+{97}{Co muszę zrobić?}{}{5}{}{101}{}
+{98}{Nie tym razem, proszę pana, ale dziękuję za propozycję.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Aby stać się mistrzem, trzeba przejść przez test. Jest on niewątpliwie zarówno trudny, jak i niebezpieczny, ale tych, którzy zwyciężą, oczekuje wielka nagroda! Wysiłek niezbędny do rzucenia każdego czaru w mistrzowskiej szkole znacznie się zmniejszy! Czy jesteś zainteresowany przystąpieniem do tego testu?}{Aby stać się mistrzynią, trzeba przejść przez test. Jest on niewątpliwie zarówno trudny, jak i niebezpieczny. Ale tych, którzy zwyciężą, oczekuje wielka nagroda! Wysiłek niezbędny do rzucenia każdego czaru w mistrzowskiej szkole znacznie się zmniejszy! Czy jesteś zainteresowana przystąpieniem do tego testu?}{}{}{}{}
+{102}{Tak, panie, interesuje mnie to.}{}{5}{}{106}{}
+{103}{Tak.}{}{5}{}{106}{}
+{104}{Nie czuję się jeszcze na siłach, proszę pana.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Muszę cię jednak ostrzec... Stopień mistrza możesz uzyskać tylko w jednej szkole magii. Czy chcesz, aby to była Szkoła Natury?}{Muszę cię jednak ostrzec... stopień mistrzyni możesz uzyskać tylko w jednej szkole magii. Czy chcesz, aby to była Szkoła Natury?}{}{}{}{}
+{107}{Tak, panie, tego chcę.}{}{5}{}{111}{}
+{108}{Muszę to przemyśleć, panie.}{}{5}{}{46}{}
+{109}{Nie tym razem, ale dziękuję za propozycję, panie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Doskonały wybór. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowany, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się w centrum tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{Doskonały wybór. [Zdejmuje medalion, który nosi na szyi.] Weź ten medalion. Kiedy będziesz przygotowana, aby sprawdzić się w teście, załóż go na siebie i przejdź przez portal znajdujący się w centrum tej sali. To rozpocznie twój test. Życzę ci powodzenia.}{}{}{}{in-2842, lf7 1, gf2411 1}
+{112}{Najuprzejmiej dziękuję, mistrzu.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Tak... Przygotowanie się do takiego testu może być trudne. Kiedy uznasz, że jesteś już gotowy, przejdź przez łuki znajdujące się w samym sercu Tulii. Pamiętaj, musisz mieć na sobie ten medalion, który dla ciebie stworzyłem.}{Tak... Przygotowanie się do takiego testu może być trudne. Kiedy uznasz, że jesteś już gotowa, przejdź przez łuki znajdujące się w samym sercu Tulii. Pamiętaj, musisz mieć na sobie ten medalion, który dla ciebie stworzyłem.}{}{}{}{}
+{116}{Dokończę przygotowania i przystąpię do próby. Dziękuję.}{}{5}{}{0}{}
+{117}{Idę zdobyć tytuł mistrzowski! Żegnaj!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Doskonale! @pcname@, jestem dumny, że mogę złożyć ci moje gratulacje! Po uzyskaniu mistrzostwa koszt rzucania czarów ze Szkoły Natury zmniejszył się dla ciebie o połowę! Gratuluję ci z całego serca.}{Doskonale! @pcname@, jestem dumny, że mogę złożyć ci moje gratulacje! Po uzyskaniu mistrzostwa koszt rzucania czarów ze Szkoły Natury zmniejszył się dla ciebie o połowę! Gratuluję ci z całego serca.}{}{}{}{lf9 1}
+{120}{Dziękuję, Mistrzu Ferko.}{}{5}{}{0}{}
+{121}{Dziękuję, Mistrzu Ferko. Czy mogę cię jeszcze o coś zapytać?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{[Wygląda na bardzo zirytowanego.] Widzę, że nie masz pojęcia o niuansach magii. Nie mam czasu na ignoranckie, zakute łby. Żegnam!}{[Wygląda na bardzo zirytowanego.] Widzę, że nie masz pojęcia o niuansach magii. Nie mam czasu na ignoranckie, zakute łby. Żegnam!}{}{}{}{}
+{124}{[Wygląda na bardzo zirytowanego.] To naprawdę niegrzeczne, obrażanie mnie za to, że wyraziłem swoje zdanie. W końcu sam tego chciałeś. Wiesz co, @pcname@, nie mam czasu na takich, jak ty. Żegnam!}{[Wygląda na bardzo zirytowanego.] To naprawdę niegrzeczne, obrażanie mnie za to, że wyraziłem swoje zdanie. W końcu sama tego chciałaś. Wiesz co, @pcname@, nie mam czasu na takich, jak ty. Żegnam!}{}{}{}{}
+

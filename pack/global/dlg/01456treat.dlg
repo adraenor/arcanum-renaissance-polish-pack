@@ -1,0 +1,23 @@
+{1}{G: 1 0, 2 0, 3 0, 5 0, 6 0, 7 0, 8 0}{G: 1 0, 2 0, 3 0, 5 0, 6 0, 7 0, 8 0}{}{}{}{}
+{2}{Przysłał mnie Milo.}{}{5}{qa1087 1}{10}{}
+{3}{Nie podoba mi się twoje nastawienie.}{}{5}{}{0}{re-10, fl 50}
+{4}{Milo przysłał mnie z zadaniem zabicia cię.}{}{5}{qa1087 1}{20}{}
+{5}{Ja zabić ty.}{}{-4}{qa1087 1}{20}{}
+{6}{Głupi mały gościu przysłać mnie.}{}{-4}{qa1087 1}{10}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Czego chce ten przygłup? To, że nie potrafi przychować sobie panienki, to nie moja bolączka.}{Czego chce ten przygłup? To, że nie potrafi przychować sobie panienki, to nie moja bolączka.}{}{}{}{}
+{11}{Przysłał mnie z zadaniem zabicia cię.}{}{5}{}{20}{}
+{12}{On mówić ja ciem zabić.}{}{-4}{}{20}{}
+{20}{Ty? Ha! Nie twoja liga, chłopcze! Zmykaj, póki nic ci się nie stało.}{Ty? Ha! Nie twoja liga, panienko! Zmykaj, póki nic ci się nie stało.}{}{}{}{}
+{21}{Pogódź się lepiej ze swoimi bogami. Zaraz poznasz ich osobiście.}{}{5}{}{30}{}
+{22}{Nie. Ja zabić ty.}{}{-4}{}{30}{}
+{28}{Dzięki za ostrzeżenie. Żegnam.}{}{5}{}{0}{}
+{29}{E:}{}{-4}{}{0}{}
+{30}{[Przestaje się śmiać i patrzy ci prosto w oczy.] Wcale nie żartuję. Nie masz nawet pojęcia, w co się wpakowałeś. Ten degenerat Milo przysłał cię tu na śmierć.}{[Przestaje się śmiać i patrzy ci prosto w oczy.] Wcale nie żartuję. Nie masz nawet pojęcia, w co się wpakowałaś. Ten degenerat Milo przysłał cię tu na śmierć.}{}{}{}{}
+{31}{Dość gadania. Nadszedł czas twego zgonu.}{}{5}{}{0}{fl  ,co}
+{32}{Może masz rację. Więc lepiej już sobie pójdę.}{}{5}{}{0}{lf1 1}
+{33}{Ty umierać teraz.}{}{-4}{}{0}{fl  ,co}
+{34}{Iść ja już.}{}{-4}{}{0}{lf1 1}
+{40}{Ostrzegałem cię - teraz szykuj się na śmierć!}{Ostrzegałem cię - teraz szykuj się na śmierć!}{}{}{}{}
+{50}{Tobie nie podoba się MOJE nastawienie? Wypad stąd zanim potnę cię na kawałki i użyję jako przynętę!}{Tobie nie podoba się MOJE nastawienie? Wypad stąd zanim potnę cię na kawałki i użyję jako przynętę!}{}{}{}{lf1 1}
+

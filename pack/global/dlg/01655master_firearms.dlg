@@ -1,0 +1,273 @@
+{1}{Pokój Halcyona niech będzie z tobą, bracie. Witam cię serdecznie.}{Pokój Halcyona niech będzie z tobą, siostro. Witam cię serdecznie.}{}{}{}{re 50}
+{2}{Witaj, panie. Pozwolisz, że spytam o twoje imię?}{}{5}{lf1 0}{22}{}
+{3}{Cieszę się, że widzę pana ponownie, panie Thorndop. Chcę o coś zapytać...}{}{5}{lf1 1}{30}{}
+{4}{Jesteś Mistrzem Broni Palnej! Mógłbyś mnie nieco podszkolić?}{}{5}{tr13 2, tr13 -2, sk13 18, lf1 1, lf2 1, qu1113 0}{98}{}
+{5}{Mam kilka pytań...}{}{5}{lf1 1}{30}{}
+{6}{Posłuchaj tego, Thorndop! [Przeczytaj na głos list Willenbeckera.]}{}{5}{qu1113 0, gf2281 1}{134}{}
+{7}{Uratuję panią Rolland, ale jedynie pod warunkiem, że udzielisz mi szkolenia.}{}{5}{qu1113 1, gf2281 1}{178}{}
+{8}{Jeszcze mi się nie udało pozbyć Gangu Willenbeckera.}{}{5}{qu1113 2}{202}{}
+{9}{Udało mi się rozbić Gang Willenbeckera!}{}{5}{qu1113 3}{232}{}
+{10}{Udało mi się rozbić Gang Willenbeckera!}{}{5}{gf 2293 1, gv1031 7}{223}{}
+{11}{Wybacz, nie udało mi się.}{}{5}{gf 2293 1}{205}{}
+{12}{Eee, cześć.  Jak ty mieć na imię?}{}{-4}{lf1 0}{22}{}
+{13}{Ja móc coś spytać, Torndopp?}{}{-4}{lf1 1}{30}{}
+{14}{Ty Mistrz Broni? Ja chcieć ty mnie szkolić!}{}{-4}{tr13 2, tr13 -2, sk13 18, lf1 1, lf2 1, qu1113 0}{98}{}
+{15}{Ja móc coś spytać?}{}{-4}{lf1 1}{30}{}
+{16}{Czytać to, Torndop! [Pokaż mu list Willenbeckera.]}{}{-4}{qu1113 0, gf2281 1}{134}{}
+{17}{Ja sprowadzić pani Rolland z powrotem! Jeśli ty się zgodzić mnie szkolić...}{}{-4}{qu1113 1, gf2281 1}{178}{}
+{18}{Ja jeszcze się nie pozbyć Gang Wilkendeker!}{}{-4}{qu1113 2}{202}{}
+{19}{Ja zlikwidować Gang Wilkendeker!}{}{-4}{qu1113 3}{232}{}
+{20}{Ja zlikwidować Gang Wilkendeker!}{}{-4}{gf 2293 1, gv1031 7}{223}{}
+{21}{Ja nie sprowadzić pani Rolland! Ja przepraszać...}{}{-4}{gf 2293 1}{205}{}
+{22}{Nazywam się William Thorndop.}{Nazywam się William Thorndop.}{}{}{}{lf1 1}
+{23}{Miło cię poznać. Mogę o coś zapytać?}{}{5}{}{30}{}
+{24}{Mam kilka pytań...}{}{5}{}{30}{}
+{25}{Hej, to ty jesteś Mistrzem Broni Palnej! Mógłbyś mnie nieco podszkolić?}{}{5}{tr13 2, tr13 -2, lf2 0}{50}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Ja móc coś spytać?}{}{-4}{}{30}{}
+{28}{Ty Mistrz Broni? Ja chcieć ty mnie szkolić!}{}{-4}{tr13 2, tr13 -2, lf2 0}{50}{}
+{29}{E:}{}{-4}{}{0}{}
+{30}{Nie ma sprawy. W czym mogę ci pomóc?}{Nie ma sprawy. W czym mogę ci pomóc?}{}{}{}{}
+{31}{H:}{}{5}{}{30}{}
+{32}{Co powiesz na handel?}{}{5}{}{43}{}
+{33}{Sprawiasz wrażenie osoby religijnej, ale chyba nie wyznajesz Panarii...}{}{5}{}{61}{}
+{34}{Nie jesteś przypadkiem Mistrzem Broni Palnej?}{}{5}{tr13 2, tr13 -2, sk13 18, lf2 0}{50}{}
+{35}{Hej, to ty jesteś Mistrzem Broni Palnej! Mógłbyś mnie nieco podszkolić?}{}{5}{tr13 2, tr13 -2, sk13 18, lf2 1, qu1113 0}{57}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{H:}{}{-4}{}{30}{}
+{38}{Ty i ja handlować?}{}{-4}{}{43}{}
+{39}{Ty śmiesznie wyglądać. Po co ty łazić w ta szata?}{}{-4}{}{61}{}
+{40}{Ty Mistrz Broni?}{}{-4}{tr13 2, tr13 -2, sk13 18, lf2 0}{50}{}
+{41}{Ty Mistrz Broni? Ja chcieć ty mnie szkolić!}{}{-4}{tr13 2, tr13 -2, sk13 18, lf2 1, qu1113 0}{57}{}
+{42}{E:}{}{-4}{}{0}{}
+{43}{Obawiam się, iż z racji ślubów, jakie złożyłem, nie posiadam zbyt wielu dóbr doczesnych. Nie mam niczego, co mógłbym sprzedać.}{Obawiam się, iż z racji ślubów, jakie złożyłem, nie posiadam zbyt wielu dóbr doczesnych. Nie mam niczego, co mógłbym sprzedać.}{}{}{}{}
+{44}{Nie wierzę ci. Sprawdzę to, jak już przeszukam twoje zwłoki.}{}{5}{}{}{co, fl 60}
+{45}{K:}{}{5}{}{30}{}
+{46}{E:}{}{5}{}{0}{}
+{47}{Ha! Ja wiedzieć ty coś mieć. Ja przeszukać twoja zwłoki!}{}{-4}{}{}{co, fl 60}
+{48}{K:}{}{-4}{}{30}{}
+{49}{E:}{}{-4}{}{0}{}
+{50}{Kiedyś nim w istocie byłem. Odkąd jednak wstąpiłem do Zakonu, ten rozdział mego życia uważam za zamknięty.}{Kiedyś nim w istocie byłem. Odkąd jednak wstąpiłem do Zakonu, ten rozdział mego życia uważam za zamknięty.}{}{}{}{}
+{51}{Zakon?  Jaki zakon?}{}{5}{}{61}{}
+{53}{E:}{}{5}{}{0}{}
+{54}{Zagonu? Co to Zagon?}{}{-4}{}{61}{}
+{56}{E:}{}{-4}{}{0}{}
+{57}{Kiedyś nim w istocie byłem. Odkąd jednak wstąpiłem do Zakonu, ten rozdział mego życia uważam za zamknięty.}{Kiedyś nim w istocie byłem. Odkąd jednak wstąpiłem do Zakonu, ten rozdział mego życia uważam za zamknięty.}{}{}{}{}
+{58}{Ale ja bardzo chcę uzyskać mistrzostwo. Przecież wciąż możesz mnie szkolić!}{}{5}{}{98}{}
+{59}{Ale ja chcieć być mistrz!  Ty mnie szkolić!}{}{-4}{}{98}{}
+{60}{Zaprzestań walki! Nic złego ci nie zrobiłem!}{Zaprzestań walki! Nic złego ci nie zrobiłem!}{}{}{}{}
+{61}{Jestem członkiem Zakonu Halcyona. Stanowimy pokojowo nastawioną sektę brzydzącą się przemocą.}{Jestem członkiem Zakonu Halcyona. Stanowimy pokojowo nastawioną sektę brzydzącą się przemocą.}{}{}{}{}
+{62}{Nigdy mnie nie doszły słuchy o twoim zakonie. Mógłbyś mi o nim opowiedzieć nieco więcej?}{}{5}{}{66}{}
+{64}{Nie wiedzieć co to. Ty mi więcej powiedzieć?}{}{-4}{}{66}{}
+{65}{E:}{}{1}{}{0}{}
+{66}{Bardzo chętnie. Zakon Halcyona to niewielkie ugrupowanie religijne kierujące się prostymi zasadami wiary. W swym postępowaniu wyznajemy niepodważalną zasadę, że wszystkie rozumne istoty stworzono po to, by mogły współistnieć w pokoju i harmonii. Przemoc, gniew, oszustwo, chciwość... wszystkie te elementy obce są naszej w pełni pacyfistycznej naturze i staramy się ich unikać za wszelką cenę.}{Bardzo chętnie. Zakon Halcyona to niewielkie ugrupowanie religijne kierujące się prostymi zasadami wiary. W swym postępowaniu wyznajemy niepodważalną zasadę, że wszystkie rozumne istoty stworzono po to, by mogły współistnieć w pokoju i harmonii. Przemoc, gniew, oszustwo, chciwość... wszystkie te elementy obce są naszej w pełni pacyfistycznej naturze i staramy się ich unikać za wszelką cenę.}{}{}{}{}
+{67}{Stanowicie pokojowo nastawioną grupę? Ciężko o takie w obecnych czasach.}{}{5}{}{71}{}
+{69}{Ty nie lubić walczyć?!}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Zakon Halcyona żywi przekonanie, iż we wnętrzu każdej jednostki kryje się przepełniona pokojem istota. Musimy się jedynie wyciszyć i sprawić, by nasze życie stało się prostsze, a wtedy istoty te same się ujawnią. Wiodłem niegdyś życie pełne przemocy, chciwości i kłamstwa, kiedy jednak odpokutowałem za moje winy i wkroczyłem na prostszą ścieżkę życia, ujawnił się we mnie Halcyon.}{Zakon Halcyona żywi przekonanie, iż we wnętrzu każdej jednostki kryje się przepełniona pokojem istota. Musimy się jedynie wyciszyć i sprawić, by nasze życie stało się prostsze, a wtedy istoty te same się ujawnią. Wiodłem niegdyś życie pełne przemocy, chciwości i kłamstwa, kiedy jednak odpokutowałem za moje winy i wkroczyłem na prostszą ścieżkę życia, ujawnił się we mnie Halcyon.}{}{}{}{}
+{72}{Odpokutowałeś? Za co?}{}{5}{}{76}{}
+{74}{Ty bukatować? Co to?}{}{-4}{}{76}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Stanowiłem dla innych poważne zagrożenie. Przez wiele lat nie obchodził mnie nikt poza mną samym. Każdy kolejny dzień wypełniały chciwość, obżarstwo i przemoc. Był taki czas, że próżno by można było szukać kogoś, kto lepiej ode mnie posługiwałby się bronią palną czy inną bronią. I niestety udowadnianie, że jestem najlepszy, sprawiało mi ogromną przyjemność.}{Stanowiłem dla innych poważne zagrożenie. Przez wiele lat nie obchodził mnie nikt poza mną samym. Każdy kolejny dzień wypełniały chciwość, obżarstwo i przemoc. Był taki czas, że próżno by można było szukać kogoś, kto lepiej ode mnie posługiwałby się bronią palną czy inną bronią. I niestety udowadnianie, że jestem najlepszy, sprawiało mi ogromną przyjemność.}{}{}{}{}
+{77}{"Był taki czas..." Co wydarzyło się później?}{}{5}{}{81}{}
+{78}{E:}{}{5}{}{0}{}
+{79}{Czemu ty teraz nie być taki?}{}{-4}{}{81}{}
+{80}{E:}{}{-4}{}{0}{}
+{81}{By odpokutować za przewinienia i upewnić się, że nikogo więcej nie uda mi się już skrzywdzić, dopilnowałem tego, bym nie mógł posługiwać się bronią. [Pokazuje ci swoje dłonie. A każda z nich pozbawiona jest palców wskazującego i środkowego.]}{By odpokutować za przewinienia i upewnić się, że nikogo więcej nie uda mi się już skrzywdzić, dopilnowałem tego, bym nie mógł posługiwać się bronią. [Pokazuje ci swoje dłonie. A każda z nich pozbawiona jest palców wskazującego i środkowego.]}{}{}{}{lf2 1}
+{82}{Na bogów, człowieku!  Coś ty sobie zrobił?!?}{}{5}{}{88}{}
+{83}{W jaki sposób udało ci się zrobić coś takiego samemu sobie?}{}{5}{}{88}{}
+{84}{E:}{}{5}{}{0}{}
+{85}{Łaaaaa! Musieć fest boleć!}{}{-4}{}{88}{}
+{86}{Jak ty to zrobić?}{}{-4}{}{88}{}
+{87}{E:}{}{-4}{}{0}{}
+{88}{Bracia z mego zakonu byli na tyle uczynni, że pomogli mi się ich pozbyć. Zadbali jednak o to, by noże nie były zbytnio naostrzone, dzięki czemu pokutując za winy mogłem poczuć ból, jaki cierpieli ci, których skrzywdziłem. Od kiedy je usunąłem, wiodę życie przepełnione pokojem.}{Bracia z mego zakonu byli na tyle uczynni, że pomogli mi się ich pozbyć. Zadbali jednak o to, by noże nie były zbytnio naostrzone, dzięki czemu pokutując za winy mogłem poczuć ból, jaki cierpieli ci, których skrzywdziłem. Od kiedy je usunąłem, wiodę życie przepełnione pokojem.}{}{}{}{}
+{89}{To po prostu odrażające! Co z ciebie za człowiek?!}{}{5}{}{102}{}
+{90}{Twój Zakon kieruje się dość surowymi zasadami.}{}{5}{}{102}{}
+{91}{Tak.  Rozumiem, dlaczego te cierpienia były konieczne...}{}{5}{}{108}{}
+{92}{Chrońcie, bogowie! Człowieku! Ktoś tak szalony jak ty zasługuje na śmierć!}{}{5}{}{}{co, fl 60}
+{94}{Ty wariat czy co?}{}{-4}{}{102}{}
+{95}{Ty głupi. Ja cię nie lubić. Ty zginąć.}{}{-4}{}{}{co, fl 60}
+{96}{Że co?}{}{-4}{}{108}{}
+{97}{E:}{}{1}{}{0}{}
+{98}{Jak widzisz, w żaden sposób nie jestem w stanie podszkolić cię w posługiwaniu się bronią palną. [Po raz kolejny pokazuje ci swe okaleczone dłonie, byś mógł je obejrzeć.]}{Jak widzisz, w żaden sposób nie jestem w stanie podszkolić cię w posługiwaniu się bronią palną. [Po raz kolejny pokazuje ci swe okaleczone dłonie, byś mogła je obejrzeć.]}{}{}{}{}
+{99}{Nie sądzisz, że posunąłeś się trochę za daleko?}{}{5}{}{0}{gf2279 1}
+{100}{Nie mogę uwierzyć, że zrobiłeś sobie coś takiego!}{}{5}{}{0}{gf2279 1}
+{101}{Ja chcieć treningu!  Ty mnie szkolić!}{}{-4}{}{0}{gf2279 1}
+{102}{Przykro mi, że niepokoją cię moje czyny. Proszę, zachowaj spokój.}{Przykro mi, że niepokoją cię moje czyny. Proszę, zachowaj spokój.}{}{}{}{}
+{103}{Zachować spokój! Spójrz na siebie! Jesteś nienormalny!}{}{5}{}{120}{}
+{104}{Fanatyzm, jakim kieruje się twój Zakon, przynosi ujmę wszystkim rasom!}{}{5}{}{120}{}
+{105}{E:}{}{5}{}{0}{}
+{106}{Ty waaariat! Ty se palec odciąć! Kto tak robić?!}{}{-4}{}{120}{}
+{107}{E:}{}{-4}{}{0}{}
+{108}{Cieszę się, że mnie rozumiesz. Bez cierpienia nie ma pokuty. I tak zapłaciłem niewielką cenę jak za spokój, jaki panuje obecnie w mym życiu.}{Cieszę się, że mnie rozumiesz. Bez cierpienia nie ma pokuty. I tak zapłaciłem niewielką cenę jak za spokój, jaki panuje obecnie w mym życiu.}{}{}{}{}
+{109}{Zakon Halcyona brzmi niezmiernie interesująco.}{}{5}{}{113}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{Twoja grupa brzmieć dobrze.  Ty dużo wiedzieć o bólu...}{}{-4}{}{113}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{Może chciałbyś dowiedzieć się czegoś więcej o naszym Zakonie? W takim wypadku powinieneś odwiedzić klasztor w Vooriden. Będzie to z pewnością pouczająca wycieczka.}{Może chciałabyś dowiedzieć się czegoś więcej o naszym Zakonie? W takim wypadku powinnaś odwiedzić klasztor w Vooriden. Będzie to z pewnością pouczająca wycieczka.}{}{}{}{mm 26}
+{114}{Dzięki. Być może tak zrobię. Mogę cię jeszcze o coś zapytać?}{}{5}{}{30}{}
+{115}{Może... Muszę już iść. Do widzenia.}{}{5}{}{0}{}
+{116}{E:}{}{5}{}{0}{}
+{117}{Moooże. Może się podoobać! Ja móc coś jeszcze spytać?}{}{-4}{}{30}{}
+{118}{Moooże. Ja musieć iść. Pa, pa!}{}{-4}{}{0}{}
+{119}{E:}{}{-4}{}{0}{}
+{120}{Jesteśmy świadomi tego, iż nie wszystkie istoty zostaną oświecone w takim stopniu, w jakim my jesteśmy. Są rzeczy, których wielu nie byłoby w stanie pojąć. Będę się modlił o to, by twe oczy otwarły się w obliczu prawdy.}{Jesteśmy świadomi tego, iż nie wszystkie istoty zostaną oświecone w takim stopniu, w jakim my jesteśmy. Są rzeczy, których wielu nie byłoby w stanie pojąć. Będę się modlił o to, by twe oczy otwarły się w obliczu prawdy.}{}{}{}{}
+{121}{Twierdzisz, że jestem głupią osobą?}{}{5}{}{129}{}
+{122}{Daruj sobie!}{}{5}{}{0}{}
+{123}{Nieważne! Chcesz być szalony, to bądź. Chcę jeszcze o coś zapytać...}{}{5}{}{30}{}
+{124}{E:}{}{5}{}{0}{}
+{125}{Ty myśleć ja głupek?}{}{-4}{}{129}{}
+{126}{Eee, co? Mieć oczy otwarte! Ty mówić głupoty! Ja już iść!}{}{-4}{}{0}{}
+{127}{Ty być wariat.  Ale ja chcieć jeszcze spytać...}{}{-4}{}{30}{}
+{128}{E:}{}{-4}{}{0}{}
+{129}{Nie chciałem cię obrazić. Staram się jedynie ukazać ci, dlaczego nie jesteś w stanie pojąć wznioślejszych założeń naszego Zakonu.}{Nie chciałem cię obrazić. Staram się jedynie ukazać ci, dlaczego nie jesteś w stanie pojąć wznioślejszych założeń naszego Zakonu.}{}{}{}{}
+{130}{Nazywasz mnie głupią osobą!  Tego już za wiele!  Czas umierać, o oświecony!}{}{5}{}{}{co, fl 60}
+{131}{Rozmowa z tobą nie ma sensu! Idę!}{}{5}{}{0}{}
+{132}{Ja nie być głupek!  Ty za to oberwać!}{}{-4}{}{}{co, fl 60}
+{133}{Wszystko jedno.  Pa, pa, ty wariat!}{}{-4}{}{0}{}
+{134}{Nie! I co my teraz zrobimy?! Edward Willenbecker i jego gang to jedna z najtrudniejszych do pokonania grup rewolwerowców wszech czasów!}{Nie! I co my teraz zrobimy?! Edward Willenbecker i jego gang to jedna z najtrudniejszych do pokonania grup rewolwerowców wszech czasów!}{}{}{}{}
+{135}{Czego od ciebie chcą?}{}{5}{}{139}{}
+{136}{E:}{}{5}{}{0}{}
+{137}{Czemu oni chcieć cię skrzywdzić?}{}{-4}{}{139}{}
+{138}{E:}{}{-4}{}{0}{}
+{139}{Upiłem się. Wtedy jego brat, Darryl, podszedł do mnie i wyzwał mnie na pojedynek. Był cholernie zarozumiały i pewny siebie. Posunął się nawet do tego, że chlusnął mi drinkiem w twarz. I to przesądziło sprawę! Opanowała mnie taka wściekłość, że natychmiast wyciągnąłem pistolet i położyłem go trupem na miejscu.}{Upiłem się. Wtedy jego brat, Darryl, podszedł do mnie i wyzwał mnie na pojedynek. Był cholernie zarozumiały i pewny siebie. Posunął się nawet do tego, że chlusnął mi drinkiem w twarz. I to przesądziło sprawę! Opanowała mnie taka wściekłość, że natychmiast wyciągnąłem pistolet i położyłem go trupem na miejscu.}{}{}{}{}
+{140}{Niezbyt to była uczciwa walka...}{}{5}{}{147}{}
+{141}{O, kurczę. Nieco ostro...}{}{5}{}{147}{}
+{142}{Hm.  Pewnie i mnie zdarzyłoby się zrobić to samo!}{}{5}{}{147}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{To nie być uczciwa walka...}{}{-4}{}{147}{}
+{145}{To ja też tak zrobić!}{}{-4}{}{147}{}
+{146}{E:}{}{-4}{}{0}{}
+{147}{Nie dałem chłopakowi choćby cienia szansy. [Spogląda pełnym cierpienia wzrokiem.] Ale najgorsze było to, że dopiero kiedy wytrzeźwiałem, zdałem sobie sprawę, że to był zaledwie dzieciak. Przypuszczam, iż sądził, że zyska sławę, jeśli uda mu się mnie pokonać. Uważał zapewne, że alkohol uczyni ze mnie łatwy cel. Co za głupiec...}{Nie dałem chłopakowi choćby cienia szansy. [Spogląda pełnym cierpienia wzrokiem.] Ale najgorsze było to, że dopiero kiedy wytrzeźwiałem, zdałem sobie sprawę, że to był zaledwie dzieciak. Przypuszczam, iż sądził, że zyska sławę, jeśli uda mu się mnie pokonać. Uważał zapewne, że alkohol uczyni ze mnie łatwy cel. Co za głupiec...}{}{}{}{}
+{148}{I od tego czasu uciekasz przed zemstą Edwarda?}{}{5}{}{154}{}
+{149}{Głupi dzieciak. Dostał to, na co zasłużył! Ukrywasz się przed Edwardem?}{}{5}{}{154}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Ty uciekać przed jego brat?}{}{-4}{}{154}{}
+{152}{Durny dzieciak! Dobrze, że zginąć! Ty się kryć przed Edward?}{}{-4}{}{154}{}
+{153}{E:}{}{-4}{}{0}{}
+{154}{Nie. Nie wiedziałem, że mnie szukają. Po śmierci Darryla nie mogłem sam ze sobą wytrzymać. Przeżywałem udrękę, wręcz tortury. Piłem coraz więcej, każdy dzień przynosił większą dawkę przemocy.}{Nie. Nie wiedziałem, że mnie szukają. Po śmierci Darryla nie mogłem sam ze sobą wytrzymać. Przeżywałem udrękę, wręcz tortury. Piłem coraz więcej, każdy dzień przynosił większą dawkę przemocy.}{}{}{}{}
+{155}{Rozumiem, jak mogło to na ciebie wpłynąć.}{}{5}{}{161}{}
+{156}{Nie mogę uwierzyć, że tak wziąłeś to sobie do serca.  Dzieciak dostał to, na co zasłużył!}{}{5}{}{270}{}
+{157}{E:}{}{5}{}{0}{}
+{158}{Taaa.  Mnie też by to załamać.}{}{-4}{}{161}{}
+{159}{Ty się nie smucić. Dobrze, że głupek nie żyć!}{}{-4}{}{270}{}
+{160}{E:}{}{-4}{}{0}{}
+{161}{Bracia z Zakonu Halcyona znaleźli mnie nieprzytomnego u wejścia do ich klasztoru. Zabrali mnie do środka, gdzie otrzeźwiałem, po czym ukazali mi prawdziwą drogę wiodącą do spokoju i odkupienia. Przypuszczam, iż Willenbecker nawet nie wpadł na to, by mnie szukać w klasztorze.}{Bracia z Zakonu Halcyona znaleźli mnie nieprzytomnego u wejścia do ich klasztoru. Zabrali mnie do środka, gdzie otrzeźwiałem, po czym ukazali mi prawdziwą drogę wiodącą do spokoju i odkupienia. Przypuszczam, iż Willenbecker nawet nie wpadł na to, by mnie szukać w klasztorze.}{}{}{}{}
+{162}{Taaa. Domyślam się, że nie było to miejsce, które by im pierwsze przyszło na myśl.}{}{5}{}{168}{}
+{163}{Sądzę, że to niezła kryjówka.}{}{5}{}{168}{}
+{164}{E:}{}{5}{}{0}{}
+{165}{Ja też by tam nie szukać, na ich miejscu...}{}{-4}{}{168}{}
+{166}{Hmm... Dobra kryjówka. Ja ją zapamiętać...}{}{-4}{}{168}{}
+{167}{E:}{}{-4}{}{0}{}
+{168}{Cóż ja mam jednak począć!?! Willenbeckera nie zadowoli to, że mnie po prostu zabije. Nie zaspokoi to jego żądzy zemsty. Z pewnością zabije panią Rolland.}{Cóż ja mam jednak począć!?! Willenbeckera nie zadowoli to, że mnie po prostu zabije. Nie zaspokoi to jego żądzy zemsty. Z pewnością zabije panią Rolland.}{}{}{}{qu1113 1}
+{169}{Cóż, sądzę, że czas wypić piwo, które sam nawarzyłeś. Powodzenia, "Mistrzu".}{}{5}{}{0}{}
+{170}{Mogę ją uratować...}{}{5}{}{173}{}
+{171}{Zdaje się, że ty zginąć. Szkoda, "Mistrz".}{}{-4}{}{0}{}
+{172}{Ja iść po nią...}{}{-4}{}{173}{}
+{173}{Ty!?! Przecież jesteś ekspertem broni palnej, czyż nie?  Być może uda ci się ich zlikwidować. Choć głowy bym za to nie dał. To ciężka do pokonania grupa. By zamknąć sprawę, będziesz musiał zabić ich wszystkich. [Gdy zdaje sobie sprawę, o czym właśnie powiedział, na jego twarzy pojawia się wyraz przerażenia]}{Ty!?! Przecież jesteś ekspertem broni palnej, czyż nie?  Być może uda ci się ich zlikwidować. Choć głowy bym za to nie dał. To ciężka do pokonania grupa. By zamknąć sprawę, będziesz musiała zabić ich wszystkich. [Gdy zdaje sobie sprawę, o czym właśnie powiedział, na jego twarzy pojawia się wyraz przerażenia]}{}{}{}{}
+{174}{Zrobię to.  Ale musisz mnie wyszkolić, jeśli mi się powiedzie.}{}{5}{}{178}{}
+{175}{E:}{}{5}{}{0}{}
+{176}{Ja ją sprowadzić. Ale ty mnie szkolić jak mnie się udać.}{}{-4}{}{178}{}
+{177}{E:}{}{-4}{}{0}{}
+{178}{Szkolenie!  Nie mogę nawet utrzymać broni w rękach!  Nie wolno mi również wspierać przemocy.}{Szkolenie!  Nie mogę nawet utrzymać broni w rękach!  Nie wolno mi również wspierać przemocy.}{}{}{}{}
+{179}{Przypuszczam więc, że pani Rolland przyjdzie umrzeć. Będziesz miał kolejną osobę na sumieniu.}{}{5}{}{183}{}
+{180}{E:}{}{5}{}{0}{}
+{181}{No to kobieta umrzeć. I to być twoja wina...}{}{-4}{}{183}{}
+{182}{E:}{}{-4}{}{0}{}
+{183}{Nie! Proszę... [wygląda na to, że zastanawia się przez chwilę nad czymś, sprawiając przy tym wrażenie osoby cierpiącej straszliwe męki] Nie mogę splamić swych rąk krwią jeszcze jednej osoby! To by mnie po prostu przerosło. Proszę, potrzebuję twojej pomocy.}{Nie! Proszę... [wygląda na to, że zastanawia się przez chwilę nad czymś, sprawiając przy tym wrażenie osoby cierpiącej straszliwe męki] Nie mogę splamić swych rąk krwią jeszcze jednej osoby! To by mnie po prostu przerosło. Proszę, potrzebuję twojej pomocy.}{}{}{}{}
+{184}{Pomogę ci, jeśli zgodzisz się mnie wyszkolić.  W przeciwnym razie ona umrze.}{}{5}{}{190}{}
+{185}{Przykro mi, że tak to wyszło. Nie mogę jednak odpuścić tego szkolenia.}{}{5}{}{190}{}
+{186}{E:}{}{5}{}{0}{}
+{187}{Ty mnie szkolić ja ją sprowadzić. Nie być inaczej.}{}{-4}{}{190}{}
+{188}{Ja żałować ty tego nie chcieć.  Ale ja nie pomóc jeśli ty nie szkolić.}{}{-4}{}{190}{}
+{189}{E:}{}{-4}{}{0}{}
+{190}{[Panika, jaka odmalowała się na jego twarzy, świadczy wyraźnie o tym, że przeżywa wewnętrzne rozdarcie] Wszak składałem śluby... }{[Panika, jaka odmalowała się na jego twarzy, świadczy wyraźnie o tym, że przeżywa wewnętrzne rozdarcie] Wszak składałem śluby... }{}{}{}{}
+{191}{A czy śluby te mają dla ciebie większą wartość niż życie niewinnej osoby?}{}{5}{}{196}{}
+{192}{Pal licho jakieś śluby, człowieku! Tu stawką jest czyjeś życie!}{}{5}{}{196}{}
+{193}{"Śluby!" Nie opowiadaj o jakichś pierdołach! To jak, chcesz, żeby ci pomóc, czy nie?}{}{5}{}{196}{}
+{194}{Śluby ważniejsze od jej życie?}{}{-4}{}{196}{}
+{195}{Blee! Durne śluby! Ty chcieć ja pomóc czy nie?}{}{-4}{}{196}{}
+{196}{Przystaję na twoje warunki. [Sprawia wrażenie załamanego - łza spływa mu po policzku] Ruszaj w drogę. Ocal ją. Jeśli ci się powiedzie... wyszkolę cię.}{Przystaję na twoje warunki. [Sprawia wrażenie załamanego - łza spływa mu po policzku] Ruszaj w drogę. Ocal ją. Jeśli ci się powiedzie... wyszkolę cię.}{}{}{}{qu1113 2}
+{197}{Trafny wybór!  Wkrótce wrócę!}{}{5}{}{0}{}
+{198}{Wybrałeś lepszą opcję. Przekonasz się...}{}{5}{}{0}{}
+{199}{Szaleni fanatycy! Pójdę ją uwolnić. Wrócę za jakiś czas, by otrzymać obiecane szkolenie...}{}{5}{}{0}{}
+{200}{Dobra!  Ja iść dorwać tych złych!}{}{-4}{}{0}{}
+{201}{Ja iść po nią...}{}{-4}{}{0}{}
+{202}{Boję się, że pani Rolland zginie, jeśli się nie pospieszysz.}{Boję się, że pani Rolland zginie, jeśli się nie pospieszysz.}{}{}{}{}
+{203}{To nie jest takie proste. Ale spokojnie, uratuję ją...}{}{5}{}{0}{}
+{204}{Dobra! Ja się spieszyć...}{}{-4}{}{0}{}
+{205}{[W jego oczach błyszczą niewylane łzy] Nie! Cóżem zrobił? W swym nieszczęsnym życiu przyczyniłem się do śmierci kolejnych niewinnych istnień. [Krzyczy w kierunku niebios] Co mam uczynić, by odpokutować za czyny, jakich się dopuściłem! Czy to ci nie wystarczyło!?! [Wznosi ręce ku niebu]}{[W jego oczach błyszczą niewylane łzy] Nie! Cóżem zrobił? W swym nieszczęsnym życiu przyczyniłem się do śmierci kolejnych niewinnych istnień. [Krzyczy w kierunku niebios] Co mam uczynić, by odpokutować za czyny, jakich się dopuściłem! Czy to ci nie wystarczyło!?! [Wznosi ręce ku niebu]}{}{}{}{}
+{206}{Panie Thorndop, ja...}{}{5}{}{211}{}
+{207}{Naprawdę, to nie pańska...}{}{5}{}{211}{}
+{208}{To niczym z jakiegoś melodramatu, co nie..?}{}{5}{}{211}{}
+{209}{Ty nie zrobić...}{}{-4}{}{211}{}
+{210}{To nie twoja wina, to moja...}{}{-4}{}{211}{}
+{211}{[Gwałtownie] Zejdź mi z oczu! [Jego twarz przybiera wpierw udręczony, po czym pełen szaleństwa wyraz] Śmierć kroczyła za mną przez całe życie. Skoro tak bardzo mnie pragnie, może powinienem udać się w jej objęcia!}{[Gwałtownie] Zejdź mi z oczu! [Jego twarz przybiera wpierw udręczony, po czym pełen szaleństwa wyraz] Śmierć kroczyła za mną przez całe życie. Skoro tak bardzo mnie pragnie, może powinienem udać się w jej objęcia!}{}{}{}{}
+{212}{Spokojnie, nie rób nic pochopnego...}{}{5}{}{216}{}
+{213}{O czym ty mówisz?}{}{5}{}{216}{}
+{214}{Że co?}{}{-4}{}{216}{}
+{215}{Co?}{}{-4}{}{216}{}
+{216}{Już czas, bym zakończył ten przeklęty żywot! [Szybkim ruchem sięga w głąb szat, po czym wyciąga fiolkę i wypija jej zawartość].}{Już czas, bym zakończył ten przeklęty żywot! [Szybkim ruchem sięga w głąb szat, po czym wyciąga fiolkę i wypija jej zawartość].}{}{}{}{nk}
+{217}{Nie! Bardzo mi przykro! Ona nie miała umrzeć!}{}{5}{}{0}{}
+{218}{Cholera! Tchórzliwy dureń! No i co zrobiłeś?!?}{}{5}{}{0}{}
+{219}{Co za marnotrawstwo.  Hmm... Ciekawe, czy ma przy sobie coś wartościowego?}{}{5}{}{0}{}
+{220}{Nie! Ja przepraaaszać...}{}{-4}{}{0}{}
+{221}{Co ty robić!? Ty dureń!}{}{-4}{}{0}{}
+{222}{Głupi człowiek... Może mieć jakiś grosz? Hmm...}{}{-4}{}{0}{}
+{223}{Wierzyłem, że możesz tego dokonać! A co z panią Rolland? Wróciła cała i zdrowa?}{Wierzyłem, że możesz tego dokonać! A co z panią Rolland? Wróciła cała i zdrowa?}{}{}{}{}
+{224}{Obawiam się, że wydarzył się wypadek.  Nie przeżyła.}{}{5}{}{205}{}
+{225}{Znalazła się w ogniu krzyżowym.  Przykro mi.}{}{5}{}{205}{}
+{226}{Głupia baba wlazła pomiędzy walczących. To była szybka śmierć.}{}{5}{}{205}{re-5}
+{227}{E:}{}{5}{}{0}{}
+{228}{Ja przepraszać... Ona nie żyć.}{}{-4}{}{205}{}
+{229}{Weszła między walczących. Ja przepraszać...}{}{-4}{}{205}{}
+{230}{Durna baba! Ona wbiec przed lufy! Ona nie żyć.}{}{-4}{}{205}{re-5}
+{231}{E:}{}{-4}{}{0}{}
+{232}{Wierzyłem, że możesz tego dokonać! A co z panią Rolland? Wróciła cała i zdrowa?}{Wierzyłem, że możesz tego dokonać! A co z panią Rolland? Wróciła cała i zdrowa?}{}{}{}{}
+{233}{Tak.  Pobiegła do domu, gdy tylko walka się skończyła.}{}{5}{}{237}{}
+{234}{E:}{}{5}{}{0}{}
+{235}{Ona pobiec do domu jak oni nie żyć.}{}{-4}{}{237}{}
+{236}{E:}{}{-4}{}{0}{}
+{237}{Dziękuję, że zechciałeś mi pomóc. Będzie mnie dręczyć śmierć tych, którzy dziś zginęli. Wybacz, że z mojego powodu musiałeś się dopuścić takiej przemocy.}{Dziękuję, że zechciałaś mi pomóc. Będzie mnie dręczyć śmierć tych, którzy dziś zginęli. Wybacz, że z mojego powodu musiałaś się dopuścić takiej przemocy.}{}{}{}{qu1113 4}
+{238}{To źle. Co z moim szkoleniem?}{}{5}{}{244}{}
+{239}{Naprawdę mi przykro, że musisz cierpieć, chcę jednak otrzymać moje szkolenie. Teraz.}{}{5}{}{244}{}
+{240}{E:}{}{5}{}{0}{}
+{241}{Dobra. Ale ty mnie i tak szkolić, nie?}{}{-4}{}{244}{}
+{242}{Mi być przykro ty być smutny. Ale ty mnie szkolić? Jak ty mówić?}{}{-4}{}{244}{}
+{243}{E:}{}{-4}{}{0}{}
+{244}{Szkolenie? Miałem nadzieję, że zmienisz zdanie. Nie chciałbyś w zamian czegoś innego?}{Szkolenie? Miałem nadzieję, że zmienisz zdanie. Nie chciałabyś w zamian czegoś innego?}{}{}{}{}
+{245}{Chcę szkolenia, na które się umówiliśmy.  Bierz się do tego...}{}{5}{}{252}{}
+{246}{Nie. Przykro mi, ale naprawdę chcę osiągnąć mistrzostwo w posługiwaniu się bronią palną.}{}{5}{}{252}{}
+{247}{Nie mogę znieść widoku twojego cierpienia.  Nie musisz mnie szkolić.}{}{5}{}{275}{gf 2289 1}
+{248}{E:}{}{5}{}{0}{}
+{249}{Ja chcieć szkolenie!}{}{-4}{}{252}{}
+{250}{Ja nie lubić ty być smutny. Doobra. Ja iść, nie być szkolenie.}{}{-4}{}{275}{gf 2289 1}
+{251}{E:}{}{-4}{}{0}{}
+{252}{[Niechętnie] Pokaż mi swoją broń. Wyceluj nią w pobliskie drzewo. [Przygląda się bacznie twojej postawie, temu, w jaki sposób trzymasz broń i celujesz, udzielając ci przy tym odpowiednich wskazówek i korygując ewentualne niedociągnięcia] Od tej chwili będziesz w stanie trafić w każdy cel, niezależnie od tego, jak daleko się znajduje. Wypełniłem moją część umowy. Jesteś teraz mistrzem broni palnej.}{[Niechętnie] Pokaż mi swoją broń. Wyceluj nią w pobliskie drzewo. [Przygląda się bacznie twojej postawie, temu, w jaki sposób trzymasz broń i celujesz, udzielając ci przy tym odpowiednich wskazówek i korygując ewentualne niedociągnięcia] Od tej chwili będziesz w stanie trafić w każdy cel, niezależnie od tego, jak daleko się znajduje. Wypełniłem moją część umowy. Jesteś teraz mistrzynią broni palnej.}{}{}{}{tr13 3, rq2172, al-100, rp1020}
+{253}{Dziękuję.}{}{5}{}{259}{}
+{254}{"Jakimś" mistrzem broni palnej?  Nie, jestem "TYM JEDYNYM" mistrzem broni palnej!}{}{5}{}{}{co, fl 60}
+{255}{Dziękuję. Wybacz, że z mego powodu musiałeś złamać swe śluby.}{}{5}{}{259}{}
+{256}{Dzięęęki.}{}{-4}{}{259}{}
+{257}{Ja nie być "jakiś" mistrz...  Ja być jeden jedyny mistrz!}{}{-4}{}{}{co, fl 60}
+{258}{Dzięęęki. Mi być przykro ty nie chcieć mnie szkolić i ty być smutny.}{}{-4}{}{259}{}
+{259}{Teraz odejdź. Muszę wrócić do Zakonu i odpokutować za wszystko, do czego tu doszło.}{Teraz odejdź. Muszę wrócić do Zakonu i odpokutować za wszystko, do czego tu doszło.}{}{}{}{}
+{260}{Niczego złego nie zrobiłeś! Nic, za co miałbyś pokutować!}{}{5}{}{0}{gf 2289 1}
+{261}{Na moim miejscu sprawa wyglądałaby inaczej, ale każdy ma swój sposób.}{}{5}{}{0}{gf 2289 1}
+{262}{Rozumiem.  Będę się modlić, by twoja pokuta była krótka.}{}{5}{}{0}{gf 2289 1}
+{263}{Postępujesz ze zbytnim fanatyzmem. Ułatwię ci sprawę i po prostu zabiję...}{}{5}{}{}{co, fl 60}
+{264}{Do widzenia.}{}{5}{}{0}{gf 2289 1}
+{265}{Ty nie robić źle! Ty nie musieć bukatować!}{}{-4}{}{0}{gf 2289 1}
+{266}{Dobra wariat. Ty robić co chcieć...}{}{-4}{}{0}{gf 2289 1}
+{267}{Doobra. Mi być przykro ty cierpieć.}{}{-4}{}{0}{gf 2289 1}
+{268}{Ty waaariat! Ty chcieć ból? Ja ci dać ból!}{}{-4}{}{}{co, fl 60}
+{269}{Pa, pa.}{}{-4}{}{0}{gf 2289 1}
+{270}{[Przerywa opowieść...] Nie ma w tobie choćby krzty współczucia!?! To było dziecko! Niewinna istota! Śmierć przepełnia cię w takim stopniu, że nic innego nie czujesz? [Reflektuje się] Och. Przepraszam. Wybacz, że zareagowałem tak gwałtownie.}{[Przerywa opowieść...] Nie ma w tobie choćby krzty współczucia!?! To było dziecko! Niewinna istota! Śmierć przepełnia cię w takim stopniu, że nic innego nie czujesz? [Reflektuje się] Och. Przepraszam. Wybacz, że zareagowałem tak gwałtownie.}{}{}{}{}
+{271}{Mówiłeś o...}{}{5}{}{161}{}
+{272}{Przykro mi.  Nie chodziło mi o to, by cię obrazić.  Mów dalej, proszę...}{}{5}{}{161}{}
+{273}{Ja tylko mówić, co ja zrobić. To nie być złe. Ty mówić dalej...}{}{-4}{}{161}{}
+{274}{Ja przepraszać... Ja nie chcieć ty być zły. Ty mówić więcej co się stać?}{}{-4}{}{161}{}
+{275}{Och, niech cię błogosławią niebiosa! Dziękuję, że pomogłeś mi dotrzymać ślubów! Proszę. W dowód wdzięczności przyjmij ode mnie ten podarunek. To coś, co zachowałem jeszcze z dawniejszych czasów. Ten karabin dobrze ci posłuży. Tylko proszę, nie używaj go, gdy targa tobą uczucie gniewu. Jedynie w samoobronie. I jeszcze raz ci dziękuję. Nawet nie wiesz, jak bardzo mi pomogłeś. Do widzenia.}{Och, niech cię błogosławią niebiosa! Dziękuję, że pomogłaś mi dotrzymać ślubów! Proszę. W dowód wdzięczności, przyjmij ode mnie ten podarunek. To coś, co zachowałem jeszcze z dawniejszych czasów. Ten karabin dobrze ci posłuży. Tylko proszę, nie używaj go, gdy targa tobą uczucie gniewu. Jedynie w samoobronie. I jeszcze raz ci dziękuję. Nawet nie wiesz, jak bardzo mi pomogłaś. Do widzenia.}{}{}{}{in -2022, fp}
+{276}{O, dziękuję. To piękna broń. Do widzenia.}{}{5}{}{0}{al+100}
+{277}{To bardzo miły gest. Życzę ci powodzenia. Do widzenia.}{}{5}{}{0}{al+100}
+{278}{Dzięęęki.  Fajna broń. Pa, pa.}{}{-4}{}{0}{al+100}
+

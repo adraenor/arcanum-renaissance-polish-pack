@@ -1,0 +1,390 @@
+{1}{G:1 3,2 8,3 13,4 18,5 23,6 28,7 33,8 38,9 43}{G:1 3,2 6,3 9,4 12,5 15,6 18,7 21,8 24,9 27}{}{}{}{}
+{3}{Witam. Podróżujesz z dziwnymi towarzyszami. Krasnoludy nie mają cierpliwości do takich rzeczy...}{Witam. Podróżujesz z dziwnymi towarzyszami. Krasnoludy nie mają cierpliwości do takich rzeczy...}{}{}{}{}
+{4}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{5}{Witaj, Randverze. Masz chwilę, żeby porozmawiać...?}{}{5}{me 1}{61}{}
+{6}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{7}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{8}{Wiem, że tu jesteś. My, krasnoludy, nie mamy cierpliwości do takich sztuczek.}{Wiem, że tu jesteś. My, krasnoludy, nie mamy cierpliwości do takich sztuczek.}{}{}{}{}
+{9}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{10}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{11}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{12}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{13}{Wygląda na to, że jesteś doświadczony w sztukach magicznych, ale tu twoje przebrania nie są potrzebne...}{Wygląda na to, że jesteś doświadczona w sztukach magicznych, ale tu twoje przebrania nie są potrzebne...}{}{}{}{}
+{14}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{15}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{16}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{17}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{18}{Wygląda na to, że nie jesteś sobą. To jest cena za zabawę z magią...}{Wygląda na to, że nie jesteś sobą. To jest cena za zabawę z magią...}{}{}{}{}
+{19}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{20}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{21}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{22}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{23}{Nie mam cierpliwości do obłudy. Porozmawiajmy jak mężczyźni.}{Nie mam cierpliwości do obłudy. Porozmawiajmy jak mężczyźni.}{}{}{}{}
+{24}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{25}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{26}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{27}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{28}{Nie rozmiar stanowi o wartości człowieka, lecz magia często ją umniejsza. Zdaje się, że o tym wiesz...}{Nie rozmiar stanowi o wartości człowieka, lecz magia często ją umniejsza. Zdaje się, że o tym wiesz...}{}{}{}{}
+{29}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{30}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{31}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{32}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{33}{Radzę, żebyś włożył coś na siebie. Kamień jest życiem, ale jest także zimny...}{Radzę, żebyś włożyła coś na siebie. Kamień jest życiem, ale jest także zimny...}{}{}{}{}
+{34}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{35}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{36}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{37}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{38}{Dziwny jest twój ubiór podróżniku. Minęły lata od kiedy widziałem strój barbarzyńcy...}{Dziwny masz strój, podróżniczko. Minęły lata, odkąd widziałem szaty barbarzynki...}{}{}{}{}
+{39}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{40}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{41}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{42}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{43}{Witaj, podróżniku. }{Witaj, podróżniczko. }{}{}{}{}
+{44}{Przykro mi, ale nie wydaje mi się, żebyśmy się znali...}{}{5}{me 0}{51}{}
+{45}{Witaj, Randver. Czy możemy porozmawiać...?}{}{5}{me 1}{61}{}
+{46}{Eee... kto ty?}{}{-4}{me 0}{490}{}
+{47}{Hej, Randy! Ty mówić ze mną?}{}{-4}{me 1}{500}{}
+{51}{Jestem Randver Grzmiący Kamień, syn Loghaira Grzmiącego Kamienia. Jestem wodzem i przyszłym królem wszystkich krasnoludów, żyjących zarówno na powierzchni, jak i pod górami, w całym Arcanum. Witaj w jaskiniach Klanu Koła. }{Jestem Randver Grzmiący Kamień, syn Loghaira Grzmiącego Kamienia. Jestem wodzem i przyszłym królem wszystkich krasnoludów, żyjących zarówno na powierzchni, jak i pod górami, w całym Arcanum. Witaj w jaskiniach Klanu Koła. }{}{}{}{ru 2041}
+{52}{Miło mi cię poznać, Randverze. Mam kilka pytań...}{}{5}{}{61}{}
+{53}{Miło mi cię poznać, ale niestety muszę już iść...}{}{5}{}{0}{}
+{61}{Oczywiście... Czego ci potrzeba?}{Oczywiście... Czego ci potrzeba?}{}{}{}{}
+{62}{Przynoszę wieści o Thorvaldzie Dwa Głazy...}{}{5}{qu1042 2, lf11 1, lf12 0, gf1052 0}{77}{}
+{63}{Powiedziałeś, że jesteś Przyszłym Królem...?}{}{5}{lf13 0}{99}{lf13 1}
+{64}{Przynoszę nader niepokojące wieści...}{}{5}{lf17 0}{109}{lf17 1}
+{65}{Muszę odnaleźć twojego ojca. On wie, co się tu dzieje...}{}{5}{lf16 0, lf17 1, lf6 0}{127}{}
+{66}{Co się stało po odejściu twojego ojca?}{}{5}{lf18 0, lf16 1, lf6 0, lf19 0}{160}{}
+{67}{Powiedz mi jeszcze raz, gdzie mogę odnaleźć twojego ojca.}{}{5}{qu1017 2, lf6 1, lf15 0, lf19 0, lf14 0}{220}{}
+{68}{Powiedz mi jeszcze raz, gdzie mogę odnaleźć twojego ojca.}{}{5}{qu1017 2, lf6 1, lf14 1, lf15 0, lf19 0}{284}{}
+{69}{Powiedz mi jeszcze raz, gdzie mogę odnaleźć twojego ojca.}{}{5}{qu1017 2, lf15 1, lf19 0}{224}{}
+{70}{Powiedz mi jeszcze raz, gdzie mogę odnaleźć twojego ojca.}{}{5}{qu1017 2, lf19 1}{224}{}
+{71}{Udało mi się znaleźć twojego ojca...}{}{5}{gf2737 1}{575}{}
+{72}{Udało mi się znaleźć twojego ojca. Udzielił mi informacji, których mi było potrzeba.}{}{5}{qu1017 4, gf1050 0, gf2737 0}{}{fl  461}
+{73}{Udało mi się znaleźć twojego ojca... On wraca by ponownie rządzić... }{}{5}{qu1017 4, gf1050 1, gf2737 0}{}{fl  462}
+{74}{Mam kilka pytań o to, co mi dotąd powiedziałeś...}{}{5}{lf16 1}{467}{}
+{75}{E:}{}{5}{}{0}{}
+{77}{Thorvald! Od dawna go już nie ma... Rozważaliśmy wysłanie ekipy poszukiwawczej. To znaczy, minęło już ze 100 lat... Ale w końcu Thorvald zawsze był samotnikiem. Co to za wieści?}{Thorvald! Od dawna go już nie ma... Rozważaliśmy wysłanie ekipy poszukiwawczej. To znaczy, minęło już ze 100 lat... Ale w końcu Thorvald zawsze był samotnikiem. Co to za wieści?}{}{}{}{}
+{78}{Jest na Wyspie Rozpaczy... [Opowiedz mu o Thorvaldzie.]}{}{5}{qu1042 2, gf1049 0}{84}{qu1042 4}
+{79}{Przyszedł ze mną z Wyspy Rozpaczy... [Opowiedz resztę.]}{}{5}{gf1049 1}{87}{}
+{80}{Przyszedł ze mną z Wyspy Rozpaczy... [Opowiedz resztę.]}{}{5}{gf1046 1}{90}{}
+{81}{Niestety nie żyje. [Opowiedz mu tę historię.]}{}{5}{gf1052 1}{93}{}
+{82}{Uch... były plotki, że zaginął...}{}{5}{qb1042 1, gf1052 0, gf1046 0, gf1049 0,}{96}{}
+{84}{Dziękuję ci za poinformowanie nas. Wyślę oddział jak tylko się da... Sprowadzimy go do domu...}{Dziękuję ci za poinformowanie nas. Wyślę oddział jak tylko się da... Sprowadzimy go do domu...}{}{}{}{lf12 1}
+{85}{Dobrze to słyszeć. Jeszcze tylko parę rzeczy...}{}{5}{}{61}{}
+{87}{Dziękuję za sprowadzenie go do nas. To zawsze miło, gdy zaginiony brat wraca do domu.}{Dziękuję za sprowadzenie go do nas. To zawsze miło, gdy zaginiony brat wraca do domu.}{}{}{}{lf12 1}
+{88}{Przyjemność po mojej stronie... Jeszcze tylko parę rzeczy...}{}{5}{}{61}{}
+{90}{Tak... Wrócił do nas nie tak dawno i opowiedział nam całą historię. Dziękuję za sprowadzenie go do nas. To zawsze miło, jak zaginiony brat wraca do domu.}{Tak... Wrócił do nas nie tak dawno i opowiedział nam całą historię. Dziękuję za sprowadzenie go do nas. To zawsze miło, jak zaginiony brat wraca do domu.}{}{}{}{lf12 1}
+{91}{Przyjemność po mojej stronie... Jeszcze tylko parę rzeczy...}{}{5}{}{61}{}
+{93}{Tragedia. Czego bym nie dał, żebyśmy o tym wiedzieli... Będziemy opłakiwać stratę naszego brata...}{Tragedia. Czego bym nie dał, żebyśmy o tym wiedzieli... Będziemy opłakiwać stratę naszego brata...}{}{}{}{lf12 1}
+{94}{Był to nie lada krasnolud. Jeszcze tylko parę rzeczy...}{}{5}{}{61}{}
+{96}{Tak... Nie słyszeliśmy żadnych wieści, od kiedy odszedł. Prawdziwa szkoda...}{Tak... Nie mieliśmy od niego żadnych wieści, odkąd odszedł. Prawdziwa szkoda...}{}{}{}{lf12 1}
+{97}{Na pewno... Jeszcze tylko parę rzeczy...}{}{5}{}{61}{}
+{99}{Tak. Mój ojciec jest... niedostępny, a ja rządzę w jego zastępstwie. Lecz nie jestem prawdziwym królem i nie zostanę nim, póki mój ojciec żyje. Jestem tylko przyszłym królem.}{Tak. Mój ojciec jest... niedostępny, a ja rządzę w jego zastępstwie. Lecz nie jestem prawdziwym królem i nie zostanę nim, póki mój ojciec żyje. Jestem tylko przyszłym królem.}{}{}{}{}
+{100}{Rozumiem. Potrzebuję twojej pomocy...}{}{5}{}{61}{}
+{109}{Wielkiej wagi? O czym mówisz?}{Wielkiej wagi? O czym mówisz?}{}{}{}{}
+{110}{Mam historię do opowiedzenia... [Powiedz mu, co się stało.]}{}{5}{}{114}{}
+{114}{[Przez pewien czas Randver milczy.] Rozumiem. Więc powiadasz, że byłeś na Wyspie Rozpaczy by potwierdzić historię Gudmunda Zginacza Metali?}{[Przez pewien czas Randver milczy.] Rozumiem. Więc powiadasz, że byłaś na Wyspie Rozpaczy by potwierdzić historię Gudmunda Zginacza Metali?}{}{}{}{lf11 1}
+{115}{Tak. Mam już za sobą wizytę na wyspie. Nie ma tam śladu krasnoludów z Klanu Czarnej Góry.}{}{5}{}{122}{}
+{116}{Mam już za sobą wizytę na wyspie. I przynoszę wieści o Thorvaldzie Dwa Głazy...}{}{5}{qu1042 2, lf11 1, lf12 0, gf1052 0}{77}{}
+{117}{E:}{}{5}{}{0}{}
+{122}{To mnie niepokoi, przyjacielu. Dano nam zapewnienia, na Albericha! Zapewnienia! To cholerne wtrącanie się... och, do mrocznych czeluści z nimi wszystkimi!}{To mnie niepokoi, przyjaciółko. Dano nam zapewnienia, na Albericha! Zapewnienia! To cholerne wtrącanie się... och, do mrocznych czeluści z nimi wszystkimi!}{}{}{}{}
+{123}{Kogo? Elfy? O co tu chodzi?}{}{5}{}{127}{}
+{124}{E:}{}{5}{}{0}{}
+{127}{To stara i mroczna sprawa... Sprawa mojego ojca. A skoro to ja jestem jego następcą, to na moich barkach spoczywa obowiązek naprawienia tego. Ale nie wiem co robić! Tak niewiele mi powiedział...}{To stara i mroczna sprawa... Sprawa mojego ojca. A skoro to ja jestem jego następcą, to na moich barkach spoczywa obowiązek naprawienia tego. Ale nie wiem co robić! Tak niewiele mi powiedział...}{}{}{}{}
+{128}{Co się stało z twoim ojcem, Randverze?}{}{5}{}{134}{}
+{134}{[Jest wstrząśnięty] Mój ojciec! Wielki i solidny Loghaire Grzmiący Kamień! Król Krasnoludów! Czy wiesz o nim, nieznajomy? Znasz historie o jego odwadze, jego sile, jego mądrości? Mój ojciec, kamień pośród kamieni... Z szaleństwa Wojen Klanowych on zjednoczył nas pod jednym sztandarem, pod władzą jednego Króla, samą siłą własnej woli...}{[Jest wstrząśnięty] Mój ojciec! Wielki i solidny Loghaire Grzmiący Kamień! Król Krasnoludów! Czy wiesz o nim, nieznajoma? Znasz historie o jego odwadze, jego sile, jego mądrości? Mój ojciec, kamień pośród kamieni... Z szaleństwa Wojen Klanowych on zjednoczył nas pod jednym sztandarem, pod władzą jednego Króla, samą siłą własnej woli...}{}{}{}{}
+{135}{Gdzie on jest? Co się z nim stało?}{}{5}{}{146}{}
+{136}{Wojny Klanowe?}{}{5}{}{138}{}
+{138}{Tak... Smutny okres w naszej historii. Przez pięćset lat krasnoludy były podzielone. Budowaliśmy wielkie machiny wojenne, rzucaliśmy się przeciwko sobie, a w bitwach ginęły całe klany. Mroczne czasy, czasy szaleństwa Loreka. Niewiele o nich mówimy...}{Tak... Smutny okres w naszej historii. Przez pięćset lat krasnoludy były podzielone. Budowaliśmy wielkie machiny wojenne, rzucaliśmy się przeciwko sobie, a w bitwach ginęły całe klany. Mroczne czasy, czasy szaleństwa Loreka. Niewiele o nich mówimy...}{}{}{}{}
+{139}{Kim był Lorek?}{}{5}{}{142}{}
+{140}{Randver, gdzie jest Loghaire? Co się z nim stało?}{}{5}{}{146}{}
+{142}{Jak mówiłem, nieczęsto o tym mówimy. To temat na kiedy indziej... Może...}{Jak mówiłem, nieczęsto o tym mówimy. To temat na kiedy indziej... Może...}{}{}{}{}
+{143}{Randver, gdzie jest Loghaire? Co się z nim stało?}{}{5}{}{146}{}
+{146}{To złamało mu serce... to ciężkie, kamienne serce! On, który walczył z Lorekiem Krzywoprzysięzcą na przełęczy Gorgoth... który po zwycięstwie spalił Loreka żywcem wraz z dziesięcioma tysiącami jego krasnoludzkich stronników. A to! To złamało go niczym dziecko rzucone na kamienie świata...}{To złamało mu serce... to ciężkie, kamienne serce! On, który walczył z Lorekiem Krzywoprzysięzcą na przełęczy Gorgoth... który po zwycięstwie spalił Loreka żywcem wraz z dziesięcioma tysiącami jego krasnoludzkich stronników. A to! To złamało go niczym dziecko rzucone na kamienie świata...}{}{}{}{}
+{147}{Randver, proszę. Muszę wiedzieć, co się dokładnie stało.}{}{5}{}{152}{}
+{152}{[Randver uspokaja się.] Jest tak, jak powiedział ci Zginacz Metali. Mój ojciec zezwolił na wygnanie własnego ludu. Przez elfy. Patrzył, jak ich odprawiano, słyszał ich krzyki, twardy twardością zrodzoną ze stu pokoleń Grzmiących Kamieni...}{[Randver uspokaja się.] Jest tak, jak powiedział ci Zginacz Metali. Mój ojciec zezwolił na wygnanie własnego ludu. Przez elfy. Patrzył, jak ich odprawiano, słyszał ich krzyki, twardy twardością zrodzoną ze stu pokoleń Grzmiących Kamieni...}{}{}{}{}
+{153}{A gdzie on jest?}{}{5}{}{157}{}
+{157}{Mój ojciec wrócił do domu i na kolanach opłakiwał swych utraconych, nierozważnych braci. Łzy żalu, nieznajomy. Żalu, wstydu i smutku. Pieczary drżały od jego gniewu, od uderzeń jego dłoni o nagi kamień. Zerwał z siebie odzienie, rzucał swoim ciężarem o ściany i posadzkę, a jego smutek pozostawił ślady krwi...}{Mój ojciec wrócił do domu i na kolanach opłakiwał swych utraconych, nierozważnych braci. Łzy żalu, nieznajoma. Żalu, wstydu i smutku. Pieczary drżały od jego gniewu, od uderzeń jego dłoni o nagi kamień. Zerwał z siebie odzienie, rzucał swoim ciężarem o ściany i posadzkę, a jego smutek pozostawił ślady krwi...}{}{}{}{}
+{158}{A wtedy?}{}{5}{}{160}{lf4 1}
+{160}{Mówiłem ci. Opuścił nas... udał się do starych pieczar, mając przy sobie jedynie Bronę, pierwszy topór Grzmiących Kamieni. Z tą bronią zniknął, wygnany własną rozpaczą, i opuścił Klan Koła. Nigdy nie wrócił.}{Mówiłem ci. Opuścił nas... udał się do starych pieczar, mając przy sobie jedynie Bronę, pierwszy topór Grzmiących Kamieni. Z tą bronią zniknął, wygnany własną rozpaczą, i opuścił Klan Koła. Nigdy nie wrócił.}{}{}{}{lf16 1}
+{161}{Przykro mi. Co elfy miały z tym wspólnego?}{}{5}{lf2 0}{170}{lf2 1}
+{162}{Gudmund mówił o związku z Gilbertem Batesem...}{}{5}{lf1 0}{185}{lf1 1}
+{163}{Wygląda na to, że muszę porozmawiać z Loghairem. Gdzie on jest?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{164}{Co rozwój technologii uczynił elfom?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{165}{Co na to pozostałe klany?}{}{5}{lf5 0}{214}{lf5 1}
+{166}{E:}{}{5}{}{0}{}
+{170}{Elfy? To one zażądały wygnania Klanu Czarnej Góry za ich zbrodnie. Ale co do powodów... Jak już mówiłem, niewiele wiem. Mój ojciec nigdy nie zdradził mi szczegółów ich rozmów, tylko tyle, że to, co zostało zadecydowane, było konieczne i że to jego odpowiedzialność...}{Elfy? To one zażądały wygnania Klanu Czarnej Góry za ich zbrodnie. Ale co do powodów... Jak już mówiłem, niewiele wiem. Mój ojciec nigdy nie zdradził mi szczegółów ich rozmów, tylko tyle, że to, co zostało zadecydowane, było konieczne i że to jego odpowiedzialność...}{}{}{}{ru 2042}
+{171}{Jakie zbrodnie? Co uczynił Klan Czarnej Góry?}{}{5}{}{178}{}
+{172}{Co na to pozostałe klany?}{}{5}{lf5 0}{214}{lf5 1}
+{173}{Kim były te elfy?}{}{5}{}{193}{}
+{178}{Technologia! Władanie siłami natury, kunszt kamieniarski i mechanizmy, które czynią z ludzi bogów! Nasze dziedzictwo oddane w ręce nierozważnych dzieci. A choroba się rozprzestrzeniła... i ta cena, nieznajomy! Och, ta krwawa cena...!}{Technologia! Władanie siłami natury, kunszt kamieniarski i mechanizmy, które czynią z ludzi bogów! Nasze dziedzictwo oddane w ręce nierozważnych dzieci. A choroba się rozprzestrzeniła... i ta cena, nieznajoma! Och, ta krwawa cena...!}{}{}{}{}
+{179}{Gudmund mówił o Gilbercie Batesie?}{}{5}{lf1 0}{185}{lf1 1}
+{180}{Kim były te elfy?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{181}{Gdzie jest Loghaire? Co się z nim stało?}{}{5}{lf4 0}{146}{}
+{182}{Wygląda na to, że muszę porozmawiać z Loghairem. Gdzie on jest?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{183}{Co na to pozostałe klany?}{}{5}{lf5 0}{214}{lf5 1}
+{184}{E:}{}{5}{}{0}{}
+{185}{Bates! To Bates rozprzestrzenił technologię i jej chorobę... I kim jesteśmy, by go obwiniać? Ludzie! Przeklęci krótkowiecznością, brakuje im cierpliwości, brakuje im bystrości. Spędziłem całe ludzkie ŻYWOTY, decydując, jakiego kamienia użyć do mozaiki, a spójrz, czego dokonali w zaledwie kilka obiegów księżyca. I właśnie w tej sprawie przyszły do nas te elfy, mówiąc o karach...}{Bates! To Bates rozprzestrzenił technologię i jej chorobę... I kim jesteśmy, by go obwiniać? Ludzie! Przeklęci krótkowiecznością, brakuje im cierpliwości, brakuje im bystrości. Spędziłem całe ludzkie ŻYWOTY, decydując, jakiego kamienia użyć do mozaiki, a spójrz, czego dokonali w zaledwie kilka obiegów księżyca. I właśnie w tej sprawie przyszły do nas te elfy, mówiąc o karach...}{}{}{}{}
+{186}{Elfy? Jaką rolę w tym odegrały?}{}{5}{lf2 0}{170}{lf2 1}
+{187}{Kim były te elfy?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{188}{Gdzie jest Loghaire? Co się z nim stało?}{}{5}{lf4 0}{146}{}
+{189}{Wygląda na to, że muszę porozmawiać z Loghairem. Gdzie on jest?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{190}{Co na to pozostałe klany?}{}{5}{lf5 0}{214}{lf5 1}
+{191}{E:}{}{5}{}{0}{}
+{193}{Nie mam pojęcia. I nie wiem dlaczego mój ojciec uważał za konieczne, by z nimi rozmawiać czy też spełniać ich żądania. Jako Król mój ojciec nigdy nie powinien był pozwolić im się mieszać, ale z jakiegoś powodu zgodził się na to. Nigdy nie powiedział o tym ani słowa.}{Nie mam pojęcia. I nie wiem dlaczego mój ojciec uważał za konieczne, by z nimi rozmawiać czy też spełniać ich żądania. Jako Król mój ojciec nigdy nie powinien był pozwolić im się mieszać, ale z jakiegoś powodu zgodził się na to. Nigdy nie powiedział o tym ani słowa.}{}{}{}{}
+{194}{A co z Gilbertem Batesem? Jaką rolę on odgrywał?}{}{5}{lf1 0}{185}{lf1 1}
+{195}{Elfy? Jaką rolę w tym odegrały?}{}{5}{lf2 0}{170}{lf2 1}
+{196}{Wygląda na to, że muszę porozmawiać z Loghairem. Gdzie on jest?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{197}{Dokąd zniknął twój ojciec?}{}{5}{lf4 0}{146}{}
+{198}{Co na to pozostałe klany?}{}{5}{lf5 0}{214}{lf5 1}
+{199}{E:}{}{5}{}{0}{}
+{214}{Pozostałe klany nigdy nie wiedziały, że elfy miały udział w wygnaniu. Powiedziano im tylko, że Klan Czarnej Góry został wygnany za swoje zbrodnie, a mój ojciec był jedynym obecnym, gdy zapadł wyrok...}{Pozostałe klany nigdy nie wiedziały, że elfy miały udział w wygnaniu. Powiedziano im tylko, że Klan Czarnej Góry został wygnany za swoje zbrodnie, a mój ojciec był jedynym obecnym, gdy zapadł wyrok...}{}{}{}{}
+{215}{A co z Gilbertem Batesem? Jaką rolę on odgrywał?}{}{5}{lf1 0}{185}{lf1 1}
+{216}{Elfy? Jaką rolę w tym odegrały?}{}{5}{lf2 0}{170}{lf2 1}
+{217}{Gdzie jest Loghaire? Co się z nim stało?}{}{5}{lf4 0}{146}{}
+{218}{Wygląda na to, że muszę porozmawiać z Loghairem. Gdzie on jest?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{219}{A te elfy, które do niego przybyły? Kim one były?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{220}{Mówiłem ci... On sam się wygnał. Wkroczył do Głębi i nigdy nie wrócił...}{Mówiłem ci... On sam się wygnał. Wkroczył do Głębi i nigdy nie wrócił...}{}{}{}{lf6 1}
+{221}{Głębia? Co to i gdzie to mogę znaleźć?}{}{5}{}{228}{lf8 1}
+{222}{Czego mogę się spodziewać w tej... uch... Głębi?}{}{5}{}{234}{lf7 1}
+{224}{Jest głęboko w Głębi... w dawnych wyrobiskach kopalni Klanu Koła. Wejście znajduje się tuż za Królewskimi Komnatami, na południowym wschodzie.}{Jest głęboko w Głębi... w dawnych wyrobiskach kopalni Klanu Koła. Wejście znajduje się tuż za Królewskimi Komnatami, na południowym wschodzie.}{}{}{}{}
+{225}{Dziękuję. Jeszcze jedno...}{}{5}{}{61}{}
+{228}{Głębia to stare jaskinie, a dokładniej kopalnia, niedaleko stąd. Wejście znajduje się zaraz za wejściem do tych komnat, na południowym wschodzie. Tam znajdziesz sklepione, kamienne przejście. Za nim znajdziesz Głębię, do której udał się mój ojciec...}{Głębia to stare jaskinie, a dokładniej kopalnia, niedaleko stąd. Wejście znajduje się zaraz za wejściem do tych komnat, na południowym wschodzie. Tam znajdziesz sklepione, kamienne przejście. Za nim znajdziesz Głębię, do której udał się mój ojciec...}{}{}{}{}
+{229}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps 8}{244}{}
+{230}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps -7}{241}{}
+{231}{Nie rozumiem. Czemu twój ojciec odczuwał tak wielki wstyd?}{}{5}{lf7 1, lf8 1, lf10 0}{346}{lf10 1, lc1 1}
+{232}{Czego mogę się spodziewać w tej... uch... Głębi?}{}{5}{lf7 0}{234}{lf7 1}
+{234}{Teraz nie pełni żadnej funkcji, poza tym, że jest domem dla wielu straszliwych stworów. Są tam tory dla wózków kopalnianych i składy. Nikt już się tam nie zapuszcza, więc nie wiem nic poza tym...}{Teraz nie pełni żadnej funkcji, poza tym, że jest domem dla wielu straszliwych stworów. Są tam tory dla wózków kopalnianych i składy. Nikt już się tam nie zapuszcza, więc nie wiem nic poza tym...}{}{}{}{ru 2043}
+{235}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps 8}{244}{}
+{236}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps -7}{241}{}
+{237}{Nie rozumiem. Czemu twój ojciec odczuwał tak wielki wstyd?}{}{5}{lf7 1, lf8 1, lf10 0}{346}{lf10 1, lc1 2}
+{238}{Co to za Głębia i gdzie ją mogę znaleźć?}{}{5}{lf8 0}{228}{lf8 1}
+{241}{Uch... nie. NIE MAM pojęcia, gdzie on jest. Jeśli go szukasz, będziesz musiał sam go znaleźć w Głębi. Powiem strażnikom, żeby cię przepuścili. Mam nadzieję, nieznajomy, że znajdziesz odpowiedzi. }{Uch... nie. NIE MAM pojęcia, gdzie on jest. Jeśli go szukasz, będziesz musiała sama go znaleźć w Głębi. Powiem strażnikom, żeby cię przepuścili. Mam nadzieję, nieznajoma, że znajdziesz odpowiedzi. }{}{}{}{gf2650 1}
+{242}{Rozumiem. To już ruszam go szukać.}{}{5}{}{571}{lf15 1}
+{244}{Czemu tak uważasz? Jeśli krasnolud chce być sam, to krasnolud zostaje sam.}{Czemu tak uważasz? Jeśli krasnolud chce być sam, to krasnolud zostaje sam.}{}{}{}{}
+{245}{Jesteś jego synem i dziedzicem. Na pewno byś go szukał...}{}{5}{}{249}{}
+{246}{Nie rozumiem. Czemu twój ojciec odczuwał tak wielki wstyd?}{}{5}{lf10 0}{346}{lf10 1, lc1 3}
+{247}{Nudzą mnie te gierki. Ruszam już go szukać.}{}{5}{}{571}{lf19 1}
+{249}{A dlaczego? Zostawił mnie tu bym rządził królestwem i rządził nim będę! Co byłby ze mnie za syn, jeśli... uch... biegałbym w ciemnościach szukając ojca, któremu już nie zależy...?}{A dlaczego? Zostawił mnie tu bym rządził królestwem i rządził nim będę! Co byłby ze mnie za syn, jeśli... uch... biegałbym w ciemnościach szukając ojca, któremu już nie zależy...?}{}{}{}{}
+{250}{Twój gniew jest pusty. Nie musisz go bronić przede mną.}{}{5}{pe 8}{258}{re +10}
+{251}{I co on dla ciebie zostawił, Randverze?}{}{5}{}{264}{}
+{252}{Proszę, wyjaśnij mi, czemu czuł taki wstyd za swoje czyny?}{}{5}{lf10 0}{346}{lf10 1, lc1 4}
+{253}{Nie wiem i już mnie to nie interesuje. Ruszam go szukać.}{}{5}{}{571}{lf19 1}
+{258}{[Westchnienie] Dostrzegasz więcej niż większość, przyjacielu. Masz rację... Nie chowam urazy do ojca. Serce mi pęka każdego dnia, gdy go tu nie ma...}{[Westchnienie] Dostrzegasz więcej niż większość, przyjaciółko. Masz rację... Nie chowam urazy do ojca. Serce mi pęka każdego dnia, gdy go tu nie ma...}{}{}{}{}
+{259}{Szukam prawdy. I myślę, że twój ojciec też pragnąłby tego.}{}{5}{}{261}{}
+{261}{Wierzę ci, nieznajomy. Naprawdę. Może rzeczywiście będę w stanie wskazać ci właściwy kierunek. }{Wierzę ci, nieznajoma. Naprawdę. Może rzeczywiście będę w stanie wskazać ci właściwy kierunek. }{}{}{}{}
+{262}{Każda pomoc będzie mile widziana...}{}{5}{}{280}{}
+{264}{Dla mnie? Pozostawił rozsypujący się Klan... Jego lud zmieszany i przerażony zmianami w naszym świecie, zraniony opuszczeniem ich przez ojca klanu i Króla. I wszystko spada na moje barki... Moje!... Aby utrzymać nas razem...}{Dla mnie? Pozostawił rozsypujący się Klan... Jego lud zmieszany i przerażony zmianami w naszym świecie, zraniony opuszczeniem ich przez ojca klanu i Króla. I wszystko spada na moje barki... Moje!... Aby utrzymać nas razem...}{}{}{}{}
+{265}{Starałeś się Randverze. Twój ojciec byłby dumny.}{}{5}{}{268}{re +10}
+{266}{Jesteś Grzmiącym Kamieniem. Zacznij się zachowywać jak Grzmiący Kamień, dla twojego ojca...}{}{5}{lf9 0}{299}{lf9 1}
+{268}{Ale jestem jeszcze taki młody. Mój lud szanuje mnie bardziej ze względu na nazwisko niż doświadczenie. A jednak... "Garść magnetytu waży więcej niż naręcze pumeksu." Wciąż mi to powtarza... uch, to znaczy kiedyś powtarzał...}{Ale jestem jeszcze taki młody. Mój lud szanuje mnie bardziej ze względu na nazwisko niż doświadczenie. A jednak... "Garść magnetytu waży więcej niż naręcze pumeksu." Wciąż mi to powtarza... uch, to znaczy kiedyś powtarzał...}{}{}{}{}
+{269}{Tak mi się zdawało! Widziałeś się z nim! Gdzie on jest?}{}{5}{}{288}{re -5}
+{270}{Wydaje się bardzo mądry. Mam nadzieję, że będzie mi dane go kiedyś poznać...}{}{5}{}{273}{}
+{271}{Hmm. Nadal nie rozumiem, dlaczego czuł taki wstyd...}{}{5}{lf10 0}{346}{lf10 1, lc1 5}
+{273}{Myślę, że chętnie spędziłby z tobą czas. Mój ojciec ceni prawdę i szanuje ludzi wykutych z tego samego kamienia...}{Myślę, że chętnie spędziłby z tobą czas. Mój ojciec ceni prawdę i szanuje ludzi wykutych z tego samego kamienia...}{}{}{}{}
+{274}{Na pewno. Czemu twój ojciec odczuwał tak wielki wstyd?}{}{5}{lf10 0}{346}{lf10 1, lc1 6}
+{275}{Dziękuję. Myślę, że najlepiej będzie jak już pójdę... Muszę spróbować go odnaleźć.}{}{5}{}{277}{}
+{277}{Nie, czekaj!...}{Nie, czekaj!...}{}{}{}{}
+{278}{Tak?}{}{5}{}{280}{}
+{280}{Muszę to przyznać... masz rację. Widuję go niemal codziennie, choć niewiele mówi. Mieszka głęboko w Głębi, ale mam ukryte przejście, którym tam chodzę, w którym nic ci nie grozi. Wejdź tutaj... Pod tronem znajduje się tajemne przejście. Ufam ci, nieznajomy. Znajdź odpowiedzi. Zrób, co należy. Modlę się, by powiedział ci to, czego musisz się dowiedzieć...}{Muszę to przyznać... masz rację. Widuję go niemal codziennie, choć niewiele mówi. Mieszka głęboko w Głębi, ale mam ukryte przejście, którym tam chodzę, w którym nic ci nie grozi. Wejdź tutaj... Pod tronem znajduje się tajemne przejście. Ufam ci, nieznajoma. Znajdź odpowiedzi. Zrób, co należy. Modlę się, by powiedział ci to, czego musisz się dowiedzieć...}{}{}{}{lf14 1, gf1056 1, ru 2045}
+{281}{Na pewno spróbuję. Dziękuję za pomoc, Randverze.}{}{5}{}{-9}{}
+{284}{On jest w Głębi... Ale jak ci już mówiłem jest tu tajemne przejście, które zaprowadzi cię prosto do niego. Znajduje się ono w podłodze mojego pokoju...}{On jest w Głębi... Ale jak ci już mówiłem jest tu tajemne przejście, które zaprowadzi cię prosto do niego. Znajduje się ono w podłodze mojego pokoju...}{}{}{}{}
+{285}{Dziękuję. Jeszcze jedno...}{}{5}{}{61}{}
+{286}{Natychmiast się do niego udam...}{}{5}{}{0}{}
+{288}{C-co? Nazywasz mnie kłamcą? Mam już dość rozmowy, nieznajomy. Życzę ci powodzenia, ale nic więcej nie mogę ci dać...}{C-co? Nazywasz mnie kłamcą? Mam już dość rozmowy, nieznajoma. Życzę ci powodzenia, ale nic więcej nie mogę ci dać...}{}{}{}{}
+{289}{Oczywiście, że nie. Ja tylko pragnę poznać prawdę...}{}{5}{}{293}{re +5}
+{290}{Twojemu ojcu nie podobałoby się twoje podejście...}{}{5}{lf9 0}{299}{lf9 1, re -10}
+{291}{Przykro mi, że tak czujesz. Udam się teraz odnaleźć twojego ojca...}{}{5}{}{571}{lf19 1}
+{293}{Naprawdę? W tej grze stawka jest bardzo wysoka... Skąd mam wiedzieć, na jakiej skale spoczywa twoja dusza?}{Naprawdę? W tej grze stawka jest bardzo wysoka... Skąd mam wiedzieć, na jakiej skale spoczywa twoja dusza?}{}{}{}{}
+{294}{Zaufaj swoim odczuciom. Pragnę tylko rzucić na to wszystko trochę światła...}{}{5}{}{261}{re +5}
+{295}{Uważaj. Już RAZ widzieliśmy skutki błędnego osądu...}{}{5}{lf9 1}{309}{re -10}
+{296}{Wygląda na to, że cierpisz na takie samo tchórzostwo jak twój ojciec...}{}{5}{lf9 0}{299}{lf9 1, re -10}
+{297}{Chyba nie możesz. Zostawiam cię i ruszam go szukać.}{}{5}{}{571}{lf19 1}
+{299}{NIGDY nie mów o mojej rodzinie, moim honorze ani moim ojcu! Prędzej roztrzaskam ci czaszkę, niż wysłucham choćby jednego głupiego słowa więcej!}{NIGDY nie mów o mojej rodzinie, moim honorze ani moim ojcu! Prędzej roztrzaskam ci czaszkę, niż wysłucham choćby jednego głupiego słowa więcej!}{}{}{}{}
+{300}{Wybacz mi, ja tylko chcę zrobić to, co jest właściwe...}{}{5}{}{304}{re +5}
+{301}{Twe groźby są puste, przyszły królu. Nie drażnij mnie...}{}{5}{}{312}{re -10}
+{302}{Może to było trochę przesadzone. Pójdę go szukać w pojedynkę.}{}{5}{}{571}{lf19 1}
+{304}{Naprawdę? Skąd mam mieć pewność? Mówisz o moim ojcu... o moim ludzie! Tak wiele jest stawką! Skąd mam wiedzieć?}{Naprawdę? Skąd mam mieć pewność? Mówisz o moim ojcu... o moim ludzie! Tak wiele jest stawką! Skąd mam wiedzieć?}{}{}{}{}
+{305}{Zaufaj swoim odczuciom. Pragnę tylko rzucić na to wszystko trochę światła...}{}{5}{}{261}{re +5}
+{306}{Uważaj. Już RAZ widzieliśmy skutki błędnego osądu...}{}{5}{lf9 1}{309}{re -10}
+{307}{Chyba nie możesz. Zostawiam cię i ruszam szukać Loghaire'a.}{}{5}{}{571}{lf19 1}
+{309}{Myślę, że wystarczająco się nasłuchałem. Zostaw mnie, nieznajomy... Sam odnajdziesz mojego ojca.}{Myślę, że wystarczająco się nasłuchałem. Zostaw mnie, nieznajoma... Sama odnajdziesz mojego ojca.}{}{}{}{gf2650 1}
+{310}{W takim razie pójdę sobie... Pójdę odnaleźć twojego ojca.}{}{5}{}{0}{lf19 1}
+{312}{Zagroź mi jeszcze raz, nieznajomy, a przysięgam na własne imię, że popłynie twoja krew.}{Zagroź mi jeszcze raz, nieznajoma, a przysięgam na własne imię, że popłynie twoja krew.}{}{}{}{}
+{313}{Rozumiem. Myślę, że najlepiej będzie, jeśli sobie już pójdę... Żegnaj.}{}{5}{}{0}{}
+{314}{Wyzywam cię, Głupiący Kamieniu. Przygotuj się na śmierć.}{}{5}{}{}{co, fl 316}
+{316}{Głupi cudzoziemiec! Zapłacisz mi swoim życiem!}{Głupia cudzoziemka! Zapłacisz mi swoim życiem!}{}{}{}{}
+{321}{Obawiam się, że muszę się nie zgodzić. Myślę, że będzie lepiej jak wrócimy do naszej poprzedniej rozmowy...}{Obawiam się, że muszę się nie zgodzić. Myślę, że będzie lepiej jak wrócimy do naszej poprzedniej rozmowy...}{}{}{}{}
+{322}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps 8, lc1 1}{244}{}
+{323}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps -7, lc1 1}{241}{}
+{324}{Czego mogę się spodziewać w tej... uch... Głębi?}{}{5}{lf7 0, lc1 1}{234}{lf7 1}
+{325}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps 8, lc1 2}{244}{}
+{326}{TY na pewno wiesz, gdzie on jest. Czy mogę cię przekonać, żebyś mi powiedział?}{}{5}{lf7 1, lf8 1, ps -7, lc1 2}{241}{}
+{327}{Co to za Głębia i gdzie ją mogę znaleźć?}{}{5}{lf8 0, lc1 2}{228}{lf8 1}
+{328}{Dobra... Jesteś jego synem. Na pewno byś go szukał...}{}{5}{lc1 3}{249}{}
+{329}{Dobra. Ale wyczuwam, że twój gniew na twojego ojca jest pusty...}{}{5}{pe 8, lc1 4}{258}{re +10}
+{330}{Dobrze. Co twój ojciec dla ciebie zostawił, Randverze?}{}{5}{lc1 4}{264}{}
+{331}{Dobrze! Ale zdradza cię twoje zachowanie! Widziałeś się z nim...!}{}{5}{lc1 5}{288}{}
+{332}{Loghaire wydaje się bardzo mądry. Mam nadzieję, że będzie mi dane go kiedyś poznać...}{}{5}{lc1 5}{273}{}
+{333}{Rozumiem. Myślę, że lepiej już pójdę... Muszę spróbować go odnaleźć.}{}{5}{lc1 6}{277}{}
+{346}{To skomplikowana dyskusja, przyjacielu. W dodatku długa i nie wydaje mi się, że byłbyś ją w stanie w pełni zrozumieć... }{To skomplikowana dyskusja, przyjaciółko. W dodatku długa i nie wydaje mi się, że byłabyś ją w stanie w pełni zrozumieć... }{}{}{}{}
+{347}{Myślę, że moje zdolności umysłowe są wystarczające...}{}{10}{}{351}{}
+{348}{Myślę, że moje zdolności umysłowe są wystarczające...}{}{-9}{}{321}{}
+{349}{Może masz rację... Wróćmy do naszej poprzedniej dyskusji...}{}{5}{}{444}{}
+{351}{Hmm. Może masz rację. Dobrze. Powody mojego ojca dotyczące jego odejścia są powiązane ze starą tradycją... Jego zdaniem tak naprawdę nie miał innej możliwości, jak tylko opuścić swój klan. Robił jedynie to, co postrzegał za swój jedyny wybór...}{Hmm. Może masz rację. Dobrze. Powody mojego ojca dotyczące jego odejścia są powiązane ze starą tradycją... Jego zdaniem tak naprawdę nie miał innej możliwości, jak tylko opuścić swój klan. Robił jedynie to, co postrzegał za swój jedyny wybór...}{}{}{}{}
+{352}{Mówisz o krasnoludzkich tradycjach... O których?}{}{5}{}{360}{}
+{353}{Powiedziałeś "jego zdaniem...". Czy nie zgadzasz się z jego decyzją?}{}{5}{}{355}{}
+{355}{Może powinieneś zapytać o to później, po tym jak usłyszysz co mam do powiedzenia...}{Może powinnaś zapytać o to później, po tym jak usłyszysz co mam do powiedzenia...}{}{}{}{}
+{356}{Oczywiście... Proszę, kontynuuj. Mówiłeś o tradycji?}{}{5}{}{360}{}
+{360}{Może tradycja to złe słowo. Filozofia mogłaby być lepszym, chociaż my, krasnoludy, rzadko postrzegamy się jako filozofów. Filozofia, jak większość wie, zawiera pewną ilość subiektywnych opinii, a w szczególności specyficzny rodzaj otwartego umysłu wobec innych kierunków myśli. To o czym mówię jest inne...}{Może tradycja to złe słowo. Filozofia mogłaby być lepszym, chociaż my, krasnoludy, rzadko postrzegamy się jako filozofów. Filozofia, jak większość wie, zawiera pewną ilość subiektywnych opinii, a w szczególności specyficzny rodzaj otwartego umysłu wobec innych kierunków myśli. To o czym mówię jest inne...}{}{}{}{}
+{361}{Nie ma ŻADNYCH krasnoludzkich filozofów?}{}{5}{}{364}{}
+{362}{Do czego się dokładnie odwołujesz?}{}{5}{}{367}{}
+{364}{Byli tacy, których mógłbyś nazwać filozofami. Czy pamiętasz, jak mówiłem o Loreku Krzywoprzysięzcy i Wojnach Klanowych? Lorek był tym, kogo mógłbyś nazwać filozofem. Niestety, jego poglądy były straszliwie, straszliwie wypaczone. Zapytaj mnie o niego kiedy indziej...}{Byli tacy, których mogłabyś nazwać filozofami. Czy pamiętasz, jak mówiłem o Loreku Krzywoprzysięzcy i Wojnach Klanowych? Lorek był tym, kogo mogłabyś nazwać filozofem. Niestety, jego poglądy były straszliwie, straszliwie wypaczone. Zapytaj mnie o niego kiedy indziej...}{}{}{}{}
+{365}{Tak zrobię. O czym mówiłeś wcześniej?}{}{5}{}{367}{}
+{367}{Mówię o istocie krasnoludzkiej duszy, o zasadach, wedle których żyjemy, o naszym kręgosłupie moralnym... choć moralność nie odgrywa w tym żadnej roli. Przynajmniej nie moralność w powszechnym rozumieniu. To, o czym mówię, przyjacielu, znamy jako Kamień i Kształt...}{Mówię o istocie krasnoludzkiej duszy, o zasadach, wedle których żyjemy, o naszym kręgosłupie moralnym... choć moralność nie odgrywa w tym żadnej roli. Przynajmniej nie moralność w powszechnym rozumieniu. To, o czym mówię, przyjaciółko, znamy jako Kamień i Kształt...}{}{}{}{}
+{368}{Mów dalej, proszę...}{}{5}{}{375}{}
+{369}{Czekaj... Jak to moralność nie gra w tym żadnej roli...?}{}{5}{}{371}{}
+{371}{Moralność u swych podstaw zakłada wybór, przyjacielu. Żyć wedle "moralnego" kodeksu znaczy uznawać, że istnieje też kodeks "niemoralny". Nie używamy tych pojęć, mówiąc o duchowych wartościach krasnoludów. Jeśli to rozumiesz, reszta jest prostsza. Jak już mówiłem, chodzi o Kamień i Kształt...}{Moralność u swych podstaw zakłada wybór, przyjaciółko. Żyć wedle "moralnego" kodeksu znaczy uznawać, że istnieje też kodeks "niemoralny". Nie używamy tych pojęć, mówiąc o duchowych wartościach krasnoludów. Jeśli to rozumiesz, reszta jest prostsza. Jak już mówiłem, chodzi o Kamień i Kształt...}{}{}{}{}
+{372}{Dziękuję za wyjaśnienie mi tego. Proszę, mów dalej...}{}{5}{}{375}{}
+{373}{Męczy mnie to. Wróćmy do naszej wcześniejszej dyskusji...}{}{5}{}{444}{}
+{375}{Być Krasnoludem... Co to oznacza? Nasz charakter jest definiowany przez nieporuszalność, solidność kamienia. My, krasnoludy, postrzegamy duszę nie jako coś efemerycznego czy krótkotrwałego... lecz jako coś zakorzenionego w tej rzeczywistości jak góry, w których wycinamy nasze domy... Rozumiesz?}{Być Krasnoludem... Co to oznacza? Nasz charakter jest definiowany przez nieporuszalność, solidność kamienia. My, krasnoludy, postrzegamy duszę nie jako coś efemerycznego czy krótkotrwałego... lecz jako coś zakorzenionego w tej rzeczywistości jak góry, w których wycinamy nasze domy... Rozumiesz?}{}{}{}{}
+{376}{Rozumiem... mówisz o tym, co wspólne wszystkim krasnoludom...?}{}{5}{}{382}{}
+{377}{Tak myślę, ale czy możesz to jeszcze wyjaśnić...?}{}{5}{}{379}{}
+{379}{Spójrz na tę górę... Jej widok na tle horyzontu potrafi rozpalić nasze serca i gardłowymi okrzykami, dławiąc się łzami, witamy ją lub żegnamy. A żyć w jej wnętrzu! Czuć, jak się przesuwa, osiada i pęka, jak w jej żyłach płynie krew ze złota i srebra... Jest twarda i hojna, a my radujemy się i jednym, i drugim, bo jesteśmy Krasnoludami.}{Spójrz na tę górę... Jej widok na tle horyzontu potrafi rozpalić nasze serca i gardłowymi okrzykami, dławiąc się łzami, witamy ją lub żegnamy. A żyć w jej wnętrzu! Czuć, jak się przesuwa, osiada i pęka, jak w jej żyłach płynie krew ze złota i srebra... Jest twarda i hojna, a my radujemy się i jednym, i drugim, bo jesteśmy Krasnoludami.}{}{}{}{}
+{380}{Powszechne cechy krasnoludów... Ale czy jest coś jeszcze?}{}{5}{}{382}{}
+{382}{Tak!... Mówię zarówno w przenośni, jak i dosłownie... Jesteśmy krasnoludami i wiele w nas przypomina kamień. Nigdzie nie czujemy się bardziej u siebie, niż gdy nas otacza i niesie nam huk wielkich strumieni roztopionej skały, przeciągły jęk podziemnych rzek-oceanów lub, gdy wszystko cichnie, szepty gór tak pradawne, że nawet gwiazdy były młode, gdy zabrzmiały po raz pierwszy...}{Tak... Mówię zarówno w przenośni, jak i dosłownie... Jesteśmy krasnoludami i wiele w nas przypomina kamień. Nigdzie nie czujemy się bardziej u siebie, niż gdy nas otacza i niesie nam huk wielkich strumieni roztopionej skały, przeciągły jęk podziemnych rzek-oceanów lub, gdy wszystko cichnie, szepty gór tak pradawne, że nawet gwiazdy były młode, gdy zabrzmiały po raz pierwszy...}{}{}{}{}
+{383}{A więc...?}{}{5}{}{385}{}
+{385}{A więc... Zrozumieć to znaczy zrozumieć część tego, co czyni nas krasnoludami... Te umiłowania są niewzruszone i niezmienne, i dlatego jesteśmy podobni do Kamienia.}{A więc... Zrozumieć to znaczy zrozumieć część tego, co czyni nas krasnoludami... Te umiłowania są niewzruszone i niezmienne, i dlatego jesteśmy podobni do Kamienia.}{}{}{}{}
+{386}{Czy chcesz powiedzieć, że wszystkie krasnoludy są takie same?}{}{5}{}{390}{}
+{387}{Rozumiem. A co z Kształtem?}{}{5}{}{397}{}
+{388}{Męczy mnie to. Wróćmy do naszej wcześniejszej dyskusji...}{}{5}{}{444}{}
+{390}{Oczywiście, że nie. Jest wiele rodzajów kamienia. Mówię tylko, że wszyscy jesteśmy wycięci z kamienia, ale każdy z nas przyjmuje inną formę. I to mój przyjacielu jest znane jako Kształt. To ważne, żeby zrozumieć różnicę... Czy ty ją dostrzegasz?}{Oczywiście, że nie. Jest wiele rodzajów kamienia. Mówię tylko, że wszyscy jesteśmy wycięci z kamienia, ale każdy z nas przyjmuje inną formę. I to moja przyjaciółko jest znane jako Kształt. To ważne, żeby zrozumieć różnicę... Czy ty ją dostrzegasz?}{}{}{}{}
+{391}{Tak... Proszę opowiedz mi więcej...}{}{5}{}{397}{}
+{392}{Nie do końca... Możesz to jeszcze jakoś wytłumaczyć?}{}{5}{}{394}{}
+{394}{Kiedy mówię o Kamieniu, mówię o niezmiennych, niezaprzeczalnych cechach, które czynią nas krasnoludami. Dla porównania... Kamień jest kamieniem ze względu na wspólne właściwości fizyczne i mineralne. Twierdzę, że tak samo jest z duszą krasnoluda...}{Kiedy mówię o Kamieniu, mówię o niezmiennych, niezaprzeczalnych cechach, które czynią nas krasnoludami. Dla porównania... Kamień jest kamieniem ze względu na wspólne właściwości fizyczne i mineralne. Twierdzę, że tak samo jest z duszą krasnoluda...}{}{}{}{}
+{395}{Dziękuję. A Kształt?}{}{5}{}{397}{}
+{397}{Kształt nas FORMUJE, określa nasz byt i cel, to, co mówimy i robimy. Ile jest rodzajów kamienia, tyle jest kształtów. Granit na cegły, łupek na osełki, marmur na posągi, kryształ zaś do tego, co kruche i precyzyjne.}{Kształt nas FORMUJE, określa nasz byt i cel, to, co mówimy i robimy. Ile jest rodzajów kamienia, tyle jest kształtów. Granit na cegły, łupek na osełki, marmur na posągi, kryształ zaś do tego, co kruche i precyzyjne.}{}{}{}{}
+{398}{Czekaj... To Kształt definiuje czym stanie się Kamień?}{}{5}{}{409}{}
+{399}{Możesz jeszcze to trochę wyjaśnić?}{}{5}{}{402}{}
+{400}{Myślę, że wiem już wystarczająco wiele. A wracając do naszej poprzedniej dyskusji...}{}{5}{}{444}{}
+{402}{Jak ci mogę to bardziej wyjaśnić? Kamień wydaje z siebie to, co jest już w środku i dlatego my, jako Krasnoludy, patrzymy w głąb i widzimy to, czym się staniemy.}{Jak ci mogę to bardziej wyjaśnić? Kamień wydaje z siebie to, co jest już w środku i dlatego my, jako Krasnoludy, patrzymy w głąb i widzimy to, czym się staniemy.}{}{}{}{}
+{403}{Więc, symbolicznie, "kwarc" byłby Kształtem Kamienia...}{}{5}{}{406}{}
+{404}{Czekaj... To Kształt definiuje czym stanie się Kamień?}{}{5}{}{409}{}
+{406}{"Kwarc" nie jest Kształtem, ale jego Kształt wynika z tego, że jest kwarcem... Zarówno alabaster, jak i marmur są kamieniami, ale Kształty, które mogą przybrać, znacznie się różnią... To nietrudno pojąć, ale jest to bardzo ważne...}{"Kwarc" nie jest Kształtem, ale jego Kształt wynika z tego, że jest kwarcem... Zarówno alabaster, jak i marmur są kamieniami, ale Kształty, które mogą przybrać, znacznie się różnią... To nietrudno pojąć, ale jest to bardzo ważne...}{}{}{}{}
+{407}{Rozumiem. A Kształt definiuje czym stanie się Kamień?}{}{5}{}{409}{}
+{409}{To najważniejsza zasada. Jedno nie może istnieć bez drugiego. Do pewnego stopnia Kształt rzeczywiście określa, czym stanie się Kamień... Z krzemienia powstaje dobry krzesak... Ale działa to również w drugą stronę... Nie zrobisz dobrego krzesaka bez krzemienia. Kształt bierze się z Kamienia, lecz Kamień zależy od Kształtu... Rozumiesz?}{To najważniejsza zasada. Jedno nie może istnieć bez drugiego. Do pewnego stopnia Kształt rzeczywiście określa, czym stanie się Kamień... Z krzemienia powstaje dobry krzesak... Ale działa to również w drugą stronę... Nie zrobisz dobrego krzesaka bez krzemienia. Kształt bierze się z Kamienia, lecz Kamień zależy od Kształtu... Rozumiesz?}{}{}{}{}
+{410}{Chcę się upewnić, że to rozumiem...}{}{5}{}{412}{}
+{412}{Chyba najprościej można to ująć w ten sposób. Łupek będzie się łuszczył i pękał pod dłutem rzeźbiarza, tak jak i krasnolud, który nie zna swego celu, nie zna swego Kształtu.}{Chyba najprościej można to ująć w ten sposób. Łupek będzie się łuszczył i pękał pod dłutem rzeźbiarza, tak jak i krasnolud, który nie zna swego celu, nie zna swego Kształtu.}{}{}{}{}
+{413}{Rozumiem. Interesujące. Więc, w przypadku twego ojca...}{}{5}{}{428}{}
+{414}{Więc... Kamień i Kształt definiują waszą "moralność"...}{}{5}{}{418}{}
+{415}{Wygląda na to, że Przeznaczenie gra tu wielką rolę...}{}{5}{}{423}{}
+{416}{Męczy mnie to. Możemy wrócić do naszej poprzedniej rozmowy?}{}{5}{}{444}{}
+{418}{Właśnie tak... Wydaje się, że doskonale to rozumiesz. Krasnoludzka moralność... wybory, których dokonujemy... u swych podstaw wynika z tego, że jesteśmy krasnoludami. Etos pracy, miłość do rodziny, szacunek dla mądrości... oto nasza moralność. Nie uważamy tego za kwestię wyboru, gdyż po prostu tacy jesteśmy. Kamień jest istnieniem tych wartości... Kształt jest ich wyrazem.}{Właśnie tak... Wydaje się, że doskonale to rozumiesz. Krasnoludzka moralność... wybory, których dokonujemy... u swych podstaw wynika z tego, że jesteśmy krasnoludami. Etos pracy, miłość do rodziny, szacunek dla mądrości... oto nasza moralność. Nie uważamy tego za kwestię wyboru, gdyż po prostu tacy jesteśmy. Kamień jest istnieniem tych wartości... Kształt jest ich wyrazem.}{}{}{}{}
+{419}{Rozumiem. Ale wygląda na to, że Przeznaczenie gra tu wielką rolę...}{}{5}{}{423}{}
+{420}{Więc, Kamień i Kształt, w przypadku twego ojca...}{}{5}{}{428}{}
+{423}{Jeśli chodzi ci o to, że każdy jest "przeznaczony" od urodzenia do bycia jednym, dokładnie ustalonym rodzajem osoby, to jesteś w błędzie, chociaż widzę, w którym momencie mogłeś dokonać tego skojarzenia. Powiedziałem jedynie, że twój Kształt musi być prawdziwy wobec twojego Kamienia. Użycie słowa "przeznaczenie" implikuje pojedynczą, niezmienną linię. Krasnoludzki cel jest komnatą z wieloma drzwiami...}{Jeśli chodzi ci o to, że każdy jest "przeznaczony" od urodzenia do bycia jednym, dokładnie ustalonym rodzajem osoby, to jesteś w błędzie, chociaż widzę, w którym momencie mogłaś dokonać tego skojarzenia. Powiedziałem jedynie, że twój Kształt musi być prawdziwy wobec twojego Kamienia. Użycie słowa "przeznaczenie" implikuje pojedynczą, niezmienną linię. Krasnoludzki cel jest komnatą z wieloma drzwiami...}{}{}{}{}
+{424}{Więc, Kamień i Kształt, w przypadku twego ojca...}{}{5}{}{428}{}
+{425}{W takim razie Kamień i Kształt definiują waszą "moralność"...}{}{5}{}{418}{}
+{426}{Męczy mnie to. Możemy wrócić do naszej poprzedniej rozmowy?}{}{5}{}{444}{}
+{428}{Mój ojciec opuścił nas, gdyż odczuwał, że zdradził zarówno swój Kamień jak i swój Kształt. Czuł, że pozwolenie elfom na wygnanie swych braci było zdradą swojego Kamienia. Ten sam czyn był także zdradą jego Kształtu, biorąc pod uwagę bycie Królem Krasnoludów. Bez ani jednego, ani drugiego był pusty.}{Mój ojciec opuścił nas, gdyż odczuwał, że zdradził zarówno swój Kamień jak i swój Kształt. Czuł, że pozwolenie elfom na wygnanie swych braci było zdradą swojego Kamienia. Ten sam czyn był także zdradą jego Kształtu, biorąc pod uwagę bycie Królem Krasnoludów. Bez ani jednego, ani drugiego był pusty.}{}{}{}{}
+{429}{A co ty o tym sądzisz Randverze? Czy to była zdrada?}{}{5}{}{438}{}
+{430}{A co z Lorekiem Krzywoprzysięzcą? }{}{5}{}{432}{gf1064 1}
+{432}{Lorek był krasnoludem, który zdradził swój Kamień... On wierzył, że jego klan był lepszy od innych i ze względu na to tylko oni mogli rządzić. Każdy, kto się mu sprzeciwił, został zabity. Jego słowa były złe, lecz wypowiadał je przekonująco. Wielu krasnoludów podążało za nim, a jeszcze więcej przez to zginęło.}{Lorek był krasnoludem, który zdradził swój Kamień... On wierzył, że jego klan był lepszy od innych i ze względu na to tylko oni mogli rządzić. Każdy, kto się mu sprzeciwił, został zabity. Jego słowa były złe, lecz wypowiadał je przekonująco. Wielu krasnoludów podążało za nim, a jeszcze więcej przez to zginęło.}{}{}{}{}
+{433}{Kamień Loreka miał skazę... Jego Kształt nie mógł być inny.}{}{5}{}{435}{}
+{435}{Dobrze powiedziane, mój przyjacielu. Posiadasz mądrość przekraczającą twój młody wiek...}{Dobrze powiedziane, moja przyjaciółko. Posiadasz mądrość przekraczającą twój młody wiek...}{}{}{}{}
+{436}{A co sądzisz o wyborze twego ojca?}{}{5}{}{438}{}
+{438}{Bywają chwile, przyjacielu, gdy wybory, przed którymi stajemy, nie pozwalają dochować wierności jednocześnie Kształtowi i Kamieniowi. Długo i usilnie nad tym rozmyślałem... Nie znam odpowiedzi. Ale wiem, że mój ojciec to krasnolud wśród krasnoludów. Mamy takie powiedzenie... "Zważ własny Kamień." Nie do mnie należy rozstrzygnięcie...}{Bywają chwile, przyjaciółko, gdy wybory, przed którymi stajemy, nie pozwalają dochować wierności jednocześnie Kształtowi i Kamieniowi. Długo i usilnie nad tym rozmyślałem... Nie znam odpowiedzi. Ale wiem, że mój ojciec to krasnolud wśród krasnoludów. Mamy takie powiedzenie... "Zważ własny Kamień." Nie do mnie należy rozstrzygnięcie...}{}{}{}{}
+{439}{Dziękuję ci Randverze. Czuję, że lepiej rozumiem twego ojca...}{}{5}{}{441}{}
+{441}{Nie, to ja dziękuję mój przyjacielu. Niewielu jest cudzoziemców, którzy by chociaż chcieli zapytać. Dobrze, że podzieliłem się dziś z tobą tymi sprawami...}{Nie, to ja dziękuję moja przyjaciółko. Niewielu jest cudzoziemców, którzy by chociaż chcieli zapytać. Dobrze, że podzieliłem się dziś z tobą tymi sprawami...}{}{}{}{gf1051 1, ru 2044}
+{442}{Czy możemy wrócić do naszej wcześniejszej dyskusji?}{}{6}{}{444}{}
+{444}{Oczywiście... Na czym stanęliśmy?}{Oczywiście... Na czym stanęliśmy?}{}{}{}{}
+{445}{Chyba TY musisz mieć jakieś pojęcie, gdzie on przebywa?}{}{5}{lf7 1, lf8 1, ps 8, lc1 1}{244}{}
+{446}{Chyba TY musisz mieć jakieś pojęcie, gdzie on przebywa?}{}{5}{lf7 1, lf8 1, ps -7, lc1 1}{241}{}
+{447}{Czego mogę się spodziewać w tej... uch... Głębi?}{}{5}{lf7 0, lc1 1}{234}{lf7 1}
+{448}{Chyba TY musisz mieć jakieś pojęcie, gdzie on przebywa?}{}{5}{lf7 1, lf8 1, ps 8, lc1 2}{244}{}
+{449}{Chyba TY musisz mieć jakieś pojęcie, gdzie on przebywa?}{}{5}{lf7 1, lf8 1, ps -7, lc1 2}{241}{}
+{450}{Co to za Głębia i gdzie ją mogę znaleźć?}{}{5}{lf8 0, lc1 2}{228}{lf8 1}
+{451}{Jesteś jego synem. Przypuszczam, że szukałbyś go...}{}{5}{lc1 3}{249}{}
+{452}{Wyczuwam, że twój gniew na twojego ojca jest pusty...}{}{5}{pe 8, lc1 4}{258}{re +10}
+{453}{Co twój ojciec dla ciebie zostawił, Randverze?}{}{5}{lc1 4}{264}{}
+{454}{Twe słowa mówią mi, że go widujesz. Często. Więc gdzie on jest?}{}{5}{lc1 5}{288}{}
+{455}{Loghaire wydaje się bardzo mądry. Mam nadzieję, że będzie mi dane go kiedyś poznać...}{}{5}{lc1 5}{273}{}
+{456}{Myślę, że lepiej już pójdę... Muszę spróbować odnaleźć twego ojca.}{}{5}{lc1 6}{277}{}
+{460}{Życzę ci powodzenia w szukaniu go, mój przyjacielu...}{Życzę ci powodzenia w szukaniu go, moja przyjaciółko...}{}{}{}{}
+{461}{Cieszę się. Powodzenia w twych poszukiwaniach. Mam nadzieję, że odnajdziesz prawdę...}{Cieszę się. Powodzenia w twych poszukiwaniach. Mam nadzieję, że odnajdziesz prawdę...}{}{}{}{}
+{462}{Krasnoludy są na wieczność twymi dłużnikami. Dziękuję ci za pomoc i powodzenia w twych poszukiwaniach...}{Krasnoludy są na wieczność twymi dłużnikami. Dziękuję ci za pomoc i powodzenia w twych poszukiwaniach...}{}{}{}{}
+{467}{Co jeszcze jest dla ciebie niejasne?}{Co jeszcze jest dla ciebie niejasne?}{}{}{}{}
+{468}{Opowiedz mi o odejściu twego ojca...}{}{5}{lf16 1}{477}{}
+{469}{Jakie powody kryją się za wygnaniem Klanu Czarnej Góry?}{}{5}{lf18 1}{481}{}
+{470}{Na razie nic. Mam jeszcze kilka pytań...}{}{5}{}{61}{}
+{477}{Dobrze. Wiesz, że Klan Czarnej Góry został wygnany i wiesz, że elfy były w to zamieszane. Kiedy wróciliśmy z wygnania, wstyd za to wydarzenie popchnął mojego ojca do życia na wygnaniu...}{Dobrze. Wiesz, że Klan Czarnej Góry został wygnany i wiesz, że elfy były w to zamieszane. Kiedy wróciliśmy z wygnania, wstyd za to wydarzenie popchnął mojego ojca do życia na wygnaniu...}{}{}{}{}
+{478}{Dziękuję...Mam jeszcze kilka pytań...}{}{5}{}{61}{}
+{479}{Czy możesz mi jeszcze coś wyjaśnić?}{}{5}{}{467}{}
+{481}{Klan Czarnej Góry zdradził Gilbertowi Batesowi niektóre tajemnice technologii. Wskutek tego technologia rozprzestrzeniła się w zastraszającym tempie po całym Arcanum, a niedługo później do mojego ojca przybyły elfy, domagając się odpłaty. Nie wiem, kim były. Karą było wygnanie Klanu Czarnej Góry, na które mój ojciec przystał.}{Klan Czarnej Góry zdradził Gilbertowi Batesowi niektóre tajemnice technologii. Wskutek tego technologia rozprzestrzeniła się w zastraszającym tempie po całym Arcanum, a niedługo później do mojego ojca przybyły elfy, domagając się odpłaty. Nie wiem, kim były. Karą było wygnanie Klanu Czarnej Góry, na które mój ojciec przystał.}{}{}{}{}
+{482}{Dziękuję... Mam jeszcze kilka pytań...}{}{5}{}{61}{}
+{483}{Czy możesz mi jeszcze coś wyjaśnić? }{}{5}{}{467}{}
+{490}{Jestem Randver Grzmiący Kamień, syn Loghaira Grzmiącego Kamienia. Jestem wodzem i przyszłym królem wszystkich krasnoludów, żyjących zarówno na powierzchni, jak i pod górami, w całym Arcanum. Witaj w jaskiniach Klanu Koła. Wydajesz się nieco... uch... ograniczony, przyjacielu?}{Jestem Randver Grzmiący Kamień, syn Loghaira Grzmiącego Kamienia. Jestem wodzem i przyszłym królem wszystkich krasnoludów, żyjących zarówno na powierzchni, jak i pod górami, w całym Arcanum. Witaj w jaskiniach Klanu Koła. Wydajesz się nieco... uch... ograniczona, przyjaciółko?}{}{}{}{ru 2041}
+{491}{Mało rozumu...? Uch, taa! Mieć pytania, Randy!}{}{-4}{}{500}{}
+{492}{Uch... moja iść.}{}{-4}{}{0}{}
+{500}{Oczywiście... W czym mogę ci pomóc?}{Oczywiście... W czym mogę ci pomóc?}{}{}{}{}
+{501}{Thorgal Dwołazy uwięziony w rozpaczy!}{}{-4}{qu1042 2, lf21 0, gf1052 0}{509}{lf21 1}
+{502}{Moja mieć złe wieści!}{}{-4}{lf23 0, lf24 0, lf25 0}{515}{}
+{503}{Twoja wiedzieć gdziem znaleźć Logara, Randy?}{}{-4}{lf23 1, lf24 1, lf25 1}{531}{}
+{504}{Moja znaleźć Logara!}{}{-4}{gf2737 1}{575}{}
+{505}{Moja znaleźć Logara. On powiedzieć mi rzeczy!}{}{-4}{qu1017 4, gf2737 0}{}{fl 541}
+{506}{Lecieć!}{}{-4}{}{0}{}
+{509}{Thorgal Dwo... co?! Czekaj! Czy chodzi ci o Thorvalda Dwa Głazy?}{Thorgal Dwo... co?! Czekaj! Czy chodzi ci o Thorvalda Dwa Głazy?}{}{}{}{}
+{510}{Tak! Tak! Uwięziony w rozpaczy!}{}{-4}{}{512}{}
+{512}{Rozumiem! Jest uwięziony na Wyspie Rozpaczy! Nie było go od dawna... Nic dziwnego, że nie mieliśmy od niego wieści! Natychmiast wyślemy oddział, by go sprowadzić! Dziękuję za tę wiadomość...}{Rozumiem! Jest uwięziony na Wyspie Rozpaczy! Nie było go od dawna... Nic dziwnego, że nie mieliśmy od niego wieści! Natychmiast wyślemy oddział, by go sprowadzić! Dziękuję za tę wiadomość...}{}{}{}{qu1042 4}
+{513}{Jasne, Randy! Mieć więcej pytań...}{}{-4}{}{500}{}
+{515}{Złe wiadomości, powiadasz? Jakież to, mój mało rozgarnięty przyjacielu?}{Złe wiadomości, powiadasz? Jakież to, moja mało rozgarnięta przyjaciółko?}{}{}{}{}
+{516}{Wiem cóś... [Powiedz mu co wiesz.]}{}{-4}{}{518}{}
+{518}{Rozumiem. To bardzo poważna sytuacja i tylko mój ojciec wie o tym wszystko. Nigdy nie zdradził mi szczegółów wygnania Klanu Czarnej Góry...}{Rozumiem. To bardzo poważna sytuacja i tylko mój ojciec wie o tym wszystko. Nigdy nie zdradził mi szczegółów wygnania Klanu Czarnej Góry...}{}{}{}{lf20 1}
+{519}{Uchh... Ja rozmawiać z nim! Gdzie Logar?}{}{-4}{}{522}{}
+{522}{Przykro mi, mój mało rozgarnięty przyjacielu. Mój ojciec odszedł na wygnanie i nie chce się z nikim widywać ani rozmawiać. Jako jego syn muszę uszanować jego wolę...}{Przykro mi, moja mało rozgarnięta przyjaciółko. Mój ojciec odszedł na wygnanie i nie chce się z nikim widywać ani rozmawiać. Jako jego syn muszę uszanować jego wolę...}{}{}{}{}
+{523}{W-wy-g-gna-nie?}{}{-4}{lf24 0}{527}{lf24 1}
+{524}{Twoja wiedzieć gdziem go znaleźć, Randy?}{}{-4}{lf23 0}{531}{lf24 1}
+{527}{Tak. Po wygnaniu Klanu Czarnej Góry był tak pełny wstydu i smutku, że opuścił Klan i zniknął w Głębi... Nigdy już nie powrócił.}{Tak. Po wygnaniu Klanu Czarnej Góry był tak pełny wstydu i smutku, że opuścił Klan i zniknął w Głębi... Nigdy już nie powrócił.}{}{}{}{}
+{528}{Twoja wiedzieć gdziem go znaleźć, Randy?}{}{-4}{lf23 0}{531}{lf23 1}
+{529}{Gł-łę-b-ia?}{}{-4}{lf25 0}{536}{lf25 1}
+{531}{Uch... Przykro mi, ale nie mam pojęcia. Mówi mi... to znaczy, mówił mi, wiesz, kiedy odszedł... że jego wygnania nigdy nie wolno zakłócać. Przykro mi. Jeśli chcesz z nim porozmawiać, będziesz musiał go sam znaleźć w Głębi.}{Uch... Przykro mi, ale nie mam pojęcia. Mówi mi... to znaczy, mówił mi, wiesz, kiedy odszedł... żeby nigdy nie zakłócać mu spokoju. Przykro mi. Jeśli chcesz z nim porozmawiać, będziesz musiała sama go znaleźć w Głębi...}{}{}{}{}
+{532}{Gł-łę-b-ia?}{}{-4}{lf25 0}{536}{lf25 1}
+{533}{Co to w-wyg-gna-nie?}{}{-4}{lf24 0}{527}{lf24 1}
+{534}{Ja iść tera.}{}{-4}{}{571}{}
+{536}{Głębia to sieć starych kopalni i jaskiń niedaleko stąd... Tam gdzie mój ojciec się wygnał. Wejście znajduje się zaraz za wejściem do tych komnat, na południowym wschodzie.}{Głębia to sieć starych kopalń i jaskiń niedaleko stąd... gdzie mój ojciec sam udał się na wygnanie. Wejście znajduje się tuż za wejściem do tych komnat, na południowym wschodzie.}{}{}{}{ru 2043}
+{537}{Twoja wiedzieć gdziem go znaleźć, Randy?}{}{-4}{lf23 0}{531}{lf23 1}
+{538}{Co to w-wyg-gna-nie?}{}{-4}{lf24 0}{527}{lf24 1}
+{539}{Ja iść tera.}{}{-4}{}{571}{}
+{541}{Cieszę się, że z tobą rozmawiał. Powodzenia w poszukiwaniach.}{Cieszę się, że z tobą rozmawiał. Powodzenia w poszukiwaniach.}{}{}{}{}
+{544}{Arrrggghhh! Ty! Zabiłeś mnie! Mój czas jeszcze nie nadszedł! Miałem jeszcze tyle do zrobienia! Ahhh! Ból... nie do zniesienia...}{Arrrggghhh! Ty! Zabiłaś mnie! Mój czas jeszcze nie nadszedł! Miałem jeszcze tyle do zrobienia! Ahhh! Ból... nie do zniesienia...}{}{}{}{}
+{545}{Tak, wiem. Ale mam jeszcze pytania, na które mi odpowiesz... }{}{5}{}{548}{}
+{546}{E:}{}{5}{}{0}{}
+{548}{Nie odpowiem ci na żadne pytania, ty morderco... grrrr... ahhh!!! S-słyszysz mnie? Ż-żadne!}{Nie odpowiem ci na żadne pytania, ty morderczyni... grrrr... ahhh!!! S-słyszysz mnie? Ż-żadne!}{}{}{}{}
+{549}{Dobrze... Mogę tu czekać cały dzień...}{}{5}{}{552}{}
+{550}{E:}{}{5}{}{0}{}
+{552}{Ooochhh! Będę z tobą walczyć przez całą wieczność jeśli będę musiał...}{Ooochhh! Będę z tobą walczyć przez całą wieczność jeśli będę musiał...}{}{}{}{}
+{553}{[Gwiżdż.]}{}{5}{}{556}{}
+{554}{E:}{}{5}{}{0}{}
+{556}{Nnnnnggghh! Proszę! Po prostu zostaw mnie w spokoju! Już i tak wystarczająco wiele zabrałeś!!!}{Nnnnnggghh! Proszę! Po prostu zostaw mnie w spokoju! Już i tak wystarczająco wiele zabrałaś!!!}{}{}{}{}
+{557}{Odpowiesz czy nie?}{}{5}{}{560}{}
+{558}{E:}{}{5}{}{0}{}
+{560}{Dobrze! Achhh! Co chcesz wiedzieć?}{Dobrze! Achhh! Co chcesz wiedzieć?}{}{}{}{}
+{561}{Loghaire Grzmiący Kamień... gdzie on jest?}{}{5}{}{564}{}
+{562}{E:}{}{5}{}{0}{}
+{564}{Mój ojciec? Odszedł! Wygnał się po wygnaniu Klanu Czarnej Góry! Proszę... o boże...!}{Mój ojciec? Odszedł! Sam udał się na wygnanie po wygnaniu Klanu Czarnej Góry! Proszę... o Boże...!}{}{}{}{}
+{565}{Gdzie poszedł? Szyybkoo...}{}{5}{}{568}{}
+{566}{E:}{}{5}{}{0}{}
+{568}{Zniknął w jaskiniach Głębi! Wejście znajduje się na południowy wschód stąd... Aaaarrggghh!!!}{Zniknął w jaskiniach Głębi! Wejście znajduje się na południowy wschód stąd... Aaaarrggghh!!!}{}{}{}{lf26 1}
+{569}{Spoczywaj w pokoju...}{}{5}{}{0}{}
+{570}{Zostaw mnie w spokoju! Powrót boli tak straszliwie! Nic więcej już nie wiem! Aaaaarrrggghhh!}{Zostaw mnie w spokoju! Powrót boli tak straszliwie! Nic więcej już nie wiem! Aaaaarrrggghhh!}{}{}{}{}
+{571}{Tak... Sam musisz się z tym zmierzyć, nieznajomy. Powiem strażnikom przy wejściu do Głębi, żeby cię przepuścili. Miłego dnia...}{Tak... Sama musisz się z tym zmierzyć, nieznajoma. Powiem strażnikom przy wejściu do Głębi, żeby cię przepuścili. Miłego dnia...}{}{}{}{gf2650 1}
+{572}{E:}{}{1}{}{0}{}
+{575}{Rozmawiałeś? I co ci powiedział?}{Rozmawiałaś? I co ci powiedział?}{}{}{}{}
+{576}{Cóż, zobaczmy... zanim przeze mnie zginął, czy potem?}{}{5}{}{}{rp 1072, rp -1054, co, fl 595}
+{577}{Err... Niewiele. Obawiam się, że go już nie zobaczysz. Niestety...}{}{5}{}{585}{}
+{578}{Uch... On mieć problemy mówić po tym jak moja go zabić!}{}{-4}{}{}{rp 1072, rp -1054, co, fl 595}
+{579}{Ummm... err... On powiedzieć, że nie wracać! Nigdy!}{}{-4}{}{585}{}
+{585}{Rozumiem. [Randver spuszcza głowę.] Wybacz mi. Chcę być sam...}{Rozumiem. [Randver spuszcza głowę.] Wybacz mi. Chcę być sam...}{}{}{}{lf27 1}
+{586}{E:}{}{1}{}{0}{}
+{590}{[Randver milczy, pogrążony w myślach.]}{[Randver milczy, pogrążony w myślach.]}{}{}{}{}
+{595}{Co?! Zdrajca! Straż! Mój ojciec został zamordowany! Natychmiast go zabić!}{Co?! Zdrajczyni! Straż! Mój ojciec został zamordowany! Natychmiast ją zabić!}{}{}{}{}
+

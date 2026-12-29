@@ -1,0 +1,57 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{3}{Słucham? To nie było skierowane do mnie, prawda?}{}{5}{re-40, ch10}{120}{re50 }
+{4}{Szanowny panie, proszę. Chcę zająć panu tylko chwilkę.}{}{5}{re-40, ch-9}{130}{re+10 }
+{5}{I jak tam postępy w pracy?}{}{5}{re41, gf2408 1}{140}{ }
+{9}{W:}{}{-4}{lf1 0}{15}{lf1 1 }
+{10}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{lf1 1, in5247, gf2408 0}{35}{ }
+{11}{Ja mieć książka zła dla małych śmiesznych ludzików w Tarant.}{}{-4}{lf1 1, in5247, gf2408 0}{85}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Nazywam się Sam Longwell, a to jest kaladońska filia "Kuriera Taranckiego".}{Nazywam się Sam Longwell, a to jest kaladońska filia "Kuriera Taranckiego".}{}{}{}{ }
+{16}{"Kurier Tarancki"? Czy Kaladon nie ma własnej gazety?}{}{5}{}{25}{ }
+{17}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{lf1 1, in5247}{35}{ }
+{19}{Ja mieć książka zła dla małych śmiesznych ludzików w Tarant.}{}{-4}{lf1 1, in5247}{85}{ }
+{21}{E:}{}{-4}{}{0}{ }
+{24}{Miło cię było poznać. Miłego dnia. }{}{5}{}{0}{ }
+{25}{Nie potrzebuje własnej. Cokolwiek ważnego by się tutaj działo, zawsze pisze o tym "Kurier Tarancki". Poza tym gazety pod nazwą "Kurier Tarancki" sprzedają się na całym świecie.}{Nie potrzebuje własnej. Cokolwiek ważnego by się tutaj działo, zawsze pisze o tym "Kurier Tarancki". Poza tym gazety pod nazwą "Kurier Tarancki" sprzedają się na całym świecie.}{}{}{}{ }
+{26}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{in5247}{35}{ }
+{27}{Cóż, jeśli odkryję jakieś informacje, z pewnością je tutaj przyniosę.}{}{5}{ni5247}{0}{ }
+{28}{Ja mieć książka zła dla małych śmiesznych ludzików w Tarant.}{}{-4}{lf1 1, in5247}{85}{ }
+{29}{Ja wrócić, jak mieć wieści do powiedzenia.}{}{-4}{ni5247}{0}{ }
+{35}{[Na jego twarzy maluje się podejrzliwość.] Co masz na myśli, mówiąc o "spisku"? Czy to jakiś żart?}{[Na jego twarzy maluje się podejrzliwość.] Co masz na myśli, mówiąc o "spisku"? Czy to jakiś żart?}{}{}{}{ }
+{36}{Rada Przemysłowa od jakiegoś czasu nielegalnie hoduje półogry!}{}{5}{}{45}{ }
+{45}{Hmm, powiedzmy, że byłbym zainteresowany tą historią... ale potrzebuję jakiegoś dowodu.}{Hmm, powiedzmy, że byłbym zainteresowany tą historią... ale potrzebuję jakiegoś dowodu.}{}{}{}{ }
+{46}{To wszystko jest tutaj. [Pokaż mu dziennik.]}{}{5}{}{55}{ }
+{55}{Na bogów! To... to szokujące! Na tej historii mogę wyrobić sobie nazwisko! Jeśli zostawisz to u mnie, wydrukuję to w całości. To będzie historia stulecia!}{Na bogów! To... to szokujące! Na tej historii mogę wyrobić sobie nazwisko! Jeśli zostawisz to u mnie, wydrukuję to w całości. To będzie historia stulecia!}{}{}{}{ }
+{56}{Ile mi za to zapłacisz?}{}{5}{}{65}{ }
+{57}{Dobra, proszę bardzo. [Daj mu książkę.]}{}{5}{}{75}{in5247 }
+{59}{Nie sądzę. Chyba muszę iść.}{}{5}{}{0}{lf2 1 }
+{65}{Ty chyba sobie ze mnie kpisz? Z pensji dziennikarza? Mogę ci dać... sto monet. Co ty na to?}{Ty chyba sobie ze mnie kpisz? Z pensji dziennikarza? Mogę ci dać... sto monet. Co ty na to?}{}{}{}{ }
+{66}{Dobra, proszę bardzo. [Daj mu książkę.]}{}{5}{}{75}{in5247, $$100 }
+{73}{Nie sądzę. Miłego dnia. }{}{5}{}{0}{lf2 1 }
+{74}{}{}{}{}{}{ }
+{75}{[Przegląda książkę.] Nie mogę w to uwierzyć! Dokładnie na coś takiego ciągle czekałem. Od razu to opiszę, aby ukazało się to w jutrzejszym wydaniu gazety.}{[Przegląda książkę.] Nie mogę w to uwierzyć! Dokładnie na coś takiego ciągle czekałem. Od razu to opiszę, aby ukazało się to w jutrzejszym wydaniu gazety.}{}{}{}{gf2408 1 }
+{76}{E:}{}{1}{}{0}{ }
+{85}{Co powiedziałeś?}{Co powiedziałaś?}{}{}{}{ }
+{86}{Ja mieć książka zła dla małych śmiesznych ludzików w Tarant!}{}{-4}{}{95}{ }
+{95}{O czym ty mówisz? Nie mogę cię zrozumieć.}{O czym ty mówisz? Nie mogę cię zrozumieć.}{}{}{}{ }
+{96}{Oni robić nowe półogry! Kobiety niewolniki!}{}{-4}{}{105}{ }
+{105}{Jeśli dobrze rozumiem, o co ci chodzi, w co raczej wątpię, to i tak potrzebuję dowodu na poparcie tej historii.}{Jeśli dobrze rozumiem, o co ci chodzi, w co raczej wątpię, to i tak potrzebuję dowodu na poparcie tej historii.}{}{}{}{ }
+{106}{Hę?}{}{-4}{}{115}{ }
+{115}{Dowodu! Potrzebuję dowodu!}{Dowodu! Potrzebuję dowodu!}{}{}{}{ }
+{116}{Yyy. [Daj mu książkę.]}{}{-4}{}{75}{ }
+{119}{Nie. Ja iść teraz.}{}{-4}{}{0}{ }
+{120}{Nie, oczywiście, myślałem o czymś innym. Nigdy nie byłbym tak niegrzeczny wobec współobywatela. Co mogę dla ciebie zrobić?}{Nie, oczywiście, myślałem o czymś innym. Nigdy nie byłbym tak niegrzeczny wobec współobywatela. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{121}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{122}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{lf1 1, in5247, gf2408 0}{35}{ }
+{123}{I jak tam postępy w pracy?}{}{5}{gf2408 1}{140}{ }
+{129}{E:}{}{5}{}{0}{ }
+{130}{Cóż, raczej nie umrę od tego, że posłucham cię przez chwilę, nudziarzu.}{Cóż, raczej nie umrę od tego, że posłucham cię przez chwilę, nudziarko.}{}{}{}{ }
+{131}{Dziękuję, szanowny panie. Czy mogę poznać pańskie imię?}{}{5}{re-41, lf1 0}{15}{re41, lf1 1 }
+{132}{Dziękuję, szanowny panie. Czy mogę poznać pańskie imię?}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{133}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{lf1 1, in5247, re41, gf2408 0}{35}{ }
+{134}{Mam dowody pewnego spisku, który może cię zainteresować.}{}{5}{lf1 1, in5247, re-41, gf2408 0}{35}{re41 }
+{135}{I jak tam postępy w pracy?}{}{5}{gf2408 1}{140}{ }
+{139}{Błąd! Zabiję cię, właśnie teraz!}{}{5}{}{0}{co }
+{140}{Ciągle nad tym pracuję. Tak jak mówiłem, powinno się ukazać w jutrzejszej prasie.}{Ciągle nad tym pracuję. Tak jak mówiłem, powinno się ukazać w jutrzejszej prasie.}{}{}{}{ }
+

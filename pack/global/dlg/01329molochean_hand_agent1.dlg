@@ -1,0 +1,115 @@
+{1}{[Mężczyzna przed tobą to młody gnom, ubrany w dobrze skrojony garnitur.] Zechciej wybaczyć, ale nie sposób nie zauważyć, że jesteś nietutejszy. Słyszałem, co stało się z IFS Zefirem... byłeś na pokładzie, gdy się rozbił?}{Zechciej wybaczyć, ale nie sposób nie zauważyć, że jesteś nietutejsza. Słyszałem co stało się z IFS Zefirem... byłaś na pokładzie, gdy się rozbił?}{}{}{}{}
+{2}{Owszem.}{}{5}{}{13}{re +5}
+{3}{Zechciej pan pilnować własnego nosa.}{}{5}{}{7}{re -5}
+{4}{Wolę o tym nie rozmawiać... To było dla mnie bolesne przeżycie...}{}{5}{}{7}{}
+{5}{Uch... ta! Ja być na sterowiec!}{}{-4}{}{13}{re +5}
+{7}{Proszę! Muszę to wiedzieć! Byłeś na tym sterowcu czy nie? Nie pytałbym bez naprawdę ważnego powodu! Zaklinam cię...!}{Proszę! Muszę to wiedzieć! Byłaś na tym sterowcu czy nie? Nie pytałbym bez naprawdę ważnego powodu! Zaklinam cię...!}{}{}{}{}
+{8}{Skoro musisz wiedzieć... tak, na pokładzie tego sterowca.}{}{5}{}{13}{}
+{9}{A ja nie życzę sobie o tym rozmawiać. Bywaj zdrów.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{10}{Uch... ta! Ja być na sterowiec!}{}{-4}{}{13}{}
+{11}{NIE! Ja nie chcieć gadać! Odczepić siem!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{13}{Och! Bogom niech będą dzięki! Więc jednak nie wszyscy zginęli! Czy inni rozbitkowie też tu przybyli? Gdzie się zatrzymali?}{Och! Bogom niech będą dzięki! Więc jednak nie wszyscy zginęli! Czy inni rozbitkowie też tu przybyli? Gdzie się zatrzymali?}{}{}{}{}
+{14}{Nie było innych. Tylko mnie udało się przeżyć.}{}{5}{}{17}{}
+{15}{Uch... Tylko ja przeżyć...}{}{-4}{}{17}{}
+{17}{Jesteś pewien? [Gnom wygląda na przygnębionego.] Mój starszy brat... był na tym sterowcu. Gnom, starszy dżentelmen. Widziałeś go może?}{Jesteś pewna? [Gnom wygląda na przygnębionego.] Mój starszy brat... był na tym sterowcu. Gnom, starszy dżentelmen. Widziałaś go może, pani?}{}{}{}{}
+{18}{Był tam pewien gnom. [Opisz go.] Przykro mi, zginął...}{}{5}{}{38}{}
+{19}{Udało mi się spotkać pewnego gnoma. Jak brzmi pańskie nazwisko?}{}{5}{}{32}{}
+{20}{Wolę zapomnieć o całym tym wydarzeniu, bardzo dziękuję.}{}{5}{}{24}{}
+{21}{Ja widzieć gnom! On umrzeć...}{}{-4}{}{38}{}
+{22}{Uch... Ja nie mieć już siły. Teraz iść...}{}{-4}{}{24}{}
+{24}{Proszę! Tu chodzi o mojego brata! Musisz mi powiedzieć...!}{Proszę! Tu chodzi o mojego brata! Musisz mi powiedzieć...!}{}{}{}{}
+{25}{A ja nie życzę sobie o tym rozmawiać. Bywaj zdrów.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{26}{Był pewien gnom. [Opisz go.] Przykro mi, zginął...}{}{5}{}{38}{}
+{27}{Udało mi się spotkać pewnego gnoma. Jak brzmi pańskie nazwisko?}{}{5}{}{32}{}
+{28}{NIE! Ja nie chcieć gadać! Odczep siem!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{29}{Ja widzieć gnom! On umrzeć...}{}{-4}{}{38}{}
+{32}{Nazywam się Radcliffe... William Radcliffe. Mój brat miał na imię Preston... czy znałeś go, panie? Może jeszcze jest na miejscu katastrofy, żywy...?}{Nazywam się Radcliffe... William Radcliffe. Mój brat miał na imię Preston... czy znałaś go, pani? Może jeszcze jest na miejscu katastrofy, żywy...?}{}{}{}{}
+{33}{Nie. Udało mi się porozmawiać z pewnym gnomem, ale zginął. Bardzo mi przykro...}{}{5}{gf2130 0}{38}{}
+{34}{Udało mi się porozmawiać z twoim bratem. Niedługo potem zmarł. Przykro mi.}{}{5}{gf2130 1}{38}{}
+{38}{[Blednie.] Nie... nie Preston. [Milknie na chwilę, patrząc w bok.] Rozumiem. Dziękuję ci. Byłeś bardzo pomocny...}{[Blednie.] Nie... nie Preston. [Milknie na chwilę, patrząc w bok.] Rozumiem. Dziękuję ci. Byłaś bardzo pomocna...}{}{}{}{gf2312 1}
+{39}{Naprawdę bardzo mi przykro. Do widzenia...}{}{5}{}{0}{lf2 1, gf2132 1}
+{40}{Zaczekaj! Kazał mi "znaleźć chłopca" i dać mu ten pierścień...!}{}{5}{in 2804}{48}{}
+{41}{Przykro, gnomie. Ja tera iść...}{}{-4}{}{0}{lf2 1, gf2132 1}
+{42}{Czekać! On dać mi pierścionek! Powiedzieć "dać chłopcu"... Może ty?}{}{-4}{in 2804}{48}{}
+{48}{Rozumiem. [Patrzy tęsknie na pierścień.] To było jego... rodowe dziedzictwo... [Wygląda, jakby miał się rozpłakać.] Nawet w obliczu śmierci myślał przede wszystkim o rodzinie...}{Rozumiem. [Patrzy tęsknie na pierścień.] To było jego... rodowe dziedzictwo... [Wygląda, jakby miał się rozpłakać.] Nawet w obliczu śmierci myślał przede wszystkim o rodzinie...}{}{}{}{}
+{49}{Myślę, że chciał, żebyś go dostał. [Daj mu pierścień.]}{}{5}{}{54}{in 2804, gf2311 1, lf3 1}
+{50}{Był bardzo niespokojny... mówił, że skądś uciekł...}{}{5}{lf1 0}{60}{lf1 1}
+{51}{Masz... ty brać pierścionek! On chcieć chłopiec to mieć... [Daj mu pierścień.]}{}{-4}{}{54}{in 2804, gf2311 1, lf3 1}
+{52}{Uch... on mówić, że skondś uciec...?}{}{-4}{lf1 0}{60}{lf1 1}
+{53}{}{}{}{}{}{}
+{54}{Dziękuję. Proszę... przyjmij ten mały dowód mojej wdzięczności. [Daje ci 25 sztuk złota.] To skromna suma, ale to wszystko co mam. Powiedz mi, czy Preston mówił ci coś przed śmiercią?}{Dziękuję. Proszę... przyjmij ten mały dowód mojej wdzięczności. [Daje ci 25 sztuk złota.] To skromna suma, ale to wszystko co mam. Powiedz mi, czy Preston mówił ci coś przed śmiercią?}{}{}{}{$$25}
+{55}{Był bardzo niespokojny... mówił, że skądś uciekł...}{}{5}{lf1 0}{60}{lf1 1}
+{56}{Hmm... chyba nic ważnego...}{}{5}{}{111}{}
+{57}{Uch... on mówić, że skondś uciec...?}{}{-4}{lf1 0}{60}{lf1 1}
+{58}{Uch... ja nie pamiętać...}{}{-4}{}{111}{}
+{60}{Naprawdę? [Gnom wygląda na zdziwionego... i nieco nerwowego.] Tak, no cóż... Preston był już w poważnym wieku... czasem niezbyt dobrze pamiętał, gdzie się znajduje. Był za granicą...  [Ścisza głos.] Na "kuracji"...}{Naprawdę? [Gnom wygląda na zdziwionego... i nieco nerwowego] Tak, no cóż... Preston był już w poważnym wieku... czasem niezbyt dobrze pamiętał, gdzie się znajduje. Był za granicą... [Ścisza głos.] Na "kuracji"...}{}{}{}{}
+{61}{Ach. Cóż, myślę, że pierścień należy teraz do ciebie...[Daj mu go.]}{}{5}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
+{62}{Hmm. Oddam ci pierścień, jeśli pokażesz mi jakiś dowód tożsamości...}{}{5}{lf3 0}{74}{}
+{63}{Na mnie chyba już czas. Miłego dnia życzę...}{}{5}{lf3 0}{68}{}
+{64}{Uch... masz! ty brać pierścionek! [Daj mu go.]}{}{-4}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
+{65}{A ty ma pewno jego brat?}{}{-4}{lf3 0}{74}{}
+{66}{Ja tera iść...}{}{-4}{lf3 0}{68}{}
+{67}{E:}{}{1}{lf3 1}{111}{}
+{68}{Poczekaj! Proszę... mogę dostać ten pierścień? Chyba chciał, żebym go dostał... jestem jego młodszym bratem... on, uch, zawsze mówił do mnie "chłopcze". [Głos mu się załamuje. Kontynuuje szeptem.] To jedyna pamiątka po nim, jaka mi została...}{Poczekaj! Proszę... mogę dostać ten pierścień? Chyba chciał, żebym go dostał... jestem jego młodszym bratem... on, uch, zawsze mówił do mnie "chłopcze". [Głos mu się załamuje. Kontynuuje szeptem.] To jedyna pamiątka po nim, jaka mi została...}{}{}{}{}
+{69}{Hmm. Oddam ci pierścień, jeśli pokażesz mi jakiś dowód tożsamości...}{}{5}{}{74}{}
+{70}{Przykro mi, ale chyba go zatrzymam. Dziękuję i do widzenia...}{}{5}{}{82}{}
+{71}{A ty ma pewno jego brat?}{}{-4}{}{74}{}
+{72}{Ja zatrzymać pierścionek. Ja tera iść...}{}{-4}{}{82}{}
+{74}{[Wydaje się dotknięty twoimi wątpliwościami.] Posłuchaj! Przeżywam trudny okres... nie mam paszportu, zgubiłem go jadąc tutaj... [Sprawia wrażenie rozgniewanego i sfrustrowanego.] Proszę, po prostu oddaj mi pierścień... należy do mnie...}{[Wydaje się dotknięty twoimi wątpliwościami.] Posłuchaj! Przeżywam trudny okres... nie mam paszportu, zgubiłem go jadąc tutaj... [Sprawia wrażenie rozgniewanego i sfrustrowanego.] Proszę, po prostu oddaj mi pierścień... należy do mnie...}{}{}{}{}
+{75}{Oczywiście. Proszę, weź go... [Daj mu pierścień.]}{}{5}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
+{76}{Może mógłbyś go dokładnie opisać...}{}{5}{}{86}{}
+{77}{Nie. Zostaje u mnie i na tym koniec. Miłego dnia życzę.}{}{5}{}{82}{}
+{78}{Dobra... brać pierścionek.}{}{-4}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
+{79}{Uch... a jak pierścionek wyglondać?}{}{-4}{}{86}{}
+{80}{No nie wiem...ja chyba zatrzymać...}{}{-4}{}{82}{}
+{82}{Więc to tak. Cóż, widzę, że nie jesteś dżentelmenem. Żegnam. [Odwraca się, by odejść, lecz po chwili znów zwraca się do ciebie.] Popełniasz wielki błąd.}{Więc to tak. Cóż, widzę, że nie jesteś damą. Żegnam. [Odwraca się, by odejść, lecz po chwili znów zwraca się do ciebie.] Popełniasz wielki błąd.}{}{}{}{}
+{83}{Trudno. Miłego dnia życzę...}{}{5}{}{0}{lf2 1, gf2132 1}
+{84}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{86}{[Twarz mu czerwienieje, w miarę jak robi się coraz bardziej wzburzony.] Słuchaj, przybyłem z daleka... nie widziałem tego pierścienia od lat. [Zaciska szczęki, wydychając powietrze.] Słuchaj, zapłacę ci za niego...}{[Twarz mu czerwienieje, w miarę jak robi się coraz bardziej wzburzony.] Słuchaj, przybyłem z daleka... nie widziałem tego pierścienia od lat. [Zaciska szczęki, wydychając powietrze.] Słuchaj, zapłacę ci za niego...}{}{}{}{}
+{87}{Nie trzeba... możesz go wziąć. [Daj mu pierścień.]}{}{5}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{88}{A skąd przyjechałeś? Dotarłeś tu strasznie szybko...}{}{5}{}{95}{}
+{89}{Ile?}{}{5}{in 2804}{123}{}
+{90}{Mam tego dość. Idę stąd.}{}{5}{}{82}{}
+{91}{Nie... ty go brać. [Daj mu go.]}{}{-4}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{92}{Ta! Piniondz! Piniondz! Ile?}{}{-4}{}{123}{}
+{93}{To nudne. Ja tera pójść...}{}{-4}{}{82}{}
+{95}{[Gnom otwiera usta, jakby chciał coś powiedzieć, po czym je zamyka. Mruży oczy i robi krok naprzód.] Radzę ci oddać ten pierścień, koleżko. Jesteś tu obcy i mogę cię zapewnić, że posterunkowy będzie tak samo na to patrzył...}{[Gnom otwiera usta, jakby chciał coś powiedzieć, po czym je zamyka. Mruży oczy i robi krok naprzód.] Radzę ci oddać ten pierścień, panienko. Jesteś tu obca i mogę cię zapewnić, że posterunkowy będzie tak samo na to patrzył...}{}{}{}{}
+{96}{To może powinniśmy z nim porozmawiać...}{}{5}{}{106}{}
+{97}{No dobrze. Weź sobie ten pierścień i zmiataj. [Daj mu go.]}{}{5}{in 2804}{101}{}
+{98}{To morze my iść z on pogadać...}{}{-4}{}{106}{}
+{99}{Ja dać ci pierścionek, tylko ty zamknąć brzydka gęba... [Daj mu pierścień.]}{}{-4}{in 2804}{101}{}
+{101}{Dziękuję. [Prawie natychmiast się uspokaja.] Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{Dziękuję. [Prawie natychmiast się uspokaja.] Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{}{}{}{}
+{102}{Być może. Do widzenia...}{}{5}{}{0}{lf2 1, gf2132 1}
+{103}{Uch, morze... Pa pa.}{}{-4}{}{0}{lf2 1, gf2132 1}
+{106}{[Robi kolejny krok w twoją stronę, a potem cofa się jakby się wahał.] No dobrze, nieznajomy. Niech ci będzie. Robisz poważny błąd. Tak czy inaczej i tak dostanę ten pierścień...}{[Robi kolejny krok w twoją stronę, a potem cofa się jakby się wahał.] No dobrze, nieznajoma. Niech ci będzie. Robisz poważny błąd. Tak czy inaczej i tak dostanę ten pierścień...}{}{}{}{}
+{107}{Być może. Żegnam.}{}{5}{}{0}{lf2 1, gf2132 1}
+{108}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{111}{[Gnom przygląda ci się przez chwilę, wydaje się ważyć twoje słowa. W końcu uśmiecha się smutno.] Cóż, dziękuję ci nieznajomy. Przepraszam, możesz mi przypomnieć jak się nazywasz...?}{[Gnom przygląda ci się przez chwilę, wydaje się ważyć twoje słowa. W końcu uśmiecha się smutno.] Cóż, dziękuję ci nieznajoma. Przepraszam, możesz mi przypomnieć jak się nazywasz...?}{}{}{}{}
+{112}{Nie padło moje imię, gnomie.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{113}{Przepraszam... nazywam się @PCNAME@.}{}{5}{}{119}{re +5}
+{114}{Ja być @PCNAME@!}{}{-4}{}{119}{re +5}
+{116}{[Wydaje się, że twoja odpowiedź była dla niego niemiłym zaskoczeniem.] Phi! Nie musisz być taki grubiański. Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{[Wydaje się, że twoja odpowiedź była dla niego niemiłym zaskoczeniem.] Phi! Nie musisz być taka grubiańska. Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{}{}{}{}
+{119}{Miło cię poznać, @PCNAME@. Zatrzymam się w tym miasteczku... z pewnością jeszcze się spotkamy...}{Miło cię poznać, @PCNAME@. Zatrzymam się w tym miasteczku... z pewnością jeszcze się spotkamy...}{}{}{}{}
+{120}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
+{121}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{123}{[Uśmiecha się.] Mogę ci za niego dać 50 sztuk złota...}{[Uśmiecha się.] Mogę ci za niego dać 50 sztuk złota...}{}{}{}{}
+{124}{Zgoda. [Daj mu pierścień.]}{}{5}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
+{125}{Oddam ci go za 55. [Daj mu pierścień.]}{}{5}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{126}{Oddam ci go za 60. [Daj mu pierścień.]}{}{5}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{127}{Oddam ci go za 65. [Daj mu pierścień.]}{}{5}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{128}{Nie ma mowy. Zostaje u mnie.}{}{5}{}{95}{}
+{129}{Spoko! [Daj mu pierścień.]}{}{-4}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
+{130}{Więcej! 55 sztuk złota! [Daj mu pierścień.]}{}{-4}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{131}{Więcej! 60 sztuk złota! [Daj mu pierścień.]}{}{-4}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{132}{Więcej! 65 sztuk złota! [Daj mu pierścień.]}{}{-4}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{133}{Ja zatrzymać pierścionek.}{}{-4}{}{95}{}
+{135}{Załatwione. Dziękuję bardzo. Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{Załatwione. Dziękuję bardzo. Zatrzymasz się w Zamglonych Wzgórzach, jak mniemam? Z pewnością jeszcze się spotkamy...}{}{}{}{}
+{136}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
+{137}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{138}{Nie mamy o czym więcej rozmawiać. Mam jeszcze pewne sprawy do załatwienia. Miłego dnia życzę...}{Nie mamy o czym więcej rozmawiać. Mam jeszcze pewne sprawy do załatwienia. Miłego dnia życzę...}{}{}{}{}
+{140}{Zechciej mi wybaczyć, ale niechcący usłyszałem jak mówiłeś posterunkowemu, że jesteś jedynym ocalałym z katastrofy IFS Zefira. Czy to prawda?}{Zechciej mi wybaczyć, ale niechcący usłyszałem jak mówiłaś posterunkowemu, że jako jedyna ocalałaś z katastrofy IFS Zefira. Czy to prawda?}{}{}{}{}
+{141}{Owszem.}{}{5}{}{13}{re +5}
+{142}{Zechciej pan pilnować własnego nosa.}{}{5}{}{7}{re -5}
+{143}{Wolę o tym nie rozmawiać... To było dla mnie bolesne przeżycie...}{}{5}{}{7}{}
+{144}{Uch... ta! Ja być na sterowiec!}{}{-4}{}{13}{re +5}
+

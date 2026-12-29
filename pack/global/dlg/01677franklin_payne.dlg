@@ -1,0 +1,361 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Witaj, panie. Kim jesteś?}{}{5}{lf1 0, re 41}{35}{}
+{3}{Co takiego, mój panie? Chyba nie mówisz do mnie!}{}{5}{lf1 0, re -40}{11}{}
+{4}{Witam pana, Franklinie. Znajdzie się chwila?}{}{5}{lf1 1, re 41}{40}{}
+{5}{Panie Payne! Cóż cię tak uraziło?}{}{5}{lf1 1, re -40}{11}{}
+{7}{Eee... kto ty?}{}{-4}{}{35}{}
+{8}{Cześć! Ja móc ci zadać pytania?}{}{-4}{}{40}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Wiesz co... naprawdę załazisz mi za skórę! Nigdy nie widziałem czegoś takiego! Czy zechcesz, przyjacielu, wyświadczyć mi przysługę i pójść sobie jak najdalej stąd?}{Wiesz co... naprawdę załazisz mi za skórę! Nigdy nie widziałem czegoś takiego! Czy zechcesz, przyjaciółko, wyświadczyć mi przysługę i pójść sobie jak najdalej stąd?}{}{2}{}{}
+{12}{Panie, czy jesteś naprawdę przekonany o słuszności osądu mojej osoby?}{}{5}{ch 15}{30}{re +15}
+{13}{Ale właśnie się spotkaliśmy! Tak nie postępują osoby dobrze wychowane...}{}{5}{lf1 0}{25}{re +10}
+{14}{Panie Payne! Czy nie moglibyśmy się jakoś dogadać?}{}{5}{lf1 1}{25}{re +10}
+{15}{Drogi panie, nie mam cierpliwości do głupców...}{}{5}{}{18}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[Mężczyzna zbliża się do ciebie, opierając ręce na biodrach.] To brzmi jak groźba, szanowny panie. U mnie nie ma miejsca na takie rzeczy. Jeśli mówisz takie rzeczy, spodziewaj się rękoczynów. Jesteś na nie przygotowany...?}{[Mężczyzna zbliża się do ciebie, opierając ręce na biodrach.] To brzmi jak groźba, szanowna pani. Co prawda nie zwykłem podnosić ręki na kobiety, ale jeśli mówisz takie rzeczy, spodziewaj się rękoczynów. Czy właśnie taki jest twój zamiar?}{}{3}{}{}
+{19}{Raczej nie. Przyjmij moje przeprosiny. Czy zamiast się kłócić moglibyśmy porozmawiać?}{}{5}{}{25}{re +15}
+{20}{Zaczynam myśleć, że nie jesteś niczym więcej niż nadętym bubkiem.}{}{5}{}{}{co, fl 23}
+{21}{E:}{}{5}{lf1 1}{0}{}
+{23}{Więc stawaj do walki! Zobaczymy, z jakiej jesteś gliny! Ha!}{Więc stawaj do walki! Zobaczymy, z jakiej jesteś gliny! Ha!}{}{4}{}{}
+{25}{[Mężczyzna uśmiecha się szeroko.] Ależ tak, oczywiście! Gdzie ja mam głowę? Tyle zamieszania, trzeba poczynić przygotowania i tak dalej! Moje maniery chyba poszły na spacer! Przyjmij szczere przeprosiny!}{[Mężczyzna uśmiecha się szeroko.] Ależ tak, oczywiście! Gdzie ja mam głowę? Tyle zamieszania, trzeba poczynić przygotowania i tak dalej! Moje maniery chyba poszły na spacer! Szanowna pani zechce przyjąć najszczersze przeprosiny!}{}{5}{}{}
+{26}{Zapomnijmy o tym, co zaszło. Można wiedzieć, kim jesteś?}{}{5}{lf1 0}{35}{re +5}
+{27}{To nic, Franklin. Masz chwilę?}{}{5}{lf1 1}{40}{}
+{28}{E:}{}{5}{lf1 1}{0}{}
+{30}{[Mężczyzna mruży oczy, po czym szeroko je otwiera.] Oczywiście! To cholernie niegrzeczne z mojej strony, że nie dostrzegłem twoich oczywistych zalet, stary! Nie narobiłem już strasznego bałaganu, prawda? Mam nadzieję, że nie chowasz urazy...}{[Mężczyzna mruży oczy, po czym szeroko je otwiera.] Oczywiście! To cholernie niegrzeczne z mojej strony, że nie dostrzegłem twoich oczywistych zalet, pani! Nie narobiłem już strasznego bałaganu, prawda? Mam nadzieję, że nie chowasz urazy...}{}{6}{}{}
+{31}{Ależ skąd, panie. Można wiedzieć kim jesteś?}{}{5}{lf1 0}{35}{}
+{32}{Nie, Franklin, wcale. Czy mogę zadać kilka pytań?}{}{5}{lf1 1}{40}{}
+{33}{E:}{}{5}{lf1 1}{0}{}
+{35}{Ja? [Stojący przed tobą mężczyzna jest wysoki i barczysty; ma ciemnobrązową skórę, jednodniowy zarost i szeroki uśmiech ukazujący idealnie białe zęby.] Nazywam się Payne. Franklin Payne! Podróżnik, odkrywca, naukowiec i honorowy doktor w dziedzinie... ach, niech to wszystko szlag! Mów mi po prostu Franklin, będzie prościej. Miło mi cię poznać!}{Ja? [Stojący przed tobą mężczyzna jest wysoki i barczysty; ma ciemnobrązową skórę, jednodniowy zarost i szeroki uśmiech ukazujący idealnie białe zęby.] Nazywam się Payne. Franklin Payne! Podróżnik, odkrywca, naukowiec i honorowy doktor w dziedzinie... ach, niech to wszystko szlag! Mów mi po prostu Franklin, będzie prościej. Miło mi cię poznać!}{}{7}{}{lf1 1}
+{36}{Miło cię poznać, Franklinie. Masz chwilę?}{}{5}{}{40}{}
+{37}{Hej, Frankie! Ja móc ci zadać pytania?}{}{-4}{}{40}{}
+{38}{E:}{}{1}{}{0}{}
+{40}{Ależ tak, oczywiście!}{Ależ tak, oczywiście!}{}{8}{}{}
+{41}{Powiedz mi, Franklinie... co robisz w Czarnokorzeniu?}{}{5}{}{52}{}
+{42}{Opowiedz mi, Franklinie, o jakichś swoich przygodach!}{}{5}{lf2 0}{93}{lf2 1}
+{43}{Opowiedz mi, Franklinie, o jakichś swoich przygodach!}{}{5}{lf2 1}{99}{}
+{44}{Franklinie, chciałbyś popłynąć ze mną na Thanatos?}{}{5}{lf3 1}{259}{jo 0 263}
+{45}{Eee... co ty robić w Czarnokorzeniu, Frankie?}{}{-4}{}{52}{}
+{46}{Opowiedz historia, Frankie!}{}{-4}{lf2 0}{93}{}
+{47}{Opowiedz historia, Frankie!}{}{-4}{lf2 1}{99}{}
+{48}{Ty iść ze mną, Frankie?}{}{-4}{lf3 1}{259}{jo 0 263}
+{49}{E:}{}{1}{}{0}{}
+{52}{O, wpadłem tylko po zaopatrzenie. No i przywiozłem następną głowę do kolekcji. [Wskazuje ścianę.] Wreszcie upolowałem sobie wyjca z Mrocznych Bagien! Ma całe 20 stóp i w dodatku jest cholernie twardy! O mały włos, a wróciłbym do domu w beczce lodu!}{O, wpadłem tylko po zaopatrzenie. No i przywiozłem następną głowę do kolekcji. [Wskazuje ścianę.] Wreszcie upolowałem sobie wyjca z Mrocznych Bagien! Ma całe 20 stóp i w dodatku jest cholernie twardy! O mały włos, a wróciłbym do domu w beczce lodu!}{}{9}{}{}
+{53}{Dlaczego? Co się stało?}{}{5}{}{58}{}
+{54}{Eee... co stało?}{}{-4}{}{58}{}
+{55}{K:}{}{1}{}{40}{}
+{56}{E:}{}{1}{}{0}{}
+{58}{Cóż, jak można się było spodziewać, mój garłacz, Stara Mary, wyzionął ducha właśnie wtedy, kiedy bestia na mnie szarżowała! Pogonił cię kiedyś rozszalały Wyjec? Można narobić w spodnie. Ha!}{Cóż, jak można się było spodziewać, mój garłacz, Stara Mary, wyzionął ducha właśnie wtedy, kiedy bestia na mnie szarżowała! Pogonił cię kiedyś rozszalały Wyjec? Można narobić w spodnie. Ha!}{}{10}{}{}
+{59}{No i?! Co dalej, człowieku!}{}{5}{}{64}{}
+{60}{Hę...?}{}{-4}{}{64}{}
+{61}{K:}{}{1}{}{40}{}
+{62}{E:}{}{1}{}{0}{}
+{64}{Wtedy odwróciłem Starą Mary i użyłem kolby jak pałki... przez chwilę było niebezpiecznie, ale w końcu pokonałem bestię! No i proszę! [Wskazuje na wielką, kudłatą głowę zawieszoną na ścianie.] Ależ to była świetna zabawa! Choć ten drań strasznie śmierdział...}{Wtedy odwróciłem Starą Mary i użyłem kolby jak pałki... przez chwilę było niebezpiecznie, ale w końcu pokonałem bestię! No i proszę! [Wskazuje na wielką, kudłatą głowę zawieszoną na ścianie.] Ależ to była świetna zabawa! Choć ten drań strasznie śmierdział...}{}{11}{}{}
+{65}{Chyba nie oczekujesz, że uwierzę w ten stek bzdur, co?}{}{5}{ch 17}{71}{re +5}
+{66}{Chyba nie oczekujesz, że uwierzę w ten stek bzdur, co?}{}{5}{ch -16}{76}{re -5}
+{67}{Powiedziałeś, że wpadłeś tylko po zaopatrzenie? Po co ci to zaopatrzenie?}{}{5}{}{89}{}
+{68}{K:}{}{1}{}{40}{}
+{69}{E:}{}{1}{}{0}{}
+{71}{[Payne wygląda na urażonego, potem zanosi się śmiechem.] Cholerny mądrala z ciebie, co? Stek bzdur...! Cha, cha!}{[Payne wygląda na urażonego, po czym wybucha śmiechem.] Ależ z ciebie dowcipnisia! Stek bzdur...! Ha, ha!}{}{12}{}{}
+{72}{Powiedziałeś, że wpadłeś tylko po zaopatrzenie? Po co ci to zaopatrzenie?}{}{5}{}{89}{}
+{73}{K:}{}{1}{}{40}{}
+{74}{E:}{}{1}{}{0}{}
+{76}{Słucham? Nie jestem pewien, czy dosłyszałem. Nazywasz mnie kłamcą?}{Słucham? Nie jestem pewien, czy dosłyszałem. Nazywasz mnie kłamcą?}{}{13}{}{}
+{77}{To tylko takie żarty! Czemu zatrzymujesz się tu po zaopatrzenie?}{}{5}{}{89}{}
+{78}{Nie... skądże znowu. Po prostu brzmi to dość nieprawdopodobnie...}{}{5}{}{83}{}
+{79}{Tak. To DOKŁADNIE moje słowa...}{}{5}{}{}{co, fl 23}
+{80}{K:}{}{1}{}{40}{}
+{81}{E:}{}{1}{}{0}{}
+{83}{Może dla kogoś takiego jak ty! Ale to po prostu jeden z wielu dni w życiu poszukiwacza przygód! Życie z dnia na dzień, wciąż naprzód i naprzód, i tak dalej w tym stylu! Ale czy może istnieć prawdziwa przygoda, która nie wydaje się trochę nieprawdopodobna? Ha!}{Może dla kogoś takiego jak ty! Ale to po prostu jeden z wielu dni w życiu poszukiwacza przygód! Życie z dnia na dzień, wciąż naprzód i naprzód, i tak dalej w tym stylu! Ale czy może istnieć prawdziwa przygoda, która nie wydaje się trochę nieprawdopodobna? Ha!}{}{14}{}{}
+{84}{Rozumiem cię. Czemu zatrzymujesz się tu po zaopatrzenie?}{}{5}{}{89}{}
+{85}{Zdecydowanie jesteś nadętym bubkiem. Nie ma co do tego wątpliwości...}{}{5}{}{}{co, fl 23}
+{86}{K:}{}{1}{}{40}{}
+{87}{E:}{}{1}{}{0}{}
+{89}{Po co? Na każdą kolejną przygodę, mój drogi przyjacielu! Nigdy nie można być zbyt dobrze przygotowanym, wiesz? Królestwo za kompas i tak dalej! Ha! Wyruszamy o świcie! A może pojutrze...? Mniejsza z tym! Świat jest wielki, pełen tajemnic i niebezpieczeństw... nie ma czasu do stracenia!}{Po co? Na każdą kolejną przygodę, moja droga przyjaciółko! Nigdy nie można być zbyt dobrze przygotowanym, wiesz? Królestwo za kompas i tak dalej! Ha! Wyruszamy o świcie! A może pojutrze...? Mniejsza z tym! Świat jest wielki, pełen tajemnic i niebezpieczeństw... nie ma czasu do stracenia!}{}{15}{}{}
+{90}{K:}{}{1}{}{40}{}
+{91}{E:}{}{1}{}{0}{}
+{93}{Przygody? Moje? Och, doprawdy, nie ma zbyt wiele do opowiadania. Cholerne gazety zawsze robią z tego wszystkiego taką sensację! Można by pomyśleć, że nigdy nie słyszeli o człowieku pokonującym parę Ognistych Gigantów gołymi rękami! Normalka, naprawdę... nic godnego jakiegoś szczególnego zainteresowania...}{Przygody? Moje? Och, doprawdy, nie ma zbyt wiele do opowiadania. Cholerne gazety zawsze robią z tego wszystkiego taką sensację! Można by pomyśleć, że nigdy nie słyszeli o człowieku pokonującym parę Ognistych Gigantów gołymi rękami! Normalka, naprawdę... nic godnego jakiegoś szczególnego zainteresowania...}{}{16}{}{}
+{94}{Mimo to mógłbyś coś opowiedzieć...}{}{5}{}{99}{}
+{95}{Dalej chcieć historia, Frankie!}{}{-4}{}{99}{}
+{96}{K:}{}{1}{}{40}{}
+{97}{E:}{}{1}{}{0}{}
+{99}{Ech, jeśli nalegasz... O której przygodzie chcesz usłyszeć?}{Ech, jeśli nalegasz... O której przygodzie chcesz usłyszeć?}{}{17}{}{}
+{100}{Edward Teach opowiadał mi o twoich przygodach z Ognistymi Gigantami...}{}{5}{gf2015 1}{111}{re +5}
+{101}{Opowiedz mi o Ognistych Gigantach...}{}{5}{gf2015 0}{117}{}
+{102}{Opowiedz mi o najbardziej wartościowej rzeczy, jaką kiedykolwiek zdobyłeś...}{}{5}{}{135}{}
+{103}{Opowiedz mi o największej stoczonej przez siebie walce...}{}{5}{}{161}{}
+{104}{Opowiedz mi o najbardziej niebezpiecznym miejscu, jakie kiedykolwiek odwiedziłeś...}{}{5}{}{224}{}
+{105}{Eee... ja nie wiedzieć... ty mi opowiedzieć jakąś historię!}{}{-4}{lc1 0}{111}{lc1 1}
+{106}{Ja... eee... ty mi opowiedzieć historyjkę!}{}{-4}{lc1 1}{135}{lc1 2}
+{107}{Ty wybierz!}{}{-4}{lc1 2}{161}{lc1 3}
+{108}{Opowiedz mi jeszcze jedną!}{}{-4}{lc1 3}{224}{lc1 0}
+{109}{K:}{}{-4}{}{40}{}
+{111}{Co? Znasz Edwarda Teacha? Coś podobnego! Kapitan Teach jest jednym z największych żeglarzy w całym Arcanum! A ten jego statek - Cygański Cień! Nie ma solidniejszego statku stąd aż po Wężowy Cierń! No proszę! Ha! Świetnie! Kapitan już ci opowiedział tę historię?}{Co? Znasz Edwarda Teacha? Coś podobnego! Kapitan Teach jest jednym z największych żeglarzy w całym Arcanum! A ten jego statek - Cygański Cień! Nie ma solidniejszego statku stąd aż po Wężowy Cierń! No proszę! Ha! Świetnie! Kapitan już ci opowiedział tę historię?}{}{18}{}{}
+{112}{Tak... ale może opowiedziałbyś mi SWOJĄ wersję, Franklinie...}{}{5}{}{117}{}
+{113}{Tak... ale z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{}{99}{}
+{114}{K:}{}{1}{}{40}{}
+{115}{E:}{}{1}{}{0}{}
+{117}{No dobrze! Więc byliśmy tam, ja i kapitan Teach... setki mil od stałego lądu, nad nami cholerne, wulkaniczne góry Wężowego Ciernia wyrzucały lawę, a pod nami czaiły się przerażające rekiny cienia, tak wielkie jak sam Cygański Cień. Połowa załogi klęczała na pokładzie, modląc się o szybką i bezbolesną śmierć!}{No dobrze! Więc byliśmy tam, ja i kapitan Teach... setki mil od stałego lądu, nad nami cholerne, wulkaniczne góry Wężowego Ciernia wyrzucały lawę, a pod nami czaiły się przerażające rekiny cienia, tak wielkie jak sam Cygański Cień. Połowa załogi klęczała na pokładzie, modląc się o szybką i bezbolesną śmierć!}{}{19}{}{}
+{118}{I co? Co było dalej?}{}{5}{}{121}{}
+{119}{Eee... co zrobić ty?}{}{-4}{}{121}{}
+{121}{No cóż... byłem tam po ogniste klejnoty i właśnie je zamierzałem zdobyć! Niestety Ogniste Giganty, do których należały, nie chciały współpracować. Rozmawiałeś kiedyś z Ognistym Gigantem? Oddech ma jak zad suki ogara zagłady w rui! A do tego ta ich fatalna gramatyka! Ha!}{No cóż... byłem tam po ogniste klejnoty i właśnie je zamierzałem zdobyć! Niestety Ogniste Giganty, do których należały, nie chciały współpracować. Rozmawiałaś kiedyś z Ognistym Gigantem? Oddech ma jak zad suki ogara zagłady w rui! A do tego ta ich fatalna gramatyka! Ha!}{}{20}{}{}
+{122}{Jak zdobyłeś klejnoty?}{}{5}{}{125}{}
+{123}{Jak ty zdobył ogniowe kamienie?}{}{-4}{}{125}{}
+{125}{Cóż, jak kompletny idiota zostawiłem Starą Mary na statku; jedyne, co miałem, to stary, zardzewiały miecz! Po pierwszym ciosie zdałem sobie sprawę, że to cholerstwo i tak jest bezużyteczne, więc je wyrzuciłem. Jasne, że normalnie nie porwałbym się na walkę wręcz z całą rodziną Ognistych Gigantów, ale cóż było począć?}{Cóż, jak kompletny idiota zostawiłem Starą Mary na statku; jedyne, co miałem, to stary, zardzewiały miecz! Po pierwszym ciosie zdałem sobie sprawę, że to cholerstwo i tak jest bezużyteczne, więc je wyrzuciłem. Jasne, że normalnie nie porwałbym się na walkę wręcz z całą rodziną Ognistych Gigantów, ale cóż było począć?}{}{21}{}{}
+{126}{Tak, co...?}{}{5}{}{129}{}
+{127}{Hę...?}{}{-4}{}{129}{}
+{129}{Więc dzięki odrobinie szczęścia i paru celnym ciosom, wkrótce uciekałem na statek z pełną garścią ognistych klejnotów! Coś takiego może wystraszyć człowieka do niemożliwości, ale jakie to cudowne! Ha! Za nic bym z tego nie zrezygnował!}{Więc dzięki odrobinie szczęścia i paru celnym ciosom, wkrótce uciekałem na statek z pełną garścią ognistych klejnotów! Coś takiego może wystraszyć człowieka do niemożliwości, ale jakie to cudowne! Ha! Za nic bym z tego nie zrezygnował!}{}{22}{}{}
+{130}{Z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{}{99}{}
+{131}{Więcej opowieści!}{}{-4}{}{99}{}
+{132}{K:}{}{1}{}{40}{}
+{133}{E:}{}{1}{}{0}{}
+{135}{Nie wiem, czy należysz do religijnych, ale od czasu do czasu pracuję dla kościoła Panarii. Zawsze mają robotę dla kogoś, kto nie boi się zabrudzić rąk...}{Nie wiem, czy religia jest ci bliska, ale od czasu do czasu pracuję dla kościoła Panarii. Zawsze mają robotę dla człowieka, który nie boi się zabrudzić sobie rąk...}{}{23}{}{}
+{136}{Znam Hadriana, kościelnego archeologa. Wspominał cię...}{}{5}{gf 2294 1}{142}{re +5}
+{137}{Jakiego rodzaju pracę wykonywałeś dla kościoła...?}{}{5}{gf 2294 0}{147}{}
+{138}{Eee... co ty robił dla Punari?}{}{-4}{}{147}{}
+{139}{K:}{}{1}{}{40}{}
+{140}{E:}{}{1}{}{0}{}
+{142}{Znasz starego Hadriana? Szalony stary gnom! Nie ma w nim ani krztyny strachu! Słyszałem opowieści o nim w Bangeliańskich Jaskiniach... nie uwierzyłbyś w nie! Ha! Stary Hadrian mnie pamiętał, prawda? Czuję się cholernie połechtany! To dobre!}{Znasz starego Hadriana? Szalony stary gnom! Nie ma w nim ani krztyny strachu! Słyszałem opowieści o nim w Bangeliańskich Jaskiniach... nie uwierzyłabyś w nie! Ha! Stary Hadrian mnie pamiętał, prawda? Czuję się cholernie połechtany! To dobre!}{}{24}{}{}
+{143}{Jakiego rodzaju pracę wykonywałeś dla kościoła...?}{}{5}{}{147}{}
+{144}{K:}{}{5}{}{40}{}
+{145}{E:}{}{5}{}{0}{}
+{147}{Legenda mówiła, że jedno z barbarzyńskich plemion południa czciło gładki, czarny kamień i cały kościół tym żył... jego członkowie byli przekonani, że to było Oko Kraka-tura! Nazwa tego kamienia nie wzięła się z powietrza... naprawdę uważa się, że jest on okiem krwiożerczego demona! Mówią, że stary Nasrudin wyłupał je z oczodołu, kiedy wtrącił drania do Otchłani! Wyobraź sobie tylko!}{Legenda mówiła, że jedno z barbarzyńskich plemion południa czciło gładki, czarny kamień i cały kościół tym żył... jego członkowie byli przekonani, że to było Oko Kraka-tura! Nazwa tego kamienia nie wzięła się z powietrza... naprawdę uważa się, że jest on okiem krwiożerczego demona! Mówią, że stary Nasrudin wyłupał je z oczodołu, kiedy wtrącił drania do Otchłani! Wyobraź sobie tylko!}{}{25}{}{}
+{148}{I co zrobiłeś?}{}{5}{}{151}{}
+{149}{Em... zdobyłeś go?}{}{-4}{}{151}{}
+{151}{Ach, wiesz jacy są barbarzyńcy... przesądne osły... nie mogli pójść rano się wyszczać bez pocałowania tego cholerstwa! Nie muszę chyba tłumaczyć, dlaczego nie byli zadowoleni, kiedy wszedłem między nich przebrany za jednego z tych ich szamanów z kośćmi w nosach i sprzątnąłem im go prosto sprzed nosów! Cała przeklęta horda mnie ścigała!}{Ach, wiesz jacy są barbarzyńcy... przesądne osły... nie mogli pójść rano się wyszczać bez pocałowania tego cholerstwa! Nie muszę chyba tłumaczyć, dlaczego nie byli zadowoleni, kiedy wszedłem między nich przebrany za jednego z tych ich szamanów z kośćmi w nosach i sprzątnąłem im go prosto sprzed nosów! Cała przeklęta horda mnie ścigała!}{}{26}{}{}
+{152}{Jak udało ci się uciec?}{}{5}{}{155}{}
+{153}{I jak ty uciec?}{}{-4}{}{155}{}
+{155}{Otóż widzisz, wiedziałem, że w pobliżu była wioska ogrów. Banda cholernych prymitywów, tak jak tamci, w dodatku niespecjalnie tolerancyjnych. Więc pobiegłem tak szybko, jak mogłem prosto przez wioskę ogrów, wykrzykując obelgi i robiąc z siebie kompletnego idiotę! A ogry wyległy z chałup właśnie wtedy, gdy nadbiegli barbarzyńcy! Ha! Co za widok! Prawie pękłem ze śmiechu!}{Otóż widzisz, wiedziałem, że w pobliżu była wioska ogrów. Banda cholernych prymitywów, tak jak tamci, w dodatku niespecjalnie tolerancyjnych. Więc pobiegłem tak szybko, jak mogłem prosto przez wioskę ogrów, wykrzykując obelgi i robiąc z siebie kompletnego idiotę! A ogry wyległy z chałup właśnie wtedy, gdy nadbiegli barbarzyńcy! Ha! Co za widok! Prawie pękłem ze śmiechu!}{}{27}{}{}
+{156}{Z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{}{99}{}
+{157}{Więcej opowieści!}{}{-4}{}{99}{}
+{158}{K:}{}{1}{}{40}{}
+{159}{E:}{}{1}{}{0}{}
+{161}{No dobrze! A więc, byłem na safari w Stillwater... podążałem za krwiożerczą bestią, Gigantem ze Stillwater...}{No dobrze! A więc, byłem na safari w Stillwater... podążałem za krwiożerczą bestią, Gigantem ze Stillwater...}{}{28}{}{}
+{162}{Tak?}{}{5}{}{165}{}
+{163}{Yyy...?}{}{-4}{}{165}{}
+{164}{K:}{}{1}{lf6 1}{266}{}
+{165}{Jakimś sposobem odłączyłem się od reszty grupy i przeszukiwałem jaskinię, którą znalazłem w lesie. A w głębi tej jaskini znalazłem małego, niebieskiego królika! Niebieskiego jak tyłek pawiana! Cholernie dziwne, ale nie polowałem na ten rodzaj zwierzyny, więc odwróciłem się, żeby wyjść...}{Jakimś sposobem odłączyłem się od reszty grupy i przeszukiwałem jaskinię, którą znalazłem w lesie. A w głębi tej jaskini znalazłem małego, niebieskiego królika! Niebieskiego jak tyłek pawiana! Cholernie dziwne, ale nie polowałem na ten rodzaj zwierzyny, więc odwróciłem się, żeby wyjść...}{}{29}{}{}
+{166}{Czekaj... nie mów mi...}{}{5}{}{169}{}
+{167}{Oo... co zrobić ty?}{}{-4}{}{169}{}
+{168}{K:}{}{1}{lf6 1}{266}{}
+{169}{Jak tylko się odwróciłem, usłyszałem, że coś się za mną rusza. Coś DUŻEGO. Więc obejrzałem się, a przede mną stała najbardziej odrażająca kreatura, jaką kiedykolwiek widziałem!}{Jak tylko się odwróciłem, usłyszałem, że coś się za mną rusza. Coś DUŻEGO. Więc obejrzałem się, a przede mną stała najbardziej odrażająca kreatura, jaką kiedykolwiek widziałem!}{}{30}{}{}
+{170}{Niech zgadnę... wielka, kudłata, z rogami...?}{}{5}{}{173}{}
+{171}{Hę?}{}{-4}{}{173}{}
+{172}{K:}{}{1}{lf6 1}{266}{}
+{173}{Właśnie! Ha! To było okropne! Kudłaty drań, śmierdzący jak rozdęty trupojad! Gęba pełna zębów jak brzytwy długie na stopę, zakrwawione pazury na łapach i poroże długie na 6 stóp! Nie jestem tchórzem, stary, ale bez wstydu przyznam, że omal nie narobiłem w kalesony!}{Właśnie! Ha! To było okropne! Kudłaty drań, śmierdzący jak spasiony trupojad! Gęba pełna zębów jak brzytwy długie na stopę, zakrwawione pazury na łapach! Wybacz to określenie, pani, ale niemal popuściłem w gacie!}{}{31}{}{}
+{174}{I co?}{}{5}{}{177}{}
+{175}{I...?}{}{-4}{}{177}{}
+{176}{K:}{}{1}{lf6 1}{266}{}
+{177}{I co? To był Gigant ze Stillwater! Polowałem na niego i nic innego się nie liczyło! Mój wierny garłacz, Stara Mary, był kompletnie zepsuty, więc do walki z mityczną bestią miałem tylko mały nożyk! Walka trwała, zdawało się, całymi godzinami! Niejeden raz myślałem, że już po mnie!}{I co? To był Gigant ze Stillwater! Polowałem na niego i nic innego się nie liczyło! Mój wierny garłacz, Stara Mary, był kompletnie zepsuty, więc do walki z mityczną bestią miałem tylko mały nożyk! Walka trwała, zdawało się, całymi godzinami! Niejeden raz myślałem, że już po mnie!}{}{32}{}{}
+{178}{Co było dalej?}{}{5}{}{181}{}
+{179}{Co ty zrobił?}{}{-4}{}{181}{}
+{180}{K:}{}{1}{lf6 1}{266}{}
+{181}{Jakoś mi się udało uzyskać przewagę i właśnie miałem zadać ostateczny cios, unicestwiając bestię raz na zawsze, kiedy ten parszywiec zmienił się znów w pieprzonego królika i uciekł w podskokach! Kurczę! Co za straszny pech! Ha!}{Jakoś mi się udało uzyskać przewagę i właśnie miałem zadać ostateczny cios, unicestwiając bestię raz na zawsze, kiedy ten parszywiec zmienił się znów w pieprzonego królika i uciekł w podskokach! Kurczę! Co za straszny pech! Ha!}{}{33}{}{}
+{182}{Franklin, nie spodziewasz się chyba, że uwierzę w tę historię!}{}{5}{gf2295 0, lf6 0}{194}{re -5}
+{183}{Interesujące. Właściwie to mnie udało się rozprawić z Gigantem ze Stillwater... [Powiedz mu.]}{}{5}{gf2295 1, lf6 0}{189}{re +10}
+{184}{Z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{lf6 0}{99}{}
+{185}{Więcej opowieści!}{}{-4}{lf6 0}{99}{}
+{186}{K:}{}{1}{lf6 0}{40}{}
+{187}{E:}{}{1}{lf6 0}{0}{}
+{188}{K:}{}{1}{lf6 1}{266}{}
+{189}{Nie gadaj! Ale numer, staruszku! Ale numer! Uchylam przed tobą kapelusza... każdy, kto ma odwagę stanąć twarzą w twarz z tą potwornością, z pewnością zasługuje na miano mężczyzny! Znakomita robota!}{Nie gadaj! Ale numer, panienko! Ale numer! Uchylam przed tobą kapelusza, moja pani... każdy, kto ma odwagę stanąć twarzą w twarz z tą potwornością, z pewnością zasługuje na miano dzielnej kobiety! Znakomita robota!}{}{34}{}{}
+{190}{Z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{}{99}{}
+{191}{K:}{}{5}{}{40}{}
+{192}{E:}{}{5}{}{0}{}
+{194}{A czemu nie?}{A czemu nie?}{}{35}{}{}
+{195}{Bo każdy wie, że to bajka! Takie coś nie istnieje...}{}{5}{}{198}{}
+{196}{A masz jakiś dowód?}{}{5}{}{208}{}
+{198}{[Franklin się uśmiecha.] Powiedz mi, stary... jaki miałbym powód, żeby ci kłamać? A tak swoją drogą, to skąd możesz wiedzieć, czy coś nie istnieje?}{[Franklin się uśmiecha.] Powiedz mi, droga pani... jaki miałbym powód, żeby ci kłamać? A tak swoją drogą, to skąd możesz wiedzieć, czy coś nie istnieje?}{}{36}{}{}
+{199}{Cóż, nie mam... ale TY masz jakiś dowód?}{}{5}{qb1043 4}{208}{}
+{200}{To długa historia... [Opowiedz mu o swoich poszukiwaniach Giganta.]}{}{5}{qu1043  4}{203}{}
+{201}{E:}{}{5}{}{0}{}
+{203}{I co? Tylko dlatego, że TY nie mogłeś go znaleźć, podajesz moje słowa w wątpliwość? To chyba trochę nie w porządku, nie sądzisz...?}{I co? Tylko dlatego, że TY nie mogłaś go znaleźć, podajesz moje słowa w wątpliwość? To chyba trochę nie w porządku, nie sądzisz...?}{}{37}{}{}
+{204}{Chyba masz rację. Wierzę ci, Franklinie...}{}{5}{}{219}{re +10}
+{205}{A więc, czy masz jakiś dowód?}{}{5}{}{208}{}
+{206}{E:}{}{5}{}{0}{}
+{208}{[Jego oczy rozbłyskują.] Gdybym miał dowód, czy nadal byłoby to tak zabawne, przyjacielu? Będziesz musiał uwierzyć mi na słowo.}{[Jego oczy rozbłyskują.] Gdybym miał dowód, czy nadal byłoby to tak zabawne, przyjaciółko? Będziesz musiała uwierzyć mi na słowo.}{}{38}{}{}
+{209}{W porządku, wierzę ci...}{}{5}{}{219}{re +10}
+{210}{Udowodniłeś moją rację. Ta historia jest nieprawdziwa...}{}{5}{}{213}{re -10}
+{211}{E:}{}{5}{}{0}{}
+{213}{[Franklin wygląda na głęboko dotkniętego.] Cóż... Przykro mi, że tak to odbierasz. Przypuszczam, że każdy ma prawo do własnej opinii, nieważne, jak krótkowzroczny miałby być jego światopogląd...}{[Franklin wygląda na głęboko dotkniętego.] Cóż... Przykro mi, że tak to odbierasz. Przypuszczam, że każdy ma prawo do własnej opinii, nieważne, jak krótkowzroczny miałby być jego światopogląd...}{}{39}{}{}
+{214}{Może opowiesz mi jeszcze jakąś historię...}{}{5}{}{99}{}
+{215}{Twoje dąsy są żałosne. Tak jak twoje łgarstwa w żywe oczy...}{}{5}{}{}{co, fl 23}
+{216}{K:}{}{5}{}{40}{}
+{217}{E:}{}{5}{}{0}{}
+{219}{To wspaniale! Tak się cieszę! Nikomu nie wychodzi na zdrowie udawanie niedowiarka! Ha! Ale numer!}{Wspaniale! Tak się cieszę! Nikomu nie wychodzi na zdrowie udawanie niedowiarka! Ha! Ale numer!}{}{40}{}{}
+{220}{Z chęcią posłucham o jakichś innych twoich przygodach...}{}{5}{}{99}{}
+{221}{K:}{}{5}{}{40}{}
+{222}{E:}{}{5}{}{0}{}
+{224}{O! Zdecydowanie najniebezpieczniejszym miejscem, w jakim byłem, jest Wyspa Thanatos! Nazywają ją Wyspą Potworów albo jakoś tak, ale powinni to miejsce nazywać Piekłem! Ha! W całym życiu nie widziałem pełniejszej kolekcji najbardziej odrażających, złych istot na świecie! Słowa nie są w stanie oddać tego niebezpieczeństwa! Absolutnie fantastyczne! Nie mogę się doczekać powrotu!}{O! Zdecydowanie najniebezpieczniejszym miejscem, w jakim byłem, jest Wyspa Thanatos! Nazywają ją Wyspą Potworów albo jakoś tak, ale powinni to miejsce nazywać Piekłem! Ha! W całym życiu nie widziałem pełniejszej kolekcji najbardziej odrażających, złych istot na świecie! Słowa nie są w stanie oddać tego niebezpieczeństwa! Absolutnie fantastyczne! Nie mogę się doczekać powrotu!}{}{41}{}{}
+{225}{To ciekawe. Tak się składa, że właśnie się tam wybieram...}{}{5}{lf5 0}{230}{}
+{226}{Hej! Ja płynonć na Thanatos!}{}{-4}{}{230}{}
+{227}{K:}{}{1}{}{40}{}
+{228}{E:}{}{1}{}{0}{}
+{230}{Naprawdę? Wspaniale! Brzmi jak świetna zabawa! Wciągnij piracką banderę na maszt i tak dalej! Powodzenia!}{Naprawdę? Wspaniale! Brzmi jak świetna zabawa! Wciągnij piracką banderę na maszt i tak dalej! Powodzenia!}{}{42}{}{}
+{231}{Wiesz, Franklin, mógłbyś mi się przydać, jak już się tam dostanę...}{}{5}{qu1100 6}{237}{lf5 1}
+{232}{Wiesz, Franklin, mógłbyś mi się przydać, jak już się tam dostanę...}{}{5}{qb1100 5}{255}{lf3 1}
+{233}{Może ty iść ze mną, Frankie?}{}{-4}{}{255}{lf3 1}
+{234}{K:}{}{1}{}{40}{}
+{235}{E:}{}{1}{}{0}{}
+{237}{Zaraz... jak mówiłeś, że masz na imię?}{Zaraz... jak mówiłaś, że masz na imię?}{}{43}{}{}
+{238}{Jeszcze nie padło moje imię. Nazywam się @PCNAME@.}{}{5}{}{240}{}
+{240}{Zaraz, to ty jesteś tym głupcem, który spartaczył sprawę Mordercy z Whytechurch w Kaladonie! Wydawało mi się, że cię rozpoznaję. Musiałem po tobie posprzątać cały ten cholerny bałagan! Demon też nie był bułką z masłem! To było okropne przeżycie...}{Zaraz, to ty jesteś tą tępaczką, która spartaczyła sprawę Mordercy z Whytechurch w Kaladonie! Wydawało mi się, że cię rozpoznaję. Musiałem po tobie posprzątać cały ten cholerny bałagan! Demon też nie był bułką z masłem! To było okropne przeżycie...}{}{44}{}{}
+{241}{No cóż, wciąż mógłbyś mi się przydać...}{}{5}{}{245}{}
+{242}{Niespecjalnie przepadam za nazywaniem mnie głupcem...}{}{5}{}{250}{re -5}
+{243}{E:}{}{5}{}{0}{}
+{245}{Przepraszam, przyjacielu, ale Thanatos nie jest miejscem, gdzie można się udać z osobą nie potrafiącą dokończyć tego, co zaczęła. Życzę szczęścia, ale pójdziesz beze mnie...}{Przepraszam, droga pani, ale Thanatos nie jest miejscem, gdzie można się udać z osobą nie potrafiącą dokończyć tego, co zaczęła. Życzę szczęścia, ale pójdziesz beze mnie...}{}{45}{}{}
+{246}{Niezbyt podoba mi się to, jak się do mnie odnosisz...}{}{5}{}{250}{}
+{247}{K:}{}{5}{}{40}{}
+{248}{E:}{}{5}{}{0}{}
+{250}{[Podchodzi o krok bliżej, cały czas się uśmiechając.] Kolego, nie obchodzi mnie zupełnie, czy podoba ci się, jak się do ciebie zwracam, czy nie. Twoje błędy kosztowały życie paru osób, więc będę cię nazywał, jak tylko zechcę, do ciężkiej cholery. Czy to jasne?}{[Podchodzi o krok bliżej, cały czas się uśmiechając.] Panienko, nie obchodzi mnie zupełnie, czy podoba ci się, jak się do ciebie zwracam, czy nie. Twoje błędy kosztowały życie paru osób, więc będę cię nazywał, jak tylko zechcę, do ciężkiej cholery. Czy to jasne?}{}{46}{}{}
+{251}{Dość już mam twojej buńczuczności. Czas położyć temu kres...}{}{5}{}{}{co, fl 23}
+{252}{Tak, jak najbardziej. Czy mogę zadać kilka pytań?}{}{5}{}{40}{}
+{253}{E:}{}{5}{}{0}{}
+{255}{Eee? Że co? Mam wyruszyć na Thanatos? To naprawdę świetny pomysł! Na jakiś czas nie mam zresztą w planach żadnej kolejnej przygody... tak, to może się udać!}{Eee? Że co? Mam wyruszyć na Thanatos? To naprawdę świetny pomysł! Na jakiś czas nie mam zresztą w planach żadnej kolejnej przygody... tak, to może się udać!}{}{47}{}{}
+{256}{Więc... przyłączysz się do mnie?}{}{5}{}{259}{jo 0 263}
+{257}{To ty wyruszyć ze mną?}{}{-4}{}{259}{jo 0 263}
+{259}{Czy coś jeszcze, chłopie?}{Czy coś jeszcze, szanowna pani?}{}{48}{}{}
+{260}{K:}{}{1}{}{40}{}
+{261}{E:}{}{1}{}{0}{}
+{263}{Ależ tak! Z wielką chęcią! I tak miałem ochotę na kolejną rundkę z bestiami Thanatos! Mogę być pomocny w wędrówce przez ten cholerny kocioł śmierci! Właśnie tak! A zatem na Thanatos!}{Ależ tak! Z wielką chęcią! I tak miałem ochotę na kolejną rundkę z bestiami Thanatos! Mogę być pomocny w wędrówce przez ten cholerny kocioł śmierci! Właśnie tak! A zatem na Thanatos!}{}{49}{}{gf2722 1}
+{264}{E:}{}{1}{}{0}{}
+{266}{Co mogę dla ciebie zrobić, staruszku?}{Co mogę dla ciebie zrobić, szanowna pani?}{}{50}{}{}
+{267}{B:}{}{1}{wa 0}{}{}
+{268}{K:}{}{1}{wa 0}{290}{}
+{269}{Gdybyś zechciał wyświadczyć mi przysługę...}{}{5}{wa 0}{380}{}
+{270}{Musieć cuś dla mnie zrobić, Frankie!}{}{-4}{wa 0}{380}{}
+{271}{Franklin, co potrafisz robić?}{}{5}{wa 0}{}{su}
+{272}{Co umieć robić, Frankie?}{}{-4}{wa 0}{}{su}
+{273}{Franklin, możesz już przestać czekać...}{}{5}{wa 1}{409}{uw 0 395}
+{274}{Już nie czekać, Frankie!}{}{-4}{wa 1}{409}{uw 0 395}
+{275}{E:}{}{1}{}{0}{}
+{290}{Oczywiście. Co chcesz wiedzieć?}{Oczywiście. Co chcesz wiedzieć?}{}{51}{}{}
+{291}{Chcę się dowiedzieć paru rzeczy o tobie...}{}{1}{}{}{ce}
+{292}{Franklin, czy wiesz coś o Wyspie Thanatos?}{}{1}{ss 17, ss -17}{593}{}
+{293}{Franklin, co możesz mi powiedzieć o ruinach Vendigroth?}{}{1}{ss 18, ss -18}{598}{}
+{294}{Franklin, co wiesz o Pierścieniu Brodgara?}{}{1}{ss 19, ss -19}{603}{}
+{295}{Jak znajdziemy Arronaksa?}{}{1}{ss 20, ss -20}{608}{}
+{296}{Co wiesz o Otchłani?}{}{1}{ss 21, ss -21}{613}{}
+{298}{Co wiesz o Kerghanie?}{}{1}{ss 22, ss -22}{618}{}
+{299}{Franklin! Co my teraz zrobimy?}{}{1}{ss 24, ss -24}{623}{}
+{300}{Co wiesz o tym miejscu?}{}{1}{ia 1}{423}{}
+{301}{Co wiesz o tym miejscu?}{}{1}{ia 21}{427}{}
+{302}{Co wiesz o tym miejscu?}{}{1}{ia 3}{431}{}
+{305}{Co wiesz o tym miejscu?}{}{1}{ia 6}{435}{}
+{306}{Co wiesz o tym miejscu?}{}{1}{ia 7}{439}{}
+{308}{Co wiesz o tym miejscu?}{}{1}{ia 9}{439}{}
+{309}{Co wiesz o tym miejscu?}{}{1}{ia 10}{443}{}
+{310}{Co wiesz o tym miejscu?}{}{1}{ia 11}{449}{}
+{316}{Co wiesz o tym miejscu?}{}{1}{ia 22}{453}{}
+{317}{Co wiesz o tym miejscu?}{}{1}{ia 23}{457}{}
+{318}{Franklin, wydajesz się zły na mnie! Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{360}{}
+{319}{Frankie! Ty zły na mnie! Może ja coś zrobić?}{}{-4}{re -20}{360}{}
+{320}{E:}{}{1}{}{0}{}
+{360}{No cóż, nie mogę powiedzieć, żebym był specjalnie zadowolony z przebiegu tej przygody! Ale gdybyś przypadkiem mógł mi skołować trochę dobrego Earl Greya, być może ujrzałbym rzeczy w innym świetle...}{No cóż, nie mogę powiedzieć, żebym był specjalnie zadowolony z przebiegu tej przygody! Ale gdybyś przypadkiem mogła mi skołować trochę dobrego Earl Greya, być może ujrzałbym rzeczy w innym świetle...}{}{70}{}{}
+{361}{Daj spokój, Franklin... czy to naprawdę konieczne?}{}{5}{ch 20}{368}{re +20}
+{362}{Dobry wybór. Mam trochę tutaj!}{}{5}{in 3616, ch -19}{-11}{re +20}
+{363}{Spróbuję zdobyć ci trochę herbaty, Franklinie.}{}{5}{ni 3616, ch -19}{377}{}
+{364}{O, marzenia głupców! Chodźmy, dobrze?}{}{5}{}{}{re -5, fl 379}
+{365}{Ja mieć trochę tutaj, Frankie!}{}{-4}{in 3616, ch -19}{-11}{re +20}
+{366}{Eee... moja znaleźć, Frankie!}{}{-4}{ni 3616, ch -19}{377}{}
+{367}{Szkoda, ty nie mieć. My iść już...}{}{-4}{}{}{re -5, fl 379}
+{368}{[Franklin mierzy cię przenikliwym spojrzeniem, a potem wyrzuca ręce w górę w geście rozdrażnienia.] Och! Jesteś tak cholernie sympatyczny, że sam nie wiem, co mam ze sobą zrobić! Zapomnij, że w ogóle to powiedziałem... ruszajmy, dobrze?}{[Franklin mierzy cię przenikliwym spojrzeniem, a potem wyrzuca ręce w górę w geście rozdrażnienia.] Och! Jesteś tak cholernie sympatyczna, że sam nie wiem, co mam ze sobą zrobić! Zapomnij, że w ogóle to powiedziałem... ruszajmy, dobrze?}{}{71}{}{}
+{369}{E:}{}{1}{}{0}{}
+{370}{[Z zapałem bierze ją od ciebie, parzy sobie filiżankę herbaty i ją wypija.] Ach! Teraz wszystko widzę inaczej! Doskonale! Ruszamy zatem?}{[Z zapałem bierze ją od ciebie, parzy sobie filiżankę herbaty i ją wypija.] Ach! Teraz wszystko widzę inaczej! Doskonale! Ruszamy zatem?}{}{72}{}{}
+{371}{Czyli znów do mnie dołączysz, Franklinie?}{}{5}{pa -6617}{409}{jo 0 420}
+{372}{Ty znów iść ze mną, Frankie?}{}{-4}{pa -6617}{409}{jo 0 420}
+{373}{E:}{}{1}{}{0}{}
+{377}{Tak, BARDZO by mi to odpowiadało. Tylko proszę, pospiesz się.}{Tak, BARDZO by mi to odpowiadało. Tylko proszę, pospiesz się.}{}{73}{}{}
+{378}{E:}{}{1}{}{0}{}
+{379}{Och! Cóż za ponure nastawienie! Nie wiem, czy ta cała przeklęta sprawa w ogóle mi się podoba!}{Och! Cóż za ponure nastawienie! Nie wiem, czy ta cała przeklęta sprawa w ogóle mi się podoba!}{}{74}{}{}
+{380}{Oczywiście! Co chciałbyś, żebym zrobił?}{Oczywiście! Co chciałabyś, żebym zrobił?}{}{52}{}{}
+{381}{Odsuń się, Franklin.}{}{5}{}{0}{so}
+{382}{Posuń się, Frankie!}{}{-4}{}{0}{so}
+{383}{Podejdź trochę bliżej, Franklinie.}{}{5}{}{0}{sc}
+{384}{Chodź tu, Frankie!}{}{-4}{}{0}{sc}
+{385}{Zaczekaj tu chwilę...}{}{5}{wa 0}{398}{wa}
+{386}{Poczekać chwilka, Frankie!}{}{-4}{wa 0}{398}{wa}
+{387}{Franklin, możesz już przestać czekać...}{}{5}{wa 1}{409}{uw 0 395}
+{388}{Już nie czekać, Frankie!}{}{-4}{wa 1}{409}{uw 0 395}
+{389}{Myślę, że najlepiej będzie, jeśli opuścisz grupę.}{}{5}{}{401}{lv}
+{390}{Nie chcieć już ciebie przy sobie, Frankie!}{}{-4}{}{401}{lv}
+{391}{[Wstecz]}{}{1}{}{266}{}
+{395}{Hej hej! Jestem gotów wymaszerować, kiedy tylko będziesz gotów!}{Hej hej! Jestem gotów wymaszerować, kiedy tylko będziesz gotowa!}{}{53}{}{}
+{396}{E:}{}{1}{}{0}{}
+{398}{No dobra! Spróbuj tylko za bardzo tego nie przeciągać. Dzień ma tyle godzin, ile ma i tak dalej...}{No dobra! Spróbuj tylko za bardzo tego nie przeciągać. Dzień ma tyle godzin, ile ma i tak dalej...}{}{54}{}{}
+{399}{E:}{}{1}{}{0}{}
+{401}{Więc chyba nasze drogi tu się rozchodzą! To była wielka przygoda! Może jeszcze kiedyś na siebie wpadniemy! Ciao!}{Więc chyba nasze drogi tu się rozchodzą! To była wielka przygoda! Może jeszcze kiedyś na siebie wpadniemy! Ciao!}{}{55}{}{lf31 1}
+{402}{E:}{}{1}{}{0}{}
+{404}{Cześć! Cóż za niespodzianka, znowu się widzimy! Co cię sprowadza z powrotem?}{Cześć! Cóż za niespodzianka, znowu się widzimy! Co cię sprowadza z powrotem?}{}{56}{}{}
+{405}{Przyłączysz się do mnie?}{}{1}{}{409}{jo 0 412}
+{406}{Franklin, wydajesz się na mnie zły! Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{360}{}
+{407}{Frankie! Ty zły na mnie! Może ja coś zrobić?}{}{-4}{re -20}{360}{}
+{408}{E:}{}{1}{}{0}{}
+{409}{Coś jeszcze, kolego?}{Coś jeszcze, miła pani?}{}{57}{}{}
+{410}{E:}{}{1}{}{0}{}
+{412}{Oczywiście. Zawsze mam ochotę na dobrą przygodę, a ty zdajesz się cholernie dobrze wiedzieć, gdzie ich szukać! Ruszajmy zatem!}{Oczywiście. Zawsze mam ochotę na dobrą przygodę, a ty zdajesz się cholernie dobrze wiedzieć, gdzie ich szukać! Ruszajmy zatem!}{}{58}{}{lf31 0}
+{413}{E:}{}{1}{}{0}{}
+{415}{A, tu jesteś, przyjacielu! Co, do cholery, zatrzymało cię tak długo? Myślałem, że już wyzionąłeś ducha! Ha! Dobrze wiedzieć, że jeszcze żyjesz!}{A, tu jesteś, przyjaciółko! Co, do cholery, zatrzymało cię tak długo? Myślałem, że już wyzionęłaś ducha! Ha! Dobrze wiedzieć, że jeszcze żyjesz!}{}{59}{}{}
+{416}{Przyłączysz się do mnie?}{}{1}{}{409}{jo 0 420}
+{417}{Franklin, wydajesz się na mnie zły! Czy mogę coś dla ciebie zrobić?}{}{5}{re -20}{360}{}
+{418}{Frankie! Ty zły na mnie! Może ja coś zrobić?}{}{-4}{re -20}{360}{}
+{419}{E:}{}{1}{}{0}{}
+{420}{Świetny pomysł, stary, wręcz wyśmienity! Czemu marnujemy tu jeszcze czas? Bierzmy się do roboty!}{Świetny pomysł, moja pani, wręcz wyśmienity! Czemu marnujemy tu jeszcze czas? Bierzmy się do roboty!}{}{60}{}{}
+{421}{E:}{}{1}{}{0}{}
+{423}{To mi wygląda na Zamglone Wzgórza! Kompletnie nic nie ma do roboty w tym małym miasteczku, ale myślę, że gdzieś w pobliżu jest nawiedzona kopalnia! I z pewnością jest w niej pełno upiorów! Ha! Brzmi wspaniale!}{To mi wygląda na Zamglone Wzgórza! Kompletnie nic nie ma do roboty w tym małym miasteczku, ale myślę, że gdzieś w pobliżu jest nawiedzona kopalnia! I z pewnością jest w niej pełno upiorów! Ha! Brzmi wspaniale!}{}{61}{}{}
+{424}{K:}{}{1}{}{266}{}
+{425}{E:}{}{1}{}{0}{}
+{427}{To, przyjacielu, jest Tarant. Gniazdo kutw i drobnomieszczaństwa... dość nudne, jeśli o mnie chodzi! Mówią, że kanały aż kipią od wszelkich gatunków obrzydliwych stworzeń! Przyjrzyjmy się bliżej!}{To, proszę drogiej pani, jest Tarant. Gniazdo kutw i drobnomieszczaństwa... dość nudne, jeśli o mnie chodzi! Mówią, że kanały aż kipią od wszelkich gatunków obrzydliwych stworzeń! Przyjrzyjmy się bliżej!}{}{62}{}{}
+{428}{K:}{}{1}{}{266}{}
+{429}{E:}{}{1}{}{0}{}
+{431}{To jest, stary, Czarnokorzeń. Mieszkam tu! Dość zwyczajne miasteczko rybackie, ale nie ma lepszego miejsca w całym Arcanum, jeśli szukasz kogoś, kto zabierze cię na przygodę! Większość starych, zatwardziałych kapitanów można znaleźć w Kwaśnym Skorupiaku... tawernie tuż przy dokach. Ale tamtejsze piwo też jest trochę kwaśne. Nie można mieć wszystkiego, prawda? No właśnie! Ha! Doskonale!}{To jest, proszę pani, Czarnokorzeń. Mieszkam tu! Dość zwyczajne miasteczko rybackie, ale nie ma lepszego miejsca w całym Arcanum, jeśli szukasz kogoś, kto zabierze cię na przygodę! Większość starych, zatwardziałych kapitanów można znaleźć w Kwaśnym Skorupiaku... tawernie tuż przy dokach. Ale tamtejsze piwo też jest trochę kwaśne. Nie można mieć wszystkiego, prawda? No właśnie! Ha! Doskonale!}{}{63}{}{}
+{432}{K:}{}{1}{}{266}{}
+{433}{E:}{}{1}{}{0}{}
+{435}{To jest Qintarra, odwieczny dom elfów. Dość nudne miejsce... Zresztą elfy nigdy nie lubiły ani przygody, ani rozrywki. Przeważnie chodzą śpiewać drzewom i tym podobne nonsensy... tak naprawdę to nie mój interes! Ale Migotliwy Las jest pełen dziwacznych istot... z pewnością moglibyśmy znaleźć jedną albo dwie, które są wystarczająco niebezpieczne, żeby im się przyjrzeć!}{To jest Qintarra, odwieczny dom elfów. Dość nudne miejsce... Zresztą elfy nigdy nie lubiły ani przygody, ani rozrywki. Przeważnie chodzą śpiewać drzewom i tym podobne nonsensy... tak naprawdę to nie mój interes! Ale Migotliwy Las jest pełen dziwacznych istot... z pewnością moglibyśmy znaleźć jedną albo dwie, które są wystarczająco niebezpieczne, żeby im się przyjrzeć!}{}{64}{}{}
+{436}{K:}{}{1}{}{266}{}
+{437}{E:}{}{1}{}{0}{}
+{439}{O! To jest Klan Koła! Piękne miejsce, chociaż krasnoludy, jak to krasnoludy, nie pozwalają przeważnie ludziom takim jak ja biegać po swoich grotach! Podobno jest tu stara, opuszczona kopalnia wypełniona po brzegi srogimi bestiami! Zajrzyjmy tam więc!}{O! To jest Klan Koła! Piękne miejsce, chociaż krasnoludy, jak to krasnoludy, nie pozwalają przeważnie ludziom takim jak ja biegać po swoich grotach! Podobno jest tu stara, opuszczona kopalnia wypełniona po brzegi srogimi bestiami! Zajrzyjmy tam więc!}{}{65}{}{}
+{440}{K:}{}{1}{}{266}{}
+{441}{E:}{}{1}{}{0}{}
+{443}{Stillwater! Dom okrutnego Giganta ze Stillwater! Opowiadałem ci już o tej wstrętnej bestii?}{Stillwater! Dom okrutnego Giganta ze Stillwater! Opowiadałem ci już o tej wstrętnej bestii?}{}{66}{}{}
+{444}{Tak, ale z wielką chęcią usłyszę tę historię jeszcze raz.}{}{5}{}{161}{lf6 1}
+{445}{Powiedz jeszcze raz, Frankie!}{}{-4}{}{161}{lf6 1}
+{446}{K:}{}{1}{}{266}{}
+{447}{E:}{}{1}{}{0}{}
+{449}{To chyba Tulia! Miasto Magów, dom starych czarowników i tak dalej! Z pewnością jest tu wiele do zobaczenia, ale muszę przyznać, że większość osób z Tulii, które spotkałem, bywa raczej nudna. ALE! Zaraz za murami miasta rozciągają się Pustkowia Vendigroth! Tam nigdy nie jest nudno! W każdej chwili można zginąć na tysiąc sposobów! Wspaniale!}{To chyba Tulia! Miasto Magów, dom starych czarowników i tak dalej! Z pewnością jest tu wiele do zobaczenia, ale muszę przyznać, że większość osób z Tulii, które spotkałem, bywa raczej nudna. ALE! Zaraz za murami miasta rozciągają się Pustkowia Vendigroth! Tam nigdy nie jest nudno! W każdej chwili można zginąć na tysiąc sposobów! Wspaniale!}{}{67}{}{}
+{450}{K:}{}{1}{}{266}{}
+{451}{E:}{}{1}{}{0}{}
+{453}{Czy nie mówiłeś, że to są Ruiny Vendigroth? To dla mnie coś nowego! Doprawdy, przerażające miejsce! Nie przypominam sobie, żebym kiedykolwiek wcześniej tak strasznie się bał! Cudownie!}{Czy nie mówiłaś, że to są Ruiny Vendigroth? To dla mnie coś nowego! Doprawdy, przerażające miejsce! Nie przypominam sobie, żebym kiedykolwiek wcześniej tak strasznie się bał! Cudownie!}{}{68}{}{}
+{454}{K:}{}{1}{}{266}{}
+{455}{E:}{}{1}{}{0}{}
+{457}{Co wiem o Thanatos? Czegóż o nim nie wiem, stary druhu? Nieznane terytoria, śmiercionośne ludożercze bestie i więcej mitów i legend niż u przeklętego elfiego kronikarza! Ha! Nie ma miejsca, w którym wolałbym być!}{Co wiem o wyspie Thanatos? Czegóż o niej nie wiem, szanowna pani? Nieznane terytoria, złe ludożercze bestie i więcej mitów i legend niż u przeklętego elfiego kronikarza! Ha! To miejsce w sam raz dla mnie!}{}{69}{}{}
+{458}{K:}{}{1}{}{266}{}
+{459}{E:}{}{1}{}{0}{}
+{593}{Thanatos! Opowiadałem ci... to wspaniałe miejsce, pełne śmiercionośnych stworzeń i rozmaitych nieznanych, zapewne śmiertelnych niebezpieczeństw. Właśnie w takim miejscu chcę być! Ha!}{Thanatos! Opowiadałem ci... to wspaniałe miejsce, pełne śmiercionośnych stworzeń i rozmaitych nieznanych, zapewne śmiertelnych niebezpieczeństw. Właśnie w takim miejscu chcę być! Ha!}{}{75}{}{}
+{594}{Jest jeszcze coś...}{}{5}{}{266}{}
+{595}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{596}{E:}{}{1}{}{0}{}
+{598}{Nie powiem, żeby Ruiny Vendigroth brzmiały mi znajomo, ale Pustkowia Vendigroth... oto miejsce, gdzie każdy szanujący się poszukiwacz przygód będzie się czuł jak w domu! Jeśli nie zabije cię palące słońce, uczynią to całe stada ludożerczych bestii! Nie mogę sobie wyobrazić lepszej zabawy!}{Nie powiem, żeby Ruiny Vendigroth brzmiały mi znajomo, ale Pustkowia Vendigroth... oto miejsce, gdzie każdy szanujący się poszukiwacz przygód będzie się czuł jak w domu! Jeśli nie zabije cię palące słońce, uczynią to całe stada ludożerczych bestii! Nie mogę sobie wyobrazić lepszej zabawy!}{}{76}{}{}
+{599}{Jest jeszcze coś...}{}{5}{}{266}{}
+{600}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{601}{E:}{}{1}{}{0}{}
+{603}{Pierścień Brodgara... hmm... ach tak, zaraz przy Roseburgu. W zasadzie nigdy tam nie byłem... ta część kraju już od dawna nie nadaje się dla poszukiwaczy przygód. Ale nigdy nie wiadomo, co możesz znaleźć, kiedy już się tam znajdziesz. Wchodzę w to, jeśli ty też!}{Pierścień Brodgara... hmm... ach tak, zaraz przy Roseburgu. W zasadzie nigdy tam nie byłem... ta część kraju już od dawna nie nadaje się dla poszukiwaczy przygód. Ale nigdy nie wiadomo, co możesz znaleźć, kiedy już się tam znajdziesz. Wchodzę w to, jeśli ty też!}{}{77}{}{}
+{604}{Jest jeszcze coś...}{}{5}{}{266}{}
+{605}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{606}{E:}{}{1}{}{0}{}
+{608}{Arronax? Cóż za genialny pomysł... polowanie na najgorszego ze wszystkich złych gości! Ha! To byłaby wspaniała historia! Ale niestety nie mam pojęcia, jak moglibyśmy znaleźć starego elfa... czy nie został skazany na banicję lub coś w tym stylu? Nie znam ani jednej osoby w Arcanum, która zajmowałaby się takimi rzeczami. Nieważne! Odpowiedź znajdzie się sama...}{Arronax? Cóż za genialny pomysł... polowanie na najgorszego ze wszystkich złych gości! Ha! To byłaby wspaniała historia! Ale niestety nie mam pojęcia, jak moglibyśmy znaleźć starego elfa... czy nie został skazany na banicję lub coś w tym stylu? Nie znam ani jednej osoby w Arcanum, która zajmowałaby się takimi rzeczami. Nieważne! Odpowiedź znajdzie się sama...}{}{78}{}{}
+{609}{Jest jeszcze coś...}{}{5}{}{266}{}
+{610}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{611}{E:}{}{1}{}{0}{}
+{613}{Otchłań? To chyba jedyne miejsce, w którym dotąd nie byłem. Zawsze było tam tak ciężko się dostać... teraz jesteśmy tutaj, a ja nie mam najbledszego pojęcia, gdzie właściwie jesteśmy ani co powinniśmy zrobić! Oddałbym własnego pierworodnego za mapę tego miejsca. Ha!}{Otchłań? To chyba jedyne miejsce, w którym dotąd nie byłem. Zawsze było tam tak ciężko się dostać... teraz jesteśmy tutaj, a ja nie mam najbledszego pojęcia, gdzie właściwie jesteśmy ani co powinniśmy zrobić! Oddałbym własnego pierworodnego za mapę tego miejsca. Ha!}{}{79}{}{}
+{614}{Jest jeszcze coś...}{}{5}{}{266}{}
+{615}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{616}{E:}{}{1}{}{0}{}
+{618}{Kerghan? Stary nekromanta? Dość złowieszczy typ. Nie powiedziałbym, żebym się szczególnie palił do spotkania z nim... zesłanie go tutaj dawno temu z pewnością go nie uszczęśliwiło. Ha! Ale jestem gotów stawić draniowi czoło, jeśli ty też tego chcesz! Pokażemy starej hienie cmentarnej parę sztuczek!}{Kerghan? Stary nekromanta? Dość złowieszczy typ. Nie powiedziałbym, żebym się szczególnie palił do spotkania z nim... zesłanie go tutaj dawno temu z pewnością go nie uszczęśliwiło. Ha! Ale jestem gotów stawić draniowi czoło, jeśli ty też tego chcesz! Pokażemy starej hienie cmentarnej parę sztuczek!}{}{80}{}{}
+{619}{Jest jeszcze coś...}{}{5}{}{266}{}
+{620}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{621}{E:}{}{1}{}{0}{}
+{623}{Teraz? Gra skończona! Już nie ma żadnych cholernych przygód, które można by przeżyć! To koniec! Ha! Czyż to nie szkoda? Byłbym zawiedziony, gdyby nie to, że jestem tak cholernie zmęczony tym całym interesem. Żegnaj!}{Teraz? Gra skończona! Już nie ma żadnych cholernych przygód, które można by przeżyć! To koniec! Ha! Czyż to nie szkoda? Byłbym zawiedziony, gdyby nie to, że jestem tak cholernie zmęczony tym całym interesem. Żegnaj!}{}{81}{}{}
+{624}{Jest jeszcze coś...}{}{5}{}{266}{}
+{625}{Eee... Chcieć coś jeszcze...}{}{-4}{}{266}{}
+{626}{E:}{}{1}{}{0}{}
+

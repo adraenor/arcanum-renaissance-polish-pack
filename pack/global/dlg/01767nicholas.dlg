@@ -1,0 +1,124 @@
+{1}{G:}{}{}{}{}{re 50}
+{2}{Co powiesz drogi kolego, jeśli poproszę cię o kielicha?}{}{5}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
+{3}{Dawaj kielicha mieszańcu...}{}{5}{lc 0 0}{-14}{lc 0 1}
+{4}{Nicholasie, poproszę kielicha...}{}{5}{me 1, re 41, lc 0 0}{-11}{lc 0 1}
+{5}{Jesteś dość pyskaty jak na niewolnika... Dawaj kielicha mieszańcu...}{}{5}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
+{6}{Dawaj kielicha mieszańcu...}{}{5}{gf2338 0, lc 0 1}{72}{}
+{7}{Nicholasie, poproszę kielicha...}{}{5}{re 41, gf2338 0, lc 0 1}{72}{}
+{8}{Dawaj kielicha mieszańcu...}{}{5}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{9}{Nicholasie, poproszę kielicha...}{}{5}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{10}{Dawaj jeszcze kielicha.}{}{5}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{11}{Nicholasie, poproszę kolejnego kielicha. Dziękuję...}{}{5}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{12}{I jeszcze jednego! To naprawdę dobry napitek, Nicholasie.}{}{5}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{13}{Nalej mi jeszcze jednego...}{}{5}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{14}{Dawaj jeszcze kielicha.}{}{5}{gf2338 1, lc 0 4}{-26}{lc 0 5}
+{15}{Nalej mi jeszcze raz, dobra?}{}{5}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
+{16}{Ej! Ty! Dawaj jeszcze kielicha...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{17}{No proszę Nichollasie... Jeszcze tylko jednego drinka...}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{18}{[Czkając] Te panienki na mnie lecą... To widać. [Beknięcie]}{}{5}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{19}{Ja dostać kielich, poprosze?}{}{-4}{me 0, re 41, lc 0 0}{-14}{lc 0 1}
+{20}{Dawaj kielich.}{}{-4}{lc 0 0}{-14}{lc 0 1}
+{21}{Ja dostać kielich, Nikoless?}{}{-4}{me 1, re 41, lc 0 0}{-11}{lc 0 1}
+{22}{Dawaj kielich, brzydal.}{}{-4}{me 0, re -40, lc 0 0}{-11}{lc 0 1}
+{23}{Dawaj kielich, brzydal.}{}{-4}{gf2338 0, lc 0 1}{72}{}
+{24}{Ja dostać kielich, Nikoless?}{}{-4}{re 41, gf2338 0, lc 0 1}{72}{}
+{25}{Dawaj kielich, brzydal.}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{26}{Ja dostać kielich, Nikoless?}{}{-4}{gf2338 1, lc 0 1}{-17}{lc 0 2}
+{27}{Ja chcieć wiencej wóda.}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{28}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{gf2338 1, lc 0 2}{-20}{lc 0 3}
+{29}{Ja chcieć wiencej! ...to być dobra wóda!}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{30}{Jeszcze [czknięcie] jeden kielich...}{}{-4}{gf2338 1, lc 0 3}{-23}{lc 0 4}
+{31}{Jessztrzze jeedeen prosssze...}{}{-4}{gf2338 1, lc 0 4}{-26}{lc 0 5}
+{32}{Chlać! [czknięcie]  Ja pić wiencej!}{}{-4}{gf2338 1, lc 0 4}{-26}{ lc 0 5}
+{33}{No dalej... Dać mi jeszcze jeden!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{34}{Nikoless... Ja chcieć jeszcze jeden!}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{35}{[Czkając]  Ładne panienki... [Beknięcie]}{}{-4}{gf2338 1, lc 0 5}{-29}{ lc 0 6}
+{36}{E:}{}{1}{}{0}{}
+{47}{Tu nie być niegrzecznym! Wynocha!}{Tu nie być niegrzecznym! Wynocha!}{}{}{}{}
+{48}{Ja być Nikoless. Ja dać ci tera kielich. Proszę.}{Ja być Nikoless. Ja dać ci tera kielich. Proszę.}{}{}{}{}
+{49}{Ach... Tego mi było trzeba. Dzięki stary.}{}{5}{}{-2}{}
+{50}{Nicholasie, poproszę o kolejnego.}{}{5}{gf2338 0}{72}{}
+{51}{Dawaj jeszcze kielicha.}{}{5}{gf2338 0}{72}{}
+{52}{Nicholasie, poproszę o kolejnego.}{}{5}{gf2338 1}{-17}{}
+{53}{Dawaj jeszcze kielicha.}{}{5}{gf2338 1}{-17}{}
+{54}{To być dobre. Dzienki.}{}{-4}{}{-2}{}
+{55}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{gf2338 0}{72}{}
+{56}{Ja chcieć wiencej wóda.}{}{-4}{gf2338 0}{72}{}
+{57}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{gf2338 1}{-17}{}
+{58}{Ja chcieć wiencej wóda.}{}{-4}{gf2338 1}{-17}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Tu kielich. Na zdrowie.}{Tu kielich. Na zdrowie.}{}{}{}{}
+{61}{Ach... Tego mi było trzeba. Dzięki stary.}{}{5}{}{0}{}
+{62}{Nicholasie, poproszę o kolejnego.}{}{5}{gf2338 0}{72}{}
+{63}{Dawaj jeszcze kielicha.}{}{5}{gf2338 0}{72}{}
+{64}{Nicholasie, poproszę o kolejnego.}{}{5}{gf2338 1}{-17}{}
+{65}{Dawaj jeszcze kielicha.}{}{5}{gf2338 1}{-17}{}
+{66}{To być dobre. Dzienki.}{}{-4}{}{0}{}
+{67}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{gf2338 0}{72}{}
+{68}{Ja chcieć wiencej wóda.}{}{-4}{gf2338 0}{72}{}
+{69}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{gf2338 1}{-17}{}
+{70}{Ja chcieć wiencej wóda.}{}{-4}{gf2338 1}{-17}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Wiencej nie. Ty najpierw dostać panienka. Potem pić wiencej. Ić pogadać z Madum.}{Wiencej nie. Ty najpierw, eee... dostać uch... panienka. Potem pić wiencej. Uch... ić pogadać z Madum.}{}{}{}{}
+{73}{Dziękuję, Nicholasie, zrobię to.}{}{5}{}{0}{}
+{74}{Tylko jeden drink na koszt lokalu? Już ja z nią porozmawiam!}{}{5}{}{0}{}
+{75}{Dzienki. Ja pójść pogadać z Madum.}{}{-4}{}{0}{}
+{76}{Tylko jeden kielich! To być wszysko? Pfff... Już ja pójść pogadać z Madum!}{}{-4}{}{0}{}
+{77}{F:}{}{1}{}{0}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Prosze.}{Prosze.}{}{}{}{}
+{80}{Ach... Tego mi było trzeba. Dzięki stary.}{}{5}{}{0}{}
+{81}{Nicholasie, poproszę o kolejnego.}{}{5}{}{-20}{}
+{82}{Dawaj jeszcze kielicha.}{}{5}{}{-20}{}
+{83}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{}{-20}{}
+{84}{Ja chcieć wiencej wóda.}{}{-4}{}{-20}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Prosze nastempny.}{Prosze nastempny.}{}{}{}{}
+{87}{Ach... To wyborny napitek.}{}{5}{}{0}{}
+{88}{Nicholasie, poproszę o kolejnego.}{}{5}{}{-23}{}
+{89}{Dawaj jeszcze kielicha.}{}{5}{}{-23}{}
+{90}{Ty mi jeszcze nalać, Nikoless?}{}{-4}{}{-23}{}
+{91}{Ja chcieć wiencej!}{}{-4}{}{-23}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Prosze nastempny... Ty dużo pić. Może już przestać.}{Prosze nastempny... Ty dużo pić. Może już przestać.}{}{}{}{}
+{94}{Taa [czknięcie]  Możże masz raacjee...}{}{5}{}{0}{}
+{95}{Zamknij się i dawaj [czknięcie] nasstępnego...}{}{5}{}{-26}{}
+{96}{Ja chcieć [czknięcie] jeszcze!}{}{-4}{}{-26}{}
+{97}{E:}{}{1}{}{0}{}
+{98}{To być ostatni. Wiencej nie... Ty odespać... wtedy może dostać wiencej.}{To być ostatni. Wiencej nie... Ty odespać... wtedy może dostać wiencej.}{}{}{}{}
+{99}{Taa [czknięcie]  Możże masz raacjee...}{}{1}{}{0}{}
+{100}{Dawać jeszcze jeden! [Beknięcie]}{}{1}{}{-29}{}
+{101}{Zamknij się i dawaj [czknięcie] następnego...}{}{5}{}{-29}{}
+{102}{Nie. Ty za dużo pić. Ty musieć sobie iść. Wrócić jak się przespać.}{Nie. Ty za dużo pić. Ty musieć sobie iść. Wrócić jak się przespać.}{}{}{}{}
+{103}{No dalej... [zataczając się] Dawaj następnego! [grożąc] Lepiej mi nalej...}{}{5}{}{110}{}
+{104}{Taa [czknięcie] masz raacjee... Pa, pa.}{}{1}{}{0}{}
+{105}{No dalej, Nikoless... Ty nie chcieć [czknięcie] mieć guz, nie?}{}{-4}{}{110}{}
+{106}{Hmm... mmożże ty sie ze mnom przespać? Ja [czknięcie] kochać Nikkolasss...}{}{1}{ra-1, ra-3, ra-4, ra-7, ra-8}{-32}{}
+{107}{Hmm... mmożże ty sie ze mnom przespać? Ja [czknięcie] kochać Nikkolasss...}{}{1}{ra 1}{-35}{}
+{108}{Hmm... mmożże ty sie ze mnom przespać? Ja [czknięcie] kochać Nikkolasss...}{}{1}{ra-1, ra-2, ra-5, ra-6, ra-7, ra-8}{-38}{}
+{109}{Hmm... mmożże ty sie ze mnom przespać? Ja [czknięcie] kochać Nikkolasss...}{}{1}{ra-1, ra-2, ra-3, ra-4, ra-5, ra-6}{-41}{}
+{110}{Jak ty sie ze mnom bić... ty nigdy wiencej nie dostać panienka. Zapamientać to.}{Jak ty sie ze mnom bić... ty nigdy wiencej nie dostać panienka. Zapamientać to.}{}{}{}{}
+{111}{Pójdę już. Założę się, że te panienki na mnie lecą... [Beknięcie]}{}{5}{}{0}{}
+{112}{Ej! Dawaj jeszcze jeden! Albo [czknięcie] zdychaj!}{}{5}{}{}{co, fl 47}
+{113}{Ja chcieć ładna panienka... [beknięcie]}{}{-4}{}{0}{}
+{114}{Ja chcieć chlać! Ja [czknięcie] musieć zrobić ci... kuku. Chcieć tera chlać!}{}{-4}{}{}{co, fl 47}
+{115}{Nie ma mowa mały. Nie na darmo mówić na mnie Nickolas DŁUGOSTOPY, wiesz... [śmieje się]}{Ja nie widzieć de-kolt. Nie ma de-kolt, ja nie chcieć.}{}{}{}{}
+{116}{Z tobom? No dobra, pokazać... Nie. Ja być przykro, ale to za małe jak dla ja...}{Ja nie widzieć de-kolt. Nie ma de-kolt, ja nie chcieć.}{}{}{}{}
+{117}{Moja ptaszek być BÓG. Ty nie dotykać Bóg. Bóg być za duże dla ty, małe.}{Ja nie widzieć de-kolt. Nie ma de-kolt, ja nie chcieć.}{}{}{}{}
+{118}{Może ja mieć długi, ale jak widzieć ty, to sie robić krótki...}{Hmm... ja nie widzieć cycki. Ty na pewno być baba?}{}{}{}{}
+{119}{Może ptaszek Nikolasa zmaleć jak ty spróbować jaszcze raz...}{Hmm... ja nie widzieć cycki. Ty na pewno być baba?}{}{}{}{}
+{120}{A, to być TY. Mówić głośniej. Ja nie słyszeć jak małe @pcname@ piszczeć. Pewnie wszystko inne też mieć małe, co?}{Hmm... ja nie widzieć cycki. Ty na pewno być baba?}{}{}{}{}
+{121}{Co, chcieć spróbować użyć swoja mały... Ty go mieć, @pcname@?}{Hmm... ja nie widzieć cycki. Ty na pewno być baba?}{}{}{}{}
+{122}{Ty nie dać rady... niedobre ludzie zawsze zasypiać zanim ja skończyć.}{Ty nie dać rady... niedobre ludzie zawsze zasypiać zanim ja skończyć.}{}{}{}{}
+{123}{Wy ludzie nie być dość wy-czy-małe. Co ja mieć z paczenie jak ty spać?}{Wy ludzie nie być dość wy-czy-małe. Co ja mieć z paczenie jak ty spać?}{}{}{}{}
+{124}{Tylko dlatego że to być burdel nie znaczyć że ty muc skożystać, elfiontko.}{Tylko dlatego że to być burdel nie znaczyć że ty muc skożystać, elfiontko.}{}{}{}{}
+{125}{Ja nie chcieć z elf. Elfy nie umieć sie BAWIĆ.}{Ja nie chcieć z elf. Elfy nie umieć sie BAWIĆ.}{}{}{}{}
+{126}{Co ty o tym wiedzieć, elfiontko?}{Co ty o tym wiedzieć, elfiontko?}{}{}{}{}
+{127}{Ja nie sondzić, żeby elf umieć to ROBIĆ. Ty znaleźć jakąś gazetkę na ulicy, czy co?}{Ja nie sondzić, żeby elf umieć to ROBIĆ. Ty znaleźć jakąś gazetkę na ulicy, czy co?}{}{}{}{}
+{128}{Ja tera pracować. Ty chcieć kielich czy tylko tu stać?}{Ja tera pracować. Ty chcieć kielich czy tylko tu stać?}{}{}{}{}
+{129}{Ty myśleć że ty mi sie podobać, @pcname@, ty paskudo. Ja nie chcieć twoje wszy.}{Ty myśleć że ty mi sie podobać, @pcname@, ty paskudo. Ja nie chcieć twoje wszy.}{}{}{}{}
+{130}{Ty myśleć że ja gupi czy co?}{Ty myśleć że ja gupi czy co?}{}{}{}{}
+{131}{Ja mieć panienki. Na co mi być ty?}{Ja mieć panienki. Na co mi być ty?}{}{}{}{}
+{132}{Nickolas sondzić, że ty dosyć już wypić.}{Nickolas sondzić, że ty dosyć już wypić.}{}{}{}{}
+{133}{Nickolas sondzić, że ty wypić już dużo za dużo. Ty sobie iść. Ty być czubek.}{Phi! Dlaczego ja niby chcieć ciebie? Ja mieć wszystkie tamte panienki.}{}{}{}{}
+

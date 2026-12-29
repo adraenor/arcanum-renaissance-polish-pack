@@ -1,0 +1,115 @@
+{1}{Aaaarrrg, chłopcze! Nigdy nie poklepuj Słonego Seadricka po ramieniu! Chyba że chcesz skończyć jak stary Skellybone!}{Aaaarrrg, panienko! Nigdy nie poklepuj Słonego Seadricka po ramieniu! Chyba że chcesz skończyć jak stary Skellybone!}{}{}{}{}
+{2}{Gdyby tylko było mi wiadomo, kim był Skellybone, może coś by mi to mówiło.}{}{5}{me 0}{125}{}
+{3}{Kto być Skellybone?}{}{-4}{me 0}{125}{}
+{4}{Żylasty Pete wiedział, jak sobie radzić z takimi jak Skellybone...}{}{5}{gf1027 1}{30}{}
+{5}{Skellybone gupi, gadać o Śmierdzące Stopy!}{}{-4}{gf1027 1}{30}{}
+{6}{Witaj, Seadrick. Mogę z tobą chwilę porozmawiać?}{}{5}{me 1}{20}{}
+{7}{Cześć Seadrick! Ty pogadać?}{}{-4}{me 1}{20}{}
+{8}{Wybacz, już zostawiam cię w spokoju.}{}{5}{}{0}{fl 121}
+{9}{Przepraszać. Już sobie iść.}{}{-4}{}{0}{fl 121}
+{20}{Ha! Czego tam?}{Ha! Czego tam?}{}{}{}{}
+{21}{Kto to w zasadzie jest "stary Skellybone"?}{}{5}{lf3 0}{125}{}
+{22}{Kto być Skellybone?}{}{-4}{lf3 0}{125}{}
+{23}{Niewielu odważa się mówić o kimś takim, jak Żylasty Pete...}{}{5}{gf1027 0, lf3 1}{30}{}
+{24}{Ja też wiedzieć o Śmierdzące Stopy! On straszny gość, Seadrick!}{}{-4}{gf1027 0, lf3 1}{30}{}
+{25}{Niewielu odważa się mówić o kimś takim jak Żylasty Pete...}{}{5}{gf1027 1}{30}{}
+{26}{Ja też wiedzieć o Śmierdzące Stopy! On straszny gość, Seadrick!}{}{-4}{gf1027 1}{30}{}
+{27}{Wspomniałeś coś o zakopanym skarbie?}{}{5}{lf4 1}{82}{}
+{28}{Ty mówić o zakopana skarb?}{}{-4}{lf4 1}{82}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Znasz historię starego Żylastego! Wiesz więc, że gdy wejdziesz w drogę niewłaściwemu piratowi, możesz skończyć na krótkiej desce wystającej za burtę!}{Znasz historię starego Żylastego! Wiesz więc, że gdy wejdziesz w drogę niewłaściwemu piratowi, możesz skończyć na krótkiej desce wystającej za burtę!}{}{}{}{}
+{31}{Może się napijemy, żeby o wszystkim zapomnieć?}{}{5}{}{47}{}
+{32}{My siem napić i ty nie być zły?}{}{-4}{}{47}{}
+{35}{Zaiste nie ośmielę się wejść w drogę takiemu piratowi jak ty. Żegnam.}{}{5}{}{0}{fl 121}
+{36}{Ja nie włazić w droga! Ja już iść, papa.}{}{-4}{}{0}{fl 121}
+{37}{Tak, tak... a co mówiłeś o jakimś zakopanym skarbie?}{}{5}{lf4 1}{82}{}
+{38}{Taaa! Ale ty mówić wcześniej o zakopana skarb...?}{}{-4}{lf4 1}{82}{}
+{40}{Nikt sobie nie będzie stroić żartów z zaprawionego wilka morskiego! Sprostałem niezliczonym wyzwaniom i żeglowałem po morzach z falami wysokimi na sto stóp!}{Nikt sobie nie będzie stroić żartów z zaprawionego wilka morskiego! Sprostałem niezliczonym wyzwaniom i żeglowałem po morzach z falami wysokimi na sto stóp!}{}{}{}{}
+{41}{Fascynujące. Może opowiesz mi coś więcej przy szklaneczce czegoś mocniejszego?}{}{5}{}{47}{}
+{42}{Ooo! My siem napić, wielka pirat!}{}{-4}{}{47}{}
+{43}{Brzmi rzeczywiście wspaniale. Żegnam.}{}{5}{}{0}{fl 121}
+{44}{Eee... Cześć.}{}{-4}{}{0}{fl 121}
+{47}{Napić się, powiadasz? No cóż, chłopcze, piwko z pewnością naoliwi zardzewiały humor starego pirata! Eee... Stawiam pierwszą kolejkę! Spójrzmy... [Grzebie w kieszeniach.] Ha, ani chybi zostawiłem moje złoto na statku, chłopcze. Eee... Mógłbyś postawić pierwszą kolejkę? Co ty na to? Tylko 10 monet za napój bogów!}{Napić się, powiadasz? No cóż, panienko, piwko z pewnością naoliwi zardzewiały humor starego pirata! Eee... Stawiam pierwszą kolejkę! Spójrzmy... [Grzebie w kieszeniach.] Ha, ani chybi zostawiłem moje złoto na statku, panienko. Eee... Mogłabyś postawić pierwszą kolejkę? Co ty na to? Tylko 10 monet za napój bogów!}{}{}{}{}
+{48}{[Postaw mu drinka.]}{}{1}{$$10}{53}{$$-10}
+{49}{Chyba nie mam pieniędzy. Żegnam...}{}{5}{$$-9}{0}{fl 121}
+{50}{Eee... Ja nie mieć piniondz. Cześć.}{}{-4}{$$-9}{0}{fl 121}
+{51}{Może innym razem. Cześć.}{}{5}{$$10}{0}{fl 121}
+{52}{Ja zmienić zdanie. Cześć.}{}{-4}{$$10}{0}{fl 121}
+{53}{Ha-haaa! Pijmy więc! Zwą mnie Słonym Seadrickiem! Przez pół wieku żeglowałem po morzach Arcanum! [Wychyla za jednym zamachem cały kufel.] Aaach...! Uff. Chyba jeden mały kufelek to jeszcze nie cała kolejka, prawda, brachu?}{Ha-haaa! Pijmy więc! Zwą mnie Słonym Seadrickiem! Przez pół wieku żeglowałem po morzach Arcanum! [Wychyla za jednym zamachem cały kufel.] Aaach...! Uff. Chyba jeden mały kufelek to jeszcze nie cała kolejka, prawda, miła panno?}{}{}{}{}
+{54}{[Postaw następny kufel.]}{}{1}{$$10}{59}{$$-10}
+{55}{Wygląda na to, że nie mam już złota. Muszę cię pożegnać...}{}{5}{$$-9}{0}{fl 121}
+{56}{Ja nie mieć więcej piniondz! Cześć! }{}{-4}{$$-9}{0}{fl 121}
+{57}{Chyba już ci starczy, stary. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{58}{Starczyć już, stary Seadrick.}{}{-4}{$$10}{0}{fl 121}
+{59}{HA! To dopiero zabawa, brachu! Kiedyś... [Wypija pół kufla.] ...polowałem na olbrzymią kałamarnicę z moim niezawodnym harpunem, Starym Bezbolesnym, i... [Wypija resztę.] Aaaach! Uff! Na czym to stanąłem? A tak, mój wierny harpun i, eee... Od tego gadania gardło mi wysycha jak moje drewniane oko...}{HA! To dopiero zabawa, panienko! Kiedyś... [Wypija pół kufla.] ...polowałem na olbrzymią kałamarnicę z moim niezawodnym harpunem, Starym Bezbolesnym, i... [Wypija resztę.] Aaaach! Uff! Na czym to stanąłem? A tak, mój wierny harpun i, eee... Od tego gadania gardło mi wysycha jak moje drewniane oko...}{}{}{}{}
+{60}{Wysusza, powiadasz? Może kolejny kufel by tu pomógł?}{}{5}{$$10}{67}{$$-10}
+{61}{Suchie gardło! Ty brać jeszcze piwo!}{}{-4}{$$10}{67}{$$-10}
+{62}{Wygląda na to, wilku morski, że osuszyłeś mi sakiewkę. Do widzenia...}{}{5}{$$-9}{0}{fl 121}
+{63}{Ja nie mieć więcej piniondz, Seadrick! Musieć iść!}{}{-4}{$$-9}{0}{fl 121}
+{64}{Twoje opowieści też się wyczerpały, przyjacielu. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{65}{Ty mnie usypiać. Cześć.}{}{-4}{$$10}{0}{fl 121}
+{67}{HAAAAA!!! [Czknięcie.] W każdym razie... Polowanie na kałamarnice nie jest dla każdego! [Pociąga długi łyk z kufla.] Szukanie skarbów... to zupełnie inna sprawa... [Opróżnia kufel.] Aach! HEJ, MARYNARZU! [Wrzeszczy na karczmarza.] Ten tu kamrat chce, żebyś nalał mi kolejne piwo!}{HAAAAA!!! [Czknięcie.] W każdym razie... Polowanie na kałamarnice nie jest dla każdego! [Pociąga długi łyk z kufla.] Szukanie skarbów... to zupełnie inna sprawa... [Opróżnia kufel.] Aach! HEJ, MARYNARZU! [Wrzeszczy na karczmarza.] Ta tu panna chce, żebyś nalał mi kolejne piwo!}{}{}{}{}
+{68}{Tak, nalej mu jeszcze jedno. Mów dalej, Seadrick...}{}{5}{$$10}{75}{$$-10}
+{69}{Taaa! Ja kupić jeszcze jedno! Ooo! Ty mówić więcej! }{}{-4}{$$10}{75}{$$-10}
+{70}{Chętnie, Seadrick, ale widzisz, brakuje mi gotówki. Do widzenia...}{}{5}{$$-9}{0}{fl 121}
+{71}{Eee... nie mieć więcej piniondz, Seadrick! Musieć iść...}{}{-4}{$$-9}{0}{fl 121}
+{72}{Przykro mi, Seadrick. Starczy już tego dobrego. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{73}{Koniec już, Seadrick. Cześć.}{}{-4}{$$10}{0}{fl 121}
+{75}{Większość piratów twierdzi, że zna jakiś zakopany skarb. [Czknięcie.] Ale posłuchaj mnie, brachu! [Kolejna porcja piwa znika w jego gardle.] Stary Seadrick... [BEKNIĘCIE!] ...im wszystkim pokaże... [Znowu opróżnia kufel.] Aach! JESZCZE JEDNO, MARYNARZU!!!}{Większość piratów twierdzi, że zna jakiś zakopany skarb. [Czknięcie.] Ale posłuchaj mnie, panienko! [Kolejna porcja piwa znika w jego gardle.] Stary Seadrick... [BEKNIĘCIE!] ...im wszystkim pokaże... [Znowu opróżnia kufel.] Aach! JESZCZE JEDNO, MARYNARZU!!!}{}{}{}{lf4 1}
+{76}{[Kiwnij głową do karczmarza.]}{}{1}{$$10}{82}{$$-10}
+{77}{[Pokaż puste kieszenie, odchodząc.]}{}{1}{$$-9}{0}{fl 121}
+{78}{Dość już. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{79}{Mnie już nie obchodzić. Cześć.}{}{-4}{$$10}{0}{fl 121}
+{82}{[Czknięcie.] Widzisz, stary Seadrick ma coś, o czym nie wie żaden z tych parszywych wilków morskich. [Czknięcie.] Gdy znalazłem na plaży tę wielgachną kałamarnicę [Czknięcie!], znalazłem też coś jeszcze... [Wypija większość zawartości kufla. Reszta ląduje na jego koszuli.] MARYNARZU!!!}{[Czknięcie.] Widzisz, stary Seadrick ma coś, o czym nie wie żaden z tych parszywych wilków morskich. [Czknięcie.] Gdy znalazłem na plaży tę wielgachną kałamarnicę [Czknięcie!], znalazłem też coś jeszcze... [Wypija większość zawartości kufla. Reszta ląduje na jego koszuli.] MARYNARZU!!!}{}{}{}{}
+{83}{[Ponownie kiwnij głową do karczmarza.]}{}{1}{$$10}{89}{}
+{84}{Chętnie, Seadrick, ale zabrakło mi gotówki. Do widzenia...}{}{5}{$$-9}{0}{fl 121}
+{85}{Eee... nie mieć więcej piniondz, Seadrick! Musieć iść...}{}{-4}{$$-9}{0}{fl 121}
+{86}{Chyba już ci starczy, stary. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{87}{Starczyć już, Seadrick.}{}{-4}{$$10}{0}{fl 121}
+{89}{[Popija z kolejnego kufla.] Rozciąłem tę kałamarnicę nożem [Czknięcie!] i stary Seadrick znalazł całe mnóstwo rzeczy... [Czknięcie!] ...w tym mały, szczelnie zamknięty skórzany futerał... [Opróżnia kufel.] W futerale była mapa...}{[Popija z kolejnego kufla.] Rozciąłem tę kałamarnicę nożem [Czknięcie!] i stary Seadrick znalazł całe mnóstwo rzeczy... [Czknięcie!] ...w tym mały, szczelnie zamknięty skórzany futerał... [Opróżnia kufel.] W futerale była mapa...}{}{}{}{}
+{90}{Napij się jeszcze, Seadricku... I opowiedz mi o tej mapie!}{}{5}{$$10}{96}{$$-10}
+{91}{Ja kupić jeszcze jedna piwo, Seadrick, mój przyjacielu. Ty opowiedzieć o mapa!}{}{-4}{$$10}{96}{$$-10}
+{92}{Osuszyłeś nie tylko kufel, Seadrick. Muszę iść...}{}{5}{$$-9}{0}{fl 121}
+{93}{Ja nie mieć więcej pieniądz! Ja musieć iść!}{}{-4}{$$-9}{0}{fl 121}
+{94}{Lepiej znajdź sobie jakąś wygodną koję, Seadrick. Żegnam.}{}{5}{$$10}{0}{fl 121}
+{95}{Ty za pijany. Ja już iść, papa.}{}{-4}{$$10}{0}{fl 121}
+{96}{[Czknięcie.] Słony Seadrick nigdy się nie rozstaje ze swoją mapą... [Poklepuje wysłużony mieszek przy biodrze.] Wprawdzie nie czyta ani nie widzi najlepiej... [Beka smrodliwie.] Ale stary Seadrick nie potrzebuje oczu rybołowa, aby wiedzieć, co jest ważne w jego starej mapie! [Większość piwa wlewa sobie do gardła, a resztą oblewa mężczyznę za nim.]}{[Czknięcie.] Słony Seadrick nigdy się nie rozstaje ze swoją mapą... [Poklepuje wysłużony mieszek przy biodrze.] Wprawdzie nie czyta ani nie widzi najlepiej... [Beka smrodliwie.] Ale stary Seadrick nie potrzebuje oczu rybołowa, aby wiedzieć, co jest ważne w jego starej mapie! [Większość piwa wlewa sobie do gardła, a resztą oblewa mężczyznę za nim.]}{}{}{}{}
+{97}{Proszę mówić dalej.}{}{5}{}{100}{}
+{98}{Ty mówić więcej!}{}{-4}{}{100}{}
+{100}{[Czknięcie.] Może się zastanawiasz, brachu, dlaczego stary Słony Seadrick nigdy nie zdobył swego złota. [Zatacza się, patrząc na karczmarza.] Zaraz ci powiem, dlaczego nigdy... [BEKNIĘCIE!] ...nie zdobyłem tego cholernego złota... [Zatacza się. Widzisz, że zaraz straci przytomność.]}{[Czknięcie.] Może się zastanawiasz, panienko, dlaczego stary Słony Seadrick nigdy nie zdobył swego złota. [Zatacza się, patrząc na karczmarza.] Zaraz ci powiem, dlaczego nigdy... [BEKNIĘCIE!] ...nie zdobyłem tego cholernego złota... [Zatacza się. Widzisz, że zaraz straci przytomność.]}{}{}{}{}
+{101}{Interesujące. Proszę, mów dalej...}{}{5}{}{104}{}
+{102}{Więcej! Więcej!}{}{-4}{}{104}{}
+{104}{Widziałem na tej mapie, brachu, coś, od czego nawet taki stary wilk morski trzęsie portkami. [Słabo przyciąga cię do siebie.] Na mapie, brachu... [Szepcze.] ...widziałem znak złego oka samego Żylastego Pete'a! [Zamykają mu się oczy. Próbuje chwycić się kontuaru...]}{Widziałem na tej mapie, panienko, coś, od czego nawet taki stary wilk morski trzęsie portkami. [Słabo przyciąga cię do siebie.] Na mapie, panienko... [Szepcze.] ...widziałem znak złego oka samego Żylastego Pete'a! [Zamykają mu się oczy. Próbuje chwycić się kontuaru...]}{}{}{}{}
+{105}{Niesamowite...}{}{5}{}{151}{lf2 1}
+{106}{Eee... że co?}{}{-4}{}{151}{lf2 1}
+{121}{Spływaj, parszywy szczurze z zęzy!}{Spływaj, parszywy szczurze z zęzy!}{}{}{}{}
+{122}{[BEKNIĘCIE!]}{[BEKNIĘCIE!]}{}{}{}{}
+{123}{Nie mów potem, że stary Seadrick cię nie ostrzegał, szczurze z zęzy!}{Nie mów potem, że stary Seadrick cię nie ostrzegał, szczurze z zęzy!}{}{}{}{}
+{125}{Ha! Stary Jack Skellybone to był dopiero pirat, brachu! Wielki pirat, co pewnej nocy, zamroczony alkoholem, popełnił błąd pijaka... Stary Skelly sporo wypił i zaczął chwalić się swoimi morskimi przygodami! Plótł głupoty o tym i tamtym... Wrzeszczał i krzyczał, że to on jest największym piratem wszystkich mórz...}{Ha! Stary Jack Skellybone to był dopiero pirat, panno! Wielki pirat, co pewnej nocy, zamroczony alkoholem, popełnił błąd pijaka... Stary Skelly sporo wypił i zaczął chwalić się swoimi morskimi przygodami! Plótł głupoty o tym i tamtym... Wrzeszczał i krzyczał, że to on jest największym piratem wszystkich mórz...}{}{}{}{}
+{126}{[Słuchaj.]}{}{1}{}{128}{}
+{128}{Kapitan chwalił się bezwstydnie, a jego załoga pokładała się ze śmiechu, ale w końcu przeholował. Powiedział, że jest lepszy od samego Żylastego Pete'a! Jego załoga powinna mu była zamknąć gębę. Rozumiesz, chłopcze, jest jedna rzecz, o której się po prostu nie gada. Nawet ten tutaj stary pirat by się na to nie odważył. Gadaj i przechwalaj się, ile chcesz, ale w każdym dźwięku, który wydobywa się z twych słonych ust...}{Kapitan chwalił się bezwstydnie, a jego załoga pokładała się ze śmiechu, ale w końcu przeholował. Powiedział, że jest lepszy od samego Żylastego Pete'a! Jego załoga powinna mu była zamknąć gębę. Rozumiesz, panienko, jest jedna rzecz, o której się po prostu nie gada. Nawet ten tutaj stary pirat by się na to nie odważył. Gadaj i przechwalaj się, ile chcesz, ale w każdym dźwięku, który wydobywa się z twych słonych ust...}{}{}{}{}
+{129}{[Słuchaj.]}{}{1}{}{131}{}
+{131}{...przy każdym słowie, które wyłazi z twoich ust, brachu, pamiętaj: jedno imię wypowiedziane bez najwyższego szacunku, a będę się bał o twoją duszę. [Pochyla się ku tobie i rozgląda ostrożnie.] To imię to Żylasty Pete - wymawiaj je z szacunkiem! Stary Skellybone tego nie zrobił i cóż, tamtej nocy... Żylasty Pete złożył mu wizytę...}{...przy każdym słowie, które wyłazi z twoich ust, panienko, pamiętaj: jedno imię wypowiedziane bez najwyższego szacunku, a będę się bał o twoją duszę. [Pochyla się ku tobie i rozgląda ostrożnie.] To imię to Żylasty Pete - wymawiaj je z szacunkiem! Stary Skellybone tego nie zrobił i cóż, tamtej nocy... Żylasty Pete złożył mu wizytę...}{}{}{}{}
+{132}{[Słuchaj.]}{}{1}{}{134}{}
+{134}{Załoga Skelly'ego nie znała strachu... Nawet stary Edward Teach zdobywał pierwsze doświadczenia na jego łajbie. Jednak tamtej nocy nikt nie zmrużył oka. Gdy Skellybone stracił przytomność, załoga zamknęła go w kajucie... Lojalne wilki morskie zaryglowały drzwi, bojąc się o swego kapitana. A potem wachtowy dostrzegł mgłę na horyzoncie...}{Załoga Skelly'ego nie znała strachu... Nawet stary Edward Teach zdobywał pierwsze doświadczenia na jego łajbie. Jednak tamtej nocy nikt nie zmrużył oka. Gdy Skellybone stracił przytomność, załoga zamknęła go w kajucie... Lojalne wilki morskie zaryglowały drzwi, bojąc się o swego kapitana. A potem wachtowy dostrzegł mgłę na horyzoncie...}{}{}{}{}
+{135}{[Słuchaj.]}{}{1}{}{137}{}
+{137}{Marynarze ostro skręcili na sterburtę, ale w którąkolwiek stronę skręcali, mgła wciąż ich doganiała. Kiedy w końcu ich dopadła, usłyszeli potworny wrzask, jakby prosto z mrocznych czeluści piekła! Rzucili się do kajuty kapitana, bojąc się najgorszego... Drzwi nadal były zaryglowane. Usunęli rygle i powoli otworzyli drzwi...}{Marynarze ostro skręcili na sterburtę, ale w którąkolwiek stronę skręcali, mgła wciąż ich doganiała. Kiedy w końcu ich dopadła, usłyszeli potworny wrzask, jakby prosto z mrocznych czeluści piekła! Rzucili się do kajuty kapitana, bojąc się najgorszego... Drzwi nadal były zaryglowane. Usunęli rygle i powoli otworzyli drzwi...}{}{}{}{}
+{138}{[Słuchaj.]}{}{1}{}{140}{}
+{140}{Znaleźli kapitana leżącego pod ścianą, brachu. Jego flaki były rozpięte między sufitem a podłogą niczym pajęczyna, a między oczami miał wbity ociekający krwią sztylet! Na jego rękojeści widniał znak dobrze znany każdemu piratowi. Znak, który przypomina wszystkim, aby się pilnowali i wiedzieli, kogo należy szanować...}{Znaleźli kapitana leżącego pod ścianą, panienko. Jego flaki były rozpięte między sufitem a podłogą niczym pajęczyna, a między oczami miał wbity ociekający krwią sztylet! Na jego rękojeści widniał znak dobrze znany każdemu piratowi. Znak, który przypomina wszystkim, aby się pilnowali i wiedzieli, kogo należy szanować...}{}{}{}{}
+{141}{[Słuchaj.]}{}{1}{}{143}{}
+{143}{Znak kapitana Żylastego Pete'a, brachu! Złe oko! Może stary Skelly myślał, że Pete po niego nie przyjdzie, skoro nie żył wówczas od ponad dwustu lat... Ale żeby nie było żadnych nieporozumień, brachu. Okręt Żylastego Pete'a po dziś dzień pływa po morzach! Wszyscy żeglarze i piraci znają niepisane prawo i lepiej będzie dla ciebie, jeśli ty też będziesz go przestrzegać...}{Znak kapitana Żylastego Pete'a, panienko! Złe oko! Może stary Skelly myślał, że Pete po niego nie przyjdzie, skoro nie żył wówczas od ponad dwustu lat... Ale żeby nie było żadnych nieporozumień, panienko. Okręt Żylastego Pete'a po dziś dzień pływa po morzach! Wszyscy żeglarze i piraci znają niepisane prawo i lepiej będzie dla ciebie, jeśli ty też będziesz go przestrzegać...}{}{}{}{ru 2084, lf3 1}
+{144}{Niesamowita opowieść, proszę pana. Napijmy się.}{}{5}{}{47}{lf1 1}
+{145}{Uff! Musieć siem napić.}{}{-4}{}{47}{lf1 1}
+{146}{Musi pan żyć w strachu.}{}{5}{}{40}{lf1 1}
+{147}{Uff! Ty pewno się bać Śmierdzące Stopy!}{}{-4}{}{40}{lf1 1}
+{148}{Och, och, ależ się boję, stary głupcze. Idę stąd.}{}{5}{}{0}{fl 121}
+{149}{Ty gupi i twoja bajka też!}{}{-4}{}{0}{fl 121}
+{150}{}{}{}{}{}{}
+{151}{[Z trudem chwyta się kontuaru, przechylając się w przód.] Ożeż ty! Upiłeś mnie, cholerny diable morski! Zostaw mnie! Trzymaj łapy na widoku! Nie przyjmę już nigdy nic od takich, jak ty!}{[Z trudem chwyta się kontuaru, przechylając się w przód.] Ożeż ty! Upiłaś mnie, przeklęta morska diablico! Zostaw mnie! Trzymaj łapy na widoku! Nie przyjmę już nigdy nic od takich, jak ty!}{}{}{}{}
+{152}{Ależ, Seadricku! Wydawało mi się, że jesteśmy przyjaciółmi...!}{}{5}{}{}{fl 157}
+{153}{Dlaczego ty na mnie zły, Seadrick?}{}{-4}{}{}{fl 157}
+{154}{Nie pozwolę tak do siebie mówić staremu, skończonemu piratowi jak ty...}{}{5}{}{}{co, fl 156}
+{155}{Ty mnie złościć... Ja cię zabić...}{}{-4}{}{}{co, fl 156}
+{156}{Nikt tak nie mówi do Słonego Seadricka! Przebiję cię na wylot!}{Nikt tak nie mówi do Słonego Seadricka! Przebiję cię na wylot!}{}{}{}{}
+{157}{Wynoś się! Zostaw mnie i moją mapę w spokoju!}{Wynoś się! Zostaw mnie i moją mapę w spokoju!}{}{}{}{}
+

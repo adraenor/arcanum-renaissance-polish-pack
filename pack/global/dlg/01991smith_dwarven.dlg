@@ -1,0 +1,65 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:12, 2}{}{1}{}{29}{}
+{4}{Jakimi towarami tutaj handlujesz?}{}{5}{}{41}{}
+{5}{Uch... Co tu mieć?}{}{-4}{}{41}{}
+{6}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{7}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{8}{E:}{}{1}{}{0}{}
+{9}{[Przygląda ci się uważnie.] Stój, magu! Widzę, że jesteś potężny. Nie pozwalam takim jak ty wchodzić do mojego sklepu. Zbyt ciężko pracowałem, aby pozwolić, by moje kunsztowne towary zostały zniszczone przez twoją chaotyczną aurę.}{[Przygląda ci się uważnie.] Stój, czarodziejko! Widzę, że jesteś potężna. Nie pozwalam takim jak ty wchodzić do mojego sklepu. Zbyt ciężko pracowałem, aby pozwolić, by moje kunsztowne towary zostały zniszczone przez twoją chaotyczną aurę. }{}{}{}{lf1 1}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Dobrze cię znowu widzieć. Co mogę dziś dla ciebie zrobić?}{Dobrze cię znowu widzieć. Co mogę dziś dla ciebie zrobić?}{}{}{}{}
+{16}{T:12, 2}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{19}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{20}{E:}{}{1}{}{0}{}
+{21}{Wygląda pan na niezwykle uzdolnionego znawcę techniki. Zaszczyt pana poznać. Czy mogę coś dla pana zrobić?}{Wygląda pani na niezwykle uzdolnioną znawczynię techniki. Zaszczyt panią poznać. Czy mogę coś dla pani zrobić?}{}{}{}{}
+{22}{T:12, 2}{}{1}{}{29}{}
+{23}{Jakimi towarami tutaj handlujesz?}{}{5}{}{41}{}
+{24}{Uch... Co tu mieć?}{}{-4}{}{41}{}
+{25}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{26}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{27}{B:}{}{1}{}{29}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{30}{T:12, 2}{}{1}{}{29}{}
+{31}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{32}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{33}{B:}{}{1}{}{29}{}
+{34}{Gdzie mogę znaleźć instruktora, który wyszkoli mnie do poziomu eksperckiego w walce wręcz?}{}{5}{tr2 1, tr2 -1}{61}{}
+{35}{Gdzie ekspert w walka-ręcz? Żeby mnie nauczyć?}{}{-4}{tr2 1, tr2 -1}{61}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{}{}{}{}{}{}
+{38}{}{}{}{}{}{}
+{39}{}{}{}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{Wyrabiam znakomite zbroje i broń według najwyższych krasnoludzkich standardów. Rozejrzyj się... Jestem pewien, że jakość moich towarów zrobi na tobie wrażenie.}{Wyrabiam znakomite zbroje i broń według najwyższych krasnoludzkich standardów. Rozejrzyj się... Jestem pewien, że jakość moich towarów zrobi na tobie wrażenie.}{}{}{}{}
+{42}{T:12, 2}{}{1}{}{29}{}
+{43}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{44}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{45}{B:}{}{1}{}{29}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Czego teraz chcesz, @pcname@?}{Czego teraz chcesz, @pcname@?}{}{}{}{}
+{48}{T:12, 2}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{50}{Czy możesz mi coś naprawić?}{}{5}{}{0}{ri}
+{51}{Uch... Ty naprawiać cóś?}{}{-4}{}{0}{ri}
+{52}{E:}{}{1}{}{0}{}
+{53}{Stój! Tu są delikatne urządzenia technologiczne! Usuń się z mojego sklepu! Natychmiast!}{Stój! Tu są delikatne urządzenia technologiczne! Usuń się z mojego sklepu! Natychmiast!}{}{}{}{lf2 1}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Czy chcesz mnie zrujnować? Opuść mój sklep, magu!}{Czy chcesz mnie zrujnować? Opuść mój sklep, czarodziejko!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}
+{61}{Eksperta w walce wręcz możesz poszukać w Czarnokorzeniu lub na Wyspie Rozpaczy.}{Eksperta w walce wręcz możesz poszukać w Czarnokorzeniu lub na Wyspie Rozpaczy.}{}{}{}{ru 2179}
+{62}{Dziękuję.}{}{5}{}{29}{}
+{63}{Dzięki.}{}{-4}{}{29}{}
+{64}{E:}{}{1}{}{0}{}
+

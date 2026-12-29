@@ -1,0 +1,23 @@
+{1}{Cześć, koleżko. Dziwne sobie wybrałeś miejsce na spacery. Będziesz miał coś przeciwko, jeżeli zapytam cię, co tu robisz?}{Cześć, panienko. Dziwne sobie wybrałaś miejsce na spacery. Będziesz miała coś przeciwko, jeżeli zapytam cię, co tu robisz?}{}{}{}{}
+{2}{Tak. Przychodzę tu, by was zabić...}{}{5}{gf2159 1}{15}{}
+{3}{Właściwie, to może mam dla was propozycję interesu...}{}{5}{gf2159 1, al -500}{11}{}
+{4}{Uch... po prostu spaceruję sobie po Bagnach dla odprężenia...}{}{5}{gf2159 1}{7}{}
+{7}{Nikt, koleżko, nie spaceruje po Mrocznych Bagnach dla odprężenia. No dalej, wyduś to z siebie wreszcie, albo będziesz miał ze mną do czynienia...}{Nikt, panienko, nie spaceruje po Mrocznych Bagnach dla odprężenia. No dalej, wyduś to z siebie wreszcie, albo będziesz miała ze mną do czynienia...}{}{}{}{}
+{8}{Skoro tak się upierasz... jestem tu, by was zabić...}{}{5}{}{15}{}
+{11}{Poważnie? A co to za propozycja?}{Poważnie? A co to za propozycja?}{}{}{}{}
+{12}{Wiem, gdzie znajduje się obóz Bedokaan...}{}{5}{}{25}{}
+{15}{Więc to tak? [Przygląda ci się nieufnie, dając znaki swoim towarzyszom.] Czy mogę zapytać, dlaczego?}{Więc to tak? [Przygląda ci się nieufnie, dając znaki swoim towarzyszom.] Czy mogę zapytać, dlaczego?}{}{}{}{}
+{16}{Przysłali mnie tu Bedokaan...}{}{5}{}{18}{}
+{18}{Ha! Mamy tu, chłopcy, cholernego wielbiciela jaszczurek! Myślałem, że takich jak ty można spotkać tylko w dużych miastach, gdzie płaczą nad biednymi jaszczurami, podczas gdy sami noszą buty zrobione z ich bezwartościowych skór...}{Ha! Mamy tu, chłopcy, cholerną wielbicielkę jaszczurek! Myślałem, że takie jak ty można spotkać tylko w dużych miastach, gdzie płaczą nad biednymi jaszczurami, podczas gdy same noszą buty zrobione z ich bezwartościowych skór...}{}{}{}{}
+{19}{Śmiałe ostatnie słowa, morderco. Szykuj się na śmierć...}{}{5}{}{21}{}
+{21}{[Śmieje się ponownie, jeszcze głośniej.] Słuchaj, koleżko. Mam lepszy pomysł... Może powiesz mi, gdzie znajdę te jaszczurki, a zapłacę ci niezłą sumkę... co powiesz na tysiąc sztuk złota?}{[Śmieje się ponownie, jeszcze głośniej.] Słuchaj, panienko. Mam lepszy pomysł... Może powiesz mi, gdzie znajdę te jaszczurki, a zapłacę ci niezłą sumkę... co powiesz na tysiąc sztuk złota?}{}{}{}{}
+{22}{Chyba żartujesz. Rozłupię ci czaszkę za sam pomysł...}{}{5}{}{}{co, fl 33}
+{23}{Hmm. Ciekawa propozycja... jakie są jej szczegóły?}{}{5}{}{25}{}
+{25}{Ha... wiedziałem, że znajdziemy wspólny język. Nazywam się Robert Milton. Podaj mi położenie obozu jaszczurek i spotkajmy się na miejscu. Jeżeli wszystkie jaszczurki będą tam, zapłacę ci tysiąc sztuk złota... co ty na to, koleżko?}{Ha... wiedziałem, że znajdziemy wspólny język. Podaj mi położenie obozu jaszczurek i spotkajmy się na miejscu. Jeżeli wszystkie jaszczurki będą tam, zapłacę ci tysiąc sztuk złota... co ty na to, panienko?}{}{}{}{}
+{26}{Umowa stoi, Robercie. Są tutaj... [Pokaż mu miejsce na mapie.]}{}{5}{}{29}{qu1079 6, qu1080 6}
+{27}{Milton, ty durny sukinsynu. Nigdy nie zdradzę Bedokaan!}{}{5}{}{}{co, fl 33}
+{29}{Doskonale. Spotkamy się tam... jeżeli naprawdę tam są, to zarobisz całkiem przyzwoitą sumkę...}{Doskonale. Spotkamy się tam... jeżeli naprawdę tam są, to zarobisz całkiem przyzwoitą sumkę...}{}{}{}{lf1 1}
+{30}{E:}{}{5}{}{-5}{}
+{33}{Ha! Ciebie też obedrzemy ze skóry, koleżko! Brać go, chłopcy!}{Ha! Ciebie też obedrzemy ze skóry, panienko! Brać ją, chłopcy!}{}{}{}{}
+{34}{}{}{}{}{}{}
+

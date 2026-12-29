@@ -1,0 +1,125 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę spytać, kim jesteś?}{}{5}{re 41, me 0}{38}{}
+{3}{Przepraszam, zacny kowalu? Czy tak należy traktować obcych?}{}{5}{re -40, me 0}{17}{}
+{4}{Witaj, Richardzie. Masz chwilkę czasu?}{}{5}{re 41, me 1}{43}{}
+{5}{Panie Leeks! Co z mojego zachowania cię uraziło?}{}{5}{re -40, me 1}{17}{}
+{6}{Mam ochotę rozłupać ci czaszkę, kowalu. Radzę ci przeprosić.}{}{5}{re -40}{29}{}
+{12}{Cześć! Ja nie bystrość. Kto ty?}{}{-4}{me 0}{38}{}
+{13}{Cześć Leeks! Ja mieć pytania!}{}{-4}{me 1}{43}{}
+{14}{E:}{}{-4}{}{0}{}
+{17}{Przykro mi, ale chyba zaczynam cię nie lubić. Lepiej będzie jeśli wrócisz skąd przychodzisz...}{Przykro mi, ale chyba zaczynam cię nie lubić. Lepiej będzie jeśli wrócisz skąd przychodzisz...}{}{}{}{}
+{18}{Z pewnością takie rozsądne osoby jak my nie muszą ze sobą rozmawiać w ten sposób...}{1}{5}{}{22}{re +10}
+{19}{Proszę, szanowny panie, czy nie możemy rozmawiać jak równy z równym?}{0}{5}{}{22}{re +10}
+{20}{Brakuje ci manier. A mnie cierpliwości...}{}{5}{}{29}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Tak... chyba się co do ciebie pomyliłem. Może porozmawiamy przez chwilę?}{Tak... chyba się co do ciebie pomyliłem. Może porozmawiamy przez chwilę?}{}{}{}{}
+{23}{Z przyjemnością. Czy mogę spytać kim jesteś?}{}{5}{me 0}{38}{}
+{24}{Byłoby miło. Richardzie, masz chwilkę czasu?}{}{5}{me 1}{43}{}
+{25}{E:}{}{5}{}{0}{}
+{29}{[Kowal podchodzi bliżej do ciebie, marszcząc brwi.] A więc to tak, chłopcze? Lepiej zawrzyj gębę na kłódkę. Porządni z nas ludzie tu, w Stillwater, ale nie zawaham się spuścić ci manto, jeśli uznam, że tego potrzebujesz...}{[Kowal podchodzi bliżej do ciebie, marszcząc brwi.] A więc to tak, panienko? Lepiej zawrzyj gębę na kłódkę. Porządni z nas ludzie tu, w Stillwater, ale nie zawaham się spuścić ci manto, jeśli uznam, że tego potrzebujesz...}{}{}{}{}
+{30}{To chyba nie będzie konieczne. Przyjmij proszę moje przeprosiny...}{}{5}{}{22}{re +10}
+{31}{Twoje maniery są dowodem twojego wsiórskiego wychowania...}{}{5}{}{}{co, fl 34}
+{32}{E:}{}{5}{}{0}{}
+{34}{Przykro mi, chłopcze, że muszę to zrobić, ale to dla twojego dobra...}{Przykro mi, panienko, że muszę to zrobić, ale to dla twojego dobra...}{}{}{}{}
+{38}{Cześć. Jestem Richard Leeks, kowal ze Stillwater. W czym mogę ci pomóc?}{Cześć. Jestem Richard Leeks, kowal ze Stillwater. W czym mogę ci pomóc?}{}{}{}{}
+{39}{Witaj Richardzie. Czy mogę zadać ci parę pytań...?}{}{5}{}{43}{}
+{41}{Witać Leeks! Mieć pytania!}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{44}{Richardzie, jakie usługi oferujesz?}{}{5}{}{171}{}
+{45}{Opowiedz mi o Stillwater...}{}{5}{qu1096 0, lf1 0}{67}{}
+{48}{Może uda mi się zajrzeć do twojego przyjaciela, czarodzieja...}{}{5}{qu1096 1, lf1 0}{128}{}
+{49}{Jeszcze nie udało mi się znaleźć twojego przyjaciela, czarodzieja...}{}{5}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{50}{Udało mi się znaleźć Cyrusa... został napadnięty przez wyjątkowo nieprzyjemnego ogra...}{}{5}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{51}{Udało mi się go znaleźć, ale on umarł... [Opowiedz mu, co się stało.]}{}{5}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{53}{Potrzebować troche us-sługa...}{}{-4}{}{171}{}
+{54}{Mieć jakaś praca, Richard?}{}{-4}{qu1096 0, lf1 0}{181}{}
+{55}{Uch... może ja szukać magik!}{}{-4}{qu1096 1, lf1 0}{181}{}
+{56}{Jeszcze nie znaleźć czarnodziej...}{}{-4}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{57}{Znaleźć magik! On być ze zły, zły oger...}{}{-4}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{58}{Znaleźć magik! Ale on nie żyć, teraz... [Opowiedz mu, co się stało.]}{}{-4}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Czy mogę w czymś jeszcze ci pomóc?}{Czy mogę w czymś jeszcze ci pomóc?}{}{}{}{}
+{61}{K:}{}{1}{}{43}{}
+{62}{Nadal potrzebuję twoich usług...}{}{5}{}{171}{}
+{65}{Potrzebować dalej us-sługa...}{}{-4}{}{171}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{Stillwater? Och, to tylko małe miasto. Kiedyś było naprawdę czymś, kiedy Bates stworzył swoją pierwszą maszynę parową... ludzie myśleli, że będziemy tak duzi jak Tarant! Ale, jak widzisz, nic się nie zmieniło... parę sklepów, kilku ludzi. W sumie małe, ciche miasteczko...}{Stillwater? Och, to tylko małe miasto. Kiedyś było naprawdę czymś, kiedy Bates stworzył swoją pierwszą maszynę parową... ludzie myśleli, że będziemy tak duzi jak Tarant! Ale, jak widzisz, nic się nie zmieniło... parę sklepów, kilku ludzi. W sumie małe, ciche miasteczko...}{}{}{}{}
+{68}{Czy jest tu coś wartego zobaczenia?}{}{5}{}{72}{}
+{69}{K:}{}{5}{}{43}{}
+{70}{E:}{}{5}{}{0}{}
+{72}{Niezbyt dużo. Jeżeli szukasz postoju, mamy gospodę i tawernę. Pomijając dobrze zrobioną broń [Wskazuje na swoje wyroby, uśmiechając się.] naszym największym powodem do dumy jest Gigant ze Stillwater. Och... i przypuszczam, że niektórzy mogą uznać Kult Geshtianny za nieco dziwny...}{Niezbyt dużo. Jeżeli szukasz postoju, mamy gospodę i tawernę. Pomijając dobrze zrobioną broń [Wskazuje na swoje wyroby, uśmiechając się.] naszym największym powodem do dumy jest Gigant ze Stillwater. Och... i przypuszczam, że niektórzy mogą uznać Kult Geshtianny za nieco dziwny...}{}{}{}{gf2197 1}
+{73}{Co jest wyjątkowego w produkowanej tu broni?}{}{5}{}{78}{}
+{74}{Co to jest Gigant ze Stillwater?}{}{5}{}{87}{}
+{75}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{Handlujemy dużo z krasnoludami... mają najlepszą rudę mithrilu w Arcanum, z której powstaje dobrze wyważona broń, zdolna też utrzymywać potężne zaklęcia. Moja rodzina od 400 lat wyrabia w Stillwater miecze. Nie chcę się rozwodzić, chłopcze, ale jeżeli ktoś w tej krainie wie o wykuwaniu mieczy więcej ode mnie, będę bardzo zdziwiony...}{Handlujemy dużo z krasnoludami... mają najlepszą rudę w Arcanum, z której powstaje dobrze wyważona broń. Moja rodzina od 400 lat wyrabia w Stillwater miecze. Nie chcę się rozwodzić, panienko, ale jeżeli ktoś w tej krainie wie o wykuwaniu mieczy więcej ode mnie, będę bardzo zdziwiony...}{}{}{}{}
+{79}{Trochę jesteś zarozumiały, nie sądzisz?}{}{5}{ch 16, lf2 0}{106}{re +10, lf2 1}
+{80}{Trochę jesteś zarozumiały, nie sądzisz?}{}{5}{ch -15, lf2 0}{98}{re -5, lf2 1}
+{81}{Czy sam też zaklinasz broń?}{}{5}{lf3 0, qb1096 4}{119}{}
+{82}{Czy sam też zaklinasz broń?}{}{5}{lf3 1, qb1096 4}{113}{}
+{83}{Wspomniałeś o Gigancie ze Stillwater...?}{}{5}{}{87}{}
+{84}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{85}{E:}{}{5}{}{0}{}
+{87}{Gigant ze Stillwater? Och... to właściwie tylko lokalna legenda. Ludzie od lat widują tego potwora w całym kraju, ale jak dla mnie to stek bzdur. Jeśli chcesz się czegoś więcej o nim dowiedzieć, mieszka tu człowiek nazwiskiem Stanley Hippington, który może ci o nim opowiedzieć...}{Gigant ze Stillwater? Och... to właściwie tylko lokalna legenda. Ludzie od lat widują tego potwora w całym kraju, ale jak dla mnie to stek bzdur. Jeśli chcesz się czegoś więcej o nim dowiedzieć, mieszka tu człowiek nazwiskiem Stanley Hippington, który może ci o nim opowiedzieć...}{}{}{}{}
+{88}{Powiedziałeś, że część broni jest zaczarowana... sam to robisz?}{}{5}{}{119}{}
+{89}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{90}{E:}{}{5}{}{0}{}
+{93}{Kult? Och, to jedna z tych nowych religii, które pojawiają się wszędzie jak grzyby po deszczu. Wielbią jakąś boginię płodności, urządzają wielkie festiwale... ogólnie są dość uciążliwi. Jak dla mnie - poganie. Ale jeśli masz pytania na ten temat, możesz porozmawiać z Brigitte... jest w tym kulcie kapłanką wysokiej rangi...}{Kult? Och, to jedna z tych nowych religii, które pojawiają się wszędzie jak grzyby po deszczu. Wielbią jakąś boginię płodności, urządzają wielkie festiwale... ogólnie są dość uciążliwi. Jak dla mnie - poganie. Ale jeśli masz pytania na ten temat, możesz porozmawiać z Brigitte... jest w tym kulcie kapłanką wysokiej rangi...}{}{}{}{}
+{94}{Wspomniałeś o Gigancie ze Stillwater...?}{}{5}{}{87}{}
+{95}{Co jest wyjątkowego w produkowanej tu broni?}{}{5}{}{78}{}
+{96}{E:}{}{5}{}{0}{}
+{98}{[Jego twarz przybiera surowy wyraz.] Kwestionujesz moje umiejętności, chłopcze? Lepiej przemyśl te słowa... bronią władam tak samo dobrze, jak ją wyrabiam...}{[Jego twarz przybiera surowy wyraz.] Kwestionujesz moje umiejętności, panienko? Lepiej przemyśl te słowa... bronią władam tak samo dobrze, jak ją wyrabiam...}{}{}{}{}
+{99}{Wybacz mi. Czy sam też zaklinasz broń?}{}{5}{lf3 0, qb1096 4}{119}{re +5}
+{100}{Wybacz mi. Czy sam też zaklinasz broń?}{}{5}{lf3 1, qb1096 4}{113}{re +5}
+{101}{Przyjmij, proszę, moje przeprosiny. A co z Gigantem ze Stillwater...?}{}{5}{}{87}{re +5}
+{102}{Przepraszam pana. Czym jest Kult Geshtianny?}{}{5}{}{93}{re +5}
+{103}{Pewnie mieczem władasz nie lepiej, niż wyrabiasz tę marną broń...}{}{5}{}{}{co, fl 34}
+{104}{E:}{}{5}{}{0}{}
+{106}{[Jego twarz surowieje, ale potem się uśmiecha.] Niewielu jest ludzi, którzy mogliby tak do mnie powiedzieć bez bójki, ale ty jesteś z innej gliny... czasem człowiek potrzebuje przypomnienia, że trochę przesadza z zarozumiałością. Dziękuję, przyjacielu...}{[Jego twarz surowieje, ale potem się uśmiecha.] Niewielu jest ludzi, którzy mogliby tak do mnie powiedzieć bez bójki, ale ty jesteś z innej gliny... czasem człowiek potrzebuje przypomnienia, że trochę przesadza z zarozumiałością. Dziękuję, przyjaciółko...}{}{}{}{}
+{107}{Czy sam też zaklinasz broń?}{}{5}{lf3 0, qb1096 4}{119}{}
+{108}{Czy sam też zaklinasz broń?}{}{5}{lf3 1, qb1096 4}{113}{}
+{109}{Wspomniałeś o Gigancie ze Stillwater...?}{}{5}{}{87}{}
+{110}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{111}{E:}{}{5}{}{0}{}
+{113}{Już ci mówiłem... mój przyjaciel Cyrus zaklina dla mnie broń. Jednak od paru ładnych dni nie miałem od niego żadnych wieści... [Wygląda na zmartwionego.]}{Już ci mówiłem... mój przyjaciel Cyrus zaklina dla mnie broń. Jednak od paru ładnych dni nie miałem od niego żadnych wieści... [Wygląda na zmartwionego.]}{}{}{}{}
+{114}{Może uda mi się sprawdzić, co u niego, w twoim imieniu...}{}{5}{qb1096 1}{128}{}
+{115}{Wspomniałeś o Gigancie ze Stillwater...?}{}{5}{}{87}{}
+{116}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{117}{E:}{}{5}{}{0}{}
+{119}{Nie... jest tu lokalny czarodziej, który to dla mnie robi... jest upartym dziwakiem, ale dobrze się dogadujemy. Nazywa się Cyrus. On zaklina dla mnie broń, a ja zaglądam do niego od czasu do czasu i dokonuję napraw w jego domu, kiedy zajdzie potrzeba. Jak o tym pomyśleć... jaki mamy dzisiaj dzień...?}{Nie... jest tu lokalny czarodziej, który to dla mnie robi... jest upartym dziwakiem, ale dobrze się dogadujemy. Nazywa się Cyrus. On zaklina dla mnie broń, a ja zaglądam do niego od czasu do czasu i dokonuję napraw w jego domu, kiedy zajdzie potrzeba. Jak o tym pomyśleć... jaki mamy dzisiaj dzień...?}{}{}{}{}
+{120}{[Powiedz mu.]}{}{5}{}{122}{}
+{122}{To dziwne. Cyrus miał wczoraj do mnie wpaść. Nie miałem czasu sprawdzić co u niego, a dzisiaj jestem wyjątkowo zajęty w związku z zamówieniem od Kaladońskiej Straży. [Richard wygląda na zmartwionego.] Mam nadzieję, że wszystko u niego w porządku...}{To dziwne. Cyrus miał wczoraj do mnie wpaść. Nie miałem czasu sprawdzić co u niego, a dzisiaj jestem wyjątkowo zajęty w związku z zamówieniem od Kaladońskiej Straży. [Richard wygląda na zmartwionego.] Mam nadzieję, że wszystko u niego w porządku...}{}{}{}{lf3 1}
+{123}{Może uda mi się sprawdzić, co u niego, w twoim imieniu...}{}{5}{}{128}{}
+{124}{Wspomniałeś o Gigancie ze Stillwater...?}{}{5}{}{87}{}
+{125}{Czym jest Kult Geshtianny?}{}{5}{}{93}{}
+{126}{E:}{}{5}{}{0}{}
+{128}{Hmm. Tak, wydajesz się godzien zaufania. Mógłbyś sprawdzić, czy nic mu się nie stało? A kiedy będziesz z nim rozmawiał, powiedz mu, że potrzebuję jego usług jak najszybciej... tę dostawę trzeba wysłać przed końcem tygodnia. Jeśli to zrobisz, myślę, że znajdę dla ciebie dodatkowe Ostrze ze Stillwater. Co ty na to, przyjacielu?}{Hmm. Tak, wydajesz się godna zaufania. Mogłabyś sprawdzić, czy nic mu się nie stało? A kiedy będziesz z nim rozmawiała, powiedz mu, że potrzebuję jego usług jak najszybciej... tę dostawę trzeba wysłać przed końcem tygodnia. Jeśli to zrobisz, myślę, że znajdę dla ciebie dodatkowe Ostrze ze Stillwater. Co ty na to, przyjaciółko?}{}{}{}{qu1096 1}
+{129}{To uczciwa wymiana. Zgoda.}{}{5}{}{135}{qu1096 2}
+{130}{Zastanowię się nad tym. Mam jeszcze parę pytań...}{}{5}{}{43}{}
+{131}{Udało mi się go już uwolnić... został schwytany przez ogra...}{}{5}{gf2198 1, gf2199 0}{146}{}
+{132}{Udało mi się go znaleźć, ale on umarł... [Opowiedz mu, co się stało.]}{}{5}{gf2198 1, gf2199 1}{165}{}
+{133}{E:}{}{5}{}{0}{}
+{135}{Dziękuję ci, nieznajomy. Jego dom leży na północny zachód stąd... po prostu idź ścieżką za miasto. Kiedy upewnisz się, że stary czarodziej jest cały i zdrowy, wróć do mnie...}{Dziękuję ci, nieznajoma. Jego dom leży na północny zachód stąd... po prostu idź ścieżką za miasto. Kiedy upewnisz się, że stary czarodziej jest cały i zdrowy, wróć do mnie...}{}{}{}{}
+{136}{K:}{}{1}{}{43}{}
+{137}{E:}{}{1}{}{0}{}
+{141}{Rozumiem. Mam nadzieję, że szybko uda ci się dowiedzieć co się z nim stało...}{Rozumiem. Mam nadzieję, że niedługo czegoś się dowiesz...}{}{}{}{}
+{142}{K:}{}{1}{}{43}{}
+{143}{E:}{}{1}{}{0}{}
+{146}{Naprawdę? Pewnie mówisz o starym Drogu Czarnym Kle... od dawna mieszka na wzgórzach, ale zwykle tylko szczerzy kły, a nie gryzie... tym razem najwyraźniej głód wziął nad nim górę. Dobra robota, przyjacielu! Oto ostrze, które ci obiecałem. [Podaje ci je.] Do widzenia...}{Naprawdę? Pewnie mówisz o starym Drogu Czarnym Kle... od dawna mieszka na wzgórzach, ale zwykle tylko szczerzy kły, a nie gryzie... tym razem najwyraźniej głód wziął nad nim górę. Dobra robota, przyjaciółko! Oto ostrze, które ci obiecałem. [Podaje ci je.] Do widzenia...}{}{}{}{qu1096 4, lf1 1, in -2018}
+{147}{K:}{}{1}{}{43}{}
+{148}{E:}{}{1}{}{0}{}
+{165}{[Wygląda na przygnębionego.] Ojej. To musiał być stary Drog Czarny Kieł. Ten ogr od lat mieszka na wzgórzach, ale nigdy nikomu nie przeszkadzał. Pewnie jego żołądek w końcu z nim wygrał. Dziękuję za próbę, przyjacielu. Obawiam się, że jednak nie dostaniesz tego ostrza...}{[Wygląda na przygnębionego.] Ojej. To musiał być stary Drog Czarny Kieł. Ten ogr od lat mieszka na wzgórzach, ale nigdy nikomu nie przeszkadzał. Pewnie jego żołądek w końcu z nim wygrał. Dziękuję za próbę, przyjaciółko. Obawiam się, że jednak nie dostaniesz tego ostrza...}{}{}{}{qu1096 6, lf1 1}
+{166}{K:}{}{1}{}{43}{}
+{167}{E:}{}{1}{}{0}{}
+{171}{Jakich usług potrzebujesz?}{Jakich usług potrzebujesz?}{}{}{}{}
+{172}{Czy mógłbyś coś dla mnie naprawić?}{}{5}{}{}{ri}
+{173}{Ty naprawić coś dla mnie?}{}{-4}{}{}{ri}
+{174}{T: 12}{}{1}{}{60}{}
+{175}{B:}{}{1}{}{60}{}
+{176}{R: $10, 1090-1099}{}{1}{}{60}{}
+{177}{E:}{}{1}{}{0}{}
+{181}{Cóż, proszę pana, muszę być szczery... spotkałem już robale błotne mądrzejsze od pana... ale może mógłby pan coś dla mnie zrobić. Wyrabiam w Stillwater miecze i mam starego przyjaciela czarodzieja, który je dla mnie zaklina. Nie widziałem Cyrusa od paru dni... gdyby mógł pan zajrzeć do niego i sprawdzić, czy wszystko w porządku, z przyjemnością podarowałbym panu dobre Ostrze ze Stillwater...}{Cóż, proszę pani, muszę być szczery... spotkałem już robale błotne mądrzejsze od pani... ale może mogłaby pani coś dla mnie zrobić. Wyrabiam w Stillwater miecze i mam starego przyjaciela czarodzieja, który je dla mnie zaklina. Nie widziałem Cyrusa od paru dni... gdyby mogła pani zajrzeć do niego i sprawdzić, czy wszystko w porządku, z przyjemnością podarowałbym pani dobre Ostrze ze Stillwater...}{}{}{}{qu10961 }
+{182}{Dobra! Ja iść szukać czarnodziej!}{}{-4}{}{135}{qu1096 2}
+{183}{Może to zrobić. Ma więcej pytania!}{}{-4}{}{43}{}
+

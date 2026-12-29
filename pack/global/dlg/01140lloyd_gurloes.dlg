@@ -1,0 +1,113 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Czy mogę spytać, kim pan jest?}{}{5}{re 36, me 0,  lf2 0}{33}{}
+{3}{Słucham pana? Czy tak zwracają się do siebie rozsądne osoby?}{1}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{4}{Przepraszam, szanowny panie? Czy nie moglibyśmy rozmawiać jak równy z równym?}{0}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{5}{W czym problem, Lloyd? Nie możemy się zachowywać rozsądnie?}{}{5}{re -35, me 1, lf2 0}{17}{re +10}
+{6}{Twój ton domaga się lania, kowalu.}{}{5}{re -35, lf2 0}{24}{re -10}
+{7}{Witaj, Lloyd. Możesz mi poświęcić kilka chwil?}{}{5}{me 1, lf2 0}{38}{}
+{8}{Cześć, Lloyd... Jestem tu po swój sztylet...}{}{5}{lf2 1, gf2069 0, lf3 0}{92}{}
+{9}{Cześć, Lloyd... Jestem tu po swój sztylet...}{}{5}{lf2 1, gf2069 1, lf3 0}{-5}{}
+{10}{K:}{}{5}{lf3 1}{38}{}
+{12}{Cześć! Ja przygłup! Kto ty?}{}{-4}{me 0}{33}{}
+{13}{Cześć Furtoes! Mam pytania...!}{}{-4}{me 1}{38}{}
+{14}{Cześć Furtoes! Masz mój sztylet?}{}{-4}{lf2 1, gf2069 0, lf3 0}{92}{}
+{15}{Cześć Furtoes! Masz mój sztylet?}{}{-4}{lf2 1, gf2069 1, lf3 0}{-5}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{[Zdaje się ponownie rozważać swe słowa.] Proszę wybaczyć mój wybuch. Czasem mówię szybciej, niż myślę...}{[Zdaje się ponownie rozważać swe słowa.] Proszę wybaczyć mój wybuch. Czasem mówię szybciej, niż myślę...}{}{}{}{}
+{18}{To już za nami... Kim jesteś?}{}{5}{me 0}{33}{}
+{19}{Dobrze, Lloyd. Masz chwilę?}{}{5}{me 1}{38}{}
+{20}{E:}{}{5}{}{0}{}
+{24}{[Kowal zaciera ręce, napinając grube mięśnie ramion.] Szukasz bójki, co? Trafiłeś we właściwe miejsce, chłopcze.}{[Kowal zaciera ręce, napinając grube mięśnie ramion.] Nie mam zwyczaju bić kobiet, ale niewiele znam takich, które same się o to proszą...}{}{}{}{}
+{25}{Twoje groźne pozy są żałosne, robolu.}{}{5}{}{}{co, fl 29}
+{26}{Najmocniej przepraszam. Może zaczniemy od nowa?}{}{5}{}{17}{re +15}
+{27}{E:}{}{5}{}{0}{}
+{29}{Sam się o to prosiłeś, chłopcze...}{Sama się o to prosiłaś, dziewczyno...}{}{}{}{}
+{33}{Witam. Nazywam się Lloyd Gurloes i jestem miejscowym kowalem. W czym mogę dziś pomóc?}{Witam. Nazywam się Lloyd Gurloes i jestem miejscowym kowalem. W czym mogę dziś pomóc?}{}{}{}{}
+{34}{Miło mi cię poznać, Lloyd. Czy mogę zadać kilka pytań...?}{}{5}{}{38}{}
+{36}{Cześć Furtoes! Pytania!}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{W czym mogę ci pomóc?}{W czym mogę ci pomóc?}{}{}{}{}
+{39}{Lloyd, jakie usługi oferujesz?}{}{5}{}{107}{}
+{40}{Jak idą interesy?}{}{5}{qu1036 0, rp-1047}{62}{}
+{41}{Mam zamiar pomówić o twojej ofercie...}{}{5}{qu1036 1}{73}{}
+{42}{Wciąż szukam rudy...}{}{5}{qu1036 2, ni 5622}{84}{}
+{43}{Mam twoją rudę... Proszę...}{}{5}{qu1036 2, in 5622}{89}{in 5622}
+{45}{Potrzebuję u-u-usłu-u-g...}{}{-4}{}{107}{}
+{46}{Masz jakomś robote, Furtoes?}{}{-4}{qu1036 0}{125}{}
+{47}{Ja chcieć znaleźć ruda, Furtoes!}{}{-4}{qu1036 1}{125}{}
+{48}{Wciąż szukać ruda, Furtoes!...}{}{-4}{qu1036 2, ni 5622}{84}{}
+{49}{Ja przynieść ruda! Oto ona!}{}{-4}{qu1036 2, in 5622}{89}{in 5622}
+{50}{E:}{}{1}{}{0}{}
+{51}{Czy mogę ci jeszcze w czymś pomóc?}{Czy mogę ci jeszcze w czymś pomóc?}{}{}{}{}
+{52}{K:}{}{1}{}{38}{}
+{53}{Wciąż potrzebuję twoich usług...}{}{5}{}{107}{}
+{54}{Wciąż potrzebować u-u-usłu-u-ug...}{}{-4}{}{107}{}
+{55}{Gdzie znajdę nauczyciela-eksperta w naprawianiu, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{56}{Gdzie znajdę nauczyciela-eksperta we włamywaniu się, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{57}{Gdzie znajdę nauczyciela-eksperta w uzbrajaniu pułapek, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{58}{Gdzie ja znaleźć ek-speta, co uczy na-prawiania, Furtoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{59}{Gdzie ja znaleźć ek-speta, co uczy włamywania, Furtoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{60}{Gdzie ja znaleźć ek-speta, co uczy pułapki i takie tam, Furtoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{Interesy? Chyba nigdy nie idą tu świetnie, w Zamglonych Wzgórzach... To małe miasteczko, mieszkają tu prości ludzie. Ale mówiąc prawdę, mam kłopoty ze zdobyciem dobrej rudy do kucia... Trudno wydobyć cokolwiek ze starej Bessie Toone...}{Interesy? Chyba nigdy nie idą tu świetnie, w Zamglonych Wzgórzach... To małe miasteczko, mieszkają tu prości ludzie. Ale mówiąc prawdę, mam kłopoty ze zdobyciem dobrej rudy do kucia... Trudno wydobyć cokolwiek ze starej Bessie Toone...}{}{}{}{}
+{63}{Co to jest "stara Bessie Toone"?}{}{5}{}{66}{}
+{64}{Jakiej rudy potrzebujesz?}{}{5}{}{73}{}
+{65}{E:}{}{5}{}{0}{}
+{66}{Bessie Toone to stara kopalnia srebra, tuż na północ i trochę na zachód od miasta. Srebra od dawna już tam nie ma, ale od czasu do czasu wydobywają jeszcze trochę rudy żelaza. Bezwartościowej jednak, póki Bessie szwenda się po swojej kopalni.}{Bessie Toone to stara kopalnia srebra, tuż na północ i trochę na zachód od miasta. Srebra od dawna już tam nie ma, ale od czasu do czasu wydobywają jeszcze trochę rudy żelaza. Bezwartościowej jednak, póki Bessie szwenda się po swojej kopalni.}{}{}{}{}
+{67}{Co? Kim jest Bessie Toone?}{}{5}{}{70}{}
+{68}{Jakiej rudy potrzebujesz?}{}{5}{}{73}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{[Lloyd mruga do ciebie.] No cóż... Mógłbym ci opowiedzieć, kim BYŁA, ale nie jestem najlepszy w opowiadaniu historii. Jeśli naprawdę chcesz się czegoś o starej Bessie dowiedzieć, powinieneś pogadać z jej synem, Percivalem. Mieszka tam, niedaleko kopalni.}{[Lloyd mruga do ciebie.] No cóż... Mógłbym ci opowiedzieć, kim BYŁA, ale nie jestem najlepszy w opowiadaniu historii. Jeśli naprawdę chcesz się czegoś o starej Bessie dowiedzieć, powinnaś pogadać z jej synem, Percivalem. Mieszka tam, niedaleko kopalni.}{}{}{}{gf2574 1}
+{71}{Rozumiem. Jakiej rudy potrzebujesz, Lloyd?}{}{5}{}{73}{}
+{72}{E:}{}{5}{}{0}{}
+{73}{Cóż, proszę pana, pilnie potrzebuję czystej rudy... Bez niej nie zrobię żadnego ostrza. Gdyby udało ci się ją znaleźć, być może z wdzięczności zrobiłbym ci sztylet z tego, co zostanie...}{Cóż, proszę pani, pilnie potrzebuję czystej rudy... Bez niej nie zrobię żadnego ostrza. Gdyby udało ci się ją znaleźć, być może z wdzięczności zrobiłbym ci sztylet z tego, co zostanie...}{}{}{}{qu1036 1}
+{74}{Brzmi jak uczciwa wymiana... Zrobię to.}{}{5}{ni 5622}{78}{qu1036 2}
+{75}{Przemyślę to... Może jeszcze kilka pytań...}{}{5}{}{38}{}
+{76}{Mam tu trochę rudy... Proszę...}{}{5}{in 5622}{89}{in 5622}
+{77}{E:}{}{5}{}{0}{}
+{78}{Dziękuję ci, nieznajomy. Będę tutaj, gdy z nią wrócisz...}{Dziękuję ci, nieznajoma. Będę tutaj, gdy z nią wrócisz...}{}{}{}{}
+{79}{K:}{}{1}{}{38}{}
+{80}{E:}{}{1}{}{0}{}
+{84}{Rozumiem. Mam nadzieję, że wkrótce ją znajdziesz...}{Rozumiem. Mam nadzieję, że wkrótce ją znajdziesz...}{}{}{}{}
+{85}{K:}{}{1}{}{38}{}
+{86}{E:}{}{1}{}{0}{}
+{89}{Świetnie! Jestem ci naprawdę wdzięczny. Wróć za jakiś czas... Twój sztylet będzie już gotów...}{Świetnie! Jestem ci naprawdę wdzięczny. Wróć za jakiś czas... Twój sztylet będzie już gotów...}{}{}{}{lf2 1, qu1036 4}
+{90}{Zrobię to, Lloyd...}{}{5}{}{-2}{}
+{91}{Dobra, Furtoes!}{}{-4}{}{-2}{}
+{92}{Wciąż go robię. Wróć za pewien czas...}{Wciąż go robię. Wróć za pewien czas...}{}{}{}{}
+{93}{Zrobię to, Lloyd...}{}{5}{}{96}{}
+{94}{Dobra, Furtoes!}{}{-4}{}{96}{}
+{96}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{97}{K:}{}{1}{}{38}{}
+{98}{E:}{}{1}{}{0}{}
+{101}{Skończyłem! Proszę. I jeszcze raz ci dziękuję za pomoc...}{Skończyłem! Proszę. I jeszcze raz ci dziękuję za pomoc...}{}{}{}{lf3 1}
+{102}{K:}{}{1}{}{38}{}
+{103}{E:}{}{1}{}{0}{}
+{107}{Jakich usług potrzebujesz?}{Jakich usług potrzebujesz?}{}{}{}{}
+{108}{T: 12, 14, 15}{}{5}{}{51}{}
+{109}{B:}{}{5}{}{51}{}
+{110}{R: $10, 1020-1023}{}{5}{}{51}{}
+{112}{T: 12, 14, 15}{}{-4}{}{51}{}
+{113}{B:}{}{-4}{}{51}{}
+{114}{R: $10, 1020-1023}{}{-4}{}{51}{}
+{115}{Gdzie znajdę nauczyciela-eksperta od naprawiania, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{116}{Gdzie znajdę nauczyciela-eksperta od otwierania zamków, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{117}{Gdzie znajdę nauczyciela-eksperta od uzbrajania pułapek, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{118}{Gdzie ja znaleźć ekspeta-trenera od na-pawiania, Furtoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{119}{Gdzie ja znaleźć ekspeta-trenera od otwierania zamków, Furtoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{120}{Gdzie ja znaleźć ekspeta-trenera od pułapki i takie tam, Furtoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{121}{E:}{}{1}{}{0}{}
+{125}{No cóż, proszę pana, wygląda pan na niezbyt bystrego, ale może mi pan pomoże. Bardzo potrzebuję czystej rudy... Nie zrobię bez niej ostrza. Gdyby udało się panu ją znaleźć, być może z wdzięczności zrobiłbym dla pana sztylet z tego, co zostanie...}{No cóż, proszę pani, wygląda pani na niezbyt bystrą, ale może mi pani pomoże. Bardzo potrzebuję czystej rudy... Nie zrobię bez niej ostrza. Gdyby udało się pani ją znaleźć, być może z wdzięczności zrobiłbym dla pani sztylet z tego, co zostanie...}{}{}{}{qu10361 }
+{126}{Dobra! Ja ją zdobyć!}{}{-4}{ni 5622}{78}{qu1036 2}
+{127}{Ja myśleć o tym, Furtoes...wrócić później...}{}{-4}{}{0}{}
+{128}{Ja już ją mieć! Masz...}{}{-4}{in 5622}{89}{in 5622}
+{130}{Hmm... Nie jestem całkiem pewien... Spróbuj w Czarnokorzeniu albo w Dernholmie... Myślę, że znajdziesz tam to, czego szukasz...}{Hmm... Nie jestem całkiem pewien... Spróbuj w Czarnokorzeniu albo w Dernholmie... Myślę, że znajdziesz tam to, czego szukasz...}{}{}{}{}
+{131}{K:}{}{1}{}{38}{}
+{132}{E:}{}{1}{}{0}{}
+{135}{Poszukaj w Czarnokorzeniu lub w Kaladonie... Powinieneś tam znaleźć kogoś, kto ci pomoże...}{Poszukaj w Czarnokorzeniu lub w Kaladonie... Powinnaś tam znaleźć kogoś, kto ci pomoże...}{}{}{}{ru 2183}
+{136}{K:}{}{1}{}{38}{}
+{137}{E:}{}{1}{}{0}{}
+{140}{Z tego, co pamiętam, szukaj w Roseburgu lub Kaladonie, a może też u krasnoludów z Klanu Koła. Chyba znajdziesz to, czego szukasz...}{Z tego, co pamiętam, szukaj w Roseburgu lub Kaladonie, a może też u krasnoludów z Klanu Koła. Chyba znajdziesz to, czego szukasz...}{}{}{}{}
+{141}{K:}{}{1}{}{38}{}
+{142}{E:}{}{1}{}{0}{}
+

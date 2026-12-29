@@ -1,0 +1,174 @@
+{1}{}{}{}{}{}{}
+{300}{Tak? O co chodzi?}{Tak? O co chodzi?}{}{1}{}{}
+{301}{B:}{}{1}{wa 0}{}{}
+{302}{H:}{}{1}{wa 0}{300}{}
+{303}{K:}{}{1}{wa 0}{310}{}
+{304}{Virgilu, mam do ciebie prośbę...}{}{5}{wa 0}{420}{}
+{305}{Ja chcieć ty coś zrobić, Virgul.}{}{-4}{wa 0}{420}{}
+{306}{E:}{}{1}{wa 0}{0}{}
+{307}{Virgilu, możesz już przestać czekać...}{}{5}{wa 1}{447}{uw 0 433}
+{308}{Ty przestać czekać, Virgul.}{}{-4}{wa 1}{447}{uw 0 433}
+{310}{A czemu nie?}{A czemu nie?}{}{2}{}{}
+{311}{Virgilu, chcę się dowiedzieć paru rzeczy o tobie...}{}{5}{}{}{ce}
+{312}{Ja chcieć wiedzieć rzeczy. O ty. Virgul.}{}{-4}{}{}{ce}
+{313}{Co powinniśmy zrobić?}{}{5}{ss 15, ss-15, qb1025 1}{462}{}
+{314}{Co my zrobić tera?}{}{-4}{ss 15, ss-15, qb1025 1}{462}{}
+{315}{Co powinniśmy zrobić?}{}{5}{ss16, ss-16, qb1025 1}{465}{}
+{316}{Co my zrobić tera?}{}{-4}{ss16, ss-16, qb1025 1}{465}{}
+{317}{Co powinniśmy zrobić?}{}{5}{ss17, ss-17, qb1025 1}{468}{}
+{318}{Co my zrobić tera?}{}{-4}{ss17, ss-17, qb1025 1}{468}{}
+{319}{Co powinniśmy zrobić?}{}{5}{ss18, ss-18, qa1027  2}{471}{}
+{320}{Co my zrobić tera?}{}{-4}{ss18, ss-18, qa1027  2}{471}{}
+{321}{Co powinniśmy zrobić?}{}{5}{ss18, ss-18, qa1051  2}{474}{}
+{322}{Co my zrobić tera?}{}{-4}{ss18, ss-18, qa1051  2}{474}{}
+{323}{Co powinniśmy zrobić?}{}{5}{ss19, ss-19, qa1027  2}{477}{}
+{324}{Co my zrobić tera?}{}{-4}{ss19, ss-19, qa1027  2}{477}{}
+{325}{Co powinniśmy zrobić?}{}{5}{ss19, ss-19, qa1051  2}{480}{}
+{326}{Co my zrobić tera?}{}{-4}{ss198, ss-19, qa1051  2}{480}{}
+{327}{Co powinniśmy zrobić?}{}{5}{ss20, ss-21, gf2010 1}{483}{}
+{328}{Co my zrobić tera?}{}{-4}{ss20, ss-21, gf2010 1}{483}{}
+{329}{Co powinniśmy zrobić?}{}{5}{ss20, ss-21, gf2010 0}{486}{}
+{330}{Co my zrobić tera, Virgil?}{}{-4}{ss20, ss-21, gf2010 0}{486}{}
+{331}{Co powinniśmy zrobić?}{}{5}{ss22, ss-22}{489}{}
+{332}{Co my zrobić tera?}{}{-4}{ss22, ss-22}{489}{}
+{333}{Co powinniśmy zrobić?}{}{5}{ss23, ss-23}{492}{}
+{334}{Co my zrobić tera?}{}{-4}{ss23, ss-23}{492}{}
+{349}{Co wiesz o tym miejscu?}{}{5}{ia 4}{495}{}
+{350}{Co ty wiedzieć o tu?}{}{-4}{ia 4}{495}{}
+{351}{Co wiesz o tym miejscu?}{}{5}{ss-17, ia 14}{498}{}
+{352}{Co ty wiedzieć o tu?}{}{-4}{ss-17, ia 14}{498}{}
+{353}{Co wiesz o tym miejscu?}{}{5}{ia21}{501}{}
+{354}{Co ty wiedzieć o tu?}{}{-4}{ia21}{501}{}
+{355}{Co powinniśmy zrobić?}{}{5}{ss15, ss-15, qa1025 2, qb1025 3}{504}{}
+{356}{Co my zrobić tera, Virgil?}{}{-4}{ss15, ss-15, qa1025 2}{504}{}
+{359}{Co powinniśmy zrobić?}{}{5}{ss15, ss-15, qa1026 1, qb1026 2}{507}{}
+{360}{Co my zrobić tera, Virgil?}{}{-4}{ss15, ss-15, qa1026 1, qb1026 2}{507}{}
+{361}{Co wiesz o tym miejscu?}{}{5}{ia10, qu1025 2, gf2010 0}{510}{}
+{362}{Co ty wiedzieć o tu?}{}{-4}{ia10, qu1025 2, gf2010 0}{510}{}
+{363}{Co wiesz o tym miejscu?}{}{5}{ia 1, ia -1}{516}{}
+{364}{Co ty wiedzieć o tu?}{}{-4}{ia 1, ia -1}{516}{}
+{365}{Virgilu, wydajesz się odmieniony. Czy coś się stało?}{}{5}{qa1053 0, lf2 0}{519}{lf2 1}
+{367}{Skoro Nasrudin wciąż żyje, ja nie mogę być Żyjącym, co?}{}{5}{qa1053 1, lf1 0}{513}{lf1 1}
+{368}{Skoro Nasrudin wciąż żyje, ja nie mogę być Żyjącym, co?}{}{5}{qu1053 0, gf2063 1, lf1 0}{513}{lf1 1}
+{369}{Czy jesteś na mnie zły? Czy mogę coś zrobić?}{}{5}{re-20}{530}{}
+{370}{Ty na mnie zły? Co ja zrobić, żeby ty poczuć się lepiej?}{}{-4}{re-20}{530}{}
+{418}{E:}{}{1}{}{0}{}
+{419}{Żyjący! Ha! Zaraz to zmienię, świnio!}{Żyjący! Ha! Zaraz to zmienię, świnio!}{}{3}{}{}
+{420}{Tak przypuszczam.}{Tak przypuszczam.}{}{4}{}{}
+{421}{Odsuń się, Virgilu.}{}{5}{}{0}{so}
+{422}{Wynocha, Virgil!}{}{-4}{}{0}{so}
+{423}{Chodź trochę bliżej, Virgilu.}{}{5}{}{0}{sc}
+{424}{Ty przyjść tu, Virgil!}{}{-4}{}{0}{sc}
+{425}{Zaczekaj tu chwilę...}{}{5}{wa 0}{436}{wa}
+{426}{Ech... ty zaczekać chwilę tu...}{}{-4}{wa 0}{436}{wa}
+{427}{Virgilu, możesz już przestać czekać.}{}{5}{wa 1}{447}{uw 1 433}
+{428}{Już nie czekaj, Virgul!}{}{-4}{wa 1}{447}{uw 1 433}
+{429}{Najlepiej będzie, jeśli opuścisz grupę.}{}{5}{}{439}{lv}
+{430}{Ja już cię nie chcieć w grupa...}{}{-4}{}{439}{lv}
+{431}{[Wstecz]}{}{1}{}{300}{}
+{432}{}{}{}{}{}{}
+{433}{Ruszajmy w dalszą drogę. Nie podoba mi się pomysł czekania tu na zawsze.}{Ruszajmy w dalszą drogę. Nie podoba mi się pomysł czekania tu na zawsze.}{}{5}{}{}
+{434}{E:}{}{1}{}{0}{}
+{435}{}{}{}{}{}{}
+{436}{Cóż, proszę pana, tylko nie każ mi tu czekać zbyt długo, bo nie będzie mnie tu, kiedy wrócisz.}{Cóż, proszę pani, tylko nie każ mi tu czekać zbyt długo, bo nie będzie mnie tu, kiedy wrócisz.}{}{6}{}{}
+{437}{E:}{}{1}{}{0}{}
+{438}{}{}{}{}{}{}
+{439}{Dobra! Po tym wszystkim, po tym, jak ci pomagałem, zabijałem twoich wrogów, po prostu ot tak mnie porzucasz!}{Dobra! Po tym wszystkim, po tym, jak ci pomagałem, zabijałem twoich wrogów, po prostu ot tak mnie porzucasz!}{}{7}{}{lf31 1, re-10}
+{440}{E:}{}{1}{}{0}{}
+{441}{}{}{}{}{}{}
+{442}{[Virgil krzywi się. Jego słowa ociekają sarkazmem.] Ależ się cieszę, że nic panu nie jest. Przypuszczam, że oczekuje pan, iż podskoczę z radości na samą myśl o towarzyszeniu panu w dalszych przygodach, co? Marne szanse, jeśli mogę tak powiedzieć.}{[Virgil krzywi się. Jego słowa ociekają sarkazmem.] Ależ się cieszę, że nic pani nie jest. Przypuszczam, że oczekuje pani, iż podskoczę z radości na samą myśl o towarzyszeniu pani w dalszych przygodach, co? Marne szanse, jeśli mogę tak powiedzieć.}{}{8}{}{}
+{443}{Nie chowaj urazy, Virgilu. Przyłącz się do mnie znowu, proszę.}{}{5}{}{447}{jo 1 450}
+{444}{Ty się przyłączyć, dobra? Ja przykro.}{}{-4}{}{447}{jo 1 450}
+{445}{A może chcesz poczuć ukłucie mojego miecza, głupcze!}{}{5}{}{0}{co, fl 419}
+{446}{F:}{}{1}{}{0}{}
+{447}{Zostaw mnie w spokoju, tępaku.}{Zostaw mnie w spokoju, tępaku.}{}{9}{}{}
+{448}{Co się dzieje? Co mogę zrobić?}{}{1}{re-20}{530}{}
+{449}{E:}{}{1}{}{0}{}
+{450}{Hmm. Dobrze, przyłączę się do ciebie ponownie. Po prostu nie mam nic lepszego do roboty.}{Hmm. Dobrze, przyłączę się do ciebie ponownie. Po prostu nie mam nic lepszego do roboty.}{}{10}{}{lf31 0}
+{451}{E:}{}{1}{}{0}{}
+{453}{Och, najwyższa pora, żebyś wreszcie po mnie przybył i mnie stąd zabrał. Właśnie miałem sam opuścić to miejsce. Mam lepsze rzeczy do roboty niż czekać tu na ciebie nie wiadomo ile.}{Och, najwyższa pora, żebyś wreszcie po mnie przybyła i mnie stąd zabrała. Właśnie miałem sam opuścić to miejsce. Mam lepsze rzeczy do roboty niż czekać tu na ciebie nie wiadomo ile.}{}{11}{}{}
+{454}{Chodźmy, Virgilu.}{}{5}{}{447}{jo 1 458}
+{455}{My tera iść, Virgul!}{}{-4}{}{447}{jo 1 458}
+{456}{E:}{}{1}{}{0}{}
+{457}{}{}{}{}{}{}
+{458}{No cóż, nie czekałem tu tyle czasu tylko dlatego, że to lubię. Ruszajmy dalej, zanim zmienię zdanie.}{No cóż, nie czekałem tu tyle czasu tylko dlatego, że to lubię. Ruszajmy dalej, zanim zmienię zdanie.}{}{12}{}{}
+{459}{E:}{}{1}{}{0}{}
+{462}{Ta "Srebrna Pani" na pewno wie, co to wszystko znaczy. Więc lepiej niech się pospieszy z informacjami na temat tego "Arronaksa", albo będziemy zmuszeni podłożyć ogień pod wioskę elfów, nie? Cha, cha... [Klepie cię po plecach.]}{Ta "Srebrna Pani" na pewno wie, co to wszystko znaczy. Więc lepiej niech się pospieszy z informacjami na temat tego "Arronaksa", albo będziemy zmuszeni podłożyć ogień pod wioskę elfów, nie? Cha, cha... [Klepie cię po plecach.]}{}{13}{}{}
+{463}{K:}{}{1}{}{300}{}
+{464}{E:}{}{1}{}{0}{}
+{465}{Srebrna Pani nic nam nie powiedziała! Co, na bogów, ma oznaczać to, że "odpowiedź poznamy wraz z Nasrudinem"? Mam powyżej uszu tych idiotycznych tajemnic. [Duma przez chwilę.] Udajmy się do Kaladonu, szczątki Nasrudina są pochowane pod tamtejszą świątynią Panarii. Ta stara wiedźma musiała mieć na myśli właśnie to, hę?}{Srebrna Pani nic nam nie powiedziała! Co, na bogów, ma oznaczać to, że "odpowiedź poznamy wraz z Nasrudinem"? Mam powyżej uszu tych idiotycznych tajemnic. [Duma przez chwilę.] Udajmy się do Kaladonu, szczątki Nasrudina są pochowane pod tamtejszą świątynią Panarii. Ta stara wiedźma musiała mieć na myśli właśnie to, hę?}{}{14}{}{}
+{466}{K:}{}{1}{}{300}{}
+{467}{E:}{}{1}{}{0}{}
+{468}{Cóż, najwyraźniej musimy pojechać do Thanatos i tam poszukać prawdziwego grobu Nasrudina. Ani trochę mi się to nie podoba, to znaczy, chyba nie nazywają jej Wyspą Śmierci bez powodu.}{Cóż, najwyraźniej musimy pojechać do Thanatos i tam poszukać prawdziwego grobu Nasrudina. Ani trochę mi się to nie podoba, to znaczy, chyba nie nazywają jej Wyspą Śmierci bez powodu.}{}{15}{}{}
+{469}{K:}{}{1}{}{300}{}
+{470}{E:}{}{1}{}{0}{}
+{471}{Spróbujmy zdobyć urządzenie z Vendigroth dla tego starego wariata, K'an Hua.}{Spróbujmy zdobyć urządzenie z Vendigroth dla tego starego wariata, K'an Hua.}{}{16}{}{}
+{472}{K:}{}{1}{}{300}{}
+{473}{E:}{}{1}{}{0}{}
+{474}{Spróbujmy zdobyć urządzenie z Vendigroth dla tego starego wariata, Nasrudina.}{Spróbujmy zdobyć urządzenie z Vendigroth dla tego starego wariata, Nasrudina.}{}{17}{}{}
+{475}{K:}{}{1}{}{300}{}
+{476}{E:}{}{1}{}{0}{}
+{477}{[Virgil wydaje się poirytowany tobą.] Nie słuchasz? Mamy się spotkać z K'an Hua w Pierścieniu Brodgara.}{[Virgil wydaje się poirytowany tobą.] Nie słuchasz? Mamy się spotkać z K'an Hua w Pierścieniu Brodgara.}{}{18}{}{}
+{478}{K:}{}{1}{}{300}{}
+{479}{E:}{}{1}{}{0}{}
+{480}{[Virgil wydaje się poirytowany tobą.] Nie słuchasz? Teraz, kiedy mamy już urządzenie, mamy się spotkać z Nasrudinem w Pierścieniu Brodgara.}{[Virgil wydaje się poirytowany tobą.] Nie słuchasz? Teraz, kiedy mamy już urządzenie, mamy się spotkać z Nasrudinem w Pierścieniu Brodgara.}{}{19}{}{}
+{481}{K:}{}{1}{}{300}{}
+{482}{E:}{}{1}{}{0}{}
+{483}{Musimy tylko znaleźć Arronaksa. Muszę przyznać, że chciałbym uścisnąć mu dłoń. Wiedział, co musi zrobić i to właśnie uczynił. Nie słuchał tych tchórzliwych członków rady, kiedy ci próbowali osłabić jego postanowienie!}{Musimy tylko znaleźć Arronaksa. Muszę przyznać, że chciałbym uścisnąć mu dłoń. Wiedział, co musi zrobić i to właśnie uczynił. Nie słuchał tych tchórzliwych członków rady, kiedy ci próbowali osłabić jego postanowienie!}{}{20}{}{}
+{484}{K:}{}{1}{}{300}{}
+{485}{E:}{}{1}{}{0}{}
+{486}{A więc to właśnie do tego zmierzała przez cały czas ta wędrówka, tak? [Szczerzy się szeroko. Nie jesteś pewien, ale chyba dostrzegasz w jego oczach zalążek szaleństwa.] Będziemy musieli znaleźć i zabić osławionego Arronaksa. Ja już się nie mogę doczekać. To będzie wspaniała bitwa!}{A więc to właśnie do tego zmierzała przez cały czas ta wędrówka, tak? [Szczerzy się szeroko. Nie jesteś pewna, ale chyba dostrzegasz w jego oczach zalążek szaleństwa.] Będziemy musieli znaleźć i zabić osławionego Arronaksa. Ja już się nie mogę doczekać. To będzie wspaniała bitwa!}{}{21}{}{}
+{487}{K:}{}{1}{}{300}{}
+{488}{E:}{}{1}{}{0}{}
+{489}{Nie mogę uwierzyć, że Arronax stał się tak słaby! Żeby pozwolić się pojmać w ten sposób... Strasznie chcę znaleźć tego Kerghana. Chcę zobaczyć mężczyznę, który pokonał osławionego Arronaksa.}{Nie mogę uwierzyć, że Arronax stał się tak słaby! Żeby pozwolić się pojmać w ten sposób... Strasznie chcę znaleźć tego Kerghana. Chcę zobaczyć mężczyznę, który pokonał osławionego Arronaksa.}{}{22}{}{}
+{490}{K:}{}{1}{}{300}{}
+{491}{E:}{}{1}{}{0}{}
+{492}{Cholera! Powinniśmy byli zatrzymać to urządzenie z Vendigroth. Lepiej znajdźmy tę potężną broń, o której mówił Zagłada.}{Cholera! Powinniśmy byli zatrzymać to urządzenie z Vendigroth. Lepiej znajdźmy tę potężną broń, o której mówił Zagłada.}{}{23}{}{}
+{493}{K:}{}{1}{}{300}{}
+{494}{E:}{}{1}{}{0}{}
+{495}{Kaladon. Ja, hm, kiedyś tu mieszkałem. [Nerwowo rozgląda się dookoła.] Nienawidzę tego miejsca.}{Kaladon. Ja, hm, kiedyś tu mieszkałem. [Nerwowo rozgląda się dookoła.] Nienawidzę tego miejsca.}{}{24}{}{}
+{496}{K:}{}{1}{}{300}{}
+{497}{E:}{}{1}{}{0}{}
+{498}{To jest Pierścień Brodgara. Panarii kiedyś się nim zajmowali. Z jakiegoś powodu był dla nich ważny.}{To jest Pierścień Brodgara. Panarii kiedyś się nim zajmowali. Z jakiegoś powodu był dla nich ważny.}{}{25}{}{}
+{499}{K:}{}{1}{}{300}{}
+{500}{E:}{}{1}{}{0}{}
+{501}{Tarant? Ja, hm, nie wiem zbyt wiele o tym miejscu. [Wygląda na zmieszanego.] Nie przepadam za miastami... zawsze czuję się w nich osaczony i przytłoczony tłumem. Wolałbym już nic więcej o nim nie mówić.}{Tarant? Ja, hm, nie wiem zbyt wiele o tym miejscu. [Wygląda na zmieszanego.] Nie przepadam za miastami... zawsze czuję się w nich osaczony i przytłoczony tłumem. Wolałbym już nic więcej o nim nie mówić.}{}{26}{}{}
+{502}{K:}{}{1}{}{300}{}
+{503}{E:}{}{1}{}{0}{}
+{504}{Nie jestem pewien, dlaczego to zrobiłeś, ale sprawiłeś, że musimy teraz wymordować wszystkich mieszkańców Stillwater, więc to chyba nasz następny krok. Zaczynam dostrzegać siłę twojej determinacji i imponuje mi ona.}{Nie jestem pewien, dlaczego to zrobiłaś, ale sprawiłaś, że musimy teraz wymordować wszystkich mieszkańców Stillwater, więc to chyba nasz następny krok. Zaczynam dostrzegać siłę twojej determinacji i imponuje mi ona.}{}{27}{}{}
+{505}{K:}{}{1}{}{300}{}
+{506}{E:}{}{1}{}{0}{}
+{507}{Najwyraźniej musimy znaleźć K'an Hua. Muszę przyznać, że byłem pod wrażeniem bezwzględności, którą okazałeś w Stillwater. Niezła robota.}{Najwyraźniej musimy znaleźć K'an Hua. Muszę przyznać, że byłem pod wrażeniem bezwzględności, którą okazałaś w Stillwater. Niezła robota.}{}{28}{}{}
+{508}{K:}{}{1}{}{300}{}
+{509}{E:}{}{1}{}{0}{}
+{510}{Stillwater? [Szczerzy się nikczemnie.] Wiem tyle, że ci wszyscy ludzie niedługo zginą.}{Stillwater? [Szczerzy się nikczemnie.] Wiem tyle, że ci wszyscy ludzie niedługo zginą.}{}{29}{}{}
+{511}{K:}{}{1}{}{300}{}
+{512}{E:}{}{1}{}{0}{}
+{513}{Co, ten stary głupiec? Od wieków jest martwy, tylko po prostu nie zdaje sobie z tego sprawy. Ty masz prawdziwą duszę Nasrudina, zsyłasz śmierć na wszystkich, którzy ci się sprzeciwią. Nie znam się na religiach, proroctwach ani reinkarnacji, ale jak dla mnie zasłużyłeś na moją lojalność.}{Co, ten stary głupiec? Od wieków jest martwy, tylko po prostu nie zdaje sobie z tego sprawy. Ty masz prawdziwą duszę Nasrudina, zsyłasz śmierć na wszystkich, którzy ci się sprzeciwią. Nie znam się na religiach, proroctwach ani reinkarnacji, ale jak dla mnie zasłużyłaś na moją lojalność.}{}{30}{}{}
+{514}{K:}{}{1}{}{300}{}
+{515}{E:}{}{1}{}{0}{}
+{516}{To miejsce? Wiesz... to właśnie tu zaczął się ten cholerny cyrk. Żyjący powraca na skrzydłach ognia i tak dalej. Wszystko wtedy wyglądało inaczej, nieprawdaż?}{To miejsce? Wiesz... to właśnie tu zaczął się ten cholerny cyrk. Żyjący powraca na skrzydłach ognia i tak dalej. Wszystko wtedy wyglądało inaczej, nieprawdaż?}{}{31}{}{}
+{517}{K:}{}{1}{}{300}{}
+{518}{E:}{}{1}{}{0}{}
+{519}{Coś nie tak? W żadnym wypadku. Jeśli już, to od dawna nie czułem się tak bardzo sobą. Pokazałeś mi, że nie muszę żyć zgodnie z jakimś absurdalnie rygorystycznym kodeksem moralnym. Mogę być tym, kim zechcę i kiedy zechcę. Więc wszystko ze mną w najlepszym porządku. W zasadzie powinienem ci podziękować. Więc dziękuję...}{Coś nie tak? W żadnym wypadku. Jeśli już, to od dawna nie czułem się tak bardzo sobą. Pokazałaś mi, że nie muszę żyć zgodnie z jakimś absurdalnie rygorystycznym kodeksem moralnym. Mogę być tym, kim zechcę i kiedy zechcę. Więc wszystko ze mną w najlepszym porządku. W zasadzie powinienem ci podziękować. Więc dziękuję...}{}{32}{}{}
+{520}{K:}{}{1}{}{300}{}
+{521}{E:}{}{1}{}{0}{}
+{530}{A co możesz dla mnie zrobić? Hmm... podoba mi się brzmienie tych słów. Myślę, że butelka dobrego, starego absyntu postawiłaby mnie na nogi.}{A co możesz dla mnie zrobić? Hmm... podoba mi się brzmienie tych słów. Myślę, że butelka dobrego, starego absyntu postawiłaby mnie na nogi.}{}{34}{}{}
+{531}{Z pewnością nie jest to konieczne?}{}{5}{ch17}{540}{re+20}
+{532}{Ależ oczywiście, mam przy sobie trochę.}{}{5}{in3617, ch-16}{-4}{re+20}
+{533}{Mam to! Daję to tobie!}{}{-4}{in3617, ch-16}{-4}{re+20}
+{534}{Rozumiem. Może zdobędę go dla ciebie, Virgilu...}{}{5}{in-3617, ch-16}{0}{fl 560}
+{535}{Może ja zdobyć dla ciebie, Virgul.}{}{-4}{in-3617, ch-16}{0}{fl 560}
+{536}{Męczy mnie twoje jęczenie. Nie mam czasu na te bzdury.}{}{5}{}{0}{re-5, fl 570}
+{537}{Ty gupiutki. Ja nie zdobywać tego.}{}{-4}{}{0}{re-5, fl 570}
+{540}{Oczywiście, masz rację. Nie potrzebuję tego. Co ja sobie myślałem?}{Oczywiście, masz rację. Nie potrzebuję tego. Co ja sobie myślałem?}{}{35}{}{}
+{541}{Chodźmy.}{}{5}{pa6409}{0}{}
+{542}{Virgilu, przyłączysz się do mnie znów?}{}{5}{pa-6409}{447}{jo 0 450}
+{550}{[Wyrywa ci butelkę i wypija jej zawartość jednym haustem.] Tego mi było trzeba. Dzięki. W sumie nie jesteś nawet taki zły.}{[Wyrywa ci butelkę i wypija jej zawartość jednym haustem.] Tego mi było trzeba. Dzięki. W sumie nie jesteś nawet taka zła.}{}{36}{}{}
+{551}{Chodźmy.}{}{5}{pa6409}{0}{}
+{552}{My teraz iść.}{}{-4}{pa6409}{0}{}
+{553}{Virgilu, przyłączysz się do mnie znów?}{}{5}{pa-6409}{447}{jo 0 450}
+{554}{Ty się przyłączyć!}{}{-4}{pa-6409}{447}{jo 0 450}
+{560}{Dopilnuj tego, bo inaczej niedługo nie będzie mnie przy tobie, żeby cię ratować.}{Dopilnuj tego, bo inaczej niedługo nie będzie mnie przy tobie, żeby cię ratować.}{}{37}{}{}
+{570}{Długo już cię nie zniosę, zanim odejdę... "przyjacielu".}{Długo już cię nie zniosę, zanim odejdę... "przyjaciółko".}{}{38}{}{}
+

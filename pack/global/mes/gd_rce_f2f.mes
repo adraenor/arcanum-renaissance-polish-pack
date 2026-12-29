@@ -1,0 +1,1281 @@
+// These are race-based NPC messages, said by female NPC's to female PC's
+// based on the PC's race
+
+// Insult messages start at 1000. Each PC race gets 50 messages
+// starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+
+{1000}{Ty bezczelny robaku! Jak śmiesz?}
+{1001}{Zejdź mi z oczu, parszywa łajdaczko!}
+{1002}{Nie muszę tego słuchać!}
+{1003}{Ty nieokrzesana prostaczko!}
+{1004}{Trzymaj się ode mnie z daleka, wariatko!}
+{1005}{Do diabła! Czyś ty oszalała?}
+{1006}{Odczep się ode mnie, wywłoko!}
+{1007}{Wynoś się, odrażająca troglodytko!}
+{1008}{Odczep się ode mnie, bezmyślna istoto!}
+{1009}{Nie zniosę twoich bredni, obłąkana pokrako!}
+{1010}{Wynoś się, ty zakuta pało!}
+{1011}{Jesteś zwykłą plugawą szumowiną!}
+{1012}{Ty brudna łajdaczko! Ty wszo! Nienawidzę takich jak ty!}
+{1013}{Na co się tak gapisz, półgłówku?}
+{1014}{Ależ z ciebie odrażające indywiduum!}
+{1015}{Powiadam ci, jesteś szalona, zupełnie szalona.}
+{1016}{Oby zaraza zżarła ciebie i twoją rodzinę!}
+{1017}{Oby klątwa spadła na ciebie i twoje domostwo!}
+{1018}{Przeklinam ciebie i wszystko, co sobą reprezentujesz!}
+{1019}{Tobie podobni to istna zaraza!}
+{1020}{Do licha! Jesteś beznadziejną przestępczynią.}
+{1021}{Do diabła! Nie ma już dla ciebie odkupienia.}
+{1022}{Do diabła! Jesteś niepoprawną bestią, która nie liczy się z innymi.}
+{1023}{Jesteś zdeprawowana do szpiku kości.}
+{1024}{Jesteś oszustką i szarlatanką!}
+{1025}{Bzdury! Jesteś leniwą, nieudolną kretynką.}
+{1026}{Jesteś wyrobnicą, parobkiem, zwykłą służącą. Zostaw mnie!}
+{1027}{Jesteś niemoralną i rozpustną łajdaczką!}
+
+{1050}{I na co się gapisz, ludzki śmieciu?}
+{1051}{Patrzcie no! Pyskata, świętoszkowata ludzka istota!}
+{1052}{Wy, ludzie, to chodzące kupy cuchnącego gnoju!}
+{1053}{Złodziejskie ludzkie ścierwo! Nie jesteś tu mile widziana!}
+{1054}{Nie zniosę tych twoich ludzkich bredni, szumowino!}
+{1055}{Brudasy z was, ludzie! Wynoś się, tchórzliwa idiotko!}
+{1056}{Spójrzcie tylko: niezgrabna ludzka istota o łapach jak młoty!}
+{1057}{Ty głupia ludzka łajdaczko! Wynocha!}
+{1058}{Wszyscy ludzie to obrzydliwie nudne, pustogłowe typy.}
+{1059}{Wy, ludzie, jesteście słabi, tchórzliwi i niegodni życia.} 
+{1060}{Ludzka szmata! Obyś sczezła.}
+{1061}{Wy, ludzie, nie zasługujecie nawet na pogardę!} 
+{1062}{Wasz rodzaj to złowroga plaga tego świata!} 
+
+
+{1100}{Wynoś się, głupia, brudnobroda starucho!}
+{1101}{Czego tu szukasz, ty kołtunobroda starucho?}
+{1102}{To nie miejsce dla ciebie, wstrętna brodata pokrako!}
+{1103}{Odczep się, niezdarna krasnoludzka pokrako!}
+{1104}{Nie znoszę twojego smrodu, zgniła krasnoludko składająca jaja!}
+{1105}{Wynocha stąd! Zejdź mi z oczu albo obetnę ci tę brudną brodę!}
+{1106}{Wy, niemrawe krasnoludzkie leniwce, jesteście zakałą tego świata!}
+{1107}{Wszystkie krasnoludy to brodate kupy cuchnącego gnoju!}
+{1108}{Ty zrzędliwa kołtunobroda!}
+{1109}{Zejdź mi z oczu albo ci odetnę tę cuchnącą brodę!}
+{1110}{Precz, przeklęta szumowino! Nienawidzę was, chodzące brody!}
+
+{1150}{Ty przeklęta, arogancka elfko!}
+{1151}{Ty tępa, spiczastoucha skoczko przez stokrotki!}
+{1152}{Wy, niemrawe elfie lenie, jesteście przeklętą zakałą tego świata!}
+{1153}{Wy, elfy, jesteście pląsającymi kupami cuchnącego, uperfumowanego gnoju!}
+{1154}{Odczep się, roztańczona kwietna wróżko!}
+{1155}{Do diabła! Nie zniosę już ani odrobiny tej elfiej arogancji!}
+{1156}{Ty głupia, spiczastoucha idiotko!}
+{1157}{Odczep się, spiczastoucha kuzynko orka!}
+{1158}{Wynoś się, przeklęta szumowino! Nienawidzę was, elfów o spiczastych twarzach!}
+{1159}{Wy, świętoszkowate elfy, nie jesteście lepsi od orków!}
+
+{1200}{Z jakiej racji zadzierasz nosa, mieszańcu?}
+{1201}{Wy, półelfy, wszystkie macie nie po kolei w głowie!}
+{1202}{Wy, nędzne, spiczastouche mieszańce, jesteście głupcami!}
+{1203}{Ty tchórzliwa półelfko! Zrobię sobie podwiązki z twoich flaków!}
+{1204}{Wy leniwe, niemrawe półelfy! Jesteście zakałą tego świata!}
+{1205}{Wy, półelfy, jesteście kupami uperfumowanego gnoju!}
+{1206}{Ty ciemna, półmózga półelfko!}
+{1207}{Wynoś się stąd, tępa półelfko.}
+{1208}{Wynocha, przeklęta szumowino! Nienawidzę półelfów!} 
+{1209}{Wszystkie nisko urodzone półelfy są sprośne i godne potępienia.}
+{1210}{Tfu! Półelfy! Same z was tchórzliwe mieszańce!}
+ 
+{1250}{Wynocha, bogata, kapitalistyczna świnio!}
+{1251}{Spróbuj coś choćby szczeknąć, gnomico, a srogo tego pożałujesz!}
+{1252}{Wszyscy wy, małe chciwce, powinniście zdechnąć!}
+{1253}{Ty tępa gnomko! Po coś tu przyszła?}
+{1254}{Zamknij się, plugawa gnomko!}
+{1255}{Wy, gnomy, to wirujące w walcu kupy cuchnącego gnoju w garniturach!}
+{1256}{Odczep się, nędzna mała gnomko!}
+{1257}{Wynocha, głupia, zatęchła stara gnomko!}
+{1258}{Wynoś się, przeklęta szumowino! Nienawidzę was, brzydkie gnomy!}
+{1259}{Wy, wojownicze gnomy, jesteście obrzydliwymi głupcami!}
+
+{1300}{Pełznij z powrotem do swojej błotnistej nory, niziołko!}
+{1301}{Wynoś się, ty mała kąsaczko kostek!}
+{1302}{Wynoś się, mała złodziejska wiewiórko!}
+{1303}{Wy wszyscy, łokietki, nie macie butów ani rozumu!}
+{1304}{Wy, skamlące włochatostope, jesteście wszyscy nierobami i głupcami!}
+{1305}{Wszystkie leniwe niziołki są przeklętą zakałą tego świata!}
+{1306}{Ty ciemna, półmózga niziołko!}
+{1307}{Wynoś się, przeklęta szumowino! Nienawidzę was, tłuste niziołki!}
+{1308}{Wy, tchórzliwe włochatostope, jesteście ropuchami!}
+{1309}{Wy, niziołki, jesteście zbieraniną włochatostopych pomyleńców!}
+{1310}{Ty wielkostopa idiotko!}
+{1311}{Wynoś się, mała złodziejska wazeliniaro!}
+
+
+{1350}{Jesteś półorkiem? A śmierdzisz jak cały ork!}
+{1351}{Do diabła! Wy, półorki, jesteście plugawymi szumowinami!}
+{1352}{Wynoś się, półorczyco, albo zrobię sobie podwiązki z twoich flaków!}
+{1353}{Wynocha, mieszańcu! Brzydzę się wami, złodziejskie świnie!}
+{1354}{Wynoś się stąd, plugawa troglodytko!}
+{1355}{Ty leniwa, bezużyteczna, paskudna półorczyco!}
+{1356}{Wynoś się, przeklęta szumowino! Nienawidzę was, brzydkie półorki!}
+{1357}{Wszystkie leniwe i niemrawe półorki są zakałą tego świata!}
+{1358}{Wszystkie półorki to tchórzliwe kupy cuchnącego gnoju!}
+{1359}{Ty ciemna, półmózga półorczyco!}
+{1360}{Wy głupie półorki to gromada niecywilizowanych barbarzyńców!}
+{1361}{Półorki nie nadają się do zadawania się z prawdziwymi ludźmi.}
+{1362}{Wy, półorki, jesteście tak odpychające, że nie powinnyście się pokazywać w świetle dnia.}
+
+ 
+{1400}{Wy, półogry, to głupia gromada, co?}
+{1401}{Do diabła! Wy, wielkie mieszańce, jesteście tępe jak cegły!}
+{1402}{Wszystkie półogry to tępe, przerośnięte góry mięsa!}
+{1403}{Wynoś się, tępa, zakuta pało!}
+{1404}{Odczep się, chodząca góro!}
+{1405}{Wynoś się, leniwa, ciemna półogrzyco!}
+{1406}{Wszystkie półogry to przewalające się góry cuchnącego łajna!}
+{1407}{Ty wielka idiotko! Żadne z was, półogry, nie ma nawet pół mózgu!}
+{1408}{Ty ciemna półogrza kukło!}
+{1409}{Ty głupia, tępa półogrzyco!}
+{1410}{Wynocha, przeklęta szumowino! Nienawidzę was, brzydkie półogry!} 
+{1411}{Wy, głupie półogry, to niecywilizowana gromada barbarzyńców!}
+{1412}{Gdzie twój mały gnomi pan, idiotko?}
+{1413}{Bzdury! Jesteś tylko gnomią służącą.}
+
+
+//Dark Elf
+{1450}{Ty przeklęta, arogancka elfko!}
+{1451}{Ty tępa, spiczastoucha skoczko przez stokrotki!}
+{1452}{Wy, niemrawe elfie lenie, jesteście przeklętą zakałą tego świata!}
+{1453}{Wy, elfy, jesteście pląsającymi kupami cuchnącego, uperfumowanego gnoju!}
+{1454}{Odczep się, roztańczona kwietna wróżko!}
+{1455}{Do diabła! Nie zniosę już ani odrobiny tej elfiej arogancji!}
+{1456}{Ty głupia, spiczastoucha idiotko!}
+{1457}{Odczep się, spiczastoucha kuzynko orka!}
+{1458}{Wynoś się, przeklęta szumowino! Nienawidzę was, elfów o spiczastych twarzach!}
+{1459}{Wy, świętoszkowate elfy, nie jesteście lepsi od orków!}
+
+
+//Ogre
+{1500}{Wy, ogry, to głupia gromada, co?}
+{1501}{Do diabła! Wy wszystkie ogry jesteście tępe jak cegły!}
+{1502}{Wszystkie ogry to tępe, przerośnięte góry mięsa!}
+{1503}{Wynoś się, tępa, zakuta pało!}
+{1504}{Odczep się, chodząca góro!}
+{1505}{Wynoś się, leniwa, ciemna ogrzyco!}
+{1506}{Wszystkie ogry to przewalające się góry cuchnącego łajna!}
+{1507}{Ty wielka idiotko! Żadne z was, ogry, nie ma nawet pół mózgu!}
+{1508}{Ty ciemna ogrza kukło!}
+{1509}{Ty głupia, tępa ogrzyco!}
+{1510}{Wynocha, przeklęta szumowino! Nienawidzę was, brzydkie ogry!} 
+{1511}{Wy, głupie ogry, to niecywilizowana gromada barbarzyńców!}
+{1512}{Gdzie twoje plemię, idiotko?}
+{1513}{Bzdury! Jesteś tylko barbarzynką.}
+
+
+//Orc
+{1550}{Orczyca? Dziwnie jakoś pachniesz!}
+{1551}{Do diabła! Wy, orkowie, jesteście plugawymi szumowinami!}
+{1552}{Wynoś się, orczyco, albo zrobię sobie podwiązki z twoich flaków!}
+{1553}{Wynocha, orczyco! Brzydzę się wami, złodziejskie świnie!}
+{1554}{Wynoś się stąd, plugawa troglodytko!}
+{1555}{Ty leniwa, bezużyteczna, paskudna orczyco!}
+{1556}{Wynoś się, przeklęta szumowino! Nienawidzę was, brzydcy orkowie!}
+{1557}{Wszyscy leniwi i niemrawi orkowie są zakałą tego świata!}
+{1558}{Wszyscy orkowie to tchórzliwe kupy cuchnącego gnoju!}
+{1559}{Ty ciemna, półmózga orczyco!}
+{1560}{Wy głupi orkowie to gromada niecywilizowanych barbarzyńców!}
+{1561}{Orkowie nie nadają się do zadawania się z prawdziwymi ludźmi.}
+{1562}{Wy, odrażający orkowie, nie powinniście w ogóle pokazywać się w świetle dnia.}
+
+
+// Initial bad greeting messages start at 2000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{2000}{Czego chcesz?}
+{2001}{Czego ode mnie chcesz?}
+{2002}{Wolałabym z tobą nie rozmawiać.}
+{2003}{Z jakiej racji mi przeszkadzasz?}
+{2004}{Z jakiej racji zakłócasz mój spokój?}
+{2005}{Co? Nie mam teraz czasu. Zostaw mnie w spokoju.}
+{2006}{Czego też możesz ode mnie chcieć?}
+{2007}{Z jakiej racji sądzisz, że mogłabym chcieć rozmawiać z kimś takim, jak ty?}
+{2008}{Do rzeczy. Nie mam całego dnia.}
+{2009}{Tak? No, streszczaj się.}
+{2010}{Nie mogę ci pomóc.}
+{2011}{Czemu mnie zaczepiasz?}
+{2012}{Nie mam czasu dla takich jak ty.}
+{2013}{O co ci chodzi?}
+{2014}{Chyba pomyliłaś drogi. To nie jest miejsce dla takich jak ty.}
+
+
+{2050}{Czego ode mnie chcesz, człowieku?}
+{2051}{Czego chcesz, człowieku?}
+{2052}{Nie mam czasu dla ludzi.}
+{2053}{Czego też człowiek może ode mnie chcieć?}
+{2054}{Do rzeczy, człowieku. Nie mam całego dnia.}
+{2055}{Nie mam dla ciebie czasu, człowieku.}
+{2056}{Nie mogę ci pomóc, człowieku.}
+{2057}{Nie mam czasu dla osobników twojego rodzaju, człowieku.}
+{2058}{Nie zadaję się z ludźmi.}
+{2059}{Mów, człowieku. Chyba że nie potrafisz?}
+{2060}{Nie znam cię, człowieku, i nie chcę cię poznać.}
+{2061}{Czego też człowiek może ode mnie chcieć?}
+{2062}{Przejdźże do rzeczy, człowieku.}
+{2063}{Co? Jesteś żebraczką? Czego chcesz, człowieku?}
+{2064}{Mówże głośniej, człowieku. Postaraj się nie mamrotać.}
+
+
+{2100}{Nie mam czasu dla twej rasy, krasnoludko.}
+{2101}{Czego chcesz, krasnoludko?}
+{2102}{Nie mam czasu dla krasnoludów.}
+{2103}{Czegóż to krasnoludka może ode mnie chcieć?}
+{2104}{Do rzeczy, krasnoludko. Nie mam całego dnia.}
+{2105}{Nie mogę ci pomóc, krasnoludko.}
+{2106}{Nie mam czasu dla osobników twojego rodzaju, krasnoludko.}
+{2107}{Nie zadaję się z krasnoludami.}
+{2108}{Mów, krasnoludko. Chyba że nie potrafisz?}
+{2109}{Nie znam cię, krasnoludko, i nie chcę cię poznać.}
+{2110}{A czego to krasnoludka mogłaby ode mnie chcieć?}
+{2111}{Przejdźże do rzeczy, krasnoludko.}
+{2112}{Chyba pomyliłaś drogi, krasnoludko. To nie jest miejsce dla takich jak ty.}
+{2113}{Co? Jesteś żebraczką? Czego chcesz, krasnoludko?}
+{2114}{Mów głośniej, krasnoludko. Nie mamrocz.}
+{2115}{To nie jest miejsce dla takich jak ty, krasnoludko.}
+
+
+{2150}{Nie mam cierpliwości do twej rasy, spiczastoucha.}
+{2151}{Nie mam dla ciebie czasu, elfko.}
+{2152}{Radzę ci stąd odejść, spiczastoucha.}
+{2153}{Nie mam czasu dla elfów.}
+{2154}{Czego też możesz ode mnie chcieć, elfko?}
+{2155}{Do rzeczy, elfko. Nie mam całego dnia.}
+{2156}{Nie mam ochoty z tobą rozmawiać, elfko.}
+{2157}{Nie mogę ci pomóc, elfko.}
+{2158}{Nie mam czasu dla osobników twojego rodzaju, elfko.}
+{2159}{Z elfami się nie zadaję.}
+{2160}{Mówże, elfko. Chyba że nie potrafisz?}
+{2161}{Nie znam cię, elfko, i nie chcę cię poznać.}
+{2162}{Czego też elfka mogłaby ode mnie chcieć?}
+{2163}{Przejdźże do rzeczy, elfko.}
+{2164}{Co? Jesteś żebraczką? Czego chcesz, elfko?}
+{2165}{To nie jest miejsce dla takich jak ty, elfko.}
+
+
+{2200}{Nie mam cierpliwości do mieszańców.}
+{2201}{Nie przepadam za twoim rodzajem, półelfko.}
+{2202}{Czego chcesz, półelfko? Dam głowę, że nic dobrego.}
+{2203}{Nie mam czasu dla mieszańców.}
+{2204}{Czego też możesz ode mnie chcieć, półelfko?}
+{2205}{Do rzeczy, półelfko. Nie mam całego dnia.}
+{2206}{Nie mam ochoty z tobą rozmawiać, mieszańcu.}
+{2207}{Nie mogę ci pomóc, półelfko.}
+{2208}{Nie mam czasu dla osobników twojego rodzaju, półelfko.}
+{2209}{Z mieszańcami się nie zadaję.}
+{2210}{Mówże, półelfko. Chyba że nie potrafisz?}
+{2211}{Nie znam cię, półelfko, i nie chcę cię poznać.}
+{2212}{Czegóż to półelfka mogłaby ode mnie chcieć?}
+{2213}{Przejdźże do rzeczy, półelfko.}
+{2214}{Chyba pomyliłaś drogi, mieszańcu. To nie jest miejsce dla takich jak ty.}
+{2215}{Co? Jesteś żebraczką? Czego chcesz, półelfko?}
+{2216}{To nie jest miejsce dla takich jak ty, mieszańcu.}
+{2217}{Nie zadajemy się tu z mieszańcami.}
+
+
+
+{2250}{Gnomka raczy ze mną rozmawiać?}
+{2251}{Nie przepadam za twoim rodzajem, gnomko.}
+{2252}{Czego chcesz, gnomko? Dam głowę, że nic dobrego.}
+{2253}{Nie mam czasu dla gnomów.}
+{2254}{Czegóż to gnomka może ode mnie chcieć?}
+{2255}{Do rzeczy, gnomko. Nie mam całego dnia.}
+{2256}{Nie mam cierpliwości do gnomów, idiotko.}
+{2257}{Nie mogę ci pomóc, gnomko.}
+{2258}{Nie mam czasu dla osobników twojego rodzaju, gnomko.}
+{2259}{Z gnomami się nie zadaję.}
+{2260}{Mówże, gnomko. Chyba że nie potrafisz?}
+{2261}{Nie znam cię, gnomko, i nie chcę cię poznać.}
+{2262}{A czego to gnomka mogłaby ode mnie chcieć?}
+{2263}{Przejdźże do rzeczy, gnomko.}
+{2264}{Skąd ci przyszło do głowy, że chciałabym rozmawiać z gnomką?}
+{2265}{Chyba się zgubiłaś, gnomko. Nie jesteś tu mile widziana.}
+{2266}{Co? Jesteś żebraczką? Czego chcesz, gnomko?}
+{2267}{Mów głośniej, gnomko. Nie mamrocz.}
+{2268}{Nie zadajemy się tu z takimi jak ty, gnomko.}
+
+
+
+{2300}{Niziołka raczy ze mną rozmawiać?}
+{2301}{Nie przepadam za twoim rodzajem, niziołko.}
+{2302}{Czego chcesz, niziołko? Dam głowę, że nic dobrego.}
+{2303}{Nie mam czasu dla niziołków.}
+{2304}{A czego to niziołka może ode mnie chcieć?}
+{2305}{Do rzeczy, niziołko. Nie mam całego dnia.}
+{2306}{Nie mam cierpliwości do niziołków, idiotko.}
+{2307}{Nie mogę ci pomóc, niziołko.}
+{2308}{Nie mam czasu dla osobników twojego rodzaju, niziołko.}
+{2309}{Z niziołkami się nie zadaję.}
+{2310}{Mówże, niziołko. Chyba że nie potrafisz?}
+{2311}{Nie znam cię, niziołko, i nie chcę cię poznać.}
+{2312}{A czego to niziołka mogłaby ode mnie chcieć?}
+{2313}{Przejdźże do rzeczy, niziołko.}
+{2314}{Skąd ci przyszło do głowy, że mogłabym chcieć rozmawiać z niziołką?}
+{2315}{Pomyliłaś drogę, niziołko. Nikt cię tu nie chce.}
+{2316}{Co? Jesteś żebraczką? Czego chcesz, niziołko?}
+{2317}{Mów głośniej, niziołko. Nie mamrocz.}
+{2318}{Nie zadajemy się tu z takimi jak ty, niziołko.}
+
+
+{2350}{Półorczyca raczy ze mną rozmawiać?}
+{2351}{Nie przepadam za twoim rodzajem, półorczyco.}
+{2352}{Czego chcesz, półorczyco? Dam głowę, że nic dobrego.}
+{2353}{Nie mam czasu dla półorków.}
+{2354}{Czego też półorczyca może ode mnie chcieć?}
+{2355}{Do rzeczy, półorczyco. Nie mam całego dnia.}
+{2356}{Nie mam cierpliwości do półorków, idiotko.}
+{2357}{Nie mogę ci pomóc, półorczyco.}
+{2358}{Nie mam czasu dla takich jak ty, półorczyco.}
+{2359}{Z półorkami się nie zadaję.}
+{2360}{Mów, półorczyco. Chyba że nie potrafisz?}
+{2361}{Nie znam cię, półorczyco, i nie chcę cię poznać.}
+{2362}{Czego też półorczyca mogłaby ode mnie chcieć?}
+{2363}{Przejdź do rzeczy, półorczyco.}
+{2364}{Skąd ci przyszło do głowy, że chciałabym rozmawiać z półorczycą?}
+{2365}{Chyba się zgubiłaś, półorczyco. Nie jesteś tu mile widziana.}
+{2366}{Co? Jesteś żebraczką? Czego chcesz, półorczyco?}
+{2367}{Mów głośniej, półorczyco. Nie mamrocz.}
+{2368}{Nie zadajemy się tu z takimi jak ty, półorczyco.}
+
+
+{2400}{Półogrzyca raczyła się do mnie odezwać?}
+{2401}{Nie przepadam za takimi jak ty, półogrzyco.}
+{2402}{Czego chcesz, półogrzyco? Jestem pewna, że niczego dobrego.}
+{2403}{Nie mam czasu dla półogrów.}
+{2404}{Czego może chcieć ode mnie półogrzyca?}
+{2405}{Do rzeczy, półogrzyco. Nie mam całego dnia.}
+{2406}{Nie mam cierpliwości do półogrów, głupia.}
+{2407}{Nie mogę ci pomóc, półogrzyco.}
+{2408}{Nie mam czasu dla takich jak ty, półogrzyco.}
+{2409}{Nie zadaję się z półogrami.}
+{2410}{Mów, półogrzyco. A może nie umiesz?}
+{2411}{Nie znam cię, półogrzyco, i nie chcę cię poznać.}
+{2412}{Czegoż może chcieć ode mnie półogrzyca?}
+{2413}{Do rzeczy, półogrzyco.}
+{2414}{Dlaczego sądzisz, że chciałabym rozmawiać z półogrzycą?}
+{2415}{Chyba zabłądziłaś, półogrzyco. Nie jesteś tu mile widziana.}
+{2416}{Co? Żebraczka z ciebie? O co chodzi, półogrzyco?}
+{2417}{Mów głośniej, półogrzyco. Nie mamrocz.}
+{2418}{Nie zadajemy się tu z takimi jak ty, półogrzyco.}
+
+
+//Dark Elf
+{2450}{Nie mam cierpliwości do twej rasy, spiczastoucha.}
+{2451}{Nie mam dla ciebie czasu, elfko.}
+{2452}{Radzę ci stąd odejść, spiczastoucha.}
+{2453}{Nie mam czasu dla elfów.}
+{2454}{Czego też możesz ode mnie chcieć, elfko?}
+{2455}{Do rzeczy, elfko. Nie mam całego dnia.}
+{2456}{Nie mam ochoty z tobą rozmawiać, elfko.}
+{2457}{Nie mogę ci pomóc, elfko.}
+{2458}{Nie mam czasu dla osobników twojego rodzaju, elfko.}
+{2459}{Z elfami się nie zadaję.}
+{2460}{Mówże, elfko. Chyba że nie potrafisz?}
+{2461}{Nie znam cię, elfko, i nie chcę cię poznać.}
+{2462}{Czego też elfka mogłaby ode mnie chcieć?}
+{2463}{Przejdźże do rzeczy, elfko.}
+{2464}{Co? Jesteś żebraczką? Czego chcesz, elfko?}
+{2465}{To nie jest miejsce dla takich jak ty, elfko.}
+
+
+//Ogre
+{2500}{Ogrzyca raczyła się do mnie odezwać?}
+{2501}{Nie przepadam za takimi jak ty, ogrzyco.}
+{2502}{Czego chcesz, ogrzyco? Jestem pewna, że niczego dobrego.}
+{2503}{Nie mam czasu dla ogrów.}
+{2504}{Czego może chcieć ode mnie ogrzyca?}
+{2505}{Do rzeczy, ogrzyco. Nie mam całego dnia.}
+{2506}{Nie mam cierpliwości do ogrów, głupia.}
+{2507}{Nie mogę ci pomóc, ogrzyco.}
+{2508}{Nie mam czasu dla takich jak ty, ogrzyco.}
+{2509}{Nie zadaję się z ogrami.}
+{2510}{Mów, ogrzyco. A może nie umiesz?}
+{2511}{Nie znam cię, ogrzyco, i wcale nie chcę cię poznać.}
+{2512}{Czego ogrzyca mogłaby ode mnie chcieć?}
+{2513}{Przejdź do rzeczy, ogrzyco.}
+{2514}{Skąd ci przyszło do głowy, że chciałabym rozmawiać z ogrzycą?}
+{2515}{Chyba zabłądziłaś, ogrzyco. Nie jesteś tu mile widziana.}
+{2516}{Co? Przyszłaś tu na żebry? O co chodzi, ogrzyco?}
+{2517}{Mów głośniej, ogrzyco. Nie mamrocz.}
+{2518}{Nie zadajemy się tu z takimi jak ty, ogrzyco.}
+
+
+//Orc
+{2550}{Orczyca raczy ze mną rozmawiać?}
+{2551}{Nie przepadam za twoim rodzajem, orczyco.}
+{2552}{Czego chcesz, orczyco? Dam głowę, że nic dobrego.}
+{2553}{Nie mam czasu dla orków.}
+{2554}{Czego też orczyca może ode mnie chcieć?}
+{2555}{Do rzeczy, orczyco. Nie mam całego dnia.}
+{2556}{Nie mam cierpliwości do orków, idiotko.}
+{2557}{Nie mogę ci pomóc, orczyco.}
+{2558}{Nie mam czasu dla takich jak ty, orczyco.}
+{2559}{Z orkami się nie zadaję.}
+{2560}{Mów, orczyco. Chyba że nie potrafisz?}
+{2561}{Nie znam cię, orczyco, i nie chcę cię poznać.}
+{2562}{Czego też orczyca mogłaby ode mnie chcieć?}
+{2563}{Przejdź do rzeczy, orczyco.}
+{2564}{Skąd ci przyszło do głowy, że chciałabym rozmawiać z orczycą?}
+{2565}{Chyba się zgubiłaś, orczyco. Nie jesteś tu mile widziana.}
+{2566}{Co? Jesteś żebraczką? Czego chcesz, orczyco?}
+{2567}{Mów głośniej, orczyco. Nie mamrocz.}
+{2568}{Nie zadajemy się tu z takimi jak ty, orczyco.}
+
+// Initial worst greeting messages start at 3000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{3000}{Zostaw mnie w spokoju, idiotko.}
+{3001}{Na krew i piasek! Czemu mi zawracasz głowę, idiotko?}
+{3002}{Odczep się, dobrze? Jestem zajęta.}
+{3003}{Dlaczego taka idiotka jak ty musi mi zawracać głowę?}
+{3004}{Wyglądasz równie źle, jak cuchniesz.}
+{3005}{Nie lubię, kiedy przeszkadzają mi półgłówki. Czy to jasne?}
+{3006}{Czego chcesz, głupia?}
+{3007}{Ścierwo.  Nie będę rozmawiać z takimi jak ty.}
+{3008}{Zostaw mnie w spokoju, idiotko, albo wypruję ci flaki.}
+{3009}{Wynoś się, głupia.}
+
+{3050}{Wy, ludzie, jesteście najgorsi ze wszystkich...}
+{3051}{Odczep się, człowieku! Jestem zajęta.}
+{3052}{Bez dwóch zdań, jesteś bezrozumnym człowiekiem...}
+{3053}{Ludzie!  Powinno się was wszystkich pozamykać...}
+{3054}{Wy, ludzie, przyprawiacie mnie o mdłości!}
+{3055}{Czego chcesz, ludzki śmieciu?}
+{3056}{Czego chcesz, głupi człowieku?}
+{3057}{Ludzkie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3058}{Twa obecność napawa mnie wstrętem, człowieku.}
+{3059}{Zejdź mi z oczu, człowieku.}
+
+{3100}{Wy, krasnoludy, jesteście najgorsi ze wszystkich...}
+{3101}{Odczep się, parszywa krasnoludko! Jestem zajęta.}
+{3102}{Bez dwóch zdań, jesteś krasnoludką z kamieniem zamiast mózgu...}
+{3103}{Krasnoludy!  Powinno się was wszystkich pogrzebać...}
+{3104}{Kolejna arogancka krasnoludka. Czego chcesz, idiotko?}
+{3105}{Wy, krasnoludy, przyprawiacie mnie o mdłości.}
+{3106}{Nie cierpię krasnoludów.}
+{3107}{Czego chcesz, ciemna krasnoludko?}
+{3108}{Krasnoludzkie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3109}{Twa obecność napawa mnie wstrętem, krasnoludko.}
+{3110}{Zejdź mi z oczu, krasnoludko.}
+
+
+{3150}{Wy, elfy, jesteście najgorsi ze wszystkich...}
+{3151}{Odczep się, parszywa elfko! Jestem zajęta.}
+{3152}{Bez dwóch zdań, jesteś elfką ze zdrewniałym mózgiem...}
+{3153}{Elfy!  Powinno się was wszystkie powiesić...}
+{3154}{Jeszcze jedna arogancka elfka. Czego chcesz?}
+{3155}{Wiedziałam co prawda, że elfy są odrażające, ale ty...}
+{3156}{Nie cierpię elfów. Czy wyraziłam się dość jasno?}
+{3157}{Czego chcesz, ciemna elfko?}
+{3158}{Elfie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3159}{Twa obecność napawa mnie wstrętem, elfko.}
+{3160}{Zejdź mi z oczu, elfko.}
+{3161}{Twoje elfie maniery przyprawiają mnie o mdłości.  Wynoś się.}
+
+{3200}{Kolejny bękart mieszanej krwi. Czego chcesz?}
+{3201}{Wy, elfy, jesteście najgorsi ze wszystkich...}
+{3202}{Wynoś się, parszywy mieszańcu! Jestem zajęta.}
+{3203}{Bez dwóch zdań, jesteś mieszańcem ze zdrewniałym mózgiem...}
+{3204}{Mieszańcy!  Powinno was wszystkich z dymem puścić.}
+{3205}{Jeszcze jeden arogancki mieszaniec. Czego chcesz?}
+{3206}{Myślałam, że elfy czystej krwi są odrażające, ale ty...}
+{3207}{Nie cierpię elfów i im podobnych.}
+{3208}{Czego chcesz, ciemny mieszańcu?}
+{3209}{Elfie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3210}{Twa obecność napawa mnie wstrętem, mieszańcu.}
+{3211}{Zejdź mi z oczu, elfi śmieciu.}
+
+
+{3250}{Kolejna gnomka urodzona ze srebrną łyżeczką w ustach. Czego chcesz?}
+{3251}{Wy, gnomy, jesteście najgorsi ze wszystkich...}
+{3252}{Odczep się, parszywa gnomko! Jestem zajęta.}
+{3253}{Kolejna gnomka dusigroszka...}
+{3254}{Gnomy!  Powinno się was wszystkich spalić...}
+{3255}{Kolejna skąpa gnomka. Czego chcesz, idiotko?}
+{3256}{Nie cierpię gnomów i im podobnych.}
+{3257}{Czego chcesz, ciemna gnomko?}
+{3258}{Gnomie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3259}{Twoja obecność napawa mnie wstrętem, gnomko.}
+{3260}{Zejdź mi z oczu, gnomi śmieciu.}
+{3261}{Większość gnomów jest odrażająca, ale ty bijesz wszystkie na głowę.}
+
+{3300}{Kolejna nieznośna niziołka. Czego chcesz?}
+{3301}{Wy, niziołki, jesteście najgorsi ze wszystkich...}
+{3302}{Wynoś się, parszywa niziołko! Jestem zajęta.}
+{3303}{Kolejna niziołka, której nie chce się myśleć...}
+{3304}{Niziołki!  Powinno się was wszystkich na pale powbijać.}
+{3305}{Te marudne niziołki... Czego chcesz?}
+{3306}{Odpychasz mnie, niziołko.}
+{3307}{Nie cierpię niziołków i im podobnych.}
+{3308}{Czego chcesz, ciemna niziołko?}
+{3309}{Niziołkowe ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3310}{Twoja obecność napawa mnie wstrętem, niziołko.}
+{3311}{Zejdź mi z oczu, niziołkowy śmieciu.}
+{3312}{Jak na tak małą istotę, jesteś wprost kolosalnie odpychająca, niziołko...}
+
+{3350}{Kolejny bękart mieszanej krwi. Czego chcesz?}
+{3351}{Wy, orkowa hołoto, jesteście najgorsi ze wszystkich...}
+{3352}{Wynoś się, parszywy mieszańcu! Jestem zajęta.}
+{3353}{Bez dwóch zdań, jesteś mieszańcem o małym móżdżku...}
+{3354}{Mieszańcy!  Powinno się was wszystkich ze skóry obedrzeć.}
+{3355}{Kolejny zrzędliwy mieszaniec. Czego chcesz?}
+{3356}{Zawsze myślałam, że to pełnej krwi orki są odrażające, ale ty...}
+{3357}{Nie cierpię orków i im podobnych.}
+{3358}{Czego chcesz, ciemny mieszańcu?}
+{3359}{Orkowy pomiot.  Nie rozmawiam z takimi jak ty.}
+{3360}{Twoja obecność napawa mnie wstrętem, mieszańcu.}
+{3361}{Zejdź mi z oczu, orkowy pomiocie.}
+{3362}{Widzę, że nawet mieszańcy z orkową krwią są odrażający. Precz!}
+
+{3400}{Jeszcze jeden prymitywny mieszaniec. Czego chcesz?}
+{3401}{Wy, ogrza hołoto, jesteście najgorsi ze wszystkich...}
+{3402}{Wynoś się, parszywy mieszańcu! Jestem zajęta.}
+{3403}{Bez dwóch zdań, jesteś mieszańcem o małym móżdżku...}
+{3404}{Mieszańcy!  Powinno się was wszystkich ukamienować.}
+{3405}{Jeszcze jeden mieszaniec-analfabeta. Czego chcesz?}
+{3406}{Nie cierpię ogrów i im podobnych.}
+{3407}{Czego chcesz, ciemny mieszańcu?}
+{3408}{Ogrzy pomiot.  Nie rozmawiam z takimi jak ty.}
+{3409}{Twoja obecność napawa mnie wstrętem, mieszańcu.}
+{3410}{Zejdź mi z oczu, ogrzy śmieciu.}
+{3411}{Widzę, że nawet mieszańcy z ogrzą krwią są odrażający. Precz!}
+
+//Dark Elf
+{3450}{Wy, elfy, jesteście najgorsi ze wszystkich...}
+{3451}{Odczep się, parszywa elfko! Jestem zajęta.}
+{3452}{Bez dwóch zdań, jesteś elfką ze zdrewniałym mózgiem...}
+{3453}{Elfy!  Powinno się was wszystkie powiesić...}
+{3454}{Jeszcze jedna arogancka elfka. Czego chcesz?}
+{3455}{Wiedziałam co prawda, że elfy są odrażające, ale ty...}
+{3456}{Nie cierpię elfów. Czy wyraziłam się dość jasno?}
+{3457}{Czego chcesz, ciemna elfko?}
+{3458}{Elfie ścierwo.  Nie rozmawiam z takimi jak ty.}
+{3459}{Twa obecność napawa mnie wstrętem, elfko.}
+{3460}{Zejdź mi z oczu, elfko.}
+{3461}{Twoje elfie maniery przyprawiają mnie o mdłości.  Wynoś się.}
+
+//Ogre
+{3500}{Kolejna barbarzyńska ogrzyca. Czego chcesz?}
+{3501}{Wy, ogrza hołoto, jesteście najgorsi ze wszystkich...}
+{3502}{Wynoś się, parszywa ogrzyco! Jestem zajęta.}
+{3503}{Bez dwóch zdań, jesteś ogrzycą o małym móżdżku...}
+{3504}{Ogry!  Powinno się was wszystkich ukamienować.}
+{3505}{Kolejna niepiśmienna ogrzyca. Czego chcesz?}
+{3506}{Nie cierpię ogrów.}
+{3507}{Czego chcesz, ciemna ogrzyco?}
+{3508}{Ogrzy pomiot.  Nie rozmawiam z takimi jak ty.}
+{3509}{Twoja obecność napawa mnie wstrętem, ogrzyco.}
+{3510}{Zejdź mi z oczu, ogrzy śmieciu.}
+{3511}{Ogry są odrażające. Zejdź mi z oczu!}
+
+//Orc
+{3550}{Kolejna źle urodzona orczyca. Czego chcesz?}
+{3551}{Wy, orkowe szumowiny, jesteście najgorsi ze wszystkich...}
+{3552}{Wynoś się, parszywa orczyco! Jestem zajęta.}
+{3553}{Jakem żywa, typowa orczyca o małym móżdżku...}
+{3554}{Orkowie!  Powinno się was wszystkich ze skóry obedrzeć.}
+{3555}{Kolejna kapryśna orczyca. Czego chcesz?}
+{3556}{Myślałam, że orkowie są odrażający, ale ty...}
+{3557}{Nie cierpię orków.}
+{3558}{Czego chcesz, nieoświecona orczyco?}
+{3559}{Orkowy pomiot.  Nie rozmawiam z takimi jak ty.}
+{3560}{Twoja obecność napawa mnie wstrętem, orczyco.}
+{3561}{Zejdź mi z oczu, orkowy pomiocie.}
+{3562}{Orkowie są odrażający. Zejdź mi z oczu!}
+
+// Second bad greeting messages start at 4000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{4000}{Czego tu znowu szukasz?  Nie mam zamiaru rozmawiać z tobą jeszcze raz.}
+{4001}{Nie przypominam sobie, żebym chciała z tobą ponownie rozmawiać.}
+{4002}{Przestań tu wracać.}
+{4003}{Mam dość twoich bredni. Zostaw mnie w spokoju.}
+{4004}{Wolałabym z tobą nie rozmawiać.}
+{4005}{Do rzeczy. Nie mam całego dnia.}
+{4006}{Nie mam czasu dla takich jak ty.}
+{4007}{Zostaw mnie w spokoju. Nie lubię cię.}
+{4008}{Raczej nie chcę z tobą rozmawiać.}
+{4009}{Lepiej, żebyś miała dobry powód, by znów ze mną rozmawiać.}
+{4010}{Co to w ogóle ma znaczyć?}
+{4011}{Powiedz, co masz do powiedzenia, i odejdź.}
+{4012}{Czego ode mnie chcesz?}
+{4013}{Wolałabym z tobą nie rozmawiać.}
+{4014}{Z jakiej racji mi przeszkadzasz?}
+{4015}{Nie mam zbyt wiele czasu dla takich jak ty.}
+{4016}{Odejdź. Nie lubiłam cię już wtedy, gdy ostatnio rozmawiałyśmy...}
+{4017}{Daj mi w końcu święty spokój.  Mam już cię szczerze dość.}
+
+{4050}{Nie mam ochoty z tobą rozmawiać, człowieku.}
+{4051}{Z jakiej racji jeszcze raz zawracasz mi głowę, człowieku?}
+{4052}{Nie pamiętam, bym prosiła cię o ponowną wizytę, człowieku.}
+{4053}{Zostaw mnie w spokoju.  Nie mam czasu dla ludzi, a zwłaszcza dla ciebie.}
+{4054}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, człowieku?}
+{4055}{Odejdź ode mnie, człowieku...}
+{4056}{Czemu znowu zawracasz mi głowę, człowieku?}
+{4057}{Wy, ludzie, gadacie zdecydowanie za dużo.  Nie mam na to czasu.}
+{4058}{Nie trawię ani ciebie, ani twoich ludzkich przywar...}
+{4059}{Czemu ponownie mi się naprzykrzasz, człowieku?}
+{4060}{Odejdź, człowieku. Nie potrzebuję kłopotów z twojej strony...}
+{4061}{Nie interesuje mnie to, co masz do powiedzenia, człowieku.}
+{4062}{Czego ode mnie chcesz, człowieku?}
+{4063}{Dlaczego ktoś twojego pokroju zwraca się do mnie, człowieku?}
+{4064}{Wolałabym z tobą nie rozmawiać, człowieku.}
+{4065}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, człowieku...}
+{4066}{Nie mam zbyt wiele czasu dla takich jak ty, człowieku.}
+{4067}{Widać nie dość jasno się wyraziłam, człowieku.  Odejdź stąd.}
+{4068}{Nie mam dziś cierpliwości dla ludzi.  Idź stąd, proszę.}
+
+{4100}{Nie mam ochoty z tobą rozmawiać, krasnoludko.}
+{4101}{Z jakiej racji jeszcze raz zawracasz mi głowę, krasnoludko?}
+{4102}{Nie pamiętam, bym prosiła cię o ponowną wizytę, krasnoludko.}
+{4103}{Zostaw mnie w spokoju.  Nie mam czasu dla krasnoludów, a zwłaszcza dla ciebie.}
+{4104}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, krasnoludko?}
+{4105}{Odejdź ode mnie, krasnoludko...}
+{4106}{Czemu znowu zawracasz mi głowę, krasnoludko?}
+{4107}{Wy, krasnoludy, gadacie zdecydowanie za dużo.  Nie mam na to czasu.}
+{4108}{Nie trawię ani ciebie, ani twoich krasnoludzkich przywar...}
+{4109}{Czemu znowu mi się naprzykrzasz, krasnoludko?}
+{4110}{Odejdź, krasnoludko. Nie potrzebuję kłopotów z twojej strony...}
+{4111}{Nie interesuje mnie to, co masz do powiedzenia, krasnoludko.}
+{4112}{Powiedz, co masz do powiedzenia, i odejdź, krasnoludko.}
+{4113}{Trafiłaś na nie tę osobę, co trzeba, krasnoludko.}
+{4114}{Czego ode mnie chcesz, krasnoludko?}
+{4115}{Dlaczego ktoś twojego pokroju zwraca się do mnie, krasnoludko?}
+{4116}{Wolałabym z tobą nie rozmawiać, krasnoludko.}
+{4117}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, krasnoludko...}
+{4118}{Nie mam zbyt wiele czasu dla takich jak ty, krasnoludko.}
+{4119}{Widać nie dość jasno się wyraziłam, krasnoludko.  Odejdź stąd.}
+{4120}{Nie mam dziś cierpliwości dla krasnoludów.  Idź stąd, proszę.}
+
+{4150}{Nie mam ochoty z tobą rozmawiać, elfko.}
+{4151}{Z jakiej racji jeszcze raz zawracasz mi głowę, elfko?}
+{4152}{Nie pamiętam, bym prosiła cię o ponowną wizytę, elfko.}
+{4153}{Zostaw mnie w spokoju.  Nie mam czasu dla elfów, a zwłaszcza dla ciebie.}
+{4154}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, elfko?}
+{4155}{Odejdź ode mnie, elfko...}
+{4156}{Czemu znowu zawracasz mi głowę, elfko?}
+{4157}{Wy, elfy, gadacie zdecydowanie za dużo.  Nie mam na to czasu.}
+{4158}{Nie trawię ani ciebie, ani twoich elfich przywar...}
+{4159}{Czemu ponownie mi się naprzykrzasz, elfko?}
+{4160}{Odejdź, elfko. Nie potrzebuję kłopotów z twojej strony...}
+{4161}{Nie interesuje mnie to, co masz do powiedzenia, elfko.}
+{4162}{Powiedz, co masz do powiedzenia, i odejdź, elfko.}
+{4163}{Trafiłaś na nie tę osobę, co trzeba, elfko.}
+{4164}{Czego ode mnie chcesz, elfko?}
+{4165}{Dlaczego ktoś twojego pokroju zwraca się do mnie, elfko?}
+{4166}{Wolałabym z tobą nie rozmawiać, elfko.}
+{4167}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, elfko...}
+{4168}{Nie mam zbyt wiele czasu dla takich jak ty, elfko.}
+{4169}{Widać nie dość jasno się wyraziłam, elfko.  Odejdź stąd.}
+{4170}{Nie mam dziś cierpliwości dla elfów.  Idź stąd, proszę.}
+
+{4200}{Nie mam ochoty z tobą rozmawiać, mieszańcu.}
+{4201}{Z jakiej racji jeszcze raz zawracasz mi głowę, mieszańcu?}
+{4202}{Nie pamiętam, bym cię prosiła o ponowną wizytę, mieszańcu.}
+{4203}{Zostaw mnie w spokoju. Nie mam czasu dla elfów, a zwłaszcza dla ciebie...}
+{4204}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, mieszańcu?}
+{4205}{Odejdź ode mnie, mieszańcu...}
+{4206}{Czemu znowu zawracasz mi głowę, mieszańcu?}
+{4207}{Wy, elfopodobne istoty, zawsze za dużo gadacie. Nie mam na to czasu...}
+{4208}{Nie trawię cię, półelfko...}
+{4209}{Czemu ponownie mi się naprzykrzasz, mieszańcu?}
+{4210}{Odejdź, mieszańcu. Nie potrzebuję kłopotów z twojej strony...}
+{4211}{Nie interesuje mnie to, co masz do powiedzenia, mieszańcu.}
+{4212}{Powiedz, co masz do powiedzenia, i odejdź, mieszańcu.}
+{4213}{Trafiłaś na niewłaściwą osobę, mieszańcu.}
+{4214}{Czego ode mnie chcesz, mieszańcu?}
+{4215}{Dlaczego ktoś twojego pokroju zwraca się do mnie, mieszańcu?}
+{4216}{Wolałabym z tobą nie rozmawiać, mieszańcu.}
+{4217}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, mieszańcu...}
+{4218}{Nie mam zbyt wiele czasu dla takich jak ty, mieszańcu.}
+{4219}{Widać nie dość jasno się wyraziłam, mieszańcu.  Odejdź stąd.}
+
+
+{4250}{Nie mam ochoty z tobą rozmawiać, gnomko.}
+{4251}{Z jakiej racji jeszcze raz zawracasz mi głowę, gnomko?}
+{4252}{Nie pamiętam, bym prosiła cię o ponowną wizytę, gnomko.}
+{4253}{Zostaw mnie w spokoju. Nie mam czasu dla was, skąpych gnomów.}
+{4254}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, gnomko?}
+{4255}{Odejdź ode mnie, gnomko...}
+{4256}{Czemu znowu zawracasz mi głowę, gnomko?}
+{4257}{Wy, gnomy, zawsze gadacie bez sensu. Nie mam na to czasu...}
+{4258}{Nie trawię ani ciebie, ani twojego skąpstwa...}
+{4259}{Czemu mi się ponownie naprzykrzasz, gnomko?}
+{4260}{Odejdź, gnomko. Nie potrzebuję kłopotów z twojej strony...}
+{4261}{Nie interesuje mnie to, co masz do powiedzenia, gnomko.}
+{4262}{Powiedz, co masz do powiedzenia, i odejdź, gnomko.}
+{4263}{Trafiłaś na nie tę osobę, co trzeba, gnomko.}
+{4264}{Czego ode mnie chcesz, gnomko?}
+{4265}{Dlaczego ktoś twojego pokroju zwraca się do mnie, chciwa gnomko?}
+{4266}{Wolałabym z tobą nie rozmawiać, gnomko.}
+{4267}{Zostaw mnie w spokoju. Twoja paplanina mnie męczy, handlarko walutami...}
+{4268}{Nie mam zbyt wiele czasu dla takich jak ty, gnomko.}
+{4269}{Widać nie dość jasno się wyraziłam, gnomko.  Odejdź stąd.}
+{4270}{Nie mam dziś cierpliwości dla gnomów.  Idź stąd, proszę.}
+
+{4300}{Nie mam ochoty z tobą rozmawiać, niziołko.}
+{4301}{Z jakiej racji jeszcze raz zawracasz mi głowę, niziołko?}
+{4302}{Nie pamiętam, bym prosiła cię o ponowną wizytę, niziołko.}
+{4303}{Zostaw mnie w spokoju.  Nie mam czasu dla niziołków, a zwłaszcza dla ciebie.}
+{4304}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, niziołko?}
+{4305}{Odejdź ode mnie, niziołko...}
+{4306}{Czemu znowu zawracasz mi głowę, niziołko?}
+{4307}{Wy, niziołki, pleciecie jedynie trzy po trzy.  Nie mam na to czasu.}
+{4308}{Nie trawię ani ciebie, ani twoich niziołkowych przywar...}
+{4309}{Czemu mi się znowu naprzykrzasz, niziołko?}
+{4310}{Odejdź, mieszańcu. Nie potrzebuję kłopotów z twojej strony...}
+{4311}{Nie interesuje mnie to, co masz do powiedzenia, niziołko.}
+{4312}{Powiedz to, co masz do powiedzenia i idź stąd, niziołko.}
+{4313}{Trafiłaś na nie tę osobę, co trzeba, niziołko.}
+{4314}{Czego ode mnie chcesz, niziołko?}
+{4315}{Dlaczego ktoś twojego pokroju zwraca się do mnie, niziołko?}
+{4316}{Wolałabym z tobą nie rozmawiać, niziołko.}
+{4317}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, niziołko...}
+{4318}{Nie mam zbyt wiele czasu dla takich jak ty, niziołko.}
+{4319}{Widać nie dość jasno się wyraziłam, niziołko.  Odejdź stąd.}
+{4320}{Nie mam dziś cierpliwości dla niziołków.  Idź stąd, proszę.}
+{4321}{Wy, leniwe niziołki, zawsze sprowadzacie kłopoty, dokądkolwiek pójdziecie.}
+
+{4350}{Nie mam ochoty z tobą rozmawiać, mieszańcu.}
+{4351}{Z jakiej racji jeszcze raz zawracasz mi głowę, mieszańcu?}
+{4352}{Nie przypominam sobie, bym cię prosiła o ponowną wizytę, mieszańcu.}
+{4353}{Zostaw mnie w spokoju.  Nie mam czasu dla orków, a zwłaszcza dla ciebie.}
+{4354}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, mieszańcu?}
+{4355}{Odejdź ode mnie, mieszańcu...}
+{4356}{Czemu znowu zawracasz mi głowę, mieszańcu?}
+{4357}{Wy, orkowie, zawsze sprawiacie kłopoty. Nie mam na to czasu...}
+{4358}{Nie trawię ani ciebie, ani twojej orkowej głupoty.}
+{4359}{Czemu ponownie mi się naprzykrzasz, mieszańcu?}
+{4360}{Odejdź, mieszańcu. Nie potrzebuję kłopotów z twojej strony...}
+{4361}{Nie interesuje mnie to, co masz do powiedzenia, mieszańcu.}
+{4362}{Powiedz, co masz do powiedzenia, i odejdź, mieszańcu.}
+{4363}{Trafiłaś na nie tę osobę, co trzeba, mieszańcu.}
+{4364}{Czego ode mnie chcesz, mieszańcu?}
+{4365}{Dlaczego ktoś twojego pokroju zwraca się do mnie, mieszańcu?}
+{4366}{Wolałabym z tobą nie rozmawiać, mieszańcu.}
+{4367}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, mieszańcu...}
+{4368}{Nie mam zbyt wiele czasu dla takich jak ty, mieszańcu.}
+{4369}{Co cię wyciągnęło z bezpiecznej nory, mieszańcu?}
+
+{4400}{Nie mam ochoty z tobą rozmawiać, mieszańcu.}
+{4401}{Z jakiej racji jeszcze raz zawracasz mi głowę, mieszańcu?}
+{4402}{Nie pamiętam, bym cię prosiła o ponowną wizytę, mieszańcu.}
+{4403}{Zostaw mnie w spokoju. Nie mam czasu dla ogrów, zwłaszcza dla ciebie...}
+{4404}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, mieszańcu?}
+{4405}{Odejdź ode mnie, mieszańcu...}
+{4406}{Czemu znowu zawracasz mi głowę, półogrzyco?}
+{4407}{Wy, ogry, zawsze musicie wchodzić innym w drogę.  Nie mam na to czasu.}
+{4408}{Nie trawię ani ciebie, ani twojej ogrzej głupoty.}
+{4409}{Czemu mi się ponownie naprzykrzasz, mieszańcu?}
+{4410}{Odejdź, mieszańcu. Nie potrzebuję kłopotów z twojej strony...}
+{4411}{Nie interesuje mnie to, co masz do powiedzenia, mieszańcu.}
+{4412}{Powiedz, co masz do powiedzenia, i odejdź, mieszańcu.}
+{4413}{Trafiłaś na nie tę osobę, co trzeba, mieszańcu.}
+{4414}{Czego ode mnie chcesz, mieszańcu?}
+{4415}{Dlaczego ktoś twojego pokroju zwraca się do mnie, ogrzyco?}
+{4416}{Wolałabym z tobą nie rozmawiać, mieszańcu.}
+{4417}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, mieszańcu...}
+{4418}{Nie mam zbyt wiele czasu dla takich jak ty, półogrzyco...}
+{4419}{Widać nie dość jasno się wyraziłam, półogrzyco. Odejdź stąd.}
+{4420}{Nie mam dziś cierpliwości dla ogrów.  Idź stąd, proszę.}
+
+//Dark Elf
+{4450}{Nie mam ochoty z tobą rozmawiać, elfko.}
+{4451}{Z jakiej racji jeszcze raz zawracasz mi głowę, elfko?}
+{4452}{Nie pamiętam, bym prosiła cię o ponowną wizytę, elfko.}
+{4453}{Zostaw mnie w spokoju.  Nie mam czasu dla elfów, a zwłaszcza dla ciebie.}
+{4454}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, elfko?}
+{4455}{Odejdź ode mnie, elfko...}
+{4456}{Czemu znowu zawracasz mi głowę, elfko?}
+{4457}{Wy, elfy, gadacie zdecydowanie za dużo.  Nie mam na to czasu.}
+{4458}{Nie trawię ani ciebie, ani twoich elfich przywar...}
+{4459}{Czemu ponownie mi się naprzykrzasz, elfko?}
+{4460}{Odejdź, elfko. Nie potrzebuję kłopotów z twojej strony...}
+{4461}{Nie interesuje mnie to, co masz do powiedzenia, elfko.}
+{4462}{Powiedz, co masz do powiedzenia, i odejdź, elfko.}
+{4463}{Trafiłaś na nie tę osobę, co trzeba, elfko.}
+{4464}{Czego ode mnie chcesz, elfko?}
+{4465}{Dlaczego ktoś twojego pokroju zwraca się do mnie, elfko?}
+{4466}{Wolałabym z tobą nie rozmawiać, elfko.}
+{4467}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, elfko...}
+{4468}{Nie mam zbyt wiele czasu dla takich jak ty, elfko.}
+{4469}{Widać nie dość jasno się wyraziłam, elfko.  Odejdź stąd.}
+{4470}{Nie mam dziś cierpliwości dla elfów.  Idź stąd, proszę.}
+
+//Ogre
+{4500}{Nie mam ochoty z tobą rozmawiać, ogrzyco.}
+{4501}{Z jakiej racji jeszcze raz zawracasz mi głowę, ogrzyco?}
+{4502}{Nie pamiętam, bym cię prosiła o ponowną wizytę, ogrzyco.}
+{4503}{Zostaw mnie w spokoju. Nie mam czasu dla ogrów, zwłaszcza dla ciebie...}
+{4504}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, ogrzyco?}
+{4505}{Odejdź ode mnie, ogrzyco...}
+{4506}{Czemu znowu zawracasz mi głowę, ogrzyco?}
+{4507}{Wy, ogry, zawsze musicie wchodzić innym w drogę.  Nie mam na to czasu.}
+{4508}{Nie trawię ani ciebie, ani twojej ogrzej głupoty.}
+{4509}{Czemu mi się ponownie naprzykrzasz, ogrzyco?}
+{4510}{Odejdź, ogrzyco. Nie potrzebuję kłopotów z twojej strony...}
+{4511}{Nie interesuje mnie to, co masz do powiedzenia, ogrzyco.}
+{4512}{Powiedz, co masz do powiedzenia, i odejdź, ogrzyco.}
+{4513}{Trafiłaś na nie tę osobę, co trzeba, ogrzyco.}
+{4514}{Czego ode mnie chcesz, ogrzyco?}
+{4515}{Dlaczego ktoś twojego pokroju zwraca się do mnie, ogrzyco?}
+{4516}{Wolałabym z tobą nie rozmawiać, ogrzyco.}
+{4517}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, ogrzyco...}
+{4518}{Nie mam zbyt wiele czasu dla takich jak ty, ogrzyco.}
+{4519}{Widać nie dość jasno się wyraziłam, ogrzyco. Odejdź stąd.}
+{4520}{Nie mam dziś cierpliwości dla ogrów.  Idź stąd, proszę.}
+
+//Orc
+{4550}{Nie mam ochoty z tobą rozmawiać, orczyco.}
+{4551}{Z jakiej racji jeszcze raz zawracasz mi głowę, orczyco?}
+{4552}{Nie przypominam sobie, bym cię prosiła o ponowną wizytę, orczyco.}
+{4553}{Zostaw mnie w spokoju.  Nie mam czasu dla orków, a zwłaszcza dla ciebie.}
+{4554}{Jak zawsze się wtrącasz... Mogłabyś dać mi wreszcie spokój, orczyco?}
+{4555}{Odejdź ode mnie, orczyco...}
+{4556}{Czemu znowu zawracasz mi głowę, orczyco?}
+{4557}{Wy, orkowie, zawsze sprawiacie kłopoty. Nie mam na to czasu...}
+{4558}{Nie trawię ani ciebie, ani twojej orkowej głupoty.}
+{4559}{Czemu ponownie mi się naprzykrzasz, orczyco?}
+{4560}{Odejdź, orczyco. Nie potrzebuję kłopotów z twojej strony...}
+{4561}{Nie interesuje mnie to, co masz do powiedzenia, orczyco.}
+{4562}{Powiedz, co masz do powiedzenia, i odejdź, orczyco.}
+{4563}{Trafiłaś na nie tę osobę, co trzeba, orczyco.}
+{4564}{Czego ode mnie chcesz, orczyco?}
+{4565}{Dlaczego ktoś twojego pokroju zwraca się do mnie, orczyco?}
+{4566}{Wolałabym z tobą nie rozmawiać, orczyco.}
+{4567}{Zostaw mnie w spokoju. Twoje brednie mnie męczą, orczyco...}
+{4568}{Nie mam zbyt wiele czasu dla takich jak ty, orczyco.}
+{4569}{Co cię wyciągnęło z bezpiecznej nory, orczyco?}
+
+
+// Second worst greeting messages start at 5000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{5000}{Czemu tu znowu wracasz, żeby mi się naprzykrzać, idiotko?}
+{5001}{Nie chcę z tobą znów rozmawiać, głupia suko.}
+{5002}{Przestań tu wracać, niegodziwa łajdaczko.}
+{5003}{Dość mam już twoich bredni. Zostaw mnie w spokoju.}
+{5004}{Do diabła! Czyż to nie ta łajdaczka? Czego teraz chcesz?}
+{5005}{Nie mam zamiaru z tobą rozmawiać.}
+{5006}{Nie mam zamiaru z tobą rozmawiać, suko.}
+{5007}{Do stu diabłów! Czego teraz chcesz, nieznośna nędznico?}
+{5008}{Odczep się! Czemu mnie nachodzisz?}
+{5009}{Nie mam czasu dla takich jak ty.}
+{5010}{Wcale cię nie lubię. Czemu nieustannie mi się naprzykrzasz?}
+{5011}{Nie mam zamiaru z tobą rozmawiać.}
+{5012}{Nie ma tu dla ciebie miejsca. Proszę, odejdź, zanim będę zmuszona cię dotkliwie pobić.}
+{5013}{Na ogień i potępienie, oto ta zgrzybiała kreatura! Powiedz, co masz do powiedzenia, i odejdź.}
+{5014}{Do mnie mówisz, odrażająca łajdaczko?}
+{5015}{Dlaczego się tak nieustannie naprzykrzasz?}
+{5016}{Czego tym razem chcesz ode mnie?}
+{5017}{Zostaw mnie w spokoju, plugawa istoto!}
+{5018}{Precz stąd!}
+{5019}{Wynoś się stąd, suko!}
+
+
+
+{5050}{Do diabła! Głupia ludzka istota. Wynoś się.}
+{5051}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami ludzka istoto.}
+{5052}{Czego teraz chcesz, nędznico? Nie mam czasu dla ludzi.}
+{5053}{Czemu znów zawracasz mi głowę, tchórzliwa ludzka istoto?}
+{5054}{[mamrocze] Znowu wylazłaś spod kamienia, człowieku?}
+{5055}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, ludzka istoto?}
+{5056}{Czyż to nie ta drobna, tchórzliwa ludzka istota?}
+{5057}{Czemu mi ciągle zawracasz głowę, ludzka gnido?}
+{5058}{Trzymaj się ode mnie z daleka, przeklęta ludzka istoto. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5059}{Bezczelna ludzka istota! Wynocha stąd.}
+{5060}{Zostaw mnie w spokoju, ludzki pomiocie!}
+{5061}{Czemu znów zawracasz mi głowę, nieokrzesana ludzka istoto?}
+{5062}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię ludzi, tępoto?}
+{5063}{Słuchaj, ludzka istoto. Nie lubię cię, czy to JASNE?}
+{5064}{Wynoś się, ty ludzka małpo z rozdziawioną gębą!}
+{5065}{Mam jeszcze raz przypomnieć, że ludzie nie są tu mile widziani?}
+{5066}{Tfu! Znowu ta tchórzliwa ludzka istota? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5067}{Gardzę tobą i twoimi bezmyślnymi pobratymcami, ckliwa ludzka istoto.}
+
+
+{5100}{Do diabła! Głupia krasnoludka. Wynoś się.}
+{5101}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami krasnoludko.}
+{5102}{Czego teraz chcesz, nędznico? Nie mam czasu dla krasnoludów.}
+{5103}{Czemu znów zawracasz mi głowę, tchórzliwa krasnoludko?}
+{5104}{[mamrocze] Znowu wylazłaś ze swojej jamy, krasnoludzie?}
+{5105}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, krasnoludko?}
+{5106}{Czyż to nie ta drobna, tchórzliwa krasnoludka?}
+{5107}{Czemu mi ciągle zawracasz głowę, krasnoludzka gnido?}
+{5108}{Trzymaj się ode mnie z daleka, przeklęta krasnoludko. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5109}{Bezczelna krasnoludka! Wynocha stąd.}
+{5110}{Zostaw mnie w spokoju, krasnoludzki pomiocie!}
+{5111}{Czemu znów zawracasz mi głowę, nieokrzesana krasnoludko?}
+{5112}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię krasnoludów, tępoto?}
+{5113}{Słuchaj, krasnoludko. Nie lubię cię, czy to JASNE?}
+{5114}{Wynoś się, ty krasnoludzka małpo z rozdziawioną gębą!}
+{5115}{Mam jeszcze raz przypomnieć, że krasnoludy nie są tu mile widziane?}
+{5116}{Tfu! Znowu ta tchórzliwa krasnoludka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5117}{Gardzę tobą i twoimi bezmyślnymi pobratymcami, ckliwa krasnoludko.}
+
+
+{5150}{Do diabła! Głupia elfka. Wynoś się.}
+{5151}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami elfko.}
+{5152}{Czego teraz chcesz, nędznico? Nie mam czasu dla elfów.}
+{5153}{Czemu znów zawracasz mi głowę, tchórzliwa elfko?}
+{5154}{[mamrocze] Znowu zlazłaś z drzewa, elfko?}
+{5155}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, elfko?}
+{5156}{Czyż to nie ta drobna, tchórzliwa elfka?}
+{5157}{Czemu mi ciągle zawracasz głowę, elfia gnido?}
+{5158}{Trzymaj się ode mnie z daleka, przeklęta elfko. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5159}{Bezczelna elfka! Wynocha stąd.}
+{5160}{Zostaw mnie w spokoju, elfi pomiocie!}
+{5161}{Czemu znów zawracasz mi głowę, nieokrzesana elfko?}
+{5162}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię elfów, tępoto?}
+{5163}{Słuchaj, elfko. Nie lubię cię, czy to JASNE?}
+{5164}{Wynoś się, ty elfia małpo z rozdziawioną gębą!}
+{5165}{Mam jeszcze raz przypomnieć, że elfy nie są tu mile widziane?}
+{5166}{Tfu! Znowu ta tchórzliwa elfka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5167}{Gardzę tobą i twoimi bezmyślnymi pobratymcami, ckliwa elfko.}
+{5168}{Wynoś się, ty elfia małpo z rozdziawioną gębą, co łazi po drzewach!}
+{5169}{Gardzę tobą i twoimi zarozumiałymi pobratymcami, snobistyczna elfko.}
+
+
+
+{5200}{Do diabła! Głupia półelfka. Wynoś się.}
+{5201}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami półelfko.}
+{5202}{Czego teraz chcesz, nędznico? Nie mam czasu dla mieszańców.}
+{5203}{Czemu znów zawracasz mi głowę, tchórzliwa półelfko?}
+{5204}{[mamrocze] Twoje miejsce jest w przytułku, nie tutaj, półelfko!}
+{5205}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, półelfko?}
+{5206}{Czyż to nie ta drobna, tchórzliwa półelfka?}
+{5207}{Czemu ciągle zawracasz mi głowę, ty skundlona gnido mieszańców?}
+{5208}{Trzymaj się ode mnie z daleka, przeklęty mieszańcu. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5209}{Bezczelna półelfka! Wynocha stąd.}
+{5210}{Zostaw mnie w spokoju, mieszańcza szumowino!}
+{5211}{Czemu znów zawracasz mi głowę, nieokrzesana półelfko?}
+{5212}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię mieszańców, tępoto?}
+{5213}{Słuchaj, półelfko. Nie lubię cię, czy to JASNE?}
+{5214}{Wynoś się, ty półelfia małpo z rozdziawioną gębą!}
+{5215}{Czy muszę ci przypominać, że mieszańcy nie są tu mile widziani?}
+{5216}{Tfu! Znowu ta tchórzliwa półelfka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5217}{Gardzę tobą i twoimi bezmyślnymi pobratymcami, ckliwa półelfko.}
+{5218}{Wynocha, ty małpo mieszańców z rozdziawioną gębą, co łazi po drzewach!}
+{5219}{Gardzę tobą i twoimi zarozumiałymi pobratymcami, snobistyczna półelfko.}
+
+
+{5250}{Do diabła! Głupia gnomka. Wynoś się.}
+{5251}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami gnomko.}
+{5252}{Czego teraz chcesz, nędznico? Nie mam czasu dla gnomów.}
+{5253}{Czemu znów zawracasz mi głowę, tchórzliwa gnomko?}
+{5254}{[mamrocze] Znowu zlazłaś ze swojej góry złota, gnomko?}
+{5255}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, gnomko?}
+{5256}{Czyż to nie ta drobna, tchórzliwa gnomka?}
+{5257}{Czemu ciągle zawracasz mi głowę, skundlona gnomia gnido?}
+{5258}{Trzymaj się ode mnie z daleka, przeklęta gnomko. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5259}{Bezczelna gnomka! Wynocha stąd.}
+{5260}{Zostaw mnie w spokoju, gnomi pomiocie!}
+{5261}{Czemu znów zawracasz mi głowę, nieokrzesana gnomko?}
+{5262}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię gnomów, tępoto?}
+{5263}{Słuchaj, gnomko. Nie lubię cię, czy to JASNE?}
+{5264}{Wynocha, ty gnomi gruboskórcu z owłosionym nosem!}
+{5265}{Mam jeszcze raz przypomnieć, że gnomy nie są tu mile widziane?}
+{5266}{Tfu! Znowu ta tchórzliwa gnomka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5267}{Gardzę tobą i twoimi pobratymcami, plugawa kapitalistyczna gnomko.}
+{5268}{Wynoś się, ty gnomia małpo z rozdziawioną gębą, co łazi po drzewach!}
+{5269}{Gardzę tobą i twoimi pobratymcami, baronami-rabusiami, ty skąpa gnomko.}
+
+{5300}{Do diabła! Głupia niziołka. Wynoś się.}
+{5301}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami niziołko.}
+{5302}{Czego teraz chcesz, nędznico? Nie mam czasu dla niziołków.}
+{5303}{Czemu znów zawracasz mi głowę, tchórzliwa niziołko?}
+{5304}{[mamrocze] Znowu wygrzebałaś się z nory, niziołku?}
+{5305}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, niziołko?}
+{5306}{Czyż to nie ta drobna, tchórzliwa niziołka?}
+{5307}{Czemu mi ciągle zawracasz głowę, niziołkowa gnido?}
+{5308}{Trzymaj się ode mnie z daleka, przeklęta niziołko. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5309}{Bezczelna niziołka! Wynocha stąd.}
+{5310}{Zostaw mnie w spokoju, niziołkowy pomiocie!}
+{5311}{Czemu znów zawracasz mi głowę, nieokrzesana niziołko?}
+{5312}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię niziołków, tępoto?}
+{5313}{Słuchaj, niziołko. Nie lubię cię, czy to JASNE?}
+{5314}{Wynocha, ty niechlujna, zatłuszczona niziołkowa małpo!}
+{5315}{Mam jeszcze raz przypomnieć, że niziołki nie są tu mile widziane?}
+{5316}{Tfu! Znowu ta tchórzliwa niziołka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5317}{Gardzę tobą i twymi pustogłowymi pobratymcami, pękata niziołko.}
+{5318}{Słuchaj, niziołko. Nie lubię cię, czy to JASNE?}
+{5319}{Wynocha, ty tępa niziołkowa kozo!}
+{5320}{Niziołki nie są tu mile widziane.}
+{5321}{Tfu! Znów ta tchórzliwa niziołka? Zostaw mnie w spokoju, nędzny świstaku!}
+{5322}{Nie toleruję żadnych brzuchatych, brudnostopych niziołków.}
+{5323}{Gardzę tobą i twoimi złodziejskimi pobratymcami, tłusta niziołko.}
+{5324}{Trzymaj się ode mnie z daleka, ty niziołkowa beczko smalcu.} 
+
+{5350}{Do diabła! Głupia półorczyca. Wynoś się.}
+{5351}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami półorczyco.}
+{5352}{Czego teraz chcesz, nędznico? Nie mam czasu dla półorków.}
+{5353}{Czemu znów zawracasz mi głowę, tchórzliwa półorczyco?}
+{5354}{[mamrocze] Co cię tu przyniosło ze slumsów, półorku?}
+{5355}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, półorczyco?}
+{5356}{Czyż to nie ta drobna, tchórzliwa półorczyca?}
+{5357}{Czemu ciągle zawracasz mi głowę, półorkowa gnido?}
+{5358}{Trzymaj się ode mnie z daleka, przeklęta półorczyco. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5359}{Bezczelna półorczyca! Wynocha stąd.}
+{5360}{Zostaw mnie w spokoju, półorkowy pomiocie!}
+{5361}{Czemu znów zawracasz mi głowę, nieokrzesana półorczyco?}
+{5362}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię półorków, tępoto?}
+{5363}{Słuchaj, półorczyco. Nie lubię cię, czy to JASNE?}
+{5364}{Wynoś się, ty półorcza małpo z rozdziawioną gębą!}
+{5365}{Mam jeszcze raz przypomnieć, że półorki nie są tu mile widziane?}
+{5366}{Tfu! Znowu ta tchórzliwa półorczyca? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5367}{Gardzę tobą i twoimi nieoświeconymi pobratymcami, bestialska półorczyco.}
+
+{5400}{Do diabła! Głupia półogrzyca. Wynoś się.}
+{5401}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami półogrzyco.}
+{5402}{Czego teraz chcesz, nędznico? Nie mam czasu dla półogrów.}
+{5403}{Czemu znów zawracasz mi głowę, tchórzliwa półogrzyco?}
+{5404}{[mamrocze] Z którego przytułku cię wypuścili?}
+{5405}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, półogrzyco?}
+{5406}{Czyż to nie ta drobna, tchórzliwa półogrzyca?}
+{5407}{Czemu mi ciągle zawracasz głowę, półogrza gnido?}
+{5408}{Trzymaj się ode mnie z daleka, przeklęta półogrzyco. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5409}{Bezczelna półogrzyca! Wynocha stąd.}
+{5410}{Zostaw mnie w spokoju, półogrzy pomiocie!}
+{5411}{Czemu znów zawracasz mi głowę, nieokrzesana półogrzyco?}
+{5412}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię półogrów, tępoto?}
+{5413}{Słuchaj, półogrzyco. Nie lubię cię, czy to JASNE?}
+{5414}{Wynoś się, ty półogrza małpo z rozdziawioną gębą!}
+{5415}{Mam jeszcze raz przypomnieć, że półogry nie są tu mile widziane?}
+{5416}{Tfu! Znowu ta tchórzliwa półogrzyca? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5417}{Gardzę tobą i twoimi nieoświeconymi pobratymcami, bestialska półogrzyco.}
+
+//Dark Elf
+{5450}{Do diabła! Głupia elfka. Wynoś się.}
+{5451}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami elfko.}
+{5452}{Czego teraz chcesz, nędznico? Nie mam czasu dla elfów.}
+{5453}{Czemu znów zawracasz mi głowę, tchórzliwa elfko?}
+{5454}{[mamrocze] Znowu zlazłaś z drzewa, elfko?}
+{5455}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, elfko?}
+{5456}{Czyż to nie ta drobna, tchórzliwa elfka?}
+{5457}{Czemu mi ciągle zawracasz głowę, elfia gnido?}
+{5458}{Trzymaj się ode mnie z daleka, przeklęta elfko. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5459}{Bezczelna elfka! Wynocha stąd.}
+{5460}{Zostaw mnie w spokoju, elfi pomiocie!}
+{5461}{Czemu znów zawracasz mi głowę, nieokrzesana elfko?}
+{5462}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię elfów, tępoto?}
+{5463}{Słuchaj, elfko. Nie lubię cię, czy to JASNE?}
+{5464}{Wynoś się, ty elfia małpo z rozdziawioną gębą!}
+{5465}{Mam jeszcze raz przypomnieć, że elfy nie są tu mile widziane?}
+{5466}{Tfu! Znowu ta tchórzliwa elfka? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5467}{Gardzę tobą i twoimi bezmyślnymi pobratymcami, ckliwa elfko.}
+{5468}{Wynoś się, ty elfia małpo z rozdziawioną gębą, co łazi po drzewach!}
+{5469}{Gardzę tobą i twoimi zarozumiałymi pobratymcami, snobistyczna elfko.}
+
+//Ogre
+{5500}{Do diabła! Głupia ogrzyca. Wynoś się.}
+{5501}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami ogrzyco.}
+{5502}{Czego teraz chcesz, nędznico? Nie mam czasu dla ogrów.}
+{5503}{Czemu znów zawracasz mi głowę, tchórzliwa ogrzyco?}
+{5504}{[mamrocze] Z którego przytułku cię wypuścili?}
+{5505}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, ogrzyco?}
+{5506}{Czyż to nie ta drobna, tchórzliwa ogrzyca?}
+{5507}{Czemu mi ciągle zawracasz głowę, ogrza gnido?}
+{5508}{Trzymaj się ode mnie z daleka, przeklęta ogrzyco. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5509}{Bezczelna ogrzyca! Wynocha stąd.}
+{5510}{Zostaw mnie w spokoju, ogrzy pomiocie!}
+{5511}{Czemu znów zawracasz mi głowę, nieokrzesana ogrzyco?}
+{5512}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię ogrów, tępoto?}
+{5513}{Słuchaj, ogrzyco. Nie lubię cię, czy to JASNE?}
+{5514}{Wynoś się, ty ogrza małpo z rozdziawioną gębą!}
+{5515}{Mam jeszcze raz przypomnieć, że ogry nie są tu mile widziane?}
+{5516}{Tfu! Znowu ta tchórzliwa ogrzyca? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5517}{Gardzę tobą i twoimi nieoświeconymi pobratymcami, bestialska ogrzyco.}
+
+//Orc
+{5550}{Do diabła! Głupia orczyca. Wynoś się.}
+{5551}{Nie przypominam sobie, żebym zapraszała cię z powrotem, toczona chorobami orczyco.}
+{5552}{Czego teraz chcesz, nędznico? Nie mam czasu dla orków.}
+{5553}{Czemu znów zawracasz mi głowę, tchórzliwa orczyco?}
+{5554}{[mamrocze] Co cię tu przyniosło ze slumsów, orku?}
+{5555}{O jakich szalonych, żałosnych niedorzecznościach znów dziś bredzisz, orczyco?}
+{5556}{Czyż to nie ta drobna, tchórzliwa orczyca?}
+{5557}{Czemu mi ciągle zawracasz głowę, orkowa gnido?}
+{5558}{Trzymaj się ode mnie z daleka, przeklęta orczyco. Nie chcę twojego obrzydliwego naprzykrzania się.}
+{5559}{Bezczelna orczyca! Wynocha stąd.}
+{5560}{Zostaw mnie w spokoju, orkowy pomiocie!}
+{5561}{Czemu znów zawracasz mi głowę, nieokrzesana orczyco?}
+{5562}{Czyżbym nie dość jasno dała do zrozumienia, że nie cierpię orków, tępoto?}
+{5563}{Słuchaj, orczyco. Nie lubię cię, czy to JASNE?}
+{5564}{Wynoś się, ty orcza małpo z rozdziawioną gębą!}
+{5565}{Mam jeszcze raz przypomnieć, że orkowie nie są tu mile widziani?}
+{5566}{Tfu! Znowu ta tchórzliwa orczyca? Zostaw mnie w spokoju, małpo z rozdziawioną gębą!}
+{5567}{Gardzę tobą i twoimi nieoświeconymi pobratymcami, bestialska orczyco.}
+
+// Shrink spell messages start at 6000. Each PC race gets 50
+// messages starting on multiples of 50 (and the first block is reserved
+// for when the NPC race is the same as the PC race)
+
+{6000}{Co się stało z twoim, hm, wzrostem?}
+{6001}{Czemu jesteś taka malutka?}
+{6002}{Na niebiosa! Czyżby w twojej rodzinie było trochę krwi skrzatów, co?}
+{6003}{Powiadam! Jakie tam na dole jest powietrze?}
+{6004}{Och! Ledwie cię zauważyłam. Prawie można cię wziąć za duszka!}
+{6005}{A niech mnie! Uważaj tam, bo cię ktoś może rozdeptać.}
+{6006}{Na rany boskie! Ależ jesteś maleńka, prawda?}
+
+
+{6050}{Spójrzcie na tę maleńką ludzką istotę!}
+{6051}{Chrońcie, bogowie! Co za paskudny skrzat.}
+{6052}{Hmm. Strasznie chuda jak na niziołkę. I masz za małe stopy!}
+{6053}{A niech mnie! Masz strasznie mały nos jak na gnomkę!}
+{6054}{A niech mnie! Nigdy nie widziałam tak chorowicie wyglądającej krasnoludki!}
+{6055}{Zmykaj stąd, dzieciaku. Przeszkadzasz mi.}
+{6056}{Hmm. Kim jesteś? Malutkim człowieczkiem?}
+{6057}{Nie przypuszczałam, że ludzie bywają tak różnego wzrostu... Naprawdę zdarzają się tacy mali?}
+{6058}{A niech mnie! Toż to przecież malutki człowieczek!}
+
+{6100}{Spójrzcie na tę malutką krasnoludkę!}
+{6101}{Chrońcie, bogowie! Jesteś koboldem?}
+{6102}{Hmm. Strasznie masywna jak na skrzata! Nie wiedziałam, że mają takie niechlujne brody.}
+{6103}{A niech mnie! Co za wielka broda jak na skrzata!}
+{6104}{A niech mnie! Nigdy jeszcze nie widziałam krasnoludzkiego dziecka! Patrzcie, nawet ich dzieci mają brody!}
+{6105}{Zmykaj stąd, krasnoludzki dzieciaku. Przeszkadzasz mi.}
+{6106}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką krasnoludką?}
+{6107}{Nie przypuszczałam, że krasnoludy bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6108}{Jesteś krasnoludką, prawda? To dlaczego jesteś taka malutka?}
+{6109}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6110}{Ha! Coś mała jesteś jak na krasnoludkę!}
+{6111}{Niech mnie! Toż to przecież malutka krasnoludka!}
+
+{6150}{Spójrzcie na tę malutką elfkę!}
+{6151}{Chrońcie, bogowie! Jesteś jakimś skrzatem?}
+{6152}{Hmm. Strasznie masz spiczaste uszy jak na skrzata!}
+{6153}{A niech mnie! To chyba leśny duszek! Gdzie zapodziałaś skrzydła?}
+{6154}{A niech mnie! Nigdy jeszcze nie widziałam elfiego dziecka! Jakie masz spiczaste uszka!}
+{6155}{Zmykaj stąd, elfi dzieciaku. Przeszkadzasz mi.}
+{6156}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką elfką?}
+{6157}{Nie przypuszczałam, że elfy bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6158}{Jesteś elfką, prawda? To dlaczego jesteś taka malutka?}
+{6159}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6160}{Ha! Coś mała jesteś jak na elfkę!}
+{6161}{Patrzcie! Toż to przecież malutka elfka!}
+
+{6200}{Spójrzcie na tę malutką półelfkę!}
+{6201}{Chrońcie, bogowie! Jesteś jakimś półskrzatem?}
+{6202}{A niech mnie! Toż to skrzat! Co ty tu robisz?}
+{6203}{Zmykaj stąd, elfie dziecko. Przeszkadzasz mi.}
+{6204}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką półelfką?}
+{6205}{Nie przypuszczałam, że półelfy bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6206}{Jesteś półelfką, prawda? To dlaczego jesteś taka malutka?}
+{6207}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6208}{Ha! Coś mała jesteś jak na półelfkę!}
+{6209}{A niech mnie! Toż to przecież malutka półelfka!}
+{6210}{Wyglądasz jak krzyżówka elfa i niziołka!}
+
+{6250}{Spójrzcie na tę malutką gnomkę!}
+{6251}{Chrońcie, bogowie! Jesteś gnomim dzieckiem?}
+{6252}{Hmm. Masz strasznie duży nos jak na skrzata!}
+{6253}{A niech mnie! Toż to mały, leśny duszek! Gdzie zapodziałaś swoje skrzydła?}
+{6254}{A niech mnie! Nigdy jeszcze nie widziałam gnomiego dziecka! Malutka głowa, a jaki wielgachny nos!}
+{6255}{Zmykaj stąd, gnomi dzieciaku. Przeszkadzasz mi.}
+{6256}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką gnomką?}
+{6257}{Nie przypuszczałam, że gnomy bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6258}{Jesteś gnomką, prawda? To dlaczego jesteś taka malutka?}
+{6259}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6260}{Ha! Coś mała jesteś jak na gnomkę!}
+{6261}{No, nie! Toż to przecież malutka gnomka!}
+{6262}{Jesteś najmniejszą gnomką, jaką kiedykolwiek widziałam!}
+
+{6300}{Spójrzcie na tę malutką niziołkę!}
+{6301}{Chrońcie, bogowie! Jesteś spasionym skrzatem?}
+{6302}{A niech mnie! Toż to wielkostopy skrzat! Co ty tu robisz?}
+{6303}{A niech mnie! Nigdy jeszcze nie widziałam skrzata! Gdzie masz garniec złota?}
+{6304}{Zmykaj stąd, niziołkowy dzieciaku. Przeszkadzasz mi.}
+{6305}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką niziołką?}
+{6306}{Nie przypuszczałam, że niziołki bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6307}{Ha! Coś mała jesteś, nawet jak na niziołkę!}
+{6308}{A niech mnie! Toż to przecież malutka niziołka!}
+{6309}{Wyglądasz jak krzyżówka skrzata i niziołka!}
+{6310}{Ale z ciebie maleństwo! Może jesteś ćwierćniziołkiem?}
+
+{6350}{Spójrzcie na tego malutkiego półorka!}
+{6351}{Chrońcie, bogowie! Jesteś małym półorkiem?}
+{6352}{Hmm. Strasznie żeś brzydka jak na skrzata!}
+{6353}{A niech mnie! Toż to szkaradny leśny duszek! Jesteś wyrzutkiem, czy co?}
+{6354}{A niech mnie! Nigdy jeszcze nie widziałam małego półorka! Twarz, którą tylko matka mogłaby pokochać!}
+{6355}{Zmykaj stąd, orcze dziecko. Przeszkadzasz mi.}
+{6356}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutkim półorkiem?}
+{6357}{Nie przypuszczałam, że półorki bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6358}{Jesteś półorkiem, prawda? To dlaczego jesteś taka malutka?}
+{6359}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6360}{Ha! Coś mała jesteś jak na półorka!}
+{6361}{No, nie! Toż to przecież malutki półork!}
+{6362}{Jesteś najmniejszym półorkiem, jakiego kiedykolwiek widziałam!}
+{6363}{Wyglądasz jak krzyżówka orka i niziołka!}
+
+{6400}{Patrzcie! Troglodytka!}
+{6401}{Chrońcie, bogowie! Jesteś najbrzydszym człowiekiem, jakiego kiedykolwiek widziałam!}
+{6402}{Jesteś najdziwniejszą istotą, jaką w życiu widziałam! Za mała na półogrzycę, ale aż nadto brzydka!}
+{6403}{A niech mnie! Miniaturowa półogrzyca! Chyba przydałby ci się starszy brat do obrony.}
+{6404}{A niech mnie! Nigdy jeszcze nie widziałam tak małej półogrzycy! Może ty jesteś półorkiem?}
+{6405}{Zmykaj stąd, dziecko półogrów. Przeszkadzasz mi.}
+{6406}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką półogrzycą?}
+{6407}{Nie przypuszczałam, że półogry bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6408}{Jesteś półogrzycą, prawda? To dlaczego jesteś taka malutka?}
+{6409}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6410}{Ha! Coś mała jesteś, zwłaszcza jak na półogrzycę!}
+{6411}{No, nie! Toż to przecież malutka półogrzyca!}
+{6412}{Wyglądasz jak krzyżówka ogra i skarlałego orka!}
+{6413}{Jesteś półorkiem czy półogrzycą?}
+
+//Dark Elf
+{6450}{Spójrzcie na tę malutką elfkę!}
+{6451}{Chrońcie, bogowie! Jesteś jakimś skrzatem?}
+{6452}{Hmm. Strasznie masz spiczaste uszy jak na skrzata!}
+{6453}{A niech mnie! To chyba leśny duszek! Gdzie zapodziałaś skrzydła?}
+{6454}{A niech mnie! Nigdy jeszcze nie widziałam elfiego dziecka! Jakie masz spiczaste uszka!}
+{6455}{Zmykaj stąd, elfi dzieciaku. Przeszkadzasz mi.}
+{6456}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką elfką?}
+{6457}{Nie przypuszczałam, że elfy bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6458}{Jesteś elfką, prawda? To dlaczego jesteś taka malutka?}
+{6459}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6460}{Ha! Coś mała jesteś jak na elfkę!}
+{6461}{Patrzcie! Toż to przecież malutka elfka!}
+
+//Ogre
+{6500}{Patrzcie! Troglodytka!}
+{6501}{Chrońcie, bogowie! Jesteś najbrzydszym człowiekiem, jakiego kiedykolwiek widziałam!}
+{6502}{Jesteś najdziwniejszą istotą, jaką w życiu widziałam! Za mała na ogrzycę, ale aż nadto brzydka!}
+{6503}{A niech mnie! Miniaturowa ogrzyca! Chyba przydałby ci się starszy brat do obrony.}
+{6504}{A niech mnie! Nigdy jeszcze nie widziałam tak małej ogrzycy! Może ty jesteś półorkiem?}
+{6505}{Zmykaj stąd, ogrze dziecko. Przeszkadzasz mi.}
+{6506}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutką ogrzycą?}
+{6507}{Nie przypuszczałam, że ogry bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6508}{Jesteś ogrzycą, prawda? To dlaczego jesteś taka malutka?}
+{6509}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6510}{Ha! Coś mała jesteś, zwłaszcza jak na ogrzycę!}
+{6511}{No, nie! Toż to przecież malutka ogrzyca!}
+{6512}{Wyglądasz jak krzyżówka ogra i skarlałego orka!}
+{6513}{Jesteś półorkiem czy półogrzycą?}
+
+//Orc
+{6550}{Spójrzcie na tego malutkiego orka!}
+{6551}{Chrońcie, bogowie! Jesteś małym orkiem?}
+{6552}{Hmm. Strasznie żeś brzydka jak na skrzata!}
+{6553}{A niech mnie! Toż to szkaradny leśny duszek! Jesteś wyrzutkiem, czy co?}
+{6554}{A niech mnie! Nigdy jeszcze nie widziałam małego orka! Twarz, którą tylko matka mogłaby pokochać!}
+{6555}{Zmykaj stąd, orcze dziecko. Przeszkadzasz mi.}
+{6556}{Hmm. Coś mi tu nie pasuje. Kim jesteś? Malutkim orkiem?}
+{6557}{Nie przypuszczałam, że orkowie bywają tak różnego wzrostu... Naprawdę zdarzają się takie małe?}
+{6558}{Jesteś orkiem, prawda? To dlaczego jesteś taka malutka?}
+{6559}{Ach! Przecież ty jesteś... Nie, to niemożliwe. Kim ty w ogóle jesteś?}
+{6560}{Ha! Coś mała jesteś jak na orka!}
+{6561}{No, nie! Toż to przecież malutki ork!}
+{6562}{Jesteś najmniejszym orkiem, jakiego kiedykolwiek widziałam!}
+{6563}{Wyglądasz jak krzyżówka orka i niziołka!}

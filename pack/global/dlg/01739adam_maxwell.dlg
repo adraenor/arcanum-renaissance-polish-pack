@@ -1,0 +1,217 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam, panie. Czy wolno zapytać o twoje imię?}{}{5}{lf1 0, re 41}{34}{}
+{3}{To było bardzo niegrzeczne.}{}{5}{lf1 0, re -40}{47}{}
+{4}{Adamie, czy poczułeś się urażony?}{}{5}{lf1 1, lf2 0}{58}{}
+{5}{Witaj ponownie, Adamie. Czy mogę cię o coś spytać?}{}{5}{lf1 1, lf2 1,re 41}{64}{}
+{6}{Adamie, czy poczułeś się urażony?}{}{5}{lf1 1, lf2 1, re -40}{54}{}
+{7}{Adamie, chyba przyniosę ci tę książkę. Jaka jest płaca?}{}{5}{qu1122 1}{102}{}
+{8}{Wciąż próbuję znaleźć tę książkę...}{}{5}{qu1122 2, ni 5241}{118}{}
+{9}{Mam książkę. Proszę.}{}{5}{lf3 0,  in 5241}{121}{re +10, in5241}
+{10}{Mam książkę. Proszę.}{}{5}{lf3 1,  in 5241}{126}{re +10, in5241}
+{11}{Może zdobędę ten naszyjnik... Ile mi zapłacisz?}{}{5}{qu1123 1}{136}{}
+{12}{Mam trochę kłopotów ze zdobyciem tego naszyjnika.}{}{5}{qu1123 2, ni 2825}{144}{}
+{13}{Mam ten naszyjnik. Masz... weź go.}{}{5}{lf4 0,   in 2825}{155}{re +10, in2825}
+{14}{Mam ten naszyjnik. Masz... weź go.}{}{5}{lf4 1,   in 2825}{160}{re +10, in2825}
+{15}{Mam dla ciebie przesyłkę...}{}{5}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
+{16}{Ja mieć torba dla ciebie...}{}{-4}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
+{17}{Hej, panie. Jak ty na imię?}{}{-4}{lf1 0, re 41}{34}{}
+{18}{To nie być miłe...}{}{-4}{lf1 0, re -40}{47}{}
+{19}{Hej, Adamie. Ja zapytać o coś?}{}{-4}{lf1 1, lf2 0}{58}{}
+{20}{Hej, Adamie. Ja zapytać o coś?}{}{-4}{lf1 1, lf2 1}{64}{}
+{21}{Ja przynieść tobie książka. Ile zapłacić?}{}{-4}{qu1122 1}{102}{}
+{22}{Jeszcze nie mieć książka...}{}{-4}{qu1122 2, ni 5241}{118}{}
+{23}{Ja mieć książka! Masz. Dla ciebie.}{}{-4}{lf3 0,  in 5241}{121}{re +10, in5241}
+{24}{Ja mieć książka! Masz. Dla ciebie.}{}{-4}{lf3 1,  in 5241}{126}{re +10, in5241}
+{25}{Ja zdobyć naszyjnik. Ile zapłacić?}{}{-4}{qu1123 1}{136}{}
+{26}{Naszyjnik trudno zdobyć!}{}{-4}{qu1123 2, ni 2825}{144}{}
+{27}{Ja mieć naszyjnik! Masz. Bierz.}{}{-4}{lf4 0,   in 2825}{155}{re +10, in2825}
+{28}{Ja mieć naszyjnik! Masz. Bierz.}{}{-4}{lf4 1,   in 2825}{160}{re +10, in2825}
+{29}{Czy możesz mnie wyszkolić do poziomu eksperckiego w ślusarstwie?}{}{5}{tr14 -1}{0}{et14 174}
+{30}{Czy możesz mnie wyszkolić do poziomu eksperckiego w rozbrajaniu pułapek?}{}{5}{tr15 -1}{0}{et15 197}
+{31}{Eee... ja chcieć być ekspertet od zamki...}{}{-4}{tr14 -1}{0}{et14 174}
+{32}{Eee... ja chcieć być eksprtet od rozbra... ehm... roz-bra-jania pułapki.}{}{-4}{tr15 -1}{0}{et15 197}
+{33}{E:}{}{1}{}{0}{}
+{34}{Nazywam się Adam Maxwell. A kim ty jesteś?}{Nazywam się Adam Maxwell. A kim ty jesteś?}{}{}{}{lf1 1}
+{35}{Nazywam się @pcname@.}{}{5}{}{64}{lf2 1}
+{36}{To nie twoja sprawa.}{}{5}{}{41}{re-10}
+{37}{Nie bardzo lubię rozmawiać z niższymi rasami...}{}{5}{ra-1}{41}{re-15}
+{38}{Ja nazywać @pcname@.}{}{-4}{}{64}{lf2 1}
+{39}{Nie.}{}{-4}{ra-8}{41}{re-10}
+{40}{Ja nie lubić cię, mały człowieczek.}{}{-4}{ra 8}{41}{re-15}
+{41}{Nie znoszę ludzi pozbawionych manier... żegnam.}{Nie znoszę ludzi pozbawionych manier... żegnam.}{}{}{}{}
+{42}{To było strasznie grubiańskie. Przepraszam. Nazywam się @pcname@.}{}{5}{}{64}{re+5, lf2 1}
+{43}{Chyba życie ci zbrzydło. Ale mogę z łatwością rozwiązać twój problem...}{}{5}{}{}{co, fl 53}
+{44}{Przykro. Ja źle robić. Ja nazywać @pcname@.}{}{-4}{}{64}{re+5, lf2 1}
+{45}{Ja chyba zrobić ciebie martwy...}{}{-4}{}{}{co, fl 53}
+{46}{E:}{}{1}{}{0}{}
+{47}{I:}{I:}{}{}{}{}
+{48}{Dobra... zachowam się w sposób cywilizowany. Czy wolno zapytać o twoje imię?}{}{5}{}{34}{}
+{49}{Dosyć! Broń się!}{}{5}{}{}{co, fl 53}
+{50}{Hmm. Eee. Dobra. Jak ty na imię?}{}{-4}{}{34}{}
+{51}{Ty być niedobry! Ja cię zabić!}{}{-4}{}{}{co, fl 53}
+{52}{E:}{}{1}{}{0}{}
+{53}{Śmierć tak łatwo znajduje głupców...}{Śmierć tak łatwo znajduje głupców...}{}{}{}{}
+{54}{Widzę, że nie bawi cię mój sarkazm. W porządku. W takim razie przepraszam. Proszę, mów dalej...}{Widzę, że nie bawi cię mój sarkazm. W porządku. W takim razie przepraszam. Proszę, mów dalej...}{}{}{}{}
+{55}{Eee... Mam pytanie.}{}{5}{}{64}{}
+{56}{Widzę, że osioł z ciebie... Mam pytanie.}{}{5}{}{64}{}
+{57}{E:}{}{5}{}{0}{}
+{58}{Zdradziłem ci moje imię bez żadnych ceregieli. Jeśli nie odwdzięczysz się tym samym, nie zamierzam z tobą rozmawiać.}{Zdradziłem ci moje imię bez żadnych ceregieli. Jeśli nie odwdzięczysz się tym samym, nie zamierzam z tobą rozmawiać.}{}{}{}{}
+{59}{Przepraszam. Nazywam się @pcname@.}{}{5}{}{64}{lf2 1}
+{60}{Więc walcz!}{}{5}{}{}{co, fl, re -10 53}
+{61}{Przykro. Ja nazywać @pcname@.}{}{-4}{}{64}{lf2 1}
+{62}{To ja ciebie zabić!}{}{-4}{}{}{co, fl, re -10 53}
+{63}{E:}{}{1}{}{0}{}
+{64}{Cóż... Czego chcesz, @pcname@?}{Cóż... Czego chcesz, @pcname@?}{}{}{}{}
+{65}{C:}{}{1}{}{75}{}
+{66}{T:4, 5, 6}{}{1}{}{75}{}
+{67}{Masz dla mnie jakąś pracę?}{}{5}{rp 1001, qu1122 0}{86}{}
+{68}{Ty chcieć ja zrobić jakaś praca?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{69}{Czy mogę coś jeszcze dla ciebie zrobić?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{70}{Więcej praca dla mnie?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{71}{Powiedz mi, dlaczego chciałeś odzyskać pustą książkę?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{72}{Czemu w książka nic nie pisać?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{74}{F:}{}{1}{}{0}{}
+{75}{Czego jeszcze potrzebujesz, @pcname@?}{Czego jeszcze potrzebujesz, @pcname@?}{}{}{}{}
+{76}{C:}{}{1}{}{75}{}
+{77}{T:4, 5, 6}{}{1}{}{75}{}
+{78}{Masz dla mnie jakąś pracę?}{}{5}{rp 1001, qu1122 0}{86}{}
+{79}{Ty chcieć ja zrobić jakaś praca?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{80}{Czy mogę coś jeszcze dla ciebie zrobić?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{81}{Więcej praca dla mnie?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{82}{Powiedz mi, dlaczego chciałeś odzyskać pustą książkę?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{83}{Czemu w książka nic nie pisać?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{84}{I:}{}{1}{re -40}{75}{re -5}
+{85}{F:}{}{1}{}{0}{}
+{86}{Ach... Członek Gildii. Wydawało mi się, że rozpoznaję twoje imię. A tak przy okazji, mamy zlecenie, które trzeba wykonać. Jesteś teraz wolny?}{Ach... Członkini Gildii. Wydawało mi się, że rozpoznaję twoje imię. A tak przy okazji, mamy zlecenie, które trzeba wykonać. Jesteś teraz wolna?}{}{}{}{}
+{87}{To zależy od zlecenia...}{}{5}{}{90}{}
+{88}{Co ja zrobić dla ty?}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{W domu wdowy Misk, który znajduje się tutaj, w Kaladonie, mieści się obszerna biblioteka rzadkich i nietypowych ksiąg, które należały do jej niedawno zmarłego męża. Jeden z naszych klientów chciałby wejść w posiadanie pewnego szczególnie interesującego go tomu. To bardzo stary tom zatytułowany "Wróżenie i Czary dla adeptów Magii". Czy mógłbyś go dla mnie zdobyć?}{W domu wdowy Misk, który znajduje się tutaj, w Kaladonie, mieści się obszerna biblioteka rzadkich i nietypowych ksiąg, które należały do jej niedawno zmarłego męża. Jeden z naszych klientów chciałby wejść w posiadanie pewnego szczególnie interesującego go tomu. To bardzo stary tom zatytułowany "Wróżenie i Czary dla adeptów Magii". Czy mogłabyś go dla mnie zdobyć?}{}{}{}{qu1122 1}
+{91}{Tak, mogę. Jaka jest zapłata?}{}{5}{}{102}{}
+{92}{Chwilowo nie interesuje mnie twoja propozycja. Może później...}{}{5}{}{96}{}
+{93}{Taa. Ja przynieść. Ile ty zapłacić?}{}{-4}{}{102}{}
+{94}{Eee... no nie wiem. Może zrobić później.}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Cóż... Widzę, że nie czujesz się zbyt mocno związany z Gildią. Nieważne... Znajdę kogoś bardziej oddanego naszym interesom.}{Cóż... Widzę, że nie czujesz się zbyt mocno związana z Gildią. Nieważne... Znajdę kogoś bardziej oddanego naszym interesom.}{}{}{}{}
+{97}{Mogę cię jeszcze o coś spytać?}{}{5}{}{75}{}
+{98}{Po namyśle... Zrobię to. Jaka jest płaca?}{}{5}{}{102}{}
+{99}{Ja zapytać o coś jeszcze?}{}{-4}{}{75}{}
+{100}{Hmm... Ja przynieść! Ile ty zapłacić?}{}{-4}{}{102}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{To nie jest wielka robota. Mimo to klient płaci naprawdę hojnie. Czy 250 monet jest godną zapłatą?}{To nie jest wielka robota. Mimo to klient płaci naprawdę hojnie. Czy 250 monet jest godną zapłatą?}{}{}{}{}
+{103}{Umowa stoi! Wkrótce ją przyniosę.}{}{5}{}{0}{qu1122 2}
+{104}{Zrobię to za 350. Zgoda?}{}{5}{ch -11}{110}{re -5}
+{105}{Zrobię to za 350. Zgoda?}{}{5}{ch 12}{114}{re +5}
+{106}{Dobra. Ja przynieść! Wrócić niedługo.}{}{-4}{}{0}{qu1122 2}
+{107}{Ja dobrze. Ja chcieć 350 monet. Dobra?}{}{-4}{ch -11}{110}{re -5}
+{108}{Ja dobrze. Ja chcieć 350 monet. Dobra?}{}{-4}{ch 12}{114}{re +5}
+{109}{E:}{}{1}{}{0}{}
+{110}{Zdobycie książki nie jest warte tej ceny! 250 nie podlega żadnym targom. Albo przyjmujesz warunki, albo się pożegnamy.}{Zdobycie książki nie jest warte tej ceny! 250 nie podlega żadnym targom. Albo przyjmujesz warunki, albo się pożegnamy.}{}{}{}{}
+{111}{Przyjmuję warunki. Wkrótce przyniosę tę książkę.}{}{5}{}{0}{qu1122 2}
+{112}{Dobra. Ja przynieść książka za 250. Ja niedługo wrócić.}{}{-4}{}{0}{qu1122 2}
+{113}{E:}{}{1}{}{0}{}
+{114}{Cóż... Zdobycie jej może nie być łatwe. Dobrze. Niech będzie 350. Przyjmujesz warunki?}{Cóż... Zdobycie jej może nie być łatwe. Dobrze. Niech będzie 350. Przyjmujesz warunki?}{}{}{}{lf3 1}
+{115}{Umowa stoi. Wkrótce ją przyniosę.}{}{5}{}{0}{qu1122 2}
+{116}{Dobra. Ja przynieść! Wrócić niedługo.}{}{-4}{}{0}{qu1122 2}
+{117}{E:}{}{1}{}{0}{}
+{118}{Przynieś księgę jak najszybciej. Nasz klient zaczyna się niecierpliwić.}{Przynieś księgę jak najszybciej. Nasz klient zaczyna się niecierpliwić.}{}{}{}{}
+{119}{K:}{}{1}{}{75}{}
+{120}{E:}{}{1}{}{0}{}
+{121}{Znakomita robota! Oto umówione 250 monet. Dziękuję za pomoc. Twoje oddanie zostanie odnotowane w Gildii.}{Znakomita robota! Oto umówione 250 monet. Dziękuję za pomoc. Twoje oddanie zostanie odnotowane w Gildii.}{}{}{}{$$ 250,  qu1122 4}
+{122}{Dziękuję, Adamie Maxwellu. Do widzenia.}{}{5}{}{0}{}
+{123}{Dziękuję, Adamie Maxwellu. Mogę cię o coś spytać?}{}{5}{}{75}{}
+{124}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{125}{Dzięki. Ja zapytać coś jeszcze?}{}{-4}{}{75}{}
+{126}{Znakomita robota! Oto umówione 350 monet. Dziękuję za pomoc. Twoje oddanie zostanie odnotowane w Gildii.}{Znakomita robota! Oto umówione 350 monet. Dziękuję za pomoc. Twoje oddanie zostanie odnotowane w Gildii.}{}{}{}{$$ 350, qu1122 4}
+{127}{Dziękuję, Adamie Maxwellu. Do widzenia.}{}{5}{}{0}{}
+{128}{Dziękuję, Adamie Maxwellu. Mogę cię o coś spytać?}{}{5}{}{75}{}
+{129}{Dzięki. Pa-pa.}{}{-4}{}{0}{}
+{130}{Dzięki. Ja zapytać o coś jeszcze?}{}{-4}{}{75}{}
+{131}{Świetnie. Twoje oddanie jest godne pochwały. Jest jeszcze jedna robota. Tym razem będzie trudniej. W sejfie Muzeum Kaladońskiego spoczywa bezcenny naszyjnik, Naszyjnik Królowej K'na S'ea. Mamy klienta, który bardzo chciałby zdobyć ten drobiazg. Jesteś zainteresowany?}{Świetnie. Twoje oddanie jest godne pochwały. Jest jeszcze jedna robota. Tym razem będzie trudniej. W sejfie Muzeum Kaladońskiego spoczywa bezcenny naszyjnik, Naszyjnik Królowej K'na S'ea. Mamy klienta, który bardzo chciałby zdobyć ten drobiazg. Jesteś zainteresowana?}{}{}{}{qu1123 1}
+{132}{Myślę, że sobie poradzę. Jaka jest płaca?}{}{5}{}{136}{}
+{133}{Nie wiem. Wygląda na znacznie większe wyzwanie...}{}{5}{}{144}{}
+{134}{Ja zrobić! Ile zapłacić?}{}{-4}{}{136}{}
+{135}{Nie wiedzieć. To być pewnie trudno zdobyć...}{}{-4}{}{144}{}
+{136}{Muszę cię ostrzec. Muzeum zainstalowało jakiś nowy system zabezpieczeń oparty na technice. Nie znam szczegółów, ale z pewnością nie zaszkodziłoby dokładnie obejrzeć sobie muzeum przed zabraniem naszyjnika... To niebezpieczna misja, dlatego wynagrodzenie wynosi 550 monet. Przyjmujesz warunki?}{Muszę cię ostrzec. Muzeum zainstalowało jakiś nowy system zabezpieczeń oparty na technice. Nie znam szczegółów, ale z pewnością nie zaszkodziłoby dokładnie obejrzeć sobie muzeum przed zabraniem naszyjnika... To niebezpieczna misja, dlatego wynagrodzenie wynosi 550 monet. Przyjmujesz warunki?}{}{}{}{}
+{137}{Tak. Zrobię to za 550. Dzięki za ostrzeżenie.}{}{5}{}{0}{qu1123 2}
+{138}{Brzmi niebezpiecznie. Za kradzież naszyjnika chcę 750.}{}{5}{ch -11}{151}{re -5}
+{139}{Brzmi niebezpiecznie. Za kradzież naszyjnika chcę 750.}{}{5}{ch 12}{148}{}
+{140}{Dobra. Ja zrobić. Ja wrócić.}{}{-4}{}{0}{qu1123 2}
+{141}{To brzmieć niebezpiecznie. Ja chcieć 750 monet.}{}{-4}{ch -11}{151}{re -5}
+{142}{To brzmieć niebezpiecznie. Ja chcieć 750 monet.}{}{-4}{ch 12}{148}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Rozumiem. Ryzyko związane z zadaniem zniechęciło już wielu członków Gildii do próby zdobycia naszyjnika. Dziękuję za pomoc z książką. Do widzenia.}{Rozumiem. Ryzyko związane z zadaniem zniechęciło już wielu członków Gildii do próby zdobycia naszyjnika. Dziękuję za pomoc z książką. Do widzenia.}{}{}{}{}
+{145}{Czekaj! Zrobię to. Ile mi zapłacisz?}{}{5}{}{136}{}
+{146}{Czekaj! Ja spróbować! Ile ty zapłacić?}{}{-4}{}{136}{}
+{147}{E:}{}{1}{}{0}{}
+{148}{Hmm... Jesteś jedynym członkiem Gildii, który gotów jest podjąć ryzyko. A więc dobrze, 750 monet jest do przyjęcia.}{Hmm... Jesteś jedyną członkinią Gildii, która gotowa jest podjąć ryzyko. A więc dobrze, 750 monet jest do przyjęcia.}{}{}{}{lf4 1}
+{149}{Zaraz ich nie będzie!}{}{5}{}{0}{qu1123 2}
+{150}{Dobra. Ja zrobić. Ja wrócić.}{}{-4}{}{0}{qu1123 2}
+{151}{To chyba lekka przesada. Według mnie 550 monet to bardzo hojna propozycja. Jeśli to nie wystarczy, znajdę kogoś innego do wykonania tego zadania.}{To chyba lekka przesada. Według mnie 550 monet to bardzo hojna propozycja. Jeśli to nie wystarczy, znajdę kogoś innego do wykonania tego zadania.}{}{}{}{}
+{152}{Dobrze. Zrobię to za 550.}{}{5}{}{0}{qu1123 2}
+{153}{Dobra. Ja zrobić.}{}{-4}{}{0}{qu1123 2}
+{154}{F:}{}{1}{}{0}{}
+{155}{O rany! Masz wyjątkowy talent. Dobra robota. Oto obiecane 550 monet. Gildia ci dziękuje.}{O rany! Masz wyjątkowy talent. Dobra robota. Oto obiecane 550 monet. Gildia ci dziękuje.}{}{}{}{$$ 550, qu1123 4}
+{156}{Dziękuję, Adamie Maxwellu. Do widzenia.}{}{5}{}{0}{}
+{157}{Dziękuję, Adamie Maxwellu. Mogę cię o coś spytać?}{}{5}{}{75}{}
+{158}{Dzięki. Pa pa.}{}{-4}{}{0}{}
+{159}{Dzięki. Ja zapytać o coś jeszcze?}{}{-4}{}{75}{}
+{160}{O rany! Masz wyjątkowy talent. Dobra robota. Oto obiecane 750 monet. Gildia ci dziękuje.}{O rany! Masz wyjątkowy talent. Dobra robota. Oto obiecane 750 monet. Gildia ci dziękuje.}{}{}{}{$$ 750, qu1123 4}
+{161}{Dziękuję, Adamie Maxwellu. Do widzenia.}{}{5}{}{0}{}
+{162}{Dziękuję, Adamie Maxwellu. Mogę cię o coś spytać?}{}{5}{}{75}{}
+{163}{Dzięki. Pa pa.}{}{-4}{}{0}{}
+{164}{Dzięki. Ja zapytać o coś jeszcze?}{}{-4}{}{75}{}
+{165}{Ach... Dobra obserwacja. Tekst został ukryty, żeby ci bez odpowiedniej wiedzy nie mogli go przeniknąć. Ale nie martw się, nasz klient wie, jak się z tym obchodzić. Będzie bardzo zadowolony z efektu twojej pracy. Dziękuję.}{Ach... Dobra obserwacja. Tekst został ukryty, żeby ci bez odpowiedniej wiedzy nie mogli go przeniknąć. Ale nie martw się, nasz klient wie, jak się z tym obchodzić. Będzie bardzo zadowolony z efektu twojej pracy. Dziękuję.}{}{}{}{lf0 1}
+{166}{K:}{}{1}{}{75}{}
+{167}{E:}{}{1}{}{0}{}
+{168}{Ach... Klejnoty. Taak. Spodziewałem się ich. A zatem pokaż mi je. [Bierze od ciebie torbę i przegląda jej zawartość.] Tak. Wszystko zdaje się być w najlepszym porządku. Wyświadczyłeś nam wielką przysługę, dostarczając je inną drogą.}{Ach... Klejnoty. Taak. Spodziewałem się ich. A zatem pokaż mi je. [Bierze od ciebie torbę i przegląda jej zawartość.] Tak. Wszystko zdaje się być w najlepszym porządku. Wyświadczyłaś nam wielką przysługę, dostarczając je inną drogą.}{}{}{}{qu1124 4, in 5666}
+{169}{Miło było pomóc. Podobno przysługuje mi wynagrodzenie?}{}{5}{}{171}{}
+{170}{Ja cieszyć, że pomóc. On mówić, że ja coś dostać?}{}{-4}{}{171}{}
+{171}{Tak... Tak. Wynagrodzenie. Polecono mi nagrodzić cię dodatkowo, ze względu na wartość dostarczonej przez ciebie przesyłki. Oto 350 monet za całą twoją fatygę. Gildia ci dziękuje.}{Tak... Tak. Wynagrodzenie. Polecono mi nagrodzić cię dodatkowo, ze względu na wartość dostarczonej przez ciebie przesyłki. Oto 350 monet za całą twoją fatygę. Gildia ci dziękuje.}{}{}{}{$$ 350}
+{172}{K:}{}{1}{}{75}{}
+{173}{E:}{}{1}{}{0}{}
+{174}{Taa... Mogę to zrobić. Ale chcę 500 monet z góry jako opłatę za szkolenie. }{Taa... Mogę to zrobić. Ale chcę 500 monet z góry jako opłatę za szkolenie. }{}{}{}{}
+{175}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk14 9}{188}{}
+{176}{Dobra. Zaczynajmy.}{}{5}{$$500, sk14 9}{188}{}
+{177}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk14 -8}{184}{}
+{178}{Dobra. Zaczynajmy.}{}{5}{$$500, sk14 -8}{184}{}
+{179}{Muszę pójść po więcej pieniędzy. Do widzenia.}{}{5}{$$-499}{0}{}
+{180}{Dobra. My już zaczynać.}{}{-4}{$$500, sk14 9}{188}{}
+{181}{Dobra. My już zaczynać.}{}{-4}{$$500, sk14 -8}{184}{}
+{182}{Eee... Ja znaleźć więcej pieniędzy. Wrócić potem.}{}{-4}{$$-499}{0}{}
+{183}{F:}{}{1}{}{0}{}
+{184}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się uważnie.] Z pewnością masz JAKIEŚ pojęcie o ślusarstwie, ale nie sądzę, żebyś był gotowy do awansu na eksperta. Idź się podszkolić, wtedy porozmawiamy.}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się uważnie.] Z pewnością masz JAKIEŚ pojęcie o ślusarstwie, ale nie sądzę, żebyś była gotowa do awansu na eksperta. Idź się podszkolić, wtedy porozmawiamy.}{}{}{}{}
+{185}{Dobrze. Wrócę niedługo.}{}{5}{}{0}{}
+{186}{Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{187}{F:}{}{1}{}{0}{}
+{188}{Dzięki. [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Zaczyna przedstawiać ci szczegóły budowy i działania mechanizmów zamykających.] W porządku. Teraz jesteś ekspertem.}{Dzięki. [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Zaczyna przedstawiać ci szczegóły budowy i działania mechanizmów zamykających.] W porządku. Teraz jesteś ekspertem ślusarstwa. }{}{}{}{tr14 2, $$-500, rq2183}
+{189}{Dziękuję. A gdzie znajdę Mistrza Ślusarstwa?}{}{5}{}{191}{}
+{190}{Dzięki. A gdzie być mistrz od zamków?}{}{-4}{}{191}{}
+{191}{[Wygląda na nieco rozbawionego.] Wiem dokładnie, gdzie możesz go znaleźć! J.T. Morgan jest osobą, której szukasz. Łatwo go teraz znaleźć, bo odsiaduje wyrok dożywocia w kaladońskim więzieniu. Życzę szczęścia w drodze do mistrzostwa w ślusarstwie!... Będzie ci potrzebne!}{[Wygląda na nieco rozbawionego.] Wiem dokładnie, gdzie możesz go znaleźć! J.T. Morgan jest osobą, której szukasz. Łatwo go teraz znaleźć, bo odsiaduje wyrok dożywocia w kaladońskim więzieniu. Życzę szczęścia w drodze do mistrzostwa w ślusarstwie!... Będzie ci potrzebne!}{}{}{}{ru2173}
+{192}{Cóż... z tym może być ciężko. Dziękuję mimo to. Do widzenia.}{}{5}{}{0}{}
+{193}{Brzmi, jakby mogło się przydać! Dziękuję za szkolenie. Do widzenia.}{}{5}{}{0}{}
+{194}{A! To niedobrze. Hm... Dzięki za nauka. Pa-pa.}{}{-4}{}{0}{}
+{195}{Yyy... Może ja potrzebować szczęścia! Dzięki za nauka. Ja teraz iść. Pa-pa.}{}{-4}{}{0}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{Taa... Mogę to zrobić. Ale chcę 500 monet z góry, jako opłatę za szkolenie. }{Taa... Mogę to zrobić. Ale chcę 500 monet z góry, jako opłatę za szkolenie. }{}{}{}{}
+{198}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk15 9}{211}{}
+{199}{Dobra. Zaczynajmy.}{}{5}{$$500, sk15 9}{211}{}
+{200}{W porządku. Możemy zaczynać naukę.}{}{5}{$$500, sk15 -8}{207}{}
+{201}{Dobra. Zaczynajmy.}{}{5}{$$500, sk15 -8}{207}{}
+{202}{Muszę pójść po więcej pieniędzy. Do widzenia.}{}{5}{$$-499}{0}{}
+{203}{Dobra. My już zaczynać.}{}{-4}{$$500, sk15 9}{211}{}
+{204}{Dobra. My już zaczynać.}{}{-4}{$$500, sk15 -8}{207}{}
+{205}{Eee... Ja znaleźć więcej pieniędzy. Wrócić potem.}{}{-4}{$$-499}{0}{}
+{206}{F:}{}{1}{}{0}{}
+{207}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się uważnie.] Z pewnością masz JAKIEŚ pojęcie o rozbrajaniu pułapek, ale nie sądzę, żebyś był gotowy na awans na eksperta. Idź się podszkolić, wtedy porozmawiamy.}{[Po przepracowaniu z tobą paru minut robi przerwę.] Chwileczkę... [Przygląda ci się uważnie.] Z pewnością masz JAKIEŚ pojęcie o rozbrajaniu pułapek, ale nie sądzę, żebyś była gotowa na awans na eksperta. Idź się podszkolić, wtedy porozmawiamy.}{}{}{}{}
+{208}{W porządku. Wrócę niedługo.}{}{5}{}{0}{}
+{209}{Dobra. Ja wrócić.}{}{-4}{}{0}{}
+{210}{F:}{}{1}{}{0}{}
+{211}{Dzięki. [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Zaczyna przedstawiać ci szczegóły rozbrajania różnego rodzaju pułapek.] W porządku. Teraz jesteś ekspertem w rozbrajaniu pułapek.}{Dzięki. [Bierze od ciebie pieniądze.] A teraz pozwól, że pokażę ci parę sztuczek... [Zaczyna przedstawiać ci szczegóły rozbrajania różnego rodzaju pułapek.] W porządku. Jesteś teraz ekspertem w rozbrajaniu pułapek. }{}{}{}{tr15 2, $$-500, rq2184}
+{212}{Dziękuję. A teraz, gdzie znajdę Mistrza?}{}{5}{}{214}{}
+{213}{Dzięki. A gdzie być Mistrz?}{}{-4}{}{214}{}
+{214}{[Wygląda na nieco rozbawionego.] Wiem dokładnie, gdzie możesz go znaleźć! Daniel McPherson jest osobą, której szukasz. Jego dom jest dokładnie naprzeciwko mojego, tu w Kaladonie, ale Mistrz jest zawsze zajęty. Król bez przerwy wzywa go, żeby udoskonalał obronę zamku. Zdziwiłbym się, gdyby w ogóle jeszcze nauczał.}{[Wygląda na nieco rozbawionego.] Wiem dokładnie, gdzie możesz go znaleźć! Daniel McPherson jest osobą, której szukasz. Jego dom jest dokładnie naprzeciwko mojego, tu w Kaladonie, ale Mistrz jest zawsze zajęty. Król bez przerwy wzywa go, żeby udoskonalał obronę zamku. Zdziwiłbym się, gdyby w ogóle jeszcze nauczał.}{}{}{}{ru2174}
+{215}{Cóż... z tym może być ciężko. Dziękuję mimo to. Do widzenia.}{}{5}{}{0}{}
+{216}{A! To niedobrze. Hm... Dzięki za nauka. Pa pa.}{}{-4}{}{0}{}
+{217}{E:}{}{1}{}{0}{}
+

@@ -1,0 +1,180 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Szukam Sharpe'a.}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{3}{Czy coś w moim zachowaniu uraziło panią?}{}{5}{re-40, ch14}{172}{re+15 }
+{4}{Przepraszam, jeżeli odbierasz moje zachowanie jako obraźliwe.}{}{5}{re-40, ch-13}{182}{re+10 }
+{5}{B:}{}{5}{re41}{190}{ }
+{6}{Muszę spytać cię o truciznę. [Pokaż jej kieliszek.]}{}{5}{in5639, re41, lf1 1, lf10 0}{22}{lf10 1 }
+{7}{Muszę spytać cię o truciznę, którą sprzedajesz.}{}{5}{ni5639, gf2151 1, re41, lf1 1, lf11 0}{142}{lf11 1 }
+{8}{Muszę spytać cię o tę fiolkę. [Pokaż jej fiolkę.]}{}{5}{in5641, re41, lf1 1}{200}{ }
+{9}{Muszę spytać cię o znalezioną przeze mnie pustą fiolkę po truciźnie.}{}{5}{ni5641, gf2164 1, re41, lf1 1}{360}{ }
+{10}{Czy to nie dziwne, że Sharpe wyjechał z miasta zaraz po tym morderstwie?}{}{5}{ni5641, gf2164 0, ni5639, gf2151 0, lf6 1}{380}{re-5 }
+{11}{E:}{}{5}{}{0}{ }
+{12}{Sharpe został nagle wezwany poza osadę w pilnej sprawie. Jestem jego żoną. Czy mogę ci w czymś pomóc?}{Sharpe został nagle wezwany poza osadę w pilnej sprawie. Jestem jego żoną. Czy mogę ci w czymś pomóc?}{}{}{}{ }
+{13}{Muszę spytać go o truciznę. [Pokaż jej kieliszek.]}{}{5}{in5639, lf10 0}{22}{lf10 1 }
+{14}{Muszę spytać go o truciznę, którą sprzedajecie.}{}{5}{ni5639, gf2151 1, lf11 0}{142}{lf11 1 }
+{15}{Muszę spytać go o tę fiolkę. [Pokaż jej fiolkę.]}{}{5}{in5641}{200}{ }
+{16}{Muszę spytać go o znalezioną przeze mnie pustą fiolkę po truciźnie.}{}{5}{ni5641, gf2164 1}{360}{ }
+{17}{Czy to nie jest dziwne, że wyjechał z miasta zaraz po tym morderstwie?}{}{5}{ni5641, gf2164 0, ni5639, gf2151 0}{380}{re-5 }
+{21}{Na razie nie. Do widzenia}{}{5}{}{0}{lf6 1 }
+{22}{Tak, poznaję ją. Bardzo charakterystyczny zapach.}{Tak, poznaję ją. Bardzo charakterystyczny zapach.}{}{}{}{ }
+{23}{Czy sprzedajecie tu taką truciznę?}{}{5}{}{32}{ }
+{24}{Trucizna z tego kieliszka zabiła Wratha. Znałaś go?}{}{5}{}{42}{ }
+{32}{Tak, sprzedajemy, chociaż nie wiem, czy w tej chwili ją mamy.}{Tak, sprzedajemy, chociaż nie wiem, czy w tej chwili ją mamy.}{}{}{}{ }
+{33}{Trucizna z tego kieliszka zabiła Wratha. Znałaś go?}{}{5}{}{42}{ }
+{42}{Wrath nie żyje? Na bogów!}{Wrath nie żyje? Na bogów!}{}{}{}{lf10 1 }
+{43}{Co możesz mi o nim powiedzieć?}{}{5}{}{52}{ }
+{52}{Mieliśmy... wspólną przeszłość. Dawno temu byliśmy trójką przyjaciół, ale pogniewał się na nas, gdy ja i Sharpe zamieszkaliśmy razem. Kto go zabił? Ten jego uczeń, krasnolud?}{Mieliśmy... wspólną przeszłość. Dawno temu byliśmy trójką przyjaciół, ale pogniewał się na nas, gdy ja i Sharpe zamieszkaliśmy razem. Kto go zabił? Ten jego uczeń, krasnolud?}{}{}{}{ }
+{53}{Dlaczego pogniewał się na was, gdy zamieszkaliście razem?}{}{5}{}{62}{ }
+{54}{Dlaczego wy, elfy, wszyscy natychmiast zakładacie, że zrobił to krasnolud?}{}{5}{ra-3}{390}{ }
+{55}{To, że nie jest jednym z nas, jeszcze nie znaczy, że jest winny.}{}{5}{ra3}{390}{ }
+{62}{Powiedział, że obrażamy mieszkańców wioski i wyrządzamy jej szkodę, zachowując się "jak ludzie", jak to określił.}{Powiedział, że obrażamy mieszkańców wioski i wyrządzamy jej szkodę, zachowując się "jak ludzie", jak to określił. Sądzę jednak, że był zazdrosny.}{}{}{}{ }
+{63}{Odbierał to jako łamanie elfich obyczajów?}{}{5}{}{72}{ }
+{64}{To zrozumiałe, że w takiej sytuacji zaczęlibyście Wratha nienawidzić.}{}{5}{ps8}{82}{ }
+{65}{Więc ty i Sharpe znienawidziliście go za to, nieprawdaż?}{}{5}{ps-7}{112}{re-5 }
+{69}{Ma rację. Twoje zachowanie jest bardzo obraźliwe. Na pewno Sharpe zachowuje się tak samo.}{}{5}{}{410}{re-10 }
+{72}{Sądzę, że był po prostu zazdrosny. W późniejszych latach Sharpe i on często się kłócili.}{Sądzę, że był po prostu zazdrosny. W późniejszych latach Sharpe i on często się kłócili.}{}{}{}{ }
+{73}{Czy Sharpe nienawidził Wratha na tyle mocno, żeby go zabić?}{}{5}{}{82}{ }
+{82}{Było raczej odwrotnie. Myślę, że Wrath stał się trochę niezrównoważony. Oczywiście wszyscy wiemy, że elfy nie mają skłonności do bezmyślnego zabijania siebie nawzajem przez coś takiego jak zazdrość.}{Było raczej odwrotnie. Myślę, że Wrath stał się trochę niezrównoważony. Oczywiście wszyscy wiemy, że elfy nie mają skłonności do bezmyślnego zabijania siebie nawzajem przez coś takiego jak zazdrość.}{}{}{}{ }
+{83}{Czy Sharpe mógł otruć Wratha, by ciebie chronić?}{}{5}{}{92}{ }
+{84}{W pewnych okolicznościach każdy może zostać popchnięty do morderstwa.}{}{5}{ra-3}{470}{lf25 1, re-5 }
+{85}{W pewnych okolicznościach każdy może zostać popchnięty do morderstwa.}{}{5}{ra3}{480}{lf25 1, re-5 }
+{92}{Gdyby uważał, że jestem w niebezpieczeństwie, sądzę, że zrobiłby wszystko, by mnie chronić, nawet poświęciłby siebie. Ale jak powiedziałam, elf nigdy by nawet nie pomyślał o zabiciu innego elfa. Jak wiesz, patrzymy na świat szerzej. To tylko jedno z istnień elfów. Kiedy umieramy, przechodzimy na inny poziom. Jaki więc cel miałoby morderstwo?}{Gdyby uważał, że jestem w niebezpieczeństwie, sądzę, że zrobiłby wszystko, by mnie chronić, nawet poświęciłby siebie. Ale jak powiedziałam, elf nigdy by nawet nie pomyślał o zabiciu innego elfa. Jak wiesz, patrzymy na świat szerzej. To tylko jedno z istnień elfów. Kiedy umieramy, przechodzimy na inny poziom. Jaki więc cel miałoby morderstwo?}{}{}{}{ }
+{93}{Ale przecież sama powiedziałaś, że Wrath był niezrównoważony.}{}{5}{}{102}{ }
+{94}{Morderstwo nie jest domeną logiki, zwykle rządzą nim silne emocje.}{}{5}{ra-3, lf25 0}{470}{lf25 1, re-5 }
+{95}{Morderstwo nie jest domeną logiki, zwykle rządzą nim silne emocje.}{}{5}{ra3, lf25 0}{480}{lf25 1, re-5 }
+{96}{Może powinnaś o to spytać swojego chłopaka, mordercę.}{}{5}{lf25 1}{122}{ }
+{101}{}{}{}{}{}{ }
+{102}{To mnie niepokoi. Nie chcę już więcej o tym mówić.}{To mnie niepokoi. Nie chcę już więcej o tym mówić.}{}{}{}{gf2698 1 }
+{103}{Czy niepokoisz się, bo wiesz, że Sharpe jest winny?}{}{5}{}{122}{re-10 }
+{104}{Mam jeszcze tylko kilka pytań, jeśli wolno?}{}{5}{}{132}{re-5 }
+{105}{Dobrze. Ta fiolka wystarczy, by udowodnić, że Sharpe jest winny.}{}{5}{lf11 1}{230}{ }
+{111}{Dziękuję, że poświęciłaś mi czas. Do widzenia.}{}{5}{}{0}{lf4 1, lf3 0, lf2 0 }
+{112}{Jak śmiesz! Jesteśmy o wiele bardziej cywilizowani! Owszem, Wrath stał się nieco niezrównoważony, lecz samo pojęcie morderstwa jest nam obce! To życie jest zaledwie jednym z wielu, w których istniejemy jako elfy. Kiedy umieramy, przechodzimy na następny poziom istnienia. Jaki więc cel miałoby mieć morderstwo?}{Jak śmiesz! Jesteśmy o wiele bardziej cywilizowani! Owszem, Wrath stał się nieco niezrównoważony, lecz samo pojęcie morderstwa jest nam obce! To życie jest zaledwie jednym z wielu, w których istniejemy jako elfy. Kiedy umieramy, przechodzimy na następny poziom istnienia. Jaki więc cel miałoby mieć morderstwo?}{}{}{}{ }
+{113}{Czy Sharpe mógł otruć Wratha, żeby cię chronić?}{}{5}{}{92}{ }
+{120}{Mam już dość wysłuchiwania przemówień na temat waszej wyższości, nadęte elfy.}{}{5}{ra-3}{122}{re-10 }
+{121}{Rozumiem. Dziękuję, że zechciałaś odpowiedzieć na moje pytania. Do widzenia.}{}{5}{}{0}{ }
+{122}{Będę wdzięczna, jeżeli natychmiast opuścisz mój sklep. Skończyłam z tobą rozmawiać.}{Będę wdzięczna, jeżeli natychmiast opuścisz mój sklep. Skończyłam z tobą rozmawiać.}{}{}{}{gf2698 1 }
+{123}{Skończysz ze mną rozmawiać, kiedy ja tak powiem, dziwko!}{}{5}{}{0}{fl 420 ,co}
+{131}{E:}{}{5}{}{0}{lf5 1 }
+{132}{Nie mam nic więcej do powiedzenia. Proszę mi wybaczyć.}{Nie mam nic więcej do powiedzenia. Proszę mi wybaczyć.}{}{}{}{ }
+{134}{Skończysz ze mną rozmawiać, kiedy ja tak powiem, ladacznico!}{}{5}{}{0}{fl 420 ,co}
+{141}{E:}{}{5}{}{0}{lf5 1 }
+{142}{Co to za trucizna?}{Co to za trucizna?}{}{}{}{ }
+{143}{Ma gryzący zapach.}{}{5}{}{152}{ }
+{152}{Mamy wiele mikstur o ostrych zapachach. Czy mógłbyś powiedzieć o niej coś więcej?}{Mamy wiele mikstur o ostrych zapachach. Czy mogłabyś powiedzieć o niej coś więcej?}{}{}{}{ }
+{153}{Użyto jej, aby kogoś zabić, mieszając ją z jego winem.}{}{5}{}{162}{ }
+{162}{Co za nieszczęście! Zapewniam cię, trucizny sprzedajemy tylko osobom, które dobrze znamy. Dlaczego sądzisz, że był to jeden z naszych eliksirów?}{Co za nieszczęście! Zapewniam cię, trucizny sprzedajemy tylko osobom, które dobrze znamy. Dlaczego sądzisz, że był to jeden z naszych eliksirów?}{}{}{}{ }
+{163}{Ponieważ Wrath, czyli ofiara, mieszkał niedaleko stąd.}{}{5}{}{42}{ }
+{172}{Proszę mi wybaczyć moje gburowate zachowanie, drogi panie. Nie miałam prawa tak się do pana odezwać.}{Proszę mi wybaczyć moje gburowate zachowanie, droga pani. Nie miałam prawa tak się do pani odezwać.}{}{}{}{ }
+{173}{Nie ma sprawy. Szukam Sharpe'a...}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{174}{B:}{}{5}{re41}{190}{ }
+{175}{Nic takiego nie zrobię, zdziro! Brzydzę się wami, aroganckie elfy!}{}{5}{ra-3}{122}{re-15 }
+{176}{Nic takiego nie zrobię, zdziro! Brzydzę się tobą!}{}{5}{ra3}{122}{re-15 }
+{181}{E:}{}{5}{}{0}{ }
+{182}{Jeżeli zdołasz powstrzymać się od ulegania niektórym swoim odpychającym skłonnościom, może będę w stanie znieść twoją obecność.}{Jeżeli zdołasz powstrzymać się od ulegania niektórym swoim odpychającym skłonnościom, może będę w stanie znieść twoją obecność.}{}{}{}{ }
+{183}{Postaram się. Czy wiesz, gdzie mogę znaleźć Sharpe'a?}{}{5}{}{12}{ }
+{184}{B:}{}{5}{}{190}{ }
+{185}{Nie mogę... pohamować skłonności... do... zadania ci... poważnych ran...}{}{5}{}{0}{fl 420 ,co}
+{189}{E:}{}{5}{}{0}{ }
+{190}{Czy mogę ci jeszcze w czymś pomóc?}{Czy mogę ci jeszcze w czymś pomóc?}{}{}{}{ }
+{191}{Szukam Sharpe'a.}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{192}{Muszę spytać cię o truciznę. [Pokaż jej kieliszek.]}{}{5}{in5639, re41, lf1 1, lf10 0}{22}{lf10 1 }
+{193}{Muszę spytać cię o truciznę, którą sprzedajesz.}{}{5}{ni5639, gf2151 1, re41, lf1 1, lf11 0}{142}{lf11 1 }
+{194}{Muszę spytać cię o tę fiolkę. [Pokaż jej fiolkę.]}{}{5}{in5641, re41, lf1 1}{200}{ }
+{195}{Muszę spytać cię o znalezioną przeze mnie pustą fiolkę po truciźnie.}{}{5}{ni5641, gf2164 1, re41, lf1 1}{360}{ }
+{196}{B:}{}{5}{re41}{0}{ }
+{199}{E:}{}{5}{}{0}{ }
+{200}{Wygląda jak jedna z naszych fiolek. Skąd ją masz?}{Wygląda jak jedna z naszych fiolek. Skąd ją masz?}{}{}{}{ }
+{201}{To nieważne. Ważne jest, co zawierała.}{}{5}{}{210}{ }
+{210}{I co miałoby to być?}{I co miałoby to być?}{}{}{}{ }
+{211}{Była wypełniona trucizną - tą samą trucizną, której użyto, by zabić Wratha. }{}{5}{lf10 0}{42}{lf11 1 }
+{212}{Była wypełniona trucizną - tą samą trucizną, której użyto, by zabić Wratha. }{}{5}{lf10 1, lf2 0}{220}{ }
+{220}{No i co? To niczego nie dowodzi!}{No i co? To niczego nie dowodzi!}{}{}{}{ }
+{221}{Czy możesz mi opowiedzieć o waszych stosunkach z Wrathem?}{}{5}{lf2 1}{52}{lf11 1 }
+{222}{Powiedziałaś mi, że czuł się obrażony waszym zachowaniem?}{}{5}{lf3 1}{72}{lf11 1 }
+{223}{To, razem z tym, co powiedziałaś mi wcześniej, wskazuje na Sharpe'a.}{}{5}{lf4 1}{230}{ }
+{229}{Myślę, że jeszcze się przekonamy. Do widzenia.}{}{5}{}{0}{ }
+{230}{Ale on nie mógł go zabić! To dobry człowiek, nie taki jak Wrath!}{Ale on nie mógł go zabić! To dobry człowiek, nie taki jak Wrath!}{}{}{}{gf2698 1 }
+{231}{Co dokładnie przez to rozumiesz?}{}{5}{ps8}{240}{ }
+{232}{Więc Wrath był zły... a Sharpe zabił go, by cię chronić!}{}{5}{lf25 1}{122}{re-10 }
+{233}{Co dokładnie przez to rozumiesz?}{}{5}{ps-7}{490}{ }
+{234}{Więc Wrath był zły... a Sharpe zabił go, by cię chronić!}{}{5}{lf25 0}{500}{lf25 1 }
+{240}{Wrath miał czarne serce! Nie mogę uwierzyć, że kiedyś się przyjaźniliśmy. Zmienił się, gdy odkrył, że go nie kocham.}{Wrath miał czarne serce! Nie mogę uwierzyć, że kiedyś się przyjaźniliśmy. Zmienił się, gdy odkrył, że go nie kocham.}{}{}{}{ }
+{241}{Zazdrość Wratha jest zrozumiała. Jesteś bardzo piękna.}{}{5}{ch14}{510}{ }
+{242}{Czy był w tobie zakochany?}{}{5}{}{250}{ }
+{243}{Więc popchnęłaś go w otchłań szaleństwa?}{}{5}{lf25 1}{520}{ }
+{250}{To on zasugerował, żebym z NIM zamieszkała. Spodobał mi się ten pomysł, choć może wydawać się dziwaczny, ale nigdy nie czułam wobec Wratha nic ponad przyjaźń. To Sharpe był moim ukochanym.}{To on zasugerował, żebym z NIM zamieszkała. Spodobał mi się ten pomysł, choć może wydawać się dziwaczny, ale nigdy nie czułam wobec Wratha nic ponad przyjaźń. To Sharpe był moim ukochanym.}{}{}{}{ }
+{251}{I co się wtedy stało?}{}{5}{}{260}{ }
+{252}{Dlaczego miałby to być taki dziwny pomysł?}{}{5}{ra-3}{330}{ }
+{253}{Dlaczego miałby to być taki dziwny pomysł?}{}{5}{ra3}{350}{ }
+{260}{Wtedy Wrath stał się naprawdę żałosny. Przychodził do mnie, gdy nie było Sharpe'a i próbował mnie przekonać, że to jego powinnam pokochać, albo że Sharpe z jakiegoś powodu nie jest mnie wart. Kiedy w końcu powiedziałam mu, żeby dał mi spokój, on zaczął mi grozić.}{Wtedy Wrath stał się naprawdę żałosny. Przychodził do mnie, gdy nie było Sharpe'a i próbował mnie przekonać, że to jego powinnam pokochać, albo że Sharpe z jakiegoś powodu nie jest mnie wart. Kiedy w końcu powiedziałam mu, żeby dał mi spokój, on zaczął mi grozić.}{}{}{}{ }
+{262}{Zaczekaj chwilę - groził ci?}{}{5}{}{270}{ }
+{270}{Tak, a groźby robiły się stopniowo coraz poważniejsze. W pewnym momencie groził, że zabije Sharpe'a. Ostatnie, co do mnie powiedział, to że jeśli on nie może mnie mieć, to nie pozwoli na to Sharpe'owi.}{Tak, a groźby robiły się stopniowo coraz poważniejsze. W pewnym momencie groził, że zabije Sharpe'a. Ostatnie, co do mnie powiedział, to że jeśli on nie może mnie mieć, to nie pozwoli na to Sharpe'owi.}{}{}{}{ }
+{271}{Rozumiem. Myślę, że Wrath zabił się sam, aby wrobić Sharpe'a.}{}{13}{}{310}{gf2166 1, xp10 }
+{272}{Musiałaś więc uważać go za zagrożenie.}{}{-12}{}{280}{ }
+{280}{To było sto lat temu, od tamtej pory się do nas nie odezwał. Wiem, że my, elfy, jesteśmy cierpliwym ludem, ale nie wierzę, by mógł tak długo nosić urazę. }{To było sto lat temu, od tamtej pory się do nas nie odezwał. Wiem, że my, elfy, jesteśmy cierpliwym ludem, ale nie wierzę, by mógł tak długo nosić urazę. }{}{}{}{ }
+{281}{Więc mówisz, że Sharpe nie miał powodu, żeby zabić Wratha?}{}{5}{}{290}{ }
+{290}{Lecz Wrath miał mnóstwo powodów, by chcieć skrzywdzić Sharpe'a.}{Lecz Wrath miał mnóstwo powodów, by chcieć skrzywdzić Sharpe'a.}{}{}{}{ }
+{291}{Ale przecież gdyby Wrath zabił Sharpe'a, znienawidziłabyś go.}{}{5}{}{300}{ }
+{300}{Ale gdyby udało mu się skłonić Sharpe'a do zabicia go, cała osada, łącznie ze mną, obróciłaby się przeciwko Sharpe'owi.}{Ale gdyby udało mu się skłonić Sharpe'a do zabicia go, cała osada, łącznie ze mną, obróciłaby się przeciwko Sharpe'owi.}{}{}{}{ }
+{302}{Lub gdyby Wrath zabił się sam i wrobił Sharpe'a.}{}{5}{}{310}{ }
+{310}{[Na jej twarzy maluje się nagłe olśnienie.] Na bogów! Ten sukinsyn to zrobił! Nie mogę uwierzyć, że mógł być aż tak zgorzkniały, żeby się zabić! Co za dureń!}{[Na jej twarzy maluje się nagłe olśnienie.] Na bogów! Ten sukinsyn to zrobił! Nie mogę uwierzyć, że mógł być aż tak zgorzkniały, żeby się zabić! Co za dureń!}{}{}{}{gf2166 1, xp10 }
+{311}{Lepiej już pójdę powiedzieć strażnikom, żeby zwolnili Jormunda.}{}{5}{}{320}{gf2165 0 }
+{320}{Jeżeli będziesz kiedykolwiek czegoś od nas potrzebować, nie wahaj się nas odwiedzić.}{Jeżeli będziesz kiedykolwiek czegoś od nas potrzebować, nie wahaj się nas odwiedzić.}{}{}{}{ }
+{321}{A:}{}{5}{re-80}{0}{re81 }
+{322}{A:}{}{5}{re 81}{0}{ }
+{330}{Elfy po prostu nie mieszkają razem. Tworzymy społeczności, lecz jesteśmy również samotnikami. Żyjemy razem jako cała osada, ale mamy głębokie życie duchowe, które najlepiej prowadzić indywidualnie.}{Elfy po prostu nie mieszkają razem. Tworzymy społeczności, lecz jesteśmy również samotnikami. Żyjemy razem jako cała osada, ale mamy głębokie życie duchowe, które najlepiej prowadzić indywidualnie.}{}{}{}{ }
+{331}{Dlaczego więc jednak zdecydowaliście się zamieszkać razem?}{}{5}{}{340}{ }
+{332}{Co stało się po tym, jak zamieszkaliście razem?}{}{5}{}{260}{ }
+{340}{Czuliśmy, że nasza miłość jest równie ważna jak nasza społeczność, jeśli nie ważniejsza. Nasza decyzja spotkała się też z wielką pogardą. Mieszkańcy uważali, że niszczymy podstawy naszej społeczności. Mówili, że jesteśmy samolubni.}{Czuliśmy, że nasza miłość jest równie ważna jak nasza społeczność, jeśli nie ważniejsza. Nasza decyzja spotkała się też z wielką pogardą. Mieszkańcy uważali, że niszczymy podstawy naszej społeczności. Mówili, że jesteśmy samolubni.}{}{}{}{ }
+{341}{Wrath musiał sporo na was pomstować za waszą "zdradę".}{}{5}{}{270}{ }
+{350}{Czuliśmy, że nasza miłość jest równie ważna jak nasza społeczność, jeśli nie ważniejsza. Jako elf możesz sobie wyobrazić, z jak wielką pogardą spotkała się nasza decyzja. Mieszkańcy osady uważali, że niszczymy podstawy naszej społeczności. Mówili, że jesteśmy samolubni.}{Czuliśmy, że nasza miłość jest równie ważna jak nasza społeczność, jeśli nie ważniejsza. Jako elfka możesz sobie wyobrazić, z jak wielką pogardą spotkała się nasza decyzja. Mieszkańcy osady uważali, że niszczymy podstawy naszej społeczności. Mówili, że jesteśmy samolubni.}{}{}{}{ }
+{351}{Dlaczego więc jednak zdecydowaliście się zamieszkać razem?}{}{5}{}{340}{ }
+{352}{Co stało się po tym, jak zamieszkaliście razem?}{}{5}{}{260}{ }
+{360}{Pusta fiolka po truciźnie? Czemu mnie o to pytasz?}{Pusta fiolka po truciźnie? Czemu mnie o to pytasz?}{}{}{}{ }
+{361}{To jedna z twoich.}{}{5}{}{370}{ }
+{370}{No dobrze, co cię niepokoi w związku z tą fiolką?}{No dobrze, co cię niepokoi w związku z tą fiolką?}{}{}{}{ }
+{371}{Była wypełniona trucizną - tą samą trucizną, której użyto, by zabić Wratha. }{}{5}{lf10 0}{42}{lf11 1 }
+{372}{Była wypełniona trucizną - tą samą trucizną, której użyto, by zabić Wratha. }{}{5}{lf10 1, lf2 0}{220}{ }
+{380}{Nie mam pojęcia, o czym mówisz, ale mimo to oburza mnie twoja sugestia.}{Nie mam pojęcia, o czym mówisz, ale mimo to oburza mnie twoja sugestia.}{}{}{}{ }
+{381}{Wrath został zamordowany.}{}{5}{}{42}{ }
+{390}{Masz rację. Nie powinnam niczego zakładać. Nawet nie znałam tego chłopca. Chociaż życie pod jarzmem Wratha każdego mogłoby doprowadzić do morderstwa.}{Masz rację. Nie powinnam niczego zakładać. Nawet nie znałam tego chłopca. Chociaż życie pod jarzmem Wratha każdego mogłoby doprowadzić do morderstwa.}{}{}{}{ }
+{391}{Czym Wrath zasłużył sobie na twoją niechęć?}{}{5}{}{400}{ }
+{400}{Zaczął szerzyć nienawiść i kłamstwa o mnie i o Sharpie. Powiedział, że obrażamy mieszkańców wioski i wyrządzamy jej szkodę, zachowując się "jak ludzie", jak to określił.}{Zaczął szerzyć nienawiść i kłamstwa o mnie i o Sharpie. Powiedział, że obrażamy mieszkańców wioski i wyrządzamy jej szkodę, zachowując się "jak ludzie", jak to określił.}{}{}{}{ }
+{401}{Odbierał to jako łamanie elfich obyczajów?}{}{5}{}{72}{ }
+{402}{To zrozumiałe, że w takiej sytuacji zaczęlibyście Wratha nienawidzić.}{}{5}{ch14}{82}{ }
+{403}{Więc ty i Sharpe znienawidziliście go za to, nieprawdaż?}{}{5}{ch-13}{112}{re-5 }
+{407}{Ma rację. Twoje zachowanie jest bardzo obraźliwe. Na pewno Sharpe zachowuje się tak samo.}{}{5}{}{410}{ }
+{410}{Nie zamierzałam wysłuchiwać obelg Wratha wtedy i nie zamierzam wysłuchiwać twoich teraz.}{Nie zamierzałam wysłuchiwać obelg Wratha wtedy i nie zamierzam wysłuchiwać twoich teraz.}{}{}{}{ }
+{411}{Tak ciężko spojrzeć prawdzie w oczy, dziwko?}{}{5}{}{0}{fl 420 ,co}
+{419}{W takim razie już sobie pójdę.}{}{5}{}{0}{ }
+{420}{Już nie żyjesz, chłopie!}{Już nie żyjesz, kobieto!}{}{}{}{ }
+{430}{To ty! To ty oskarżyłeś Sharpe'a o zabicie Wratha! Jak mogłeś?!}{To ty! To ty oskarżyłaś Sharpe'a o zabicie Wratha! Jak mogłaś?!}{}{}{}{ }
+{431}{W słoju Sharpe'a była pusta fiolka po tej samej truciźnie, której użyto do zabicia Wratha.}{}{5}{}{230}{ }
+{440}{Chyba już ci mówiłam, żebyś mnie zostawił w spokoju. Nie mam ci nic więcej do powiedzenia. Proszę, odejdź.}{Chyba już ci mówiłam, żebyś mnie zostawiła w spokoju. Nie mam ci nic więcej do powiedzenia. Proszę, odejdź.}{}{}{}{ }
+{450}{Witaj, @pcname@. W czym mogę ci pomóc?}{Witaj, @pcname@. W czym mogę ci pomóc?}{}{}{}{ }
+{451}{B:}{}{5}{}{460}{ }
+{452}{W niczym, to tylko krótka wizyta, żeby się przywitać.}{}{5}{}{0}{ }
+{460}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{ }
+{461}{Nie. Do widzenia.}{}{5}{}{0}{ }
+{470}{Może przedstawicieli twojej rasy można popchnąć do morderstwa, ale elfy stoją ponad takimi czynami!}{Może przedstawicieli twojej rasy można popchnąć do morderstwa, ale elfy stoją ponad takimi czynami!}{}{}{}{ }
+{471}{Nikt nie jest ponad czymś takim, nawet elfy.}{}{5}{}{122}{ }
+{473}{Ta fiolka po truciźnie wskazuje na winę Sharpe'a...}{}{5}{lf11 1}{230}{ }
+{480}{Nie wiem, z jakiego plemienia degeneratów pochodzisz, lecz elfy z mojego są ponad taką nikczemnością!}{Nie wiem, z jakiego plemienia degeneratów pochodzisz, lecz elfy z mojego są ponad taką nikczemnością!}{}{}{}{ }
+{481}{Nikt nie jest ponad tym! Nawet elfy!}{}{5}{}{122}{ }
+{482}{Nawet by chronić tych, których kochają?}{}{5}{}{92}{ }
+{483}{Ta fiolka po truciźnie wskazuje na winę Sharpe'a...}{}{5}{lf11 1}{230}{ }
+{490}{Ehm... nic, nic. Wolałabym, żebyś już sobie poszedł. Nie życzę sobie dłużej z tobą rozmawiać.}{Ehm... nic, nic. Wolałabym, żebyś już sobie poszła. Nie życzę sobie dłużej z tobą rozmawiać.}{}{}{}{ }
+{491}{Skończysz ze mną rozmawiać, kiedy ja tak powiem, dziwko!}{}{5}{}{0}{fl 420 ,co}
+{499}{E:}{}{5}{}{0}{lf5 1 }
+{500}{Co?! Nie, oczywiście, że nie.}{Co?! Nie, oczywiście, że nie.}{}{}{}{ }
+{501}{Ale przecież sama powiedziałaś, że Wrath był zły...}{}{5}{}{240}{ }
+{502}{Nie możesz zaprzeczyć prawdzie! Sharpe jest mordercą i dobrze o tym wiesz!}{}{5}{}{122}{re-10 }
+{510}{[Rumieni się i uśmiecha nieśmiało.] To bardzo miłe z twojej strony. Moja uroda jest moim przekleństwem. To ona, jak sądzę, doprowadziła Wratha do szaleństwa.}{[Rumieni się i uśmiecha nieśmiało.] To bardzo miłe z twojej strony. Moja uroda jest moim przekleństwem. To ona, jak sądzę, doprowadziła Wratha do szaleństwa.}{}{}{}{ }
+{511}{Czemu tak mówisz?}{}{5}{}{250}{ }
+{512}{Myślę, że twoim przekleństwem jest raczej twoja niepohamowana arogancja.}{}{5}{}{122}{re-10, lf25 1 }
+{520}{Jak śmiesz coś takiego sugerować! Będę wdzięczna, jeżeli natychmiast opuścisz mój sklep. Skończyłam z tobą rozmawiać.}{Jak śmiesz coś takiego sugerować! Będę wdzięczna, jeżeli natychmiast opuścisz mój sklep. Skończyłam z tobą rozmawiać.}{}{}{}{ }
+{521}{Skończysz ze mną rozmawiać, kiedy ja tak powiem, dziwko!}{}{5}{}{0}{fl 420 ,co}
+{529}{E:}{}{5}{}{0}{lf5 1 }
+{530}{[Ta elfka jest wyraźnie zajęta jakimś rytuałem. Nawet na ciebie nie patrzy.] Jestem w trakcie moich nocnych medytacji. Proszę, nie przeszkadzaj mi do rana.}{[Ta elfka jest wyraźnie zajęta jakimś rytuałem. Nawet na ciebie nie patrzy.] Jestem w trakcie moich nocnych medytacji. Proszę, nie przeszkadzaj mi do rana.}{}{}{}{ }
+

@@ -1,0 +1,76 @@
+{1}{Pozdrawiam cię, obywatelu.}{Pozdrawiam cię, obywatelko.}{}{}{}{ }
+{2}{Kapitan Wheeler wysłał mnie do pana.}{}{5}{gf2429 1, qu1144 0, qu1145 0, qu1146 0}{15}{ }
+{3}{Co tu się dzieje?}{}{5}{qu1146 0}{155}{ }
+{4}{Co tu dziać?}{}{-4}{lf1 0}{155}{lf1 1 }
+{5}{Kapitan Wheeler wysłał mnie do pana.}{}{5}{gf2429 1, qa1144 1, qb1144 2, qu1145 0, qu1146 0}{15}{lf3 1 }
+{6}{Kapitan Wheeler wysłał mnie do pana.}{}{5}{gf2429 1, qa1145 1, qb1145 2, qu1146 0}{15}{lf3 1 }
+{7}{Udało mi się przekonać go do ucieczki. Powiedział, że spotka się z tobą później.}{}{5}{gf2433 1, qb1146 3}{197}{gf2432 1, qu1146 4 }
+{8}{Nie udało mi się go przekonać do twojego planu. Co mogę zrobić?}{}{5}{qu1146 6}{135}{ }
+{10}{Opowiadałeś mi o tutejszej sytuacji?}{}{5}{lf2 1, qu1144 0, qu1145 0}{65}{lf2 0 }
+{11}{Co mówiłeś na temat pana Throgga?}{}{5}{lf6 1, qu1144 0, qu1145 0}{95}{lf6 0 }
+{12}{Po namyśle mogę zostać twoim emisariuszem. Co mam zrobić?}{}{5}{lf4 1, qu1144 0, qu1145 0}{115}{lf4 0, qu1146 2 }
+{13}{Jesteś pewien, że nic się nie da zrobić, żeby trochę poprawić sytuację?}{}{5}{lf5 1}{185}{lf5 0 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{A czemu ci tak powiedział?}{A czemu ci tak powiedział?}{}{}{}{ }
+{16}{Chodziło mi o obronę praw orków. Nie był zachwycony.}{}{5}{}{25}{ }
+{25}{Ha! Z pewnością nie był. Wierzy, że orki nie powinny żyć, nie mówiąc już o posiadaniu jakichkolwiek praw. O to właśnie w tym wszystkim chodzi - orki chcą jedynie prawa do zrzeszania się w związkach zawodowych. Próbuję zapobiec przerodzeniu się strajku w... cóż, w to, co stało się ostatnim razem.}{Ha! Z pewnością nie był. Wierzy, że orki nie powinny żyć, nie mówiąc już o posiadaniu jakichkolwiek praw. O to właśnie w tym wszystkim chodzi - orki chcą jedynie prawa do zrzeszania się w związkach zawodowych. Próbuję zapobiec przerodzeniu się strajku w... cóż, w to, co stało się ostatnim razem.}{}{}{}{ }
+{26}{A co stało się ostatnim razem?}{}{5}{}{35}{ }
+{35}{To była masakra! Kapitan Wheeler skosił protestujących z karabinu maszynowego, to było okropne. Podejrzewam, że właśnie dlatego zdecydowali się tym razem na strajk wewnątrz fabryki zamiast na otwartej przestrzeni. Żeby Wheeler mógł dostać się do środka, musiałby poświęcić paru swoich ludzi, a to nie wyglądałoby zbyt dobrze.}{To była masakra! Kapitan Wheeler skosił protestujących z karabinu maszynowego, to było okropne. Podejrzewam, że właśnie dlatego zdecydowali się tym razem na strajk wewnątrz fabryki zamiast na otwartej przestrzeni. Żeby Wheeler mógł dostać się do środka, musiałby poświęcić paru swoich ludzi, a to nie wyglądałoby zbyt dobrze.}{}{}{}{gf2428 1 }
+{36}{Co się stało z Wheelerem po zabiciu protestujących?}{}{5}{}{45}{ }
+{37}{To doprawdy okropne.}{}{5}{}{55}{ }
+{38}{To bardzo dzielne ze strony orków, że próbują znowu po tym, co się stało.}{}{5}{}{65}{ }
+{44}{E:}{}{5}{}{0}{lf2 1 }
+{45}{Nic. Niektórzy członkowie rady naprawdę chcieli przyznać mu medal!}{Nic. Niektórzy członkowie rady naprawdę chcieli przyznać mu medal!}{}{}{}{ }
+{46}{To szokujące!}{}{5}{}{55}{ }
+{55}{O tak. A co więcej, czuję, że jest to bezpośrednią przyczyną zaistniałej dzisiaj sytuacji.}{O tak. A co więcej, czuję, że jest to bezpośrednią przyczyną zaistniałej dzisiaj sytuacji.}{}{}{}{ }
+{56}{Czemu?}{}{5}{}{65}{ }
+{65}{Orki uważają, że muszą robić takie rzeczy, by zwrócić uwagę na swój los. Sądzą, że nie zdołają niczego zmienić drogą polityczną, skoro uważa się je za bestie, które można poświęcić. Tym bardziej szkoda, bo pan Throgg mógłby być właśnie tą osobą, której nam trzeba.}{Orki uważają, że muszą robić takie rzeczy, by zwrócić uwagę na swój los. Sądzą, że nie zdołają niczego zmienić drogą polityczną, skoro uważa się je za bestie, które można poświęcić. Tym bardziej szkoda, bo pan Throgg mógłby być właśnie tą osobą, której nam trzeba.}{}{}{}{ }
+{66}{Pan Throgg? Ten, którego szukacie?}{}{5}{}{75}{ }
+{74}{Życzę szczęścia. Miłego dnia.}{}{5}{}{0}{ }
+{75}{Donn Throgg jest przywódcą orków. Ponieważ ma w sobie ludzką krew, możemy przed radą wystąpić w obronie jego prawa do zrzeszania się w związkach zawodowych. Jeszcze nigdy nie rozpatrywano sprawy mającej ustalić, jakie prawa przysługują półorkowi. Jeśli półork może uchodzić za człowieka, zwykle "nie wychyla się", żeby nikt nie brał go za orka. A jeśli wygląda jak ork, cóż...}{Donn Throgg jest przywódcą orków. Ponieważ ma w sobie ludzką krew, możemy przed radą wystąpić w obronie jego prawa do zrzeszania się w związkach zawodowych. Jeszcze nigdy nie rozpatrywano sprawy mającej ustalić, jakie prawa przysługują półorkowi. Jeśli półork może uchodzić za człowieka, zwykle "nie wychyla się", żeby nikt nie brał go za orka. A jeśli wygląda jak ork, cóż...}{}{}{}{ }
+{76}{Rozumiem. Więc pan Throgg wygląda jak człowiek?}{}{5}{}{85}{ }
+{85}{Jest wyjątkowy: ma wyraźnie orkowe rysy, ale zamiast nadawać mu wygląd tępego brutala, upodabniają go raczej do śniadego zawadiaki. Nigdy nie spotkałem półorka o takiej charyzmie, ani prawie nikogo innego, kto mógłby mu pod tym względem dorównać.}{Jest wyjątkowy: ma wyraźnie orkowe rysy, ale zamiast nadawać mu wygląd tępego brutala, upodabniają go raczej do śniadego zawadiaki. Nigdy nie spotkałem półorka o takiej charyzmie, ani prawie nikogo innego, kto mógłby mu pod tym względem dorównać.}{}{}{}{ }
+{86}{Więc co można zrobić, żeby rozładować sytuację?}{}{5}{ps12, lf3 0}{95}{ }
+{87}{Więc co można zrobić, żeby rozładować sytuację?}{}{5}{ps-11}{135}{ }
+{88}{Więc co można zrobić, żeby rozładować sytuację?}{}{5}{ps12, lf3 1}{135}{ }
+{94}{To wszystko jest bardzo interesujące, ale muszę iść.}{}{5}{}{0}{lf6 1 }
+{95}{Trzeba przekonać Donna Throgga, żeby przestał się wygłupiać i nawiązał z nami współpracę. Droga, którą wybrał, prowadzi prosto do grobu. Kapitan Wheeler nie pozwoli, żeby Throgg opuścił budynek żywy i jeśli tylko będzie miał okazję, wykorzysta ją, więc nie można mu jej stworzyć. Throgg musi w nocy wyśliznąć się z fabryki; to jedyny sposób, żeby przeżył i mógł walczyć dalej!}{Trzeba przekonać Donna Throgga, żeby przestał się wygłupiać i nawiązał z nami współpracę. Droga, którą wybrał, prowadzi prosto do grobu. Kapitan Wheeler nie pozwoli, żeby Throgg opuścił budynek żywy i jeśli tylko będzie miał okazję, wykorzysta ją, więc nie można mu jej stworzyć. Throgg musi w nocy wyśliznąć się z fabryki; to jedyny sposób, żeby przeżył i mógł walczyć dalej!}{}{}{}{ }
+{96}{Czemu nie pójdziesz tam i nie przedstawisz mu swojego planu?}{}{5}{ra7}{105}{ }
+{97}{Czemu nie pójdziesz tam i nie przedstawisz mu swojego planu?}{}{5}{ra-7}{125}{ }
+{104}{Dziękuję za to ogniste przemówienie, ale muszę już iść.}{}{5}{}{0}{lf6 1 }
+{105}{Bo jako członek rady reprezentuję instytucję, która trzyma go w jarzmie. Nie będzie chciał ze mną rozmawiać. Ale komuś o półorkowym pochodzeniu, tak jak ty, łatwo byłoby skłonić go do wysłuchania.}{Bo jako członek rady reprezentuję instytucję, która trzyma go w jarzmie. Nie będzie chciał ze mną rozmawiać. Ale komuś o półorkowym pochodzeniu, tak jak ty, łatwo byłoby skłonić go do wysłuchania.}{}{}{}{ }
+{106}{Dobrze, porozmawiam z nim. Co mam zrobić?}{}{5}{}{115}{qu1146 2 }
+{114}{Nie zamierzam być twoim posłańcem. Miłego dnia.}{}{5}{}{0}{lf4 1 }
+{115}{Po prostu wejdź tam i przedstaw mu mój plan. Jestem pewien, że posłucha rozsądnych argumentów. [Wręcza ci klucz.] Zamknęli się w środku, ale przekonałem właściciela, żeby dał mi klucz.}{Po prostu wejdź tam i przedstaw mu mój plan. Jestem pewien, że posłucha rozsądnych argumentów. [Wręcza ci klucz.] Zamknęli się w środku, ale przekonałem właściciela, żeby dał mi klucz.}{}{}{}{in-4418 }
+{116}{Wrócę, jak tylko go przekonam.}{}{5}{}{0}{ }
+{125}{Bo jako członek rady reprezentuję instytucję, która trzyma go w jarzmie. Nie będzie chciał ze mną rozmawiać. Ale komuś z zewnątrz, takiemu jak ty, mogłoby się udać skłonić go do rozmowy.}{Bo jako członek rady reprezentuję instytucję, która trzyma go w jarzmie. Nie będzie chciał ze mną rozmawiać. Ale komuś z zewnątrz, takiemu jak ty, mogłoby się udać skłonić go do rozmowy.}{}{}{}{ }
+{126}{Dobrze, porozmawiam z nim. Co mam zrobić?}{}{5}{}{115}{qu1146 2 }
+{134}{Nie zamierzam być twoim posłańcem. Miłego dnia.}{}{5}{}{0}{lf4 1 }
+{135}{Obawiam się, że nic. Wygląda na to, że pan Throgg dobiegł końca swych dni.}{Obawiam się, że nic. Wygląda na to, że pan Throgg dobiegł końca swych dni.}{}{}{}{ }
+{136}{Nie ma co być tego tak pewnym. Nakłonię go do poddania się.}{}{5}{qu1145 2}{145}{ }
+{144}{Szkoda. To ja już sobie pójdę.}{}{5}{}{0}{lf5 1 }
+{145}{Nawet jeśli go przekonasz, Wheeler nie pozwoli mu żywemu opuścić tego budynku, jak już ci zresztą mówiłem.}{Nawet jeśli go przekonasz, Wheeler nie pozwoli mu żywemu opuścić tego budynku, jak już ci zresztą mówiłem.}{}{}{}{ }
+{146}{Zobaczymy.}{}{5}{}{0}{lf5 1 }
+{155}{Ten totalitarysta, kapitan Wheeler, uwięził w tej fabryce szlachetnych orków strajkujących w obronie swoich praw.}{Ten totalitarysta, kapitan Wheeler, uwięził w tej fabryce szlachetnych orków strajkujących w obronie swoich praw.}{}{}{}{ }
+{156}{Kapitan Wheeler? Co możesz mi o nim powiedzieć?}{}{5}{qu1144 0, qu1145 0}{165}{ }
+{157}{Kazał mi przyjść i z tobą porozmawiać.}{}{5}{gf2429 1, qa1144 1, qb1144 2, qu1145 0}{15}{lf3 1 }
+{158}{Kazał mi przyjść i z tobą porozmawiać.}{}{5}{gf2429 1, qa1145 1, qb1145 2}{15}{lf3 1 }
+{159}{Kapin Wooler? Totaliparianin?}{}{-4}{}{175}{ }
+{160}{Czy uważasz strajk za szlachetny czyn?}{}{5}{qa1145 1}{65}{lf3 1 }
+{161}{Czy uważasz strajk za szlachetny czyn?}{}{5}{qa1144 1}{65}{lf3 1 }
+{165}{Jest Kapitanem Straży Taranckiej. Jest przekonany, że orki nie powinny żyć, nie mówiąc już o posiadaniu praw. O to właśnie w tym wszystkim chodzi - orki chcą jedynie prawa do zrzeszania się w związkach zawodowych. Próbuję zapobiec przerodzeniu się strajku w... cóż, w to, co stało się ostatnim razem.}{Jest Kapitanem Straży Taranckiej. Jest przekonany, że orki nie powinny żyć, nie mówiąc już o posiadaniu praw. O to właśnie w tym wszystkim chodzi - orki chcą jedynie prawa do zrzeszania się w związkach zawodowych. Próbuję zapobiec przerodzeniu się strajku w... cóż, w to, co stało się ostatnim razem.}{}{}{}{ }
+{166}{A co stało się ostatnim razem?}{}{5}{}{35}{ }
+{175}{Och rety. Jesteś kompletnym półgłówkiem, co? Przykro mi, nie mam dla ciebie w tej chwili czasu, ale oto pięć monet, może ci się przydadzą.}{Och rety. Jesteś kompletną kretynką, co? Przykro mi, nie mam dla ciebie w tej chwili czasu, ale oto pięć monet, może ci się przydadzą.}{}{}{}{$$5 }
+{176}{Dzięki.}{}{-4}{}{0}{ }
+{185}{Niestety, obawiam się, że tak przedstawia się sytuacja.}{Niestety, obawiam się, że tak przedstawia się sytuacja.}{}{}{}{ }
+{186}{E:}{}{5}{}{0}{ }
+{195}{Mam nadzieję, że jesteś z siebie dumny, kretynie! Wydać na śmierć tak szlachetną istotę jak pan Throgg! Pluję na ciebie! [Opluwa cię.]}{Mam nadzieję, że jesteś z siebie dumna, kretynko! Wydać na śmierć tak szlachetną istotę jak pan Throgg! Pluję na ciebie! [Opluwa cię.]}{}{}{}{ }
+{196}{Mam nadzieję, że jesteś z siebie dumny, kretynie! Zabić tak szlachetną istotę jak pan Throgg! Pluję na ciebie! [Opluwa cię.]}{Mam nadzieję, że jesteś z siebie dumna, kretynko! Zabić tak szlachetną istotę jak pan Throgg! Pluję na ciebie! [Opluwa cię.]}{}{}{}{ }
+{197}{Wspaniale! Wspaniale! Ogromnie dziękuję ci za pomoc. Oddałeś Tarantowi ogromną przysługę.}{Wspaniale! Wspaniale! Ogromnie dziękuję ci za pomoc. Oddałaś Tarantowi ogromną przysługę.}{}{}{}{ }
+{198}{Dziękuję. Miłego dnia.}{}{5}{}{0}{ }
+{205}{Proszę, wysłuchaj mnie. Masz do czynienia z istotami pełnymi godności, nie z dzikusami!}{Proszę, wysłuchaj mnie. Masz do czynienia z istotami pełnymi godności, nie z dzikusami!}{}{}{}{ }
+{206}{Co byś zrobił, gdybyś został siłą zabrany ze swojego naturalnego środowiska i zmuszony do pracy w takich warunkach?}{Co byś zrobiła, gdybyś została siłą zabrana ze swojego naturalnego środowiska i zmuszona do pracy w takich warunkach?}{}{}{}{ }
+{207}{Sytuacja wymaga współczucia i opanowania! Proszę!}{Sytuacja wymaga współczucia i opanowania! Proszę!}{}{}{}{ }
+{208}{Twoja obecność tylko zaognia sytuację! Jeśli odejdziesz, mogę doprowadzić tę sprawę do pomyślnego końca!}{Twoja obecność tylko zaognia sytuację! Jeśli odejdziesz, mogę doprowadzić tę sprawę do pomyślnego końca!}{}{}{}{ }
+{210}{Nie! Proszę, przestań! Na bogów, możemy przecież jakoś to załatwić! Jesteśmy cywilizowani!}{Nie! Proszę, przestań! Na bogów, możemy przecież jakoś to załatwić! Jesteśmy cywilizowani!}{}{}{}{ }
+

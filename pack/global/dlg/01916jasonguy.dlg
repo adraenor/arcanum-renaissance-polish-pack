@@ -1,0 +1,134 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam. Czy mogę poznać twe imię, szanowny panie?}{}{5}{lf1 0, re 41}{24}{}
+{3}{Gdzie twoje maniery, panie? Chcę tylko znać twoje imię...}{}{5}{lf1 0, re-40}{24}{}
+{4}{Witaj, Jasonie. Mogę zadać ci kilka pytań?}{}{5}{lf1 1, re41}{28}{}
+{5}{Niegrzeczny jak zawsze, co, Jasonie? Mam kilka pytań...}{}{5}{lf1 1, re-40}{28}{}
+{15}{Eee... Cześć. Jak ty nazywać?}{}{-4}{lf1 0, re 41}{24}{}
+{16}{Ty niegrzeczny! Ja tylko chcieć znać twoja imię...}{}{-4}{lf1 0, re-40}{24}{}
+{17}{Eee... Cześć, Jasun. Ja coś zapytać?}{}{-4}{lf1 1, re41}{28}{}
+{18}{Ty nie mieć manierów, Jasun! Ja coś zapytać?}{}{-4}{lf1 1, re-40}{28}{}
+{19}{Wyszkolisz mnie na poziomie eksperckim w zakładaniu i rozbrajaniu pułapek?}{}{5}{tr15 -1}{0}{et15 123}
+{20}{Ja chcieć być ekspert od zakładanie i rozbrajanie pułapek...}{}{-4}{tr15 -1}{0}{et15 123}
+{21}{Udało mi się odkryć ślady starożytnej technologii!}{}{5}{lf8 1, ss19, rq-2159}{134}{}
+{22}{Eee... Ja widzieć stara teknika!}{}{-4}{lf8 1, ss19, rq-2159}{134}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Och! Oczywiście... oczywiście... Nazywam się Jason... a dokładniej Jason C. Guy.}{Och! Oczywiście... oczywiście... Nazywam się Jason... a dokładniej Jason C. Guy.}{}{}{}{lf1 1}
+{25}{Co tu porabiasz, Jasonie?}{}{5}{}{48}{}
+{26}{Co ty robić tutaj, Jasun?}{}{-4}{}{48}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Masz jakieś pytania? Oczywiście. Znam odpowiedzi na wiele pytań... Jak mogę ci pomóc?}{Masz jakieś pytania? Oczywiście. Znam odpowiedzi na wiele pytań... Jak mogę ci pomóc?}{}{}{}{}
+{29}{Co tu porabiasz, Jasonie?}{}{5}{lf2 0}{48}{}
+{30}{W jakiej dziedzinie się specjalizujesz?}{}{5}{lf3 0}{113}{}
+{31}{Co wiesz o Pierścieniu Brodgara?}{}{5}{lf4 0}{78}{}
+{32}{Czy sądzisz, że ostatecznie zatriumfuje magia czy technika?}{}{5}{lf5 0}{90}{}
+{33}{Co ty robić tutaj, Jasun?}{}{-4}{lf2 0}{48}{}
+{34}{Czego się uczyć?}{}{-4}{lf3 0}{113}{}
+{35}{Co wiedzieć o Pierścionek Brotgara?}{}{-4}{lf4 0}{78}{}
+{36}{Co ty sądzić zostanie... magia czy teknika?}{}{-4}{lf5 0}{90}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{@pcname@, czy jest cokolwiek innego, co mógłbym dla ciebie zrobić?}{@pcname@, czy jest cokolwiek innego, co mógłbym dla ciebie zrobić?}{}{}{}{}
+{39}{Co tu porabiasz, Jasonie?}{}{5}{lf2 0}{48}{}
+{40}{W jakiej dziedzinie się specjalizujesz?}{}{5}{lf3 0}{113}{}
+{41}{Co wiesz o Pierścieniu Brodgara?}{}{5}{lf4 0}{78}{}
+{42}{Czy sądzisz, że ostatecznie zatriumfuje magia czy technika?}{}{5}{lf5 0}{90}{}
+{43}{Co ty robić tutaj, Jasun?}{}{-4}{lf2 0}{48}{}
+{44}{Czego się uczyć?}{}{-4}{lf3 0}{113}{}
+{45}{Co wiedzieć o Pierścionek Brotgara?}{}{-4}{lf4 0}{78}{}
+{46}{Co ty sądzić zostanie... magia czy teknika?}{}{-4}{lf5 0}{90}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Prowadzę badania, przyjacielu... Badam Pierścień Brodgara.}{Prowadzę badania, droga pani... Badam Pierścień Brodgara.}{}{}{}{}
+{49}{Badasz Pierścień? Czemu?}{}{5}{}{52}{}
+{50}{Ee... dlaczemu?}{}{-4}{}{52}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Zawsze byłem zafascynowany Pierścieniem Brodgara. To dziwne... W starych tekstach Czarna Iglica i Pierścień Brodgara występują zamiennie, ale dokładne znaczenie zatarło się... być może symbolizuje potęgę pieczęci... Nie wiem. Przybyłem tu, żeby studiować pieczęcie i zobaczyć, jak się trzymają.}{Zawsze byłem zafascynowany Pierścieniem Brodgara. To dziwne... W starych tekstach Czarna Iglica i Pierścień Brodgara występują zamiennie, ale dokładne znaczenie zatarło się... być może symbolizuje potęgę pieczęci... Nie wiem. Przybyłem tu, żeby studiować pieczęcie i zobaczyć, jak się trzymają.}{}{}{}{}
+{53}{Pieczęcie?}{}{5}{}{58}{}
+{54}{Czemu nie miałyby?}{}{5}{}{62}{}
+{55}{Eee... pieczeń-cie?}{}{-4}{}{58}{}
+{56}{Czemu by nie trzymać?}{}{-4}{}{62}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Tak. Szczelina, którą stworzył Nasrudin wypędzając Arronaksa, wymagała użycia siły wszystkich wielkich magów z Ery Legend w celu założenia potężnych pieczęci naokoło Pierścienia, by utrzymały ją zamkniętą.}{Tak. Szczelina, którą stworzył Nasrudin wypędzając Arronaksa, wymagała użycia siły wszystkich wielkich magów z Ery Legend w celu założenia potężnych pieczęci naokoło Pierścienia, by utrzymały ją zamkniętą.}{}{}{}{}
+{59}{Czemu miałyby nie trzymać?}{}{5}{}{62}{}
+{60}{Czemu nie trzymać?}{}{-4}{}{62}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{Technologia rozpowszechniła się po całej krainie w niesamowitym tempie. Obawiałem się, że jej rozpowszechnienie mogło doprowadzić do osłabienia pieczęci. To dlatego tu jestem... żeby sprawdzić siłę pieczęci.}{Technologia rozpowszechniła się po całej krainie w niesamowitym tempie. Obawiałem się, że jej rozpowszechnienie mogło doprowadzić do osłabienia pieczęci. To dlatego tu jestem... żeby sprawdzić siłę pieczęci.}{}{}{}{}
+{63}{Co znalazłeś?}{}{5}{}{66}{}
+{64}{Co ty znaleźć?}{}{-4}{}{66}{}
+{65}{E:}{}{1}{}{0}{}
+{66}{Wyniki badań są intrygujące. Jak podejrzewałem, pieczęcie słabną, ale znacznie szybciej, niż przypuszczałem na początku.}{Wyniki badań są intrygujące. Jak podejrzewałem, pieczęcie słabną, ale znacznie szybciej, niż przypuszczałem na początku.}{}{}{}{}
+{67}{Co się stanie, kiedy pieczęcie puszczą?}{}{5}{}{70}{}
+{68}{Co być pieczeń-cie nie działać?}{}{-4}{}{70}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Jestem pewien, że wielcy magowie celowo uczynili pieczęcie tak potężnymi... Niestety minęło wiele lat. Ta wiedza jest już dla nas niedostępna. Obawiam się, że gdyby zostały złamane, zdarzyłoby się coś strasznego.}{Jestem pewien, że wielcy magowie celowo uczynili pieczęcie tak potężnymi... Niestety minęło wiele lat. Ta wiedza jest już dla nas niedostępna. Obawiam się, że gdyby zostały złamane, zdarzyłoby się coś strasznego.}{}{}{}{lf2 1}
+{71}{To bardzo niepokojące.}{}{5}{}{38}{}
+{72}{Phi! Nie wierzę w żadne tam starożytne legendy!}{}{5}{}{38}{re-3}
+{73}{Co wiesz o Pierścieniu Brodgara?}{}{5}{}{78}{}
+{74}{Och... Niedobrze.}{}{-4}{}{38}{}
+{75}{Hmmf! Ja nie sądzić to jest prawdziwe!}{}{-4}{}{38}{re-3}
+{76}{Co wiedzieć o Pierścionek Brotgara?}{}{-4}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Pierścień Brodgara jest dokładnie tym miejscem, w którym Nasrudin wygnał złego Arronaksa po wielkiej bitwie! Najwidoczniej zaklęcie wygnania stworzyło ogromną wyrwę lub szczelinę pomiędzy naszym światem a otchłanią.}{Pierścień Brodgara jest dokładnie tym miejscem, w którym Nasrudin wygnał złego Arronaksa po wielkiej bitwie! Najwidoczniej zaklęcie wygnania stworzyło ogromną wyrwę lub szczelinę pomiędzy naszym światem a otchłanią.}{}{}{}{}
+{79}{Co zrobili, żeby to zamknąć?}{}{5}{}{82}{}
+{80}{Jak oni to zrobić?}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Kilku wielkich magów, którzy przeżyli bitwę, stworzyło pierścień w celu zamknięcia szczeliny. Czytałem, że aby utrzymać zamknięcie, rozmieścili w całym Pierścieniu magiczne pieczęcie o wielkiej mocy.}{Kilku wielkich magów, którzy przeżyli bitwę, stworzyło pierścień w celu zamknięcia szczeliny. Czytałem, że aby utrzymać zamknięcie, rozmieścili w całym Pierścieniu magiczne pieczęcie o wielkiej mocy.}{}{}{}{lf4 1}
+{83}{To niesamowite. Ci magowie musieli być bardzo potężni.}{}{5}{}{38}{}
+{84}{Nie mogę uwierzyć, że dałeś się na to nabrać!}{}{5}{}{38}{re-3}
+{85}{Czy sądzisz, że ostatecznie zatriumfuje magia czy technika?}{}{5}{}{90}{}
+{86}{Ooo... Czarodzieje silne.}{}{-4}{}{38}{}
+{87}{Ty gupi, jak ty wierzyć takie coś!}{}{-4}{}{38}{re-3}
+{88}{Co ty sądzić zostanie... magia czy teknika?}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Studiowałem wiele nauk. Otrzymałem wykształcenie techniczne na wspaniałym Uniwersytecie Taranckim, studiowałem także magię w Tulii. Dzięki całej mojej wiedzy wpadłem na pewną teorię...}{Studiowałem wiele nauk. Otrzymałem wykształcenie techniczne na wspaniałym Uniwersytecie Taranckim, studiowałem także magię w Tulii. Dzięki całej mojej wiedzy wpadłem na pewną teorię...}{}{}{}{}
+{91}{Jaką?}{}{5}{}{95}{}
+{92}{Co za teorię wymyśliłeś? }{}{5}{}{95}{}
+{93}{Jaka teoreja?}{}{-4}{}{95}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Wierzę, że wszystko odbywa się w cyklach. Wszystko w naturze przechodzi cykle przypływu i odpływu. Sądzę, że magia i technologia niczym się tu nie wyróżniają. Tylko że w mojej teorii jest jedna poważna luka...}{Wierzę, że wszystko odbywa się w cyklach. Wszystko w naturze przechodzi cykle przypływu i odpływu. Sądzę, że magia i technologia niczym się tu nie wyróżniają. Tylko że w mojej teorii jest jedna poważna luka...}{}{}{}{}
+{96}{Co to za luka?}{}{5}{}{99}{}
+{97}{Ee...}{}{-4}{}{99}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Wydaje się, że mamy do czynienia z pierwszym pojawieniem się technologii. Nie są znane żadne historyczne fakty dotyczące istnienia zaawansowanej technologii przed naszymi czasami. I to zadecydowało o niemożności udowodnienia mojej teorii.}{Wydaje się, że mamy do czynienia z pierwszym pojawieniem się technologii. Nie są znane żadne historyczne fakty dotyczące istnienia zaawansowanej technologii przed naszymi czasami. I to zadecydowało o niemożności udowodnienia mojej teorii.}{}{}{}{}
+{100}{Interesująca teoria. Szukałeś jakichś śladów dawnej technologii?}{}{5}{}{105}{}
+{101}{He, he. Szaleniec. Szukałeś jakichś śladów dawnej technologii?}{}{5}{}{105}{re-3}
+{102}{Ooo... Ty mądry! Ty szukać stara teknika?}{}{-4}{}{105}{}
+{103}{Ty stuknięty! He, he... Ty szuka stara teknika?}{}{-4}{}{105}{re-3}
+{104}{E:}{}{1}{}{0}{}
+{105}{[Wzdycha.] Długo i bez rezultatu. Czekaj! Jesteś podróżnikiem, tak? Jeśli w swych podróżach natkniesz się na jakąś pozostałość starożytnej technologii, będę ci niezmiernie wdzięczny, jeśli dasz mi znać. To mogłoby bardzo pomóc mi w pracy nad hipotezą.}{[Wzdycha.] Długo i bez rezultatu. Czekaj! Jesteś podróżniczką, tak? Jeśli w swych podróżach natkniesz się na jakąś pozostałość starożytnej technologii, będę ci niezmiernie wdzięczny, jeśli dasz mi znać. To mogłoby bardzo pomóc mi w pracy nad hipotezą.}{}{}{}{ru2159, lf8 1, lf5 1}
+{106}{Dam ci znać, jeśli coś zobaczę.}{}{5}{}{38}{}
+{107}{Hmm... masz bujną wyobraźnię, Jasonie...}{}{5}{}{38}{re-3}
+{108}{W jakiej dziedzinie się specjalizujesz?}{}{5}{}{113}{}
+{109}{Ja powie jak ja zobaczyć.}{}{-4}{}{38}{}
+{110}{Ha! Ja myśleć ty zwariowany, Jasun...}{}{-4}{}{38}{re-3}
+{111}{Czego się uczyć?}{}{-4}{}{113}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Nauczyłem się wielu rzeczy od wielkich umysłów zebranych na Uniwersytecie Taranckim. Najbardziej zaawansowane studia prowadziłem w kierunku Chemii i Elektryki. Uzyskałem pełne stopnie naukowe w obu dziedzinach.}{Nauczyłem się wielu rzeczy od wielkich umysłów zebranych na Uniwersytecie Taranckim. Najbardziej zaawansowane studia prowadziłem w kierunku Chemii i Elektryki. Uzyskałem pełne stopnie naukowe w obu dziedzinach.}{}{}{}{}
+{114}{A co z twoimi studiami z zakresu magii?}{}{5}{}{117}{}
+{115}{A co z magia?}{}{-4}{}{117}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Tulia naprawdę jest miastem cudów. Zwykły człowiek nawet nie przypuszcza, jaka moc tam istnieje. Po długiej nauce i wyczerpującej praktyce zdołałem opanować Szkołę Czasu.}{Tulia naprawdę jest miastem cudów. Zwykły człowiek nawet nie przypuszcza, jaka moc tam istnieje. Po długiej nauce i wyczerpującej praktyce zdołałem opanować Szkołę Czasu.}{}{}{}{lf3 1}
+{118}{Jasonie, rozmiar twojej wiedzy jest zadziwiający.}{}{5}{}{38}{}
+{119}{Co tu porabiasz, Jasonie?}{}{5}{}{48}{}
+{120}{Ty mnóstwo mądry, Jasun.}{}{-4}{}{38}{}
+{121}{Co ty robić tutaj, Jasun?}{}{-4}{}{48}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Och! Oczywiście. Za honorarium w wysokości 500 monet z wielką przyjemnością nadam ci rangę Eksperta.}{Och! Oczywiście. Za honorarium w wysokości 500 monet z wielką przyjemnością nadam ci rangę Eksperta.}{}{}{}{}
+{124}{Tak, proszę. [Wręcz mu monety.]}{}{5}{$$500}{129}{$$-500}
+{125}{Muszę zebrać najpierw trochę grosza. Wrócę.}{}{5}{$$-499}{0}{}
+{126}{Eee... Taaak! [Wręcz mu monety.]}{}{-4}{$$500}{129}{$$-500}
+{127}{Ja musi więcej monety. Wtedy wracać.}{}{-4}{$$-499}{0}{}
+{128}{F:}{}{1}{}{0}{}
+{129}{Dziękuję. [Tłumaczy ci niuanse zaawansowanych sposobów rozbrajania pułapek z pewnym naciskiem na techniki zakładania.] @pcname@, jesteś teraz ekspertem w zakładaniu i rozbrajaniu pułapek. Jeśli pragniesz mistrzostwa, powinieneś podążyć do Kaladonu po szkolenie u Mistrza Daniela McPhersona.}{Dziękuję. [Tłumaczy ci niuanse zaawansowanych sposobów rozbrajania pułapek z pewnym naciskiem na techniki zakładania.] @pcname@, jesteś teraz ekspertką w zakładaniu i rozbrajaniu pułapek. Jeśli pragniesz mistrzostwa, powinnaś podążyć do Kaladonu po szkolenie u Mistrza Daniela McPhersona.}{}{}{}{tr15 2, rq2184, ru2174}
+{130}{Dziękuję. Mogę zadać ci kilka pytań?}{}{5}{}{28}{}
+{131}{K:}{}{1}{}{28}{}
+{132}{Dzięki. Ja zapytać coś?}{}{-4}{}{28}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{Starożytna technologia! Znalazłeś! [Rozradowany] Wiedziałem! Możesz określić, jak bardzo była zaawansowana?}{Starożytna technologia! Znalazłaś! [Rozradowany] Wiedziałem! Możesz określić, jak bardzo była zaawansowana?}{}{}{}{}
+{135}{Z pewnością bardziej niż ta, którą dysponujemy obecnie.}{}{5}{}{138}{}
+{136}{Ona większa teknika jak teraz.}{}{-4}{}{138}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Wiedziałem! To dowodzi mojej teorii! [Mamrocze do siebie.] ...A oni wszyscy wmawiali mi, że postradałem zmysły! [Ponownie przygląda ci się z żywym zainteresowaniem.] Gdzie? Gdzie są te ślady pradawnej cywilizacji?}{Wiedziałem! To dowodzi mojej teorii! [Mamrocze do siebie.] ...A oni wszyscy wmawiali mi, że postradałem zmysły! [Ponownie przygląda ci się z żywym zainteresowaniem.] Gdzie? Gdzie są te ślady pradawnej cywilizacji?}{}{}{}{}
+{139}{Na Pustkowiu Vendigroth znajdują się ruiny.}{}{5}{}{}{fl 142}
+{140}{Eee... W Pustkowie Wendigrot. }{}{-4}{}{}{fl 142}
+{141}{E:}{}{1}{}{0}{}
+{142}{Dziękuję ci, @pcname@! Dajesz mi możliwość stania się wielkim człowiekiem! Za to odkrycie przejdę do historii!... Teraz muszę cię opuścić! Mam dużo do zbadania... Do widzenia!}{Dziękuję ci, @pcname@! Dajesz mi możliwość stania się wielkim człowiekiem! Za to odkrycie przejdę do historii!... Teraz muszę cię opuścić! Mam dużo do zbadania... Do widzenia!}{}{}{}{rq2159, XP5}
+

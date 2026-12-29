@@ -1,0 +1,46 @@
+{1}{Witam w firmie P. Schuyler i Synowie, która handluje rzeczami rzadkimi i pięknymi. Nazywam się James Kingsford. W czym mogę ci pomóc?}{Witam w firmie P. Schuyler i Synowie, która handluje rzeczami rzadkimi i pięknymi. Nazywam się James Kingsford. W czym mogę ci pomóc?}{}{}{}{}
+{2}{Witam! Chcę porozmawiać z kimś o tym pierścieniu.}{}{5}{in 2804, lf1 0}{10}{}
+{3}{Witam! Chcę porozmawiać z kimś o pierścieniu, który był kiedyś w moim posiadaniu.}{}{5}{ni 2804, lf1 0}{10}{}
+{4}{Słuchaj, NAPRAWDĘ chcę porozmawiać z kimś o tym pierścieniu...}{}{5}{in 2804, lf1 1}{20}{}
+{5}{Słuchaj, NAPRAWDĘ chcę porozmawiać z kimś o tym pierścieniu, który był kiedyś w moim posiadaniu...}{}{5}{ni 2804, lf1 1}{20}{}
+{6}{Uch... Posłuchaj, panie Kingsford. RADZĘ, żebyś mnie wpuścił...}{}{5}{lf1 1, lf2 0}{27}{}
+{8}{Uch... Mieć pytania o pierścień...}{}{-4}{}{64}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{W czym dokładnie mogę ci pomóc? Czy ten pierścień został zakupiony w firmie P. Schuyler i Synowie?}{W czym dokładnie mogę ci pomóc? Czy pierścień został zakupiony w firmie P. Schuyler i Synowie?}{}{}{}{}
+{11}{Niezupełnie. Ten pierścień został mi... uchhh... dany przez kogoś...}{}{5}{}{15}{}
+{15}{Przykro mi, ale nie gwarantujemy jakości naszych produktów, jeśli nie zostały kupione bezpośrednio od nas. Jeśli to wszystko, to naprawdę muszę już wracać do pracy...}{Przykro mi, ale nie gwarantujemy jakości naszych produktów, jeśli nie zostały kupione bezpośrednio od nas. Jeśli to wszystko, to naprawdę muszę już wracać do pracy...}{}{}{}{}
+{16}{Nie, pan nie rozumie. Może uda mi się to wyjaśnić rozmawiając z panem Schuylerem?}{}{5}{}{20}{}
+{20}{Obawiam się, że to niemożliwe. Schuylerowie są bardzo zajętymi osobami i WIEM, że nie można im zawracać głowy czymś tak trywialnym jak twoje potrzeby związane z produktem, który nie został nawet u nas kupiony...}{Obawiam się, że to niemożliwe. Schuylerowie są bardzo zajętymi osobami i WIEM, że nie można im zawracać głowy czymś tak trywialnym jak twoje potrzeby związane z produktem, który nie został nawet u nas kupiony...}{}{}{}{}
+{21}{Ale czekaj! Muszę się tylko dowiedzieć, kto...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Miło nam, że do nas zawitałeś. Proszę swobodnie rozejrzeć się po sklepie. Miłego dnia...}{Miło nam, że do nas zawitałaś. Proszę swobodnie rozejrzeć się po sklepie. Miłego dnia...}{}{}{}{gf1018 1}
+{27}{[Twój ton wydaje się go niepokoić.] Och, naprawdę? Na jakiej podstawie RADZISZ mi cię wpuścić?}{[Twój ton wydaje się go niepokoić.] Och, naprawdę? Na jakiej podstawie RADZISZ mi cię wpuścić?}{}{}{}{}
+{28}{Reprezentuję władze Tarantu. Prowadzimy śledztwo...}{}{5}{}{34}{}
+{29}{Na podstawie faktu, że zaraz będziesz krwawił.}{}{5}{}{}{co, fl 32}
+{30}{Tak naprawdę żadnej. Życzę panu miłego dnia! }{}{5}{}{0}{}
+{32}{Nikt nie będzie mnie tak traktować, mój panie! Broń się!}{Nikt nie będzie mnie tak traktować, moja pani! Broń się!}{}{}{}{}
+{34}{[Wydaje się roztrzęsiony.] W-wł-władze... Dlaczego...? [Odzyskuje nieco spokój.] Rozumiem. Skoro tak, żądam okazania pańskich dokumentów...}{[Wydaje się roztrzęsiony.] W-wł-władze... Dlaczego...? [Odzyskuje nieco spokój.] Rozumiem. Skoro tak, żądam okazania pani dokumentów...}{}{}{}{}
+{35}{W twoim położeniu nie możesz ode mnie niczego żądać. Otwieraj te drzwi...}{}{5}{ps 4}{44}{}
+{36}{W twoim położeniu nie możesz ode mnie niczego żądać. Otwieraj te drzwi...}{}{5}{ps -3}{40}{lf2 1}
+{37}{[Sięgasz do kurtki.] Wygląda na to, że gdzieś mi się zapodziały...}{}{5}{}{40}{}
+{38}{Koniec śledztwa. Miłego dnia... }{}{5}{}{0}{}
+{40}{[Uśmiecha się szyderczo, najwyraźniej nieprzekonany.] Rozumiem... uch, posterunkowy. Posłuchaj przyjacielu... Jeśli natychmiast sobie pójdziesz, to nie wezwę PRAWDZIWYCH władz, by cię stąd wyrzuciły. Czy to byłoby na tyle?}{[Uśmiecha się szyderczo.] Rozumiem. Słuchaj paniusiu... Jeśli natychmiast sobie pójdziesz, to nie wezwę PRAWDZIWYCH władz, by cię stąd wyrzuciły. Czy to byłoby na tyle?}{}{}{}{}
+{41}{Tak. Wygląda na to, że nie mam innego wyboru, jak tylko cię zabić...}{}{5}{}{}{co, fl 32}
+{42}{Tak, pójdę sobie...}{}{5}{}{0}{}
+{44}{[Podstęp chyba działa.] Uch... Słuchaj, ja nie mam NIC wspólnego z tym, co się dzieje tam na dole! Ja tylko tu pracuję, wiesz, pilnuję drzwi frontowych...}{[Podstęp chyba działa.] Uch... Słuchaj, ja nie mam NIC wspólnego z tym, co się dzieje tam na dole! Ja tylko tu pracuję, wiesz, pilnuję drzwi frontowych...}{}{}{}{}
+{45}{Co dokładnie dzieje się tam na dole, panie Kingsford?}{}{5}{}{47}{}
+{47}{Nie! Nie mogę o tym mówić! O-oni... coś mi zrobili... Jeśli ci powiem, to... Proszę, nie każ mi już więcej mówić! [Wręcza ci klucz.] Proszę, po prostu weź to i puść mnie...!}{Nie! Nie mogę o tym mówić! O-oni... coś mi zrobili... Jeśli ci powiem, to... Proszę, nie każ mi już więcej mówić! [Wręcza ci klucz.] Proszę, po prostu weź to i puść mnie...!}{}{}{}{in -4403}
+{48}{Dobrze, James. Możesz iść. Ja się tym zajmę...}{}{5}{}{-9}{}
+{49}{Przykro mi, ale będziesz musiał mi WSZYSTKO powiedzieć!}{}{5}{}{53}{}
+{51}{Dziękuję! Już idę i obiecuję, że nigdy tu nie wrócę...!}{Dziękuję! Już idę i obiecuję, że nigdy tu nie wrócę...!}{}{}{}{}
+{53}{O boże... nie...[Przysuwa się bliżej, szepcząc.] No dobrze, może nic się nie stanie, jeśli nie usłyszą. To potwory! Nawet nie wiesz, co się tam na dole dzieje! Pracuję tu tylko dlatego, że odwróciło się ode mnie szczęście, a moja rodzina potrzebowała pieniędzy. Ale gdybym wiedział... Wolałbym umrzeć z głodu, niż wiedzieć to, co wiem!}{O boże... nie...[Przysuwa się bliżej, szepcząc.] No dobrze, może nic się nie stanie, jeśli nie usłyszą. To potwory! Nawet nie wiesz, co się tam na dole dzieje! Pracuję tu tylko dlatego, że odwróciło się ode mnie szczęście, a moja rodzina potrzebowała pieniędzy. Ale gdybym wiedział... Wolałbym umrzeć z głodu, niż wiedzieć to, co wiem!}{}{}{}{}
+{54}{Co? O co chodzi?! Co takiego dziwnego jest w firmie P. Schuyler i Synowie?}{}{5}{}{56}{}
+{56}{[Zaczyna się pocić, sycząc przez zęby.] Nie są tacy, na jakich wyglądają, ROBIĄ różne rzeczy... O, Boże! NIE! MÓWIŁEM CI, ŻE DOWIEDZĄ SIĘ, JEŚLI COŚ POWIEM...! TO BOLI! BOŻE, JAK BOLI!}{[Zaczyna się pocić, sycząc przez zęby.] Nie są tacy, na jakich wyglądają, ROBIĄ różne rzeczy... O, Boże! NIE! MÓWIŁEM CI, ŻE DOWIEDZĄ SIĘ, JEŚLI COŚ POWIEM...! TO BOLI! BOŻE, JAK BOLI!}{}{}{}{}
+{57}{Co...? Co się dzieje?}{}{5}{}{-4}{}
+{59}{To trucizna! BÓL, TEN BÓL...! BOŻE POMÓŻ MI...!}{To trucizna! BÓL, TEN BÓL...! BOŻE POMÓŻ MI...!}{}{}{}{}
+{60}{Co mogę zrobić? James, Co mogę zrobić...?}{}{5}{}{}{nk, fl 62}
+{61}{Ach. Wygląda na to, że w końcu spotkała cię zasłużona kara, mój drogi...}{}{5}{}{}{al -20, nk, fl 62}
+{62}{[James Kingsford pada na podłogę. Martwy.]}{[James Kingsford pada na podłogę. Martwy.]}{}{}{}{}
+{64}{[Mężczyzna wyraźnie brzydzi się twoją niższością umysłową.] Proszę pana, to firma, nie zakład dla obłąkanych. Proszę natychmiast opuścić lokal...}{[Mężczyzna wyraźnie brzydzi się twoją niższością umysłową.] Proszę pani, to firma, nie zakład dla obłąkanych. Proszę natychmiast opuścić lokal...}{}{}{}{}
+{65}{Heee? Ja cię nie lubić! Teraz ja patrzeć jak ty krwawić i umierać!}{}{-4}{}{}{co, fl 32}
+{66}{E:}{}{-4}{}{0}{}
+

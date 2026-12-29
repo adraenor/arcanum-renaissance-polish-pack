@@ -1,0 +1,258 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Dziwi mnie, że spotykam tu krasnoluda.}{}{5}{lf3 0, re41, ra -2, lf15 0, lf2 0}{13}{lf3 1 }
+{3}{Co za niespodzianka spotkać tutaj kogoś z mojego krasnoludzkiego rodu.}{}{5}{lf3 0, re41, ra 2, lf15 0}{13}{lf3 1 }
+{4}{Zechciej wybaczyć, jeżeli ci przeszkadzam, drogi panie.}{}{5}{re-40, ch-13}{112}{re+15 }
+{5}{Dlaczego mnie obrażasz? Przecież nawet mnie nie znasz.}{}{5}{re-40, ch14}{132}{re+20 }
+{7}{Jak krasnolud został magiem akurat w Qintarze?}{}{5}{lf2 1, ra -2, lf15 0}{42}{lf15 1 }
+{8}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{5}{ra2, lf2 1, lf15 0}{42}{lf15 1 }
+{9}{Ostatnim razem opowiadałeś mi o swoich kłopotach.}{}{5}{lf15 1, lf16 0}{62}{ }
+{10}{Jak śmiesz odzywać się tak do innego krasnoluda!}{}{5}{re -40, ra 2}{142}{re-5 }
+{11}{Zabiję cię tu, gdzie stoisz, krasnoludzki głupcze.}{}{5}{re-40, ra-2}{152}{re-10 }
+{12}{E:}{}{1}{}{0}{ }
+{13}{To jest mój dom. Czego sobie ode mnie życzysz?}{To jest mój dom. Czego sobie ode mnie życzysz?}{}{}{}{ }
+{14}{Szukam elfów odpowiedzialnych za wygnanie Klanu Czarnej Góry.}{}{5}{ss9, ss-9, lf1 0}{22}{lf1 1 }
+{15}{Co krasnolud robi w Qintarze?}{}{5}{ra-2}{172}{ }
+{16}{Co robisz w Qintarze?}{}{5}{ra2}{172}{ }
+{21}{Idę stąd.}{}{5}{}{0}{ }
+{22}{Nic mi o tym nie wiadomo. Wyrzekłem się wszelkich związków z krasnoludami, by przybyć tutaj i zgłębiać tajniki magii. Jeśli chcesz uzyskać informacje tego rodzaju, powinieneś zapytać Raven.}{Nic mi o tym nie wiadomo. Wyrzekłem się wszelkich związków z krasnoludami, by przybyć tutaj i zgłębiać tajniki magii. Jeśli chcesz uzyskać informacje tego rodzaju, powinnaś zapytać Raven.}{}{}{}{ }
+{23}{Jesteś magiem? To chyba dosyć... niezwykłe.}{}{5}{}{42}{ }
+{25}{Kto to jest Raven?}{}{5}{}{33}{ }
+{26}{Zdradziłeś naszą rasę! Gardzę tobą!}{}{5}{ra2}{152}{lf2 1, re-10 }
+{32}{Miło było cię poznać. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{33}{To córka Srebrnej Pani, królowej. W zasadzie to Raven rządzi Qintarrą.}{To córka Srebrnej Pani, królowej. W zasadzie to Raven rządzi Qintarrą.}{}{}{}{ }
+{34}{Mówiłeś, że jesteś magiem? To chyba dość... niezwykłe, nieprawdaż?}{}{5}{}{42}{ }
+{41}{Dziękuję, że poświęciłeś mi swój czas. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{42}{Magia pociągała mnie przez całe życie. W przeciwieństwie do większości krasnoludów nie miałem smykałki do techniki.}{Magia pociągała mnie przez całe życie. W przeciwieństwie do większości krasnoludów nie miałem smykałki do techniki.}{}{}{}{ }
+{43}{Więc to dlatego tu mieszkasz?}{}{5}{}{52}{ }
+{52}{Mój nauczyciel, Wrath, przyjął mnie do terminu. Nie mogę stąd odejść przed wygaśnięciem kontraktu.}{Mój nauczyciel, Wrath, przyjął mnie do terminu. Nie mogę stąd odejść przed wygaśnięciem kontraktu.}{}{}{}{ }
+{53}{Mówisz to tak, jakbyś chciał stąd odejść już teraz.}{}{5}{}{62}{ }
+{54}{Na jak długo zawarłeś tę umowę?}{}{5}{}{72}{ }
+{55}{Ja i Wrath zamieniliśmy parę słów... Jest strasznie zgorzkniały, nieprawdaż?}{}{5}{gf2160 1}{607}{ }
+{61}{Muszę już iść.}{}{5}{}{0}{ }
+{62}{Nie wytrzymam dłużej z tymi elfami! Myślałem, że moje magiczne skłonności sprawią, że będę im choć trochę bliższy, jednak tak nie jest. Muszę znaleźć sposób, by wyzwolić się z tego poddaństwa, zanim zwariuję!}{Nie wytrzymam dłużej z tymi elfami! Myślałem, że moje magiczne skłonności sprawią, że będę im choć trochę bliższy, jednak tak nie jest. Muszę znaleźć sposób, by wyzwolić się z tego poddaństwa, zanim zwariuję!}{}{}{}{ }
+{63}{Jakie dokładnie są warunki twojej umowy?}{}{5}{}{72}{ }
+{64}{Czy próbujesz obrazić mnie i moją rasę?}{}{5}{ra3}{240}{ }
+{65}{Czy aż tak bardzo nie cierpisz elfów?}{}{5}{ra-3}{240}{ }
+{72}{Moja umowa pozostaje w mocy aż do śmierci Wratha. Zgodziłem się mu służyć w zamian za naukę sztuki magicznej. Lecz ten stary, zgorzkniały elf może pożyć jeszcze dwieście, a nawet trzysta lat!}{Moja umowa pozostaje w mocy aż do śmierci Wratha. Zgodziłem się mu służyć w zamian za naukę sztuki magicznej. Lecz ten stary, zgorzkniały elf może pożyć jeszcze dwieście, a nawet trzysta lat!}{}{}{}{ }
+{73}{Dlaczego zgodziłeś się na służbę ciągnącą się prawie w nieskończoność?}{}{5}{}{82}{ }
+{74}{Czemu po prostu stąd nie odejdziesz?}{}{5}{}{92}{ }
+{82}{Żaden elf nie chciał przyjąć krasnoluda na naukę, to była najlepsza oferta, jaką znalazłem. Z początku, gdy Wrath był po prostu zgryźliwy, nie było jeszcze tak źle. Jednak przez ostatnich około pięćdziesięciu lat stawał się coraz bardziej zgorzkniały i coraz trudniej było dla niego pracować. Nie wiem, co pocznę, jeżeli nie uda mi się go przekonać, by mnie niedługo zwolnił.}{Żaden elf nie chciał przyjąć krasnoluda na naukę, to była najlepsza oferta, jaką znalazłem. Z początku, gdy Wrath był po prostu zgryźliwy, nie było jeszcze tak źle. Jednak przez ostatnich około pięćdziesięciu lat stawał się coraz bardziej zgorzkniały i coraz trudniej było dla niego pracować. Nie wiem, co pocznę, jeżeli nie uda mi się go przekonać, by mnie niedługo zwolnił.}{}{}{}{ }
+{83}{Czemu po prostu stąd nie odejdziesz?}{}{5}{}{92}{ }
+{92}{Nigdy bym się tak nie pohańbił. Jedyne, co poza jego śmiercią może mnie zwolnić z umowy, to jego słowo.}{Nigdy bym się tak nie pohańbił. Jedyne, co poza jego śmiercią może mnie zwolnić z umowy, to jego słowo.}{}{}{}{gf2144 1, lf16 1 }
+{93}{Może udałoby mi się go przekonać, by puścił cię wolno.}{}{5}{}{103}{ }
+{94}{Mogę go dla ciebie zabić. Oczywiście za odpowiednią cenę.}{}{5}{ch15, ra-3}{192}{ }
+{95}{Mogę go dla ciebie zabić. Oczywiście za odpowiednią cenę.}{}{5}{ch15, ra3}{201}{ }
+{96}{Mogę go dla ciebie zabić. Oczywiście za odpowiednią cenę.}{}{5}{ch-14}{211}{ }
+{97}{Masz za swoje, zdrajco. Gnij tu i cierp.}{}{5}{ra2}{221}{re-10 }
+{98}{Dlaczego krasnoludy muszą być takie uparte? Porzuć tego przeklętego durnia!}{}{5}{ra-2}{221}{re-10 }
+{102}{Mam nadzieję, że znajdziesz jakiś sposób, by się wyzwolić. Do widzenia.}{}{5}{}{0}{ }
+{103}{Dziękuję za propozycję, ale twoja interwencja tylko by go rozzłościła, a wtedy jeszcze bardziej by mnie dręczył.}{Dziękuję za propozycję, ale twoja interwencja tylko by go rozzłościła, a wtedy jeszcze bardziej by mnie dręczył.}{}{}{}{ }
+{104}{Jeśli jesteś tego pewien, to będę już ruszać.}{}{5}{}{0}{ }
+{112}{Nie, to ja powinienem cię prosić o wybaczenie. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem.}{Nie, to ja powinienem cię prosić o wybaczenie. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem.}{}{}{}{ }
+{113}{Przygotowaniu? Jesteś magiem? Jak do tego doszło?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{114}{Co masz na myśli, mówiąc o przygotowaniu? Co krasnolud tu robi?}{}{5}{ra-2, lf16 0}{122}{ }
+{115}{Jak krasnolud został magiem akurat w Qintarze?}{}{5}{lf2 1, ra -2, lf3 0, lf16 0}{42}{lf3 1 }
+{116}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{5}{ra2, lf2 1, lf3 0, lf16 0}{42}{lf3 1 }
+{117}{Co masz na myśli, mówiąc o przygotowaniu? Co tutaj robisz?}{}{5}{ra2, lf2 0, lf16 0}{122}{ }
+{118}{Ostatnim razem opowiadałeś mi o swoich kłopotach.}{}{5}{lf15 1, lf16 0}{62}{ }
+{121}{E:}{}{5}{}{0}{ }
+{122}{Jestem magiem, a to jest mój dom.}{Jestem magiem, a to jest mój dom.}{}{}{}{ }
+{123}{Jak krasnolud został magiem akurat w Qintarze?}{}{5}{ra-2, lf3 0, lf16 0}{42}{lf31 }
+{124}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{5}{ra2, lf3 0, lf16 0}{42}{lf3 1 }
+{131}{Miło było cię poznać. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{132}{To prawda. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem. Pokornie proszę o wybaczenie, szlachetny panie.}{To prawda. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem. Pokornie proszę o wybaczenie, szlachetna pani.}{}{}{}{ }
+{133}{Przygotowaniu? Jesteś magiem? Jak do tego doszło?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{134}{Co masz na myśli, mówiąc o przygotowaniu? Co krasnolud tu robi?}{}{5}{ra-2, lf16 0}{122}{ }
+{135}{Jak krasnolud został magiem akurat w Qintarze?}{}{5}{lf2 1, ra -2, lf16 0}{42}{ }
+{136}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{5}{ra2, lf2 1, lf16 0}{42}{ }
+{137}{Co masz na myśli, mówiąc o przygotowaniu? Co tutaj robisz?}{}{5}{ra2, lf16 0}{122}{ }
+{138}{Ostatnim razem opowiadałeś mi o swoich kłopotach.}{}{5}{lf15 1, lf16 0}{62}{ }
+{141}{E:}{}{5}{}{0}{ }
+{142}{Masz rację, mój bracie. Zechciej mi wybaczyć. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem. Pokornie proszę o przebaczenie, szlachetny panie.}{Masz rację, moja siostro. Zechciej mi wybaczyć. Nie powinno się tak otwarcie okazywać osobistych uczuć, zwłaszcza po takim przygotowaniu, jakie odebrałem. Pokornie proszę o przebaczenie, szlachetna pani.}{}{}{}{ }
+{143}{Przygotowaniu? Jesteś magiem? Jak do tego doszło?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{144}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{-10}{ra2, lf2 1, lf16 0}{42}{ }
+{145}{Co masz na myśli, mówiąc o przygotowaniu? Co tutaj robisz?}{}{-10}{lf3 0, lf16 0}{122}{lf3 1 }
+{146}{Ostatnim razem opowiadałeś mi o swoich kłopotach.}{}{5}{lf15 1, lf16 0}{62}{ }
+{150}{Nie wybaczam potwarzy tak łatwo! Broń się, elfi sługusie!}{}{5}{}{152}{re-10 }
+{151}{E:}{}{5}{}{0}{ }
+{152}{Choć wystawiasz moją cierpliwość na próbę, moja samodyscyplina nie pozwala mi ulec gwałtowniejszym impulsom. Masz szczęście. Proszę, opuść mój dom.}{Choć wystawiasz moją cierpliwość na próbę, moja samodyscyplina nie pozwala mi ulec gwałtowniejszym impulsom. Masz szczęście. Proszę, opuść mój dom.}{}{}{}{ }
+{153}{Pokornie proszę o wybaczenie. Moje słowa były nie na miejscu.}{}{5}{}{162}{re+10 }
+{154}{Jesteś tchórzem, jak wszystkie krasnoludy.}{}{5}{}{0}{fl 236 ,co}
+{155}{Jesteś tchórzem i hańbą dla swojego klanu!}{}{5}{}{0}{fl 236 ,co}
+{162}{Przyjmuję twe przeprosiny. Bez względu na okoliczności, moje przygotowanie powinno było mnie powstrzymać przed uleganiem takim prowokacjom.}{Przyjmuję twe przeprosiny. Bez względu na okoliczności, moje przygotowanie powinno było mnie powstrzymać przed uleganiem takim prowokacjom.}{}{}{}{ }
+{163}{Przygotowaniu? Jesteś magiem? Jak do tego doszło?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{164}{Co masz na myśli, mówiąc o przygotowaniu? Co krasnolud tu robi?}{}{5}{ra-2, lf16 0}{122}{ }
+{165}{Jak krasnolud został magiem akurat w Qintarze?}{}{5}{lf2 1, ra -2, lf16 0}{42}{ }
+{166}{W jaki sposób zostałeś magiem akurat w Qintarze?}{}{5}{ra2, lf2 1, lf16 0}{42}{ }
+{167}{Co masz na myśli, mówiąc o przygotowaniu? Co tutaj robisz?}{}{5}{ra2, lf16 0}{122}{ }
+{168}{Ostatnim razem opowiadałeś mi o swoich kłopotach.}{}{5}{lf15 1, lf16 0}{62}{ }
+{171}{E:}{}{5}{}{0}{ }
+{172}{A gdzie lepiej poznawać tajniki magii?}{A gdzie lepiej poznawać tajniki magii?}{}{}{}{ }
+{173}{W Tulii, na przykład?}{}{11}{}{182}{ }
+{174}{Jesteś magiem? To chyba dość... niezwykłe, nieprawdaż?}{}{5}{}{42}{ }
+{182}{W legendarnym mieście magów? Tam miałbym jeszcze mniejsze szanse na przyjęcie.}{W legendarnym mieście magów? Tam miałbym jeszcze mniejsze szanse na przyjęcie.}{}{}{}{ }
+{183}{To chyba dość niezwykłe, nieprawdaż? To, że jesteś magiem i takie tam?}{}{5}{}{42}{ }
+{192}{Ha! Podoba mi się twoje poczucie humoru, to rzadko spotykana cecha w tym ponurym miejscu.}{Ha! Podoba mi się twoje poczucie humoru, to rzadko spotykana cecha w tym ponurym miejscu.}{}{}{}{ }
+{193}{Rozumiem twój ból. Porozmawiam z Wrathem i przekonam go, żeby cię zwolnił.}{}{5}{}{103}{ }
+{200}{Muszę już iść. Do widzenia.}{}{5}{}{0}{ }
+{201}{Ha! Podoba mi się twoje poczucie humoru, to rzadko spotykana cecha w tym ponurym miejscu. [Spogląda na ciebie.] Nie chciałem obrazić ani ciebie, ani twojej rasy. To miejsce jest dla mnie więzieniem.}{Ha! Podoba mi się twoje poczucie humoru, to rzadko spotykana cecha w tym ponurym miejscu. [Spogląda na ciebie.] Nie chciałem obrazić ani ciebie, ani twojej rasy. To miejsce jest dla mnie więzieniem.}{}{}{}{ }
+{202}{Rozumiem twój ból. Porozmawiam z Wrathem i przekonam go, żeby cię zwolnił.}{}{5}{}{103}{ }
+{210}{Muszę już iść. Do widzenia.}{}{5}{}{0}{ }
+{211}{Dla twojego dobra mam nadzieję, że żartujesz. Nie chcę słyszeć o użyciu przemocy wobec mojego mentora, bez względu na to, jak bardzo sam skrycie bym tego pragnął.}{Dla twojego dobra mam nadzieję, że żartujesz. Nie chcę słyszeć o użyciu przemocy wobec mojego mentora, bez względu na to, jak bardzo sam skrycie bym tego pragnął.}{}{}{}{ }
+{212}{Rozumiem twój ból. Porozmawiam z Wrathem i przekonam go, żeby cię zwolnił.}{}{5}{}{103}{ }
+{219}{Muszę już iść. Do widzenia.}{}{5}{}{0}{ }
+{221}{Choć wystawiasz moją cierpliwość na próbę, moja samodyscyplina nie pozwala mi ulec gwałtowniejszym impulsom. Masz szczęście. Proszę, opuść mój dom.}{Choć wystawiasz moją cierpliwość na próbę, moja samodyscyplina nie pozwala mi ulec gwałtowniejszym impulsom. Masz szczęście. Proszę, opuść mój dom.}{}{}{}{ }
+{222}{Pokornie proszę o wybaczenie. Moje słowa były nie na miejscu.}{}{5}{}{231}{ }
+{223}{Jesteś tchórzem, jak wszystkie krasnoludy.}{}{5}{}{0}{fl 236 ,co}
+{224}{Jesteś tchórzem i hańbą dla swojego klanu!}{}{5}{}{0}{fl 236 ,co}
+{225}{Do widzenia.}{}{5}{}{0}{ }
+{231}{Przyjmuję twe przeprosiny. Bez względu na okoliczności, moje przygotowanie powinno było mnie powstrzymać przed uleganiem takim prowokacjom. Zechciej wybaczyć, lecz muszę teraz medytować.}{Przyjmuję twe przeprosiny. Bez względu na okoliczności, moje przygotowanie powinno było mnie powstrzymać przed uleganiem takim prowokacjom. Zechciej wybaczyć, lecz muszę teraz medytować.}{}{}{}{ }
+{232}{E:}{}{5}{}{0}{ }
+{236}{Twoje życie jest już stracone!}{Twoje życie jest już stracone!}{}{}{}{ }
+{240}{Przyjmij, proszę, moje przeprosiny za ten wybuch. Nie uważam, by krasnoludy były lepsze od elfów, po prostu chodzi mi o to, że za bardzo się od siebie różnią, by razem żyć, to wszystko.}{Przyjmij, proszę, moje przeprosiny za ten wybuch. Nie uważam, by krasnoludy były lepsze od elfów, po prostu chodzi mi o to, że za bardzo się od siebie różnią, by razem żyć, to wszystko.}{}{}{}{ }
+{241}{Na jak długo zawarłeś umowę?}{}{5}{}{72}{ }
+{242}{Czemu nie odejdziesz, jeżeli jesteś tu tak nieszczęśliwy?}{}{5}{}{92}{ }
+{249}{Muszę się już z tobą pożegnać. Bywaj zdrów.}{}{5}{}{0}{lf2 1 }
+{260}{Wróciłeś.}{Wróciłaś.}{}{}{}{ }
+{261}{Nie sądzę, byś był winny zamordowania Wratha.}{}{5}{re41, gf2148 1, gf2149 1, lf7 0, lf5 0, lf25 0}{273}{lf25 1 }
+{262}{Nie sądzę, byś był winny zamordowania Wratha.}{}{5}{re-40, gf2148 1, gf2149 1, lf7 0, lf5 0, lf25 0}{273}{re41, lf25 1 }
+{263}{Pomimo prób, nie udało mi się wskrzesić Wratha.}{}{5}{gf2152 1}{577}{ }
+{264}{Dlaczego go zabiłeś? Żeby uwolnić się od zobowiązania?}{}{5}{re41, lf7 0, lf5 0, lf25 0}{303}{lf25 1 }
+{265}{Dlaczego go zabiłeś? Żeby uwolnić się od zobowiązania?}{}{5}{re-40, lf7 0, lf5 0, lf25 0}{303}{re41, lf25 1 }
+{266}{Przyjmuję twoją prośbę o pomoc.}{}{5}{lf5 1}{443}{ }
+{267}{Mam kolejne informacje od strażnika.}{}{5}{lf7 1, gf2148 1, gf2149 1, lf5 0}{453}{ }
+{268}{Oto kieliszek. [Daj mu kieliszek.]}{}{5}{in5639, lf8 1}{413}{ }
+{269}{Udało mi się zdobyć pewne dowody. [Daj mu kieliszek.]}{}{5}{in5639, lf8 0, lf20 1}{413}{ }
+{270}{Udało mi się przywołać ducha Wratha. Powiedział, że został otruty.}{}{5}{gf2161 1, lf13 0}{616}{lf13 1 }
+{271}{Wrath zabił się sam, żeby wrobić Sharpe'a.}{}{5}{gf2166 1}{640}{ }
+{272}{Muszę się już z tobą pożegnać. Bywaj zdrów.}{}{5}{}{0}{ }
+{273}{Dlaczego tak mówisz?}{Dlaczego tak mówisz?}{}{}{}{ }
+{274}{Nie został zabity czarami ani bronią. Pozostaje więc tylko trucizna.}{}{14}{}{283}{ }
+{275}{Nie sądzę, by ktoś taki jak ty był w stanie zamordować z zimną krwią.}{}{-13}{}{343}{ }
+{283}{Hmm. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłbyś to dla mnie?}{Hmm. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłabyś to dla mnie?}{}{}{}{qu1081 1, ru2133, gf2165 1 }
+{284}{Pewnie, mogę spróbować.}{}{5}{}{293}{al+10 }
+{285}{Z przyjemnością ci pomogę, oczywiście za odpowiednią opłatą.}{}{5}{}{293}{ }
+{286}{Prędzej już elf mógłby się spodziewać mojej pomocy, zdrajco. [Napluj mu w twarz.]}{}{5}{ra2}{423}{lf6 1 }
+{287}{Wolę nie mieszać się do tej sprawy.}{}{5}{ra-2}{293}{ }
+{293}{Jeżeli mi pomożesz, panie, oddam ci mą cenną Laskę Xorantha.}{Jeżeli mi pomożesz, pani, oddam ci mą cenną Laskę Xorantha.}{}{}{}{lf10 1 }
+{294}{Przyjmuję twą propozycję, panie. Do widzenia.}{}{5}{}{0}{qu1081 2 }
+{295}{Na nic mi magiczne przedmioty.}{}{5}{ta40}{433}{ }
+{296}{To za mało, żeby mnie w to wplątać. Do widzenia.}{}{5}{}{0}{lf5 1 }
+{303}{Wolałbym odsłużyć pozostałe lata w milczeniu niż podnieść rękę na mojego mentora, bez względu na wszelką niechęć żywioną do jego osoby.}{Wolałbym odsłużyć pozostałe lata w milczeniu niż podnieść rękę na mojego mentora, bez względu na wszelką niechęć żywioną do jego osoby.}{}{}{}{ }
+{304}{Jeżeli nie ty go zabiłeś, to kto?}{}{5}{}{313}{ }
+{313}{Niestety nie mam bladego pojęcia. Jak zginął?}{Niestety nie mam bladego pojęcia. Jak zginął?}{}{}{}{ }
+{314}{Strażnicy mówią, że nie został zabity przy użyciu broni ani czarów.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{315}{Nie wiem.}{}{-13}{gf2148 0, gf2149 0}{323}{ }
+{316}{Nie od broni ani od magii. Pozostaje więc tylko trucizna.}{}{14}{gf2148 1, gf2149 1}{283}{ }
+{323}{Być może mógłbyś wydobyć nieco informacji od kapitana straży stojącego przed domem.}{Być może mogłabyś wydobyć nieco informacji od kapitana straży stojącego przed domem.}{}{}{}{ }
+{324}{Dobry pomysł. Zaraz wracam.}{}{5}{}{0}{lf7 1 }
+{325}{Być może zostawię cię, byś tu zgnił.}{}{5}{}{333}{lf7 1 }
+{333}{Oczywiście masz do tego prawo. Mogę mieć tylko nadzieję, że jeszcze przemyślisz swoje stanowisko. Jesteś jedyną osobą w tym mieście, która w ogóle rozważyłaby udzielenie mi pomocy.}{Oczywiście masz do tego prawo. Mogę mieć tylko nadzieję, że jeszcze przemyślisz swoje stanowisko. Jesteś jedyną osobą w tym mieście, która w ogóle rozważyłaby udzielenie mi pomocy.}{}{}{}{ }
+{334}{E:}{}{5}{}{0}{ }
+{343}{Doceniam twoje zaufanie do mnie. Szkoda, że nikt tu nie podziela twoich poglądów. Jeśli chcę choćby marzyć o wyrwaniu się z tej opresji, muszę zdobyć więcej informacji. Czy wiesz cokolwiek, co mogłoby mi pomóc?}{Doceniam twoje zaufanie do mnie. Szkoda, że nikt tu nie podziela twoich poglądów. Jeśli chcę choćby marzyć o wyrwaniu się z tej opresji, muszę zdobyć więcej informacji. Czy wiesz cokolwiek, co mogłoby mi pomóc?}{}{}{}{ }
+{344}{Strażnik powiedział, że Wrath nie został zabity przy użyciu broni ani czarów.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{345}{Nie został zabity czarami ani bronią. Pozostaje więc tylko trucizna.}{}{14}{gf2148 1, gf2149 1}{283}{ }
+{346}{N:}{}{-13}{gf2148 0, gf2149 0}{323}{ }
+{353}{Czy wiesz o jakichś dowodach?}{Czy wiesz o jakichś dowodach?}{}{}{}{ }
+{354}{Był tam pusty kieliszek po winie, o ostrym zapachu.}{}{5}{gf2151 1, ni5639}{363}{ }
+{355}{Tylko ten kieliszek. Dziwnie pachnie. [Pokaż mu kieliszek.]}{}{5}{in5639}{413}{ }
+{356}{Nie było mi w głowie przeszukiwanie jego domu.}{}{5}{gf2151 0}{403}{ }
+{363}{Jak pachniał?}{Jak pachniał?}{}{}{}{ }
+{364}{Jeżeli muszę zgadywać, to chyba jak trucizna.}{}{12}{}{283}{ }
+{365}{Nie udało mi się rozpoznać tego zapachu.}{}{-11}{}{373}{ }
+{373}{Czy mógłbyś zdobyć ten kieliszek i przynieść go tutaj? Może mnie udałoby się zidentyfikować ten zapach.}{Czy mogłabyś zdobyć ten kieliszek i przynieść go tutaj? Może mnie udałoby się zidentyfikować ten zapach.}{}{}{}{lf8 1 }
+{374}{Spróbuję.}{}{5}{}{383}{ }
+{375}{Nie sądzę. Przed drzwiami stoi strażnik.}{}{5}{}{393}{ }
+{376}{Nie interesuje mnie pomaganie ci.}{}{5}{}{333}{ }
+{383}{Doceniam twoją pomoc.}{Doceniam twoją pomoc.}{}{}{}{ }
+{384}{Niedługo wrócę.}{}{5}{}{0}{ }
+{393}{Rozumiem twoje obawy. Mimo wszystko dziękuję.}{Rozumiem twoje obawy. Mimo wszystko dziękuję.}{}{}{}{ }
+{394}{E:}{}{5}{}{0}{ }
+{403}{Gdybym mógł przeszukać jego dom, może znalazłbym jakiś punkt zaczepienia.}{Gdybym mógł przeszukać jego dom, może znalazłbym jakiś punkt zaczepienia.}{}{}{}{lf20 1 }
+{404}{Jeśli chcesz, to mogę ci pomóc zdobyć jakieś poszlaki.}{}{5}{}{383}{ }
+{405}{Powodzenia.}{}{5}{}{0}{ }
+{413}{[Podnosi kieliszek do twarzy i wącha go.] To z pewnością trucizna. Hmm. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłbyś to dla mnie?}{[Podnosi kieliszek do twarzy i wącha go.] To z pewnością trucizna. Hmm. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłabyś to dla mnie?}{}{}{}{qu1081 1, ru2133, gf2165 1 }
+{414}{Pewnie, mogę spróbować.}{}{5}{}{293}{al+10 }
+{415}{Z przyjemnością ci pomogę, oczywiście za odpowiednią opłatą.}{}{5}{}{293}{ }
+{416}{Prędzej już elf mógłby się spodziewać mojej pomocy, zdrajco. [Napluj mu w twarz.]}{}{5}{ra2}{423}{lf6 1 }
+{417}{Wolę nie mieszać się do tej sprawy.}{}{5}{ra-2}{293}{ }
+{423}{Gdybym już nie był aresztowany za morderstwo, to zabiłbym cię tu, na miejscu. A teraz wynoś się z mojego domu.}{Gdybym już nie był aresztowany za morderstwo, to zabiłbym cię tu, na miejscu. A teraz wynoś się z mojego domu.}{}{}{}{ }
+{424}{Żegnaj, zdradziecka świnio.}{}{5}{}{0}{ }
+{425}{Chyba gdybyś nie był takim zasmarkanym tchórzem?}{}{5}{}{0}{fl 236 ,co}
+{433}{Na wolnym rynku Laska Xorantha mogłaby ci przynieść pokaźną sumkę.}{Na wolnym rynku Laska Xorantha mogłaby ci przynieść pokaźną sumkę.}{}{}{}{ }
+{434}{Przyjmuję twą propozycję, panie. Do widzenia.}{}{5}{}{0}{qu1081 2 }
+{435}{Nie jestem handlarzem. Do widzenia.}{}{5}{}{0}{lf5 1 }
+{443}{To zaiste dobra nowina. Dowiedziałeś się jeszcze czegoś?}{To zaiste dobra nowina. Dowiedziałaś się jeszcze czegoś?}{}{}{}{ }
+{444}{Jak na razie niczego.}{}{5}{}{0}{lf5 0 }
+{453}{No i co?}{No i co?}{}{}{}{ }
+{454}{Strażnicy mówią, że nie został zabity przy użyciu broni ani czarów.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{455}{Nie został zabity czarami ani bronią. Pozostaje więc tylko trucizna.}{}{14}{}{283}{ }
+{472}{Zostaw mnie w spokoju, psie.}{Zostaw mnie w spokoju, suko.}{}{}{}{ }
+{473}{Dziękuję za oczyszczenie mojego dobrego imienia.}{Dziękuję za oczyszczenie mojego dobrego imienia.}{}{}{}{ }
+{474}{Nie ma za co.}{}{5}{re-40, lf10 1, lf11 0}{483}{re41 }
+{475}{Nie ma za co.}{}{5}{re41, lf10 1, lf11 0}{483}{ }
+{476}{Nie ma za co.}{}{5}{re-40, lf5 1, lf10 0, lf11 0}{523}{re41 }
+{477}{Nie ma za co.}{}{5}{re41, lf10 0, lf5 1, lf11 0}{523}{ }
+{478}{Może udałoby mi się przekonać cię do wspólnej wędrówki?}{}{5}{lf11 1}{513}{jo 0 503}
+{483}{Oto laska, którą ci obiecałem. Zawsze jesteś mile widziany w mym domu.}{Oto laska, którą ci obiecałem. Zawsze jesteś mile widziana w mym domu.}{}{}{}{in -2015 }
+{484}{Nie zamierzasz stąd odejść, teraz, gdy Wrath już nie żyje?}{}{5}{}{493}{ }
+{492}{Dziękuję. Będę więc już ruszać.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{493}{Z pewnością już niedługo opuszczę to miejsce. Lecz najpierw muszę zdecydować, dokąd się udać, prawda?}{Z pewnością już niedługo opuszczę to miejsce. Lecz najpierw muszę zdecydować, dokąd się udać, prawda?}{}{}{}{ }
+{494}{Może więc ruszyłbyś ze mną na poszukiwanie przygód?}{}{5}{}{513}{jo 0 503}
+{495}{Być może kiedyś się jeszcze spotkamy. Do widzenia.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{503}{Doskonały pomysł! Byłbym ogromnie szczęśliwy, mogąc podróżować przy twoim boku, panie.}{Doskonały pomysł! Byłbym ogromnie szczęśliwy, mogąc podróżować przy twoim boku, pani.}{}{}{}{ }
+{504}{Czy mógłbyś coś dla mnie zrobić, zanim wyruszymy?}{}{5}{}{543}{ }
+{505}{No to w drogę.}{}{5}{}{0}{ }
+{513}{Tak czy inaczej dziękuję za oczyszczenie mojego dobrego imienia.}{Tak czy inaczej dziękuję za oczyszczenie mojego dobrego imienia.}{}{}{}{ }
+{514}{E:}{}{5}{}{0}{lf11 1 }
+{523}{Chciałbym dać ci tę laskę za to, że mi pomogłeś. Zawsze jesteś mile widziany w mym domu.}{Chciałbym dać ci tę laskę za to, że mi pomogłaś. Zawsze jesteś mile widziana w mym domu.}{}{}{}{in -2015 }
+{524}{Nie zamierzasz stąd odejść, teraz, gdy Wrath już nie żyje?}{}{5}{}{493}{ }
+{532}{Dziękuję. Będę więc już ruszać.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{543}{Co mogę dla ciebie zrobić, mój panie?}{Co mogę dla ciebie zrobić, moja pani?}{}{}{}{ }
+{545}{B:}{}{1}{}{554}{ }
+{546}{Chcę się czegoś o tobie dowiedzieć, Jormundzie...}{}{5}{}{}{ce }
+{547}{[Wydaj polecenia.]}{}{1}{}{564}{ }
+{553}{E:}{}{1}{}{0}{ }
+{554}{Czy życzysz sobie czegoś jeszcze?}{Czy życzysz sobie czegoś jeszcze?}{}{}{}{ }
+{555}{B:}{}{1}{}{554}{ }
+{556}{Chcę się czegoś o tobie dowiedzieć, Jormundzie...}{}{5}{}{}{ce }
+{557}{[Wydaj polecenia.]}{}{1}{}{564}{ }
+{563}{E:}{}{1}{}{0}{ }
+{564}{Czego sobie życzysz?}{Czego sobie życzysz?}{}{}{}{ }
+{565}{Zwiększ nieco dystans.}{}{1}{}{554}{so }
+{566}{Zbliż się.}{}{1}{}{554}{sc }
+{567}{Zaczekaj tu.}{}{1}{wa 0}{0}{wa, fl 574}
+{568}{Dołącz ponownie.}{}{1}{wa 1}{0}{uw 0 554}
+{569}{Odłącz się.}{}{1}{}{0}{lf11 1,lv, fl 573}
+{570}{[Wstecz]}{}{1}{}{554}{ }
+{573}{Dobrze się z tobą podróżowało. Może pewnego dnia nasze drogi znów się skrzyżują.}{Dobrze się z tobą podróżowało. Może pewnego dnia nasze drogi znów się skrzyżują.}{}{}{}{ }
+{574}{Będę tu czekał.}{Będę tu czekał.}{}{}{}{ }
+{577}{To osobliwe, skoro zmarł tak niedawno. Powiedz mi, czy znasz jakieś inne poszlaki?}{To osobliwe, skoro zmarł tak niedawno. Powiedz mi, czy znasz jakieś inne poszlaki?}{}{}{}{ }
+{578}{Nie został zabity czarami ani bronią. Pozostaje więc tylko trucizna.}{}{14}{}{587}{ }
+{579}{Strażnicy mówią, że nie został zabity przy użyciu broni ani czarów.}{}{-13}{gf2148 1, gf2149 1}{597}{ }
+{580}{Tylko ten kieliszek. Dziwnie pachnie. [Pokaż mu kieliszek.]}{}{5}{in5639}{413}{ }
+{586}{Nic mi o nich nie wiadomo.}{}{-13}{}{323}{ }
+{587}{Jasne! Niektóre trucizny elfów znane są z tego, że uszkadzają ciało w sposób uniemożliwiający wskrzeszenie zmarłego. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę się z nim w jakiś sposób porozumieć. Czy zechciałbyś mi pomóc?}{Jasne! Niektóre trucizny elfów znane są z tego, że uszkadzają ciało w sposób uniemożliwiający wskrzeszenie zmarłego. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę się z nim w jakiś sposób porozumieć. Czy zechciałabyś mi pomóc?}{}{}{}{ru2133, qu1081 1, gf2165 1 }
+{588}{Pewnie, mogę spróbować.}{}{5}{}{293}{al+10 }
+{589}{Z przyjemnością ci pomogę, oczywiście za odpowiednią opłatą.}{}{5}{}{293}{ }
+{590}{Prędzej już elf mógłby się spodziewać mojej pomocy, zdrajco. [Napluj mu w twarz.]}{}{5}{ra2}{423}{lf6 1 }
+{591}{Wolę nie mieszać się do tej sprawy.}{}{5}{ra-2}{293}{ }
+{597}{Hmm. To, w połączeniu z tym, że nie mogłeś go wskrzesić, nasuwa mi podejrzenie, że użyto jakiejś elfiej trucizny. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłbyś to dla mnie?}{Hmm. To, w połączeniu z tym, że nie mogłaś go wskrzesić, nasuwa mi podejrzenie, że użyto jakiejś elfiej trucizny. Qintarra ma tylko jednego aptekarza, Sharpe'a. Jeżeli trucizna została kupiona tutaj, to on musiał ją sprzedać. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłabyś to dla mnie?}{}{}{}{ru2133, qu1081 1, gf2165 1 }
+{598}{Pewnie, mogę spróbować.}{}{5}{}{293}{al+10 }
+{599}{Z przyjemnością ci pomogę, oczywiście za odpowiednią opłatą.}{}{5}{}{293}{ }
+{600}{Prędzej już elf mógłby się spodziewać mojej pomocy, zdrajco. [Napluj mu w twarz.]}{}{5}{ra2}{423}{lf6 1 }
+{601}{Wolę nie mieszać się do tej sprawy.}{}{5}{ra-2}{293}{ }
+{607}{To najbardziej zgorzkniały elf, jakiego mógłbyś napotkać. A moja umowa pozostaje w mocy aż do jego śmierci! Zgodziłem się mu służyć w zamian za naukę sztuki magicznej. Lecz ten stary, zgorzkniały elf może pożyć jeszcze dwieście, a nawet trzysta lat!}{To najbardziej zgorzkniały elf, jakiego mogłabyś napotkać. A moja umowa pozostaje w mocy aż do jego śmierci! Zgodziłem się mu służyć w zamian za naukę sztuki magicznej. Lecz ten stary, zgorzkniały elf może pożyć jeszcze dwieście, a nawet trzysta lat!}{}{}{}{ }
+{608}{Dlaczego zgodziłeś się na służbę ciągnącą się prawie w nieskończoność?}{}{5}{}{82}{ }
+{609}{Czemu po prostu stąd nie odejdziesz?}{}{5}{}{92}{ }
+{616}{Czy wskazał swojego zabójcę?}{Czy wskazał swojego zabójcę?}{}{}{}{ }
+{617}{Nie, nie wskazał.}{}{5}{gf2162 0}{283}{ }
+{618}{Powiedział, że miał wielu wrogów, zarówno w Qintarze, jak i poza nią.}{}{5}{gf2162 1}{626}{ }
+{626}{Cóż, jeśli był to ktoś z Qintarry, to najprawdopodobniej kupił truciznę od Sharpe'a, aptekarza. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłbyś to dla mnie?}{Cóż, jeśli był to ktoś z Qintarry, to najprawdopodobniej kupił truciznę od Sharpe'a, aptekarza. Muszę jakoś z nim porozmawiać. Ponieważ nie wolno mi opuszczać domu, potrzebuję kogoś, kto pomoże mi oczyścić moje dobre imię. Zrobiłabyś to dla mnie?}{}{}{}{ }
+{627}{Pewnie, mogę spróbować.}{}{5}{}{293}{al+10 }
+{628}{Z przyjemnością ci pomogę, oczywiście za odpowiednią opłatą.}{}{5}{}{293}{ }
+{629}{Prędzej już elf mógłby się spodziewać mojej pomocy, zdrajco. [Napluj mu w twarz.]}{}{5}{ra2}{423}{lf6 1 }
+{630}{Wolę nie mieszać się do tej sprawy.}{}{5}{ra-2}{293}{ }
+{640}{Nie powiem, żebym się dziwił. Był przebiegły i zgorzkniały. Powinieneś powiedzieć o tym strażnikom, aby mnie już uwolnili.}{Nie powiem, żebym się dziwił. Był przebiegły i zgorzkniały. Powinnaś powiedzieć o tym strażnikom, aby mnie już uwolnili.}{}{}{}{ }
+{641}{Zaraz wracam.}{}{5}{}{0}{ }
+

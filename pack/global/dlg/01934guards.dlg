@@ -1,0 +1,197 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 0}{11}{}
+{3}{Bądź pozdrowiony. Czy mogę ci zadać kilka pytań?}{}{5}{re 41, lf1 1}{33}{}
+{4}{Proszę, nie chcę nikogo obrazić.}{}{5}{re -40}{180}{re41}
+{5}{Nie podoba mi się ton twojego głosu. Lepiej go zmień, psie.}{}{5}{re-40, ch-9}{}{re-10,  fl 210}
+{6}{Cześć! Ja o coś zapytać?}{}{-4}{ lf1 0}{200}{re41}
+{7}{Hej! Ja o coś więcej zapytać?}{}{-4}{ lf1 1}{33}{}
+{8}{Nie sądzę, żeby był powód do takiej niegrzeczności.}{}{5}{re-40, ch10}{190}{re50}
+{10}{E:}{}{1}{}{0}{}
+{11}{Tak, o co chodzi?}{O co chodzi, przybyszu?}{}{}{}{lf1 1}
+{12}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{13}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{14}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{15}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{16}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{17}{Gdzie być człowiek-ekspert-unik?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{18}{Gdzie być ekspert wręczalki... emm, wawalki... tfu, bijatyki?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{19}{Ja chcieć ekspercko rzucać! Gdzie być facet od tego?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{20}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{Czy jest coś jeszcze?}{Czy jest coś jeszcze?}{}{}{}{}
+{23}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{24}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{25}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{26}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{27}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{28}{Gdzie być człowiek-ekspert-unik?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{29}{Gdzie być ekspert wręczalki... emm, wawalki... tfu, bijatyki?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{30}{Ja chcieć ekspercko rzucać! Gdzie być facet od tego?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{31}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Co tym razem?}{Co tym razem?}{}{}{}{}
+{34}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{35}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{36}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{37}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{38}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{39}{Gdzie być człowiek-ekspert-unik?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{40}{Gdzie być ekspert wręczalki... emm, wawalki... tfu, bijatyki?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{41}{Ja chcieć ekspercko rzucać! Gdzie być facet od tego?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{42}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{G:}{G:}{}{}{}{}
+{45}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 0}{54}{}
+{46}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 1}{84}{}
+{47}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{54}{}
+{48}{Um... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{84}{}
+{49}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{54}{}
+{50}{Hej! Ja o coś więcej zapytać?}{}{-4}{re 41, lf1 1}{84}{}
+{51}{Hej! To nie być miłe... Um... Ja o coś zapytać?}{}{-4}{re -40, lf1 0}{54}{}
+{52}{Um... Ja o coś więcej zapytać?}{}{-4}{re -40, lf1 1}{84}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Tia. Co to takiego?}{Tia. Co to takiego?}{}{}{}{lf1 1}
+{55}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{56}{Kto dowodzi tym wszystkim?}{}{5}{lf2 0}{99}{}
+{57}{Kto tu szef?}{}{-4}{lf2 0}{99}{}
+{58}{Wydaje się, że nie masz o nim zbyt pochlebnej opinii...}{}{5}{lf2 1, lf3 0}{104}{}
+{59}{Ty go nie lubić?}{}{-4}{lf2 1, lf3 0}{104}{}
+{60}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{61}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{62}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{63}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{64}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{65}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{66}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{67}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Coś jeszcze?}{Coś jeszcze?}{}{}{}{}
+{70}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{71}{Kto dowodzi tym wszystkim?}{}{5}{lf2 0}{99}{}
+{72}{Kto tu szef?}{}{-4}{lf2 0}{99}{}
+{73}{Wydaje się, że nie masz o nim zbyt pochlebnej opinii...}{}{5}{lf2 1, lf3 0}{104}{}
+{74}{Ty go nie lubić?}{}{-4}{lf2 1, lf3 0}{104}{}
+{75}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{76}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{77}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{78}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{79}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{80}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{81}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{82}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{[Westchnienie] @pcname@, co tym razem?}{[Westchnienie] @pcname@, co tym razem?}{}{}{}{}
+{85}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{86}{Kto dowodzi tym wszystkim?}{}{5}{lf2 0}{99}{}
+{87}{Kto tu szef?}{}{-4}{lf2 0}{99}{}
+{88}{Nie zdajesz się mieć o nim zbyt pochlebnej opinii...}{}{5}{lf2 1, lf3 0}{104}{}
+{89}{Ty go nie lubić?}{}{-4}{lf2 1, lf3 0}{104}{}
+{90}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{91}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{92}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{93}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{94}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{95}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{96}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{97}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Dowodzi Garrick Stout. [Drwiąco] Albo "sir" Garrick Stout, jak uparcie każe się nazywać...}{Dowodzi Garrick Stout. [Drwiąco] Albo "sir" Garrick Stout, jak uparcie każe się nazywać...}{}{}{}{lf2 1}
+{100}{Zdajesz się nie mieć o nim zbyt pochlebnej opinii...}{}{5}{}{104}{}
+{101}{Ty go nie lubić?}{}{-4}{}{104}{}
+{102}{K:}{}{1}{}{69}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Nie jestem jedynym... Mało kto szanuje tego nadętego chama. [Patrzy ostrożnie.] Oczywiście, ode mnie nic takiego nie usłyszałeś...}{Nie jestem jedynym... Mało kto szanuje tego nadętego chama. [Patrzy ostrożnie.] Oczywiście, ode mnie nic takiego nie usłyszałaś...}{}{}{}{lf3 1}
+{105}{K:}{}{1}{}{69}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{Witaj, obywatelu!}{Witaj, obywatelko!}{}{}{}{}
+{108}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 0}{117}{}
+{109}{Witam pana. Czy mogę zadać panu kilka pytań?}{}{5}{re 41, lf1 1}{144}{}
+{110}{Emm... Czy mogę ci zadać kilka pytań, "panie"?}{}{5}{re -40, lf1 0}{117}{}
+{111}{Um... Mogę zadać jeszcze kilka pytań?}{}{5}{re -40, lf1 1}{144}{}
+{112}{Cześć! Ja o coś zapytać?}{}{-4}{re 41, lf1 0}{117}{}
+{113}{Cześć! Ja o coś więcej zapytać?}{}{-4}{re 41, lf1 1}{144}{}
+{114}{Um... Ja o coś zapytać?}{}{-4}{re -40, lf1 0}{117}{}
+{115}{Um... Ja o coś więcej zapytać?}{}{-4}{re -40, lf1 1}{144}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Postaram się pomóc najlepiej, jak potrafię, przybyszu.}{Postaram się pomóc najlepiej, jak potrafię, przybyszko.}{}{}{}{lf1 1}
+{118}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{119}{Czy możesz pokierować mnie do domu Victora Miska?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{120}{Ja szukać domu Miska?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{121}{R:$0, 1155-1165}{}{1}{}{131}{}
+{122}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{123}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{124}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{125}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{126}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{127}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{128}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{129}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{Czy mogę ci w czymś jeszcze pomóc?}{Czy mogę ci w czymś jeszcze pomóc?}{}{}{}{}
+{132}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{133}{Czy możesz pokierować mnie do domu Victora Miska?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{134}{Ja szukać domu Miska?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{135}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{136}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{137}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{138}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{139}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{140}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{141}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{142}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Jestem tu, aby służyć! Czego potrzebujesz, @pcname@?}{Jestem tu, aby służyć! Czego potrzebujesz, @pcname@?}{}{}{}{}
+{145}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{146}{Czy możesz pokierować mnie do domu Victora Miska?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{147}{Ja szukać domu Miska?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{148}{R:$0, 1155-1165}{}{1}{}{131}{}
+{149}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w unikach?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{150}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w walce wręcz?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{151}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w rzucaniu?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{152}{Gdzie znajdę trenera, który może mnie wyszkolić na poziomie Eksperta w wykrywaniu pułapek?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{153}{Gdzie być ekspert uników?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{154}{Gdzie być ekspert walki wręcz?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{155}{Gdzie być ekspert od rzucania?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{156}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Wydaje mi się, iż odnajdziesz go na Gray Wolf Terrace, niedaleko sklepu Rosemary.}{Wydaje mi się, iż odnajdziesz go na Gray Wolf Terrace, niedaleko sklepu Rosemary.}{}{}{}{lf4 1}
+{159}{K:}{}{1}{}{131}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{Trener, który szkoli na poziomie Eksperta w unikach? Możesz spróbować w Czarnokorzeniu lub w Qintarze. Z tego, co ostatnio słyszałem, właśnie tam można go znaleźć.}{Trener, który szkoli na poziomie Eksperta w unikach? Możesz spróbować w Czarnokorzeniu lub w Qintarze. Z tego, co ostatnio słyszałem, właśnie tam można go znaleźć.}{}{}{}{ru2178}
+{162}{Dziękuję.}{}{5}{}{0}{}
+{163}{Dzięki.}{}{-4}{}{0}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Trenera, który szkoli na poziomie Eksperta w walce wręcz, szukałbym w Czarnokorzeniu albo na Wyspie Rozpaczy.}{Trenera, który szkoli na poziomie Eksperta w walce wręcz, szukałbym w Czarnokorzeniu albo na Wyspie Rozpaczy.}{}{}{}{ru2179}
+{166}{Dziękuję.}{}{5}{}{0}{}
+{167}{Dzięki.}{}{-4}{}{0}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Trenera, który szkoli na poziomie Eksperta w rzucaniu, można chyba znaleźć w Dernholmie... albo spróbuj w Ashbury. Nie jestem pewien, gdzie.}{Trenera, który szkoli na poziomie Eksperta w rzucaniu, można chyba znaleźć w Dernholmie... albo spróbuj w Ashbury. Nie jestem pewien, gdzie.}{}{}{}{ru2180}
+{170}{Dziękuję.}{}{5}{}{0}{}
+{171}{Dzięki.}{}{-4}{}{0}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Trenera, który szkoli na poziomie Eksperta w wykrywaniu pułapek, możesz znaleźć w Czarnokorzeniu. Warto też poszukać go w Klanie Koła.}{Trenera, który szkoli na poziomie Eksperta w wykrywaniu pułapek, możesz znaleźć w Czarnokorzeniu. Warto też poszukać go w Klanie Koła.}{}{}{}{ru2181}
+{174}{Dziękuję.}{}{5}{}{0}{}
+{175}{Dzięki.}{}{-4}{}{0}{}
+{176}{E:}{}{1}{}{0}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{Przypuszczam, że to nie jest twoja wina. Po prostu jesteś osobą wyjątkowo obcesową. Cóż, przypuszczam, że jeśli będziesz się zachowywał cywilizowanie - nawet jeśli będzie to sprzeczne z twoim... "niskim" urodzeniem - to mogę poświęcić ci chwilkę albo dwie. Co mogę dla ciebie zrobić?}{Przypuszczam, że to nie jest twoja wina. Po prostu jesteś osobą wyjątkowo obcesową. Cóż, przypuszczam, że jeśli będziesz się zachowywała cywilizowanie - nawet jeśli będzie to sprzeczne z twoim... "niskim" urodzeniem - to mogę poświęcić ci chwilkę albo dwie. Co mogę dla ciebie zrobić?}{}{}{}{}
+{181}{Czy mogę ci zadać pytanie?}{}{5}{lf1 0}{11}{}
+{182}{Czy mogę ci zadać pytanie?}{}{5}{lf1 1}{33}{}
+{183}{Możesz zdychać powoli i w męczarniach, świnio!}{}{5}{}{0}{re-10, fl 210}
+{189}{Jeśli tak to właśnie odczuwasz, to nie będę ci więcej zawracać głowy.}{}{5}{}{0}{}
+{190}{Och, ależ oczywiście, proszę pana! Ja, em, wziąłem pana za kogoś z niższych warstw... muszę najgoręcej przeprosić. Co mogę dla pana zrobić?}{Och, ależ oczywiście, proszę pani! Ja, em, wziąłem panią za kogoś z niższych warstw... muszę najgoręcej przeprosić. Co mogę dla pani zrobić?}{}{}{}{}
+{191}{Czy mogę ci zadać pytanie?}{}{5}{lf1 0}{11}{}
+{192}{Czy mogę ci zadać pytanie?}{}{5}{lf1 1}{33}{}
+{193}{Ty burżuazyjna świnio! Zdychaj powoli i w męczarniach!}{}{5}{}{0}{re-10, fl 210}
+{199}{Jednak zmieniam zdanie. Do widzenia.}{}{5}{}{0}{}
+{200}{O, idiota. Czego potrzebujesz?}{O, idiotka. Czego potrzebujesz?}{}{}{}{lf1 1}
+{201}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{202}{Gdzie być człowiek-ekspert-unik?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{203}{Gdzie być ekspert wręczalki... emm, wawalki... tfu, bijatyki?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{204}{Ja chcieć ekspercko rzucać! Gdzie być facet od tego?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{205}{Gdzie być ekspert wykrywania pułapek?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{206}{E:}{}{1}{}{0}{}
+{210}{Bardzo zabawne. Idź dalej, zanim zostanę zmuszony do aresztowania cię.}{Bardzo zabawne. Idź dalej, zanim zostanę zmuszony do aresztowania cię.}{}{}{}{}
+

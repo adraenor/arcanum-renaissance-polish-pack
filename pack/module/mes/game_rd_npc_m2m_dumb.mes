@@ -1,0 +1,760 @@
+// This section is for RUMORS in the game.
+// THESE ONLY GET USED BY THE RUMOR OPCODE
+// start at 20000
+// rumors start at rumor number * 20
+// the first message is the logbook message
+// all others are filled in based on NPC's social class
+
+{20020}{Na północnych obrzeszach Czarny Rut być złodzieje.}
+
+{20060}{Tugul być gość czarodziej.}
+
+
+
+//20400 - 20780 Shrouded Hills rumors (1020-1039)
+
+{20400}{Pono z Risteccem można pogadać o arty-faktach.}
+
+{20420}{Pono Posterunkowy Owens wiedzieć wszystko o Zagmlonych Wzgórzach.}
+
+{20440}{Ludzie gadać, że most, jedyna droga z Zemdlonych Wzgórz, być pilnowany przez bandyty.}
+
+{20460}{Ludzie mówić, że kopalnia Bessi Tun w Zemdlonych Wzgórzach mieć duchy.}
+
+{20480}{Loid Gurlos, kowal w Zamydlonych Wzgórzach, być dobry fachowiec.}
+
+{20500}{Doktór Roberts podobno zabić maga, który się źle-źle zachowywywać.}
+
+{20520}{Ludzie mówić, co mały czarodziej Dżongle Dunn zachowywać się dziwnie, bo postronkowy Owens mieć stara maszyna parowa.}
+
+{20540}{Różni dziwni chodzić po mieście i pytać o poprze przpe przypowiedni Panarji.}
+
+{20560}{Ludzie mówić, że Doktór Roberts to prawdziwy człowiek prawa w Zemdlonych Wzgórzach.}
+
+{20580}{Ratusz w Zemdlonych Wgórzach kiedyś być świątynia Panarji.}
+
+{20600}{Wszyscy trzymać piniondz w nowy bank.  On być zrobiony cały z cegłów!}
+
+{20620}{Jacob Benc być podyjrzany. On siedzieć w karczma.}
+
+{20640}{Duch Bessi Tun siedzieć w jej własna kopalnia! Ona robić, że ruda śmierdzieć, a jej syn Persiwal być smutny.}
+
+{20660}{Ja się dowiedzieć, że zieralka Gaylin mieć taty i mamy elfy.}
+
+
+
+//20800 - 21380 Tarant rumors (1040-1069)
+//(1040-1049 are through story state 6)
+//(1040-1059 are through story state 13)
+//(1040-1069 are through the last story state)
+
+{20800}{Ludzie gadać, co Cedryk Apelby nie cierpieć pan Bejts. On chcieć zrobić jemu źle.}
+
+{20820}{Ludzie gadać, że w Tarant ostatnio dużo obrazów kraść.}
+
+{20840}{Ludzie bać się P. Szulera i Syny, takie sprzedawce klejnoty, bo dziwne rzeczy dziać się tam na Devonshire.}
+
+{20860}{Ludzie gadać, że Madam Tizod umieć widzieć przy-szy-łość.}
+
+{20880}{Wszystkie bogate z Tarantu nagle chcieć mieć stare-stare elfowe rzeczy.}
+
+{20900}{Ludzie gadać, że jeśli kogoś szukać, to trzeba iść do czegoś, co się nazywać chyba arkawum dań osobistych i być w Tarant?}
+
+{20920}{Stacja Wermilon to takie miejsce, gdzie w Tarant stawać pociągi.}
+
+{20940}{Ludzie mówić, że Charles Dunston, taki jeden od wody i prondu, zamknąć kawał kanałów pod miastem.}
+
+{20960}{Ktoś mi powiedzieć, że jeśli ja się chcieć pobawić, to iść do Madam Lil na południe Tarant. Ja zawsze chcieć się bawić!}
+
+{20980}{Najwięcej bogate pany z Tarant siedzieć ciągle w Klubbie Dżetelmenelów Welingtona.}
+
+{21000}{Ja słyszeć, że Edward Willisbi wrócić do miasta! On chyba był w Kalodon.}
+
+{21020}{Najmondżejsze profesory z caaałe Arkanum pracować na Uniwesrytet w Tarant.}
+
+{21040}{Ja usłyszeć, że Kalodon chcieć dołączyć do Jednoczone Królostwo.}
+
+{21060}{Kupa orków, ich szef być Donn Throgg, zabrać sobie fabryka przy alei Ten Handz 15.}
+
+{21080}{Ponoć Koci Włamywacz z Tarant umie ominąć każda pułapka!}
+
+
+
+//21400 - 21780 Ashbury rumors (1070-1089)
+
+{21400}{Ludzie gadać, że po smętarzu w Ashbury łazić zombi! Nikt nie wiedzieć dlaczego.}
+
+{21420}{Ludzie gadać, że Ashbury chcieć wystawić posong swój miejscowy bohater.}
+
+{21440}{Niedaleko Ashbury wzdłuż wybrzeża być tajemniczy wrak statku!}
+
+{21460}{Na północ od Aszburi podobno nawiedzony zamek!}
+
+{21480}{Ludzie gadać, że coś dziwne być pod spółrzędnymi 617W, 528S.}
+
+{21500}{Podobno Wilłam Thorndop być jakiś głupi dziwak.}
+
+{21520}{Ponoć Theo Brajtstart być dobry rzucacz.}
+
+{21540}{Ja słyszeć, że za Szare Góry na północnym zachodzie od Ashbury być stare ru-iny, a w tych ru-inach podobno ołtarz cały ze złota!}
+
+{21560}{Kendrick Wales pisać książka, ale nie chcieć powiedzieć o czym pisać!}
+
+{21580}{Ludzie mówić, że Edward Tiicz być najlepsiejszy żeglarz w Ashbury.}
+
+{21600}{Ludzie mówić, że nadęty czarodziej stać przed smętarzem w Ashbury.}
+
+
+
+//21800 - 22180 Stillwater rumors (1090-1109)
+
+{21800}{Ludzie z Stillwater teraz lubić śmierdziucha Marleya. Wcześniej myśleć, że on tylko śmierdzieć.}
+
+{21820}{Ponoć kowal Richard Leeks robić najlepsze miecze w Stillwater.}
+
+{21840}{Ludzie gadać, że w Stillwater trzeba pogadać z Brigitte o Kulycie Gesztianny.}
+
+{21860}{Gdzieś tuż na północ od Stillwater mieszkać stary czarodziej Cyrus. Ludzie go ostatnio nie widzieć.}
+
+{21880}{Stary ogr Drog Czarny Zomb mieszkać na wzgórzach. Wzgórza być na północny zachód od Stillwater.}
+
+{21900}{Ludzie mówić, że gdzieś koło Stillwater żyć potwór zwany Gigantem ze Stillwater!} 
+
+{21920}{Nikt nie wiedzieć więcej o Gigantu ze Stillwater niż Stanley Hippington, co mieszkać tuż na północny zachód od Stillwater.}
+
+{21940}{W Stillwater mieszkać dziwny elf, co się nazywać Myrt.}
+
+{21960}{Spragniona Duszyczka być świetna karczma, żeby usłyszeć różne rzeczy!}
+
+{21980}{Ludzie gadać, że Adkin Chambers cierpieć przez swoją tragiczną przeszłość.}
+
+
+
+//22200 - 22580 Dernholm rumors (1110-1129)
+
+{22200}{W Lochach Dernholm siedzieć najgorsi przestempcy z całe Arkanum.}
+
+{22220}{Ludzie mówić, że coś dziwnego być w tym, jak Pretor zostać król Kambrii.}
+
+{22240}{Sam tata trenować Liannę Pel Dar na twarda wojowniczka.}
+
+{22260}{Jayna Stiles z Dernholm uczyć się leczyć.}
+
+{22280}{Gladys przez coś płakać.}
+
+{22300}{Podobno pan Garrick Stout być głupi typ i jego ludzie też go nie lubić.}
+
+{22320}{Podobno na północ zachód od Dernholm znajdować się pradadawny laby lary labyrint.}
+
+{22340}{Ludzie gadać, że w knajpie gospody w Dernholm być dziwny gnom.}
+
+
+
+//22600 - 22880 Tarant Thieves Underground rumors (1130-1144)
+
+{22600}{Gildia Złodziei chcieć, żebym ja zdobyć skarb zatopiony przy Low Dervish.}
+
+
+{22620}{Gildia Złodziei chcieć, żebym ja zabrać Magiczna Luneta z domu pani Pettibone przy Lungsten Road.}
+
+
+{22640}{Gildia Złodziei chcieć, żebym ja zabrać butelkę Wody z Napha z domu pani Halster przy Devonshire.}
+
+
+{22660}{Gildia Złodziei chcieć, żebym ja zabrać Esensję Błędnego Ognika od Parnella.}
+
+
+{22680}{Gildia Złodziei chcieć, żebym ja zabrać fiolkę jadu wiwerny Lete ze Stowarzyszenia Zolologicznego.}
+
+
+{22700}{Gildia Złodziei chcieć, żebym ja zabrać plany Wielolufowego Pistoletu Szreka z fabryka Bejtsa.}
+
+
+{22720}{Gildia Złodziei chcieć, żebym ja zdobyć krasnoludowe rubiny, co podobno być na statku w Tarant.}
+
+
+{22740}{Gildia Złodziei chcieć, żebym ja zdobyć szczęśliwy medalion. Podobno mieć go jakiś biedny śmierdziuch Poone'a.}
+
+
+{22760}{Gildia Złodziei chcieć, żebym ja zabrać miecz Derian-Ka z domu pana Appleby.}
+
+
+{22780}{Gildia Złodziei chcieć, żebym ja zabrać pozytywkę, co mieć Madam Lil.}
+
+
+{22800}{Gildia Złodziei chcieć, żebym ja zabrać Klejnot Hebe ze świontyni Panarii.}
+
+
+{22820}{Gildia Złodziei chcieć, żebym ja zabrać Pierścień Męskości, co mieć pan Franklin.}
+
+
+{22840}{Gildia Złodziei chcieć, żebym ja zabrać Napój Ciemnych Mocy z domu pana Fitzgeralda przy Polton Cross 40.}
+
+
+{22860}{Gildia Złodziei chcieć, żebym ja zdobyć biżuterię Cassie z pokoju na zapleczu u Madam Lil.}
+
+
+{22880}{Gildia Złodziei chcieć, żebym ja przynieść nową ekspyry... nowy rodzaj maszyny nazwany Urzondzeniem Herona. To być mocno pilnowane gdzieś koło fabryki Batesa.}
+
+
+
+//22900 - 23080 Caladon Thieves Underground rumors (1145-1154)
+
+{22900}{Gildia Złodziei chcieć, żebym ja zabrać naszyjnik z magijczną mocą od pary, co zatrzymać się w karczmie Pod Grzybkiem!}
+
+
+{22920}{Gildia Złodziei chcieć, żebym ja zabrać zegarek kieszonkowy Ra-ana Sandersa.}
+
+
+{22940}{Gildia Złodziei chcieć, żebym ja zabrać skrzynię złota z rozbity statek na południe od Kaladon, zanim straż ją zabrać.}
+
+
+{22960}{Gildia Złodziei chcieć, żebym ja zabrać Zbroję Rycerzów Kaladonu ze schowanego miejsca pod jednym z budynków straży.}
+
+
+{22980}{Gildia Złodziei chcieć, żebym ja zabrać policyjne papiery o Ra-anie Marshallu.}
+
+
+{23000}{Gildia Złodziei chcieć, żebym ja iść do magazynu w dokach i zabrać pocztę do Tarant.}
+
+
+{23020}{Gildia Złodziei chcieć, żebym ja znaleźć tajemna piwnica u Jonatana Sandersa i zabrać Laskę Przywrócenia, co podobno tam schowana.}
+
+
+
+//23100 - 23480 Caladon rumors (1155-1174)
+
+{23100}{Straszny Mordownik z Whytechurch straszyć wszystkich, a straż chcieć go złapać!}
+
+{23120}{Plotka gadać, że król trzymać Daniela MacPhersona przy robotach, żeby ulepszać obronę zamku.}
+
+{23140}{Ludzie gadać, że Gildia Złodziei działać bardzo-bardzo w Kaladon.}
+
+{23160}{Ludzie mówić, że Ra-an Sanders zmarnować wszystkie piniondze swojego tata.}
+
+{23180}{Adam Maxwell być dziwny, niedobry typ.}
+
+{23200}{Plotka gadać, że wilkołak straszyć obrzeża Kalodonu.}
+
+{23220}{Hierominimus Maxim z Kaladon być sławny wynalazca, ale jego fabrykę zniszczyć ludzie, których on nie znać.}
+
+{23240}{Na północ od Kaladonu w górach być przełęcz, co łączyć południowe połówki ką-ty-nentu. Tam być stary kamienny ołtarz.}
+
+{23260}{Pierwsza świontynia Panarii być w Kaladonie!}
+
+{23280}{Plotka gadać, że Victor Misk być sławny kolekcjuner książek, a nowa ksionżka "Klątwa T'sen-Ang" o nim gadać.}
+
+{23300}{Inspektor Henderson kierować łapaniem Mordownika z Whytechurch.}
+
+
+
+
+//23500 - 23680 Blackroot rumors (1175-1184)
+
+{23500}{W Kwaśnym Skorupniaku w Czarnykorzeń być dobre piwo! I tam można się dowiedzieć różne rzeczy.}
+
+{23520}{Ludzie gadać, że Herkemer Oggdoddler być bardzo dobrze wyszkolony w umiejętnościach wojennych.}
+
+{23540}{Podobno pani Cameron martwić się, że jej syn gdzieś się zapodziać.}
+
+{23560}{Kitzel Pierce być najlepszy łucznik w całym Arkanum.}
+
+{23580}{Podobno Clarissa Shalmo szukać strasznie silna stara broń.}
+
+{23600}{Czarnykorzeń być najlepsze miejsce, żeby kupić łódź!}
+
+{23620}{Killian Drake być najlepszy hazardzista w Czarnykorzeń. On grać w kości w Tawernie pod Kwaśnym Skorupniakiem.}
+
+{23640}{Stary pijak Seadrick gadać o czymś, co on gdzieś tam...}
+
+{23660}{Ludzie gadać, że brumistrz Czarnykorzeń nie być zadowolony z przyjaźni z Kambrią.}
+
+{23680}{Grunwalde w Czarnykorzeń robić trutki.}
+
+
+
+
+//23700 - 24800 Roseborough rumors (1185-1194)
+
+{23700}{Podobno w górach koło Roseburga chować się złodzieje!}
+
+{23720}{Ludzie mówić, że północ zachód od Roseburga być pirś pieś pirścień Brodgara.}
+
+{23740}{Roseburska karczma być najlepsiejsza w całe Arkanum.}
+
+{23760}{Podobno syn pani Morgan być skazany na życie do śmierci za próba włamania do zamek. On siedzieć teraz w więzienie w Kaladon.}
+
+{23780}{W Roseburgu być nowy niegrzeczny typ, którego nikt nie lubić.}
+
+{23800}{Podobno Jason C. Guj mnóstwo czas badać Pirścień Brodgara.}
+
+{23820}{Straszna wiwerna Lete być na północ od Roseburga!}
+
+{23840}{Podobno na północ od Roseburga wzdłuż wybrzeża być dziwna laguna.}
+
+{23860}{Podobno na północny wschód od Roseburga być dziwne zimne miejsce. Ludzie gadać, że śmierdzieć stara zła magia! Śmierdzi!}
+
+{23880}{Pono ktoś odkopywać groby na smętarz w Roseburgu!}
+
+
+
+//23900 - 24500 Wheel Clan rumors (1195-1225)
+
+{23900}{Podobno nikt nie wiedzieć wiencej o Głębi niż Wegard Moltenflow, stary górnik z Klanu Koła.}
+
+{23920}{Pono Erick Obsydian z Klan Koła być krasnoludowy historyk.}
+
+{23940}{Ktoś mi gadać, że Thrayne Żelazne Serce z Klan Koła szukać swój brat Erland.}
+
+{23960}{Coś złego być w kopalniach rudy Klanu Koła!}
+
+{23980}{Ludzie gadać, że Loghaire Grzmiący Kamień być król krasnoludów i nikt go długo-długo nie widzieć.}
+
+{24000}{W Klanie Koła nikt nie widzieć Thorvalda Dwa Głazy od długie 200 lat!}
+
+{24020}{Podobno ołtarz Albericha być na królewskich ziemiach Klanu Koła.}
+
+{24040}{Podobno na północny zachód od Klanu Koła, za górami, być dziwne trzens... bagno.}
+
+
+// This section is for notes taken in the game.
+// THESE SHOULD NEVER GET USED BY THE RUMOR OPCODE
+// start at 40000
+
+{40000}{Niedaleko Zadymionych Wzgórzów ja spotkać dziwny typ.}
+
+{40020}{Książka "Groza śród Mrocznych Elfy" pisać o panu Renford A Turwyleger, jak elfy go złapać a on uciec.  Na boku być napisane "Dla drogiej Raven, która na zawsze pozostanie w mojej pamięci."}
+
+{40040}{Ja znaleźć ksionżkę w grobie Wiktora Miska i ona być śmierdzionca podróbka! Łatwo to widać! Naprawdę nazywać się "Jak Nasrodin pokonać nikczemnego Aronaksa i inne opowiastki" Oscara Granta. Na wewnętrznej stronie okładki pisać "Sklep z pamiuntkami w Roseburgu".}
+
+{40060}{Tam, gdzie Nasrodin mieć leżeć, być kości kogoś, co chyba nosił szaty, ale brakować palca.}
+
+{40080}{Ja znaleźć napisy w grobie Nasrodina i potem dziurę w ziemi, bo rozgryźć te napisy, bo ja mondry! W dziurze ksionżka jakiegoś Mannoxa, co gadać, że Kan Hua to zły Mroczny Elf i on zdradzić Mannoxa! Ja też mieć fajny miecz!}
+
+{40100}{Ksionżka z grobu Filipa Miska to "T'sen-Ang: Groza śród Mrocznych Elfy". W niej fajna mapa, co mówić, gdzie być miejsce Mrocznych Elfów!}
+
+{40120}{Ja znaleźć papier, co mówić, że Benjamin Bejts kupić fajny pierścionek dla swojego syna Gilberta Bejtsa!}
+
+{40140}{Ja znaleźć w szafce Ristecca rachunek za rzeczy kupione od P. Szuler i Syny. Na nim pisać, że oni być w Tarant.}
+
+{40160}{Ja mieć list do Loghera Grzmioncy Kamień od elfa Min Gorad. Pisać, że Klan Czarna Góra musi iść na Wyspa Rospaczy. Ja myśleć, że list być z elfowego miejsca Kintarra.}
+
+{40180}{Papier od Guntera Willgelma gadać, czym różnić się stara kopia Arkaona od nowych. Gunter gadać, że Nasrodin nie spoczywać w Kaladon, tylko na Thanatos!}
+
+{40200}{Ja znaleźć całusowy list miłosny od Turwylegera do Raven. Turwyleger też szukać Mroczne Elfy.}
+
+{40220}{Na pokrywia sakrofagu być coś napisane krwiom.  Namalowany być złamany pierścień ze znakiem 'X' w środek i dwa słowa w nieznany język.}
+
+{40240}{Na wielkim kamieniu tam, gdzie rozbić się sterowiec, pisać: A jego ślina narodzi się ponownie na skrzydle ognia na wzgórzu spowitym mgłą. Archeon 5:16"}
+
+{40260}{Tylko ja wyjść żywy ze sterowca Zefir! Dziwne latajonce rzeczy strzelać do niego, a on bum i ogień i wszystko! Głupi umierający gnom dać mi fajny pierścionek i kazać znaleźć jakiegoś chłopca i dać mu go. On gadać, że złe rzeczy nadchodzą i on uciekł i w ogóle. Potem umrzeć. Głupi. I martwy.}
+
+{40280}{Głupi martwy gnom nazywać się Preston Radcliff. Wiem, bo znaleźć na nim coś, co tak mówić!}
+
+{40300}{Pod rozbitą latajoncą rzeczą, co strzelać do sterowca i go rozbić, leżeć martwy ogr! On też mieć dziwną rzecz z okiem w gwieździe.}
+
+{40320}{Preston Radcliff nie być gnom, tylko krasnolud Stennar Kamieniarz. On obciąć brodę! I być strasznie chudy. Pewnie mało jeść, żeby wyglądać jak gnom.}
+
+{40340}{Gilbert Bejts dużo gadać! Gadać i gadać! Mówić, że zrobić pierwszą maszynę parową, ale taką jak ta, co dostać od krasnoludów! Gadać, że dlatego Klan Czarna Góra nigdzie nie być, ale on chcieć dowiedzieć się, gdzie oni są. Goście w szatach kazać mu nigdy nie gadać o krasnoludach i ich maszynie parowej, bo inaczej być niedobrzy dla Gilberta!} 
+
+{40360}{Gilbert Bejts wysłać mnie do Ashbury po kapitana Edwarda Teach. Teach być przyjaciel Bejtsa, co robić dla niego specjalne rzeczy. Chyba pirat, ale ma mnie zabrać na Wyspa Rospaczy, gdzie trzymać złe przestępce i takie tam.} 
+
+{40380}{Jakiś głupi a-sasyn próbować zabić Gilberta i mieć rzecz z okiem w gwieździe. To oko-gwiazda znaczyć, że oni podobno Ręka Molochowska, banda a-sasynów sprzed 500 lat! Podobno dawno zniknąć, ale Bejts nie wiedzieć, czy ci goście być fałszywi czy nie.}
+
+{40400}{Jakiś gość mnie napaść! Mieć rzecz z okiem w gwieździe, taką jak ogr pod latajoncą rzeczą.}
+
+{40420}{Jakiś gość mnie napaść! Mieć rzecz z okiem w gwieździe!}
+
+{40440}{Ja znaleźć Gudmunda Zginacz Metal, szalonego krasnoluda, co chować się w kopalni Klanu Czarna Góra. Gadać głupoty i bać się, że ludzie po niego przyjść. Wszędzie zastawić pułapki! Schować się, żeby go nie wygnać na Wyspa Rospaczy z resztą klanu.}
+
+{40460}{Duży kamienny słup w środek kopalnia Klanu Czarnej Góry powiedzieć mi, że ten Klan wsadzić za karę na Wyspa Rospaczy za to, że Bejts ukraść im maszyna. Ja nie rozumieć, skond się tam wziąść elfy.}
+
+{40480}{Ogdin, strażnik Torfada gadać, że jak ja chcieć spotkać Tofald, ja musieć walczyć w jama. Musieć znaleźć Gorrina, on pilnować jamy, żeby ja walczyć.}
+
+{40500}{Na Wyspa Rospaczy być tylko jeden krasnolud, on tam być szef i nazywać się Torfald.}
+
+{40520}{Torvalt gadać, że tylko on, jeden krasnolud, kiedykolwiek mieszkać na Wyspa Rospaczy. Klan Czarna Góra nigdy tu nie być.}
+
+{40540}{Torval gadać, że ja potrzebować specjalne okulary z cienkich plasterków kryształu Kathorn, żeby zobaczyć wejście do Klanu Koła. Ja nic nie rozumieć.}
+
+{40560}{Stanley Cośtam Hipinkton dać mi mała pułapka i coś, co nazywać się "Zapach Gigganta ze Stillwater", żeby ja złapać giganta. On gadać, że ja musieć być goły i dać sobie ten zapach. Ja musieć go złapać, kiedy wyglądać jak niebieski królik, zanim on zrobi się duży i mnie zjeść.}
+
+{40580}{Musieć zanieść klatkę z Gigantem ze Stillwater do doktora Tristana Fenwika w Stowarzyszeniu Zolologicznym w Tarant i on powiedzieć, czy prawdziwy. Dla mnie wyglądać prawdziwie. Ja nie wiedzieć, co robić.}
+
+{40600}{Posterunkowy Owens gadać, że Ristecce impotenter... importer... może mi coś powiedzieć o tym, skąd pierścionek.}
+
+{40620}{Handlarz Ristecce gada, że Pe Szuler & Syny być przy ulicy Devonshire cztery-cztery w miasto Tarant. On mi pokazać miasto na mapa! Fajnie!}
+
+{40640}{Spotkać krasnoluda Magnusa, on się kręcić przed budynek Pe Szuler i Syny. On gadać o dziwne rzeczy, jakie dziać się wśrotku.}
+
+{40660}{Magnus chcieć być moja przyjaciel! My razem pójść do Pe Szuler i Synów.  Magnus mówić, że znaleźć bransoleta, która być kogoś z jego zaginiony klan i ta bransoleta być od Pe Szulera.}
+
+{40680}{Ja znaleźć pradawne miejsce pochówku krasnoludów pod Pe Szuler i Synami. Oni używać biednych nieboszczyków do roboty!}
+
+{40700}{Ja znaleźć 3 braci Szuler na dole miejsca z martwymi krasnoludami: Winstona, Nilesa i Edwarda. Oni być magiki od śmierci i od dawna używać nieboszczyków do różnych rzeczy.}
+
+{40720}{Zgodzić się trzymać gęba na kłódka o Pe Szyler i Synnowie, a oni mi za to powiedzieć, kogo być pierścionek.}
+
+{40740}{Zgodzić się trzymać gęba na kłódka o Pe Szujler i Synnowie a oni mi za to powiedzieć, kogo być pierścionek ale głupi Magnus zeźlić się i dać siem zabić! Ale ja teraz wiedzieć, komu zanieść pierścionka.}
+
+{40760}{Peloniusz Skuler być nieżywy tata Winstona i jego braci. Ja gadać z jego duchem! On odpowiedzieć na pytania o pierścionek, co jego właściciel to Gilbert Bejts!}
+
+{40780}{Spotkać wilk morski Edward Tiicz. On gadać, że jego statek do wynajęcia (co to znaczyć?), ale tylko jak Bejts powiedzieć, że w porządku.}
+
+{40800}{Edward Teicz powiedzieć jak on dostać swój statek Cygański Cień.  Przedtem mieć  go Jack Skellybone, którego zabić duch Żylastego Peta, który być mnóstwo zły pirat!} 
+
+{40820}{Ja spotkać Randwera, syna Loghera Grzmioncego Kamienia, co poszedł na wygnanie. Randwer być król w czekaniu Klanu Koła. Nie wiedzieć, na co czeka. I gdzie to wygnanie?}
+
+{40840}{Randwer gadać, że elfy mieć coś wspólnego z wygnaniem Klanu Czarna Góra, ale nie wiedzieć co. Jego tata wiedzieć, ale po wygnaniu klanu poszedł na to wygnanie.}
+
+{40860}{Randwer gadać, że Logher poszedł do Głębi. Tam kiedyś być stare kopalnie krasnoludów, a teraz złe stwory.}
+
+{40880}{Randwer mówić coś o Ky-sz-ta-ł-t i Kamień, to być krasnolucka fizolofia i ja nic nie rozumieć, ale Logher przez niom sam pójść sobie precz bo jakoś zdradzić.}
+
+{40900}{Randwer pokazać mi tajemne przejście, które on chodzić, kiedy chcieć zobaczyć tate.}
+
+{40920}{Logher Grzmioncy Kamień gadać o elfach, co mówić, że od Śrebnej Pani. One przyjść po tym, jak Bejts zrobić maszynę parową, i być złe, bo nie lubić tech-no-logji i ich drzewa być ścinane. Chcieć, żeby kogoś ukarać.}
+
+{40940}{Logher gadać, że elfy grozić wojną, jeśli Klan Czarna Góra nie dostać kary. Elfy chcieć same wysłać jego krasnoludy na Wyspa Rospaczy. To wszystko głupie i ja dalej nie rozumieć, czemu elfy takie niedobre i czemu krasnoludy się przejmować.}
+
+{40960}{Logher pozwolić elfom być niedobrymi, bo nie chcieć wojny z elfami.}
+
+{40980}{Ja powiedzieć Logherowi, że jego Kamień wciąż prawdziwy i on powinien znowu być królem.}
+
+{41000}{Logher gadać, że elf Min Gorad powiedzieć, że musi wygnać Klan Czarna Góra. Ja szukać Min Gorad w elfowym miejscu Kin Tara, a ludzie w Stillwater może wiedzieć gdzie ono. Jak ja się dowiedzieć, co stać z Klanem Czarna Góra, wrócić i powiedzieć Logherowi.}
+
+{41020}{Logher się zasmucić, gdy ja gadać o Klanie Czarna Góra. Dać mi notkę i kazać znaleźć elfowe miejsce Kintarra. Ludzie w Stillwater mogą wiedzieć, gdzie ono.}
+
+{41040}{Ja spotkać Raven, a Śrebna Pani to jej mama! Ja powiedzieć, że potrzebować rozmowy z mamą, ale Raven kazać najpierw wygonić ludzi z Polana Sokolicy, świętego miejsca elfów na skraju Lasu. Żadna krew nie może się lać, jak ja to robić.}
+
+{41060}{Powiedzieć Raven o tym co mi się zdarzyć. Ona mówić że nie znać żaden Min Gorad, ale ja lepiej iść pogadać o tym ze Śrebna Pani i potem znowu pogadać z Raven.}
+
+{41080}{Ja gadać z Raven o dziwnych rzeczach, co mówić jej mama. Min Gorad może być z Mrocznych Elfów!}
+
+{41100}{Raven kazać mi znaleźć jakiś Turwiliger który kiedyś szukać mroczne elfy i może wiedzieć, gdzie one siedzieć.}
+
+{41120}{Raven gadać, że ja musieć szukać w Kaladon, żeby pytać o Nasrodina. Tam być pierwsza świontynia Panarii i kapłani wiedzieć dużo o Aronaksie i takich rzeczach.}
+
+{41140}{Ja gadać ze Śrebna Pani i pytać o Min Gorad. Ona gadać i gadać, ja nic nie rozumieć i teraz mnie głowa boleć.}
+
+{41160}{Ja pytać Śrebną Panią, co robić, skoro już wiedzieć, że Mroczne Elfy wygnać Klan Czarna Góra. Ona gadać, że odpowiedzi leżeć u Nasrodina. Co to znaczy? Nie lubić gadać ze Śrebną Panią, ona mnie mieszać w głowie.}
+
+{41180}{Aleksander Pierszy A-ko-li-ta Panarii gadać, że kości Nasrodina zakopane pod świontynią w Kaladon.}
+
+{41200}{Aleksander kazać mi gadać z Gunterem Willgelmem, histerykiem... i Hadrianem, arkologiem od kopania, o kościach Nasrodina.}
+
+{41220}{Aleksander Pierszy Ktośtam wiedzieć, że ja być ten gość od rozbitego sterowca, co nie nieżywy. On się cieszyć, że ja nie nieżywy! On gadać że ja Żyjoncy, bo ja nie martwy, ale Gówny Kapłon nie wierzyć. Ja nie rozumieć, bo ja naprawdę nie martwy, a Gówny Kapłon gadać wszystkim w kościele, że ja podróba. Ja prawie pewny, że ja nie martwy, to nic nie rozumieć.}
+
+{41240}{Aleksander mówić, ja uważać i nie kłapać gemba do byle kogo, że ja przeżyć rozbicia. Mówić Gunter Wilgelm może uwierzyć, ale Hadrian może nie uwierzyć.  Moja głowa, ja nic nie rozumieć!}
+
+{41260}{Aleksander powiedzieć mi o Świenty Mannoks, on być bardzo ważny gość w religia Panarji.}
+
+{41280}{Aleksander gadać, że święty Mannoks być wnie... wniebowzięty, zabrany przez Nasrodina gdzieś indziej, nie tutaj, i że nigdy więcej się to nie stać.}
+
+{41300}{Aleksander pokazać mi, gdzie móc zobaczyć kopia Arkaona, najświentsza książka religii Panarji.}
+
+{41320}{Ja powiedzieć Aleksandrowi wszysko że Mannoksa zabić Kan Hua.  Ale siem zezłościł!}
+
+{41340}{Ja gadać z Gunterem Willgelmem, kościelnym histerykiem. On pracować nad tłuma... tłumoczeniem bardzo-bardzo starej kopii Arkaona, której wcześniej nie znaleziono, i gadać, że Panarii teraz znaczyć coś innego.}
+
+{41360}{Ja powiedzieć Gunter o tym jak latajoncy statek się rozbić a on być całkiem miły i obiecać że pomóc jak tylko on móc.}
+
+{41380}{Gunter gadać, że Aleksander być potomek Świentego Mannoksa.}
+
+{41400}{Dziwne, że jedyny gość, co widzieć, jak Nasrodin zabrać Mannoksa, to ten sam, co znaleźć kości Nasrodina. Nazywać się Kan Hu Ha.}
+
+{41420}{Gunter Willgelm gadać, żeby ja uważać, co mówić Hadrianowi o tym, że ja być gość od sterowca, ale Hadrian być najlepszy gość do gadania o kości Nasrodina.}
+
+{41440}{Gunter powiedzieć mi, co znaczyć napisy na wewnętrznej stronie kamienna pokrywka tej rzeczy na trupy. Piersze słowo znaczyć "przeciwnieństwo", a drugie "prawda", ale on nie wiedzieć co znaczyć przerwane kółko.}
+
+{41460}{Gunter znowu znaleźć coś ciekawego w stary-stary Arkaon. On mówić, że to znaczyć że kości Nasrodina być wcale nie tutaj tylko na Wyspa Tanatos.}
+
+{41480}{Ja powiedzieć Gunter co ja przeczytać w książka Mannoksa.  On powiedzieć, ja już zaraz iść powiedzieć Aleksandru.}
+
+{41500}{Rozmawiać z arkolog Hadrian o kości z Nasrodina.  On mówić, nawet on nie może je zobaczyć.}
+
+{41520}{Hadrian gadać, że jak ja się rozejrzeć po kanałach, może znajdę drogę do kości Nasrodina.}
+
+{41540}{Hadrian gadać, że znać drogę do kości Nasrodina. Być tajemne drzwi do miejsca, gdzie zakopać Nasrodina, ale drzwi magicznie zapieczentowane, a hasło być Krimstone.}
+
+{41560}{Ja powiedzieć do Hadriana o rozbicia latajoncego statku ale on się zezłościć i nie chcieć już ze mnom gadać.}
+
+{41580}{Przynieść czaszka, którą znaleźć w krypta Nasrudina i pokazać ją Hadrian, i to być ludziowa, nie elfowa czaszka, a Hadrian się bardzo zasmucić.}
+
+{41600}{Ja powiedzieć Hadrianowi o czymś napisanym krwią na kamiennej pokrywce pudła na trupa. On nie wiedzieć, co to znaczyć, ale kazać pogadać z Gunterem, bo on może wiedzieć.}
+
+{41620}{Powiedzieć Hadrianu co ja się dowiedzieć o zabicie Mannoksa. On powiedzieć iść zaraz do Aleksandra.}
+
+{41640}{Ja spotkać Edwarda Ticz w Kwaśnym Skorupniaku w Czarnykorzeń, gdy szukać drogi na Thanatos. On gadać, że przegrał swój statek Cygański Cień w grze z Killianem Drake.}
+
+{41660}{Edward Tecz gadać, że być trzy sposoby dostać się na Tanatos: wygrać Cygański Cień z powrotem od Kiliana Drake, kupić własny statek albo próbować ukraść statek od ducha Żylastego Peta.}
+
+{41680}{Spotkać wstrentny pijak w Kwaśny Skorupniak w Czarnykorzeń.  On mieć mapa z pokazane tajne miejsce Żylastego Peta.}
+
+{41700}{Odnaleźć schowane miejsce Żylastego Peta gdzie on jest zakopany.}
+
+{41720}{Porozmawiać z duch Żylastego Peta bo chcieć zabrać jego statka, ale okazać się że on być przeklęty na zawsze zawsze zupełnie.}
+
+{41740}{Żylasty Pete myśleć że może być sposób na odklęcie i jak ja go znać i odkląć Peta to wtedy dostać statek.}
+
+{41760}{Spotkać Kergan straszliwy w jego twierdza.  Opowiedzieć mi jak elfowa rada go wyrzucić bo on robić eksprymenty na nieżywych.}
+
+{41780}{Kergan chyba stać się silniejszy w Otychłań, a czas tutaj nie iść tak samo jak w Arkanum.}
+
+{41800}{Kergan mówić, całe życie być admob abdonim niedobra rzecz która nie być naturalna i chcieć zniszczyć całe życie w Otychłań i w Arkanum bo wtedy będzie fajnie i będzie zupełnie spokój!}
+
+{41820}{Wdowa po Wiktorze Misku powiedzieć, że przed śmiercią dziwnie się zachowywać przez nową książkę "Klątwa T'sen-Ang". W niej pisać, że on mieć ostatnią kopię książki "Groza śród Mrocznych Elfy".}
+
+{41840}{Wiktor Misk umrzeć tylko kilka dni zanim ja przyjechać.  Jego zakopać na smętarz w Kalodonu.}
+
+{41860}{Wdowa Misk nie wiedzieć, kto mówić, że Wiktor mieć tę książkę o Mrocznych Elfach. Może ja się rozejrzeć albo zapomnieć o rzeczach, co mi mieszają w głowie.}
+
+{41880}{Zapytać wdowa Misk co ona wiedzieć o miasto Roseburg i Sklep z Pamięciami ale ona nie wiedzieć dużo, tylko że tata pana Wiktora być zakopany na smętarz w Roseburgu tak jak pan Wiktor być zakopany w Kalodonie, i ja myśleć to musieć mieć jakiś związek bo oba są pod ziemią!}
+
+{41900}{Stary krasnolud Bincham Shulefest na smętarzu w Kalodonie gadać, że znać Magnus. Magnus mówić, że on kłamać, ale się zezłościć, jak ja próbować pytać więcej.}
+
+{41920}{Bincham Shulefest być zły agent od Renki Molochowskiej!  Magnus wyglądać smutno.}
+
+{41940}{Pani w Arkiwum Dań Osobliwych gadać, że Renfort Turwyleger nie żyć, ale napisał "T'sen-Ang: Groza śród Mrocznych Elfy". Może kopia być w bibilotece w Tarant.}
+
+{41960}{Bibilotekarka w Tarant gadać, że "T'sen-Ang: Groza śród Mrocznych Elfy" być strasznie rzadka i nie mieć kopii, ale dać mi nową książkę "Klątwa T'sen-Ang".}
+
+{41980}{"Klątwa Tse Nang" być o dziwne rzeczy co się dziać z Renfortem Aaa Terwiligerem i jego książką "Groza śród Mroczne Elfy".  Ona też mówić że jedyny facet co mieć Grozę być Wiktor Misk i on mieszkać w Kalodon.}
+
+{42000}{Ja gadać z Raven o Min Gorad i chyba ona być Mroczny Elf... znaczy Min Gorad, nie Raven.}
+
+{42020}{Ja gadać Hadrianowi, że kości, co leżeć tam, gdzie zakopać Nasrodina, nie mieć jednego palca. On się zezłościć, bo myśli, że to Mannoks, a nie Nasrodin.}
+
+{42040}{Doktor Tristan Fenwik gadać, że Gigant ze Stillwater być fałszywy: niebiesko pomalowany królik.}
+
+{42060}{Doktor Fenwik gadać, że H.T. Parnell mieć fałszywą skóre Giganta ze Stillwater w muzeum.}
+
+{42080}{Min Gorad mówić, że mroczne elfy długo długo myśleć jak wyrzucić jakieś krasnoludy coby zrobić brama którą wrócić Aronaks.} 
+
+{42100}{Min Gorad powiedzieć że Stennar uciec bezspiecznie przez brama bo nie być magiczny.}
+
+{42120}{Ja dołączyć do Mrocznych Elfy! Min Gorad teraz moja przyjaciółka i ja musieć iść gadać z Kan Hu Ha w świontyni Panarji w Kalodon. On też moja przyjaciel i główny kapłon!}
+
+{42140}{Ja mieć list od Kan Hua do Min Gorad i tam pisać że Klan Czarna Góra być w Otychłań i że Stunnar uciec przez brama która nie być skończona, i że krasnoludy być niewolniki i że oni musieć zrobić brama dla Aronaks żeby on wrócić do Arkanum. I że chcą jakieś Urządzenie z Wendigrot cokolwiek to jest.}
+
+{42160}{Kan Huha gadać, że Mroczne Elfy przejąć religię Panarii, żeby mieszać ludziom w głowach. To działa, bo ja już mam mętlik.} 
+
+{42180}{Kan Huha gadać, że jego tajemnice leżeć u Nasrodina, ale nic więcej nie mówić, kiedy ja pytać.}
+
+{42200}{Kan Hua gadać, że Panarii nie podtrzymywać pieczęci ochronnych, i one słabną, bo ich nikt nie podtrzymywać.}
+
+{42220}{Aronaks być syn Nasrodina!}
+
+{42240}{Kan Uha opowiedzieć o wygnanie Aronaks. Vendigroth robić budowa maszyna żeby zabić Aronaks kiedy on powiedzieć żeby oni przestać bawić się technologia, wienc on ich zabić bo oni chcieć zabić jego. Wtedy on musieć robić wojna też z Radą Elfów i przegrać bo jego przyjaciele być słabe, bo gdyby być mocne jak Aronaks to on by wygrać, ale oni być słabe i on zostać wygnany. Ale zrobić się wieeelka dziuuura którą trzeba było zaszyć czarami!} 
+
+{42260}{Usłyszałem opowieść o Kerghanie Straszliwym, jedynym człowieku w Radzie Elfów. Gdy odkrył nekromancję, Rada poprosiła go, żeby zaprzestał badań, bo mogła ona służyć wielkiemu złu. Kiedy Arronax odkrył, że Kerghan igrał z duchami ludzi, przekonał Radę, by skazała go na wygnanie. Kerghan odszedł potulnie, bez walki, choć posiadał ogromną moc.} 
+
+{42280}{Usłyszeć o wygnanie Zagłada Kri który być nomad i zebrac wszystkie nomad w wielka armia nomad, i oni napaść na Kree i zabić wszystko co się rusza nawet kobiety i dzieci. Nasrodinowi się to nie podobać i on sam go wyrzucić i zrobić się wielka sława.}
+
+{42300}{Krakatur być paskudny potwór z pół smoka i pół niedobrego człowieka i on zabić mnóstwa mnóstwa i w końcu być wyrzucony po wielka walka!}
+
+{42320}{Usłyszałem opowieść o wygnaniu Gorgotha, bezmyślnej bestii o nienasyconym apetycie. Rada schwytała go po walce trwającej całe dnie i wobec braku innego wyjścia postanowiła wygnać go z Arcanum.}
+
+{42340}{Nasrodin być żywy! Znaleźć go na Tanatos i on opowiedzieć o wyrzucenie Anoraksa. Aronaks powiedzieć on zabić całe miasto Wendigrot jak oni nie przestać bawić się techlonogia, wienc wtedy oni zrobić techniczna urzondzenie żeby z nim się bić, wienc on ich wtedy zabić zupełnie. Nasrodin sam najwięcej chcieć wyrzucić własny syn i być wielgachna bitwa i zrobić się wielga dziura kiedy oni wyrzucić Aronaks, wienc oni zrobić magiczne czary żeby zaszyć ta dziura.}
+
+{42360}{Urzondzenie z Wendigrot zrobić, żeby wyssać z maga siła rzyciowa, kiedy on być w powłoce renegerecyjna.} 
+
+{42380}{Aronaks gadać, że siedzieć w pułapce Kergana już prawie dwa tysionce lat!}
+
+{42400}{Kergan nabrać Mroczne Elfy, żeby myśleć, że on jest Aronaks, i pomóc mu wrócić do Arcanum.}
+
+{42420}{Aronaks kazać ja iść do Kergan i zobaczyć że Kergan całkiem zwariować i Aronaks mówić prawda.}
+
+{42440}{Aronaks prosić, żebym go wypuścił, wtedy pomoże mi walczyć z Kerganem, ale on sam nie wiedzieć, jak go zamknięto w magijcznym bąblu.}
+
+{42460}{Niewykorzystane}
+
+{42480}{Aronaks gadać, że ja musieć znaleźć kogoś do pomocy, zanim się bić z Kerganem!}
+
+{42500}{Ja musieć wymyślić jak poruszać siem po Otychłań.}
+
+{42520}{Jak ja przeżyć rozbicie sterowca Zefir, mnich w szacie przybiec i gadać, że ja bardzo impo... impotentny gość od religii Panarii, bo ja odrodzony "Żyjoncy".}
+
+{42540}{"Żyjoncy" to podobno odrodzony elf Nasrodin, bardzo potężny czarodziej elfów.}
+
+{42560}{Zabawny facet w klub Welingtona w Tarant dać mi kartka, na której pisać Aleja Mulligan Bone 57.}
+
+{42580}{Ja spotkać dziś dziwny krasnolud! Nazywać się Jormund, mieszkać w Kintarra i gadać, że stał się magiem szkolonym przez elfy! Ale nie chcieć zostać ani być związany umową, bo być nieszczęśliwy i nie lubić złego elfa Wratha.}
+
+{42600}{Ja spotkać coś co się nazywać Kan Kerai.  On być szef Bedokon które być dziwne jaszczurowe ludy i mieszkać na Mroczne Bagna.  On być strasznie okropnie zły bo jego ludom dziać się dużo niedobrego.}
+
+{42620}{Ludzie-jaszczury być zabijani przez kłusowników!}
+
+{42640}{Ja mówić z Kan Kerai i powiedzieć mu że nie powinien być zły na wszystkie ludzie a on za to powiedzieć, żeby ja zabrać z sobą wojownik Warmon.}
+
+{42660}{Wrath umrzeć od trucizna. Musieć iść pogadać z takim, co sie nazywać Sharpe i sprzedawać trutki i różne w Kin Tara.}
+
+{42680}{Treat, ten wążowy gość, być z rodziny Czarny Legion, który stworzyć Zalukar w Era Legend! I dlatego zrobić się wążowaty, gdy ja próbować go zabić.}
+
+{42700}{Ja musieć odkryć, jak Pollok wchodzić i wychodzić z domu, żeby ja móc go zabić.}
+
+{42720}{Śmierdzący gość gadać, żebym ja pogadać z Mugsem, elegancko ubranym krasnoludem w tawernie w Kotle, jeśli chcieć dołączyć do Klanu Maug.}
+
+{42740}{Zombi nieboszczycy zaatakować mnie, jak ja wszedł do Klanu Kamiennego Ostrza! Erland Żelazne Serce przypadkiem zrobić je czymś znalezionym w starym labolatorium.}
+
+{42760}{Ja poznać Edwarda Wilosby, co powiedzieć, że być przewodniczaj... szef Rady Tarantu. Kazać mi spotkać się z nim w jego biurze w ratuszu.}
+
+{42780}{Nieużywane.}
+
+{42800}{Edward Wilosby gadać, że ja być gość od gadania między Kaladon i Tarant, mam pogadać z ludźmi z Kaladon o przyjaźni z Tarantem. Jak dojdę do Kaladon, spotkać Renarda przed zamkiem.}
+
+{42820}{Gówny Inspektor Henderson prosić żeby ja szybko zabić demona mordownika, zanim Paine przyjść, sam zabić demon i zrobić gupka z inspektora.}
+
+{42840}{Heinrik Jenks chcieć, żeby ja zabić król Farad z Kalodon bo ja być gość od gadania. Ja wejść do zamek, znaleść taki jeden Vernon i on mi powiedzieć więcej.}
+
+{42860}{Heinrik Jenks chcieć, żeby ja zabić król Farad z Kalodon. Jeśli ja dostać praca od gadania, to ja wejść do zamek, znaleść taki jeden Vernon i on mi powiedzieć więcej. Jak nie dostać, iść w doki w Kalodon i tam czekać na mnie taki jeden Bulors, i on zabrać mnie do zamek i wtedy ja pogadać z Vernon.}
+
+{42880}{Heinrik Jenks chcieć, żeby ja zabić król Farad z Kalodon. Ja iść w doki w Kalodon i tam czekać na mnie taki jeden Bulors, i on zabrać mnie do zamek i wtedy ja pogadać z Vernon.}
+
+{42900}{W pokój Joachima w Zamglone Wzgórza być dwa trupy i oba mieć wisiorki z oko i gwiazdka na nich.}
+
+{42920}{Starszy Joachim zostawić Vargulowi notkę, że jak dotrzeć do Tarant, sprawdzić w urzędzie telegrafu wiadomość od niego.}
+
+{42940}{Tadeus Mynor mówić ja móc zostać ważna złodziej z Gildia Złodziejów jak ja ukraść z ratusza i przynieść mapa kanały pod Tarant.}
+
+{42960}{W Arkiwum Dań Osobowych gadać, że Rory Limes być właściciel budynku przy alei Mulligan Bone 57.}
+
+{42980}{Teregram od Joachim mówić że on szukać mordowniki które chcieć mnie zabić na śmierć. On chcieć my pójść do karczma Krwawionca Róża w Stilwater i tam zapytać szefa, jak znaleść Joachim.}
+
+{43000}{Joachim dac mi mnóstwo stara książka o Ręka Molochowska. To być goście, które pójść sobie z Derian Ka bo nie lubić już Kergana starego starego magika od śmierci, którego oni wcześniej myśleć że lubić, ale teraz nie lubić.}
+
+{43020}{Vargul odejść ode mnie na smętarzu i ja go znaleźć przed grobem Larenca Brumonda. Vargul gadać, że to stary przyjaciel z Tarant, ale chyba ja musieć o tym pomyśleć później.}
+
+{43040}{Pani która ja spotkać na ulica w Tarant powiedzieć że jak ja chcieć praca, to przyjść do jej dom na ulica Lungsten 3.}
+
+{43060}{Spotkać dziś w Tarant dziwny typ. Powiedzieć ja pójść do Tadeus Mynor który być gildowy złodziej i mieszkać na róg Westrel South i Kilton Bend.}
+
+{43080}{Gilbert Bejts gadać, że ja mam pójść do świontyni Panarii na północnym końcu Lion's Head Circle.}
+
+{43100}{Jorian kazać mi oglądać malunki na ściana zanim ja móc rozmawiać z Simeon szef Tulii.} 
+
+{43120}{Simeon Tor opowiadać o stary czarodziej Pelojian, który założyć Tulia i malować i pisać wiersze i widzieć pszyszłość.}
+
+{43140}{Pan Wilosby być mistrz Perswazji i być w Tarant.}
+
+{43160}{Tadeus Mynor gadać, że mogę kupować i sprzedawać u pasera przy Low Dervish 11, bo teraz też jestem z Gildii Złodziei!}
+
+{43180}{Jason Guy prosić, żeby ja mu powiedzieć jeśli ja spotkać choć kawałka starożytna techlonogia.}
+
+{43200}{Sammie White móc mnie wyszkolić na mistrza kradzieży kieszonkowej i być na stacji metra w Tarant.}
+
+{43220}{Jak ja chcieć zostać mistrzem Skradania, musieć znaleźć mistrza, rozgryzając notkę, co dostać po zostaniu ekspertem.}
+
+{43240}{Kitzel Pirs móc mnie wyszkolić na mistrz Łucznictwo! On być w Czarnykorzeń.}
+
+{43260}{Adkun Chambers móc mnie wyszkolić na mistrz Uniki! On pustelnik za Stillwater.}
+
+{43280}{Garrick Stout może mnie zrobić mistrz walka wręcz!  On być kapitan straży w Dernholm.}
+
+{43300}{Klarisa Shalmo może mnie zrobić mistrz w rzucanie!  On być najejmiczka w Czarnykorzeń.}
+
+{43320}{Doktor Edmund Craig może mnie zrobić mistrz atak z zaskuczenia!  Ale on się gdzieś chować bo zabić inny doktor w Tarant. Ja musieć poszukać.}
+
+{43340}{Fred Fitsgerald móc mnie wyszkolić na mistrz Wykrywanie Pułapek! On być w gospodzie Bridesdale w Tarant.}
+
+{43360}{Gurin Rockhorow może mnie zrobić mistrz hazard!  On siedzieć w klubie dżetelmana w Tarant.}
+
+{43380}{J.M. Morat może mnie zrobić mistrz targu!  On siedzieć w tawerna w Tarant.}
+
+{43400}{Fawn może mnie zrobić mistrz od leczenia!  Ona mieszkać w Kin Tara.}
+
+{43420}{Hieroneemus Maxim może mnie zrobić mistrz Naprawy. On być w swojej fabryce w Kaladon.}
+
+{43440}{Wiliam Thorndrop móc mnie wyszkolić na mistrz od Broń Palna! On być w Ashbury.}
+
+{43460}{J.T. Morgan może mnie wyszkolić na mistrz Ślusarstwa. On być w ciężkim więzieniu w Kaladon.}
+
+{43480}{Daniel Makferson móc mnie wyszkolić na mistrz Rozbrajanie Pułapek. On być w Kalodon.}
+
+{43500}{Hieroneemus Maxim gadać, że jak mu przynieść mechanizm ładujący i karabin Klaringtona, to zrobi mi zmechanizowaną broń.}
+
+{43520}{Dziwna człowiek napaść mnie na miejsce rozbicia latajoncego statku! Najpierw dużo pytać co ja tam robić, a potem chcieć mnie zabić wienc ja go zabić!}
+
+{43540}{Dziwny gość zacząć mnie wypytywać na miejscu rozbicia, ale Vurgol być dla niego niemiły i gość uciec. Chyba chciał mi zrobić coś złego, ale Vurgol go powstrzymał.}
+
+{43560}{Ekspert od Uniki ja znaleść w Czarnykorzeń albo Kin Tarra.}
+
+{43580}{Ekspert w Walka Wręcz ja znaleść w Czarnykorzeń albo Wyspa Rospaczy.}
+
+{43600}{Ekspert w Rzucanie ja znaleść w Dernholm slbo Ashbury.}
+
+{43620}{Eksperta od Wykrywanie Pułapek ja znaleźć w Czarnykorzeń albo Klan Koła.}
+
+{43640}{Ekspert w Broń Palona ja znaleść w Czarnykorzeń albo Zagmlone Zgórza.}
+
+{43660}{Ekspert w Śluzarstwo ja znaleść w Kalodon albo Czarnykorzeń.}
+
+{43680}{Eksperta od Rozbrajanie Pułapek ja znaleźć w Kalodon, Roseburg albo Klan Koła.}
+
+{43700}{Lukan Niemondry powiedzieć mi o coś co się nazywać Glidia Złodziei i co być w Tarant.}
+
+{43720}{Ja nabrać Lukana! On myśleć że ja z Taranta i być z Gilidi Złodziei, ja chyba musieć dowiedzieć się co to jest.}
+
+{43740}{Na jedna z machina latająca ja przeczytać napis "Maszyny Maxima, Kalodon".}
+
+{43760}{Kapłon Panarji opowiedzieć mi o Anoraks zły elf który być niedobry dla Nasrodina i Rady Elfów w czas Ery Legend. To pewnie ten gość z którym ja mieć się bić w "ostatkowa bitwa".}
+
+{43780}{Kapłon Panarji opowiedzieć mi o Nasrodin dobry szef Rady Elfów, który żyć dawno dawno temu w Era Legend i Panarji myśleć że on fajny i miły i ja być zadowolniony bo ja być podobno jakiś żyjoncy taki sam jak Nasrodin tylko nie wiedzieć dokładnie jak.}
+
+{43800}{Kapłon Panarji powiedzieć mi o Archeonu, który być książka którą napisać Nasrodin i która być w ważna świątynia w Kalodon.}
+
+{43820}{Teraz ja być członek Klan Maug, więc musieć pogadać z Darianem Maug, co być w Bentley, stary hotel na górnym końcu północnego Kotła.}
+
+{43840}{Ja znaleźć papier: Elmur Burnbotom być winny 500 monet Weslejowi, kamerdynerowi Lillian Misk, ale nie pisać za co.}
+
+{43860}{Ja pytać o Elmura Burnbotoma w Arkiwum Dań Osobowych w Tarant. Oni gadać, że on w Ashbury przy Trellus Way 14.}
+
+{43880}{Kiedy ja wejść do domu pana Burnbotoma ja zobaczyć jakiś gość się telaportować, a potem rozmawiać z pan Burnbotom zanim on umrzeć bo tamten gość bardzo go zranić. On powiedzieć że on napisać "Klątwa Tsen Ang" a na książce pisać że autor jest Kendrik Wales, i że on zapłacić Weslejowi za informacja o Wiktor Misk.}
+
+{43900}{Tadeus Mynor powiedzieć że Cedric Apleby, który mieszkać przy ulica Low Dervish 29, chcieć mieć coś ukradzione z dom Gilberta Bejtsa.}
+
+{43920}{Torwald powiedzieć że jak ja mu przynieść butelka bimbru Noriana to on mi powiedzieć gdzie być Klan Koła.}
+
+{43940}{Madame Tusode gadać, że obraz Garingsburgów być przy alei Mulligan Bone 57.}
+
+{43960}{Ja usłyszeć że jak chcieć się pośmiać to znaleść Cedrika Apleby który być śmieszny i głupi i mieszkać na ulica Low Dervish 29, i jak chcieć się pośmiać mnóstwo, to powiedzieć nazwisko Bejts.}
+
+{43980}{Gilbert Bejts mieszkać przy alei East End 50, na końcu Kensington Broadway.}
+
+{44000}{Simeon Tor powiedzieć że Pelojian wielki artysta być i że namalować Malunek Oświecenia. Powiedzieć też że jak ludzie medytetować nad jego obrazy to być blisko jedność co to znaczy?}
+
+{44020}{Simeon Tor powiedzieć że wirsze Pelojiana pokazywać jego wnętrzość ale być trudna do zrozumienia. Ale nikt nie wiedzieć na pewno bo nikt nie mieć żaden orginał tylko w książkach. Faktycznie ja nie rozumieć.}
+
+{44040}{Pelojian podobno być jasnowidz i jego duch może mi powiedzieć gdzie być Wendigrot, nawet jak kiedy być żywy to nie wiedzieć.}
+
+{44060}{Nikt nie wiedzieć, co być dziwny znak na środek Malunka Oświecenia ale ludzie mówić, że to może znak takiej szkoły magji o której wszyscy zapomnieć.}
+
+{44080}{Ja musieć iść do karczma Pod Grzybkiem przy Kings Way 23 w Kalodon, żeby obejrzeć nowe miejsce mordu Whytechurch.}
+
+{44100}{Ja musieć obejrzeć miejsca gdzie mordownik z Whytechurch zabić kogoś i to być: Dragon Turnboot 21 (od Temple Road) i Whytechurch Landink 1 (między Grey Wolf Terrace i Temple Road).}
+
+{44120}{Sara Tun mówić, że jej mama zawsze chcieć, żeby kopalnia zostać w ręka rodziny.}
+
+{44140}{Nowi właściciele kopalni Bessi Tun to Artykuły Importowane Stantona przy Lion's Head Circle 25 w Tarant.}
+
+{44160}{Ja przeczytać książka Torwalda Dwa Głazy i ja myśleć że Klan Czarna Góra nigdy nie być na Wyspa Rospaczy.}
+
+{44180}{Doktor Gerświn chcieć czaszki bliźniąt symajskich Rentar, co być pochowane w małozleum na smętarzu w Tarant.}
+
+{44200}{Percival Tunn powiedzieć że jego siostra mieszkać w Dernholm.}
+
+{44220}{Artur Tyron uciec z Czarnykorzeń i napisać na kartka że oni być za blisko. Ja nie wiedzieć gdzie on być.}
+
+{44240}{Gladys starsza pani która płakać i chcieć spowrotem swój pierścionek mówić, że taki jeden Archibald może wiedzieć coś o pierścionek i mieszkać obok doki w Dernholm.}
+
+{44260}{Nie wpuścić mnie do klubu dżentemelna, bo ja dziewczyna! Zły gość przy drzwiach kazać gadać z Wendelem Welingtonem, ale nie gadać, gdzie on mieszka.}
+
+{44280}{Pani z Arkiwum powiedzieć że Wandel Welington mieszkać przy ulica Vermillion 42.}
+
+{44300}{Dziwna maszyna, chyba od Klanu Żelaza, kazać znaleźć Książkę Prawdy Durina.}
+
+{44320}{Ja spotkać mistrza łuku. On chcieć, żebym ja znaleźć chłopca Dudleya Krosstona i powiedzieć mu, żeby iść do Kaladon do króla.}
+
+{44340}{Król Pretor powiedzieć że techlonogia być całkiem winna tego że jego miejsce być takie smutne i do niczego.}
+
+{44360}{Król Pretor mówić że czarodzieje powiedzieć mu nieprawda o tym że techlonogia być słaba bo wcale nie jest.}

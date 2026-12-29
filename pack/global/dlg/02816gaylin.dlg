@@ -1,0 +1,192 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{82}{}
+{3}{T:10}{}{1}{ta -69, ma -69}{82}{}
+{7}{Pohandlujemy?}{}{5}{re 41, me0, ma 70}{34}{}
+{8}{To nie było miłe... Pohandlujemy?}{}{5}{re -40, me0, ma 70}{46}{}
+{9}{Pohandlujemy?}{}{5}{re 41, me1, ma 70}{41}{}
+{10}{To nie było miłe... Pohandlujemy?}{}{5}{re -40, me1, ma 70}{53}{}
+{11}{Pohandlujemy?}{}{5}{re 41, me0, ta 70}{58}{}
+{12}{To nie było miłe... Pohandlujemy?}{}{5}{re -40, me0, ta 70}{65}{}
+{13}{Pohandlujemy?}{}{5}{re 41, me1, ta 70}{70}{}
+{14}{To nie było miłe... Pohandlujemy?}{}{5}{re -40, me1, ta 70}{77}{}
+{16}{My handlować rzeczami.}{}{-4}{re 41, me0, ma 70}{34}{}
+{17}{To nie być miłe. Uch... My handlować rzeczy.}{}{-4}{re -40, me0, ma 70}{46}{}
+{18}{My handlować rzeczami.}{}{-4}{re 41, me1, ma 70}{41}{}
+{19}{To nie być miłe. Uch... My handlować rzeczy.}{}{-4}{re -40, me1, ma 70}{53}{}
+{20}{My handlować rzeczami.}{}{-4}{re 41, me0, ta 70}{58}{}
+{21}{To nie być miłe. Uch... My handlować rzeczy.}{}{-4}{re -40, me0, ta 70}{65}{}
+{22}{Uch... My handlować rzeczami.}{}{-4}{re 41, me1, ta 70}{70}{}
+{23}{To nie być miłe. Uch... My handlować rzeczy.}{}{-4}{re -40, me1, ta 70}{77}{}
+{24}{Udało mi się odnaleźć twój amulet!}{}{5}{in 2864, qa1160 1}{129}{}
+{25}{Ja mieć amulet!}{}{-4}{in 2864, qa1160 1}{129}{}
+{26}{Czy możesz mnie wyszkolić na eksperta w leczeniu?}{}{5}{tr10 -1}{82}{et10 102}
+{27}{Ja chcieć być ekspert od leczenie...}{}{-4}{tr10 -1}{82}{et10 102}
+{28}{Szukam pracy. Czy potrzebujesz w czymś pomocy?}{}{5}{qu1160 0}{113}{}
+{29}{Ja chcieć praca. Ty chcieć mnie?}{}{-4}{qu1160 0}{113}{}
+{30}{H:}{}{1}{}{82}{}
+{32}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{}
+{34}{Wyczuwam, że jesteś wielkim magiem. To dla mnie zaszczyt znaleźć się w twojej obecności. Jak mogę ci pomóc?}{Wyczuwam, że jesteś wielką czarodziejką. To dla mnie zaszczyt znaleźć się w twojej obecności. Jak mogę ci pomóc?}{}{}{}{}
+{35}{T:10}{}{1}{}{82}{}
+{36}{H:}{}{1}{}{82}{}
+{37}{Proszę, jakie towary sprzedajesz?}{}{5}{lf1 0}{96}{}
+{38}{Co ty mieć?}{}{-4}{lf1 0}{96}{}
+{39}{B:}{}{1}{}{82}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Znowu się spotykamy, o wielki. Jak mogę ci pomóc?}{Znowu się spotykamy, o wielka. Jak mogę ci pomóc?}{}{}{}{}
+{42}{T:10}{}{1}{}{82}{}
+{43}{H:}{}{1}{}{82}{}
+{44}{B:}{}{1}{}{82}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Proszę, wybacz mi mój pochopny osąd. Wyczuwam, że jesteś wielkim magiem. To dla mnie zaszczyt znaleźć się w twojej obecności. Jak mogę ci pomóc?}{Proszę, wybacz mi mój pochopny osąd. Wyczuwam, że jesteś wielką czarodziejką. To dla mnie zaszczyt znaleźć się w twojej obecności. Jak mogę ci pomóc?}{}{}{}{}
+{47}{T:10}{}{1}{}{82}{}
+{48}{H:}{}{1}{}{82}{}
+{49}{Proszę, jakie towary sprzedajesz?}{}{5}{lf1 0}{96}{}
+{50}{Co ty mieć?}{}{-4}{lf1 0}{96}{}
+{51}{B:}{}{1}{}{82}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Och! To ty... Wybacz mi. Jak mogę ci pomóc, o wielki?}{Och! To ty... Wybacz mi. Jak mogę ci pomóc, o wielka?}{}{}{}{}
+{54}{T:10}{}{1}{}{82}{}
+{55}{H:}{}{1}{}{82}{}
+{56}{B:}{}{1}{}{82}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Wyczuwam wokół ciebie silną aurę technologiczną. To dla mnie zaszczyt cię poznać. Jak mogę ci pomóc?}{Wyczuwam wokół ciebie silną aurę technologiczną. To dla mnie zaszczyt cię poznać. Jak mogę ci pomóc?}{}{}{}{}
+{59}{T:10}{}{1}{}{82}{}
+{60}{H:}{}{1}{}{82}{}
+{61}{Proszę, jakie towary sprzedajesz?}{}{5}{lf1 0}{96}{}
+{62}{Co ty mieć?}{}{-4}{lf1 0}{96}{}
+{63}{B:}{}{1}{}{82}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Znowu się spotykamy, o wielki. Jak mogę ci pomóc?}{Znowu się spotykamy, o wielka. Jak mogę ci pomóc?}{}{}{}{}
+{66}{T:10}{}{1}{}{82}{}
+{67}{H:}{}{1}{}{82}{}
+{68}{B:}{}{1}{}{82}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Proszę, wybacz mi mój pochopny osąd. Wyczuwam wokół ciebie wielką aurę techniki. To dla mnie zaszczyt móc się z tobą poznać. Jak mogę ci pomóc?}{Proszę, wybacz mi mój pochopny osąd. Wyczuwam wokół ciebie wielką aurę techniki. To dla mnie zaszczyt móc się z tobą poznać. Jak mogę ci pomóc?}{}{}{}{}
+{71}{T:10}{}{1}{}{82}{}
+{72}{H:}{}{1}{}{82}{}
+{73}{Proszę, jakie towary sprzedajesz?}{}{5}{lf1 0}{96}{}
+{74}{Co ty mieć?}{}{-4}{lf1 0}{96}{}
+{75}{B:}{}{1}{}{82}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Och! To ty... @pcname@, wybacz mi. Jak mogę ci pomóc?}{Och! To ty... @pcname@, wybacz mi. Jak mogę ci pomóc?}{}{}{}{}
+{78}{T:10}{}{1}{}{82}{}
+{79}{H:}{}{1}{}{82}{}
+{80}{B:}{}{1}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Czy potrzebujesz czegoś jeszcze?}{Czy potrzebujesz czegoś jeszcze?}{}{}{}{}
+{83}{T:10}{}{1}{}{82}{}
+{84}{H:}{}{1}{}{82}{}
+{85}{Szukam pracy. Czy potrzebujesz w czymś pomocy?}{}{5}{qu1160 0}{113}{}
+{86}{Ja chcieć praca. Ty chcieć mnie?}{}{-4}{qu1160 0}{113}{}
+{87}{C:}{}{1}{qa1160 1, qb1160 3}{82}{}
+{88}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{ss9}
+{89}{B:}{}{1}{}{82}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Czego chcesz, włóczęgo?}{Czego chcesz, przybłędo?}{}{}{}{}
+{92}{T:10}{}{1}{}{82}{}
+{93}{H:}{}{1}{}{82}{}
+{94}{B:}{}{1}{}{82}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Mam rzadkie zioła lecznicze i mikstury na bazie naparów. Moje medykamenty mają wielką moc, gdyż powstają według starych rodzinnych receptur, które przekazała mi moja elfia matka.}{Mam rzadkie zioła lecznicze i mikstury na bazie naparów. Moje medykamenty mają wielką moc, gdyż powstają według starych rodzinnych receptur, które przekazała mi moja elfia matka.}{}{}{}{lf1 1}
+{97}{T:10}{}{1}{}{82}{}
+{98}{Szukam pracy. Czy potrzebujesz w czymś pomocy?}{}{5}{qu1160 0}{113}{}
+{99}{Ja chcieć pracy. Ty chcieć mnie?}{}{-4}{qu1160 0}{113}{}
+{100}{B:}{}{1}{}{82}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{Mogę cię wyszkolić do poziomu eksperckiego w leczeniu, ale to będzie kosztować... Żądam 500 monet. Co ty na to? Czy moja wiedza jest warta twoich pieniędzy?}{Mogę cię wyszkolić do poziomu eksperckiego w leczeniu, ale to będzie kosztować... Żądam 500 monet. Co ty na to? Czy moja wiedza jest warta twoich pieniędzy?}{}{}{}{}
+{103}{Jest. Masz. Czy możemy zacząć już teraz?}{}{5}{$$500}{108}{}
+{104}{Nie mam dość monet. Wrócę później z większą sumą.}{}{5}{$$-499}{82}{}
+{105}{Uch... dobra. Oto moneta. [Wręcz jej 500 monet.]}{}{-4}{$$500}{108}{}
+{106}{Ja nie mieć tylu. Nic teraz nie zrobić. Ja wrócić.}{}{-4}{$$-499}{82}{}
+{107}{F:}{}{1}{}{0}{}
+{108}{Dziękuję, proszę pana. [Bierze od ciebie monety i przez pewien czas szkoli cię w sztuce leczenia.] Twoja wiedza dorównała mojej i możesz teraz nazywać się ekspertem, @pcname@. ...Jeśli zechcesz kiedyś zostać mistrzem leczenia, musisz odszukać Fawn w Qintarze. Niech bogowie ci sprzyjają w podróży.}{Dziękuję, proszę pani. [Bierze od ciebie monety i przez pewien czas szkoli cię w sztuce leczenia.] Twoja wiedza dorównała mojej i możesz teraz nazywać się ekspertką, @pcname@. ...Jeśli zechcesz kiedyś zostać mistrzynią leczenia, musisz odszukać Fawn w Qintarze. Niech bogowie ci sprzyjają w podróży.}{}{}{}{$$-500, tr10 2, ru2170}
+{109}{Dziękuję.}{}{5}{}{82}{}
+{110}{A:}{}{5}{}{82}{}
+{111}{Uch... Dzięki.}{}{-4}{}{82}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{To małe miasteczko, a moje potrzeby są skromne. Nie potrzebuję, żeby przybysz cokolwiek dla mnie robił. [Przygląda ci się przez chwilę, nieobecna i zamyślona.] Wyglądasz na podróżnika. Powiedz, czy daleko wędrujesz?}{To małe miasteczko, a moje potrzeby są skromne. Nie potrzebuję, żeby przybyszka cokolwiek dla mnie robiła. [Przygląda ci się przez chwilę, nieobecna i zamyślona.] Wyglądasz na podróżniczkę. Powiedz, czy daleko wędrujesz?}{}{}{}{}
+{114}{Jestem tutaj po raz pierwszy. Jednak podejrzewam, że w moich podróżach daleko zajdę.}{}{5}{}{119}{}
+{115}{Dopiero zaczynam swoje wojaże. Nie wiem, jak daleko dojdę.}{}{5}{}{119}{}
+{116}{Tak.}{}{5}{}{119}{}
+{117}{Ja tu od niedawna. Ja nie wiedzieć, gdzie iść.}{}{-4}{}{119}{}
+{118}{Uch... tia.}{}{-4}{}{119}{}
+{119}{A więc dobrze. Jeśli w swoich wędrówkach natkniesz się na elfi amulet z wyrytym na nim imieniem N'Tala, proszę, abyś mi go zwrócił. To stara pamiątka rodzinna, skradziona pokolenie temu.}{A więc dobrze. Jeśli w swoich wędrówkach natkniesz się na elfi amulet z wyrytym na nim imieniem N'Tala, proszę, abyś mi go zwróciła. To stara pamiątka rodzinna, skradziona pokolenie temu.}{}{}{}{qu1160 1}
+{120}{Czy domyślasz się, gdzie mógłby on teraz być?}{}{5}{}{122}{}
+{121}{Uch... ty wiedzieć gdzie on jest?}{}{-4}{}{122}{}
+{122}{Nie mam najmniejszego pojęcia, gdzie się znajduje. [Wygląda na nieco zakłopotaną.] Nie pojmuję, czemu w ogóle ci o nim powiedziałam. ...Może te wszystkie lata zmąciły mi umysł. Cóż, nieważne. "Jeśli" się na niego natkniesz, hojnie ci się odwdzięczę. A teraz... czy mogę zrobić dla ciebie coś jeszcze?}{Nie mam najmniejszego pojęcia, gdzie się znajduje. [Wygląda na nieco zakłopotaną.] Nie pojmuję, czemu w ogóle ci o nim powiedziałam. ...Może te wszystkie lata zmąciły mi umysł. Cóż, nieważne. "Jeśli" się na niego natkniesz, hojnie ci się odwdzięczę. A teraz... czy mogę zrobić dla ciebie coś jeszcze?}{}{}{}{}
+{123}{T:10}{}{1}{}{82}{}
+{124}{H:}{}{1}{}{82}{}
+{125}{Czy możesz mnie wyszkolić na eksperta w leczeniu?}{}{5}{tr10 1, tr10 -1, sk10 9}{102}{}
+{126}{Ja chcieć być ekspert od leczenie...}{}{-4}{tr10 1, tr10 -1, sk10 9}{102}{}
+{127}{B:}{}{1}{}{82}{}
+{128}{E:}{}{1}{}{0}{}
+{129}{[Wygląda na zszokowaną i uradowaną zarazem.] Masz Amulet N'Tala?}{[Wygląda na zszokowaną i uradowaną zarazem.] Masz Amulet N'Tala?}{}{}{}{}
+{130}{Mam. Był u pewnego elfa w Stillwater.}{}{5}{}{132}{}
+{131}{Tia. Mieć go od elf w Stilwatar.}{}{-4}{}{132}{}
+{132}{[Bierze od ciebie amulet, czule przyciskając go do siebie.] Och, dziękuję! Myślałam, że przepadł na zawsze! Moja matka pochodziła z rodziny uzdrowicieli. Amulet przekazywano z pokolenia na pokolenie, aż został skradziony niemal 70 lat temu! Oto 1000 monet... Wiem, że wart jest znacznie więcej, ale to wszystko, co mam. @pcname@, bardzo ci dziękuję!}{[Bierze od ciebie amulet, czule przyciskając go do siebie.] Och, dziękuję! Myślałam, że przepadł na zawsze! Moja matka pochodziła z rodziny uzdrowicieli. Amulet przekazywano z pokolenia na pokolenie, aż został skradziony niemal 70 lat temu! Oto 1000 monet... Wiem, że wart jest znacznie więcej, ale to wszystko, co mam. @pcname@, bardzo ci dziękuję!}{}{}{}{in2864, $$1000, qu1160 4}
+{133}{Cała przyjemność po mojej stronie. Czy wiesz przypadkiem, gdzie znajduje się Qintarra?}{}{5}{ss9}{139}{}
+{134}{Uch... tia. Uch... wiedzieć ty może gdzie Kin Tara być?}{}{-4}{ss9}{139}{}
+{135}{Cała przyjemność po mojej stronie. Czy wiesz przypadkiem, gdzie znajduje się Qintarra?}{}{5}{ss8, ss-8}{139}{ss9}
+{136}{Uch... tia. Uch... wiedzieć ty może gdzie Kin Tara być?}{}{-4}{ss8, ss-8}{139}{ss9}
+{137}{Cała przyjemność po mojej stronie. Czy wiesz przypadkiem, gdzie znajduje się Qintarra?}{}{5}{ss-7}{139}{}
+{138}{Uch... tia. Uch... wiedzieć ty może gdzie Kin Tara być?}{}{-4}{ss-7}{139}{}
+{139}{Qintarra? [Na chwilę popada w zamyślenie.] Jej położenie to ściśle strzeżona tajemnica... ale zwracając mi amulet, wyświadczyłeś mi tak wielką przysługę, że ci je zdradzę. Tutaj. Tu jest Qintarra. [Wskazuje miejsce na twojej mapie.]}{Qintarra? [Na chwilę popada w zamyślenie.] Jej położenie to ściśle strzeżona tajemnica... ale zwracając mi amulet, wyświadczyłaś mi tak wielką przysługę, że ci je zdradzę. Tutaj. Tu jest Qintarra. [Wskazuje miejsce na twojej mapie.]}{}{}{}{mm6, mm17}
+{140}{Dziękuję, Gaylin! Ruszam dalej. Żegnaj!}{}{5}{}{0}{}
+{141}{Dzięki, Gaylina! Ja teraz iść. Pa-pa.}{}{-4}{}{0}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{G:}{}{}{}{}{}
+{149}{Powiedz mi, jak się dostać do Qintarry!}{}{5}{ss8, ss-8}{154}{}
+{150}{Powiedzieć mi, gdzie Kin Tara być!}{}{-4}{ss8, ss-8}{154}{}
+{151}{Czas umierać...}{}{5}{}{}{co, fl 164}
+{152}{Ty teraz umrzeć, moja pani!}{}{-4}{}{}{co, fl 164}
+{153}{F:}{}{1}{}{0}{}
+{154}{Qin... Qintarra? [Jej oczy rozszerzają się z przerażenia.] Jej położenie to najściślej strzeżona tajemnica...}{ Qin... Qintarra? [Jej oczy rozszerzają się z przerażenia.] Jej położenie to najściślej strzeżona tajemnica...}{}{}{}{}
+{155}{Powiedz mi, kobieto, gdzie to jest! ...Albo tego pożałujesz.}{}{5}{}{158}{ss9}
+{156}{Mówić teraz! Albo cię bardzo zaboleć!}{}{-4}{}{158}{ss9}
+{157}{F:}{}{1}{}{0}{}
+{158}{Dobrze. [Jej dłoń drży ze strachu, gdy wskazuje miejsce na twojej mapie.] Dostałeś to, czego chciałeś. Teraz okaż litość... Błagam...}{Dobrze. [Jej dłoń drży ze strachu, gdy wskazuje miejsce na twojej mapie.] Dostałaś to, czego chciałaś. Teraz okaż litość... Błagam...}{}{}{}{mm6, mm17}
+{159}{Potrafię okazać litość... Dziękuję za informacje, Gaylin.}{}{5}{}{0}{}
+{160}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{161}{[Patrzysz na nią z pogardą.] Myślę, że i tak cię zabiję...}{}{5}{}{}{co, fl 164}
+{162}{[Patrzysz na nią z pogardą.] Ty być słaaba! Ja nie lubić słabych...}{}{-4}{}{}{co, fl 164}
+{163}{E:}{}{1}{}{0}{}
+{164}{Auua! Nieee!}{Auua! Nieee!}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{Nie! Ach! Ból... Czemu przywróciłeś mnie do życia? [Jęczy, jakby z bólu.]}{Nie! Ach! Ból... Czemu przywróciłaś mnie do życia? [Jęczy, jakby z bólu.]}{}{}{}{}
+{171}{Powiedz mi, jak się dostać do Qintarry!}{}{5}{ss8, ss-8}{178}{}
+{172}{Powiedzieć mi, gdzie Kin Tara być!}{}{-4}{ss8, ss-8}{178}{}
+{173}{Elfko, co ty porabiasz w Zamglonych Wzgórzach?}{}{5}{ss-7}{188}{}
+{174}{Dlaczego elfka być w Zamieglone Wzgórza?}{}{-4}{ss-7}{188}{}
+{175}{Aha! Gaylin, znów udało mi się cię zabić!}{}{5}{ss 9}{}{fl 197}
+{176}{Ha, ha! Ty znowu być martwa, Gejlina!}{}{-4}{ss 9}{}{fl 197}
+{177}{F:}{}{1}{}{0}{}
+{178}{Nieee! Nie mogę! [Znów jęczy, jakby ból się nasilił.] Jej położenie... To strzeżona tajemnica... Nie wolno mi powiedzieć...}{Nieee! Nie mogę! [Znów jęczy, jakby ból się nasilił.] Jej położenie... To strzeżona tajemnica... Nie wolno mi powiedzieć...}{}{}{}{}
+{179}{Powiedz mi kobieto, gdzie to jest! ...Albo nigdy nie zaznasz spoczynku!}{}{5}{}{182}{ss9}
+{180}{Mów teraz! Albo ja cię nie puścić!}{}{-4}{}{182}{ss9}
+{181}{F:}{}{1}{}{0}{}
+{182}{Nie! Nie możesz tego zrobić! Nie zrobiłbyś... [Przez chwilę krzyczy i jęczy w wielkiej udręce.] Powiem ci! [Wyjaśnia, jak dostać się do Qintarry, a ty zaznaczasz wskazówki na swojej mapie.] Dostałeś to, czego chciałeś. Teraz okaż litość... Błagam... Uwolnij mnie!}{Nie! Nie możesz tego zrobić! Nie zrobiłabyś... [Przez chwilę krzyczy i jęczy w wielkiej udręce.] Powiem ci! [Wyjaśnia, jak dostać się do Qintarry, a ty zaznaczasz wskazówki na swojej mapie.] Dostałaś to, czego chciałaś. Teraz okaż litość... Błagam... Uwolnij mnie!}{}{}{}{mm6, mm17}
+{183}{Potrafię okazać litość... Żegnaj, Gaylin.}{}{5}{}{0}{}
+{184}{Uch... dobra. Dzięki.}{}{-4}{}{0}{}
+{185}{[Patrzysz na nią z pogardą.] Tak... teraz możesz umrzeć.}{}{5}{}{0}{}
+{186}{[Patrzysz na nią z pogardą.] Ty być słaaba! Wracać do bycia martwa!}{}{-4}{}{0}{}
+{187}{E:}{}{1}{}{0}{}
+{188}{[Przez chwilę wygląda na zdezorientowaną.] Zamglone Wzgórza? [Jęk bólu wyrywa jej się z ust.] Nie... Jestem w... pięknej... Qintarze. Moja babcia... Wielka elfia uzdrowicielka... Qintarra... taka piękna...}{[Przez chwilę wygląda na zdezorientowaną.] Zamglone Wzgórza? [Jęk bólu wyrywa jej się z ust.] Nie... Jestem w... pięknej... Qintarze. Moja babcia... Wielka elfia uzdrowicielka... Qintarra... taka piękna...}{}{}{}{}
+{189}{Qintarra? Gdzie to jest?}{}{5}{}{192}{}
+{190}{Kin Tara? Gdzie to być?}{}{-4}{}{192}{}
+{191}{E:}{}{1}{}{0}{}
+{192}{[Krzyczy z bólu.] Nie! Nie odkryję tej tajemnicy przed tobą! [Krzyczy ponownie.] Nikt nie może jej poznać!}{[Krzyczy z bólu.] Nie! Nie odkryję tej tajemnicy przed tobą! [Krzyczy ponownie.] Nikt nie może jej poznać!}{}{}{}{}
+{193}{Powiedz mi!}{}{5}{}{}{fl 196}
+{194}{Ty mówić!}{}{-4}{}{}{fl 196}
+{195}{F:}{}{1}{}{0}{}
+{196}{[Krzyczy z bólu.] Nie! Nie zdradzę tego! [Krzyczy ponownie.] Nigdy! [Jej duch zanika.]}{[Krzyczy z bólu.] Nie! Nie zdradzę tego! [Krzyczy ponownie.] Nigdy! [Jej duch zanika.]}{}{}{}{}
+{197}{[Krzyczy z bólu.] Nie! Jesteś odrażającą, złą istotą! [Krzyczy ponownie w straszliwej agonii, po czym jej duch zanika.]}{[Krzyczy z bólu.] Nie! Jesteś odrażającą, złą istotą! [Krzyczy ponownie w straszliwej agonii, po czym jej duch zanika.]}{}{}{}{}
+

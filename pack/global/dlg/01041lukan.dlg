@@ -1,0 +1,281 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Przepraszam. Jak masz na imię, panie?}{}{5}{re 41,me 0, lf2 0}{16}{}
+{3}{Lukanie Niemądry... Masz może wolną chwilę?}{}{5}{re 41, me 1, lf2 0}{26}{}
+{4}{Tak tylko tędy przechodzę... A opłata już uiszczona...}{}{5}{re 41, lf2 1}{}{fl 142}
+{5}{Czym cię uraziło moje zachowanie? Pozwól mi to naprawić...}{}{5}{re -40}{383}{re +10}
+{6}{Obraziłeś kogoś, kogo nie wolno obrażać. Przypłacisz to życiem.}{}{5}{re -40}{}{re -10, co, fl 131}
+{7}{Ja mieć mało rozumu.}{}{-4}{me 0}{326}{}
+{8}{Hej! Złodziej co śmiesznie mówić! Ja chcieć porozmawiać!}{}{-4}{me 1}{329}{}
+{10}{Ja rozbić twoja głowa i ty już głupio nie mówić.}{}{-4}{re -40}{}{re -10, co, fl 131}
+{11}{E:}{}{1}{}{0}{}
+{16}{Pytasz, kim jestem? KIM JA JESTEM? Zwą mnie Lukan! Lukan Niemądry! Gdzie się tylko pojawię, tłumy drybują w strachowatości i sponurowieniu! Jak śmiesz udawać, że mnie nie poznajesz? }{Pytasz, kim jestem? KIM JA JESTEM? Zwą mnie Lukan! Lukan Niemądry! Gdzie się tylko pojawię, tłumy drybują w strachowatości i sponurowieniu! Jak śmiesz udawać, że mnie nie poznajesz? }{}{}{}{}
+{17}{Aaa, tak! Poznaję cię... Wybacz ten brak szacunku, Lukanie...}{}{5}{}{43}{}
+{18}{Wasza banda głupców chyba za wiele sobie pozwala.}{}{5}{}{}{co, fl 137}
+{19}{Niemądry. Całkiem adekwatne, że się tak wyrażę...}{}{5}{lf1 0}{50}{lf1 1}
+{20}{Muszę się jakoś przedostać przez most, panie Niemądry...}{}{5}{}{86}{}
+{21}{E:}{}{5}{}{0}{}
+{26}{Czego chcesz? Lukan nie ma czasu na żadne trywialnostki...}{Czego chcesz? Lukan nie ma czasu na żadne trywialnostki...}{}{}{}{}
+{27}{Uczynisz mi zaszczyt Lukanie, jeśli mi powiesz o SOBIE nieco więcej...}{}{5}{}{57}{}
+{28}{Muszę się jakoś przedostać przez ten most, Lukanie.}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0}{86}{}
+{29}{Opowiedz mi jeszcze raz o twej propozycji, która się tyczyła materiałów służących do budowy mostu...}{}{5}{qu1033 1}{119}{}
+{30}{Wciąż zamierzam zniszczyć materiały do budowy mostu.}{}{5}{qu1033 2, gf1014 0}{}{fl 135}
+{31}{Udało mi się zniszczyć materiały do budowy południowego mostu.}{}{5}{qu1033 2, gf1014 1}{302}{}
+{32}{Jestem tu, by zapłacić sumę, na jaką przystaliśmy...}{}{5}{lf3 0, lf4 1}{290}{}
+{33}{Jestem tu by zapłacić sumę, na jaką przystaliśmy...}{}{5}{lf3 1, lf4 0}{296}{}
+{34}{Czas mi wyruszyć, jak sądzę.}{}{5}{}{0}{}
+{43}{Wybaczam ci, mój posłuchowiony przyjacielu...}{Wybaczam ci, ma posłuchowiona przyjaciółko...}{}{}{}{}
+{44}{Eeee... Chodziło ci o słowo 'posłuszny'?}{}{5}{}{78}{}
+{45}{Lukan jest wspaniałomyślny. Niemądry... Jakże wymowne imię...}{}{5}{lf1 0}{50}{lf1 1}
+{46}{Cierpliwość cierpliwością, ale ja już naprawdę mam dość twych żałosnych idiotyzmów.}{}{5}{}{}{co, fl 137}
+{47}{Szukam sposobu by się przedostać przez most, miły panie.}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0}{86}{}
+{48}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{50}{Co nie? Nadali mi je moi dwaj zadziornięci towarzysze. Niemądry, widzisz! Bez poczucia humoru! Bez śmiechu! Moja popędowatość nie ma sobie równych!}{Co nie? Nadali mi je moi dwaj zadziornięci towarzysze. Niemądry, widzisz! Bez poczucia humoru! Bez śmiechu! Moja popędowatość nie ma sobie równych!}{}{}{}{}
+{51}{Tak. Doprawdy Lukanie, brak ci którejś z klepek.}{}{5}{}{57}{}
+{52}{Skąd wytrzasnąłeś swych towarzyszy?}{}{5}{}{70}{}
+{53}{Niezwykle ciekawe. Ale wiesz... Muszę się jakoś przedostać przez most...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{54}{Cała sytuacja wydaje się beznadziejna. Przybywam więc, by cię skrócić o głowę.}{}{5}{}{}{co, fl 137}
+{55}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{57}{Naprawdę, bardzo dziękuję. Tego typu uwagi sprawiają, że prawie już zapomniałem o twej grubowatości.}{Naprawdę, bardzo dziękuję. Tego typu uwagi sprawiają, że prawie już zapomniałem o twej grubowatości.}{}{}{}{}
+{58}{A co z twoimi budzącymi grozę przyjaciółmi? Gdzie ich poznałeś?}{}{5}{}{70}{}
+{59}{Bardzo mnie to cieszy. A co się tyczy przeprawy przez most...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{60}{Jesteś doprawdy wysłowiański... Aaaaa! Chrońcie mnie, bogowie! Zaczęło MI się udzielać...!}{}{5}{}{64}{}
+{61}{Niemądry. Chyba ciężko o bardziej adekwatne imię...}{}{5}{lf1 0}{50}{lf1 1}
+{62}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{64}{Często się zdarza, że ma elokwantowość przechodzi na tych, którzy mnie otaczają. Dysponuję doprawdy unikatalogową i zarazogenealogiczną oralnością...}{Często się zdarza, że ma elokwantowość przechodzi na tych, którzy mnie otaczają. Dysponuję doprawdy unikatalogową i zarazogenealogiczną oralnością...}{}{}{}{}
+{65}{Aaaaa... Wybacz. Dłużej już tego nie zniosę.}{}{5}{}{78}{}
+{66}{Ale ja naprawdę muszę się jakoś przedostać przez most...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{67}{Sądzę, że "Niemądry" w pełni odzwierciedla twą naturę...}{}{5}{lf1 0}{50}{lf1 1}
+{68}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{70}{Na uniwersytecie, gdzie bardzo się rozczarowinowałem mozolnym, uporządkowanym życiem akademedialnym. Oczywiście ci panowie byli kucharzami w stołówce... ale wszystkich łączyła nienawiść do władzy i uczciwie zarobionej dniówki...}{Na uniwersytecie, gdzie bardzo się rozczarowinowałem mozolnym, uporządkowanym życiem akademedialnym. Oczywiście ci panowie byli kucharzami w stołówce... ale wszystkich łączyła nienawiść do władzy i uczciwie zarobionej dniówki...}{}{}{}{}
+{71}{Na uniwersytecie! No tak... Przecież to takie oczywiste...}{}{5}{}{73}{}
+{73}{Tak. Jednak mój umysł wyniósł się ponad ich hiperprzyglebne nauki! Podjąłem decyzję, że nie będę ulegał tym tyranowatościom! I tak oto narodził się Lukan Niemądry, złodziej ekstraorygaminalny! Utrapienie Całych Zamglonych Wzgórz i nie tylko!}{Tak. Jednak mój umysł wyniósł się ponad ich hiperprzyglebne nauki! Podjąłem decyzję, że nie będę ulegał tym tyranowatościom! I tak oto narodził się Lukan Niemądry, złodziej ekstraorygaminalny! Utrapienie Całych Zamglonych Wzgórz i nie tylko!}{}{}{}{}
+{74}{Cóż za nieszablonowa, obleczona krasomówstwem diatryba! Ale wiesz... Naprawdę muszę się jakoś przedostać...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{75}{Tego już za wiele! Nadajesz się wręcz idealnie do dzisiejszego rozbijania łbów.}{}{5}{}{}{co, fl 137}
+{76}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{78}{Kwestionujesz zasadowatość mego pięknosłówstwa?}{Kwestionujesz zasadowatość mego pięknosłówstwa?}{}{}{}{}
+{79}{Nie, skądże. A co się tyczy przeprawy przez most...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{80}{A co z twoimi budzącymi grozę przyjaciółmi? Gdzie ich poznałeś?}{}{5}{}{70}{}
+{81}{Niemądry. Chyba ciężko o bardziej adekwatne imię...}{}{5}{lf1 0}{50}{lf1 1}
+{82}{Wróćmy do spraw pilniejszej natury...}{}{5}{}{26}{}
+{86}{A, tak, most... To już nieco inna sprawa. Widzisz... Ja i moi przyjaciele odkryliśmy, jak wielce koparzystne może się okazać pobieranie od poddróżnych niewielkich opłat za przekraczanie mostu. Dzięki temu mamy pewność, że będziemy mieć dość funduszy, które by zaspokoiły nasze bezyderaty.}{A, tak, most... To już nieco inna sprawa. Widzisz... Ja i moi przyjaciele odkryliśmy, jak wielce koparzystne może się okazać pobieranie od poddróżnych niewielkich opłat za przekraczanie mostu. Dzięki temu mamy pewność, że będziemy mieć dość funduszy, które by zaspokoiły nasze bezyderaty.}{}{}{}{gf2363 1}
+{87}{Ależ oczywiście. W pełni to rozumiem. Ile wynosi opłata?}{}{5}{}{96}{}
+{88}{Może znaleźlibyśmy jakiś sposób na obejście tej opłaty?}{}{5}{qu1032 2}{127}{}
+{89}{Może znaleźlibyśmy jakiś sposób na obejście tej opłaty?}{}{5}{qb1032 1}{107}{}
+{90}{Hmm. Sądzę, że mogę cię jakoś przekonać, byś zmienił zdanie...}{}{5}{ps 4}{151}{}
+{91}{Hmm. Sądzę, że mogę cię jakoś przekonać, byś zmienił zdanie...}{}{5}{ps -3}{144}{}
+{92}{Bez wątpienia o wiele łatwiej byłoby po prostu was wszystkich zabić.}{}{5}{}{}{co, fl 131}
+{93}{E:}{}{5}{}{0}{}
+{96}{Mikrokosmiczna sumka... jedynie 1000 sztuk złota! To nic dla kogoś tak obytego w podróżach jak ty!}{Mikrokosmiczna sumka... jedynie 1000 sztuk złota! To nic dla kogoś tak obytego w podróżach jak ty!}{}{}{}{lf4 1, lf3 0}
+{97}{Trochę drogo, ale interes to interes. Proszę...}{}{5}{$$1000}{139}{$$ -1000}
+{98}{Wrócę tu później, gdy już uzbieram odpowiednią kwotę.}{}{5}{$$-999}{}{fl 133}
+{99}{Może znaleźlibyśmy jakiś sposób na obejście tej opłaty?}{}{5}{qu1032 2}{127}{}
+{100}{Być może da się jakoś obejść tę opłatę?}{}{5}{qb1032 1}{107}{}
+{101}{Hmm. Sądzę, że mogę cię jakoś przekonać, byś zmienił zdanie...}{}{5}{ps 4}{151}{}
+{102}{Hmm. Sądzę, że mogę cię jakoś przekonać, byś zmienił zdanie...}{}{5}{ps -3}{144}{}
+{103}{Wolę zaoszczędzić tę opłatę i nadziać was wszystkich na ostrze.}{}{5}{}{}{co, fl 137}
+{104}{E:}{}{5}{}{0}{}
+{107}{Kto wie, kto wie... Być może jest coś, co mógłbyś dla mnie zrobić. Wygląda na to, że moja reputacja w mieście uległa gwałtownej augmentacji... Mam pewne problemy z miejscowym posterunkowym, a zwłaszcza z jego, eeee... permanentną atencją...}{Kto wie, kto wie... Być może jest coś, co mogłabyś dla mnie zrobić. Wygląda na to, że moja reputacja w mieście uległa gwałtownej augmentacji... Mam pewne problemy z miejscowym posterunkowym, a zwłaszcza z jego, eeee... permanentną atencją...}{}{}{}{}
+{108}{Rozumiem. Co mogę dla ciebie zrobić?}{}{5}{}{112}{}
+{109}{Powiedziałbym, że sam będziesz potrzebował opieki chirurga.}{}{5}{}{}{co, fl 137}
+{110}{E:}{}{5}{}{0}{}
+{112}{Miejscowi jakoś nie są zbyt kontent z opłaty, którą tu pobieram... Zebrali się wspólnie i zaczęli przygotowania do budowy drugiego mostu, na południe stąd. Gdyby ci się jakoś udało dokonać inhabitacji ich planów, potrafiłbym to odpowiednio docenić... Może zostałbyś nawet honoratywnym członkiem naszej grupy... }{Miejscowi jakoś nie są zbyt kontent z opłaty, którą tu pobieram... Zebrali się wspólnie i zaczęli przygotowania do budowy drugiego mostu, na południe stąd. Gdyby ci się jakoś udało dokonać inhabitacji ich planów, potrafiłbym to odpowiednio docenić... Może zostałabyś nawet honoratywną członkinią naszej grupy... }{}{}{}{}
+{113}{A jak mam dokonać tej, Hmm, INHIBICJI ich planów?}{}{5}{}{119}{}
+{114}{Chyba lepiej będzie, jeśli uiszczę tę opłatę... Ile to było?}{}{5}{}{96}{}
+{115}{Chyba mam większą ochotę zobaczyć cię wypatroszonego...}{}{5}{}{}{co, fl 131}
+{116}{E:}{}{5}{}{0}{}
+{119}{Do Zamglonych Wzgórz dotarła niedawno dostawa materiałów budowlanych... drewno i tym podobne. Leżą tuż przy moście. Jeśli tylko je zniszczysz, zwolnię cię z opłaty...}{Do Zamglonych Wzgórz dotarła niedawno dostawa materiałów budowlanych... drewno i tym podobne. Leżą tuż przy moście. Jeśli tylko je zniszczysz, zwolnię cię z opłaty...}{}{}{}{qu1033 1}
+{120}{Dobrze. Wrócę, gdy się już z tym uporam.}{}{5}{gf1014 0}{0}{lf5 1, qu1033 2}
+{121}{Już po sprawie.}{}{5}{gf1014 1}{302}{}
+{122}{Chyba jednak uiszczę tę opłatę. Ile to miało być?}{}{5}{}{96}{}
+{123}{Godna uwagi propozycja. Poćwiczę sobie na tobie.}{}{5}{}{}{co, fl 137}
+{124}{E:}{}{5}{}{0}{}
+{127}{Pewnie tak... gdybym nie wiedział, że jesteś w respiracji z posterunkowym. Lepiej stąd teraz odejdź, bo moi towarzysze poślą cię do rzeki przywiązanego do cięższego końca kamienia młyńskiego...}{Pewnie tak... gdybym nie wiedział, że jesteś w respiracji z posterunkowym. Lepiej stąd teraz odejdź, bo moi towarzysze poślą cię do rzeki przywiązaną do cięższego końca kamienia młyńskiego...}{}{}{}{}
+{128}{Rozumiem. Zostawię was w takim razie samych.}{}{5}{}{0}{}
+{129}{Grrrr... Jesteśmy w KONSPIRACJI, ty idioto do sześcianu.}{}{5}{}{}{co, fl 131}
+{131}{Ośmielasz się szydzić z Lukana Niemądrego? Czeka cię ekskrucjacyjnie bolesna śmierć! Atakujcie!}{Ośmielasz się szydzić z Lukana Niemądrego? Czeka cię ekskrucjacyjnie bolesna śmierć! Atakujcie!}{}{}{}{}
+{133}{Będę na ciebie czekał z niecierpliwością...}{Będę na ciebie czekał z niecierpliwością...}{}{}{}{}
+{135}{No? Zamiast mi tu marudzić, zrób, co masz zrobić! Jeśli posterunkowy zorientuje się, że się tu kręcisz, stanie się bardzo podejrznięty! Pospiesz się!}{No? Zamiast mi tu marudzić, zrób, co masz zrobić! Jeśli posterunkowy zorientuje się, że się tu kręcisz, stanie się bardzo podejrznięty! Pospiesz się!}{}{}{}{}
+{137}{Popełniłeś wysoce niestrawny błąd, mój drogi. Zostawiam cię twemu losowi. Atakujcie!}{Popełniłaś wysoce niestrawny błąd, moja droga. Zostawiam cię twemu losowi. Atakujcie!}{}{}{}{}
+{139}{Dziękuję. Dokonałeś zdecydowanie adekwatnego wyboru, mój drogi... Możesz przejść. Proszę, weź ten klucz... [Wręcza ci klucz.]}{Dziękuję. Dokonałaś zdecydowanie adekwatnego wyboru, moja droga... Możesz przejść. Proszę, weź ten klucz... [Wręcza ci klucz.]}{}{}{}{lf2 1, in -4402}
+{140}{Interesy z tobą to czysta przyjemność...}{}{5}{}{0}{}
+{142}{A, tak... Możesz przechodzić, kiedy tylko zechcesz...}{A, tak... Możesz przechodzić, kiedy tylko zechcesz...}{}{}{}{}
+{144}{Szczerze w to wątpię, mój drogi.}{Szczerze w to wątpię, moja droga.}{}{}{}{}
+{145}{Chyba nie. Może jednak uiszczę tę opłatę. Ile wynosi?}{}{5}{}{96}{}
+{146}{Nie dałoby się jakoś obejść tej opłaty?}{}{5}{qu1032 2}{127}{}
+{147}{Nie dałoby się jakoś obejść tej opłaty?}{}{5}{qb1032 1}{107}{}
+{148}{Dokonajmy pewnej symplifikacji. Zamiast tego po prostu cię zabiję.}{}{5}{}{}{co, fl 137}
+{149}{E:}{}{5}{}{0}{}
+{151}{Doprawdy? A cóż takiego mógłbyś mi powiedzieć, co by mnie skłoniło do tego, bym zmienił moje zdanie i zrezygnował z opłaty?}{Doprawdy? A cóż takiego mogłabyś mi powiedzieć, co by mnie skłoniło do tego, bym zmienił moje zdanie i zrezygnował z opłaty?}{}{}{}{}
+{152}{Eeee... Też się zajmuję złodziejskim rzemiosłem. Jest więc coś, co nas łączy.}{}{5}{}{156}{}
+{153}{Zastanówmy się... jeśli się nie odsuniesz, przestaniesz oddychać.}{}{5}{}{}{co, fl 137}
+{154}{E:}{}{5}{}{0}{}
+{156}{To prawda? Nie wyglądasz mi na kogoś takiego. Dałbym głowę, że jesteś jakimś turystą albo arystokratą. Nie przypominasz mi tych degenerałów, z którymi z reguły trzymam... Lepiej chyba będzie, jeśli nam jednak zapłacisz.}{To prawda? Nie wyglądasz mi na kogoś takiego. Dałbym głowę, że jesteś jakąś turystką albo arystokratką. Nie przypominasz mi tych degenerałów, z którymi z reguły trzymam... Lepiej chyba będzie, jeśli nam jednak zapłacisz.}{}{}{}{}
+{157}{To takie moje przebranie. Udaję kogoś, kto pochodzi z innych stron...}{}{5}{}{162}{lc1 0}
+{158}{Widać dawno już nie spotkałeś PRAWDZIWEGO złodzieja.}{}{5}{}{232}{}
+{159}{Chyba masz rację. Ile to w sumie było?}{}{5}{}{290}{}
+{160}{Przykro mi... najwyraźniej moja ocena twojej spostrzegawczości była zbyt wysoka.}{}{5}{}{286}{}
+{161}{E:}{}{5}{}{0}{}
+{162}{Być może... Nosisz doprawdy deskrypcjooporne ubranie. Hmm. Jeśli jesteś złodziejem, to co ty TU robisz?}{Być może... Nosisz doprawdy deskrypcjooporne ubranie. Hmm. Jeśli jesteś złodziejką, to co ty TU robisz?}{}{}{}{}
+{163}{Mogę cię o to samo zapytać, mój hiperciekawski przyjacielu. }{}{5}{}{238}{}
+{164}{Plotki się szybko roznoszą... Wiesz, jak z tym bywa...}{}{5}{}{168}{}
+{165}{No cóż, przecież nie jest tak, jakby nie było tu teraz żadnych złodziei.}{}{5}{}{280}{}
+{166}{E:}{}{5}{}{0}{}
+{168}{Och! Dowiedziałeś się o nas poprzez Gildię Złodziei! Czyż to nie cudowne?! Zawsze wiedziałem, że prędzej czy później o nas usłyszą!}{Och! Dowiedziałaś się o nas poprzez Gildię Złodziei! Czyż to nie cudowne?! Zawsze wiedziałem, że prędzej czy później o nas usłyszą!}{}{}{}{gf2121 1}
+{169}{Co to za Gildia Złodziei?}{}{5}{}{244}{}
+{170}{Ależ oczywiście... A któż nie słyszał o waszej nieudolności?}{}{5}{}{280}{}
+{171}{Taaaa... Gildia Złodziei. Oczywiście. To oni mnie tu przysłali.}{}{5}{}{174}{}
+{172}{E:}{}{5}{}{0}{}
+{174}{Doprawdy? Cudownie! Dla której organizacji pracujesz? Tej z Tarantu? Z Kaladonu?}{Doprawdy? Cudownie! Dla której organizacji pracujesz? Tej z Tarantu? Z Kaladonu?}{}{}{}{}
+{175}{W chwili obecnej, hmmm, reprezentuję jedynie mą osobę...}{}{5}{}{280}{}
+{176}{Tej z Tarantu, oczywiście. Nikt nie jest tak na bieżąco jak my.}{}{5}{}{180}{}
+{177}{Mógłbyś mi co nieco powiedzieć o tych organizacjach?}{}{5}{}{250}{}
+{178}{E:}{}{5}{}{0}{}
+{180}{Wiedziałem! Byłem przekonany, że Gildia Złodziei w Tarancie, jeśli potarotyzujemy Zamglone Wzgórza dostatecznie długo, w końcu się o nas dowie! Idą lepsze czasy, chłopcy! Będziemy sławni!}{Wiedziałem! Byłem przekonany, że Gildia Złodziei w Tarancie, jeśli potarotyzujemy Zamglone Wzgórza dostatecznie długo, w końcu się o nas dowie! Idą lepsze czasy, chłopcy! Będziemy sławni!}{}{}{}{}
+{181}{Wierz mi, że to wasze TERRORYZOWANIE nie przeszło bez echa...}{}{5}{}{186}{}
+{182}{Zwolnij co nieco... Jak na razie trochę licho wam tu idzie...}{}{5}{}{255}{}
+{183}{E:}{}{5}{}{0}{}
+{186}{Oczywiście, że nie! Wiem, że Gildia Złodziei wszystko widzi... i pilnowałem, żeby nie wejść tu nikomu w drogę. Wiem, że Gildia BARDZO dba o to, by jej członkowie nie wkraczali na cudze terytoria.}{Oczywiście, że nie! Wiem, że Gildia Złodziei wszystko widzi... i pilnowałem, żeby nie wejść tu nikomu w drogę. Wiem, że Gildia BARDZO dba o to, by jej członkowie nie wkraczali na cudze terytoria.}{}{}{}{}
+{187}{Oczywiście... Aha! Nasz PRZYWÓDCA chce wiedzieć, jak się mają sprawy...}{}{5}{}{260}{}
+{188}{Eeee, ten, no, szef udzielił wam osobistej pochwały za trudy, jakich się podejmujecie.}{}{5}{}{260}{}
+{189}{Tak. Prawdę mówiąc, jestem tu właśnie z tego powodu...}{}{5}{}{192}{}
+{190}{E:}{}{5}{}{0}{}
+{192}{Co?! Tylko nie to! Wkroczyliśmy na czyjeś terytorium, tak? Wierz mi, mój drogi, nie zrobiliśmy tego intencjonacyjnie! Musisz dać wiarę mym słowom!}{Co?! Tylko nie to! Wkroczyliśmy na czyjeś terytorium, tak? Wierz mi, moja droga, nie zrobiliśmy tego intencjonacyjnie! Musisz dać wiarę mym słowom!}{}{}{}{}
+{193}{Hmm. Czy ja wiem...}{}{5}{}{198}{}
+{198}{Nie! Proszę... Musisz powiedzieć tym z Gildii Złodziei, że nie zdawaliśmy sobie sprawy z tego, iż ktoś jeszcze działa na tych peryfuriach! Nawet by nam PRZEZ MYŚL nie przeszło, że moglibyśmy wejść komuś w paradę!}{Nie! Proszę... Musisz powiedzieć tym z Gildii Złodziei, że nie zdawaliśmy sobie sprawy z tego, iż ktoś jeszcze działa na tych peryfuriach! Nawet by nam PRZEZ MYŚL nie przeszło, że moglibyśmy wejść komuś w paradę!}{}{}{}{}
+{199}{Znasz zasady. Gdzie posiałeś swój kodeks?}{}{5}{}{265}{}
+{200}{Niech ci będzie, Lukanie. Wierzę ci. Fakt jednak pozostaje faktem.}{}{5}{}{204}{}
+{201}{E:}{}{5}{}{0}{}
+{204}{T-t-t-tak... a-a-ale na pewno da się coś z tym zrobić, prawda? Możemy stąd natychmiast odejść! Nikt nawet się nie dowie! A ty mógłbyś powiedzieć Gildii Złodziei, że Lukan jest człowiekiem szanującym władzę...}{T-t-t-tak... a-a-ale na pewno da się coś z tym zrobić, prawda? Możemy stąd natychmiast odejść! Nikt nawet się nie dowie! A ty mogłabyś powiedzieć Gildii Złodziei, że Lukan jest człowiekiem szanującym władzę...}{}{}{}{}
+{205}{Muszę się w tej sprawie skonsultować z tą, no... Radą Złodziei.}{}{5}{}{270}{}
+{206}{Tak, być może da się coś zrobić. Wypłata odszkodowania, te sprawy...}{}{5}{}{210}{}
+{207}{E:}{}{5}{}{0}{}
+{210}{Ależ oczywiście. Zapłacimy taką sumę, jaką Gildia Złodziei uzna za stosowną! Sporo już uzbierałem w Zamglonych Wzgórzach. Taaaak! Po prostu zapłacimy ci tyle, ile uznasz za właściwe i się stąd ulotnimy!}{Ależ oczywiście. Zapłacimy taką sumę, jaką Gildia Złodziei uzna za słuszną! Sporo już uzbierałem w Zamglonych Wzgórzach. Taaaak! Po prostu zapłacimy ci tyle, ile uznasz za właściwe i się stąd ulotnimy! }{}{}{}{}
+{211}{Wiesz... Eeee... Członkowie Gildii Złodziei będą musieli poddać to pod głosowanie...}{}{5}{}{275}{}
+{212}{To chyba dobry układ. To będzie, powiedzmy, 200 sztuk złota.}{}{5}{}{216}{}
+{213}{E:}{}{5}{}{0}{}
+{216}{Niech będzie 200! [Wręcza ci pieniądze.] Och, stokrotne dzięki! Proszę, jak już wrócisz do Gildii w Tarancie, przekaż im w mym imieniu pokarzające przeprosiny. Szlag by nas chyba trafił, jakbyśmy stracili możliwość przyszłego członkostwa...}{Niech będzie 200! [Wręcza ci pieniądze.] Och, stokrotne dzięki! Proszę, jak już wrócisz do Gildii w Tarancie, przekaż im w mym imieniu pokarzające przeprosiny. Szlag by nas chyba trafił, jakbyśmy stracili możliwość przyszłego członkostwa...}{}{}{}{$$200}
+{217}{Sądzę, że te pieniądze - choć pewnie nie od razu - przywrócą wam dobre imię...}{}{5}{}{222}{}
+{222}{Bogom niech będą dzięki, że zechcieli zesłać nam kogoś tak cierpliwego i wyrozumiałego, jak ty. Teraz już stąd znikniemy! Nie będziemy już nękać Zamglonych Wzgórz! Proszę... W ramach podziękowania przyjmij ten klucz otwierający bramę przy moście... [Wręcza ci klucz]}{Bogom niech będą dzięki, że zechcieli zesłać nam kogoś tak cierpliwego i wyrozumiałego, jak ty. Teraz już stąd znikniemy! Nie będziemy już nękać Zamglonych Wzgórz! Proszę... W ramach podziękowania przyjmij ten klucz otwierający bramę przy moście... [Wręcza ci klucz]}{}{}{}{gf1015 1, xp 1, in -4402}
+{223}{Nie musicie się spieszyć... ale jeśli wrócę, nie chcę was tu widzieć.}{}{5}{}{228}{lf11 1}
+{228}{Jasne! Żegnaj, miły panie! Stanowisz świadectwo ogromnej czujności i wojeryzmu Gildii Złodziei!}{Jasne! Żegnaj, miła pani! Stanowisz świadectwo ogromnej czujności i wojeryzmu Gildii Złodziei!}{}{}{}{mm 1, ru 2186, fp, lf8 1}
+{229}{Dziękuję... Chyba. Życzę miłego dnia, Lukanie.}{}{5}{}{-3}{}
+{232}{Doprawdy? Jakbyś to TY wiedział, czego szukać! Sądzę, że nasza konwersacja szybko zbliża się do konkluzji... po prostu uiść mi opłatę...}{Doprawdy? Jakbyś to TY wiedziała, czego szukać! Sądzę, że nasza konwersacja szybko zbliża się do konkluzji... po prostu uiść mi opłatę...}{}{}{}{}
+{233}{Wybacz mi mą bezczelność. To takie moje PRZEBRANIE...}{}{5}{}{162}{lc1 1}
+{234}{Dobra. Ile to miało być?}{}{5}{}{290}{}
+{235}{Wygląda na to, że jednak poważnie przeceniam twoje możliwości.}{}{5}{}{280}{}
+{236}{E:}{}{5}{}{0}{}
+{238}{To ja tu przeprowadzam inkwizycje, mój drogi! W taki sposób narażasz się tylko na wyższą opłatę...}{To ja tu przeprowadzam inkwizycje, moja droga! W taki sposób narażasz się tylko na wyższą opłatę...}{}{}{}{}
+{239}{Nie, moment! Plotki się szybko roznoszą... Ktoś mi, hmm, doniósł, że tu jesteście...}{}{5}{lc1 0}{168}{lc1 1}
+{240}{Nie, moment! Plotki się szybko roznoszą... Ktoś mi, hmm, doniósł, że tu jesteście...}{}{5}{lc1 1}{280}{}
+{241}{Dobra. Ile to miało być?}{}{5}{}{290}{}
+{242}{Pytasz o coś, co nie jest przeznaczone dla twoich uszu, Niemądry.}{}{5}{}{280}{}
+{243}{E:}{}{5}{}{0}{}
+{244}{Pytasz, czym jest Gildia Złodziei? To jasne jak słońce, że nie masz W OGÓLE pojęcia, o czym mówisz...}{Pytasz, czym jest Gildia Złodziei? To jasne jak słońce, że nie masz W OGÓLE pojęcia, o czym mówisz...}{}{}{}{}
+{245}{Nie, to tylko taki sprawdzian. Gildia... Przecież to właśnie oni mnie tu przysłali.}{}{5}{lc1 0}{174}{lc1 1}
+{246}{Nie, to tylko taki sprawdzian. Gildia... Przecież to właśnie oni mnie tu przysłali.}{}{5}{lc1 1}{280}{}
+{247}{E:}{}{5}{}{}{}
+{250}{A po co ktoś taki jak ty potrzebuje, żebym to JA opowiadał ci o Gildii Złodziei i jej organizacjach? Być może wiesz mniej, niż próbujesz dać do zrozumienia...}{A po co ktoś taki jak ty potrzebuje, żebym to JA opowiadał ci o Gildii Złodziei i jej organizacjach? Być może wiesz mniej, niż próbujesz dać do zrozumienia...}{}{}{}{}
+{251}{Nie, nie... Tarancka Gildia Złodziei pilnie cię obserwuje...}{}{5}{lc1 0}{180}{lc1 1}
+{252}{Nie, nie... Tarancka Gildia Złodziei pilnie cię obserwuje...}{}{5}{lc1 1}{280}{}
+{253}{E:}{}{5}{}{0}{}
+{255}{Licho? Licho?! Jak śmiesz! Jestem Lukan Niemądry! Zapłacisz podwójną stawkę!}{Licho? Licho?! Jak śmiesz! Jestem Lukan Niemądry! Zapłacisz podwójną stawkę!}{}{}{}{}
+{256}{Trzymaj na wodzy swe emocje. Twoje starania NIE PRZESZŁY bez echa...}{}{5}{lc1 0}{186}{lc1 1}
+{257}{Trzymaj na wodzy swe emocje. Twoje starania NIE PRZESZŁY bez echa...}{}{5}{lc1 1}{280}{}
+{258}{E:}{}{5}{}{0}{}
+{260}{Chwila, chwila... Wszyscy wiedzą, że w Gildii Złodziei nie ma przywódcy w dosłownym tego słowa znaczeniu... O CZYM ty w ogóle mówisz?}{Chwila, chwila... Wszyscy wiedzą, że w Gildii Złodziei nie ma przywódcy w dosłownym tego słowa znaczeniu... O CZYM ty w ogóle mówisz?}{}{}{}{}
+{261}{No, jeden test zdałeś. Niestety, drugi oblałeś.}{}{5}{lc1 0}{192}{lc1 1}
+{262}{No, jeden test zdałeś. Niestety, drugi oblałeś.}{}{5}{lc1 1}{280}{}
+{263}{E:}{}{5}{}{0}{}
+{265}{Kodeks? Gildia Złodziei nie ma żadnego kodeksu... Zastanawiam się, czy jesteś tym, za kogo się podajesz...}{Kodeks? Gildia Złodziei nie ma żadnego kodeksu... Zastanawiam się, czy jesteś tą, za którą się podajesz...}{}{}{}{}
+{266}{To pewne, eeee, novum... ale to nie zmienia tego, co tu zrobiliście.}{}{5}{lc1 0}{204}{lc1 1}
+{267}{To pewne, eeee, novum... ale to nie zmienia tego, co tu zrobiliście.}{}{5}{lc1 1}{280}{}
+{268}{E:}{}{5}{}{0}{}
+{270}{Rada? Na mózg ci padło? W Gildii Złodziei nie ma żadnej władzy centralnej! To sprzeczne z ich podstawowymi założeniami... Kim ty w ogóle jesteś?}{Rada? Na mózg ci padło? W Gildii Złodziei nie ma żadnej władzy centralnej! To sprzeczne z ich podstawowymi założeniami... Kim ty w ogóle jesteś?}{}{}{}{}
+{271}{Milcz, bufonie! Popełniłeś błąd, za który przyjdzie ci teraz zapłacić!}{}{5}{lc1 0}{210}{lc1 1}
+{272}{Milcz, bufonie! Popełniłeś błąd, za który przyjdzie ci teraz zapłacić!}{}{5}{lc1 1}{280}{}
+{273}{E:}{}{5}{}{0}{}
+{275}{Głosowanie? A kto niby miałby głosować? Z tego, co wiem, Gildia Złodziei nigdy jeszcze nie zwołała żadnego KONSORCJUM. Wyglądasz mi na zwykłego oszusta...}{Głosowanie? A kto niby miałby głosować? Z tego, co wiem, Gildia Złodziei nigdy jeszcze nie zwołała żadnego KONSORCJUM. Wyglądasz mi na zwykłą oszustkę...}{}{}{}{}
+{276}{Mówi się KONSYLIUM, głupcze. Dobra, masz zapłacić 200 monet.}{}{5}{lc1 0}{216}{lc1 1}
+{277}{Mówi się KONSYLIUM, głupcze. Dobra, masz zapłacić 200 monet.}{}{5}{lc1 1}{280}{}
+{278}{E:}{}{5}{}{0}{}
+{280}{Przykro mi, mój drogi. Nie jestem już przekonany, że jesteś tym, za kogo się podajesz. A skoro próbowałeś mnie zwieść swymi obłymi słówkami, twoja opłata wzrosła do 1100 sztuk złota.}{Przykro mi, moja droga. Nie jestem już przekonany, że jesteś tą, za którą się podajesz. A skoro próbowałaś mnie zwieść swymi obłymi słówkami, twoja opłata wzrosła do 1100 sztuk złota.}{}{}{}{lf3 1, lf4 0}
+{281}{Dobrze, zapłacę, żeby mieć w końcu święty spokój. Oto cała kwota.}{}{5}{$$1100}{139}{$$ -1100}
+{282}{OBŁUDNYMI, ty cholerny, osłogłowy idioto!}{}{5}{$$-1099}{}{co, fl 131}
+{283}{Dobrze. Wrócę, gdy już uzbieram odpowiednią kwotę. }{}{5}{}{}{}
+{284}{E:}{}{5}{}{}{}
+{286}{Nie podoba mi się twój ton, przybyszu. Lepiej chyba będzie, jeśli skupimy się na kwocie, jaką MASZ mi zapłacić.}{Nie podoba mi się twój ton, przybyszko. Może lepiej porozmawiamy o opłacie, którą MASZ mi uiścić.}{}{}{}{}
+{287}{Dobrze, zapłacę, żeby mieć w końcu święty spokój. Ile to było?}{}{5}{}{290}{}
+{288}{Nie sądzę. Upuszczę ci zamiast tego nieco krwi...}{}{5}{}{}{co, fl 131}
+{290}{Opłata wynosi 1000 monet. Ani mniej, ani więcej. }{Opłata wynosi 1000 monet. Ani mniej, ani więcej. }{}{}{}{lf4 1, lf3 0}
+{291}{Dobra. Bierz te pieniądze.}{}{5}{$$1000}{139}{$$-1000}
+{292}{Dobra. Wrócę, gdy już uzbieram odpowiednią kwotę.}{}{5}{$$-999}{0}{}
+{293}{Nie podoba mi się ta kwota... A ty jeszcze mniej. Szykuj się na śmierć.}{}{5}{}{}{co, fl 131}
+{294}{E:}{}{5}{}{0}{}
+{296}{Opłata wynosi 1100 monet. Ani mniej, ani więcej. }{Opłata wynosi 1100 monet. Ani mniej, ani więcej. }{}{}{}{lf3 1, lf4 0}
+{297}{Dobra. Bierz te pieniądze.}{}{5}{$$1100}{139}{$$-1100}
+{298}{Dobra. Wrócę, gdy już uzbieram odpowiednią kwotę.}{}{5}{$$-1099}{0}{}
+{299}{Nie podoba mi się ta kwota... A ty jeszcze mniej. Szykuj się na śmierć.}{}{5}{}{}{co, fl 131}
+{300}{E:}{}{5}{}{0}{}
+{302}{Doprawdy? Cudownie! Cóż za fortowny zbieg okoliczności! Przeogromne dzięki. Możesz przechodzić przez most, kiedy tylko zechcesz! [Wręcza ci klucz.] Mógłby być z ciebie niezły złodziej, przyjacielu. I być może dysponuję informacjami, które by ci mogły pomóc zostać złodziejem, jeśli cię to interesuje...}{Doprawdy? Cudownie! Cóż za fortowny zbieg okoliczności! Przeogromne dzięki. Możesz przechodzić przez most, kiedy tylko zechcesz! [Wręcza ci klucz.] Mogłaby być z pani niezła złodziejka. I być może dysponuję informacjami, które by ci mogły pomóc zostać złodziejką, jeśli cię to interesuje...}{}{}{}{qu1033 4, in -4402}
+{303}{Chętnie posłucham, co masz mi w tej materii do powiedzenia.}{}{5}{}{307}{}
+{304}{Dzięki, Lukanie, ale czas mi już ruszać w drogę.}{}{5}{}{0}{}
+{307}{Cóż, nie jestem całkiem pewien, dokąd zmierzasz, ale niemal każda większa metroglodyta powinna mieć to, co znający się na rzeczy zwą... Gildią Złodziei. }{Cóż, nie jestem całkiem pewien, dokąd zmierzasz, ale niemal każda większa metroglodyta powinna mieć to, co znający się na rzeczy zwą... Gildią Złodziei. }{}{}{}{gf 2121 1}
+{308}{Czym dokładnie się ona zajmuje?}{}{5}{}{311}{}
+{309}{Sądzę, że dość już mi powiedziałeś. Pójdę już.}{}{5}{}{0}{}
+{311}{Gildia ta to organizacja zrzeszająca grupki złodziei ze wszystkich zakątków kontyngentu. Każda z nich wie o dostępnych zadaniach i dba, by dwóch złodziei nie wykonywało jednocześnie tego samego zadania...}{Gildia ta to organizacja zrzeszająca grupki złodziei ze wszystkich zakątków kontyngentu. Każda z nich wie o dostępnych zadaniach i dba, by dwóch złodziei nie wykonywało jednocześnie tego samego zadania...}{}{}{}{}
+{312}{Z każdego zakątka KONTYNENTU, ta? Wygląda na bardzo złożoną organizację.}{}{5}{}{315}{}
+{313}{E:}{}{5}{}{0}{}
+{315}{Bardzo. I niezwykle tajną. Nie rozmawiają z każdym, kto im się napatoczy. Trzeba to załatwić dyskretnie i cicho... Wiesz, tak, jak to robią złodzieje.}{Bardzo. I niezwykle tajną. Nie rozmawiają z każdym, kto im się napatoczy. Trzeba to załatwić dyskretnie i cicho... Wiesz, tak, jak to robią złodzieje.}{}{}{}{}
+{316}{Lukanie! Właśnie powiedziałeś zdanie, w którym nie było ani jednego błędu!}{}{5}{}{318}{}
+{318}{Co przez to rozumiesz?}{Co przez to rozumiesz?}{}{}{}{}
+{319}{Nieważne. Kontynuuj...}{}{5}{}{321}{}
+{321}{W każdym razie jeśli się udasz do Tarantu bądź innego większego miasta, wystarczy, że nieco popytasz w karczmie, a powinno to przynieść doprawdy błyskoczące efekty... }{W każdym razie jeśli się udasz do Tarantu bądź innego większego miasta, wystarczy, że nieco popytasz w karczmie, a powinno to przynieść doprawdy błyskoczące efekty... }{}{}{}{ru 2185}
+{322}{Dziękuję. Jesteś nie tylko dżentelmenem, ale i niezwykle mądrą osobą... Do widzenia.}{}{5}{}{0}{}
+{326}{Na bogi! Wszystko wskazuje na to, że ten człowiek jest umysłowo retardowany! Ach, jakież traumaturgiczne przeżycia musiały go spotkać z powodu braku intelektu. Nawet Lukana Niemądrego ogarnia żal!}{Na bogi! Wszystko wskazuje na to, że ta zacna niewiasta jest umysłowo retardowana! Ach, jakież traumaturgiczne przeżycia musiały ją spotkać z powodu braku intelektu. Nawet Lukana Niemądrego ogarnia żal!}{}{}{}{}
+{327}{Eeee... Co? Ja mieć kilka pytań, człowiek co śmiesznie mówić!}{}{-4}{}{329}{}
+{329}{[Wzdycha]. Mów, mów, mój prościutki interlokatorze...}{[Wzdycha]. Mów, mów, ma prościutka interlokatorko...}{}{}{}{}
+{330}{Ja chcieć przejść most.}{}{-4}{lf7 0, qb1033 3, lf9 0}{337}{}
+{331}{Ja zniszczyć materiały na most!}{}{-4}{qu1033 2, gf1014 1}{363}{}
+{332}{Ja jeszcze nie zniszczyć materiały na most...}{}{-4}{qu1033 2, gf1014 0}{373}{}
+{333}{Ja przynieść pieniądze! Zapłacić opłata! Ty brać...}{}{-4}{$$1000, qb1033 3, lf6 1, lf9 0}{370}{$$-1000, lf9 1}
+{334}{Ja iść.}{}{-4}{}{0}{}
+{337}{Przykro mi, mój tępawy przyjacielu, ale nie mogę robić żadnych uskąpstw, nawet wobec ciebie w twym opłakanym stanie... Musisz uiścić opłatę...}{Przykro mi, moja tępawa przyjaciółko, ale nie mogę robić żadnych uskąpstw, nawet wobec ciebie w twym opłakanym stanie... Musisz uiścić opłatę...}{}{}{}{gf2363 1}
+{338}{Uuu-sss-komp-stwa? Co ty mówić?}{}{-4}{}{342}{}
+{339}{Ja nie płacić. Ja wam rozbić łby!}{}{-4}{}{}{co, fl 368}
+{340}{Ja mieć dość. Ja stąd iść.}{}{-4}{}{0}{}
+{342}{To przykre, gdy ktoś dysponuje tak niewielką leksykografią, jak ty. PIENIĄDZE... Masz mi przynieść pieniądze!}{To przykre, gdy ktoś dysponuje tak niewielką leksykografią, jak ty. PIENIĄDZE... Masz mi przynieść pieniądze!}{}{}{}{}
+{343}{Ile? Ile pieniądze?}{}{-4}{}{349}{}
+{344}{Ja nie chcieć płacić. Ja móc dla ty coś zrobić?}{}{-4}{qu 1032 2}{375}{}
+{345}{Ja nie chcieć płacić. Ja móc dla ty coś zrobić?}{}{-4}{qb1032 1}{357}{}
+{346}{Twoje gadanie mnie wkurzać. Ja cię uciszyć na dobre... zabić cię.}{}{-4}{}{}{co, fl 368}
+{347}{Ja już iść.}{}{-4}{}{0}{}
+{349}{Niedużo... Jedynie 1000 sztuk złota.}{Niedużo... Jedynie 1000 sztuk złota.}{}{}{}{lf6 1}
+{350}{Doobra. Ja płacić i iść.}{}{-4}{$$1000}{370}{$$-1000}
+{351}{Uch... Ja wrócić kiedy ja mieć pieniądze...}{}{-4}{$$-999}{}{fl 366}
+{352}{Ja nie chcieć płacić. Ja móc dla ty coś zrobić?}{}{-4}{qu 1032 2}{375}{}
+{353}{Ja nie chcieć płacić. Ja móc dla ty coś zrobić?}{}{-4}{qb1032 1}{357}{}
+{354}{Nie. Za dużo. Hej! Ja cię zabić i zabrać TWOJE pieniądze!}{}{-4}{}{}{co, fl 368}
+{355}{Ja odchodzić.}{}{-4}{}{0}{}
+{357}{Hmm... Tak, możesz coś zrobić. Tylko jak to powiedzieć, żeby nie zamętolić twego mikroszkapowego umysłu? BUDUJĄ WIELKI NOWY MOST NA POŁUDNIE STĄD! IDŹ TAM I ZNISZCZ STERTĘ DREWNA! ŻEBY NIE MOGLI JUŻ BUDOWAĆ... JASNE?}{Hmm... Tak, możesz coś zrobić. Tylko jak to powiedzieć, żeby nie zamętolić twego mikroszkapowego umysłu? BUDUJĄ WIELKI NOWY MOST NA POŁUDNIE STĄD! IDŹ TAM I ZNISZCZ STERTĘ DREWNA! ŻEBY NIE MOGLI JUŻ BUDOWAĆ... JASNE?}{}{}{}{qu1033 1}
+{358}{Taaaak! Ja iść i zniszczyć drewno!}{}{-4}{}{}{lf7 1, qu1033 2, fl 366}
+{359}{Ty być zły człowiek. Ty mówić mądro, ale być głupi. Ja cię teraz zabić.}{}{-4}{}{}{co, fl 368}
+{360}{Ja już zniszczyć materiały na most!}{}{-4}{gf1014 1}{363}{}
+{361}{Mnie męczyć rozmowa. Ja iść się pobawić.}{}{-4}{}{0}{}
+{363}{Świetnie! Nieźle się spisałeś jak na kogoś, kto ma tak małą pojemność czaszkowiny! Możesz przechodzić, kiedy tylko zechcesz! [Wręcza ci klucz.]}{Świetnie! Nieźle się spisałaś jak na kogoś, kto ma tak małą pojemność czaszkowiny! Możesz przechodzić, kiedy tylko zechcesz! [Wręcza ci klucz.]}{}{}{}{qu1033 4, in -4402}
+{364}{Dobra! Pa pa!}{}{-4}{}{0}{}
+{366}{Dobrze... Będę czekał na twój powrót...}{Dobrze... Będę czekał na twój powrót...}{}{}{}{}
+{368}{Lukan Niemądry nie przyjmuje takich słów od żadnego mężczyzny! Zwłaszcza od takiego imbecyklicznego bufetu jak ty! Broń się, idioto!}{Lukan Niemądry nie przyjmuje takich słów od żadnej kobiety! Zwłaszcza od takiego imbecyklicznego bufetu jak ty! Broń się, idiotko!}{}{}{}{}
+{370}{Jestem ci wdzięczny za twe pośmiecenie, mój pomrocznojasny kompasie! Możesz przechodzić, kiedy tylko zechcesz! [Wręcza ci klucz.]}{Jestem ci wdzięczny za twe pośmiecenie, ma pomrocznojasna kompasko! Możesz przechodzić, kiedy tylko zechcesz! [Wręcza ci klucz.]}{}{}{}{in -4402}
+{371}{Dobra! Pa pa!}{}{-4}{}{0}{}
+{373}{Po co więc tu wróciłeś? Wynoś się, nim ten wszędobytski posterunkowy zjawi się tu i zacznie wypytywać! Nie wracaj, póki nie zniszczysz materiałów na most!}{Po co więc tu wróciłaś? Wynoś się, nim ten wszędobytski posterunkowy zjawi się tu i zacznie wypytywać! Nie wracaj, póki nie zniszczysz materiałów na most!}{}{}{}{}
+{375}{Nie, mój drogi. Jesteśmy bezboleśnie świadomi twojej konsekracji z posterunkowym. Dobrze ci radzę: uiść opłatę albo odejdź... Inaczej mogę być zmuszony poszczuć cię moimi przyjaciółmi...}{Nie, moja droga. Jesteśmy bezboleśnie świadomi twojej konsekracji z posterunkowym. Dobrze ci radzę: uiść opłatę albo odejdź... Inaczej mogę być zmuszony poszczuć cię moimi przyjaciółmi...}{}{}{}{}
+{376}{Uch... Ja przepraszać... Ile być ta opłata?}{}{-4}{}{349}{}
+{377}{Hmm. Mnie męczyć ta rozmowa. Ja ci rozbić łeb.}{}{-4}{}{}{co, fl 368}
+{383}{Lukan Niemądry, mistrz złodziejskiego fachu, nie grzeszy cierpliwością. A ty! Jak mógłbym w ogóle rozmawiać z kimś o tak jawnie podrzędokratycznym usposobieniu?}{Lukan Niemądry, mistrz złodziejskiego fachu, nie grzeszy cierpliwością. A ty! Jak mógłbym w ogóle rozmawiać z kimś o tak jawnie podrzędokratycznym usposobieniu?}{}{}{}{}
+{384}{Mistrzu Lukanie! Księciu Złodziei! Przyjmij me szczere przeprosiny!}{}{5}{}{388}{re +10}
+{385}{Podrzędokratycznym? Chyba PODRZĘDNYM, ty zakuty łbie!}{}{5}{}{}{co, fl 131}
+{386}{Przykro mi, że tak to odbierasz. Pójdę już.}{}{5}{}{0}{}
+{388}{No, widzę, że teraz mówisz nieco inaczej! Mam wrażenie, jakby twe maniery przeszły przez swoiste piergatorium! Sądzę, że jednak dam ci szansę...}{No, widzę, że teraz mówisz nieco inaczej! Mam wrażenie, jakby twe maniery przeszły przez swoiste piergatorium! Sądzę, że jednak dam ci szansę...}{}{}{}{}
+{389}{BARDZO ci dziękuję. Mogę cię o coś zapytać?}{}{5}{}{26}{}
+{400}{Panie! Raz jeszcze chcę ci podziękować za twą dobroduchotę!}{Pani! Raz jeszcze chcę ci podziękować za twą dobroduchotę!}{}{}{}{}
+

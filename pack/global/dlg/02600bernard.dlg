@@ -1,0 +1,54 @@
+
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{15}{lf1 1 }
+{3}{Przepraszam, mówiłeś do mnie?}{}{5}{re-40, ch10}{40}{re50 }
+{4}{Proszę wybaczyć moją obecność, szanowny panie. Nie chcę pana urazić.}{}{5}{re-40, ch-9}{50}{re41 }
+{5}{Jeszcze raz się tak do mnie odezwiesz, a gorzko tego pożałujesz.}{}{5}{re-40, sk2 12}{55}{ }
+{7}{W:}{}{-4}{lf1 0}{15}{lf1 1 }
+{8}{K:}{}{1}{lf1 1}{45}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Nazywam się Bernard. Pracuję tu w dokach... choć mało tu roboty.}{Nazywam się Bernard. Pracuję tu w dokach... choć mało tu roboty.}{}{}{}{ }
+{16}{Czy znajdzie się tu jakaś praca dla mnie?}{}{5}{}{25}{ }
+{17}{Czy widziałeś ostatnio księżniczkę?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{18}{Ty mieć robota?}{}{-4}{}{25}{ }
+{19}{Bernard? Jesteś synem Archibalda?}{}{5}{gf2618 1, lf10 0}{60}{lf10 1 }
+{24}{E:}{}{1}{}{0}{ }
+{25}{Głupi jesteś? Rozejrzyj się. Dernholm umiera. Nie ma tu dość pracy nawet dla mieszkańców, a co dopiero dla przyjezdnych...}{Głupia jesteś? Rozejrzyj się. Dernholm umiera. Nie ma tu dość pracy nawet dla mieszkańców, a co dopiero dla przyjezdnych...}{}{}{}{ }
+{26}{Rozumiem. Czy widziałeś ostatnio księżniczkę?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Nie, odkąd weszła na statek, kiedy to było... och, jakiś miesiąc temu. Powiedziałem kapitanowi, że jest głupcem, jeśli wypływa w taką pogodę, ale czy ktoś słucha starego Bernarda?}{Nie, odkąd weszła na statek, kiedy to było... och, jakiś miesiąc temu. Powiedziałem kapitanowi, że jest głupcem, jeśli wypływa w taką pogodę, ale czy ktoś słucha starego Bernarda?}{}{}{}{ }
+{31}{Pogoda naprawdę była taka zła?}{}{5}{}{35}{ }
+{34}{E:}{}{1}{}{0}{ }
+{35}{Najgorsza, jaką widziałem od lat, mówię ci. Cholerny głupiec. Powinien był już wrócić z Kambrii. Jeśli król się o tym dowie, nieźle mu się oberwie.}{Najgorsza, jaką widziałem od lat, mówię ci. Cholerny głupiec. Powinien był już wrócić z Kambrii. Jeśli król się o tym dowie, nieźle mu się oberwie.}{}{}{}{ }
+{36}{Dziękuję za rozmowę. Do widzenia.}{}{5}{}{0}{lf2 1 }
+{40}{Och, proszę wybaczyć. Wziąłem pana za jakiegoś przybłędę z najniższych sfer. Co mogę dla pana zrobić?}{Och, proszę wybaczyć. Wziąłem panią za jakąś ladacznicę z najniższych sfer. Co mogę dla pani zrobić?}{}{}{}{ }
+{41}{Czy mogę spytać, kim jesteś?}{}{5}{lf1 0}{15}{lf1 1 }
+{42}{K:}{}{5}{lf1 1}{45}{ }
+{44}{E:}{}{1}{}{0}{ }
+{45}{Jasne, co takiego chcesz wiedzieć?}{Jasne, co takiego chcesz wiedzieć?}{}{}{}{ }
+{46}{Czy widziałeś ostatnio księżniczkę?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{47}{Czy znajdzie się tu jakaś praca?}{}{5}{}{25}{ }
+{48}{Jesteś synem Archibalda?}{}{5}{gf2618 1, lf10 0}{60}{lf10 1 }
+{49}{E:}{}{1}{}{0}{ }
+{50}{Cóż, myślę, że jesteś w porządku. Co mogę dla ciebie zrobić?}{Cóż, myślę, że jesteś w porządku. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{51}{Czy widziałeś ostatnio księżniczkę?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{52}{Czy znajdzie się tu jakaś praca?}{}{5}{}{25}{ }
+{54}{E:}{}{1}{}{0}{ }
+{55}{Ha! Podoba mi się twoje usposobienie, naprawdę. Co mogę dla ciebie zrobić?}{Ha! Podoba mi się twoje usposobienie, naprawdę. Co mogę dla ciebie zrobić?}{}{}{}{ }
+{56}{Czy widziałeś ostatnio księżniczkę?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{57}{Czy znajdzie się tu jakaś praca?}{}{5}{}{25}{ }
+{59}{E:}{}{1}{}{0}{ }
+{60}{Tak... dlaczego pytasz?}{Tak... dlaczego pytasz?}{}{}{}{ }
+{61}{Gladys uważa, że twój ojciec może wiedzieć coś o pierścieniu.}{}{5}{}{70}{ }
+{62}{Zginął z mojej ręki. Wydawało mi się, że chciałbyś o tym wiedzieć.}{}{5}{gf2621 1}{0}{fl 110 ,co}
+{70}{Znowu to samo! Mniej więcej co miesiąc Gladys przysyła tu kogoś, kto ma spróbować odebrać mojemu ojcu ten pierścień! To naprawdę męczące. Tak się zachowują, że można by pomyśleć, że to jakieś uczniaki!}{Znowu to samo! Mniej więcej co miesiąc Gladys przysyła tu kogoś, kto ma spróbować odebrać mojemu ojcu ten pierścień! To naprawdę męczące. Tak się zachowują, że można by pomyśleć, że to jakieś uczniaki!}{}{}{}{ }
+{71}{Co masz na myśli?}{}{5}{}{80}{ }
+{80}{Jakieś dwadzieścia lat temu moja siostra i syn Gladys byli zaręczeni i mieli niedługo się pobrać. Wtedy przyszła zaraza... [Potrząsa głową smutno.] Oboje umarli, tak samo jak mąż Gladys. Ten pierścień, który zleciła ci odzyskać, to pierścionek zaręczynowy, który jej syn dał mojej siostrze.}{Jakieś dwadzieścia lat temu moja siostra i syn Gladys byli zaręczeni i mieli niedługo się pobrać. Wtedy przyszła zaraza... [Potrząsa głową smutno.] Oboje umarli, tak samo jak mąż Gladys. Ten pierścień, który zleciła ci odzyskać, to pierścionek zaręczynowy, który jej syn dał mojej siostrze.}{}{}{}{ }
+{81}{Dlaczego więc ona mówi, że został skradziony?}{}{5}{}{90}{ }
+{90}{Nie wiem. Od dziesięciu lat ci dwoje grają w jakąś pokręconą grę. Ona przysyła kogoś, by odzyskał pierścień, a mój ojciec krzyczy na tego człowieka i odsyła go z powrotem. To tak naprawdę jedyny kontakt, jaki oni mają ze światem zewnętrznym.}{Nie wiem. Od dziesięciu lat ci dwoje grają w jakąś pokręconą grę. Ona przysyła kogoś, by odzyskał pierścień, a mój ojciec krzyczy na tego człowieka i odsyła go z powrotem. To tak naprawdę jedyny kontakt, jaki oni mają ze światem zewnętrznym.}{}{}{}{ }
+{91}{Czy starałeś się przemówić im do rozumu?}{}{5}{}{100}{ }
+{100}{Tak, ale dawno już dałem sobie z tym spokój. Mój ojciec nie chce, żebym mu o tym mówił. Tylko siedzi i czeka, aż następny gość przyjdzie pytać o pierścień, żeby mógł na niego nawrzeszczeć.}{Tak, ale dawno już dałem sobie z tym spokój. Mój ojciec nie chce, żebym mu o tym mówił. Tylko siedzi i czeka, aż następny gość, albo kobieta, jak w twoim przypadku, przyjdzie pytać o pierścień, żeby mógł na nią nawrzeszczeć.}{}{}{}{gf2619 1 }
+{101}{K:}{}{5}{}{45}{ }
+{109}{Rozumiem. Dziękuję za rozmowę.}{}{5}{}{0}{ }
+{110}{Aaaaarg! Zabiję cię!}{Aaaaarg! Zabiję cię!}{}{}{}{ }
+
