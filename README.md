@@ -12,6 +12,11 @@ The pack translates the interface and the Arcanum campaign into Polish, includin
 
 Pakiet tłumaczy interfejs i kampanię Arcanum. Wymaga angielskiej wersji gry z UAP 2.0.2 i Hotfixes 1.2.0 oraz Arcanum Renaissance 2.7.4 lub nowszego (dla 2.7.3 jest wersja 1.0.0). Głosy i napisy na oryginalnych grafikach pozostają po angielsku, a filmy i plansze końcowe mają polskie napisy. Błędy zgłaszaj w [Issues](../../issues), najlepiej ze zrzutem ekranu.
 
+## Version 1.0.3
+
+- The second page of Options > Graphics is in Polish ([#4](../../pull/4), merged with 1.0.2 by Adraenor in [#7](../../pull/7)). The other new rows belong to test builds; released versions ignore them.
+- Covers all 1,322 interface keys exported from the engine source on 2026-12-30, after that page was added. This was checked by key comparison.
+
 ## Version 1.0.2
 
 - The window that offers, downloads and manages HD movies, portraits and story slides is in Polish, and so is the same offer in the launcher ([#3](../../pull/3)). Two shorter launcher labels by Adraenor ([#5](../../pull/5)).
